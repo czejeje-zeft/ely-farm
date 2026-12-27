@@ -104,3 +104,6 @@ qa/quality/M4/tractor-a41/*-local.txt
 # A42 actual native full-size renders and verbose trace retained locally.
 qa/quality/M5/herd-a42/**/*.png
 qa/quality/M5/herd-a42/*-local.txt
+
+# A43 actual full-size grass render originals retained locally.
+qa/quality/M1/grass-a43/**/*.png

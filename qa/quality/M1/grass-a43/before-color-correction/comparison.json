@@ -1,0 +1,97 @@
+{
+	"matched_camera": true,
+	"native_comparisons": [
+		{
+			"after": {
+				"file": "01-meadow-after.png",
+				"median_fps": 27.3156873992734,
+				"native_primitives": 1430835,
+				"p95_frame_ms": 40.313,
+				"position_plan": [
+					111.0,
+					55.0
+				]
+			},
+			"before": {
+				"file": "01-meadow-before.png",
+				"median_fps": 27.6250725158154,
+				"native_primitives": 1412407,
+				"p95_frame_ms": 39.72,
+				"position_plan": [
+					111.0,
+					55.0
+				]
+			},
+			"new_tiles": {
+				"budget_triangles": 431288,
+				"far_tiles": 542,
+				"frustum_rejected_tiles": 1021,
+				"middle_tiles": 79,
+				"near_tiles": 20
+			},
+			"site": "01-meadow"
+		},
+		{
+			"after": {
+				"file": "02-river-verge-after.png",
+				"median_fps": 29.9814115248546,
+				"native_primitives": 273938,
+				"p95_frame_ms": 35.604,
+				"position_plan": [
+					424.200012207031,
+					113.0
+				]
+			},
+			"before": {
+				"file": "02-river-verge-before.png",
+				"median_fps": 30.1313727853441,
+				"native_primitives": 236244,
+				"p95_frame_ms": 34.957,
+				"position_plan": [
+					424.200012207031,
+					113.0
+				]
+			},
+			"new_tiles": {
+				"budget_triangles": 255948,
+				"far_tiles": 127,
+				"frustum_rejected_tiles": 445,
+				"middle_tiles": 37,
+				"near_tiles": 23
+			},
+			"site": "02-river-verge"
+		},
+		{
+			"after": {
+				"file": "03-pasture-edge-after.png",
+				"median_fps": 30.0174100978568,
+				"native_primitives": 85480,
+				"p95_frame_ms": 35.294,
+				"position_plan": [
+					171.899993896484,
+					187.0
+				]
+			},
+			"before": {
+				"file": "03-pasture-edge-before.png",
+				"median_fps": 30.0580119630888,
+				"native_primitives": 104474,
+				"p95_frame_ms": 35.741,
+				"position_plan": [
+					171.899993896484,
+					187.0
+				]
+			},
+			"new_tiles": {
+				"budget_triangles": 15164,
+				"far_tiles": 21,
+				"frustum_rejected_tiles": 237,
+				"middle_tiles": 5,
+				"near_tiles": 0
+			},
+			"site": "03-pasture-edge"
+		}
+	],
+	"physical_android": false,
+	"rendered": true
+}

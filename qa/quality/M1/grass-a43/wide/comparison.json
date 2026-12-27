@@ -1,0 +1,97 @@
+{
+	"matched_camera": true,
+	"native_comparisons": [
+		{
+			"after": {
+				"file": "01-meadow-after.png",
+				"median_fps": 30.0697618474862,
+				"native_primitives": 1405711,
+				"p95_frame_ms": 37.471,
+				"position_plan": [
+					111.0,
+					55.0
+				]
+			},
+			"before": {
+				"file": "01-meadow-before.png",
+				"median_fps": 30.458089668616,
+				"native_primitives": 1412407,
+				"p95_frame_ms": 42.414,
+				"position_plan": [
+					111.0,
+					55.0
+				]
+			},
+			"new_tiles": {
+				"budget_triangles": 406296,
+				"far_tiles": 454,
+				"frustum_rejected_tiles": 1021,
+				"middle_tiles": 79,
+				"near_tiles": 20
+			},
+			"site": "01-meadow"
+		},
+		{
+			"after": {
+				"file": "02-river-verge-after.png",
+				"median_fps": 30.0616263339847,
+				"native_primitives": 265986,
+				"p95_frame_ms": 35.838,
+				"position_plan": [
+					424.200012207031,
+					113.0
+				]
+			},
+			"before": {
+				"file": "02-river-verge-before.png",
+				"median_fps": 30.0498828054571,
+				"native_primitives": 236244,
+				"p95_frame_ms": 35.811,
+				"position_plan": [
+					424.200012207031,
+					113.0
+				]
+			},
+			"new_tiles": {
+				"budget_triangles": 247996,
+				"far_tiles": 99,
+				"frustum_rejected_tiles": 445,
+				"middle_tiles": 37,
+				"near_tiles": 23
+			},
+			"site": "02-river-verge"
+		},
+		{
+			"after": {
+				"file": "03-pasture-edge-after.png",
+				"median_fps": 19.9092139842319,
+				"native_primitives": 1440770,
+				"p95_frame_ms": 61.043,
+				"position_plan": [
+					141.0,
+					209.5
+				]
+			},
+			"before": {
+				"file": "03-pasture-edge-before.png",
+				"median_fps": 19.2134032701212,
+				"native_primitives": 1444156,
+				"p95_frame_ms": 61.474,
+				"position_plan": [
+					141.0,
+					209.5
+				]
+			},
+			"new_tiles": {
+				"budget_triangles": 427448,
+				"far_tiles": 442,
+				"frustum_rejected_tiles": 1461,
+				"middle_tiles": 78,
+				"near_tiles": 24
+			},
+			"site": "03-pasture-edge"
+		}
+	],
+	"physical_android": false,
+	"rendered": true
+}

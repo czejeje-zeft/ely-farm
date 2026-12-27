@@ -1,0 +1,97 @@
+{
+	"matched_camera": true,
+	"native_comparisons": [
+		{
+			"after": {
+				"file": "01-meadow-after.png",
+				"median_fps": 25.4394667887761,
+				"native_primitives": 1405697,
+				"p95_frame_ms": 48.595,
+				"position_plan": [
+					111.0,
+					55.0
+				]
+			},
+			"before": {
+				"file": "01-meadow-before.png",
+				"median_fps": 25.5924655781338,
+				"native_primitives": 1412407,
+				"p95_frame_ms": 47.92,
+				"position_plan": [
+					111.0,
+					55.0
+				]
+			},
+			"new_tiles": {
+				"budget_triangles": 406296,
+				"far_tiles": 454,
+				"frustum_rejected_tiles": 1021,
+				"middle_tiles": 79,
+				"near_tiles": 20
+			},
+			"site": "01-meadow"
+		},
+		{
+			"after": {
+				"file": "02-river-verge-after.png",
+				"median_fps": 29.9607514156455,
+				"native_primitives": 265986,
+				"p95_frame_ms": 35.418,
+				"position_plan": [
+					424.200012207031,
+					113.0
+				]
+			},
+			"before": {
+				"file": "02-river-verge-before.png",
+				"median_fps": 29.9526747738573,
+				"native_primitives": 236244,
+				"p95_frame_ms": 35.13,
+				"position_plan": [
+					424.200012207031,
+					113.0
+				]
+			},
+			"new_tiles": {
+				"budget_triangles": 247996,
+				"far_tiles": 99,
+				"frustum_rejected_tiles": 445,
+				"middle_tiles": 37,
+				"near_tiles": 23
+			},
+			"site": "02-river-verge"
+		},
+		{
+			"after": {
+				"file": "03-pasture-edge-after.png",
+				"median_fps": 17.3719685914808,
+				"native_primitives": 1440770,
+				"p95_frame_ms": 67.496,
+				"position_plan": [
+					141.0,
+					209.5
+				]
+			},
+			"before": {
+				"file": "03-pasture-edge-before.png",
+				"median_fps": 18.2435144306199,
+				"native_primitives": 1444156,
+				"p95_frame_ms": 60.67,
+				"position_plan": [
+					141.0,
+					209.5
+				]
+			},
+			"new_tiles": {
+				"budget_triangles": 427448,
+				"far_tiles": 442,
+				"frustum_rejected_tiles": 1461,
+				"middle_tiles": 78,
+				"near_tiles": 24
+			},
+			"site": "03-pasture-edge"
+		}
+	],
+	"physical_android": false,
+	"rendered": true
+}
