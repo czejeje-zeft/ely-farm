@@ -1,4 +1,4 @@
-name: Estate WebGL preview
+name: Estate WebGL landscape preview
 on:
   workflow_dispatch:
   push:
@@ -26,6 +26,8 @@ jobs:
             upgrade: greenhouse
     steps:
       - uses: actions/checkout@v4
+      - name: Compatibility smoke
+        run: sh tests/smoke.sh
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -73,6 +75,7 @@ jobs:
                 if(report.asset.status!=='loaded')throw Error('Upgrade failed: '+report.asset.error);
               }
               // Manual rendering uses the exact production scene and camera view, avoiding an infinite software-rendered animation loop.
+              await page.waitForLoadState('networkidle',{timeout:45000}).catch(()=>{});
               await page.evaluate(()=>{estate.renderFrame()});
               report.frame=await page.evaluate(()=>({title:document.getElementById('infoTitle').textContent,glError:estate.renderer.getContext().getError(),calls:estate.renderer.info.render.calls,triangles:estate.renderer.info.render.triangles}));
               await page.screenshot({path:'ci-preview/'+view+'.png',timeout:240000});
@@ -86,7 +89,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: estate-${{ matrix.view }}
+          name: landscape-${{ matrix.view }}
           path: ci-preview/
           if-no-files-found: warn
           retention-days: 7
