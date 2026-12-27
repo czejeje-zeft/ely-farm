@@ -34,6 +34,14 @@ void vertex(){
         world_pos=(MODEL_MATRIX*vec4(VERTEX,1.0)).xyz;
     }
 }
+float n2(vec2 p){
+    vec2 i=floor(p), f=fract(p);f=f*f*(3.0-2.0*f);
+    float a=fract(sin(dot(i,vec2(127.1,311.7)))*43758.5453);
+    float b=fract(sin(dot(i+vec2(1,0),vec2(127.1,311.7)))*43758.5453);
+    float c=fract(sin(dot(i+vec2(0,1),vec2(127.1,311.7)))*43758.5453);
+    float d=fract(sin(dot(i+vec2(1,1),vec2(127.1,311.7)))*43758.5453);
+    return mix(mix(a,b,f.x),mix(c,d,f.x),f.y);
+}
 void fragment(){
     vec2 p=world_pos.xz;
     vec2 uv=clamp((p+vec2(200.0,125.0))/vec2(400.0,250.0),vec2(0.0),vec2(1.0));
@@ -43,15 +51,15 @@ void fragment(){
     float planted_bed=texture(bed_mask,uv).r;
     float green=smoothstep(-.015,.043,macro.g-macro.r)*(1.0-planted_bed);
     float blend=1.0-smoothstep(30.0,105.0,distance(world_pos,CAMERA_POSITION_WORLD));
-    float patch=sin(p.x*.21+sin(p.y*.145))*sin(p.y*.18+p.x*.071)*.5+.5;
+    float patch=n2(p*.19)*.67+n2(p*.57)*.23+n2(p*1.7)*.10;
     vec3 grass=texture(leafy_detail,p*.5).rgb;
     vec3 sparse=texture(sparse_detail,p*.5).rgb;
     vec3 lawn=texture(grass_detail,p*.7142857).rgb;
     vec3 turf=mix(lawn,grass,.20+patch*.12);
     turf=mix(turf,sparse,smoothstep(.78,.99,patch)*.15);
-    turf*=vec3(.75,.76,.69);
+    turf*=vec3(.67,.64,.69)*(0.83+patch*.26);
     float neutral=dot(turf,vec3(.2126,.7152,.0722));
-    turf=mix(turf,vec3(neutral),.10);
+    turf=mix(turf,vec3(neutral),.22);
     float shade=texture(shade_map,uv).r;
     float moss_mix=(smoothstep(.08,.45,shade)*.66 + smoothstep(.76,.97,patch)*.17)*(1.0-planted_bed);
     vec3 moss=texture(moss_detail,p/2.1).rgb;
@@ -59,7 +67,7 @@ void fragment(){
     vec3 earth=texture(earth_detail,p/2.3).rgb;
     vec3 micro=mix(earth,turf,green);
     float broad=clamp(dot(macro,vec3(.2126,.7152,.0722))/.15,.78,1.12);
-    vec3 base=mix(macro,macro*vec3(.60,.66,.54),green*.7);
+    vec3 base=mix(macro,macro*vec3(.51,.50,.51),green*.7);
     base=mix(base,earth,planted_bed*.88);
     float canopy=texture(shade_map,uv).r;
     ALBEDO=mix(base,micro*broad,blend*.94)*(1.0-canopy*.53);

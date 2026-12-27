@@ -1,0 +1,82 @@
+{
+	"jasmine-0-lod0-macro.png": {
+		"height": 700,
+		"primitives": 396794,
+		"width": 1000
+	},
+	"jasmine-0-lod0-overhead.png": {
+		"height": 700,
+		"primitives": 258140,
+		"width": 1000
+	},
+	"jasmine-0-lod0-three-quarter.png": {
+		"height": 700,
+		"primitives": 258142,
+		"width": 1000
+	},
+	"jasmine-0-lod1-three-quarter.png": {
+		"height": 700,
+		"primitives": 45070,
+		"width": 1000
+	},
+	"jasmine-1-lod0-macro.png": {
+		"height": 700,
+		"primitives": 422554,
+		"width": 1000
+	},
+	"jasmine-1-lod0-overhead.png": {
+		"height": 700,
+		"primitives": 267956,
+		"width": 1000
+	},
+	"jasmine-1-lod0-three-quarter.png": {
+		"height": 700,
+		"primitives": 267958,
+		"width": 1000
+	},
+	"jasmine-1-lod1-three-quarter.png": {
+		"height": 700,
+		"primitives": 46966,
+		"width": 1000
+	},
+	"portulaca-0-lod0-macro.png": {
+		"height": 700,
+		"primitives": 87910,
+		"width": 1000
+	},
+	"portulaca-0-lod0-overhead.png": {
+		"height": 700,
+		"primitives": 96090,
+		"width": 1000
+	},
+	"portulaca-0-lod0-three-quarter.png": {
+		"height": 700,
+		"primitives": 72070,
+		"width": 1000
+	},
+	"portulaca-0-lod1-three-quarter.png": {
+		"height": 700,
+		"primitives": 26290,
+		"width": 1000
+	},
+	"portulaca-1-lod0-macro.png": {
+		"height": 700,
+		"primitives": 130650,
+		"width": 1000
+	},
+	"portulaca-1-lod0-overhead.png": {
+		"height": 700,
+		"primitives": 103770,
+		"width": 1000
+	},
+	"portulaca-1-lod0-three-quarter.png": {
+		"height": 700,
+		"primitives": 77830,
+		"width": 1000
+	},
+	"portulaca-1-lod1-three-quarter.png": {
+		"height": 700,
+		"primitives": 27370,
+		"width": 1000
+	}
+}

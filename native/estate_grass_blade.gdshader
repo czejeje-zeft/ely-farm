@@ -17,8 +17,8 @@ void fragment(){
     vec4 tex=texture(blade_atlas,UV);
     ALPHA=tex.a;
     ALPHA_SCISSOR_THRESHOLD=.34;
-    vec3 base=vec3(.22,.325,.09);
+    vec3 base=vec3(.25,.31,.13);
     if(!OUTPUT_IS_SRGB){base=pow(base,vec3(2.2));}
-    vec3 leaf=mix(base,tex.rgb*vec3(1.35,1.55,1.17),.42);
+    vec3 leaf=mix(base,tex.rgb*vec3(1.13,1.20,1.10),.48);
     ALBEDO=leaf*mix(.76,1.12,sqrt(height_fraction))*(1.0-texture(shade_map,world_uv).r*.53);
 }

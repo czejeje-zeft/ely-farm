@@ -19,8 +19,8 @@ func _ready()->void:
 	if mask.is_compressed():mask.decompress()
 	patch=make_patch(photo_mesh("grass-near",.34,.125),900)
 	middle=make_patch(photo_mesh("grass-mid",.48,.105),620)
-	fill=make_patch(fine_tuft(),1100)
-	far=make_patch(far_impostor(),1800)
+	fill=make_patch(fine_tuft(),2700)
+	far=make_patch(far_impostor(),3600)
 	rebuild()
 
 func make_patch(mesh:ArrayMesh,capacity:int)->MultiMeshInstance3D:
@@ -79,18 +79,18 @@ func far_impostor()->ArrayMesh:
 func fine_tuft()->ArrayMesh:
 	var rng:=RandomNumberGenerator.new();rng.seed=713
 	var st:=SurfaceTool.new();st.begin(Mesh.PRIMITIVE_TRIANGLES)
-	for i in range(23):
+	for i in range(42):
 		var a:=rng.randf_range(0,TAU)
-		var r:=sqrt(rng.randf())*.14
+		var r:=sqrt(rng.randf())*.165
 		var root:=Vector3(cos(a)*r,0,sin(a)*r)
 		var heading:=rng.randf_range(0,TAU)
 		var side:=Vector3(cos(heading),0,sin(heading));var lean:=Vector3(-side.z,0,side.x)
-		var h:=rng.randf_range(.068,.118);var w:=rng.randf_range(.0038,.0075)
+		var h:=rng.randf_range(.045,.095);var w:=rng.randf_range(.0024,.0042)
 		var mid:=root+Vector3.UP*h*.52+lean*h*.19
 		var tip:=root+Vector3.UP*h+lean*h*rng.randf_range(.23,.72)
 		var verts:=[root-side*w,root+side*w,mid+side*w*.65,root-side*w,mid+side*w*.65,mid-side*w*.65,mid-side*w*.65,mid+side*w*.65,tip]
 		var levels:=[0.0,0.0,.54,0.0,.54,.54,.54,.54,1.0]
-		var tint:=rng.randf_range(.84,1.05)
+		var tint:=rng.randf_range(.74,1.12)
 		for j in range(9):
 			st.set_uv(Vector2(tint,levels[j]));st.set_normal(Vector3.UP);st.add_vertex(verts[j])
 	var result:=st.commit();var m:=ShaderMaterial.new()
@@ -140,5 +140,5 @@ func rebuild()->void:
 	var outer:=6.8 if quality==0 else (8.5 if quality==1 else 10.0)
 	near_count=populate(patch,.30,0.0,radius,900)
 	middle_count=populate(middle,.53,radius-.16,outer,620)
-	fill_count=populate(fill,.22,0.0,radius+.35,1100)
-	far_count=populate(far,.64,outer-.25,15.5 if quality==0 else 17.5,1800)
+	fill_count=populate(fill,.22 if quality==0 else .205,0.0,radius+.42,1400 if quality==0 else 2700)
+	far_count=populate(far,.60 if quality==0 else .53,outer-.25,17.0 if quality==0 else 20.0,2200 if quality==0 else 3600)

@@ -1,0 +1,294 @@
+{
+  "type": "Original procedural botanical approximations for independent lookdev; not scans or accepted quality",
+  "references": {
+    "jasmine": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/4/3/4343",
+      "https://www.nparks.gov.sg/florafaunaweb/flora/5/2/5208"
+    ],
+    "portulaca": [
+      "https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/"
+    ]
+  },
+  "specimens": [
+    {
+      "file": "jasmine-0-lod0.glb",
+      "sha256": "ef6e7b99b0bcfa7f6bfdf3891cc924142267a599f459afa0371b4ac8b1927148",
+      "mesh_parts": {
+        "stems": {
+          "triangles": 4956,
+          "vertices": 4664
+        },
+        "leaves": {
+          "triangles": 67584,
+          "vertices": 43008
+        },
+        "petals": {
+          "triangles": 26304,
+          "vertices": 16029
+        },
+        "centers": {
+          "triangles": 352,
+          "vertices": 396
+        }
+      },
+      "bounds_m": [
+        [
+          -0.28538899310276644,
+          -0.0025301089829272796,
+          -0.3119140999932955
+        ],
+        [
+          0.2972452598928458,
+          0.4890443069262089,
+          0.26419658401957036
+        ]
+      ]
+    },
+    {
+      "file": "jasmine-0-lod1.glb",
+      "sha256": "c69361a7b8b8a20d2c335ece1ab7e9f96614bcfe4d8634b04e486356f0f3866d",
+      "mesh_parts": {
+        "stems": {
+          "triangles": 4284,
+          "vertices": 4280
+        },
+        "leaves": {
+          "triangles": 8192,
+          "vertices": 7680
+        },
+        "petals": {
+          "triangles": 2192,
+          "vertices": 2055
+        },
+        "centers": {
+          "triangles": 352,
+          "vertices": 396
+        }
+      },
+      "bounds_m": [
+        [
+          -0.28516182638401494,
+          -0.00260234628145608,
+          -0.3119140999932955
+        ],
+        [
+          0.2972452598928458,
+          0.4890443069262089,
+          0.26404786499224275
+        ]
+      ],
+      "bounds_delta_from_lod0_m": 0.00022716671875150363,
+      "triangle_ratio_from_lod0": 0.1514173958627364
+    },
+    {
+      "file": "jasmine-1-lod0.glb",
+      "sha256": "4e9e4c189e6a797618aab36445336efb4eb93bd5cd9f0ec8d32c2661673419ac",
+      "mesh_parts": {
+        "stems": {
+          "triangles": 4996,
+          "vertices": 4712
+        },
+        "leaves": {
+          "triangles": 67584,
+          "vertices": 43008
+        },
+        "petals": {
+          "triangles": 32640,
+          "vertices": 19890
+        },
+        "centers": {
+          "triangles": 416,
+          "vertices": 468
+        }
+      },
+      "bounds_m": [
+        [
+          -0.26321880021713984,
+          -0.002161191664756428,
+          -0.2509583615920335
+        ],
+        [
+          0.23244203361460686,
+          0.4846681627373898,
+          0.2792507102559527
+        ]
+      ]
+    },
+    {
+      "file": "jasmine-1-lod1.glb",
+      "sha256": "17e0d3c128920226e8e09b3d7a7080dcd9e00e91cefdcc779b808b4ad93f12a7",
+      "mesh_parts": {
+        "stems": {
+          "triangles": 4324,
+          "vertices": 4328
+        },
+        "leaves": {
+          "triangles": 8192,
+          "vertices": 7680
+        },
+        "petals": {
+          "triangles": 2720,
+          "vertices": 2550
+        },
+        "centers": {
+          "triangles": 416,
+          "vertices": 468
+        }
+      },
+      "bounds_m": [
+        [
+          -0.26321880021713984,
+          -0.0019711740129187793,
+          -0.2509583615920335
+        ],
+        [
+          0.23244203361460686,
+          0.4846681627373898,
+          0.2792507102559527
+        ]
+      ],
+      "bounds_delta_from_lod0_m": 0.00019001765183764875,
+      "triangle_ratio_from_lod0": 0.14816918474762392
+    },
+    {
+      "file": "portulaca-0-lod0.glb",
+      "sha256": "8f75abcf8efd017429ffc698a30f796532c48cff10567749d65a41d8394a8114",
+      "mesh_parts": {
+        "stems": {
+          "triangles": 2280,
+          "vertices": 1665
+        },
+        "leaves": {
+          "triangles": 14700,
+          "vertices": 11520
+        },
+        "petals": {
+          "triangles": 10560,
+          "vertices": 6435
+        },
+        "centers": {
+          "triangles": 1760,
+          "vertices": 2200
+        }
+      },
+      "bounds_m": [
+        [
+          -0.14160077542830332,
+          -0.0027999076960546726,
+          -0.1494048362029965
+        ],
+        [
+          0.21252324780013715,
+          0.1056512775449678,
+          0.1752453204307053
+        ]
+      ]
+    },
+    {
+      "file": "portulaca-0-lod1.glb",
+      "sha256": "2221860d569cd1a0e3bc5c2e305d1b0783e611c1225f8cf2dc5f4c9f585167e9",
+      "mesh_parts": {
+        "stems": {
+          "triangles": 1200,
+          "vertices": 975
+        },
+        "leaves": {
+          "triangles": 6240,
+          "vertices": 5850
+        },
+        "petals": {
+          "triangles": 880,
+          "vertices": 825
+        },
+        "centers": {
+          "triangles": 440,
+          "vertices": 550
+        }
+      },
+      "bounds_m": [
+        [
+          -0.14160077542830332,
+          -0.0027999076960546726,
+          -0.1494048362029965
+        ],
+        [
+          0.21252324780013715,
+          0.1056512775449678,
+          0.17524960329597744
+        ]
+      ],
+      "bounds_delta_from_lod0_m": 4.282865272153824e-06,
+      "triangle_ratio_from_lod0": 0.29897610921501705
+    },
+    {
+      "file": "portulaca-1-lod0.glb",
+      "sha256": "2be99ad9de13b4031a6be2726274708d6116cc87f887e70c6c808f7b46be2695",
+      "mesh_parts": {
+        "stems": {
+          "triangles": 2280,
+          "vertices": 1665
+        },
+        "leaves": {
+          "triangles": 14700,
+          "vertices": 11520
+        },
+        "petals": {
+          "triangles": 13440,
+          "vertices": 8190
+        },
+        "centers": {
+          "triangles": 2240,
+          "vertices": 2800
+        }
+      },
+      "bounds_m": [
+        [
+          -0.1921067576574188,
+          -0.002799822000236334,
+          -0.16352787692528348
+        ],
+        [
+          0.17703005936658808,
+          0.1048296446490677,
+          0.14948023851772554
+        ]
+      ]
+    },
+    {
+      "file": "portulaca-1-lod1.glb",
+      "sha256": "18552c66b701c78a5607d84f4ad27a8710265d461b8c701fc7396c47922f32f2",
+      "mesh_parts": {
+        "stems": {
+          "triangles": 1200,
+          "vertices": 975
+        },
+        "leaves": {
+          "triangles": 6240,
+          "vertices": 5850
+        },
+        "petals": {
+          "triangles": 1120,
+          "vertices": 1050
+        },
+        "centers": {
+          "triangles": 560,
+          "vertices": 700
+        }
+      },
+      "bounds_m": [
+        [
+          -0.1921067576574188,
+          -0.002799822000236334,
+          -0.16353165711092335
+        ],
+        [
+          0.17703005936658808,
+          0.1048296446490677,
+          0.1494839990139974
+        ]
+      ],
+      "bounds_delta_from_lod0_m": 3.780185639873368e-06,
+      "triangle_ratio_from_lod0": 0.27924066135946113
+    }
+  ]
+}

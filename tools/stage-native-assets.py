@@ -252,3 +252,19 @@ candidate=root/'assets/source-architecture/home-v9-exterior-lookdev.glb'
 if candidate.exists():
     target=models/'home-v9-exterior-lookdev.glb'
     if not target.exists() or hashlib.sha256(candidate.read_bytes()).digest()!=hashlib.sha256(target.read_bytes()).digest():shutil.copyfile(candidate,target)
+
+# Original botanical specimen candidates, independent of the released world.
+botany=root/'assets/source-botany'
+if (botany/'manifest.json').exists():
+    bd=out/'botany';bd.mkdir(exist_ok=True)
+    bm=json.loads((botany/'manifest.json').read_text(encoding='utf-8'))
+    for sp in bm['specimens']:
+        src=botany/sp['file']
+        assert hashlib.sha256(src.read_bytes()).hexdigest()==sp['sha256']
+        shutil.copyfile(src,bd/sp['file'])
+    pm=botany/'photo-material-manifest.json'
+    if pm.exists():
+        for sp in json.loads(pm.read_text(encoding='utf-8'))['derivatives']:
+            src=botany/sp['file']
+            assert hashlib.sha256(src.read_bytes()).hexdigest()==sp['sha256']
+            shutil.copyfile(src,bd/sp['file'])

@@ -1,0 +1,39 @@
+{
+  "source": "https://polyhaven.com/a/periwinkle_plant",
+  "license": "CC0",
+  "source_file": "dist/models/periwinkle_plant_diff_1k.png",
+  "source_sha256": "89860c1ea61de2f9ac0601a26cfebf9fd4ca5cad70f63dc2a5182dd61c24bc07",
+  "note": "Periwinkle photo material used only as neutral microstructure approximating leaf and petal tissue, not a true jasmine/portulaca photo or species claim.",
+  "derivatives": [
+    {
+      "file": "leaf-micro.png",
+      "sha256": "f68b8efc2b987c424dcc1963cdf290fda01047270534df53817d44cb2c59d606",
+      "reprojection": {
+        "from": [
+          347,
+          979
+        ],
+        "to": [
+          604,
+          838
+        ],
+        "max_halfwidth": 85
+      }
+    },
+    {
+      "file": "petal-micro.png",
+      "sha256": "fe072cda33fcfebdc09efd9a4554c47ccdda34687762230daa1af735614f7990",
+      "reprojection": {
+        "from": [
+          408,
+          354
+        ],
+        "to": [
+          358,
+          265
+        ],
+        "max_halfwidth": 55
+      }
+    }
+  ]
+}
