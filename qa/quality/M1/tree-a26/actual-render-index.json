@@ -1,0 +1,506 @@
+[
+  {
+    "original": "courtyard-detail/actual-player-path-end.png",
+    "sha256": "7a3568cc2b3737cdc78537537229a49307a5cf6248692d55988245456c7ea2be",
+    "jpeg": "courtyard-detail/actual-player-path-end.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-detail/actual-player-path-forward.png",
+    "sha256": "069dcd796fc876f4a04b3de83ddbcedc04b0e8f5998e76381c9cd1d95be6fa59",
+    "jpeg": "courtyard-detail/actual-player-path-forward.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-detail/garden-approach.png",
+    "sha256": "6b5908017dde17b8be1d7a3393934cc42652735acf99984e6b882192cbd3e3a6",
+    "jpeg": "courtyard-detail/garden-approach.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-detail/garden-overview.png",
+    "sha256": "9bc20fce5f74c7ddec8c76eb8c3777ab40e0b334df2d999f6179a5296c03e41f",
+    "jpeg": "courtyard-detail/garden-overview.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-detail/ground-contact.png",
+    "sha256": "8e88600e9cbb95e1e03b856bc1c9dfc785bf3be5e3ba96d0f1ac57d4499a18ec",
+    "jpeg": "courtyard-detail/ground-contact.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-detail/inside-entry.png",
+    "sha256": "781e22d5a87811f927c997935968823fa7cf93b33f7e52ecb63c4218a1518073",
+    "jpeg": "courtyard-detail/inside-entry.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-detail/reference-angle.png",
+    "sha256": "e559c72b13106f4c00650dbf25194cd8b4d58df975e3b734aa50cef397f18dec",
+    "jpeg": "courtyard-detail/reference-angle.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-detail/roof-terrace.png",
+    "sha256": "12cf6f4866d68871b69225e45ee238a6eea53fc750a0dc24aea04d438eb25d87",
+    "jpeg": "courtyard-detail/roof-terrace.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-detail/shaded-deck.png",
+    "sha256": "e91d818bdc2d914d90effa0ba854dd82780e89a0a880a95f0d739e24e665cad8",
+    "jpeg": "courtyard-detail/shaded-deck.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-eco/actual-player-path-end.png",
+    "sha256": "2fb8537ab9e79107f942bf87b6bb7a3272558b3e5e5b4c723eed6b7f9eecbe70",
+    "jpeg": "courtyard-eco/actual-player-path-end.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-eco/actual-player-path-forward.png",
+    "sha256": "408b00e7cf0b0d755e185d871bac098c2c79c9d977904846b4bdd2d578013965",
+    "jpeg": "courtyard-eco/actual-player-path-forward.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-eco/garden-approach.png",
+    "sha256": "5f802b097379d4eb9a5274e98d0bcbc7375c5b84d15210bc177f6b84672658a3",
+    "jpeg": "courtyard-eco/garden-approach.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-eco/garden-overview.png",
+    "sha256": "ccc98fd52c5a9c1aa69d579207c4f47278f0f2bf5b4e25bd37c3b9ac2beaa6da",
+    "jpeg": "courtyard-eco/garden-overview.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-eco/ground-contact.png",
+    "sha256": "4982f1b23bb73c8e1e74a23e510b4db8357c27eb7374120c25351f15549cc2c8",
+    "jpeg": "courtyard-eco/ground-contact.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-eco/inside-entry.png",
+    "sha256": "631e9c34b6201b7c543927452f9bc8bc0993cc9c098f267ff9e126b3b0b2a4df",
+    "jpeg": "courtyard-eco/inside-entry.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-eco/reference-angle.png",
+    "sha256": "7f5a300129d6e8cacfc302bc4de7c095e228610d11f67969a4ffa389d0088b8f",
+    "jpeg": "courtyard-eco/reference-angle.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-eco/roof-terrace.png",
+    "sha256": "ea9338db8f3aaef7edbd16cc0476a627aab4af26fe12506cbfe632e0a88a0a02",
+    "jpeg": "courtyard-eco/roof-terrace.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-eco/shaded-deck.png",
+    "sha256": "8dde39e79040b10ddaf58ae5c4c58749c2ab5d12aa9a71740a2b73c2cbf890b0",
+    "jpeg": "courtyard-eco/shaded-deck.jpg",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "original": "courtyard-eco-mobile/actual-player-path-end.png",
+    "sha256": "528c59ec51633de942eb83e348463358c43770de13eced15193c3dc36c2a9f2b",
+    "jpeg": "courtyard-eco-mobile/actual-player-path-end.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "courtyard-eco-mobile/actual-player-path-forward.png",
+    "sha256": "97227489a5d6455de18cd90cc0199acf8c3ccdefec5e3dbd7ebea27273fdd7f5",
+    "jpeg": "courtyard-eco-mobile/actual-player-path-forward.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "courtyard-eco-mobile/garden-approach.png",
+    "sha256": "089c77c14b7bcc7b739873a6a7b10b7ba5314f8168280dae3792af4b8acef438",
+    "jpeg": "courtyard-eco-mobile/garden-approach.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "courtyard-eco-mobile/garden-overview.png",
+    "sha256": "e9caf1c7869c0d81f0161d0a0305fed6fafd52c326017622bf2535eba0de333c",
+    "jpeg": "courtyard-eco-mobile/garden-overview.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "courtyard-eco-mobile/ground-contact.png",
+    "sha256": "2be751b43a39313627b4664fdddaa5ac66c24e640c21853d4a70ef2fa2d9feed",
+    "jpeg": "courtyard-eco-mobile/ground-contact.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "courtyard-eco-mobile/inside-entry.png",
+    "sha256": "87b58b998f6e8dbf39b6fe1cf12e8679176be25709352f77e9c6a5bdff8a14b5",
+    "jpeg": "courtyard-eco-mobile/inside-entry.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "courtyard-eco-mobile/reference-angle.png",
+    "sha256": "9e2c233e31a1f146618af61125faf60e40a2df7c08369e97b47edba240bf7c0f",
+    "jpeg": "courtyard-eco-mobile/reference-angle.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "courtyard-eco-mobile/roof-terrace.png",
+    "sha256": "e13fc1ff452aee0e7a7313cce7d9ae77e0bdc481919451257e82dd44be58956b",
+    "jpeg": "courtyard-eco-mobile/roof-terrace.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "courtyard-eco-mobile/shaded-deck.png",
+    "sha256": "63b5db2fa8230f5ee9e804f9dafed613fd4b79adfc80f4e1f8990ca68490c97f",
+    "jpeg": "courtyard-eco-mobile/shaded-deck.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-detail-distance.png",
+    "sha256": "6d1700a5c2d42b60a2c450f730b385975e5f53a1580ee937e478afd30468369b",
+    "jpeg": "specimens/island_tree_01-detail-distance.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-detail-quarter.png",
+    "sha256": "a0b04ec2db5d7a4b7d77fb97f4bf4633a3a3ef044bf8c786e2994ba73fce7f39",
+    "jpeg": "specimens/island_tree_01-detail-quarter.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-detail-root.png",
+    "sha256": "db438bc6497991650bb8ccaaa7405151ca34228a9dc73fa342b5c5da283afd0e",
+    "jpeg": "specimens/island_tree_01-detail-root.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-eco-actual-shadow.png",
+    "sha256": "eb1ac04d861349f1fe7006158751ce7a97eb1bbbe502e11d7b93454c5602adaf",
+    "jpeg": "specimens/island_tree_01-eco-actual-shadow.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-eco-distance.png",
+    "sha256": "77aa37df292061a7afdef86b3aa0055f97176cde6e0a3380f93a73b3bbba09de",
+    "jpeg": "specimens/island_tree_01-eco-distance.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-eco-quarter.png",
+    "sha256": "b0fc0ddb13a96989ae20568a176f68b8cd7aa591cfcc0f93ade408b76ba52b81",
+    "jpeg": "specimens/island_tree_01-eco-quarter.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-eco-root.png",
+    "sha256": "3b166838edc06bbed01a17cdd220525671eff9d5a4eb9e986ea64fbb174dcc23",
+    "jpeg": "specimens/island_tree_01-eco-root.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-mid-distance.png",
+    "sha256": "e92d6e27a4d8c9cc6a32a2b6891c50147b7c8ec2f072e4e06db6d8632789ee47",
+    "jpeg": "specimens/island_tree_01-mid-distance.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-mid-quarter.png",
+    "sha256": "d9fb720431ec07ee46a57ae76df6fe4defa863455acbf2fc0f7f573254b42790",
+    "jpeg": "specimens/island_tree_01-mid-quarter.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-mid-root.png",
+    "sha256": "a3dc543e858da3cf19defa9a7c7460a608e23cfca98b0ad5e2806f426bf596d5",
+    "jpeg": "specimens/island_tree_01-mid-root.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-shadow-actual-shadow.png",
+    "sha256": "fdfb53af2678b2160f25707a9d94067e1baacdaedeaed2457f9483e81b274b18",
+    "jpeg": "specimens/island_tree_01-shadow-actual-shadow.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-shadow-distance.png",
+    "sha256": "80764fff5753904e74538aaa8b8ee2ecfbc775002f077c775c7bf20357b155bb",
+    "jpeg": "specimens/island_tree_01-shadow-distance.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-shadow-quarter.png",
+    "sha256": "ade6b4a21ef543407af4691dac1133b367dc1b81709a3d2c56742f616b0b7096",
+    "jpeg": "specimens/island_tree_01-shadow-quarter.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_01-shadow-root.png",
+    "sha256": "eac7535095811b4725c048ac3d4586fb54cd8d68ffde518687582b1254f6c1e4",
+    "jpeg": "specimens/island_tree_01-shadow-root.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-detail-distance.png",
+    "sha256": "50a358b3c0f84cfe4c0f1334d4aafc90934e5b57861550cf1b4a10bf88d8be42",
+    "jpeg": "specimens/island_tree_02-detail-distance.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-detail-quarter.png",
+    "sha256": "482e4bfe5b9a975e7f79418ed9a14639d3a85f76e151b6d277ade650d3106292",
+    "jpeg": "specimens/island_tree_02-detail-quarter.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-detail-root.png",
+    "sha256": "8767905218ae7410d252e9c44aaddfb2b0c3f5e51c580735e48ed79509399a01",
+    "jpeg": "specimens/island_tree_02-detail-root.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-eco-actual-shadow.png",
+    "sha256": "92f13de467f19c8e9143efeca42f1757c128a12eac1e3a1e03e24f009dc07e56",
+    "jpeg": "specimens/island_tree_02-eco-actual-shadow.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-eco-distance.png",
+    "sha256": "ac3bdcfa66baa1d50a86a9b3f2f21439bd40b6cfe09a0072774ac745a6ef35fa",
+    "jpeg": "specimens/island_tree_02-eco-distance.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-eco-quarter.png",
+    "sha256": "98bd87096cca7e8b9a06a4889e6ac378bad4a6abb704727ccbd2552ea57666a7",
+    "jpeg": "specimens/island_tree_02-eco-quarter.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-eco-root.png",
+    "sha256": "f761f6ec2c6f941ef4c6c718115526726b297cb696b85f7a4c82e73a50538382",
+    "jpeg": "specimens/island_tree_02-eco-root.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-mid-distance.png",
+    "sha256": "53720414eac2dc597dc63799c0cd2ca6e768d30fe6a90c001173c694d454f12e",
+    "jpeg": "specimens/island_tree_02-mid-distance.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-mid-quarter.png",
+    "sha256": "d4680d3b2e68a8e1539b1cfffac77e6228af41e4922c50bedd6f4454b3ff9d27",
+    "jpeg": "specimens/island_tree_02-mid-quarter.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-mid-root.png",
+    "sha256": "a9248f887b976ae2810a36a139483f1cd154dca6a5c20ed821e2a66c858855be",
+    "jpeg": "specimens/island_tree_02-mid-root.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-shadow-actual-shadow.png",
+    "sha256": "360a56af373acabdd7719255df4b8ef8e51a380efced44c1fd8d39a8834c3a19",
+    "jpeg": "specimens/island_tree_02-shadow-actual-shadow.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-shadow-distance.png",
+    "sha256": "ae1ad885e9c9c06620cb8f57c2868986525e5355554b2e0748a9a75ade46d109",
+    "jpeg": "specimens/island_tree_02-shadow-distance.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-shadow-quarter.png",
+    "sha256": "3287d1f787f7db80de51dbce38c4d12d7eb45c8e1f8f1b8ce1f5e6f728596501",
+    "jpeg": "specimens/island_tree_02-shadow-quarter.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/island_tree_02-shadow-root.png",
+    "sha256": "32d66c32a098a1c864cb196cab279a02966bbd178d526d7aecbad1c349744ed3",
+    "jpeg": "specimens/island_tree_02-shadow-root.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  },
+  {
+    "original": "specimens/no-shadow.png",
+    "sha256": "8af0c920e5efa33bb945bc53e4ca32f6b7dafa5aa2d37602d5c471fbc88f459d",
+    "jpeg": "specimens/no-shadow.jpg",
+    "dimensions": [
+      900,
+      675
+    ]
+  }
+]

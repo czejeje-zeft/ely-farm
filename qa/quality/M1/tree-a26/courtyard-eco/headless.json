@@ -1,0 +1,74 @@
+{
+	"actual_input_route": [
+		{
+			"event": "A26 far path physically clear",
+			"input_frames": 144,
+			"position": [
+				-4.03356170654297,
+				0.000839903426822275,
+				14.8471937179565
+			]
+		},
+		{
+			"event": "return from cleared far path",
+			"input_frames": 140,
+			"position": [
+				-4.14676761627197,
+				0.000838679494336247,
+				9.35996532440186
+			]
+		},
+		{
+			"event": "stone approach",
+			"input_frames": 84,
+			"position": [
+				-3.62358379364014,
+				0.000786886783316731,
+				6.14966773986816
+			]
+		},
+		{
+			"event": "near deck",
+			"input_frames": 86,
+			"position": [
+				-4.12587022781372,
+				0.0347329452633858,
+				2.86440014839172
+			]
+		},
+		{
+			"event": "entry",
+			"input_frames": 43,
+			"position": [
+				-4.14816522598267,
+				0.120837666094303,
+				1.28016269207001
+			]
+		},
+		{
+			"event": "actual E front door opened"
+		},
+		{
+			"event": "living arrival",
+			"input_frames": 53,
+			"position": [
+				-4.14986228942871,
+				0.120826460421085,
+				-0.728149592876434
+			]
+		}
+	],
+	"doors": 15,
+	"flowering_plants": 0,
+	"furniture": 44,
+	"grass_swards": 0,
+	"plants": 0,
+	"rendered": false,
+	"renderer": "gl_compatibility",
+	"rooms": 17,
+	"scanned_rock_accents": 0,
+	"stone_slabs": 19,
+	"trees": 0,
+	"views": {},
+	"windows": 16
+}

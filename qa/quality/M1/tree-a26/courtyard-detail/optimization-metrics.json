@@ -1,0 +1,1745 @@
+{
+	"-12.5,2.3,6.0": {
+		"dynamic_tree_count": 8,
+		"internal_scale": 1.0,
+		"lighting_revision": true,
+		"mobile_profile": false,
+		"occlusion_enabled": true,
+		"output_size": [
+			1280.0,
+			720.0
+		],
+		"renderer": "forward_plus",
+		"tree_shadow_triangles": 214878,
+		"tree_visible_triangles": 778548,
+		"trees": [
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 4,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 2,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.0426351949572563,
+					3.15000009536743,
+					-0.133803591132164
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.549390857839713,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 3,
+				"trunk_collision_radius_m": 0.274695428919856,
+				"visible_triangles": 71840
+			},
+			{
+				"canopy_offset_m": [
+					0.135947853326797,
+					3.14999985694885,
+					1.72139728069305
+				],
+				"far_visible": true,
+				"height": 6.3,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.630591979811706,
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 3,
+				"trunk_collision_radius_m": 0.315295989905853,
+				"visible_triangles": 2
+			},
+			{
+				"canopy_offset_m": [
+					0.0372212007641792,
+					2.75,
+					-0.116812653839588
+				],
+				"far_visible": false,
+				"height": 5.5,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.479626939383876,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 4,
+				"trunk_collision_radius_m": 0.239813469691938,
+				"visible_triangles": 71840
+			},
+			{
+				"canopy_offset_m": [
+					0.0419584438204765,
+					3.09999990463257,
+					-0.131679713726044
+				],
+				"far_visible": false,
+				"height": 6.2,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.540670368032733,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 3,
+				"trunk_collision_radius_m": 0.270335184016367,
+				"visible_triangles": 184579
+			},
+			{
+				"canopy_offset_m": [
+					0.118684634566307,
+					2.75,
+					1.50280737876892
+				],
+				"far_visible": false,
+				"height": 5.5,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774602890015,
+					3.4039933681488,
+					4.07430362701416
+				],
+				"root_radius_p90_m": 0.550516855925207,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199676066637,
+					-0.0170117188245058,
+					-0.00913861487060785
+				],
+				"species": "island_tree_02",
+				"transitions": 3,
+				"trunk_collision_radius_m": 0.275258427962604,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.194343611598015,
+					3.59999990463257,
+					1.20541989803314
+				],
+				"far_visible": true,
+				"height": 7.2,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"root_radius_p90_m": 0.156617305401565,
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"source_root_anchor": [
+					0.0223098397254944,
+					-0.0240319985896349,
+					-0.00673004984855652
+				],
+				"species": "broadleaf",
+				"transitions": 4,
+				"trunk_collision_radius_m": 0.2,
+				"visible_triangles": 2
+			}
+		],
+		"wall_occluders": 106
+	},
+	"-13.0,10.4,14.5": {
+		"dynamic_tree_count": 8,
+		"internal_scale": 1.0,
+		"lighting_revision": true,
+		"mobile_profile": false,
+		"occlusion_enabled": true,
+		"output_size": [
+			1280.0,
+			720.0
+		],
+		"renderer": "forward_plus",
+		"tree_shadow_triangles": 173417,
+		"tree_visible_triangles": 610518,
+		"trees": [
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 10,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 53903
+			},
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 8,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.0426351949572563,
+					3.15000009536743,
+					-0.133803591132164
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.549390857839713,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 9,
+				"trunk_collision_radius_m": 0.274695428919856,
+				"visible_triangles": 71840
+			},
+			{
+				"canopy_offset_m": [
+					0.135947853326797,
+					3.14999985694885,
+					1.72139728069305
+				],
+				"far_visible": true,
+				"height": 6.3,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.630591979811706,
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 9,
+				"trunk_collision_radius_m": 0.315295989905853,
+				"visible_triangles": 2
+			},
+			{
+				"canopy_offset_m": [
+					0.0372212007641792,
+					2.75,
+					-0.116812653839588
+				],
+				"far_visible": true,
+				"height": 5.5,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.479626939383876,
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 10,
+				"trunk_collision_radius_m": 0.239813469691938,
+				"visible_triangles": 2
+			},
+			{
+				"canopy_offset_m": [
+					0.0419584438204765,
+					3.09999990463257,
+					-0.131679713726044
+				],
+				"far_visible": false,
+				"height": 6.2,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.540670368032733,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 9,
+				"trunk_collision_radius_m": 0.270335184016367,
+				"visible_triangles": 184579
+			},
+			{
+				"canopy_offset_m": [
+					0.118684634566307,
+					2.75,
+					1.50280737876892
+				],
+				"far_visible": false,
+				"height": 5.5,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774602890015,
+					3.4039933681488,
+					4.07430362701416
+				],
+				"root_radius_p90_m": 0.550516855925207,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199676066637,
+					-0.0170117188245058,
+					-0.00913861487060785
+				],
+				"species": "island_tree_02",
+				"transitions": 9,
+				"trunk_collision_radius_m": 0.275258427962604,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.194343611598015,
+					3.59999990463257,
+					1.20541989803314
+				],
+				"far_visible": true,
+				"height": 7.2,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"root_radius_p90_m": 0.156617305401565,
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"source_root_anchor": [
+					0.0223098397254944,
+					-0.0240319985896349,
+					-0.00673004984855652
+				],
+				"species": "broadleaf",
+				"transitions": 10,
+				"trunk_collision_radius_m": 0.2,
+				"visible_triangles": 2
+			}
+		],
+		"wall_occluders": 106
+	},
+	"-3.8,1.6,10.3": {
+		"dynamic_tree_count": 8,
+		"internal_scale": 1.0,
+		"lighting_revision": true,
+		"mobile_profile": false,
+		"occlusion_enabled": true,
+		"output_size": [
+			1280.0,
+			720.0
+		],
+		"renderer": "forward_plus",
+		"tree_shadow_triangles": 203582,
+		"tree_visible_triangles": 664419,
+		"trees": [
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 5,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 53903
+			},
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 3,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.0426351949572563,
+					3.15000009536743,
+					-0.133803591132164
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.549390857839713,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 4,
+				"trunk_collision_radius_m": 0.274695428919856,
+				"visible_triangles": 184579
+			},
+			{
+				"canopy_offset_m": [
+					0.135947853326797,
+					3.14999985694885,
+					1.72139728069305
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.630591979811706,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 4,
+				"trunk_collision_radius_m": 0.315295989905853,
+				"visible_triangles": 53903
+			},
+			{
+				"canopy_offset_m": [
+					0.0372212007641792,
+					2.75,
+					-0.116812653839588
+				],
+				"far_visible": true,
+				"height": 5.5,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.479626939383876,
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 5,
+				"trunk_collision_radius_m": 0.239813469691938,
+				"visible_triangles": 2
+			},
+			{
+				"canopy_offset_m": [
+					0.0419584438204765,
+					3.09999990463257,
+					-0.131679713726044
+				],
+				"far_visible": false,
+				"height": 6.2,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.540670368032733,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 4,
+				"trunk_collision_radius_m": 0.270335184016367,
+				"visible_triangles": 71840
+			},
+			{
+				"canopy_offset_m": [
+					0.118684634566307,
+					2.75,
+					1.50280737876892
+				],
+				"far_visible": false,
+				"height": 5.5,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774602890015,
+					3.4039933681488,
+					4.07430362701416
+				],
+				"root_radius_p90_m": 0.550516855925207,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199676066637,
+					-0.0170117188245058,
+					-0.00913861487060785
+				],
+				"species": "island_tree_02",
+				"transitions": 4,
+				"trunk_collision_radius_m": 0.275258427962604,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.194343611598015,
+					3.59999990463257,
+					1.20541989803314
+				],
+				"far_visible": true,
+				"height": 7.2,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"root_radius_p90_m": 0.156617305401565,
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"source_root_anchor": [
+					0.0223098397254944,
+					-0.0240319985896349,
+					-0.00673004984855652
+				],
+				"species": "broadleaf",
+				"transitions": 5,
+				"trunk_collision_radius_m": 0.2,
+				"visible_triangles": 2
+			}
+		],
+		"wall_occluders": 106
+	},
+	"-4.2,1.8,1.2": {
+		"dynamic_tree_count": 8,
+		"internal_scale": 1.0,
+		"lighting_revision": true,
+		"mobile_profile": false,
+		"occlusion_enabled": true,
+		"output_size": [
+			1280.0,
+			720.0
+		],
+		"renderer": "forward_plus",
+		"tree_shadow_triangles": 297613,
+		"tree_visible_triangles": 714200,
+		"trees": [
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 8,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 6,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.0426351949572563,
+					3.15000009536743,
+					-0.133803591132164
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.549390857839713,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 7,
+				"trunk_collision_radius_m": 0.274695428919856,
+				"visible_triangles": 71840
+			},
+			{
+				"canopy_offset_m": [
+					0.135947853326797,
+					3.14999985694885,
+					1.72139728069305
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.630591979811706,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 7,
+				"trunk_collision_radius_m": 0.315295989905853,
+				"visible_triangles": 53903
+			},
+			{
+				"canopy_offset_m": [
+					0.0372212007641792,
+					2.75,
+					-0.116812653839588
+				],
+				"far_visible": false,
+				"height": 5.5,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.479626939383876,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 8,
+				"trunk_collision_radius_m": 0.239813469691938,
+				"visible_triangles": 71840
+			},
+			{
+				"canopy_offset_m": [
+					0.0419584438204765,
+					3.09999990463257,
+					-0.131679713726044
+				],
+				"far_visible": false,
+				"height": 6.2,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.540670368032733,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 7,
+				"trunk_collision_radius_m": 0.270335184016367,
+				"visible_triangles": 71840
+			},
+			{
+				"canopy_offset_m": [
+					0.118684634566307,
+					2.75,
+					1.50280737876892
+				],
+				"far_visible": false,
+				"height": 5.5,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774602890015,
+					3.4039933681488,
+					4.07430362701416
+				],
+				"root_radius_p90_m": 0.550516855925207,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199676066637,
+					-0.0170117188245058,
+					-0.00913861487060785
+				],
+				"species": "island_tree_02",
+				"transitions": 7,
+				"trunk_collision_radius_m": 0.275258427962604,
+				"visible_triangles": 53903
+			},
+			{
+				"canopy_offset_m": [
+					0.194343611598015,
+					3.59999990463257,
+					1.20541989803314
+				],
+				"far_visible": false,
+				"height": 7.2,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"root_radius_p90_m": 0.156617305401565,
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"source_root_anchor": [
+					0.0223098397254944,
+					-0.0240319985896349,
+					-0.00673004984855652
+				],
+				"species": "broadleaf",
+				"transitions": 8,
+				"trunk_collision_radius_m": 0.2,
+				"visible_triangles": 90684
+			}
+		],
+		"wall_occluders": 106
+	},
+	"-5.4,0.3,7.7": {
+		"dynamic_tree_count": 8,
+		"internal_scale": 1.0,
+		"lighting_revision": true,
+		"mobile_profile": false,
+		"occlusion_enabled": true,
+		"output_size": [
+			1280.0,
+			720.0
+		],
+		"renderer": "forward_plus",
+		"tree_shadow_triangles": 245043,
+		"tree_visible_triangles": 945188,
+		"trees": [
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 7,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 5,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.0426351949572563,
+					3.15000009536743,
+					-0.133803591132164
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.549390857839713,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 6,
+				"trunk_collision_radius_m": 0.274695428919856,
+				"visible_triangles": 184579
+			},
+			{
+				"canopy_offset_m": [
+					0.135947853326797,
+					3.14999985694885,
+					1.72139728069305
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.630591979811706,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 6,
+				"trunk_collision_radius_m": 0.315295989905853,
+				"visible_triangles": 53903
+			},
+			{
+				"canopy_offset_m": [
+					0.0372212007641792,
+					2.75,
+					-0.116812653839588
+				],
+				"far_visible": false,
+				"height": 5.5,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.479626939383876,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 7,
+				"trunk_collision_radius_m": 0.239813469691938,
+				"visible_triangles": 71840
+			},
+			{
+				"canopy_offset_m": [
+					0.0419584438204765,
+					3.09999990463257,
+					-0.131679713726044
+				],
+				"far_visible": false,
+				"height": 6.2,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.540670368032733,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 6,
+				"trunk_collision_radius_m": 0.270335184016367,
+				"visible_triangles": 184579
+			},
+			{
+				"canopy_offset_m": [
+					0.118684634566307,
+					2.75,
+					1.50280737876892
+				],
+				"far_visible": false,
+				"height": 5.5,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774602890015,
+					3.4039933681488,
+					4.07430362701416
+				],
+				"root_radius_p90_m": 0.550516855925207,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199676066637,
+					-0.0170117188245058,
+					-0.00913861487060785
+				],
+				"species": "island_tree_02",
+				"transitions": 6,
+				"trunk_collision_radius_m": 0.275258427962604,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.194343611598015,
+					3.59999990463257,
+					1.20541989803314
+				],
+				"far_visible": true,
+				"height": 7.2,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"root_radius_p90_m": 0.156617305401565,
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"source_root_anchor": [
+					0.0223098397254944,
+					-0.0240319985896349,
+					-0.00673004984855652
+				],
+				"species": "broadleaf",
+				"transitions": 7,
+				"trunk_collision_radius_m": 0.2,
+				"visible_triangles": 2
+			}
+		],
+		"wall_occluders": 106
+	},
+	"-7.2,1.5,3.3": {
+		"dynamic_tree_count": 8,
+		"internal_scale": 1.0,
+		"lighting_revision": true,
+		"mobile_profile": false,
+		"occlusion_enabled": true,
+		"output_size": [
+			1280.0,
+			720.0
+		],
+		"renderer": "forward_plus",
+		"tree_shadow_triangles": 297613,
+		"tree_visible_triangles": 923131,
+		"trees": [
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 6,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 4,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.0426351949572563,
+					3.15000009536743,
+					-0.133803591132164
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.549390857839713,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 5,
+				"trunk_collision_radius_m": 0.274695428919856,
+				"visible_triangles": 71840
+			},
+			{
+				"canopy_offset_m": [
+					0.135947853326797,
+					3.14999985694885,
+					1.72139728069305
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.630591979811706,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 5,
+				"trunk_collision_radius_m": 0.315295989905853,
+				"visible_triangles": 53903
+			},
+			{
+				"canopy_offset_m": [
+					0.0372212007641792,
+					2.75,
+					-0.116812653839588
+				],
+				"far_visible": false,
+				"height": 5.5,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.479626939383876,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 6,
+				"trunk_collision_radius_m": 0.239813469691938,
+				"visible_triangles": 71840
+			},
+			{
+				"canopy_offset_m": [
+					0.0419584438204765,
+					3.09999990463257,
+					-0.131679713726044
+				],
+				"far_visible": false,
+				"height": 6.2,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.540670368032733,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 5,
+				"trunk_collision_radius_m": 0.270335184016367,
+				"visible_triangles": 184579
+			},
+			{
+				"canopy_offset_m": [
+					0.118684634566307,
+					2.75,
+					1.50280737876892
+				],
+				"far_visible": false,
+				"height": 5.5,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774602890015,
+					3.4039933681488,
+					4.07430362701416
+				],
+				"root_radius_p90_m": 0.550516855925207,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199676066637,
+					-0.0170117188245058,
+					-0.00913861487060785
+				],
+				"species": "island_tree_02",
+				"transitions": 5,
+				"trunk_collision_radius_m": 0.275258427962604,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.194343611598015,
+					3.59999990463257,
+					1.20541989803314
+				],
+				"far_visible": false,
+				"height": 7.2,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"root_radius_p90_m": 0.156617305401565,
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"source_root_anchor": [
+					0.0223098397254944,
+					-0.0240319985896349,
+					-0.00673004984855652
+				],
+				"species": "broadleaf",
+				"transitions": 6,
+				"trunk_collision_radius_m": 0.2,
+				"visible_triangles": 90684
+			}
+		],
+		"wall_occluders": 106
+	},
+	"4.4,4.8,7.7": {
+		"dynamic_tree_count": 8,
+		"internal_scale": 1.0,
+		"lighting_revision": true,
+		"mobile_profile": false,
+		"occlusion_enabled": true,
+		"output_size": [
+			1280.0,
+			720.0
+		],
+		"renderer": "forward_plus",
+		"tree_shadow_triangles": 256152,
+		"tree_visible_triangles": 658909,
+		"trees": [
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 9,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 53903
+			},
+			{
+				"canopy_offset_m": [
+					0.125158339738846,
+					2.90000009536743,
+					1.5847784280777
+				],
+				"far_visible": false,
+				"height": 5.8,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.580544997286968,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 7,
+				"trunk_collision_radius_m": 0.290272498643484,
+				"visible_triangles": 53903
+			},
+			{
+				"canopy_offset_m": [
+					0.0426351949572563,
+					3.15000009536743,
+					-0.133803591132164
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.549390857839713,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 8,
+				"trunk_collision_radius_m": 0.274695428919856,
+				"visible_triangles": 184579
+			},
+			{
+				"canopy_offset_m": [
+					0.135947853326797,
+					3.14999985694885,
+					1.72139728069305
+				],
+				"far_visible": false,
+				"height": 6.3,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					4.20774555206299,
+					3.4039933681488,
+					4.074303150177
+				],
+				"root_radius_p90_m": 0.630591979811706,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199657440186,
+					-0.0170117188245058,
+					-0.00913861393928528
+				],
+				"species": "island_tree_02",
+				"transitions": 8,
+				"trunk_collision_radius_m": 0.315295989905853,
+				"visible_triangles": 150095
+			},
+			{
+				"canopy_offset_m": [
+					0.0372212007641792,
+					2.75,
+					-0.116812653839588
+				],
+				"far_visible": true,
+				"height": 5.5,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.479626939383876,
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 9,
+				"trunk_collision_radius_m": 0.239813469691938,
+				"visible_triangles": 2
+			},
+			{
+				"canopy_offset_m": [
+					0.0419584438204765,
+					3.09999990463257,
+					-0.131679713726044
+				],
+				"far_visible": false,
+				"height": 6.2,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.76047372817993,
+					5.02703619003296,
+					4.82270383834839
+				],
+				"root_radius_p90_m": 0.540670368032733,
+				"shadow_active": true,
+				"shadow_triangles": 41461,
+				"source_root_anchor": [
+					-0.00167679786682129,
+					-0.0203278996050358,
+					-0.0648599863052368
+				],
+				"species": "island_tree_01",
+				"transitions": 8,
+				"trunk_collision_radius_m": 0.270335184016367,
+				"visible_triangles": 71840
+			},
+			{
+				"canopy_offset_m": [
+					0.118684634566307,
+					2.75,
+					1.50280737876892
+				],
+				"far_visible": false,
+				"height": 5.5,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					4.20774602890015,
+					3.4039933681488,
+					4.07430362701416
+				],
+				"root_radius_p90_m": 0.550516855925207,
+				"shadow_active": true,
+				"shadow_triangles": 30165,
+				"source_root_anchor": [
+					-0.0219199676066637,
+					-0.0170117188245058,
+					-0.00913861487060785
+				],
+				"species": "island_tree_02",
+				"transitions": 8,
+				"trunk_collision_radius_m": 0.275258427962604,
+				"visible_triangles": 53903
+			},
+			{
+				"canopy_offset_m": [
+					0.194343611598015,
+					3.59999990463257,
+					1.20541989803314
+				],
+				"far_visible": false,
+				"height": 7.2,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"root_radius_p90_m": 0.156617305401565,
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"source_root_anchor": [
+					0.0223098397254944,
+					-0.0240319985896349,
+					-0.00673004984855652
+				],
+				"species": "broadleaf",
+				"transitions": 9,
+				"trunk_collision_radius_m": 0.2,
+				"visible_triangles": 90684
+			}
+		],
+		"wall_occluders": 106
+	}
+}

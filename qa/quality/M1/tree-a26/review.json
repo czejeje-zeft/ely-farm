@@ -1,0 +1,309 @@
+{
+  "status": "FAIL",
+  "scope": "A26 new dense source canopy and actual root-aware courtyard placement, not full estate",
+  "source_assets": [
+    "island_tree_01",
+    "island_tree_02"
+  ],
+  "source_original_triangles": {
+    "island_tree_01": 1599403,
+    "island_tree_02": 1072213
+  },
+  "source_leaf_components_retained_in_detail": {
+    "island_tree_01": 44168,
+    "island_tree_02": 29781
+  },
+  "individually_reviewed_native_models": 8,
+  "actual_model_views": 24,
+  "actual_shadow_only_views": 4,
+  "actual_directional_source_cards": 8,
+  "actual_image_index_count": 56,
+  "card_method": "8 real root-aligned orthographic native renders, actual original alpha retained, RGB edge padding. Replaced crossed planes with single fixed-Y camera-facing directional billboard. Four direction unit test passed.",
+  "shadow_proxy_measurement": {
+    "island_tree_01": {
+      "eco_original_shadow_pixels": 10106,
+      "proxy_shadow_pixels": 9577,
+      "area_ratio": 0.947654858499901,
+      "IoU": 0.8586402266288952
+    },
+    "island_tree_02": {
+      "eco_original_shadow_pixels": 14063,
+      "proxy_shadow_pixels": 13244,
+      "area_ratio": 0.9417620706819313,
+      "IoU": 0.846439921563324
+    }
+  },
+  "placement_audit": [
+    {
+      "collider_outside_building": true,
+      "collider_outside_path": true,
+      "deck_edge_clearance_m": 6.09015607833862,
+      "height_m": 5.8,
+      "house_edge_clearance_m": 5.30000019073486,
+      "path_edge_clearance_m": 999.0,
+      "previous_canopy_center_reference": [
+        -3.0,
+        6.30000019073486
+      ],
+      "root_embed_m": -0.11,
+      "root_radius_p90_m": 0.580544997286968,
+      "source": "island_tree_02",
+      "trunk_anchor_plan_m": [
+        -5.30000019073486,
+        5.80000019073486
+      ],
+      "trunk_collision_radius_m": 0.290272498643484
+    },
+    {
+      "collider_outside_building": true,
+      "collider_outside_path": true,
+      "deck_edge_clearance_m": 9.12414455413818,
+      "height_m": 5.8,
+      "house_edge_clearance_m": 11.1503372192383,
+      "path_edge_clearance_m": 9.5602854138866,
+      "previous_canopy_center_reference": [
+        -5.19999980926514,
+        17.5
+      ],
+      "root_embed_m": -0.11,
+      "root_radius_p90_m": 0.580544997286968,
+      "source": "island_tree_02",
+      "trunk_anchor_plan_m": [
+        -6.30000019073486,
+        18.2000007629395
+      ],
+      "trunk_collision_radius_m": 0.290272498643484
+    },
+    {
+      "collider_outside_building": true,
+      "collider_outside_path": true,
+      "deck_edge_clearance_m": 13.4851770401001,
+      "height_m": 6.3,
+      "house_edge_clearance_m": 6.0,
+      "path_edge_clearance_m": 8.2504737197342,
+      "previous_canopy_center_reference": [
+        10.4499998092651,
+        21.2999992370605
+      ],
+      "root_embed_m": -0.11,
+      "root_radius_p90_m": 0.549390857839713,
+      "source": "island_tree_01",
+      "trunk_anchor_plan_m": [
+        12.5,
+        24.0
+      ],
+      "trunk_collision_radius_m": 0.274695428919856
+    },
+    {
+      "collider_outside_building": true,
+      "collider_outside_path": true,
+      "deck_edge_clearance_m": 14.3000001907349,
+      "height_m": 6.3,
+      "house_edge_clearance_m": 6.5,
+      "path_edge_clearance_m": 999.0,
+      "previous_canopy_center_reference": [
+        20.1000003814697,
+        10.1999998092651
+      ],
+      "root_embed_m": -0.11,
+      "root_radius_p90_m": 0.630591979811706,
+      "source": "island_tree_02",
+      "trunk_anchor_plan_m": [
+        21.5,
+        10.5
+      ],
+      "trunk_collision_radius_m": 0.315295989905853
+    },
+    {
+      "collider_outside_building": true,
+      "collider_outside_path": true,
+      "deck_edge_clearance_m": 15.6000003814697,
+      "height_m": 5.5,
+      "house_edge_clearance_m": 6.80000019073486,
+      "path_edge_clearance_m": 999.0,
+      "previous_canopy_center_reference": [
+        4.5,
+        -4.19999980926514
+      ],
+      "root_embed_m": -0.11,
+      "root_radius_p90_m": 0.479626939383876,
+      "source": "island_tree_01",
+      "trunk_anchor_plan_m": [
+        4.0,
+        -6.80000019073486
+      ],
+      "trunk_collision_radius_m": 0.239813469691938
+    },
+    {
+      "collider_outside_building": true,
+      "collider_outside_path": true,
+      "deck_edge_clearance_m": 13.1400156021118,
+      "height_m": 6.2,
+      "house_edge_clearance_m": 14.8492422103882,
+      "path_edge_clearance_m": 13.7581576943573,
+      "previous_canopy_center_reference": [
+        -9.29999923706055,
+        18.6000003814697
+      ],
+      "root_embed_m": -0.11,
+      "root_radius_p90_m": 0.540670368032733,
+      "source": "island_tree_01",
+      "trunk_anchor_plan_m": [
+        -10.5,
+        19.5
+      ],
+      "trunk_collision_radius_m": 0.270335184016367
+    },
+    {
+      "collider_outside_building": true,
+      "collider_outside_path": true,
+      "deck_edge_clearance_m": 12.3999996185303,
+      "height_m": 5.5,
+      "house_edge_clearance_m": 9.21954441070557,
+      "path_edge_clearance_m": 2.6895262802658,
+      "previous_canopy_center_reference": [
+        2.80000019073486,
+        24.1000003814697
+      ],
+      "root_embed_m": -0.11,
+      "root_radius_p90_m": 0.550516855925207,
+      "source": "island_tree_02",
+      "trunk_anchor_plan_m": [
+        0.0,
+        24.0
+      ],
+      "trunk_collision_radius_m": 0.275258427962604
+    },
+    {
+      "collider_outside_building": true,
+      "collider_outside_path": true,
+      "deck_edge_clearance_m": 16.0639362335205,
+      "height_m": 7.2,
+      "house_edge_clearance_m": 4.31393098831177,
+      "path_edge_clearance_m": 999.0,
+      "previous_canopy_center_reference": [
+        17.6000003814697,
+        -2.80000019073486
+      ],
+      "root_embed_m": 0.012,
+      "root_radius_p90_m": 0.156617305401565,
+      "source": "broadleaf",
+      "trunk_anchor_plan_m": [
+        18.1000003814697,
+        -3.0
+      ],
+      "trunk_collision_radius_m": 0.2
+    }
+  ],
+  "placement_audit_source": "Actual final mobile desktop-proxy and Detail native render; both verified all eight clearances. Headless build does not instantiate visual trees and is not the placement source.",
+  "root_correction": "Former tree at [2.8,24.1] moved to [0,24], path-edge clearance 2.69m; all eight trunk colliders outside path, deck and building. island_tree_02 source canopy offset ~1.78m at 6.5m height; actual measured root anchor not canopy centre. Native raycast physically hit trunk.",
+  "actual_input_route": [
+    {
+      "event": "A26 far path physically clear",
+      "input_frames": 145,
+      "position": [
+        -4.03356170654297,
+        0.000839903426822275,
+        14.8471937179565
+      ]
+    },
+    {
+      "event": "return from cleared far path",
+      "input_frames": 141,
+      "position": [
+        -4.14676761627197,
+        0.000838679494336247,
+        9.35996532440186
+      ]
+    },
+    {
+      "event": "stone approach",
+      "input_frames": 84,
+      "position": [
+        -3.62358379364014,
+        0.000786886783316731,
+        6.14966773986816
+      ]
+    },
+    {
+      "event": "near deck",
+      "input_frames": 86,
+      "position": [
+        -4.12587022781372,
+        0.0347329452633858,
+        2.86440014839172
+      ]
+    },
+    {
+      "event": "entry",
+      "input_frames": 43,
+      "position": [
+        -4.14816522598267,
+        0.120837666094303,
+        1.28016269207001
+      ]
+    },
+    {
+      "event": "actual E front door opened"
+    },
+    {
+      "event": "living arrival",
+      "input_frames": 53,
+      "position": [
+        -4.14986228942871,
+        0.120826162397861,
+        -0.728162586688995
+      ]
+    }
+  ],
+  "preserved": {
+    "rooms": 17,
+    "doors": 15,
+    "windows": 16,
+    "furniture": 44,
+    "stone_slabs": 19,
+    "trees": 8,
+    "plants": 123,
+    "flowering_plants": 22,
+    "grass_swards": 2297
+  },
+  "perf_short_desktop": {
+    "courtyard-eco": {
+      "min_fps": 24.8208862793864,
+      "max_fps": 37.2510928539366,
+      "mean_fps_per_short_view": 29.349833251725887,
+      "max_p95_ms": 49.535
+    },
+    "courtyard-eco-mobile": {
+      "min_fps": 34.7400445888472,
+      "max_fps": 47.5519653821692,
+      "mean_fps_per_short_view": 40.33636475384092,
+      "max_p95_ms": 35.004
+    },
+    "courtyard-detail": {
+      "min_fps": 7.56380447262886,
+      "max_fps": 9.78501107540941,
+      "mean_fps_per_short_view": 8.557515661343183,
+      "max_p95_ms": 135.454
+    }
+  },
+  "rejected_rounds": [
+    "Round 1 excess fog and leaf intrusion in actual reference view, path route passed.",
+    "Round 2 low fog and rotated canopy, crossed distance cards visible from actual player view.",
+    "Final single directional far cards, actual unobstructed player POV and path route."
+  ],
+  "limitations": [
+    "still visibly stylized: repeated macro leaf geometry, flat far terrain, house material/lighting and interior not photograph-realistic",
+    "short A26 native desktop-proxy samples, not physical Android; prior A25 600 seconds passed desktop-proxy route",
+    "Detail still slow on Intel UHD; not integrated full 10ha or user-approved"
+  ],
+  "visual_scores": {
+    "geometry_silhouette": 7,
+    "material_detail": 7,
+    "lighting_integration": 6,
+    "composition_density": 6,
+    "motion_temporal_stability": 6,
+    "platform_fidelity_performance": 5
+  },
+  "next": "A27 separate playable golden courtyard integration: professional native menu/HUD/touch, actual human rig, equip/drop/pick, doors, time/weather/ambient/footstep audio and save/continue; retain A26 visuals, verify complete input-driven route. No production promotion."
+}

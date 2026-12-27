@@ -44,3 +44,6 @@ qa/quality/M1/grass-a24/**/*.png
 
 # A25 actual source comparison PNGs local; compressed real evidence tracked.
 qa/quality/M1/tree-a25/**/*.png
+
+# A26 actual full-size native frames local.
+qa/quality/M1/tree-a26/**/*.png

@@ -1,0 +1,138 @@
+{
+	"actual_input_route": [
+		{
+			"event": "A26 far path physically clear",
+			"input_frames": 145,
+			"position": [
+				-4.03356170654297,
+				0.000839903426822275,
+				14.8471937179565
+			]
+		},
+		{
+			"event": "return from cleared far path",
+			"input_frames": 141,
+			"position": [
+				-4.14676761627197,
+				0.000838679494336247,
+				9.35996532440186
+			]
+		},
+		{
+			"event": "stone approach",
+			"input_frames": 84,
+			"position": [
+				-3.62358379364014,
+				0.000786886783316731,
+				6.14966773986816
+			]
+		},
+		{
+			"event": "near deck",
+			"input_frames": 86,
+			"position": [
+				-4.12587022781372,
+				0.0347329452633858,
+				2.86440014839172
+			]
+		},
+		{
+			"event": "entry",
+			"input_frames": 43,
+			"position": [
+				-4.14816522598267,
+				0.120837666094303,
+				1.28016269207001
+			]
+		},
+		{
+			"event": "actual E front door opened"
+		},
+		{
+			"event": "living arrival",
+			"input_frames": 53,
+			"position": [
+				-4.14986228942871,
+				0.120826460421085,
+				-0.728149592876434
+			]
+		}
+	],
+	"doors": 15,
+	"flowering_plants": 22,
+	"furniture": 44,
+	"grass_swards": 2297,
+	"plants": 123,
+	"rendered": true,
+	"renderer": "forward_plus",
+	"rooms": 17,
+	"scanned_rock_accents": 9,
+	"stone_slabs": 19,
+	"trees": 8,
+	"views": {
+		"garden-approach": {
+			"fps": 7.61891120425653,
+			"p95_ms": 133.516,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 3199511
+		},
+		"garden-overview": {
+			"fps": 8.9221048940645,
+			"p95_ms": 114.54,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 2905760
+		},
+		"ground-contact": {
+			"fps": 8.48900037776052,
+			"p95_ms": 120.066,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 5294482
+		},
+		"inside-entry": {
+			"fps": 9.83274742449618,
+			"p95_ms": 104.385,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 1237091
+		},
+		"reference-angle": {
+			"fps": 7.73344814926019,
+			"p95_ms": 131.508,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 2934900
+		},
+		"roof-terrace": {
+			"fps": 9.39748715892114,
+			"p95_ms": 111.308,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 2324023
+		},
+		"shaded-deck": {
+			"fps": 8.17690739141323,
+			"p95_ms": 127.548,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 3172550
+		}
+	},
+	"windows": 16
+}

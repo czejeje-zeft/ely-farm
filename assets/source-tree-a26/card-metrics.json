@@ -1,0 +1,98 @@
+{
+	"island_tree_01-card-0.png": {
+		"actual_native_render": true,
+		"coverage": 0.248046875,
+		"ortho_size_m": 5.53986279964447,
+		"source_height_m": 5.02703619003296,
+		"source_model": "island_tree_01-eco.glb",
+		"source_root_anchor": [
+			-0.00167679786682129,
+			-0.0203278996050358,
+			-0.0648599863052368
+		]
+	},
+	"island_tree_01-card-1.png": {
+		"actual_native_render": true,
+		"coverage": 0.25274658203125,
+		"ortho_size_m": 5.53986279964447,
+		"source_height_m": 5.02703619003296,
+		"source_model": "island_tree_01-eco.glb",
+		"source_root_anchor": [
+			-0.00167679786682129,
+			-0.0203278996050358,
+			-0.0648599863052368
+		]
+	},
+	"island_tree_01-card-2.png": {
+		"actual_native_render": true,
+		"coverage": 0.24853515625,
+		"ortho_size_m": 5.53986279964447,
+		"source_height_m": 5.02703619003296,
+		"source_model": "island_tree_01-eco.glb",
+		"source_root_anchor": [
+			-0.00167679786682129,
+			-0.0203278996050358,
+			-0.0648599863052368
+		]
+	},
+	"island_tree_01-card-3.png": {
+		"actual_native_render": true,
+		"coverage": 0.253173828125,
+		"ortho_size_m": 5.53986279964447,
+		"source_height_m": 5.02703619003296,
+		"source_model": "island_tree_01-eco.glb",
+		"source_root_anchor": [
+			-0.00167679786682129,
+			-0.0203278996050358,
+			-0.0648599863052368
+		]
+	},
+	"island_tree_02-card-0.png": {
+		"actual_native_render": true,
+		"coverage": 0.10870361328125,
+		"ortho_size_m": 6.52795187830925,
+		"source_height_m": 3.4039933681488,
+		"source_model": "island_tree_02-eco.glb",
+		"source_root_anchor": [
+			-0.0219199657440186,
+			-0.0170117188245058,
+			-0.00913861393928528
+		]
+	},
+	"island_tree_02-card-1.png": {
+		"actual_native_render": true,
+		"coverage": 0.1077880859375,
+		"ortho_size_m": 6.52795187830925,
+		"source_height_m": 3.4039933681488,
+		"source_model": "island_tree_02-eco.glb",
+		"source_root_anchor": [
+			-0.0219199657440186,
+			-0.0170117188245058,
+			-0.00913861393928528
+		]
+	},
+	"island_tree_02-card-2.png": {
+		"actual_native_render": true,
+		"coverage": 0.10772705078125,
+		"ortho_size_m": 6.52795187830925,
+		"source_height_m": 3.4039933681488,
+		"source_model": "island_tree_02-eco.glb",
+		"source_root_anchor": [
+			-0.0219199657440186,
+			-0.0170117188245058,
+			-0.00913861393928528
+		]
+	},
+	"island_tree_02-card-3.png": {
+		"actual_native_render": true,
+		"coverage": 0.1090087890625,
+		"ortho_size_m": 6.52795187830925,
+		"source_height_m": 3.4039933681488,
+		"source_model": "island_tree_02-eco.glb",
+		"source_root_anchor": [
+			-0.0219199657440186,
+			-0.0170117188245058,
+			-0.00913861393928528
+		]
+	}
+}

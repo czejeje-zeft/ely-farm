@@ -1,0 +1,781 @@
+{
+  "files": [
+    {
+      "file": "island_tree_01-detail.glb",
+      "asset": "island_tree_01",
+      "mode": "detail",
+      "stats": [
+        {
+          "material": "island_tree_01",
+          "source_triangles": 34787,
+          "triangles": 34787,
+          "error": 0
+        },
+        {
+          "material": "island_tree_01_leaves",
+          "source_triangles": 88336,
+          "triangles": 88336,
+          "leaf_components": 44168,
+          "kept": 44168,
+          "leaf_scale": 1
+        },
+        {
+          "material": "island_tree_01_branches",
+          "source_triangles": 504584,
+          "triangles": 61456,
+          "error": 0.0006417882977984846
+        }
+      ],
+      "triangles": 184579,
+      "sha256": "ecd11da8fbf1581fb5d6465183e12b1c7d98863ae3df2081634abaec08b9b2cf",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/island_tree_01",
+      "source_leaf_report": [
+        {
+          "mesh": "island_trees_01_blockout_cleaned",
+          "source_material": "island_tree_01_leaves",
+          "source_leaf_components": 44168,
+          "retained_leaf_cards": 44168,
+          "source_leaf_triangles": 1060032,
+          "card_triangles": 88336,
+          "UV_affine_card_extent_ratio_p95": 1.1337694699711072,
+          "original_alpha_preserved": true
+        }
+      ],
+      "derivative": "Source UV affine whole-leaf cards, original bark, alpha padded textures and UV/normal protected branch simplification. Generic coastal canopy model, not species-labelled farm tree.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "448e3ac620e7e66c689ff95807381a5c69308235ff368e98b624d14e86e0b434"
+    },
+    {
+      "file": "island_tree_01-eco.glb",
+      "asset": "island_tree_01",
+      "mode": "eco",
+      "stats": [
+        {
+          "material": "island_tree_01",
+          "source_triangles": 34787,
+          "triangles": 22000,
+          "error": 0.00045671386760659516
+        },
+        {
+          "material": "island_tree_01_leaves",
+          "source_triangles": 88336,
+          "triangles": 75970,
+          "leaf_components": 44168,
+          "kept": 37985,
+          "leaf_scale": 1.025
+        },
+        {
+          "material": "island_tree_01_branches",
+          "source_triangles": 504584,
+          "triangles": 32876,
+          "error": 0.0008967643370851874
+        }
+      ],
+      "triangles": 130846,
+      "sha256": "19c69eda094d95479f1f3d33a17da9638aa675810a93831a05bad264a5bc77cd",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/island_tree_01",
+      "source_leaf_report": [
+        {
+          "mesh": "island_trees_01_blockout_cleaned",
+          "source_material": "island_tree_01_leaves",
+          "source_leaf_components": 44168,
+          "retained_leaf_cards": 44168,
+          "source_leaf_triangles": 1060032,
+          "card_triangles": 88336,
+          "UV_affine_card_extent_ratio_p95": 1.1337694699711072,
+          "original_alpha_preserved": true
+        }
+      ],
+      "derivative": "Source UV affine whole-leaf cards, original bark, alpha padded textures and UV/normal protected branch simplification. Generic coastal canopy model, not species-labelled farm tree.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "8a632cc0f261076695bf5087e9f40951a4cff173da85aa133af98f774ed62fb8"
+    },
+    {
+      "file": "island_tree_01-mid.glb",
+      "asset": "island_tree_01",
+      "mode": "mid",
+      "stats": [
+        {
+          "material": "island_tree_01",
+          "source_triangles": 34787,
+          "triangles": 6200,
+          "error": 0.0016171665629372
+        },
+        {
+          "material": "island_tree_01_leaves",
+          "source_triangles": 88336,
+          "triangles": 57416,
+          "leaf_components": 44168,
+          "kept": 28708,
+          "leaf_scale": 1.12
+        },
+        {
+          "material": "island_tree_01_branches",
+          "source_triangles": 504584,
+          "triangles": 8224,
+          "error": 0.0015821130946278572
+        }
+      ],
+      "triangles": 71840,
+      "sha256": "2c49eb852a1ceeaf78df283e3b430f6f9f0a48f47763088e6a8649020d0fb837",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/island_tree_01",
+      "source_leaf_report": [
+        {
+          "mesh": "island_trees_01_blockout_cleaned",
+          "source_material": "island_tree_01_leaves",
+          "source_leaf_components": 44168,
+          "retained_leaf_cards": 44168,
+          "source_leaf_triangles": 1060032,
+          "card_triangles": 88336,
+          "UV_affine_card_extent_ratio_p95": 1.1337694699711072,
+          "original_alpha_preserved": true
+        }
+      ],
+      "derivative": "Source UV affine whole-leaf cards, original bark, alpha padded textures and UV/normal protected branch simplification. Generic coastal canopy model, not species-labelled farm tree.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "aff8e4facebf0ea6f9038c72dab8626d665c604fce6c53400b74c221044c07f1"
+    },
+    {
+      "file": "island_tree_01-shadow.glb",
+      "asset": "island_tree_01",
+      "mode": "shadow",
+      "stats": [
+        {
+          "material": "island_tree_01",
+          "source_triangles": 34787,
+          "triangles": 3000,
+          "error": 0.0030865229200571775
+        },
+        {
+          "material": "island_tree_01_leaves",
+          "source_triangles": 88336,
+          "triangles": 33568,
+          "leaf_components": 44168,
+          "kept": 16784,
+          "leaf_scale": 1.55
+        },
+        {
+          "material": "island_tree_01_branches",
+          "source_triangles": 504584,
+          "triangles": 4893,
+          "error": 0.0019499415066093206
+        }
+      ],
+      "triangles": 41461,
+      "sha256": "dca766fda86b84c383697f1c44769bd647c6173339272d8c0bf1c147fb9cdb89",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/island_tree_01",
+      "source_leaf_report": [
+        {
+          "mesh": "island_trees_01_blockout_cleaned",
+          "source_material": "island_tree_01_leaves",
+          "source_leaf_components": 44168,
+          "retained_leaf_cards": 44168,
+          "source_leaf_triangles": 1060032,
+          "card_triangles": 88336,
+          "UV_affine_card_extent_ratio_p95": 1.1337694699711072,
+          "original_alpha_preserved": true
+        }
+      ],
+      "derivative": "Source UV affine whole-leaf cards, original bark, alpha padded textures and UV/normal protected branch simplification. Generic coastal canopy model, not species-labelled farm tree.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "a1ff1175936a3bf0def0a10c4f650356f7faa119bbc49c2354684ffc8a26fd2a"
+    },
+    {
+      "file": "island_tree_02-detail.glb",
+      "asset": "island_tree_02",
+      "mode": "detail",
+      "stats": [
+        {
+          "material": "island_tree_02",
+          "source_triangles": 27298,
+          "triangles": 27298,
+          "error": 0
+        },
+        {
+          "material": "island_tree_02_leaves",
+          "source_triangles": 59562,
+          "triangles": 59562,
+          "leaf_components": 29781,
+          "kept": 29781,
+          "leaf_scale": 1
+        },
+        {
+          "material": "island_tree_02_branches",
+          "source_triangles": 330171,
+          "triangles": 63235,
+          "error": 0.0004991745227016509
+        }
+      ],
+      "triangles": 150095,
+      "sha256": "99679fdbabf20885c918060fca97f251a0d1e78f0d702c5fb811897422926b4d",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/island_tree_02",
+      "source_leaf_report": [
+        {
+          "mesh": "mesh.001",
+          "source_material": "island_tree_02_leaves",
+          "source_leaf_components": 29781,
+          "retained_leaf_cards": 29781,
+          "source_leaf_triangles": 714744,
+          "card_triangles": 59562,
+          "UV_affine_card_extent_ratio_p95": 1.1360207339556252,
+          "original_alpha_preserved": true
+        }
+      ],
+      "derivative": "Source UV affine whole-leaf cards, original bark, alpha padded textures and UV/normal protected branch simplification. Generic coastal canopy model, not species-labelled farm tree.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "2922cbfcd37f6b0588803e2502526191a745335d0a35bba1a6b628098c4084c7"
+    },
+    {
+      "file": "island_tree_02-eco.glb",
+      "asset": "island_tree_02",
+      "mode": "eco",
+      "stats": [
+        {
+          "material": "island_tree_02",
+          "source_triangles": 27298,
+          "triangles": 21999,
+          "error": 0.0002660221653059125
+        },
+        {
+          "material": "island_tree_02_leaves",
+          "source_triangles": 59562,
+          "triangles": 51226,
+          "leaf_components": 29781,
+          "kept": 25613,
+          "leaf_scale": 1.025
+        },
+        {
+          "material": "island_tree_02_branches",
+          "source_triangles": 330171,
+          "triangles": 35295,
+          "error": 0.0007472640718333423
+        }
+      ],
+      "triangles": 108520,
+      "sha256": "9ae8a98e4093ba713706951bbb5648cc4631b6c110af5f752ca8e356238cd558",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/island_tree_02",
+      "source_leaf_report": [
+        {
+          "mesh": "mesh.001",
+          "source_material": "island_tree_02_leaves",
+          "source_leaf_components": 29781,
+          "retained_leaf_cards": 29781,
+          "source_leaf_triangles": 714744,
+          "card_triangles": 59562,
+          "UV_affine_card_extent_ratio_p95": 1.1360207339556252,
+          "original_alpha_preserved": true
+        }
+      ],
+      "derivative": "Source UV affine whole-leaf cards, original bark, alpha padded textures and UV/normal protected branch simplification. Generic coastal canopy model, not species-labelled farm tree.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "6631cd82996268d9e2224d184023d00595f213d160122371050cfd7a393e53bc"
+    },
+    {
+      "file": "island_tree_02-mid.glb",
+      "asset": "island_tree_02",
+      "mode": "mid",
+      "stats": [
+        {
+          "material": "island_tree_02",
+          "source_triangles": 27298,
+          "triangles": 6199,
+          "error": 0.0014645853079855442
+        },
+        {
+          "material": "island_tree_02_leaves",
+          "source_triangles": 59562,
+          "triangles": 38716,
+          "leaf_components": 29781,
+          "kept": 19358,
+          "leaf_scale": 1.12
+        },
+        {
+          "material": "island_tree_02_branches",
+          "source_triangles": 330171,
+          "triangles": 8988,
+          "error": 0.0013997014611959457
+        }
+      ],
+      "triangles": 53903,
+      "sha256": "9070ae75493b40325bb738698259dbb4d702e14b9ee5c03ee0f0bd3098fa7de9",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/island_tree_02",
+      "source_leaf_report": [
+        {
+          "mesh": "mesh.001",
+          "source_material": "island_tree_02_leaves",
+          "source_leaf_components": 29781,
+          "retained_leaf_cards": 29781,
+          "source_leaf_triangles": 714744,
+          "card_triangles": 59562,
+          "UV_affine_card_extent_ratio_p95": 1.1360207339556252,
+          "original_alpha_preserved": true
+        }
+      ],
+      "derivative": "Source UV affine whole-leaf cards, original bark, alpha padded textures and UV/normal protected branch simplification. Generic coastal canopy model, not species-labelled farm tree.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "a816949721a745f7323f09d67be74bdebce90e3a434465f78722b2a0e06f347d"
+    },
+    {
+      "file": "island_tree_02-shadow.glb",
+      "asset": "island_tree_02",
+      "mode": "shadow",
+      "stats": [
+        {
+          "material": "island_tree_02",
+          "source_triangles": 27298,
+          "triangles": 2994,
+          "error": 0.002580444561317563
+        },
+        {
+          "material": "island_tree_02_leaves",
+          "source_triangles": 59562,
+          "triangles": 22636,
+          "leaf_components": 29781,
+          "kept": 11318,
+          "leaf_scale": 1.55
+        },
+        {
+          "material": "island_tree_02_branches",
+          "source_triangles": 330171,
+          "triangles": 4535,
+          "error": 0.0018923453753814101
+        }
+      ],
+      "triangles": 30165,
+      "sha256": "b7504fc6826238c45c0996ea4ed7fd7958f40f577bdc891ab0b1c69b9604b877",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/island_tree_02",
+      "source_leaf_report": [
+        {
+          "mesh": "mesh.001",
+          "source_material": "island_tree_02_leaves",
+          "source_leaf_components": 29781,
+          "retained_leaf_cards": 29781,
+          "source_leaf_triangles": 714744,
+          "card_triangles": 59562,
+          "UV_affine_card_extent_ratio_p95": 1.1360207339556252,
+          "original_alpha_preserved": true
+        }
+      ],
+      "derivative": "Source UV affine whole-leaf cards, original bark, alpha padded textures and UV/normal protected branch simplification. Generic coastal canopy model, not species-labelled farm tree.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "47845f51c166232434d51c8922d3dda430cdd6b74dba632bcf46a25c21da2571"
+    },
+    {
+      "file": "a26-shared-d93014f038fc2dfab942-normal.jpg",
+      "sha256": "d93014f038fc2dfab942ec89cfc1679345bad2a279a0be63fbe58ef0817900b5",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a26-shared-08df798e0cadae17359d-material.jpg",
+      "sha256": "08df798e0cadae17359d480bfda1dba59f757a7b1d03e288d3360c289dd28f78",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a26-shared-c9754d0a62cb6d97eb9b-material.jpg",
+      "sha256": "c9754d0a62cb6d97eb9bf0f82effbdd81cfba613ba451a27054438e2eba8188f",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a26-shared-36f926fdd322ef4bdbff-normal.png",
+      "sha256": "36f926fdd322ef4bdbff73b1fd169c461840fb89891058abad50144451c03f3d",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a26-shared-9b80d530ea9c61a6c946-alpha.png",
+      "sha256": "9b80d530ea9c61a6c946ed14161f1a021ac11bf6065d079f610b9d4aac93be1b",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": true,
+      "normal_map": false
+    },
+    {
+      "file": "a26-shared-cf4d604711d955d74a13-material.jpg",
+      "sha256": "cf4d604711d955d74a13b656bdbf840015ac38a71e24821849efade730634cc6",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a26-shared-e4cac77b4f35ad47ba4f-normal.jpg",
+      "sha256": "e4cac77b4f35ad47ba4fcdb9061f91acf3318d9889dd259cb5e6e132b0ab60c7",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a26-shared-52cb2c660983836249e3-material.jpg",
+      "sha256": "52cb2c660983836249e3f31ad286ca1bab8033e93070569b23e1867e3ae70b4d",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a26-shared-a39d8291ba54adf1ca42-material.jpg",
+      "sha256": "a39d8291ba54adf1ca42f15abe2f622d0ac59fb13c87087a0fabc755b91dfee8",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a26-shared-3b088058cd9c8759f1ee-normal.jpg",
+      "sha256": "3b088058cd9c8759f1ee223fad90f860257f574ae2ba7401cd4982c687b853cf",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a26-shared-2ca2706adc5bde6bc46f-material.jpg",
+      "sha256": "2ca2706adc5bde6bc46fa4a4680041a1797cf6684a31629259559935a97e0057",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a26-shared-89e20810f61423157831-material.jpg",
+      "sha256": "89e20810f614231578314846acff92821249f4124f4aa6e2f630df45d7acb6b2",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "island_tree_01-card-0.png",
+      "sha256": "11da80c4402e93e9d057d00d8fa885bd9db70074830106e12d500182625dbef6",
+      "source": "Actual isolated native orthographic render of island_tree_01-eco.glb",
+      "alpha_mask": true,
+      "normal_map": false,
+      "license": "CC0",
+      "coverage_true": 0.24717044830322266,
+      "root_anchor": [
+        -0.00167679786682129,
+        -0.0203278996050358,
+        -0.0648599863052368
+      ],
+      "actual_native_png_sha256": "e2a759207a02a06b40147c9e6c3718a40f4f9d61e9c4c1ba0cfebdb5df97b00f",
+      "derivative": "Actual native rendered card RGB edge pad only; exact original alpha unchanged"
+    },
+    {
+      "file": "island_tree_01-card-1.png",
+      "sha256": "354cca300093f24453098a98294fb58f77739b0db73ee1e48759a2cc202bf04a",
+      "source": "Actual isolated native orthographic render of island_tree_01-eco.glb",
+      "alpha_mask": true,
+      "normal_map": false,
+      "license": "CC0",
+      "coverage_true": 0.25260353088378906,
+      "root_anchor": [
+        -0.00167679786682129,
+        -0.0203278996050358,
+        -0.0648599863052368
+      ],
+      "actual_native_png_sha256": "7d0a3aac4be7e88f2478699c61b6cc5de198673fc8774abe99b0154866c51f3e",
+      "derivative": "Actual native rendered card RGB edge pad only; exact original alpha unchanged"
+    },
+    {
+      "file": "island_tree_01-card-2.png",
+      "sha256": "6e1e3c048a8d02ac03b9a052d352baa9028bedc6461670afd37b6c587ae5efcd",
+      "source": "Actual isolated native orthographic render of island_tree_01-eco.glb",
+      "alpha_mask": true,
+      "normal_map": false,
+      "license": "CC0",
+      "coverage_true": 0.24727153778076172,
+      "root_anchor": [
+        -0.00167679786682129,
+        -0.0203278996050358,
+        -0.0648599863052368
+      ],
+      "actual_native_png_sha256": "6b246969436a5cd74f1a4e9f5b39bb10434abab79bf57e14d9e82ac24a5e24f3",
+      "derivative": "Actual native rendered card RGB edge pad only; exact original alpha unchanged"
+    },
+    {
+      "file": "island_tree_01-card-3.png",
+      "sha256": "0a7c6e439856e019a65841cca6c3cb7f9e8259b113ce48bf0958c7834c19049c",
+      "source": "Actual isolated native orthographic render of island_tree_01-eco.glb",
+      "alpha_mask": true,
+      "normal_map": false,
+      "license": "CC0",
+      "coverage_true": 0.2525348663330078,
+      "root_anchor": [
+        -0.00167679786682129,
+        -0.0203278996050358,
+        -0.0648599863052368
+      ],
+      "actual_native_png_sha256": "6af0644aebde84fda63dfd9a9c0996ff3160a998d3b6791ab98cf11b60412644",
+      "derivative": "Actual native rendered card RGB edge pad only; exact original alpha unchanged"
+    },
+    {
+      "file": "island_tree_02-card-0.png",
+      "sha256": "b07c5e5b1d6388f81196dcc0ff4079718d7a869d344861959bbe08efcad3c14b",
+      "source": "Actual isolated native orthographic render of island_tree_02-eco.glb",
+      "alpha_mask": true,
+      "normal_map": false,
+      "license": "CC0",
+      "coverage_true": 0.10881996154785156,
+      "root_anchor": [
+        -0.0219199657440186,
+        -0.0170117188245058,
+        -0.00913861393928528
+      ],
+      "actual_native_png_sha256": "f92202aaec65263e919a2f26bce4ccc5c6ac7b10a711ed48de45f227eb3c073c",
+      "derivative": "Actual native rendered card RGB edge pad only; exact original alpha unchanged"
+    },
+    {
+      "file": "island_tree_02-card-1.png",
+      "sha256": "f8d2bf0300fce8f891498a265a606fd10826959e96bf14917cc196473342e7c2",
+      "source": "Actual isolated native orthographic render of island_tree_02-eco.glb",
+      "alpha_mask": true,
+      "normal_map": false,
+      "license": "CC0",
+      "coverage_true": 0.10817337036132812,
+      "root_anchor": [
+        -0.0219199657440186,
+        -0.0170117188245058,
+        -0.00913861393928528
+      ],
+      "actual_native_png_sha256": "19ee80f76ed5ed90c4135658069f850a96c93aca9c90a0c6fc76868d463ba833",
+      "derivative": "Actual native rendered card RGB edge pad only; exact original alpha unchanged"
+    },
+    {
+      "file": "island_tree_02-card-2.png",
+      "sha256": "edcbfe4d9999ac8696c894bd3dca13fcd71e44e9fd58f49be4e2ebd3ce535caa",
+      "source": "Actual isolated native orthographic render of island_tree_02-eco.glb",
+      "alpha_mask": true,
+      "normal_map": false,
+      "license": "CC0",
+      "coverage_true": 0.10877704620361328,
+      "root_anchor": [
+        -0.0219199657440186,
+        -0.0170117188245058,
+        -0.00913861393928528
+      ],
+      "actual_native_png_sha256": "86445a99b30ab1e3549b6057ab443746c0505b930c651ee9b0065c74b69672dd",
+      "derivative": "Actual native rendered card RGB edge pad only; exact original alpha unchanged"
+    },
+    {
+      "file": "island_tree_02-card-3.png",
+      "sha256": "2720df16e8aec7d8eefeba2f980792fc6c9e6dbc682131b5b2fc0e9ab1b33ef9",
+      "source": "Actual isolated native orthographic render of island_tree_02-eco.glb",
+      "alpha_mask": true,
+      "normal_map": false,
+      "license": "CC0",
+      "coverage_true": 0.10818290710449219,
+      "root_anchor": [
+        -0.0219199657440186,
+        -0.0170117188245058,
+        -0.00913861393928528
+      ],
+      "actual_native_png_sha256": "1c17c1bc866780b0cc5db8d69524e1df6e364c4f710e0388b0725f811365cd1a",
+      "derivative": "Actual native rendered card RGB edge pad only; exact original alpha unchanged"
+    },
+    {
+      "file": "card-metrics.json",
+      "sha256": "dd1854c4dcfaa232cb36cc5647653749f7297de0c9f1ce806dcf277ccae7d63a",
+      "source": "Actual native renderer metadata",
+      "license": "CC0"
+    }
+  ],
+  "sources": [
+    {
+      "asset": "island_tree_01",
+      "page": "https://polyhaven.com/a/island_tree_01",
+      "license": "CC0",
+      "files": [
+        {
+          "file": "island_tree_01_2k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/island_tree_01/island_tree_01_2k.gltf",
+          "md5": "5facbb0c10b6bce8956bba1c179bfdad",
+          "sha256": "6024cf385e9e0add29030925f8b891de264b813948f1cb9fb95633e256f50dc7",
+          "bytes": 8576
+        },
+        {
+          "file": "textures/island_tree_01_nor_gl_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_01/island_tree_01_nor_gl_2k.jpg",
+          "md5": "1a4aa5c3c599fa9e69d27636680d03f1",
+          "sha256": "d93014f038fc2dfab942ec89cfc1679345bad2a279a0be63fbe58ef0817900b5",
+          "bytes": 4527774
+        },
+        {
+          "file": "textures/island_tree_01_diff_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_01/island_tree_01_diff_2k.jpg",
+          "md5": "06808aa5ccbfbc2a7e2f99a23f412c17",
+          "sha256": "08df798e0cadae17359d480bfda1dba59f757a7b1d03e288d3360c289dd28f78",
+          "bytes": 2954942
+        },
+        {
+          "file": "textures/island_tree_01_arm_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_01/island_tree_01_arm_2k.jpg",
+          "md5": "d6429928be150750d4cb51ef2bc4232f",
+          "sha256": "c9754d0a62cb6d97eb9bf0f82effbdd81cfba613ba451a27054438e2eba8188f",
+          "bytes": 2460274
+        },
+        {
+          "file": "textures/island_tree_01_leaves_nor_gl_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_01/island_tree_01_leaves_nor_gl_2k.jpg",
+          "md5": "b7d1e6306288a64119e1d17dae3c272d",
+          "sha256": "efa74b8b59a7466a295bf210505560002990183817b6c33663f3ec0dd438dd73",
+          "bytes": 1378585
+        },
+        {
+          "file": "textures/island_tree_01_leaves_diff_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_01/island_tree_01_leaves_diff_2k.jpg",
+          "md5": "9898a7bf79fe6214f7ca8c3b139c4116",
+          "sha256": "e5c56ca13525aed76572852da5f69ae87cbee9e15abe2e1eff23adf92975f14a",
+          "bytes": 661175
+        },
+        {
+          "file": "textures/island_tree_01_leaves_arm_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_01/island_tree_01_leaves_arm_2k.jpg",
+          "md5": "a03c8dd6852becfbc0fbec70a4f0b30f",
+          "sha256": "cf4d604711d955d74a13b656bdbf840015ac38a71e24821849efade730634cc6",
+          "bytes": 1645169
+        },
+        {
+          "file": "textures/island_tree_01_branches_nor_gl_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_01/island_tree_01_branches_nor_gl_2k.jpg",
+          "md5": "0b598c975ce1515ea0d51fb0d5696ea3",
+          "sha256": "e4cac77b4f35ad47ba4fcdb9061f91acf3318d9889dd259cb5e6e132b0ab60c7",
+          "bytes": 2437750
+        },
+        {
+          "file": "textures/island_tree_01_branches_diff_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_01/island_tree_01_branches_diff_2k.jpg",
+          "md5": "3210126439a8423b3caba28de0f3c25f",
+          "sha256": "52cb2c660983836249e3f31ad286ca1bab8033e93070569b23e1867e3ae70b4d",
+          "bytes": 1476655
+        },
+        {
+          "file": "textures/island_tree_01_branches_arm_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_01/island_tree_01_branches_arm_2k.jpg",
+          "md5": "969af8206d91a37edfefaf65a668470e",
+          "sha256": "a39d8291ba54adf1ca42f15abe2f622d0ac59fb13c87087a0fabc755b91dfee8",
+          "bytes": 1523257
+        },
+        {
+          "file": "island_tree_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/island_tree_01/island_tree_01.bin",
+          "md5": "8271f2d12c2727bd647ce0c242acdcec",
+          "sha256": "1faa817b46e24ed6fc90d3ec72188a0dc5ac75e82c89b3dd3c5fdaecf7cc005c",
+          "bytes": 60709812
+        },
+        {
+          "file": "leaves_alpha-official.png",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/island_tree_01/island_tree_01_leaves_alpha_2k.png",
+          "md5": "063774afef8fe1d35ce52d56bf41bf81",
+          "sha256": "30c36ae0d9023400035f0af9d336ed5f73a84bf8a88c8e2bec8faa07d725992b",
+          "bytes": 139077
+        }
+      ],
+      "semantic": "Generic dense coastal canopy source; no botanical species assertion."
+    },
+    {
+      "asset": "island_tree_02",
+      "page": "https://polyhaven.com/a/island_tree_02",
+      "license": "CC0",
+      "files": [
+        {
+          "file": "island_tree_02_2k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/island_tree_02/island_tree_02_2k.gltf",
+          "md5": "8f26ebaa1648086a1958ce67a8154e64",
+          "sha256": "134b85d69f89fa6ad84555999ea02ae28ddf4713d4672e18e03d5917fd43ae62",
+          "bytes": 8545
+        },
+        {
+          "file": "textures/island_tree_02_nor_gl_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_02/island_tree_02_nor_gl_2k.jpg",
+          "md5": "e5e741ee0d2b5299893ddef2952e4c55",
+          "sha256": "3b088058cd9c8759f1ee223fad90f860257f574ae2ba7401cd4982c687b853cf",
+          "bytes": 4339456
+        },
+        {
+          "file": "textures/island_tree_02_diff_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_02/island_tree_02_diff_2k.jpg",
+          "md5": "1593cf55910abff0a418b2799870471a",
+          "sha256": "2ca2706adc5bde6bc46fa4a4680041a1797cf6684a31629259559935a97e0057",
+          "bytes": 2684467
+        },
+        {
+          "file": "textures/island_tree_02_arm_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_02/island_tree_02_arm_2k.jpg",
+          "md5": "661a0b08c23989c081904d53d1bb1433",
+          "sha256": "89e20810f614231578314846acff92821249f4124f4aa6e2f630df45d7acb6b2",
+          "bytes": 2347246
+        },
+        {
+          "file": "textures/island_tree_02_leaves_nor_gl_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_02/island_tree_02_leaves_nor_gl_2k.jpg",
+          "md5": "b7d1e6306288a64119e1d17dae3c272d",
+          "sha256": "efa74b8b59a7466a295bf210505560002990183817b6c33663f3ec0dd438dd73",
+          "bytes": 1378585
+        },
+        {
+          "file": "textures/island_tree_02_leaves_diff_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_02/island_tree_02_leaves_diff_2k.jpg",
+          "md5": "9898a7bf79fe6214f7ca8c3b139c4116",
+          "sha256": "e5c56ca13525aed76572852da5f69ae87cbee9e15abe2e1eff23adf92975f14a",
+          "bytes": 661175
+        },
+        {
+          "file": "textures/island_tree_02_leaves_arm_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_02/island_tree_02_leaves_arm_2k.jpg",
+          "md5": "a03c8dd6852becfbc0fbec70a4f0b30f",
+          "sha256": "cf4d604711d955d74a13b656bdbf840015ac38a71e24821849efade730634cc6",
+          "bytes": 1645169
+        },
+        {
+          "file": "textures/island_tree_02_branches_nor_gl_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_02/island_tree_02_branches_nor_gl_2k.jpg",
+          "md5": "0b598c975ce1515ea0d51fb0d5696ea3",
+          "sha256": "e4cac77b4f35ad47ba4fcdb9061f91acf3318d9889dd259cb5e6e132b0ab60c7",
+          "bytes": 2437750
+        },
+        {
+          "file": "textures/island_tree_02_branches_diff_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_02/island_tree_02_branches_diff_2k.jpg",
+          "md5": "3210126439a8423b3caba28de0f3c25f",
+          "sha256": "52cb2c660983836249e3f31ad286ca1bab8033e93070569b23e1867e3ae70b4d",
+          "bytes": 1476655
+        },
+        {
+          "file": "textures/island_tree_02_branches_arm_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/island_tree_02/island_tree_02_branches_arm_2k.jpg",
+          "md5": "969af8206d91a37edfefaf65a668470e",
+          "sha256": "a39d8291ba54adf1ca42f15abe2f622d0ac59fb13c87087a0fabc755b91dfee8",
+          "bytes": 1523257
+        },
+        {
+          "file": "island_tree_02.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/island_tree_02/island_tree_02.bin",
+          "md5": "7fa9d6ee752b670cabb65053a5c6395b",
+          "sha256": "427d69ccc1ea12d1fb9c6af89691563b4a097f39a6f34c15be6e45ef5e5fd4ce",
+          "bytes": 40686576
+        },
+        {
+          "file": "leaves_alpha-official.png",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/island_tree_02/island_tree_02_leaves_alpha_2k.png",
+          "md5": "063774afef8fe1d35ce52d56bf41bf81",
+          "sha256": "30c36ae0d9023400035f0af9d336ed5f73a84bf8a88c8e2bec8faa07d725992b",
+          "bytes": 139077
+        }
+      ],
+      "semantic": "Generic dense coastal canopy source; no botanical species assertion."
+    }
+  ],
+  "shared_texture_bytes": 30348187
+}
