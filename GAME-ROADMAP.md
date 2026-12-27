@@ -1,3 +1,7 @@
+# Current release contract: [GRAND-PLAN.md](GRAND-PLAN.md)
+
+This older roadmap is historical context; use the grand plan and qa/quality/ledger.json for current quality gates.
+
 # Ely Farm — sandbox world / game roadmap
 Status 2026-12-27: landscape asset production first; existing masterplan is the canonical placement reference.
 

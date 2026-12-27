@@ -1,0 +1,101 @@
+{
+  "plan": "GRAND-PLAN.md",
+  "version": 1,
+  "baseline": "ec8943a97ae012f48b01458614517133c8c99f6c",
+  "state": "in_progress",
+  "current": "M1",
+  "baseline_review": {
+    "visual_rating_0_to_10": 3,
+    "rating_type": "subjective self-review; not acceptance",
+    "status": "FAIL",
+    "known_defects": [
+      "sparse and faceted groundcover",
+      "rigid canopy and poor ground contact",
+      "flat repeated terrain",
+      "nonphysical glass and facade",
+      "lighting mismatch",
+      "static animal/player and crop proxies"
+    ],
+    "evidence": [
+      "qa/native-world/spawn.png",
+      "qa/native-world/tree-near.png",
+      "qa/native-world/grass-close.png",
+      "qa/native-world/landscape-metrics.json"
+    ],
+    "technical": "world smoke + native desktop 45-frame samples; Android 0.3 unverified"
+  },
+  "milestones": [
+    {
+      "id": "M0",
+      "name": "Baseline and production system",
+      "status": "PASS",
+      "review": "baseline preserved; initial visual failed, technical baseline exists; plan+ledger established",
+      "evidence": [
+        "GRAND-PLAN.md",
+        "qa/native-world/landscape-metrics.json"
+      ],
+      "next": "M1"
+    },
+    {
+      "id": "M1",
+      "name": "Golden courtyard vertical slice",
+      "status": "IN_PROGRESS",
+      "visual_scores": {},
+      "evidence": [],
+      "next": "fixed in-world lookdev viewpoints, facade material and landscape reference comparison"
+    },
+    {
+      "id": "M2",
+      "name": "Full landscape and hydrography",
+      "status": "NOT_STARTED",
+      "visual_scores": {},
+      "evidence": []
+    },
+    {
+      "id": "M3",
+      "name": "Furnished architecture",
+      "status": "NOT_STARTED",
+      "visual_scores": {},
+      "evidence": []
+    },
+    {
+      "id": "M4",
+      "name": "Living creatures, avatar, vehicles",
+      "status": "NOT_STARTED",
+      "visual_scores": {},
+      "evidence": []
+    },
+    {
+      "id": "M5",
+      "name": "Farm gameplay and simulation",
+      "status": "NOT_STARTED",
+      "visual_scores": {},
+      "evidence": []
+    },
+    {
+      "id": "M6",
+      "name": "Visual/audio/UX, performance and device qualification",
+      "status": "NOT_STARTED",
+      "visual_scores": {},
+      "evidence": []
+    },
+    {
+      "id": "M7",
+      "name": "Release candidate and final sign-off",
+      "status": "NOT_STARTED",
+      "visual_scores": {},
+      "evidence": []
+    }
+  ],
+  "rules": {
+    "visual_minimum_per_category": 8,
+    "mean_minimum": 8,
+    "visual_evidence": "actual rendered screenshot or clip, not concepts",
+    "unknown": "not accepted",
+    "eco_route_seconds": 600,
+    "eco_fps_median_target": 30,
+    "eco_p95_frame_ms_max": 40,
+    "user_acceptance_required_for_release": true
+  },
+  "last_checkpoint": "0.3 baseline audited; M1 next. No visual acceptance yet."
+}
