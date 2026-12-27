@@ -1,0 +1,1024 @@
+{
+	"-12.5,2.3,6.0": {
+		"dynamic_tree_count": 8,
+		"occlusion_enabled": true,
+		"renderer": "gl_compatibility",
+		"tree_shadow_triangles": 285784,
+		"tree_visible_triangles": 669682,
+		"trees": [
+			{
+				"far_visible": false,
+				"height": 8.3,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					24.4460964202881,
+					19.4945068359375,
+					19.2020511627197
+				],
+				"shadow_active": true,
+				"shadow_triangles": 64037,
+				"species": "jacaranda",
+				"transitions": 4,
+				"visible_triangles": 187819
+			},
+			{
+				"far_visible": false,
+				"height": 7.4,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 3,
+				"visible_triangles": 140205
+			},
+			{
+				"far_visible": false,
+				"height": 8.2,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					24.4460945129395,
+					19.4945068359375,
+					19.2020492553711
+				],
+				"shadow_active": true,
+				"shadow_triangles": 64037,
+				"species": "jacaranda",
+				"transitions": 3,
+				"visible_triangles": 110757
+			},
+			{
+				"far_visible": true,
+				"height": 7.0,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 3,
+				"visible_triangles": 4
+			},
+			{
+				"far_visible": true,
+				"height": 7.5,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 4,
+				"visible_triangles": 4
+			},
+			{
+				"far_visible": false,
+				"height": 8.9,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 3,
+				"visible_triangles": 140205
+			},
+			{
+				"far_visible": false,
+				"height": 6.6,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 3,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": true,
+				"height": 7.2,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 3,
+				"visible_triangles": 4
+			}
+		],
+		"wall_occluders": 106
+	},
+	"-13.0,10.4,14.5": {
+		"dynamic_tree_count": 8,
+		"occlusion_enabled": true,
+		"renderer": "gl_compatibility",
+		"tree_shadow_triangles": 157710,
+		"tree_visible_triangles": 481867,
+		"trees": [
+			{
+				"far_visible": true,
+				"height": 8.3,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					24.4460964202881,
+					19.4945068359375,
+					19.2020511627197
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "jacaranda",
+				"transitions": 10,
+				"visible_triangles": 4
+			},
+			{
+				"far_visible": false,
+				"height": 7.4,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 9,
+				"visible_triangles": 140205
+			},
+			{
+				"far_visible": false,
+				"height": 8.2,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					24.4460945129395,
+					19.4945068359375,
+					19.2020492553711
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "jacaranda",
+				"transitions": 9,
+				"visible_triangles": 110757
+			},
+			{
+				"far_visible": true,
+				"height": 7.0,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 9,
+				"visible_triangles": 4
+			},
+			{
+				"far_visible": true,
+				"height": 7.5,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 10,
+				"visible_triangles": 4
+			},
+			{
+				"far_visible": false,
+				"height": 8.9,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 9,
+				"visible_triangles": 140205
+			},
+			{
+				"far_visible": false,
+				"height": 6.6,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 9,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": true,
+				"height": 7.2,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 9,
+				"visible_triangles": 4
+			}
+		],
+		"wall_occluders": 106
+	},
+	"-3.8,1.6,10.3": {
+		"dynamic_tree_count": 8,
+		"occlusion_enabled": true,
+		"renderer": "gl_compatibility",
+		"tree_shadow_triangles": 285784,
+		"tree_visible_triangles": 760362,
+		"trees": [
+			{
+				"far_visible": false,
+				"height": 8.3,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					24.4460964202881,
+					19.4945068359375,
+					19.2020511627197
+				],
+				"shadow_active": true,
+				"shadow_triangles": 64037,
+				"species": "jacaranda",
+				"transitions": 5,
+				"visible_triangles": 110757
+			},
+			{
+				"far_visible": false,
+				"height": 7.4,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 4,
+				"visible_triangles": 140205
+			},
+			{
+				"far_visible": false,
+				"height": 8.2,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					24.4460945129395,
+					19.4945068359375,
+					19.2020492553711
+				],
+				"shadow_active": true,
+				"shadow_triangles": 64037,
+				"species": "jacaranda",
+				"transitions": 4,
+				"visible_triangles": 187819
+			},
+			{
+				"far_visible": false,
+				"height": 7.0,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 4,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": true,
+				"height": 7.5,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 5,
+				"visible_triangles": 4
+			},
+			{
+				"far_visible": false,
+				"height": 8.9,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 4,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": false,
+				"height": 6.6,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 4,
+				"visible_triangles": 140205
+			},
+			{
+				"far_visible": true,
+				"height": 7.2,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 4,
+				"visible_triangles": 4
+			}
+		],
+		"wall_occluders": 106
+	},
+	"-4.2,1.8,1.2": {
+		"dynamic_tree_count": 8,
+		"occlusion_enabled": true,
+		"renderer": "gl_compatibility",
+		"tree_shadow_triangles": 390924,
+		"tree_visible_triangles": 752000,
+		"trees": [
+			{
+				"far_visible": false,
+				"height": 8.3,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					24.4460964202881,
+					19.4945068359375,
+					19.2020511627197
+				],
+				"shadow_active": true,
+				"shadow_triangles": 64037,
+				"species": "jacaranda",
+				"transitions": 8,
+				"visible_triangles": 187819
+			},
+			{
+				"far_visible": false,
+				"height": 7.4,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 7,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": false,
+				"height": 8.2,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					24.4460945129395,
+					19.4945068359375,
+					19.2020492553711
+				],
+				"shadow_active": true,
+				"shadow_triangles": 64037,
+				"species": "jacaranda",
+				"transitions": 7,
+				"visible_triangles": 110757
+			},
+			{
+				"far_visible": false,
+				"height": 7.0,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 7,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": false,
+				"height": 7.5,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 8,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": false,
+				"height": 8.9,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 7,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": false,
+				"height": 6.6,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 7,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": true,
+				"height": 7.2,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 7,
+				"visible_triangles": 4
+			}
+		],
+		"wall_occluders": 106
+	},
+	"-5.4,0.3,7.7": {
+		"dynamic_tree_count": 8,
+		"occlusion_enabled": true,
+		"renderer": "gl_compatibility",
+		"tree_shadow_triangles": 285784,
+		"tree_visible_triangles": 669682,
+		"trees": [
+			{
+				"far_visible": false,
+				"height": 8.3,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					24.4460964202881,
+					19.4945068359375,
+					19.2020511627197
+				],
+				"shadow_active": true,
+				"shadow_triangles": 64037,
+				"species": "jacaranda",
+				"transitions": 7,
+				"visible_triangles": 110757
+			},
+			{
+				"far_visible": false,
+				"height": 7.4,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 6,
+				"visible_triangles": 140205
+			},
+			{
+				"far_visible": false,
+				"height": 8.2,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					24.4460945129395,
+					19.4945068359375,
+					19.2020492553711
+				],
+				"shadow_active": true,
+				"shadow_triangles": 64037,
+				"species": "jacaranda",
+				"transitions": 6,
+				"visible_triangles": 187819
+			},
+			{
+				"far_visible": true,
+				"height": 7.0,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 6,
+				"visible_triangles": 4
+			},
+			{
+				"far_visible": true,
+				"height": 7.5,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 7,
+				"visible_triangles": 4
+			},
+			{
+				"far_visible": false,
+				"height": 8.9,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 6,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": false,
+				"height": 6.6,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 6,
+				"visible_triangles": 140205
+			},
+			{
+				"far_visible": true,
+				"height": 7.2,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 6,
+				"visible_triangles": 4
+			}
+		],
+		"wall_occluders": 106
+	},
+	"-7.2,1.5,3.3": {
+		"dynamic_tree_count": 8,
+		"occlusion_enabled": true,
+		"renderer": "gl_compatibility",
+		"tree_shadow_triangles": 338354,
+		"tree_visible_triangles": 710841,
+		"trees": [
+			{
+				"far_visible": false,
+				"height": 8.3,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					24.4460964202881,
+					19.4945068359375,
+					19.2020511627197
+				],
+				"shadow_active": true,
+				"shadow_triangles": 64037,
+				"species": "jacaranda",
+				"transitions": 6,
+				"visible_triangles": 187819
+			},
+			{
+				"far_visible": false,
+				"height": 7.4,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 5,
+				"visible_triangles": 140205
+			},
+			{
+				"far_visible": false,
+				"height": 8.2,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					24.4460945129395,
+					19.4945068359375,
+					19.2020492553711
+				],
+				"shadow_active": true,
+				"shadow_triangles": 64037,
+				"species": "jacaranda",
+				"transitions": 5,
+				"visible_triangles": 110757
+			},
+			{
+				"far_visible": true,
+				"height": 7.0,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 5,
+				"visible_triangles": 4
+			},
+			{
+				"far_visible": false,
+				"height": 7.5,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 6,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": false,
+				"height": 8.9,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 5,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": false,
+				"height": 6.6,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 5,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": true,
+				"height": 7.2,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 5,
+				"visible_triangles": 4
+			}
+		],
+		"wall_occluders": 106
+	},
+	"4.4,4.8,7.7": {
+		"dynamic_tree_count": 8,
+		"occlusion_enabled": true,
+		"renderer": "gl_compatibility",
+		"tree_shadow_triangles": 221747,
+		"tree_visible_triangles": 570640,
+		"trees": [
+			{
+				"far_visible": false,
+				"height": 8.3,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					24.4460964202881,
+					19.4945068359375,
+					19.2020511627197
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "jacaranda",
+				"transitions": 9,
+				"visible_triangles": 110757
+			},
+			{
+				"far_visible": false,
+				"height": 7.4,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 8,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": false,
+				"height": 8.2,
+				"lod": 0,
+				"mid_visible": false,
+				"near_visible": true,
+				"reference_bounds_m": [
+					24.4460945129395,
+					19.4945068359375,
+					19.2020492553711
+				],
+				"shadow_active": true,
+				"shadow_triangles": 64037,
+				"species": "jacaranda",
+				"transitions": 8,
+				"visible_triangles": 187819
+			},
+			{
+				"far_visible": false,
+				"height": 7.0,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 8,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": true,
+				"height": 7.5,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 9,
+				"visible_triangles": 4
+			},
+			{
+				"far_visible": true,
+				"height": 8.9,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 8,
+				"visible_triangles": 4
+			},
+			{
+				"far_visible": false,
+				"height": 6.6,
+				"lod": 1,
+				"mid_visible": true,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.90762519836426,
+					4.55026006698608,
+					4.2369179725647
+				],
+				"shadow_active": true,
+				"shadow_triangles": 52570,
+				"species": "broadleaf",
+				"transitions": 8,
+				"visible_triangles": 90684
+			},
+			{
+				"far_visible": true,
+				"height": 7.2,
+				"lod": 2,
+				"mid_visible": false,
+				"near_visible": false,
+				"reference_bounds_m": [
+					2.9076247215271,
+					4.55026006698608,
+					4.23691749572754
+				],
+				"shadow_active": false,
+				"shadow_triangles": 0,
+				"species": "broadleaf",
+				"transitions": 8,
+				"visible_triangles": 4
+			}
+		],
+		"wall_occluders": 106
+	}
+}

@@ -1,0 +1,344 @@
+{
+	"actual_route": [
+		{
+			"event": "stone approach",
+			"input_frames": 80,
+			"position": [
+				-3.62523293495178,
+				0.00083987892139703,
+				6.15175485610962
+			]
+		},
+		{
+			"event": "ramp approach",
+			"input_frames": 86,
+			"position": [
+				-4.12571954727173,
+				0.0344216637313366,
+				2.86604952812195
+			]
+		},
+		{
+			"event": "deck entry",
+			"input_frames": 43,
+			"position": [
+				-4.14813089370728,
+				0.120836794376373,
+				1.28193199634552
+			]
+		},
+		{
+			"event": "actual E gate opened"
+		},
+		{
+			"event": "living arrival",
+			"input_frames": 53,
+			"position": [
+				-4.1498589515686,
+				0.120826475322247,
+				-0.726372480392456
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 45,
+			"position": [
+				-4.149986743927,
+				0.120822682976723,
+				0.961956381797791
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 42,
+			"position": [
+				-4.14999723434448,
+				0.0968911871314049,
+				2.53067135810852
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 86,
+			"position": [
+				-3.62717127799988,
+				-0.00156426476314664,
+				5.82313108444214
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 84,
+			"position": [
+				-4.12557220458984,
+				0.000839420012198389,
+				9.03698348999023
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 76,
+			"position": [
+				-3.62456583976746,
+				0.000806410214863718,
+				6.1469874382019
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 86,
+			"position": [
+				-4.12629652023315,
+				0.0352516286075115,
+				2.86165142059326
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 42,
+			"position": [
+				-4.14771747589111,
+				0.120836474001408,
+				1.3171591758728
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 54,
+			"position": [
+				-4.14983463287354,
+				0.120826154947281,
+				-0.731141269207001
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 46,
+			"position": [
+				-4.14998865127563,
+				0.120833620429039,
+				0.997188746929169
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 41,
+			"position": [
+				-4.14999675750732,
+				0.097810260951519,
+				2.52575826644897
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 87,
+			"position": [
+				-3.62180590629578,
+				0.000839713262394071,
+				5.8578577041626
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 83,
+			"position": [
+				-4.12411403656006,
+				0.000839879328850657,
+				9.0307559967041
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 76,
+			"position": [
+				-3.62349796295166,
+				0.000837413070257753,
+				6.14070558547974
+			]
+		},
+		{
+			"event": "sustained loop",
+			"input_frames": 86,
+			"position": [
+				-4.12706136703491,
+				0.0363421142101288,
+				2.85587215423584
+			]
+		}
+	],
+	"current": {
+		"complete": true,
+		"distance_m": 45.8741281377152,
+		"door_opened_with_E": true,
+		"elapsed_s": 21.364821,
+		"frames": 803,
+		"frames_over_40ms": 15,
+		"grass_lod": {
+			"far_tiles": 12,
+			"frustum_culled_tiles": 324,
+			"last_lod_ms": 3.526,
+			"mesh_stats": {
+				"0-0": {
+					"blades": 1100,
+					"bounds_m": [
+						0.629713773727417,
+						0.0856557264924049,
+						0.624955356121063
+					],
+					"triangles": 6600
+				},
+				"0-1": {
+					"blades": 460,
+					"bounds_m": [
+						0.623010516166687,
+						0.0856557264924049,
+						0.587413489818573
+					],
+					"triangles": 1840
+				},
+				"0-2": {
+					"blades": 142,
+					"bounds_m": [
+						0.623015999794006,
+						0.0677556172013283,
+						0.566425502300262
+					],
+					"triangles": 284
+				},
+				"1-0": {
+					"blades": 1100,
+					"bounds_m": [
+						0.628314733505249,
+						0.084467925131321,
+						0.597725450992584
+					],
+					"triangles": 6600
+				},
+				"1-1": {
+					"blades": 460,
+					"bounds_m": [
+						0.603569269180298,
+						0.084467925131321,
+						0.588033735752106
+					],
+					"triangles": 1840
+				},
+				"1-2": {
+					"blades": 142,
+					"bounds_m": [
+						0.586675047874451,
+						0.0670817643404007,
+						0.58217978477478
+					],
+					"triangles": 284
+				}
+			},
+			"mid_tiles": 4,
+			"near_tiles": 5,
+			"physical_blades_per_m2_near": 4400.0,
+			"stable_tiles": 2654,
+			"triangles": 43768
+		},
+		"internal_scale": 0.800000011920929,
+		"loops": 2,
+		"mean_fps": 37.5851446283854,
+		"median_fps": 38.8470204335327,
+		"output_size": [
+			1600.0,
+			720.0
+		],
+		"p95_frame_ms": 34.116,
+		"static_memory_bytes": 88341676,
+		"target_s": 20.0,
+		"tree_lod_transitions": 37
+	},
+	"desktop_proxy": true,
+	"samples": [
+		{
+			"complete": true,
+			"distance_m": 45.8741281377152,
+			"door_opened_with_E": true,
+			"elapsed_s": 21.364821,
+			"frames": 803,
+			"frames_over_40ms": 15,
+			"grass_lod": {
+				"far_tiles": 12,
+				"frustum_culled_tiles": 324,
+				"last_lod_ms": 3.526,
+				"mesh_stats": {
+					"0-0": {
+						"blades": 1100,
+						"bounds_m": [
+							0.629713773727417,
+							0.0856557264924049,
+							0.624955356121063
+						],
+						"triangles": 6600
+					},
+					"0-1": {
+						"blades": 460,
+						"bounds_m": [
+							0.623010516166687,
+							0.0856557264924049,
+							0.587413489818573
+						],
+						"triangles": 1840
+					},
+					"0-2": {
+						"blades": 142,
+						"bounds_m": [
+							0.623015999794006,
+							0.0677556172013283,
+							0.566425502300262
+						],
+						"triangles": 284
+					},
+					"1-0": {
+						"blades": 1100,
+						"bounds_m": [
+							0.628314733505249,
+							0.084467925131321,
+							0.597725450992584
+						],
+						"triangles": 6600
+					},
+					"1-1": {
+						"blades": 460,
+						"bounds_m": [
+							0.603569269180298,
+							0.084467925131321,
+							0.588033735752106
+						],
+						"triangles": 1840
+					},
+					"1-2": {
+						"blades": 142,
+						"bounds_m": [
+							0.586675047874451,
+							0.0670817643404007,
+							0.58217978477478
+						],
+						"triangles": 284
+					}
+				},
+				"mid_tiles": 4,
+				"near_tiles": 5,
+				"physical_blades_per_m2_near": 4400.0,
+				"stable_tiles": 2654,
+				"triangles": 43768
+			},
+			"internal_scale": 0.800000011920929,
+			"loops": 2,
+			"mean_fps": 37.5851446283854,
+			"median_fps": 38.8470204335327,
+			"output_size": [
+				1600.0,
+				720.0
+			],
+			"p95_frame_ms": 34.116,
+			"static_memory_bytes": 88341676,
+			"target_s": 20.0,
+			"tree_lod_transitions": 37
+		}
+	]
+}

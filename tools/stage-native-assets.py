@@ -566,4 +566,20 @@ if (a24/'manifest.json').exists():
                 if 'card' in src.name or 'dilated-alpha' in src.name or item.get('alpha_mask',False):t=t.replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true').replace('mipmaps/alpha_test_threshold=0.5','mipmaps/alpha_test_threshold=0.34')
                 text_changed(imp,t)
     copy_changed(a24/'manifest.json',target/'manifest.json')
+# A25 source tree LODs and shadow-only models.
+a25=root/'assets/source-tree-a25'
+if (a25/'manifest.json').exists():
+    info=json.loads((a25/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'tree-a25';target.mkdir(exist_ok=True)
+    for item in info['files']:
+        src=a25/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        copy_changed(src,target/src.name)
+        if src.suffix in ['.jpg','.png']:
+            imp=(target/src.name).with_suffix(src.suffix+'.import')
+            if imp.exists():
+                t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
+                if 'normalgl' in src.name or 'nor_gl' in src.name or 'dilated-normal' in src.name or item.get('normal_map',False):t=t.replace('compress/normal_map=0','compress/normal_map=1')
+                if 'card' in src.name or 'dilated-alpha' in src.name or item.get('alpha_mask',False):t=t.replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true').replace('mipmaps/alpha_test_threshold=0.5','mipmaps/alpha_test_threshold=0.34')
+                text_changed(imp,t)
+    copy_changed(a25/'manifest.json',target/'manifest.json')
 print("NATIVE_STAGE_CHANGED",staging_stats)

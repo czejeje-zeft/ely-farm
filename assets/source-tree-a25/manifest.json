@@ -1,0 +1,285 @@
+{
+  "files": [
+    {
+      "file": "jacaranda-mid-distance.glb",
+      "asset": "jacaranda",
+      "mode": "mid-distance",
+      "stats": [
+        {
+          "material": "jacaranda_tree_branches",
+          "old": 24183,
+          "now": 7751,
+          "error": 0.0010954905301332474
+        },
+        {
+          "material": "jacaranda_tree_trunk",
+          "old": 12728,
+          "now": 4918,
+          "error": 0.004944749642163515
+        },
+        {
+          "material": "jacaranda_tree_leaves",
+          "old": 150908,
+          "now": 98088,
+          "components": 75454,
+          "kept": 49044,
+          "leaf_scale": 1.12
+        }
+      ],
+      "triangles": 110757,
+      "sha256": "050604a554ee9537f4aff8bc49388e26a534db374e735ec4dc7e7339f5f54a15",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "source_sha256": "01d79f8328fcd77fc15df6f072f080349f2fa40d5fc71b3246d38884f5bb75b9",
+      "license": "CC0",
+      "derivative": "Whole original leaf components selected; branch and bark UV protected simplification. Shadow proxy for shadows only, never close visible model.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "1c21bbdd759a081b14f21bc70b8d63574ed390e1b403435b59bec519665efb3f"
+    },
+    {
+      "file": "jacaranda-shadow.glb",
+      "asset": "jacaranda",
+      "mode": "shadow",
+      "stats": [
+        {
+          "material": "jacaranda_tree_branches",
+          "old": 24183,
+          "now": 3621,
+          "error": 0.0017262445762753487
+        },
+        {
+          "material": "jacaranda_tree_trunk",
+          "old": 12728,
+          "now": 3070,
+          "error": 0.019833751022815704
+        },
+        {
+          "material": "jacaranda_tree_leaves",
+          "old": 150908,
+          "now": 57346,
+          "components": 75454,
+          "kept": 28673,
+          "leaf_scale": 1.55
+        }
+      ],
+      "triangles": 64037,
+      "sha256": "3466dc6c893d0ed563bc109e612b320c4eab196d8282bd26fea86d531f996037",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "source_sha256": "01d79f8328fcd77fc15df6f072f080349f2fa40d5fc71b3246d38884f5bb75b9",
+      "license": "CC0",
+      "derivative": "Whole original leaf components selected; branch and bark UV protected simplification. Shadow proxy for shadows only, never close visible model.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "636971f2233114e76133a764de3d66211bdf837a97f6fcecc701a3713cec2ce4"
+    },
+    {
+      "file": "broadleaf-mid-distance.glb",
+      "asset": "broadleaf",
+      "mode": "mid-distance",
+      "stats": [
+        {
+          "material": "tree_small_02_branches",
+          "old": 11711,
+          "now": 7806,
+          "error": 0.0008951182826422155
+        },
+        {
+          "material": "tree_small_02_leaves",
+          "old": 120000,
+          "now": 77682,
+          "components": 13636,
+          "kept": 8863,
+          "leaf_scale": 1.12
+        },
+        {
+          "material": "tree_small_02_trunk",
+          "old": 8494,
+          "now": 5196,
+          "error": 0.0013542508240789175
+        }
+      ],
+      "triangles": 90684,
+      "sha256": "69bb343e5ec154b04a07b411e0b8fddb4dfa81ff552fc88a7704bc6f45d66e8f",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "source_sha256": "14c0bdd389f35456be71281f451e8732ba3dd734a3cd175b47082a017c7a6c3e",
+      "license": "CC0",
+      "derivative": "Whole original leaf components selected; branch and bark UV protected simplification. Shadow proxy for shadows only, never close visible model.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "a0ec37cfb46a3abd3662f23d94ff8ac0f70a13fa8ab4284a31543b512c751922"
+    },
+    {
+      "file": "broadleaf-shadow.glb",
+      "asset": "broadleaf",
+      "mode": "shadow",
+      "stats": [
+        {
+          "material": "tree_small_02_branches",
+          "old": 11711,
+          "now": 3780,
+          "error": 0.0015806348528712988
+        },
+        {
+          "material": "tree_small_02_leaves",
+          "old": 120000,
+          "now": 45792,
+          "components": 13636,
+          "kept": 5183,
+          "leaf_scale": 1.55
+        },
+        {
+          "material": "tree_small_02_trunk",
+          "old": 8494,
+          "now": 2998,
+          "error": 0.0020715496502816677
+        }
+      ],
+      "triangles": 52570,
+      "sha256": "7c10b98508a2469924252b2c8a864d279a38903b364e718008d1670eb861c937",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "source_sha256": "14c0bdd389f35456be71281f451e8732ba3dd734a3cd175b47082a017c7a6c3e",
+      "license": "CC0",
+      "derivative": "Whole original leaf components selected; branch and bark UV protected simplification. Shadow proxy for shadows only, never close visible model.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "8774325faa07c745f0bae8363b0afb02837ba7b7717ece11a98241666e27943d"
+    },
+    {
+      "file": "a25-shared-2d67393ba76a0f49cf96-normal.jpg",
+      "sha256": "2d67393ba76a0f49cf965fa0c99d8c16268e71e87b1203d35539bfdb971a514e",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a25-shared-5a4fe735f0c346cec83b-material.jpg",
+      "sha256": "5a4fe735f0c346cec83b6b444a0169fc14d2b31bbb7b26e26b1b6c726b6e06f6",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a25-shared-9e3f82263247ce4f6196-material.jpg",
+      "sha256": "9e3f82263247ce4f619692cea4c4f6fe9936ff465a86623481849062642c7d05",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a25-shared-b2ad4e5daf8ec3fb87ba-normal.jpg",
+      "sha256": "b2ad4e5daf8ec3fb87ba6c5f38e6a6924c9a6adebec20389f503e42da5d04587",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a25-shared-e5582fba664a9255252d-material.jpg",
+      "sha256": "e5582fba664a9255252d1ee8088f75ad557f07360aa7f4513f2b2f1577e90be9",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a25-shared-4a12e238cf3b8ba86062-material.jpg",
+      "sha256": "4a12e238cf3b8ba860626e99bf128e56ab41642fa4c2502a77df41a338689b78",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a25-shared-61520be2529ffe8e3d93-normal.jpg",
+      "sha256": "61520be2529ffe8e3d93d4361892134833bb4657117e121749089769067914c1",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a25-shared-5e05deb2bdd627af22ce-alpha.png",
+      "sha256": "5e05deb2bdd627af22cecf9499cbc4eccd60d3621d97ad57e29f95448dc8325c",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": true,
+      "normal_map": false
+    },
+    {
+      "file": "a25-shared-577eab0a07279fb4afd2-material.jpg",
+      "sha256": "577eab0a07279fb4afd24522e85e0f188058c88db4b35eb0b330005b0d745b7a",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a25-shared-a2efae9e7fede2596011-normal.jpg",
+      "sha256": "a2efae9e7fede259601188cd5cb7e561fc502bd87e04d862a9532b2d8e647a62",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a25-shared-a71b768e330c0c6cca09-material.jpg",
+      "sha256": "a71b768e330c0c6cca097e30314f6b4e842ef724a1370f6aab14b4434eec64cb",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a25-shared-8968b46d76c67da09ebb-material.jpg",
+      "sha256": "8968b46d76c67da09ebbf4eed04b8123c9e0ddf5b55d123968b35b32aa76d27a",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a25-shared-8c72e04fb23e16ae1df7-normal.jpg",
+      "sha256": "8c72e04fb23e16ae1df79c01385a638473d1dd4dede3d51e83d70153c129f09b",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a25-shared-387812c1e7f5f017180d-alpha.png",
+      "sha256": "387812c1e7f5f017180d565537f3822113dbd35e924e21ab50880443c9787854",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": true,
+      "normal_map": false
+    },
+    {
+      "file": "a25-shared-71f81374daf5a8f3e6eb-material.jpg",
+      "sha256": "71f81374daf5a8f3e6eb2c694264a1769fdb0bea508178e4105618eecea83c3e",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a25-shared-9c83be074c950ea1b94c-normal.jpg",
+      "sha256": "9c83be074c950ea1b94c732c0c0291b53b9ba357f932d378bafe3ca3b4418871",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a25-shared-4e0093f407b3a1120a36-material.jpg",
+      "sha256": "4e0093f407b3a1120a36de49a48ebe5a465a9a9b77e361c7a3e66866e115e404",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a25-shared-891c5a1bb124292984b0-material.jpg",
+      "sha256": "891c5a1bb124292984b01558e9f2b0302d27d2fa3ccf9dfc6c34f9ea4ca24e6c",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    }
+  ],
+  "shared_texture_bytes": 13097002
+}

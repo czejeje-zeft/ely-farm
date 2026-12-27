@@ -41,3 +41,6 @@ qa/quality/M1/courtyard-a23/**/*.png
 
 # A24 full-sized real PNG evidence retained locally.
 qa/quality/M1/grass-a24/**/*.png
+
+# A25 actual source comparison PNGs local; compressed real evidence tracked.
+qa/quality/M1/tree-a25/**/*.png

@@ -1,0 +1,32 @@
+{
+	"broadleaf-mid-distance": {
+		"identical_reference_transform": true,
+		"reference_height_m": 8,
+		"triangles": 77738
+	},
+	"broadleaf-original": {
+		"identical_reference_transform": true,
+		"reference_height_m": 8,
+		"triangles": 140205
+	},
+	"broadleaf-shadow": {
+		"identical_reference_transform": true,
+		"reference_height_m": 8,
+		"triangles": 34217
+	},
+	"jacaranda-mid-distance": {
+		"identical_reference_transform": true,
+		"reference_height_m": 8,
+		"triangles": 94155
+	},
+	"jacaranda-original": {
+		"identical_reference_transform": true,
+		"reference_height_m": 8,
+		"triangles": 187819
+	},
+	"jacaranda-shadow": {
+		"identical_reference_transform": true,
+		"reference_height_m": 8,
+		"triangles": 41397
+	}
+}

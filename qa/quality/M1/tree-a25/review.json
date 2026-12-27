@@ -1,0 +1,226 @@
+{
+  "status": "FAIL",
+  "scope": "A25 tree shadow geometry, wall occlusion, optional desktop-proxy mobile profile and Detail exposure; no production promotion.",
+  "actual_source_models": 6,
+  "new_derivatives": 4,
+  "model_views": 18,
+  "shadow_only_views": 4,
+  "actual_image_index_count": 58,
+  "first_rejected_shadow_area_ratios": {
+    "jacaranda": 0.4747,
+    "broadleaf": 0.3848
+  },
+  "corrected_proxy_shadow_measurement": {
+    "jacaranda": {
+      "original_shadow_pixels": 44832,
+      "proxy_shadow_pixels": 45098,
+      "area_ratio": 1.005933261955746,
+      "IoU": 0.8003283151825753
+    },
+    "broadleaf": {
+      "original_shadow_pixels": 18927,
+      "proxy_shadow_pixels": 16904,
+      "area_ratio": 0.8931156548845565,
+      "IoU": 0.7455546353583086
+    }
+  },
+  "method": "Actual native source versus shadow-only derived geometry using same ground, sun direction and camera, darkening >12 intensity units against no-shadow reference. Shadow overlap is view-specific, not universal exactness.",
+  "derivatives": "Mid-distance retains 65% source leaf components and 1.12 scale; shadow proxy retains 38% and 1.55 scale; UV-preserving branch/trunk simplification and identical reference transform. Broadleaf far-card aspect corrected. Native shadow-only proxy never rendered as visible tree geometry.",
+  "wall_occlusion": {
+    "conservative_opaque_wall_sections": 106,
+    "door_window_passage_overlap": false,
+    "native_test_marker": "TREE_A25_STATE_OK",
+    "actual_pixel_comparison_occlusion_on_off": {
+      "garden-approach": {
+        "mean_abs_RGB_0to255": 0.36385308159722224,
+        "pixels_rgb_max_delta_gt_30_fraction": 0.0043055555555555555
+      },
+      "garden-overview": {
+        "mean_abs_RGB_0to255": 0.03949616608796296,
+        "pixels_rgb_max_delta_gt_30_fraction": 6.184895833333334e-05
+      },
+      "ground-contact": {
+        "mean_abs_RGB_0to255": 0.3522493489583333,
+        "pixels_rgb_max_delta_gt_30_fraction": 0.006067708333333333
+      },
+      "inside-entry": {
+        "mean_abs_RGB_0to255": 0.00024377893518518517,
+        "pixels_rgb_max_delta_gt_30_fraction": 0.0
+      },
+      "reference-angle": {
+        "mean_abs_RGB_0to255": 0.35104636863425925,
+        "pixels_rgb_max_delta_gt_30_fraction": 0.002634548611111111
+      },
+      "roof-terrace": {
+        "mean_abs_RGB_0to255": 0.0,
+        "pixels_rgb_max_delta_gt_30_fraction": 0.0
+      },
+      "shaded-deck": {
+        "mean_abs_RGB_0to255": 0.12006908275462963,
+        "pixels_rgb_max_delta_gt_30_fraction": 0.0018196614583333333
+      }
+    }
+  },
+  "perf_short_desktop": {
+    "courtyard-eco-unculled": {
+      "min_fps": 18.7925416160834,
+      "median_of_short_view_fps": 23.1760049550299,
+      "max_fps": 28.1496067148072,
+      "mean_of_short_view_fps": 23.075659563484326,
+      "max_p95_ms": 60.745,
+      "mean_submitted_primitives": 2377120.1428571427
+    },
+    "courtyard-eco": {
+      "min_fps": 19.0108827798473,
+      "median_of_short_view_fps": 23.3507101534725,
+      "max_fps": 28.3884850626889,
+      "mean_of_short_view_fps": 23.32632225539603,
+      "max_p95_ms": 57.476,
+      "mean_submitted_primitives": 2263838.4285714286
+    },
+    "courtyard-eco-mobile": {
+      "min_fps": 25.2930836062879,
+      "median_of_short_view_fps": 30.4435086448148,
+      "max_fps": 37.6850453492414,
+      "mean_of_short_view_fps": 31.065766236523196,
+      "max_p95_ms": 42.335,
+      "mean_submitted_primitives": 1661186.142857143
+    },
+    "courtyard-eco-mobile-wide": {
+      "min_fps": 26.9090997157054,
+      "median_of_short_view_fps": 32.9428507425319,
+      "max_fps": 38.3543307313116,
+      "mean_of_short_view_fps": 33.264742303270054,
+      "max_p95_ms": 44.979,
+      "mean_submitted_primitives": 1717497.7142857143
+    },
+    "courtyard-detail-light": {
+      "min_fps": 5.98311117293659,
+      "median_of_short_view_fps": 7.21545232407916,
+      "max_fps": 8.637702578419,
+      "mean_of_short_view_fps": 7.101133583345907,
+      "max_p95_ms": 173.382,
+      "mean_submitted_primitives": 4051372.714285714
+    },
+    "A24 Eco": {
+      "min_fps": 16.3064038509203,
+      "median_of_short_view_fps": 21.4446970748897,
+      "max_fps": 27.6819099410583,
+      "mean_of_short_view_fps": 20.726220861803373,
+      "max_p95_ms": 69.016,
+      "mean_submitted_primitives": 3418504.0
+    },
+    "A24 Detail": {
+      "min_fps": 5.13860817457496,
+      "median_of_short_view_fps": 6.1260733646294,
+      "max_fps": 7.4954989528788,
+      "mean_of_short_view_fps": 6.044622540911237,
+      "max_p95_ms": 198.123,
+      "mean_submitted_primitives": 6768181.857142857
+    }
+  },
+  "mobile_profile": "Actual viewport internal 0.8 scale and two shadow cascades; rendered full-size 1280x720 and 1280x576 20:9 screenshots. Lower detail visibly soft. Not a physical Android test.",
+  "lighting": "Forward+ revised ambient source/energy, actual shadows and contrast compared with washed A24 Detail. Still stylized.",
+  "sustained_rehearsal": {
+    "complete": true,
+    "distance_m": 45.8741281377152,
+    "door_opened_with_E": true,
+    "elapsed_s": 21.364821,
+    "frames": 803,
+    "frames_over_40ms": 15,
+    "grass_lod": {
+      "far_tiles": 12,
+      "frustum_culled_tiles": 324,
+      "last_lod_ms": 3.526,
+      "mesh_stats": {
+        "0-0": {
+          "blades": 1100,
+          "bounds_m": [
+            0.629713773727417,
+            0.0856557264924049,
+            0.624955356121063
+          ],
+          "triangles": 6600
+        },
+        "0-1": {
+          "blades": 460,
+          "bounds_m": [
+            0.623010516166687,
+            0.0856557264924049,
+            0.587413489818573
+          ],
+          "triangles": 1840
+        },
+        "0-2": {
+          "blades": 142,
+          "bounds_m": [
+            0.623015999794006,
+            0.0677556172013283,
+            0.566425502300262
+          ],
+          "triangles": 284
+        },
+        "1-0": {
+          "blades": 1100,
+          "bounds_m": [
+            0.628314733505249,
+            0.084467925131321,
+            0.597725450992584
+          ],
+          "triangles": 6600
+        },
+        "1-1": {
+          "blades": 460,
+          "bounds_m": [
+            0.603569269180298,
+            0.084467925131321,
+            0.588033735752106
+          ],
+          "triangles": 1840
+        },
+        "1-2": {
+          "blades": 142,
+          "bounds_m": [
+            0.586675047874451,
+            0.0670817643404007,
+            0.58217978477478
+          ],
+          "triangles": 284
+        }
+      },
+      "mid_tiles": 4,
+      "near_tiles": 5,
+      "physical_blades_per_m2_near": 4400.0,
+      "stable_tiles": 2654,
+      "triangles": 43768
+    },
+    "internal_scale": 0.800000011920929,
+    "loops": 2,
+    "mean_fps": 37.5851446283854,
+    "median_fps": 38.8470204335327,
+    "output_size": [
+      1600.0,
+      720.0
+    ],
+    "p95_frame_ms": 34.116,
+    "static_memory_bytes": 88341676,
+    "target_s": 20.0,
+    "tree_lod_transitions": 37
+  },
+  "sustained_600s": "pending actual 600-second native desktop-proxy test; rehearsal was only 20s; do not treat as 600s qualification.",
+  "limitations": [
+    "still not hyperreal (sparse canopy, low-detail distant cards, stylized house/ground)",
+    "Eco unscaled below target, optional mobile scale reaches around 30 FPS in short wide views but not all and softens image",
+    "Forward+ remains very slow on Intel UHD",
+    "no physical Android test or production integration, no user acceptance"
+  ],
+  "visual_scores": {
+    "geometry_silhouette": 6,
+    "material_detail": 7,
+    "lighting_integration": 6,
+    "composition_density": 6,
+    "motion_temporal_stability": 6,
+    "platform_fidelity_performance": 5
+  },
+  "next": "Complete 600-second actual input-driven native desktop-proxy sustained test before next candidate; A26 use genuinely dense coastal source tree models, canopy/forest placement and real near/far composition. Preserve visual and physical route, avoid anatomical/species claims on generic assets."
+}

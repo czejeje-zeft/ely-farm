@@ -1,0 +1,524 @@
+[
+  {
+    "original": "courtyard-detail-light/garden-approach.png",
+    "sha256": "c63f34981a5092e0d7bad5f9a1e60233d6e99230f64f5a00cfabd58bceed1613",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail-light/garden-approach.jpg"
+  },
+  {
+    "original": "courtyard-detail-light/garden-overview.png",
+    "sha256": "c2a4c5aab10dd0d45a2c64c17152a740f554f398e42a34c1bc4a8da28ec11063",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail-light/garden-overview.jpg"
+  },
+  {
+    "original": "courtyard-detail-light/ground-contact.png",
+    "sha256": "facb4b838314057f6c23714885f6ccbe2d9c4d396c4cd2d91da6becfc1d9fdc0",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail-light/ground-contact.jpg"
+  },
+  {
+    "original": "courtyard-detail-light/inside-entry.png",
+    "sha256": "7871e3244f67e9435f834a3fd9c7b465231c596839c1b1870501cc1a26622182",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail-light/inside-entry.jpg"
+  },
+  {
+    "original": "courtyard-detail-light/reference-angle.png",
+    "sha256": "1f1a8412f76ed6270fb48b142ea2c17c757091322144dfd1af584497eb6951a4",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail-light/reference-angle.jpg"
+  },
+  {
+    "original": "courtyard-detail-light/roof-terrace.png",
+    "sha256": "2b42001873f1c73e4bf97de37c6194bbddcc0ee966755c2d27d51887b6d10fc2",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail-light/roof-terrace.jpg"
+  },
+  {
+    "original": "courtyard-detail-light/shaded-deck.png",
+    "sha256": "07d6e9ad8752d83a682491c67488f2e8d190e6737e69d36d4544671d1e51aace",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail-light/shaded-deck.jpg"
+  },
+  {
+    "original": "courtyard-eco/garden-approach.png",
+    "sha256": "baa79e3307743c25eca2d5e5f25d797cde134033e4fd93b715b09f4cf33f967c",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/garden-approach.jpg"
+  },
+  {
+    "original": "courtyard-eco/garden-overview.png",
+    "sha256": "952a84bc9b47556e1c4c1831d72d494cf791a02cfcdd4284f726fcc3e2675f43",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/garden-overview.jpg"
+  },
+  {
+    "original": "courtyard-eco/ground-contact.png",
+    "sha256": "2afe9bdeb0971111d8a50fc8d9315db4303ce59034afd52415c94a4d115a713e",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/ground-contact.jpg"
+  },
+  {
+    "original": "courtyard-eco/inside-entry.png",
+    "sha256": "b0ea0b2bdc6083e9922905e78166a83db9f9480c9cbcca9552fcb28df0de1c91",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/inside-entry.jpg"
+  },
+  {
+    "original": "courtyard-eco/reference-angle.png",
+    "sha256": "3c56267b939a3af88afb56c8090e982b3eb87f84bde56935bcf9adf38a69665c",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/reference-angle.jpg"
+  },
+  {
+    "original": "courtyard-eco/roof-terrace.png",
+    "sha256": "22374476e20ecb873ae57556153e7dd6b25c0c3e0e9006574cfda381a99268fe",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/roof-terrace.jpg"
+  },
+  {
+    "original": "courtyard-eco/shaded-deck.png",
+    "sha256": "87a1bd59971b0cd07c2bd15f2706aa8bef6f43b76b6bbe5c84a2c5d6067b162e",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/shaded-deck.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile/garden-approach.png",
+    "sha256": "31eb9989ac11d8940fe33dc9ef4a050ee2552174ebd38f4039108010f7027ede",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-mobile/garden-approach.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile/garden-overview.png",
+    "sha256": "bfdd73662afc3971225285d79741cabcc1e6d1bbc01fbde94a8448b732a23eff",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-mobile/garden-overview.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile/ground-contact.png",
+    "sha256": "33b317f2bf216eb4eacba9b3b3053bdff5164bf646afbd684f824ea650fc42a5",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-mobile/ground-contact.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile/inside-entry.png",
+    "sha256": "2fb5fab2f8f00550f8ee79c6ce72edf178f66138193c7c4f74f1c0058c952f10",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-mobile/inside-entry.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile/reference-angle.png",
+    "sha256": "cb6f0691181fb8db5a6a3972640a7f39530871d177dc3f71fc292339e0e7f4a2",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-mobile/reference-angle.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile/roof-terrace.png",
+    "sha256": "77b2790b5064146dc491f13a94add5aa921825f3db0459bac3e55d24c308b649",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-mobile/roof-terrace.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile/shaded-deck.png",
+    "sha256": "7c2b9406ef7beba200acb64fb40013ae90c3f96babbe02cc96232dbe41348af1",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-mobile/shaded-deck.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile-wide/garden-approach.png",
+    "sha256": "c6388503218969c83ce683f71051ad1634b122ffdcd56e387208eca4c9530a3a",
+    "dimensions": [
+      1280,
+      576
+    ],
+    "jpeg": "courtyard-eco-mobile-wide/garden-approach.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile-wide/garden-overview.png",
+    "sha256": "ef60fd30de09d79d283ae61ee54bee2a04c561b078c71362c0a860580c052796",
+    "dimensions": [
+      1280,
+      576
+    ],
+    "jpeg": "courtyard-eco-mobile-wide/garden-overview.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile-wide/ground-contact.png",
+    "sha256": "b0137ffe0a1c7b20722d573e7cfbc51951f99c8977dd2dec9be510426d5b8fdf",
+    "dimensions": [
+      1280,
+      576
+    ],
+    "jpeg": "courtyard-eco-mobile-wide/ground-contact.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile-wide/inside-entry.png",
+    "sha256": "b8f773e7ceab1755861f249453355ea3734bdc3048b70e849f4115bc8e29d97d",
+    "dimensions": [
+      1280,
+      576
+    ],
+    "jpeg": "courtyard-eco-mobile-wide/inside-entry.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile-wide/reference-angle.png",
+    "sha256": "041601e349eaf371258341735cfe9297016647856a1a44ba0c06bfd2c93f2b18",
+    "dimensions": [
+      1280,
+      576
+    ],
+    "jpeg": "courtyard-eco-mobile-wide/reference-angle.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile-wide/roof-terrace.png",
+    "sha256": "42a5b7b0929dd3961ec332ff185a04f4400562a7d0eda837a11842ca42948d85",
+    "dimensions": [
+      1280,
+      576
+    ],
+    "jpeg": "courtyard-eco-mobile-wide/roof-terrace.jpg"
+  },
+  {
+    "original": "courtyard-eco-mobile-wide/shaded-deck.png",
+    "sha256": "a58000d433063d0394b1f0d91f99f2bc5e712db51686d79da6ceba206d95d280",
+    "dimensions": [
+      1280,
+      576
+    ],
+    "jpeg": "courtyard-eco-mobile-wide/shaded-deck.jpg"
+  },
+  {
+    "original": "courtyard-eco-unculled/garden-approach.png",
+    "sha256": "a2120b6cbd7ad3b7dcae43a4659fa786b33ba38b401c4dd2c252d4db68dfc64f",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-unculled/garden-approach.jpg"
+  },
+  {
+    "original": "courtyard-eco-unculled/garden-overview.png",
+    "sha256": "7f881f96e0e78ca4b02212324be75bf81a0a3fd71f3d46717e9ded422ba66ceb",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-unculled/garden-overview.jpg"
+  },
+  {
+    "original": "courtyard-eco-unculled/ground-contact.png",
+    "sha256": "841bad8742b45aad559b5dd02bee590937f2f5f89e3fbbe7ad8c2a5bdf67370e",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-unculled/ground-contact.jpg"
+  },
+  {
+    "original": "courtyard-eco-unculled/inside-entry.png",
+    "sha256": "dc7e118940696a9a85030ced07d85fd3720c491d0f2bd74e929b8fc18c3fc2c3",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-unculled/inside-entry.jpg"
+  },
+  {
+    "original": "courtyard-eco-unculled/reference-angle.png",
+    "sha256": "385a511942baaba45e86507ef62f8ca3f97a616921ed8dc4903c51da4453c667",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-unculled/reference-angle.jpg"
+  },
+  {
+    "original": "courtyard-eco-unculled/roof-terrace.png",
+    "sha256": "22374476e20ecb873ae57556153e7dd6b25c0c3e0e9006574cfda381a99268fe",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-unculled/roof-terrace.jpg"
+  },
+  {
+    "original": "courtyard-eco-unculled/shaded-deck.png",
+    "sha256": "1e7d4b608935b2ddea43860416de1f40defd871048779f136bd573fefa78dff2",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco-unculled/shaded-deck.jpg"
+  },
+  {
+    "original": "specimens/broadleaf-mid-distance-bark.png",
+    "sha256": "b1897c06db064bd98fd90c0148db93e651f7f17c89713f937d4c5d02f761bf1a",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/broadleaf-mid-distance-bark.jpg"
+  },
+  {
+    "original": "specimens/broadleaf-mid-distance-distance.png",
+    "sha256": "3576901323f4172603409b979b216c25801a7c03a3f5b0b3745919412bcde64f",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/broadleaf-mid-distance-distance.jpg"
+  },
+  {
+    "original": "specimens/broadleaf-mid-distance-quarter.png",
+    "sha256": "345e5604320d4595aece0574d7f564a4b0c86996899f0ce7057d6ad8dd200c5a",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/broadleaf-mid-distance-quarter.jpg"
+  },
+  {
+    "original": "specimens/broadleaf-original-actual-shadow.png",
+    "sha256": "36d4a8c821e0c57c7eae5740a9f3617c4ca97eb251a49ff837c71d87a6d52099",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/broadleaf-original-actual-shadow.jpg"
+  },
+  {
+    "original": "specimens/broadleaf-original-bark.png",
+    "sha256": "019b99d076d32701457e8b7a4ec714cc66d4073506c8ce812a4d05f9bed937e7",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/broadleaf-original-bark.jpg"
+  },
+  {
+    "original": "specimens/broadleaf-original-distance.png",
+    "sha256": "0339188b52e39983eddee4c09e5ff2643bbf06efd046510e9e2be9553068e121",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/broadleaf-original-distance.jpg"
+  },
+  {
+    "original": "specimens/broadleaf-original-quarter.png",
+    "sha256": "d45f67104002a2a3a339102d98f052b680d92f63e35e205f7fbc3e3ff192f6c1",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/broadleaf-original-quarter.jpg"
+  },
+  {
+    "original": "specimens/broadleaf-shadow-actual-shadow.png",
+    "sha256": "29385b92547a048a95e666628688374f4b4136f16bbdaee95cde81eab8699872",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/broadleaf-shadow-actual-shadow.jpg"
+  },
+  {
+    "original": "specimens/broadleaf-shadow-bark.png",
+    "sha256": "7af6cd514fef1a0e67420000481b62512c406df9f633026ff5920772c49ca559",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/broadleaf-shadow-bark.jpg"
+  },
+  {
+    "original": "specimens/broadleaf-shadow-distance.png",
+    "sha256": "3e24d91372099fedab81972868b83d687b77ff1de77aeeda3d7fa7132466eeeb",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/broadleaf-shadow-distance.jpg"
+  },
+  {
+    "original": "specimens/broadleaf-shadow-quarter.png",
+    "sha256": "89570c5c125462bd5a34d742c46e0eb117670741b5fc93b4a9db2c16ffec60ca",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/broadleaf-shadow-quarter.jpg"
+  },
+  {
+    "original": "specimens/jacaranda-mid-distance-bark.png",
+    "sha256": "09ac3736ca924c0904ee87527c5767574b59a91397eec5bb38c94532189b94d4",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/jacaranda-mid-distance-bark.jpg"
+  },
+  {
+    "original": "specimens/jacaranda-mid-distance-distance.png",
+    "sha256": "41db0de2e3800193b15eb11a66c84735face2d6bace0e4b6e78b5b4de8d8c933",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/jacaranda-mid-distance-distance.jpg"
+  },
+  {
+    "original": "specimens/jacaranda-mid-distance-quarter.png",
+    "sha256": "6d1900c7f0d11ef5e279b69699907b862f283dffbfec8cef83ebf5a1d98739f8",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/jacaranda-mid-distance-quarter.jpg"
+  },
+  {
+    "original": "specimens/jacaranda-original-actual-shadow.png",
+    "sha256": "1098fe5baf25b195c8a19302199842e93081d419c236d565c9ac034899496733",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/jacaranda-original-actual-shadow.jpg"
+  },
+  {
+    "original": "specimens/jacaranda-original-bark.png",
+    "sha256": "2587bdd1e51edafb6a5f913a05b2c4ec210e0c7876aca778eec7dcef57f50f97",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/jacaranda-original-bark.jpg"
+  },
+  {
+    "original": "specimens/jacaranda-original-distance.png",
+    "sha256": "44e1255fd4ed9a2c534f93a26f8a16e0becf43384c3bacf19757fc4ee1d99bd1",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/jacaranda-original-distance.jpg"
+  },
+  {
+    "original": "specimens/jacaranda-original-quarter.png",
+    "sha256": "a4059d1a8d9853d08515cba32b5405f7dadf3765e9150c69e4e32af1484fedbd",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/jacaranda-original-quarter.jpg"
+  },
+  {
+    "original": "specimens/jacaranda-shadow-actual-shadow.png",
+    "sha256": "151812cb2010718475f5e688119904468f449f8b540254257114d0b44c81e9c0",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/jacaranda-shadow-actual-shadow.jpg"
+  },
+  {
+    "original": "specimens/jacaranda-shadow-bark.png",
+    "sha256": "59525c28b7d98c4e3b01f07577695cfb13948939a363a0391dbdc0a637eaeae6",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/jacaranda-shadow-bark.jpg"
+  },
+  {
+    "original": "specimens/jacaranda-shadow-distance.png",
+    "sha256": "a9838403cafa4b8bae653e218a44dd222804419e5bc983c957fb894c2592f14b",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/jacaranda-shadow-distance.jpg"
+  },
+  {
+    "original": "specimens/jacaranda-shadow-quarter.png",
+    "sha256": "5c8556536e250329efa1eb62c9f9f1d4b3f27c72c4b329dc42949318089363ed",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/jacaranda-shadow-quarter.jpg"
+  },
+  {
+    "original": "specimens/no-shadow.png",
+    "sha256": "74bccd3c961c6575030e8f1a1ef54b23d3f3fccc2eeb1d099f2e2d9fae5a58cf",
+    "dimensions": [
+      900,
+      675
+    ],
+    "jpeg": "specimens/no-shadow.jpg"
+  }
+]

@@ -43,10 +43,10 @@
       "visual_scores": {
         "geometry_silhouette": 6,
         "material_detail": 7,
-        "lighting_integration": 5,
+        "lighting_integration": 6,
         "composition_density": 6,
         "motion_temporal_stability": 6,
-        "platform_fidelity_performance": 4
+        "platform_fidelity_performance": 5
       },
       "evidence": [
         "qa/quality/M1/eco/approach.png",
@@ -307,11 +307,30 @@
         "qa/quality/M1/grass-a24/courtyard-detail/contact.jpg",
         "qa/quality/M1/grass-a24/courtyard-detail/metrics.json",
         "qa/quality/M1/grass-a24/courtyard-detail/field-metrics.json",
-        "assets/source-grass-a24/manifest.json"
+        "assets/source-grass-a24/manifest.json",
+        "qa/quality/M1/tree-a25/review.json",
+        "qa/quality/M1/tree-a25/actual-render-index.json",
+        "qa/quality/M1/tree-a25/specimens/quarter-contact.jpg",
+        "qa/quality/M1/tree-a25/specimens/distance-contact.jpg",
+        "qa/quality/M1/tree-a25/specimens/actual-shadow-contact.jpg",
+        "qa/quality/M1/tree-a25/specimens/metrics.json",
+        "qa/quality/M1/tree-a25/courtyard-eco/contact.jpg",
+        "qa/quality/M1/tree-a25/courtyard-eco/metrics.json",
+        "qa/quality/M1/tree-a25/courtyard-eco/headless.json",
+        "qa/quality/M1/tree-a25/courtyard-eco/optimization-metrics.json",
+        "qa/quality/M1/tree-a25/courtyard-eco-unculled/metrics.json",
+        "qa/quality/M1/tree-a25/courtyard-eco-mobile/contact.jpg",
+        "qa/quality/M1/tree-a25/courtyard-eco-mobile/metrics.json",
+        "qa/quality/M1/tree-a25/courtyard-eco-mobile-wide/contact.jpg",
+        "qa/quality/M1/tree-a25/courtyard-eco-mobile-wide/metrics.json",
+        "qa/quality/M1/tree-a25/courtyard-detail-light/contact.jpg",
+        "qa/quality/M1/tree-a25/courtyard-detail-light/metrics.json",
+        "qa/quality/M1/tree-a25/sustained-rehearsal/metrics.json",
+        "assets/source-tree-a25/manifest.json"
       ],
-      "next": "A25: preserve the improved A24 lawn; profile actual courtyard bottlenecks with conservative wall occlusion and source-tree distance LOD/shadow-only proxies, real view comparisons and correct Forward+ exposure. Do not trade away visible quality or promote unqualified assets.",
-      "candidate": "A24 physical scan-textured grass and camera-aware courtyard lawn",
-      "review": "A18 actual native tractor controller using independently reviewed CC0 4.345m source, 2.40m wheelbase. Extracted original connected 448-triangle steering rim into measured pivot preserving source geometry; named four wheels rotate only on actual displacement. Real mount/ignition, engine-off immobility, actual acceleration, steering, reverse and collision, stopped exit with collision clearance. Barrier halted center z=3.619m; no fake wheel spin at blockage. Actual CC0 seated clip separately rendered in three views, 163-joint rig. Actual source seat bounds used; analytic two-link hand/ankle alignment to moving rim/footwell, named source wheel rotates; measured native max wrist residual 2.84cm, ankle <1mm at sampled points; first-person split preserves all 28,600 source triangles (7,868 arm + 20,732 body). No actual finger grip IK, suspended vehicle or full traction model. Native GPU actual route 12 events + headless disk parked state roundtrip 13; positional engine PCM peak -36.17dBFS on, settled off -120dBFS. Actual wide 1280x576 two simultaneous InputEventScreenTouch throttle/steer, GUI ignition/POV/exit and camera drag, pause. Short 1280x720 views ~60fps on Intel UHD, no Android device proof. Fixed mount clearing interaction focus; default world/gate/inventory native regression tests pass. Idempotent staging 908 files byte/mtime unchanged, 387 writes skipped, ~3.46s. Visual FAIL: stylized body/cab, visible flat fingers/geometry, artificial test yard, no complete locomotion transitions, no physical mobile proof. A19: 9 original sack/straw/pallet LODs separately rendered twice (18 views each), source photo PBR, actual fibers, revisions. Grain bank 10 x 20 m, six conceptual 20t cells, real shutter and 12 individual transfer controls, paired pallet stacks, 600 randomized transfers conserve four commodities; actual native route 16 events and real GUI save/load/pause. 28.8-48.9 FPS short desktop, no Android. Visual FAIL: uniform industrial panels, synthetic outside, straw source proxy, grain sack repetition. Not promoted. A20: exact 15x20 hay shed and 9 distinct 5x4 bunkers, 160 bale slots, 120 sample bales, separate wet/dry conserved mass. 12 independently revised LODs/24 captures, actual cover locks and animation, 22-step native route, 1200 random actions, persisted seals and stocks, revised ramps after collision error, dynamic 4.5m LOD batches; desktop 28.1-33.8 FPS short. Visual FAIL: repeated straw, unconvincing raw forage, simplistic concrete and surroundings. A19 CI 52150546946 passed. A21: 42 individually rendered animal models (18 rigged LODs retained), documented rejected static/retarget cow and generic sheep, original 18/14-joint Dorper/poultry rig and IK gait; 29-joint source cow bind corrected; actual 206 canonical moving agents, near max 18 rigs, 48 baked far pose meshes; 120-hour simulation and six physical feed deliveries with cross-system conservation. 29.6–33.6 FPS actual short desktop final QA. Visual FAIL: flat white animal coats, repetitive dry ground, poor pose/detail, no Android or integrated world. A20 CI 52151854892 success. A22: 35 independently reviewed GLBs; 116084 retained original Jacaranda leaf components, corrected UV-distortion and alpha-black mip padding. Actual native Eco and Forward+ render and displaced-ground collision routes. Eco 23.7–29.7 FPS and Detail 6.3–8.6 FPS short on Intel UHD. Visual FAIL (stippling, hard density boundary, artificial distant card forest, poor light/composition; mobile unverified). A21 CI 52154709251 passed. A23: 36 individually rendered source LODs (108 real frames), source-hashed 22 flowering clumps, 19 source slate visual pavers, 9 rock accents, 6 real PBR displaced columns with 2–34 mm relief; measured house 17 rooms, 15 doors, 16 windows, 44 furnishings unchanged. 5-step actual native walk and E entry after ramp correction. Actual Eco 16.7–28.1 FPS and Forward+ 5.0–7.6 FPS short on Intel UHD. Visual FAIL: grass alpha stipple, artificial distant cards, washed Detail, not physical Android. A22 CI 52159197624 success. A24: controlled old alpha shaded/unshaded comparison, actual 4K opaque source leaf strips, all 8 derived procedural mesh tile specimens visually reviewed (24 views); 4400 physical curved blades/m² near, folded Detail blades, real wind and camera-frustum culling. Actual optimized isolated Eco 29.8–60.1 FPS, current courtyard Eco 16.3–27.7 FPS compared to pre-optimization 14.9–27.4, Detail integrated 5.1–7.5 FPS on Intel UHD short samples. 2654 stable filtered tile origins; 5-step native route maintains measured house. Visual FAIL: still stylized, distant turf/trees, no sustained or Android test. A23 CI 52161812232 success.",
+      "next": "Complete 600-second actual input-driven native desktop-proxy sustained test before next candidate; A26 use genuinely dense coastal source tree models, canopy/forest placement and real near/far composition. Preserve visual and physical route, avoid anatomical/species claims on generic assets.",
+      "candidate": "A25 source tree distance LOD and calibrated shadow proxy, physical wall occlusion, native mobile proxy",
+      "review": "A18 actual native tractor controller using independently reviewed CC0 4.345m source, 2.40m wheelbase. Extracted original connected 448-triangle steering rim into measured pivot preserving source geometry; named four wheels rotate only on actual displacement. Real mount/ignition, engine-off immobility, actual acceleration, steering, reverse and collision, stopped exit with collision clearance. Barrier halted center z=3.619m; no fake wheel spin at blockage. Actual CC0 seated clip separately rendered in three views, 163-joint rig. Actual source seat bounds used; analytic two-link hand/ankle alignment to moving rim/footwell, named source wheel rotates; measured native max wrist residual 2.84cm, ankle <1mm at sampled points; first-person split preserves all 28,600 source triangles (7,868 arm + 20,732 body). No actual finger grip IK, suspended vehicle or full traction model. Native GPU actual route 12 events + headless disk parked state roundtrip 13; positional engine PCM peak -36.17dBFS on, settled off -120dBFS. Actual wide 1280x576 two simultaneous InputEventScreenTouch throttle/steer, GUI ignition/POV/exit and camera drag, pause. Short 1280x720 views ~60fps on Intel UHD, no Android device proof. Fixed mount clearing interaction focus; default world/gate/inventory native regression tests pass. Idempotent staging 908 files byte/mtime unchanged, 387 writes skipped, ~3.46s. Visual FAIL: stylized body/cab, visible flat fingers/geometry, artificial test yard, no complete locomotion transitions, no physical mobile proof. A19: 9 original sack/straw/pallet LODs separately rendered twice (18 views each), source photo PBR, actual fibers, revisions. Grain bank 10 x 20 m, six conceptual 20t cells, real shutter and 12 individual transfer controls, paired pallet stacks, 600 randomized transfers conserve four commodities; actual native route 16 events and real GUI save/load/pause. 28.8-48.9 FPS short desktop, no Android. Visual FAIL: uniform industrial panels, synthetic outside, straw source proxy, grain sack repetition. Not promoted. A20: exact 15x20 hay shed and 9 distinct 5x4 bunkers, 160 bale slots, 120 sample bales, separate wet/dry conserved mass. 12 independently revised LODs/24 captures, actual cover locks and animation, 22-step native route, 1200 random actions, persisted seals and stocks, revised ramps after collision error, dynamic 4.5m LOD batches; desktop 28.1-33.8 FPS short. Visual FAIL: repeated straw, unconvincing raw forage, simplistic concrete and surroundings. A19 CI 52150546946 passed. A21: 42 individually rendered animal models (18 rigged LODs retained), documented rejected static/retarget cow and generic sheep, original 18/14-joint Dorper/poultry rig and IK gait; 29-joint source cow bind corrected; actual 206 canonical moving agents, near max 18 rigs, 48 baked far pose meshes; 120-hour simulation and six physical feed deliveries with cross-system conservation. 29.6–33.6 FPS actual short desktop final QA. Visual FAIL: flat white animal coats, repetitive dry ground, poor pose/detail, no Android or integrated world. A20 CI 52151854892 success. A22: 35 independently reviewed GLBs; 116084 retained original Jacaranda leaf components, corrected UV-distortion and alpha-black mip padding. Actual native Eco and Forward+ render and displaced-ground collision routes. Eco 23.7–29.7 FPS and Detail 6.3–8.6 FPS short on Intel UHD. Visual FAIL (stippling, hard density boundary, artificial distant card forest, poor light/composition; mobile unverified). A21 CI 52154709251 passed. A23: 36 individually rendered source LODs (108 real frames), source-hashed 22 flowering clumps, 19 source slate visual pavers, 9 rock accents, 6 real PBR displaced columns with 2–34 mm relief; measured house 17 rooms, 15 doors, 16 windows, 44 furnishings unchanged. 5-step actual native walk and E entry after ramp correction. Actual Eco 16.7–28.1 FPS and Forward+ 5.0–7.6 FPS short on Intel UHD. Visual FAIL: grass alpha stipple, artificial distant cards, washed Detail, not physical Android. A22 CI 52159197624 success. A24: controlled old alpha shaded/unshaded comparison, actual 4K opaque source leaf strips, all 8 derived procedural mesh tile specimens visually reviewed (24 views); 4400 physical curved blades/m² near, folded Detail blades, real wind and camera-frustum culling. Actual optimized isolated Eco 29.8–60.1 FPS, current courtyard Eco 16.3–27.7 FPS compared to pre-optimization 14.9–27.4, Detail integrated 5.1–7.5 FPS on Intel UHD short samples. 2654 stable filtered tile origins; 5-step native route maintains measured house. Visual FAIL: still stylized, distant turf/trees, no sustained or Android test. A23 CI 52161812232 success. A25: four source tree derivatives, measured actual shadow coverage ratios 100.6%/89.3%, IoU 0.800/0.746 after rejecting too-sparse first proxy; stable distance hysteresis and 106 conservative opaque occluders, mathematically no opening overlap; real input route, near/far tree changes. Unscaled Eco 19.0–28.4 FPS; optional 0.8-scale/two-cascade mobile proxy wide 26.9–38.4 FPS; Detail 6.0–8.6 FPS short. Actual 20-second rehearsal median ~38.8FPS p95 34.1ms, not 600s. A24 CI 52163847053 success. Visual FAIL.",
       "technical": "Isolated native route actual audio event counts metal 7 wood 1, captured 350208 frames, peak -20.57dBFS; same gate clip at 1.25m peak -15.05 and far 40m silent at -120, clear real positional attenuation. World inventory 1 dirt/4 metal events, peak -25.65; gateway 19 gravel/2 gate events, peak -21.04, no audio events while blocked. World GPU short 30FPS cap Eco, not Android, camera-local arm bobs by actual velocity. Combined world headless and default world regression pass. A13 Native Ely Farm builds run 52134833792 success. A14 sources/QA remain opt-in; no production approval.",
       "history": [
         {
@@ -821,6 +840,40 @@
             "qa/quality/M1/courtyard-a23/hdr-comparison.jpg",
             "assets/source-courtyard-a23/manifest.json"
           ]
+        },
+        {
+          "candidate": "A24 physical grass",
+          "commit": "8dbc37b38c136cfe627af1f2b5addf62d20ba02e",
+          "visual_scores": {
+            "geometry_silhouette": 6,
+            "material_detail": 7,
+            "lighting_integration": 5,
+            "composition_density": 6,
+            "motion_temporal_stability": 6,
+            "platform_fidelity_performance": 4
+          },
+          "review": " frames), source-hashed 22 flowering clumps, 19 source slate visual pavers, 9 rock accents, 6 real PBR displaced columns with 2–34 mm relief; measured house 17 rooms, 15 doors, 16 windows, 44 furnishings unchanged. 5-step actual native walk and E entry after ramp correction. Actual Eco 16.7–28.1 FPS and Forward+ 5.0–7.6 FPS short on Intel UHD. Visual FAIL: grass alpha stipple, artificial distant cards, washed Detail, not physical Android. A22 CI 52159197624 success. A24: controlled old alpha shaded/unshaded comparison, actual 4K opaque source leaf strips, all 8 derived procedural mesh tile specimens visually reviewed (24 views); 4400 physical curved blades/m² near, folded Detail blades, real wind and camera-frustum culling. Actual optimized isolated Eco 29.8–60.1 FPS, current courtyard Eco 16.3–27.7 FPS compared to pre-optimization 14.9–27.4, Detail integrated 5.1–7.5 FPS on Intel UHD short samples. 2654 stable filtered tile origins; 5-step native route maintains measured house. Visual FAIL: still stylized, distant turf/trees, no sustained or Android test. A23 CI 52161812232 success.",
+          "evidence": [
+            "qa/quality/M1/grass-a24/review.json",
+            "qa/quality/M1/grass-a24/diagnostic.json",
+            "qa/quality/M1/grass-a24/actual-render-index.json",
+            "qa/quality/M1/grass-a24/specimens/contact.jpg",
+            "qa/quality/M1/grass-a24/specimens/metrics.json",
+            "qa/quality/M1/grass-a24/eco/contact.jpg",
+            "qa/quality/M1/grass-a24/eco/metrics.json",
+            "qa/quality/M1/grass-a24/eco/headless.json",
+            "qa/quality/M1/grass-a24/detail/contact.jpg",
+            "qa/quality/M1/grass-a24/detail/metrics.json",
+            "qa/quality/M1/grass-a24/courtyard-initial/metrics.json",
+            "qa/quality/M1/grass-a24/courtyard-eco/contact.jpg",
+            "qa/quality/M1/grass-a24/courtyard-eco/metrics.json",
+            "qa/quality/M1/grass-a24/courtyard-eco/field-metrics.json",
+            "qa/quality/M1/grass-a24/courtyard-eco/headless.json",
+            "qa/quality/M1/grass-a24/courtyard-detail/contact.jpg",
+            "qa/quality/M1/grass-a24/courtyard-detail/metrics.json",
+            "qa/quality/M1/grass-a24/courtyard-detail/field-metrics.json",
+            "assets/source-grass-a24/manifest.json"
+          ]
         }
       ]
     },
@@ -1103,5 +1156,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "M1 A24: opaque physical source lawn, visible black-speckle reduction and frustum optimization; actual both courtyard routes; visual/perf FAIL; A25 scene occlusion and tree shadow proxies."
+  "last_checkpoint": "M1 A25: validated source shadow proxies, conservative wall occlusion, short optional mobile profile and 20s native rehearsal. 600s actual desktop-proxy route pending, visual FAIL; A26 genuinely dense canopy sources next."
 }

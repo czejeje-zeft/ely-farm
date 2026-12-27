@@ -103,6 +103,11 @@ jobs:
           timeout 180 "$godot" --headless --path native res://grass_a24_courtyard_lab.tscn | tee "$RUNNER_TEMP/grass-courtyard.txt"
           grep -q 'COURTYARD_A23_ROUTE_OK' "$RUNNER_TEMP/grass-courtyard.txt"
           ! grep -E 'SCRIPT ERROR|Parse Error' "$RUNNER_TEMP/grass-geometry.txt" "$RUNNER_TEMP/grass-route.txt" "$RUNNER_TEMP/grass-courtyard.txt"
+          timeout 180 "$godot" --headless --path native --script res://test_tree_a25_state.gd -- --courtyard-play | tee "$RUNNER_TEMP/tree-state.txt"
+          grep -q 'TREE_A25_STATE_OK' "$RUNNER_TEMP/tree-state.txt"
+          timeout 180 "$godot" --headless --path native res://tree_a25_courtyard_lab.tscn | tee "$RUNNER_TEMP/tree-route.txt"
+          grep -q 'COURTYARD_A23_ROUTE_OK' "$RUNNER_TEMP/tree-route.txt"
+          ! grep -E 'SCRIPT ERROR|Parse Error' "$RUNNER_TEMP/tree-state.txt" "$RUNNER_TEMP/tree-route.txt"
           python tools/check-quality-gate.py
       - name: Export native Windows application
         shell: bash
