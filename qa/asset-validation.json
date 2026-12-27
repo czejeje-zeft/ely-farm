@@ -1,0 +1,139 @@
+{
+  "validated_glbs": [
+    {
+      "name": "bamboo_apus.glb",
+      "size": 13916560,
+      "meshes": 1,
+      "nodes": 1
+    },
+    {
+      "name": "bamboo_petung.glb",
+      "size": 8947472,
+      "meshes": 1,
+      "nodes": 1
+    },
+    {
+      "name": "banana_kepok_photo_v3.glb",
+      "size": 7279708,
+      "meshes": 292,
+      "nodes": 292
+    },
+    {
+      "name": "banana_raja_photo_v3.glb",
+      "size": 7744828,
+      "meshes": 330,
+      "nodes": 330
+    },
+    {
+      "name": "dragonfruit.glb",
+      "size": 1635864,
+      "meshes": 3,
+      "nodes": 3
+    },
+    {
+      "name": "farm_solar_rack_4x5_v2_lod1.glb",
+      "size": 2966464,
+      "meshes": 10,
+      "nodes": 10
+    },
+    {
+      "name": "garage_private_13x9_v2_1024px.glb",
+      "size": 8981540,
+      "meshes": 13,
+      "nodes": 13
+    },
+    {
+      "name": "greenhouse_tropical_detail_v2.glb",
+      "size": 25196956,
+      "meshes": 8,
+      "nodes": 8
+    },
+    {
+      "name": "house_L_207_furnished_assembly_v9_768px.glb",
+      "size": 54296412,
+      "meshes": 349,
+      "nodes": 768
+    },
+    {
+      "name": "lawn_bermuda_trimmed_v6_lod2.glb",
+      "size": 2547812,
+      "meshes": 5,
+      "nodes": 5
+    },
+    {
+      "name": "mango_compact_dense_canopy_v5_lod1.glb",
+      "size": 35900116,
+      "meshes": 5,
+      "nodes": 5
+    },
+    {
+      "name": "papaya_photo_v4.glb",
+      "size": 18748408,
+      "meshes": 171,
+      "nodes": 171
+    },
+    {
+      "name": "sago_metroxylon_botanical_v2.glb",
+      "size": 17911016,
+      "meshes": 8,
+      "nodes": 8
+    },
+    {
+      "name": "straw_bale_rectangular_lod1.glb",
+      "size": 5958520,
+      "meshes": 8,
+      "nodes": 8
+    },
+    {
+      "name": "vehicle_family_7seat_lod2_v2.glb",
+      "size": 10497676,
+      "meshes": 9,
+      "nodes": 12
+    },
+    {
+      "name": "vehicle_farm_tractor_custom_v2.glb",
+      "size": 858464,
+      "meshes": 21,
+      "nodes": 25
+    },
+    {
+      "name": "vehicle_offroad_hero_v2.glb",
+      "size": 5009204,
+      "meshes": 3,
+      "nodes": 7
+    },
+    {
+      "name": "vehicle_sedan_hero_v2.glb",
+      "size": 3810076,
+      "meshes": 3,
+      "nodes": 6
+    },
+    {
+      "name": "vehicle_sportbike_hero_v2.glb",
+      "size": 3603644,
+      "meshes": 6,
+      "nodes": 6
+    },
+    {
+      "name": "vehicle_touring_hero_v2.glb",
+      "size": 3687264,
+      "meshes": 6,
+      "nodes": 6
+    },
+    {
+      "name": "vehicle_trail_hero_v2.glb",
+      "size": 3359764,
+      "meshes": 6,
+      "nodes": 6
+    },
+    {
+      "name": "vehicle_vario_style_custom_v3.glb",
+      "size": 2015588,
+      "meshes": 34,
+      "nodes": 34
+    }
+  ],
+  "count": 22,
+  "bytes": 244873356,
+  "scope": "header, JSON, self-contained assets, under 100 MB, runtime filename reference; not visual validation"
+}

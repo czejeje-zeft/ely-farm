@@ -1,0 +1,17 @@
+# Estate visualization
+The 10 ha Rev07 plan, area totals, plant point CSV data and crop-cell locations are carried forward unchanged. This is a conceptual visual model, not a surveyed site or construction plan. 
+V4 replaces the empty visual presentation with a more mature garden court (L-shaped deck, green lawn, flower border, pergola), denser mature canopies, planted agricultural rows, greenhouse truss/frame, translucent roof and side film, and farm building details. 
+- Three.js retains the existing orbit, camera controls, zone names and 2D plan. Photo mode displays images rendered from the same conceptual geometry, not real site photography.
+- New CC0 botanical visual stand-ins: island_tree_01, jacaranda_tree, flower_gazania, flower_ursinia and nettle_plant from Poly Haven. Groundcovers and plant geometry are illustrative; exact taxonomic plants and quantities are in Rev07 data, not guaranteed by visual assets. Supplemental home-court flowers depict ornamental landscaping within the existing home allocation.
+- Packed browser foliage uses simplified geometry and distant ray-traced transparent impostors. Offline Cycles renders use denser cropped plant geometry; photographic textures and HDR lighting. Crop leaves are curved modeled surfaces with a procedural leaf material. 
+- Real-time WebGL2 requires device GPU support. Compatibility rendering is intentionally schematic; the cloud browser's GPU is disabled. Visual realism and device performance cannot be certified by source-level smoke tests alone.
+- Renderer: regenerate scene via `cd .. && python estate3d/export_scene.py && node estate3d/export_scene.mjs`, then `cd estate3d && ESTATE_RENDER_MODE=house blender -b -t 8 -P render_photo.py`. Asset preparation scripts pack botanical meshes; the original CC0 GLTF sources are fetched to a temporary local cache. 
+
+## V5 — rebuilt architectural assets
+- Original house (207 m² L footprint), four 10 × 25 m greenhouses, production buildings, sheds, silage, machinery, and animal facilities rebuilt as purpose-made physically textured GLB geometry. Actual animal and botanical meshes replace prior schematic substitutes. The two supplementary shade trees are ornamental within the existing residential allocation; Rev07 map, data and land-use allocations are unchanged.
+- Offline renders use Cycles; the house and greenhouse study cameras are generated from the same architectural source modules with local landscape context and higher-quality materials. The other seven views are from the full estate scene. They are visualization renders, not site photographs.
+- Credits are provided in dist/credits-v5.html. Cow, sheep, hen, duck, goose, turkey, tractor, banana, bamboo, palm and maize models are visual stand-ins and not breed or taxonomic certifications.
+- Fourteen meshopt-compressed GLB files were decoded by the actual Three.js GLTFLoader in a Node test with image-decoding stubs. This validates geometry import but not WebGL rendering, GPU speed or Android compatibility. Software fallback remains schematic and explicitly labeled.
+- Rebuild originals are in the adjacent estate-v5-source/raw-models directory of this workspace. Source mesh authoring/normalization scripts: arch_v5.py, farm_v5.py, normalize_assets_v5.py, terrain_v5.py, pack_v5_delivery.py.
+
+The feed-bank gallery uses a focused architectural detail render; nearby tree positions and the plot texture are retained, but distant crop meshes are not loaded in that view.

@@ -1,0 +1,12 @@
+# Large intermediate model/export files are not website deployment assets
+Estate-Visual.blend*
+scene-photo.json
+render-photo.log
+render-estate.log
+
+tree-sites.json
+
+furniture-sites.json
+__pycache__/
+
+flower-sites.json

@@ -1,0 +1,19 @@
+Photographic textures and HDRI: Poly Haven, https://polyhaven.com/license (CC0).
+Asset IDs: grass_ground, brown_mud_02, gravel_road, wood_plank_wall, stone_wall_02, corrugated_iron_02, asphalt_02, kloofendal_48d_partly_cloudy_puresky.
+The locally generated estate terrain blends these photographs with the Rev07 planting mask. Foliage and water microtextures are procedural.
+Additional models and materials from Poly Haven (CC0): island_tree_02, tree_small_02, grass_bermuda_01, fern_02, rock_moss_set_01, leafy_grass, stacked_stone_wall, oak_wood_planks. Browser tree and turf meshes are derived with lower polygon counts; photographic tree impostors are Cycles renders of these models. Botanical models are visual stand-ins, not exact taxonomic species. https://polyhaven.com/license
+Furniture: outdoor_table_chair_set_01, modern_arm_chair_01, sofa_02, modern_coffee_table_01 and potted_plant_04. Surrounding terrain and turf textures synthesized from the CC0 tree crowns and photographic leaves. All illustrative, never a surveyed aerial photo.
+Blooming groundcover model: periwinkle_plant (CC0), a visual flowering-plant stand-in for selected ornamental species. Denoised Cycles renders with Intel Open Image Denoise.
+
+V4 dense canopy and mixed ornamental assets: island_tree_01, jacaranda_tree, flower_gazania, flower_ursinia, nettle_plant, CC0 Poly Haven. Stand-ins depict mature canopy and planted beds; never species verification. Greenhouse film, frames and crop leaf geometry are modeled directly.
+
+
+V5 assets — modified, scaled and optimized; see source licenses.
+Cow — Josué Boisvert — https://sketchfab.com/3d-models/cow-99d333e3b4e4470a8d7d38436489c001 — http://creativecommons.org/licenses/by/4.0/
+Tractor — sheldon.bean — https://sketchfab.com/3d-models/tractor-e9e844f2f9364044a181ce8f38a83dc3 — http://creativecommons.org/licenses/by/4.0/
+Banana Plant — evolveduk — https://sketchfab.com/3d-models/banana-plant-85695b82c7ba4b3497a663616cc3bf25 — http://creativecommons.org/licenses/by/4.0/
+Bamboo — arthur — https://sketchfab.com/3d-models/bamboo-b2e6f889630e4ab593376a151836a3e1 — http://creativecommons.org/licenses/by/4.0/
+Palm Tree — Surya — https://sketchfab.com/3d-models/palm-tree-b9922dd105ee4536b9ca983c26f58e66 — http://creativecommons.org/licenses/by/4.0/
+Maize Corn Plant — gilles.schaeck — https://sketchfab.com/3d-models/maize-corn-plant-5fd3b104d8104519b061469c365d4974 — http://creativecommons.org/licenses/by/4.0/
+Vinish.Dev — https://vinish.dev/free-3d-models/premium-farm-animals-and-pets — CC BY 4.0, derived bird meshes.
+AmbientCG Grass005 — https://ambientcg.com/a/Grass005 — CC0

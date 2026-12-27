@@ -1,0 +1,5 @@
+exec(open('prepare_assets.py').read().split("d,acc,p=load('island_tree_02')")[0])
+d,acc,p=load('periwinkle_plant');pr=d['meshes'][0]['primitives'][0];v,n,u,idx,tex=mesh('periwinkle_plant',pr,d,p,acc);save('flower',[(v,n,u,idx.ravel(),tex)])
+f=out/tex[0];im=Image.open(f).convert('RGB');a=np.asarray(im);al=np.clip((a.max(2).astype(float)-9)*14,0,255).astype('uint8')
+Image.fromarray(np.dstack([a,al])).save(f.with_suffix('.png'),optimize=True)
+j=out/'flower.json';d=json.loads(j.read_text());d[0]['textures'][0]=f.with_suffix('.png').name;j.write_text(json.dumps(d))

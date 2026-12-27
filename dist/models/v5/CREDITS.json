@@ -1,0 +1,110 @@
+{
+  "cow": {
+    "uid": "99d333e3b4e4470a8d7d38436489c001",
+    "name": "Cow",
+    "license": {
+      "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+      "label": "CC Attribution",
+      "fullName": "Creative Commons Attribution",
+      "requirements": "Author must be credited. Commercial use is allowed.",
+      "url": "http://creativecommons.org/licenses/by/4.0/",
+      "slug": "by"
+    },
+    "faces": 2454,
+    "description": "White cow with brown patches. Mhoo sound not yet implemented. Tornado-able.\nUpdated textures (Normal/Roughness) by [Thunder](https://sketchfab.com/thunderpwn)",
+    "thumb": "https://media.sketchfab.com/models/99d333e3b4e4470a8d7d38436489c001/thumbnails/c7a3e34edbee43a2bbdf43dcd9f25f2c/4bc237890e1c464283ad4cfd82582890.jpeg",
+    "path": "glbs/000-042/99d333e3b4e4470a8d7d38436489c001.glb",
+    "user": "Josu\u00e9 Boisvert",
+    "url": "https://sketchfab.com/3d-models/cow-99d333e3b4e4470a8d7d38436489c001"
+  },
+  "tractor": {
+    "uid": "e9e844f2f9364044a181ce8f38a83dc3",
+    "name": "Tractor",
+    "license": {
+      "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+      "label": "CC Attribution",
+      "fullName": "Creative Commons Attribution",
+      "requirements": "Author must be credited. Commercial use is allowed.",
+      "url": "http://creativecommons.org/licenses/by/4.0/",
+      "slug": "by"
+    },
+    "faces": 69050,
+    "description": "Old Model/Texture that I never uploaded from a few years ago",
+    "thumb": "https://media.sketchfab.com/models/e9e844f2f9364044a181ce8f38a83dc3/thumbnails/3343187b789d4bf1b2721f6fddb92c2c/53a1c5cc90954876a0778050e7efba87.jpeg",
+    "path": "glbs/000-050/e9e844f2f9364044a181ce8f38a83dc3.glb",
+    "user": "sheldon.bean",
+    "url": "https://sketchfab.com/3d-models/tractor-e9e844f2f9364044a181ce8f38a83dc3"
+  },
+  "banana": {
+    "category": "banana",
+    "uid": "85695b82c7ba4b3497a663616cc3bf25",
+    "name": "Banana Plant",
+    "license": {
+      "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+      "label": "CC Attribution",
+      "fullName": "Creative Commons Attribution",
+      "requirements": "Author must be credited. Commercial use is allowed.",
+      "url": "http://creativecommons.org/licenses/by/4.0/",
+      "slug": "by"
+    },
+    "user": "evolveduk",
+    "url": "https://sketchfab.com/3d-models/banana-plant-85695b82c7ba4b3497a663616cc3bf25",
+    "path": "glbs/000-041/85695b82c7ba4b3497a663616cc3bf25.glb",
+    "faces": 4402,
+    "thumb_file": "85695b82c7ba4b3497a663616cc3bf25.jpg"
+  },
+  "bamboo": {
+    "category": "bamboo",
+    "uid": "b2e6f889630e4ab593376a151836a3e1",
+    "name": "Bamboo",
+    "license": {
+      "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+      "label": "CC Attribution",
+      "fullName": "Creative Commons Attribution",
+      "requirements": "Author must be credited. Commercial use is allowed.",
+      "url": "http://creativecommons.org/licenses/by/4.0/",
+      "slug": "by"
+    },
+    "user": "arthur",
+    "url": "https://sketchfab.com/3d-models/bamboo-b2e6f889630e4ab593376a151836a3e1",
+    "path": "glbs/000-133/b2e6f889630e4ab593376a151836a3e1.glb",
+    "faces": 177282,
+    "thumb_file": "b2e6f889630e4ab593376a151836a3e1.jpg"
+  },
+  "palm": {
+    "category": "palm",
+    "uid": "b9922dd105ee4536b9ca983c26f58e66",
+    "name": "Palm Tree",
+    "license": {
+      "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+      "label": "CC Attribution",
+      "fullName": "Creative Commons Attribution",
+      "requirements": "Author must be credited. Commercial use is allowed.",
+      "url": "http://creativecommons.org/licenses/by/4.0/",
+      "slug": "by"
+    },
+    "user": "Surya",
+    "url": "https://sketchfab.com/3d-models/palm-tree-b9922dd105ee4536b9ca983c26f58e66",
+    "path": "glbs/000-146/b9922dd105ee4536b9ca983c26f58e66.glb",
+    "faces": 3532,
+    "thumb_file": "b9922dd105ee4536b9ca983c26f58e66.jpg"
+  },
+  "corn": {
+    "category": "corn",
+    "uid": "5fd3b104d8104519b061469c365d4974",
+    "name": "Maize Corn Plant",
+    "license": {
+      "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+      "label": "CC Attribution",
+      "fullName": "Creative Commons Attribution",
+      "requirements": "Author must be credited. Commercial use is allowed.",
+      "url": "http://creativecommons.org/licenses/by/4.0/",
+      "slug": "by"
+    },
+    "user": "gilles.schaeck",
+    "url": "https://sketchfab.com/3d-models/maize-corn-plant-5fd3b104d8104519b061469c365d4974",
+    "path": "glbs/000-137/5fd3b104d8104519b061469c365d4974.glb",
+    "faces": 3108,
+    "thumb_file": "5fd3b104d8104519b061469c365d4974.jpg"
+  }
+}
