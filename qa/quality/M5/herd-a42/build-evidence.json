@@ -1,0 +1,26 @@
+{
+  "ci_run": 52190512725,
+  "commit": "10e7014dfbaa6235eee9ed27956d0303bf64de0f",
+  "job": 161388879354,
+  "conclusion": "success",
+  "native_dependency_check": "PASS",
+  "headless_new_continue": "PASS",
+  "apk_signature_and_package_check": "PASS",
+  "artifacts": [
+    {
+      "name": "Windows",
+      "id": 18007913942,
+      "bytes": 317944450,
+      "archive_digest": "sha256:a45c7333d5faa1f7c6d050d74d69b886c5eaf95068828066e4a20dab7ca2eada"
+    },
+    {
+      "name": "Android",
+      "id": 18009380024,
+      "bytes": 303677473,
+      "archive_digest": "sha256:50bffcb5def4a5804662d62f8a3181642db3902355968811e9f82be4c06f5a98"
+    }
+  ],
+  "physical_android": false,
+  "visual_acceptance": "FAIL",
+  "expires_utc": "2027-01-03"
+}
