@@ -1,0 +1,50 @@
+{
+  "gross_area_m2": 207,
+  "room_count": 17,
+  "connected_graph": [
+    "access",
+    "bakery",
+    "bath",
+    "bed2",
+    "bed3",
+    "ensuite",
+    "hall",
+    "kitchen",
+    "laundry",
+    "library",
+    "linen",
+    "living",
+    "master",
+    "office",
+    "outside",
+    "rooftop",
+    "service",
+    "stairs",
+    "workshop"
+  ],
+  "open_door_floor_navigation_radius_m": 0.3,
+  "open_door_reachable_rooms": {
+    "master": true,
+    "ensuite": true,
+    "bed2": true,
+    "bed3": true,
+    "office": true,
+    "hall": true,
+    "living": true,
+    "library": true,
+    "bath": true,
+    "linen": true,
+    "access": true,
+    "kitchen": true,
+    "bakery": true,
+    "service": true,
+    "workshop": true,
+    "laundry": true,
+    "stairs": true
+  },
+  "wall_thickness_m": [
+    0.13,
+    0.2
+  ],
+  "warning": "2D open-door clearance only, stair slope and physical door swing require actual native test; not building code certification."
+}

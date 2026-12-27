@@ -1,0 +1,92 @@
+{
+	"actual-cutaway": {
+		"fps_mean": 33.5881178674232,
+		"height": 720,
+		"primitives": 1071066,
+		"width": 1280
+	},
+	"bakery": {
+		"fps_mean": 35.7537425229986,
+		"height": 720,
+		"primitives": 2044591,
+		"width": 1280
+	},
+	"bedroom-2": {
+		"fps_mean": 40.3491004168062,
+		"height": 720,
+		"primitives": 1466829,
+		"width": 1280
+	},
+	"bedroom-3": {
+		"fps_mean": 42.3615729699275,
+		"height": 720,
+		"primitives": 1233670,
+		"width": 1280
+	},
+	"courtyard-exterior": {
+		"fps_mean": 21.615109826373,
+		"height": 720,
+		"primitives": 2648385,
+		"width": 1280
+	},
+	"front-entry": {
+		"fps_mean": 36.2532507081468,
+		"height": 720,
+		"primitives": 1426055,
+		"width": 1280
+	},
+	"kitchen": {
+		"fps_mean": 30.2017476744654,
+		"height": 720,
+		"primitives": 1493776,
+		"width": 1280
+	},
+	"library": {
+		"fps_mean": 27.7211547524224,
+		"height": 720,
+		"primitives": 1862026,
+		"width": 1280
+	},
+	"living-dining": {
+		"fps_mean": 40.9400378558883,
+		"height": 720,
+		"primitives": 1042628,
+		"width": 1280
+	},
+	"living-toward-kitchen": {
+		"fps_mean": 27.3219067047959,
+		"height": 720,
+		"primitives": 1377143,
+		"width": 1280
+	},
+	"master-bedroom": {
+		"fps_mean": 40.3995787670587,
+		"height": 720,
+		"primitives": 1709954,
+		"width": 1280
+	},
+	"office": {
+		"fps_mean": 43.5270869061817,
+		"height": 720,
+		"primitives": 717170,
+		"width": 1280
+	},
+	"rooftop": {
+		"fps_mean": 33.7693329431099,
+		"height": 720,
+		"primitives": 1739292,
+		"width": 1280
+	},
+	"shared-bath": {
+		"fps_mean": 35.5184269599068,
+		"height": 720,
+		"primitives": 1069367,
+		"width": 1280
+	},
+	"workshop": {
+		"fps_mean": 46.5677257719765,
+		"height": 720,
+		"primitives": 666000,
+		"width": 1280
+	}
+}

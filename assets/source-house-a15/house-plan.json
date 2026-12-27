@@ -1,0 +1,1941 @@
+{
+  "version": "A15",
+  "title": "Courtyard L-house measured interior candidate",
+  "origin_canonical": [
+    122,
+    26
+  ],
+  "footprint_rects": [
+    [
+      0,
+      0,
+      15,
+      9
+    ],
+    [
+      7,
+      9,
+      8,
+      9
+    ]
+  ],
+  "wall_height": 2.8,
+  "floor_level": 0.12,
+  "roof_level": 3.1,
+  "rooms": [
+    {
+      "id": "master",
+      "name": "Master bedroom",
+      "rects": [
+        [
+          1.8,
+          0,
+          2.8,
+          2.2
+        ],
+        [
+          0,
+          2.2,
+          4.6,
+          1.8
+        ]
+      ],
+      "category": "private",
+      "gross_m2": 14.44
+    },
+    {
+      "id": "ensuite",
+      "name": "Private ensuite",
+      "rects": [
+        [
+          0,
+          0,
+          1.8,
+          2.2
+        ]
+      ],
+      "category": "wet",
+      "gross_m2": 3.96
+    },
+    {
+      "id": "bed2",
+      "name": "Bedroom 2",
+      "rects": [
+        [
+          4.6,
+          0,
+          3.4,
+          4
+        ]
+      ],
+      "category": "private",
+      "gross_m2": 13.6
+    },
+    {
+      "id": "bed3",
+      "name": "Bedroom 3",
+      "rects": [
+        [
+          8,
+          0,
+          3.4,
+          4
+        ]
+      ],
+      "category": "private",
+      "gross_m2": 13.6
+    },
+    {
+      "id": "office",
+      "name": "Office",
+      "rects": [
+        [
+          11.4,
+          0,
+          3.6,
+          4
+        ]
+      ],
+      "category": "private",
+      "gross_m2": 14.4
+    },
+    {
+      "id": "hall",
+      "name": "Bedroom hall",
+      "rects": [
+        [
+          0,
+          4,
+          15,
+          1.35
+        ]
+      ],
+      "category": "circulation",
+      "gross_m2": 20.25
+    },
+    {
+      "id": "living",
+      "name": "Living + dining",
+      "rects": [
+        [
+          0,
+          5.35,
+          8.5,
+          3.65
+        ]
+      ],
+      "category": "public",
+      "gross_m2": 31.02
+    },
+    {
+      "id": "library",
+      "name": "Library",
+      "rects": [
+        [
+          8.5,
+          5.35,
+          3.2,
+          3.65
+        ]
+      ],
+      "category": "public",
+      "gross_m2": 11.68
+    },
+    {
+      "id": "bath",
+      "name": "Shared bathroom",
+      "rects": [
+        [
+          11.7,
+          5.35,
+          2.1,
+          2.65
+        ]
+      ],
+      "category": "wet",
+      "gross_m2": 5.57
+    },
+    {
+      "id": "linen",
+      "name": "Linen storage",
+      "rects": [
+        [
+          11.7,
+          8,
+          2.1,
+          1
+        ]
+      ],
+      "category": "support",
+      "gross_m2": 2.1
+    },
+    {
+      "id": "access",
+      "name": "Service access",
+      "rects": [
+        [
+          13.8,
+          5.35,
+          1.2,
+          3.65
+        ]
+      ],
+      "category": "circulation",
+      "gross_m2": 4.38
+    },
+    {
+      "id": "kitchen",
+      "name": "Main kitchen",
+      "rects": [
+        [
+          7,
+          9,
+          3.5,
+          4.2
+        ]
+      ],
+      "category": "food",
+      "gross_m2": 14.7
+    },
+    {
+      "id": "bakery",
+      "name": "Separate bakery",
+      "rects": [
+        [
+          10.5,
+          9,
+          3.2,
+          4.2
+        ]
+      ],
+      "category": "food",
+      "gross_m2": 13.44
+    },
+    {
+      "id": "service",
+      "name": "Service hall",
+      "rects": [
+        [
+          13.7,
+          9,
+          1.3,
+          4.2
+        ],
+        [
+          7,
+          13.2,
+          6.7,
+          1.2
+        ]
+      ],
+      "category": "circulation",
+      "gross_m2": 13.5
+    },
+    {
+      "id": "workshop",
+      "name": "Electronics workshop",
+      "rects": [
+        [
+          7,
+          14.4,
+          4.8,
+          3.6
+        ]
+      ],
+      "category": "work",
+      "gross_m2": 17.28
+    },
+    {
+      "id": "laundry",
+      "name": "Laundry / utilities",
+      "rects": [
+        [
+          11.8,
+          14.4,
+          1.9,
+          3.6
+        ]
+      ],
+      "category": "support",
+      "gross_m2": 6.84
+    },
+    {
+      "id": "stairs",
+      "name": "Rooftop stair",
+      "rects": [
+        [
+          13.7,
+          13.2,
+          1.3,
+          4.8
+        ]
+      ],
+      "category": "circulation",
+      "gross_m2": 6.24
+    }
+  ],
+  "walls": [
+    {
+      "id": "north",
+      "axis": "x",
+      "fixed": 0,
+      "start": 0,
+      "end": 15,
+      "thickness": 0.2,
+      "external": true,
+      "openings": [
+        {
+          "id": "master-north",
+          "wall": "north",
+          "start": 2.0,
+          "end": 4.35,
+          "kind": "window",
+          "sill": 0.9,
+          "height": 1.35
+        },
+        {
+          "id": "bed2-north",
+          "wall": "north",
+          "start": 5,
+          "end": 7.35,
+          "kind": "window",
+          "sill": 0.9,
+          "height": 1.35
+        },
+        {
+          "id": "bed3-north",
+          "wall": "north",
+          "start": 8.5,
+          "end": 10.85,
+          "kind": "window",
+          "sill": 0.9,
+          "height": 1.35
+        },
+        {
+          "id": "office-north",
+          "wall": "north",
+          "start": 11.8,
+          "end": 14.15,
+          "kind": "window",
+          "sill": 0.9,
+          "height": 1.35
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "axis": "z",
+      "fixed": 15,
+      "start": 0,
+      "end": 18,
+      "thickness": 0.2,
+      "external": true,
+      "openings": [
+        {
+          "id": "office-east",
+          "wall": "east",
+          "start": 0.65,
+          "end": 3.05,
+          "kind": "window",
+          "sill": 0.9,
+          "height": 1.35
+        },
+        {
+          "id": "hall-east",
+          "wall": "east",
+          "start": 4.2,
+          "end": 5.1,
+          "kind": "window",
+          "sill": 0.6,
+          "height": 1.5
+        },
+        {
+          "id": "stair-east",
+          "wall": "east",
+          "start": 14.5,
+          "end": 17.4,
+          "kind": "window",
+          "sill": 0.75,
+          "height": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wing-south",
+      "axis": "x",
+      "fixed": 18,
+      "start": 7,
+      "end": 15,
+      "thickness": 0.2,
+      "external": true,
+      "openings": [
+        {
+          "id": "workshop-south",
+          "wall": "wing-south",
+          "start": 7.45,
+          "end": 10.7,
+          "kind": "window",
+          "sill": 1.05,
+          "height": 1.2
+        },
+        {
+          "id": "utility-south",
+          "wall": "wing-south",
+          "start": 12.05,
+          "end": 13.4,
+          "kind": "window",
+          "sill": 1.15,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "id": "wing-west",
+      "axis": "z",
+      "fixed": 7,
+      "start": 9,
+      "end": 18,
+      "thickness": 0.2,
+      "external": true,
+      "openings": [
+        {
+          "id": "kitchen-west",
+          "wall": "wing-west",
+          "start": 9.45,
+          "end": 11.85,
+          "kind": "window",
+          "sill": 0.97,
+          "height": 1.15
+        },
+        {
+          "id": "service-exit",
+          "wall": "wing-west",
+          "start": 13.260000000000002,
+          "end": 14.34,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "service",
+            "outside"
+          ],
+          "style": "hinge",
+          "swing": -1
+        },
+        {
+          "id": "workshop-west",
+          "wall": "wing-west",
+          "start": 14.9,
+          "end": 17.5,
+          "kind": "window",
+          "sill": 1.1,
+          "height": 1.18
+        }
+      ]
+    },
+    {
+      "id": "court-facing",
+      "axis": "x",
+      "fixed": 9,
+      "start": 0,
+      "end": 7,
+      "thickness": 0.2,
+      "external": true,
+      "openings": [
+        {
+          "id": "living-glass-west",
+          "wall": "court-facing",
+          "start": 0.45,
+          "end": 2.55,
+          "kind": "window",
+          "sill": 0.18,
+          "height": 2.4
+        },
+        {
+          "id": "front-entry",
+          "wall": "court-facing",
+          "start": 2.81,
+          "end": 3.89,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "outside",
+            "living"
+          ],
+          "style": "hinge",
+          "swing": 1
+        },
+        {
+          "id": "living-glass-east",
+          "wall": "court-facing",
+          "start": 4.12,
+          "end": 6.55,
+          "kind": "window",
+          "sill": 0.18,
+          "height": 2.4
+        }
+      ]
+    },
+    {
+      "id": "main-west",
+      "axis": "z",
+      "fixed": 0,
+      "start": 0,
+      "end": 9,
+      "thickness": 0.2,
+      "external": true,
+      "openings": [
+        {
+          "id": "ensuite-frosted",
+          "wall": "main-west",
+          "start": 0.55,
+          "end": 1.5,
+          "kind": "window",
+          "sill": 1.45,
+          "height": 0.55
+        },
+        {
+          "id": "master-west",
+          "wall": "main-west",
+          "start": 2.5,
+          "end": 3.65,
+          "kind": "window",
+          "sill": 0.9,
+          "height": 1.35
+        },
+        {
+          "id": "living-west",
+          "wall": "main-west",
+          "start": 6.0,
+          "end": 8.4,
+          "kind": "window",
+          "sill": 0.4,
+          "height": 2.0
+        }
+      ]
+    },
+    {
+      "id": "private-hall",
+      "axis": "x",
+      "fixed": 4,
+      "start": 0,
+      "end": 15,
+      "thickness": 0.13,
+      "external": false,
+      "openings": [
+        {
+          "id": "master-entry",
+          "wall": "private-hall",
+          "start": 2.26,
+          "end": 3.34,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "hall",
+            "master"
+          ],
+          "style": "hinge",
+          "swing": 1
+        },
+        {
+          "id": "bed2-entry",
+          "wall": "private-hall",
+          "start": 5.76,
+          "end": 6.84,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "hall",
+            "bed2"
+          ],
+          "style": "hinge",
+          "swing": 1
+        },
+        {
+          "id": "bed3-entry",
+          "wall": "private-hall",
+          "start": 9.16,
+          "end": 10.239999999999998,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "hall",
+            "bed3"
+          ],
+          "style": "hinge",
+          "swing": 1
+        },
+        {
+          "id": "office-entry",
+          "wall": "private-hall",
+          "start": 12.61,
+          "end": 13.690000000000001,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "hall",
+            "office"
+          ],
+          "style": "hinge",
+          "swing": 1
+        }
+      ]
+    },
+    {
+      "id": "master-bed2",
+      "axis": "z",
+      "fixed": 4.6,
+      "start": 0,
+      "end": 4,
+      "thickness": 0.13,
+      "external": false,
+      "openings": []
+    },
+    {
+      "id": "bed2-bed3",
+      "axis": "z",
+      "fixed": 8,
+      "start": 0,
+      "end": 4,
+      "thickness": 0.13,
+      "external": false,
+      "openings": []
+    },
+    {
+      "id": "bed3-office",
+      "axis": "z",
+      "fixed": 11.4,
+      "start": 0,
+      "end": 4,
+      "thickness": 0.13,
+      "external": false,
+      "openings": []
+    },
+    {
+      "id": "ensuite-side",
+      "axis": "z",
+      "fixed": 1.8,
+      "start": 0,
+      "end": 2.2,
+      "thickness": 0.13,
+      "external": false,
+      "openings": [
+        {
+          "id": "ensuite-door",
+          "wall": "ensuite-side",
+          "start": 0.56,
+          "end": 1.6400000000000001,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "master",
+            "ensuite"
+          ],
+          "style": "hinge",
+          "swing": -1
+        }
+      ]
+    },
+    {
+      "id": "ensuite-end",
+      "axis": "x",
+      "fixed": 2.2,
+      "start": 0,
+      "end": 1.8,
+      "thickness": 0.13,
+      "external": false,
+      "openings": []
+    },
+    {
+      "id": "public-hall",
+      "axis": "x",
+      "fixed": 5.35,
+      "start": 0,
+      "end": 13.8,
+      "thickness": 0.13,
+      "external": false,
+      "openings": [
+        {
+          "id": "living-hall",
+          "wall": "public-hall",
+          "start": 1.9000000000000001,
+          "end": 3.3,
+          "kind": "passage",
+          "height": 2.18,
+          "rooms": [
+            "living",
+            "hall"
+          ],
+          "style": "open"
+        },
+        {
+          "id": "bath-entry",
+          "wall": "public-hall",
+          "start": 12.21,
+          "end": 13.29,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "hall",
+            "bath"
+          ],
+          "style": "hinge",
+          "swing": -1
+        }
+      ]
+    },
+    {
+      "id": "library-side",
+      "axis": "z",
+      "fixed": 8.5,
+      "start": 5.35,
+      "end": 9,
+      "thickness": 0.13,
+      "external": false,
+      "openings": [
+        {
+          "id": "library-door",
+          "wall": "library-side",
+          "start": 6.71,
+          "end": 7.79,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "living",
+            "library"
+          ],
+          "style": "hinge",
+          "swing": 1
+        }
+      ]
+    },
+    {
+      "id": "library-bath",
+      "axis": "z",
+      "fixed": 11.7,
+      "start": 5.35,
+      "end": 9,
+      "thickness": 0.13,
+      "external": false,
+      "openings": []
+    },
+    {
+      "id": "bath-service",
+      "axis": "z",
+      "fixed": 13.8,
+      "start": 5.35,
+      "end": 9,
+      "thickness": 0.13,
+      "external": false,
+      "openings": [
+        {
+          "id": "linen-door",
+          "wall": "bath-service",
+          "start": 8.075,
+          "end": 8.925,
+          "kind": "passage",
+          "height": 2.18,
+          "rooms": [
+            "access",
+            "linen"
+          ],
+          "style": "open"
+        }
+      ]
+    },
+    {
+      "id": "bath-linen",
+      "axis": "x",
+      "fixed": 8,
+      "start": 11.7,
+      "end": 13.8,
+      "thickness": 0.13,
+      "external": false,
+      "openings": []
+    },
+    {
+      "id": "main-wing",
+      "axis": "x",
+      "fixed": 9,
+      "start": 7,
+      "end": 13.7,
+      "thickness": 0.13,
+      "external": false,
+      "openings": [
+        {
+          "id": "living-kitchen",
+          "wall": "main-wing",
+          "start": 7.119999999999999,
+          "end": 8.42,
+          "kind": "passage",
+          "height": 2.18,
+          "rooms": [
+            "living",
+            "kitchen"
+          ],
+          "style": "open"
+        }
+      ]
+    },
+    {
+      "id": "kitchen-bakery",
+      "axis": "z",
+      "fixed": 10.5,
+      "start": 9,
+      "end": 13.2,
+      "thickness": 0.13,
+      "external": false,
+      "openings": [
+        {
+          "id": "kitchen-bakery-door",
+          "wall": "kitchen-bakery",
+          "start": 10.280000000000001,
+          "end": 11.36,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "kitchen",
+            "bakery"
+          ],
+          "style": "hinge",
+          "swing": 1
+        }
+      ]
+    },
+    {
+      "id": "bakery-access",
+      "axis": "z",
+      "fixed": 13.7,
+      "start": 9,
+      "end": 13.2,
+      "thickness": 0.13,
+      "external": false,
+      "openings": [
+        {
+          "id": "bakery-service",
+          "wall": "bakery-access",
+          "start": 11.36,
+          "end": 12.440000000000001,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "bakery",
+            "service"
+          ],
+          "style": "hinge",
+          "swing": -1
+        }
+      ]
+    },
+    {
+      "id": "kitchen-cross",
+      "axis": "x",
+      "fixed": 13.2,
+      "start": 7,
+      "end": 13.7,
+      "thickness": 0.13,
+      "external": false,
+      "openings": [
+        {
+          "id": "kitchen-service",
+          "wall": "kitchen-cross",
+          "start": 7.61,
+          "end": 8.690000000000001,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "kitchen",
+            "service"
+          ],
+          "style": "hinge",
+          "swing": 1
+        },
+        {
+          "id": "bakery-cross",
+          "wall": "kitchen-cross",
+          "start": 11.73,
+          "end": 12.809999999999999,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "bakery",
+            "service"
+          ],
+          "style": "hinge",
+          "swing": 1
+        }
+      ]
+    },
+    {
+      "id": "workshop-cross",
+      "axis": "x",
+      "fixed": 14.4,
+      "start": 7,
+      "end": 13.7,
+      "thickness": 0.13,
+      "external": false,
+      "openings": [
+        {
+          "id": "workshop-door",
+          "wall": "workshop-cross",
+          "start": 9.36,
+          "end": 10.440000000000001,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "service",
+            "workshop"
+          ],
+          "style": "hinge",
+          "swing": -1
+        },
+        {
+          "id": "laundry-door",
+          "wall": "workshop-cross",
+          "start": 12.21,
+          "end": 13.29,
+          "kind": "door",
+          "height": 2.18,
+          "rooms": [
+            "service",
+            "laundry"
+          ],
+          "style": "hinge",
+          "swing": -1
+        }
+      ]
+    },
+    {
+      "id": "work-laundry",
+      "axis": "z",
+      "fixed": 11.8,
+      "start": 14.4,
+      "end": 18,
+      "thickness": 0.13,
+      "external": false,
+      "openings": []
+    },
+    {
+      "id": "laundry-stair",
+      "axis": "z",
+      "fixed": 13.7,
+      "start": 14.4,
+      "end": 18,
+      "thickness": 0.13,
+      "external": false,
+      "openings": []
+    }
+  ],
+  "doors": [
+    {
+      "id": "service-exit",
+      "wall": "wing-west",
+      "start": 13.260000000000002,
+      "end": 14.34,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "service",
+        "outside"
+      ],
+      "style": "hinge",
+      "swing": -1
+    },
+    {
+      "id": "front-entry",
+      "wall": "court-facing",
+      "start": 2.81,
+      "end": 3.89,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "outside",
+        "living"
+      ],
+      "style": "hinge",
+      "swing": 1
+    },
+    {
+      "id": "master-entry",
+      "wall": "private-hall",
+      "start": 2.26,
+      "end": 3.34,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "hall",
+        "master"
+      ],
+      "style": "hinge",
+      "swing": 1
+    },
+    {
+      "id": "bed2-entry",
+      "wall": "private-hall",
+      "start": 5.76,
+      "end": 6.84,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "hall",
+        "bed2"
+      ],
+      "style": "hinge",
+      "swing": 1
+    },
+    {
+      "id": "bed3-entry",
+      "wall": "private-hall",
+      "start": 9.16,
+      "end": 10.239999999999998,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "hall",
+        "bed3"
+      ],
+      "style": "hinge",
+      "swing": 1
+    },
+    {
+      "id": "office-entry",
+      "wall": "private-hall",
+      "start": 12.61,
+      "end": 13.690000000000001,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "hall",
+        "office"
+      ],
+      "style": "hinge",
+      "swing": 1
+    },
+    {
+      "id": "ensuite-door",
+      "wall": "ensuite-side",
+      "start": 0.56,
+      "end": 1.6400000000000001,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "master",
+        "ensuite"
+      ],
+      "style": "hinge",
+      "swing": -1
+    },
+    {
+      "id": "living-hall",
+      "wall": "public-hall",
+      "start": 1.9000000000000001,
+      "end": 3.3,
+      "kind": "passage",
+      "height": 2.18,
+      "rooms": [
+        "living",
+        "hall"
+      ],
+      "style": "open"
+    },
+    {
+      "id": "bath-entry",
+      "wall": "public-hall",
+      "start": 12.21,
+      "end": 13.29,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "hall",
+        "bath"
+      ],
+      "style": "hinge",
+      "swing": -1
+    },
+    {
+      "id": "library-door",
+      "wall": "library-side",
+      "start": 6.71,
+      "end": 7.79,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "living",
+        "library"
+      ],
+      "style": "hinge",
+      "swing": 1
+    },
+    {
+      "id": "linen-door",
+      "wall": "bath-service",
+      "start": 8.075,
+      "end": 8.925,
+      "kind": "passage",
+      "height": 2.18,
+      "rooms": [
+        "access",
+        "linen"
+      ],
+      "style": "open"
+    },
+    {
+      "id": "living-kitchen",
+      "wall": "main-wing",
+      "start": 7.119999999999999,
+      "end": 8.42,
+      "kind": "passage",
+      "height": 2.18,
+      "rooms": [
+        "living",
+        "kitchen"
+      ],
+      "style": "open"
+    },
+    {
+      "id": "kitchen-bakery-door",
+      "wall": "kitchen-bakery",
+      "start": 10.280000000000001,
+      "end": 11.36,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "kitchen",
+        "bakery"
+      ],
+      "style": "hinge",
+      "swing": 1
+    },
+    {
+      "id": "bakery-service",
+      "wall": "bakery-access",
+      "start": 11.36,
+      "end": 12.440000000000001,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "bakery",
+        "service"
+      ],
+      "style": "hinge",
+      "swing": -1
+    },
+    {
+      "id": "kitchen-service",
+      "wall": "kitchen-cross",
+      "start": 7.61,
+      "end": 8.690000000000001,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "kitchen",
+        "service"
+      ],
+      "style": "hinge",
+      "swing": 1
+    },
+    {
+      "id": "bakery-cross",
+      "wall": "kitchen-cross",
+      "start": 11.73,
+      "end": 12.809999999999999,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "bakery",
+        "service"
+      ],
+      "style": "hinge",
+      "swing": 1
+    },
+    {
+      "id": "workshop-door",
+      "wall": "workshop-cross",
+      "start": 9.36,
+      "end": 10.440000000000001,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "service",
+        "workshop"
+      ],
+      "style": "hinge",
+      "swing": -1
+    },
+    {
+      "id": "laundry-door",
+      "wall": "workshop-cross",
+      "start": 12.21,
+      "end": 13.29,
+      "kind": "door",
+      "height": 2.18,
+      "rooms": [
+        "service",
+        "laundry"
+      ],
+      "style": "hinge",
+      "swing": -1
+    }
+  ],
+  "windows": [
+    {
+      "id": "master-north",
+      "wall": "north",
+      "start": 2.0,
+      "end": 4.35,
+      "kind": "window",
+      "sill": 0.9,
+      "height": 1.35
+    },
+    {
+      "id": "bed2-north",
+      "wall": "north",
+      "start": 5,
+      "end": 7.35,
+      "kind": "window",
+      "sill": 0.9,
+      "height": 1.35
+    },
+    {
+      "id": "bed3-north",
+      "wall": "north",
+      "start": 8.5,
+      "end": 10.85,
+      "kind": "window",
+      "sill": 0.9,
+      "height": 1.35
+    },
+    {
+      "id": "office-north",
+      "wall": "north",
+      "start": 11.8,
+      "end": 14.15,
+      "kind": "window",
+      "sill": 0.9,
+      "height": 1.35
+    },
+    {
+      "id": "office-east",
+      "wall": "east",
+      "start": 0.65,
+      "end": 3.05,
+      "kind": "window",
+      "sill": 0.9,
+      "height": 1.35
+    },
+    {
+      "id": "hall-east",
+      "wall": "east",
+      "start": 4.2,
+      "end": 5.1,
+      "kind": "window",
+      "sill": 0.6,
+      "height": 1.5
+    },
+    {
+      "id": "stair-east",
+      "wall": "east",
+      "start": 14.5,
+      "end": 17.4,
+      "kind": "window",
+      "sill": 0.75,
+      "height": 1.8
+    },
+    {
+      "id": "workshop-south",
+      "wall": "wing-south",
+      "start": 7.45,
+      "end": 10.7,
+      "kind": "window",
+      "sill": 1.05,
+      "height": 1.2
+    },
+    {
+      "id": "utility-south",
+      "wall": "wing-south",
+      "start": 12.05,
+      "end": 13.4,
+      "kind": "window",
+      "sill": 1.15,
+      "height": 0.95
+    },
+    {
+      "id": "kitchen-west",
+      "wall": "wing-west",
+      "start": 9.45,
+      "end": 11.85,
+      "kind": "window",
+      "sill": 0.97,
+      "height": 1.15
+    },
+    {
+      "id": "workshop-west",
+      "wall": "wing-west",
+      "start": 14.9,
+      "end": 17.5,
+      "kind": "window",
+      "sill": 1.1,
+      "height": 1.18
+    },
+    {
+      "id": "living-glass-west",
+      "wall": "court-facing",
+      "start": 0.45,
+      "end": 2.55,
+      "kind": "window",
+      "sill": 0.18,
+      "height": 2.4
+    },
+    {
+      "id": "living-glass-east",
+      "wall": "court-facing",
+      "start": 4.12,
+      "end": 6.55,
+      "kind": "window",
+      "sill": 0.18,
+      "height": 2.4
+    },
+    {
+      "id": "ensuite-frosted",
+      "wall": "main-west",
+      "start": 0.55,
+      "end": 1.5,
+      "kind": "window",
+      "sill": 1.45,
+      "height": 0.55
+    },
+    {
+      "id": "master-west",
+      "wall": "main-west",
+      "start": 2.5,
+      "end": 3.65,
+      "kind": "window",
+      "sill": 0.9,
+      "height": 1.35
+    },
+    {
+      "id": "living-west",
+      "wall": "main-west",
+      "start": 6.0,
+      "end": 8.4,
+      "kind": "window",
+      "sill": 0.4,
+      "height": 2.0
+    }
+  ],
+  "connections": [
+    [
+      "hall",
+      "access"
+    ],
+    [
+      "access",
+      "service"
+    ],
+    [
+      "service",
+      "stairs"
+    ],
+    [
+      "stairs",
+      "rooftop"
+    ]
+  ],
+  "furniture": [
+    {
+      "id": "master-bed",
+      "room": "master",
+      "kind": "bed",
+      "x": 3.38,
+      "z": 1.18,
+      "w": 1.52,
+      "d": 2.0,
+      "h": 0.9,
+      "rotation": 0,
+      "asset": "old_bed_frame",
+      "collision": true
+    },
+    {
+      "id": "master-wardrobe",
+      "room": "master",
+      "kind": "wardrobe",
+      "x": 0.75,
+      "z": 3.04,
+      "w": 0.6,
+      "d": 1.52,
+      "h": 1.95,
+      "rotation": 90,
+      "asset": "modern_wooden_cabinet",
+      "collision": true
+    },
+    {
+      "id": "bed2-bed",
+      "room": "bed2",
+      "kind": "bed",
+      "x": 6.25,
+      "z": 1.22,
+      "w": 1.4,
+      "d": 2.0,
+      "h": 0.83,
+      "rotation": 0,
+      "asset": "old_bed_frame",
+      "collision": true
+    },
+    {
+      "id": "bed2-wardrobe",
+      "room": "bed2",
+      "kind": "wardrobe",
+      "x": 7.6,
+      "z": 2.58,
+      "w": 0.62,
+      "d": 1.4,
+      "h": 1.9,
+      "rotation": 90,
+      "asset": "modern_wooden_cabinet",
+      "collision": true
+    },
+    {
+      "id": "bed3-bed",
+      "room": "bed3",
+      "kind": "bed",
+      "x": 9.67,
+      "z": 1.22,
+      "w": 1.4,
+      "d": 2.0,
+      "h": 0.83,
+      "rotation": 0,
+      "asset": "old_bed_frame",
+      "collision": true
+    },
+    {
+      "id": "bed3-wardrobe",
+      "room": "bed3",
+      "kind": "wardrobe",
+      "x": 11.0,
+      "z": 2.58,
+      "w": 0.62,
+      "d": 1.4,
+      "h": 1.9,
+      "rotation": 90,
+      "asset": "modern_wooden_cabinet",
+      "collision": true
+    },
+    {
+      "id": "office-desk",
+      "room": "office",
+      "kind": "desk",
+      "x": 13.12,
+      "z": 0.72,
+      "w": 2.15,
+      "d": 0.7,
+      "h": 0.76,
+      "rotation": 0,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "office-chair",
+      "room": "office",
+      "kind": "chair",
+      "x": 13.13,
+      "z": 1.86,
+      "w": 0.56,
+      "d": 0.6,
+      "h": 0.86,
+      "rotation": 180,
+      "asset": "dining_chair_02",
+      "collision": true
+    },
+    {
+      "id": "office-cabinet",
+      "room": "office",
+      "kind": "cabinet",
+      "x": 14.63,
+      "z": 2.8,
+      "w": 0.45,
+      "d": 1.18,
+      "h": 1.3,
+      "rotation": 90,
+      "asset": "modern_wooden_cabinet",
+      "collision": true
+    },
+    {
+      "id": "family-sofa",
+      "room": "living",
+      "kind": "sofa",
+      "x": 0.7,
+      "z": 6.83,
+      "w": 0.82,
+      "d": 2.65,
+      "h": 0.91,
+      "rotation": 90,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "family-coffee",
+      "room": "living",
+      "kind": "coffee table",
+      "x": 1.45,
+      "z": 7.2,
+      "w": 1.15,
+      "d": 0.57,
+      "h": 0.43,
+      "rotation": 90,
+      "asset": "modern_coffee_table_01",
+      "collision": true
+    },
+    {
+      "id": "family-media",
+      "room": "living",
+      "kind": "media cabinet",
+      "x": 3.45,
+      "z": 6.82,
+      "w": 0.46,
+      "d": 1.45,
+      "h": 0.58,
+      "rotation": 90,
+      "asset": "modern_wooden_cabinet",
+      "collision": true
+    },
+    {
+      "id": "family-chair",
+      "room": "living",
+      "kind": "lounge chair",
+      "x": 2.27,
+      "z": 8.19,
+      "w": 0.77,
+      "d": 0.76,
+      "h": 0.89,
+      "rotation": 180,
+      "asset": "mid_century_lounge_chair",
+      "collision": true
+    },
+    {
+      "id": "dining-table",
+      "room": "living",
+      "kind": "dining table",
+      "x": 5.4,
+      "z": 7.24,
+      "w": 1.75,
+      "d": 0.9,
+      "h": 0.76,
+      "rotation": 0,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "dining-seat-0",
+      "room": "living",
+      "kind": "dining chair",
+      "x": 4.92,
+      "z": 6.52,
+      "w": 0.47,
+      "d": 0.51,
+      "h": 0.86,
+      "rotation": 0,
+      "asset": "dining_chair_02",
+      "collision": true
+    },
+    {
+      "id": "dining-seat-1",
+      "room": "living",
+      "kind": "dining chair",
+      "x": 5.88,
+      "z": 6.52,
+      "w": 0.47,
+      "d": 0.51,
+      "h": 0.86,
+      "rotation": 0,
+      "asset": "dining_chair_02",
+      "collision": true
+    },
+    {
+      "id": "dining-seat-2",
+      "room": "living",
+      "kind": "dining chair",
+      "x": 4.92,
+      "z": 7.96,
+      "w": 0.47,
+      "d": 0.51,
+      "h": 0.86,
+      "rotation": 180,
+      "asset": "dining_chair_02",
+      "collision": true
+    },
+    {
+      "id": "dining-seat-3",
+      "room": "living",
+      "kind": "dining chair",
+      "x": 5.88,
+      "z": 7.96,
+      "w": 0.47,
+      "d": 0.51,
+      "h": 0.86,
+      "rotation": 180,
+      "asset": "dining_chair_02",
+      "collision": true
+    },
+    {
+      "id": "library-bookcase",
+      "room": "library",
+      "kind": "bookcase",
+      "x": 11.22,
+      "z": 7.12,
+      "w": 0.4,
+      "d": 2.65,
+      "h": 2.1,
+      "rotation": 90,
+      "asset": "wooden_bookshelf_worn",
+      "collision": true
+    },
+    {
+      "id": "library-seat",
+      "room": "library",
+      "kind": "reading chair",
+      "x": 9.61,
+      "z": 6.15,
+      "w": 0.8,
+      "d": 0.8,
+      "h": 0.88,
+      "rotation": 135,
+      "asset": "mid_century_lounge_chair",
+      "collision": true
+    },
+    {
+      "id": "library-side-table",
+      "room": "library",
+      "kind": "side table",
+      "x": 10.46,
+      "z": 6.45,
+      "w": 0.46,
+      "d": 0.46,
+      "h": 0.56,
+      "rotation": 0,
+      "asset": "modern_coffee_table_01",
+      "collision": true
+    },
+    {
+      "id": "ensuite-shower",
+      "room": "ensuite",
+      "kind": "shower",
+      "x": 0.85,
+      "z": 0.45,
+      "w": 1.62,
+      "d": 0.82,
+      "h": 2.13,
+      "rotation": 0,
+      "asset": null,
+      "collision": false
+    },
+    {
+      "id": "ensuite-wc",
+      "room": "ensuite",
+      "kind": "toilet",
+      "x": 0.37,
+      "z": 1.4,
+      "w": 0.43,
+      "d": 0.68,
+      "h": 0.78,
+      "rotation": 90,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "ensuite-vanity",
+      "room": "ensuite",
+      "kind": "vanity",
+      "x": 1.09,
+      "z": 1.94,
+      "w": 0.78,
+      "d": 0.4,
+      "h": 0.82,
+      "rotation": 0,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "bath-shower",
+      "room": "bath",
+      "kind": "shower",
+      "x": 12.75,
+      "z": 7.57,
+      "w": 1.92,
+      "d": 0.72,
+      "h": 2.13,
+      "rotation": 0,
+      "asset": null,
+      "collision": false
+    },
+    {
+      "id": "bath-wc",
+      "room": "bath",
+      "kind": "toilet",
+      "x": 12.08,
+      "z": 6.7,
+      "w": 0.45,
+      "d": 0.7,
+      "h": 0.78,
+      "rotation": 90,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "bath-vanity",
+      "room": "bath",
+      "kind": "vanity",
+      "x": 13.47,
+      "z": 6.4,
+      "w": 0.49,
+      "d": 0.75,
+      "h": 0.84,
+      "rotation": 90,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "kitchen-counter",
+      "room": "kitchen",
+      "kind": "counter",
+      "x": 7.34,
+      "z": 11.05,
+      "w": 0.58,
+      "d": 2.4,
+      "h": 0.9,
+      "rotation": 90,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "kitchen-sink",
+      "room": "kitchen",
+      "kind": "sink",
+      "x": 7.34,
+      "z": 10.58,
+      "w": 0.55,
+      "d": 0.7,
+      "h": 0.93,
+      "rotation": 90,
+      "asset": null,
+      "collision": false
+    },
+    {
+      "id": "kitchen-stove",
+      "room": "kitchen",
+      "kind": "stove",
+      "x": 9.95,
+      "z": 12.73,
+      "w": 0.8,
+      "d": 0.68,
+      "h": 0.9,
+      "rotation": 0,
+      "asset": "electric_stove",
+      "collision": true
+    },
+    {
+      "id": "kitchen-tall",
+      "room": "kitchen",
+      "kind": "fridge",
+      "x": 9.94,
+      "z": 9.45,
+      "w": 0.72,
+      "d": 0.73,
+      "h": 1.89,
+      "rotation": 0,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "bakery-bench",
+      "room": "bakery",
+      "kind": "pastry bench",
+      "x": 11.92,
+      "z": 9.38,
+      "w": 2.55,
+      "d": 0.65,
+      "h": 0.92,
+      "rotation": 0,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "bakery-oven",
+      "room": "bakery",
+      "kind": "oven",
+      "x": 13.24,
+      "z": 10.24,
+      "w": 0.76,
+      "d": 0.77,
+      "h": 1.35,
+      "rotation": 90,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "bakery-mixer",
+      "room": "bakery",
+      "kind": "stand mixer",
+      "x": 11.14,
+      "z": 9.39,
+      "w": 0.38,
+      "d": 0.4,
+      "h": 0.42,
+      "rotation": 0,
+      "asset": null,
+      "collision": false
+    },
+    {
+      "id": "bakery-microwave",
+      "room": "bakery",
+      "kind": "microwave",
+      "x": 12.72,
+      "z": 9.4,
+      "w": 0.47,
+      "d": 0.39,
+      "h": 0.31,
+      "rotation": 0,
+      "asset": "vintage_microwave",
+      "collision": false
+    },
+    {
+      "id": "bakery-rack",
+      "room": "bakery",
+      "kind": "ingredient rack",
+      "x": 10.88,
+      "z": 12.3,
+      "w": 0.5,
+      "d": 0.7,
+      "h": 1.8,
+      "rotation": 90,
+      "asset": "worn_metal_rack",
+      "collision": true
+    },
+    {
+      "id": "workbench-south",
+      "room": "workshop",
+      "kind": "electronics bench",
+      "x": 9.1,
+      "z": 17.55,
+      "w": 3.52,
+      "d": 0.7,
+      "h": 0.91,
+      "rotation": 0,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "workbench-west",
+      "room": "workshop",
+      "kind": "printer bench",
+      "x": 7.38,
+      "z": 16.35,
+      "w": 0.64,
+      "d": 1.45,
+      "h": 0.91,
+      "rotation": 90,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "work-server",
+      "room": "workshop",
+      "kind": "server rack",
+      "x": 11.2,
+      "z": 17.16,
+      "w": 0.62,
+      "d": 0.8,
+      "h": 1.95,
+      "rotation": 0,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "work-toolchest",
+      "room": "workshop",
+      "kind": "tool chest",
+      "x": 10.98,
+      "z": 15.35,
+      "w": 0.64,
+      "d": 0.48,
+      "h": 0.66,
+      "rotation": 0,
+      "asset": "metal_tool_chest",
+      "collision": true
+    },
+    {
+      "id": "printer-unit",
+      "room": "workshop",
+      "kind": "3D printer",
+      "x": 7.38,
+      "z": 16.28,
+      "w": 0.46,
+      "d": 0.43,
+      "h": 0.5,
+      "rotation": 0,
+      "asset": null,
+      "collision": false
+    },
+    {
+      "id": "electronics-station",
+      "room": "workshop",
+      "kind": "electronics tools",
+      "x": 8.77,
+      "z": 17.55,
+      "w": 0.82,
+      "d": 0.42,
+      "h": 0.46,
+      "rotation": 0,
+      "asset": null,
+      "collision": false
+    },
+    {
+      "id": "laundry-utility",
+      "room": "laundry",
+      "kind": "washer dryer",
+      "x": 12.19,
+      "z": 17.47,
+      "w": 0.65,
+      "d": 0.67,
+      "h": 1.73,
+      "rotation": 0,
+      "asset": null,
+      "collision": true
+    },
+    {
+      "id": "laundry-counter",
+      "room": "laundry",
+      "kind": "utility sink",
+      "x": 13.23,
+      "z": 16.82,
+      "w": 0.6,
+      "d": 1.22,
+      "h": 0.9,
+      "rotation": 90,
+      "asset": null,
+      "collision": true
+    }
+  ],
+  "roof": {
+    "lounge_rect": [
+      7.6,
+      9.8,
+      5.6,
+      7.22
+    ],
+    "stair_opening": [
+      13.7,
+      14.0,
+      1.3,
+      3.35
+    ],
+    "guard_height": 1.1,
+    "stair_width": 1.1,
+    "risers": 16,
+    "run_m": 3.5
+  },
+  "notes": [
+    "Concept for game, not building permit / structural or MEP certification.",
+    "Public entry directly into living/dining; bedroom hall separate; master ensuite private and shared bathroom off hall, kitchens separated by doors; electronics workshop separated by service hall.",
+    "Gross rectangles include wall allowance; actual clear dimensions reduce by wall thickness.",
+    "Roof deck and stair concept, dedicated service exit."
+  ]
+}

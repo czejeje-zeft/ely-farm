@@ -1,0 +1,957 @@
+{
+	"actual_route": [
+		{
+			"height": 0.120828941464424,
+			"physics_frames": 17,
+			"position": [
+				3.34999990463257,
+				9.89521789550781
+			],
+			"step": "front-approach"
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "front-entry"
+		},
+		{
+			"height": 0.120826125144959,
+			"physics_frames": 43,
+			"position": [
+				3.34999990463257,
+				8.28688716888428
+			],
+			"step": "living-entry"
+		},
+		{
+			"height": 0.119437210261822,
+			"physics_frames": 32,
+			"position": [
+				2.74145555496216,
+				7.28808355331421
+			],
+			"step": "family-clear-aisle"
+		},
+		{
+			"height": 0.120831564068794,
+			"physics_frames": 62,
+			"position": [
+				2.62744522094727,
+				4.92211198806763
+			],
+			"step": "bedroom-hall"
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "master-entry"
+		},
+		{
+			"height": 0.120832271873951,
+			"physics_frames": 44,
+			"position": [
+				2.78811979293823,
+				3.28008460998535
+			],
+			"step": "master-bedroom"
+		},
+		{
+			"height": 0.120831198990345,
+			"physics_frames": 35,
+			"position": [
+				2.79884576797485,
+				4.56838655471802
+			],
+			"step": "return-hall"
+		},
+		{
+			"height": 0.120832860469818,
+			"physics_frames": 87,
+			"position": [
+				6.1643214225769,
+				4.71431159973145
+			],
+			"step": "bedroom-2-approach"
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "bed2-entry"
+		},
+		{
+			"height": 0.120830021798611,
+			"physics_frames": 35,
+			"position": [
+				6.28686475753784,
+				3.43038511276245
+			],
+			"step": "bedroom-2"
+		},
+		{
+			"height": 0.12083362787962,
+			"physics_frames": 31,
+			"position": [
+				6.29849815368652,
+				4.55866956710815
+			],
+			"step": "bedroom-2-return"
+		},
+		{
+			"height": 0.120829537510872,
+			"physics_frames": 170,
+			"position": [
+				12.9850311279297,
+				4.71617889404297
+			],
+			"step": "office-approach"
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "office-entry"
+		},
+		{
+			"height": 0.120831556618214,
+			"physics_frames": 38,
+			"position": [
+				13.133939743042,
+				3.31396007537842
+			],
+			"step": "office"
+		},
+		{
+			"height": 0.120829202234745,
+			"physics_frames": 34,
+			"position": [
+				13.1483402252197,
+				4.56222438812256
+			],
+			"step": "office-return"
+		},
+		{
+			"height": 0.120828084647655,
+			"physics_frames": 29,
+			"position": [
+				14.1901798248291,
+				4.70091867446899
+			],
+			"step": "service-access"
+		},
+		{
+			"height": 0.120823211967945,
+			"physics_frames": 179,
+			"position": [
+				14.3466663360596,
+				11.7475128173828
+			],
+			"step": "bakery-approach"
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "bakery-service"
+		},
+		{
+			"height": 0.12082426995039,
+			"physics_frames": 35,
+			"position": [
+				13.0638084411621,
+				11.8840427398682
+			],
+			"step": "bakery"
+		},
+		{
+			"height": 0.120830126106739,
+			"physics_frames": 43,
+			"position": [
+				12.3059997558594,
+				10.987663269043
+			],
+			"step": "bakery-kitchen-path"
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "kitchen-bakery-door"
+		},
+		{
+			"height": 0.12082614004612,
+			"physics_frames": 73,
+			"position": [
+				9.50079917907715,
+				10.8472499847412
+			],
+			"step": "main-kitchen"
+		},
+		{
+			"height": 0.120828054845333,
+			"physics_frames": 45,
+			"position": [
+				11.189094543457,
+				10.8405590057373
+			],
+			"step": "bakery-return"
+		},
+		{
+			"height": 0.119514636695385,
+			"physics_frames": 49,
+			"position": [
+				12.785964012146,
+				11.8309011459351
+			],
+			"step": "service-return-path"
+		},
+		{
+			"height": 0.120823986828327,
+			"physics_frames": 38,
+			"position": [
+				14.1931953430176,
+				11.8935623168945
+			],
+			"step": "service-hall-return"
+		},
+		{
+			"height": 0.120827078819275,
+			"physics_frames": 41,
+			"position": [
+				14.3381958007813,
+				13.4164352416992
+			],
+			"step": "cross-hall-turn"
+		},
+		{
+			"height": 0.120829343795776,
+			"physics_frames": 112,
+			"position": [
+				10.0571403503418,
+				13.7903938293457
+			],
+			"step": "workshop-approach"
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "workshop-door"
+		},
+		{
+			"height": 0.12082900851965,
+			"physics_frames": 38,
+			"position": [
+				9.91469287872314,
+				15.1931247711182
+			],
+			"step": "electronics-workshop"
+		},
+		{
+			"height": 0.120828375220299,
+			"physics_frames": 34,
+			"position": [
+				9.90157890319824,
+				13.9448680877686
+			],
+			"step": "workshop-return"
+		},
+		{
+			"height": 0.120829217135906,
+			"physics_frames": 82,
+			"position": [
+				13.0620555877686,
+				13.7098960876465
+			],
+			"step": "stair-turn"
+		},
+		{
+			"height": 0.120822921395302,
+			"physics_frames": 31,
+			"position": [
+				14.1873359680176,
+				13.6126937866211
+			],
+			"step": "stair-base"
+		},
+		{
+			"height": 3.10090398788452,
+			"physics_frames": 168,
+			"position": [
+				14.3446855545044,
+				17.3663139343262
+			],
+			"step": "rooftop-landing"
+		},
+		{
+			"height": 3.10081744194031,
+			"physics_frames": 39,
+			"position": [
+				12.9016580581665,
+				17.5063934326172
+			],
+			"step": "roof-terrace"
+		},
+		{
+			"local_probe_start": "bed3-entry",
+			"position": [
+				9.7,
+				4.72
+			],
+			"setup_only": true
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "bed3-entry"
+		},
+		{
+			"height": 0.120772063732147,
+			"physics_frames": 35,
+			"position": [
+				9.69999980926514,
+				3.4316987991333
+			],
+			"step": "bed3-entry-traversal"
+		},
+		{
+			"local_probe_start": "ensuite-door",
+			"position": [
+				2.33,
+				1.1
+			],
+			"setup_only": true
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "ensuite-door"
+		},
+		{
+			"height": 0.118433825671673,
+			"physics_frames": 29,
+			"position": [
+				1.27093410491943,
+				1.09999990463257
+			],
+			"step": "ensuite-door-traversal"
+		},
+		{
+			"local_probe_start": "bath-entry",
+			"position": [
+				12.75,
+				4.72
+			],
+			"setup_only": true
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "bath-entry"
+		},
+		{
+			"height": 0.120832711458206,
+			"physics_frames": 40,
+			"position": [
+				12.75,
+				6.20829391479492
+			],
+			"step": "bath-entry-traversal"
+		},
+		{
+			"local_probe_start": "library-door",
+			"position": [
+				7.82,
+				7.25
+			],
+			"setup_only": true
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "library-door"
+		},
+		{
+			"height": 0.120829239487648,
+			"physics_frames": 32,
+			"position": [
+				8.98830318450928,
+				7.25
+			],
+			"step": "library-door-traversal"
+		},
+		{
+			"local_probe_start": "laundry-door",
+			"position": [
+				12.75,
+				13.75
+			],
+			"setup_only": true
+		},
+		{
+			"actual_E_raycast": true,
+			"opened": "laundry-door"
+		},
+		{
+			"height": 0.120825588703156,
+			"physics_frames": 34,
+			"position": [
+				12.75,
+				14.9983024597168
+			],
+			"step": "laundry-door-traversal"
+		}
+	],
+	"canonical_origin": [
+		122,
+		26
+	],
+	"front_closed_collision_z": 9.32688426971436,
+	"furniture_assets": [
+		{
+			"actual_m": [
+				0.383099980677226,
+				0.860000038846476,
+				0.50932065014333
+			],
+			"asset": "dining_chair_02",
+			"scale": 0.883592639980854,
+			"target_m": [
+				0.560000002384186,
+				0.860000014305115,
+				0.600000023841858
+			]
+		},
+		{
+			"actual_m": [
+				0.251475437430081,
+				0.328921356273632,
+				1.17999992992057
+			],
+			"asset": "modern_wooden_cabinet",
+			"scale": 0.483606524539232,
+			"target_m": [
+				0.449999988079071,
+				1.29999995231628,
+				1.17999994754791
+			]
+		},
+		{
+			"actual_m": [
+				1.14999999483077,
+				0.43000002833513,
+				0.570000000596036
+			],
+			"asset": "modern_coffee_table_01",
+			"scale": 0.949999855955462,
+			"target_m": [
+				1.14999997615814,
+				0.430000007152557,
+				0.569999992847443
+			]
+		},
+		{
+			"actual_m": [
+				0.309016456506292,
+				0.404183060674391,
+				1.45000005069326
+			],
+			"asset": "modern_wooden_cabinet",
+			"scale": 0.594262300688424,
+			"target_m": [
+				0.46000000834465,
+				0.579999983310699,
+				1.45000004768372
+			]
+		},
+		{
+			"actual_m": [
+				0.643189437275396,
+				0.745626861467969,
+				0.759999959038012
+			],
+			"asset": "mid_century_lounge_chair",
+			"scale": 0.638488676722833,
+			"target_m": [
+				0.769999980926514,
+				0.889999985694885,
+				0.759999990463257
+			]
+		},
+		{
+			"actual_m": [
+				0.383099954344113,
+				0.860000038846476,
+				0.509320597477103
+			],
+			"asset": "dining_chair_02",
+			"scale": 0.883592639980854,
+			"target_m": [
+				0.469999998807907,
+				0.860000014305115,
+				0.509999990463257
+			]
+		},
+		{
+			"actual_m": [
+				0.383099954344113,
+				0.860000038846476,
+				0.509320597477103
+			],
+			"asset": "dining_chair_02",
+			"scale": 0.883592639980854,
+			"target_m": [
+				0.469999998807907,
+				0.860000014305115,
+				0.509999990463257
+			]
+		},
+		{
+			"actual_m": [
+				0.383099980677226,
+				0.860000038846476,
+				0.50932065014333
+			],
+			"asset": "dining_chair_02",
+			"scale": 0.883592639980854,
+			"target_m": [
+				0.469999998807907,
+				0.860000014305115,
+				0.509999990463257
+			]
+		},
+		{
+			"actual_m": [
+				0.383099980677226,
+				0.860000038846476,
+				0.50932065014333
+			],
+			"asset": "dining_chair_02",
+			"scale": 0.883592639980854,
+			"target_m": [
+				0.469999998807907,
+				0.860000014305115,
+				0.509999990463257
+			]
+		},
+		{
+			"actual_m": [
+				0.799999973169633,
+				0.601187969105098,
+				0.799999973169633
+			],
+			"asset": "mid_century_lounge_chair",
+			"scale": 0.514804030559517,
+			"target_m": [
+				0.800000011920929,
+				0.879999995231628,
+				0.800000011920929
+			]
+		},
+		{
+			"actual_m": [
+				0.460000008742014,
+				0.487499982118607,
+				0.661006530545116
+			],
+			"asset": "modern_coffee_table_01",
+			"scale": 0.38274963768443,
+			"target_m": [
+				0.46000000834465,
+				0.560000002384186,
+				0.46000000834465
+			]
+		},
+		{
+			"actual_m": [
+				0.526769337607575,
+				0.899999993734895,
+				0.678771342859363
+			],
+			"asset": "electric_stove",
+			"scale": 1.04809937814388,
+			"target_m": [
+				0.800000011920929,
+				0.899999976158142,
+				0.680000007152557
+			]
+		},
+		{
+			"actual_m": [
+				0.469999983337459,
+				0.230160464557258,
+				0.326380586981088
+			],
+			"asset": "vintage_microwave",
+			"scale": 0.437768473729588,
+			"target_m": [
+				0.469999998807907,
+				0.310000002384186,
+				0.389999985694885
+			]
+		},
+		{
+			"actual_m": [
+				0.458807508382243,
+				1.45289022291472,
+				0.699999962569102
+			],
+			"asset": "worn_metal_rack",
+			"scale": 0.764679102154473,
+			"target_m": [
+				0.5,
+				1.79999995231628,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.639999990301341,
+				0.608669076802549,
+				0.380190353150816
+			],
+			"asset": "metal_tool_chest",
+			"scale": 0.933777027561743,
+			"target_m": [
+				0.639999985694885,
+				0.660000026226044,
+				0.479999989271164
+			]
+		},
+		{
+			"actual_m": [
+				0.761671727318117,
+				0.882979207362084,
+				0.899999981365248
+			],
+			"asset": "mid_century_lounge_chair",
+			"scale": 0.756105001366543,
+			"target_m": [
+				0.850000023841858,
+				0.949999988079071,
+				0.899999976158142
+			]
+		},
+		{
+			"actual_m": [
+				0.761671727318117,
+				0.882979207362084,
+				0.899999981365248
+			],
+			"asset": "mid_century_lounge_chair",
+			"scale": 0.756105001366543,
+			"target_m": [
+				0.850000023841858,
+				0.949999988079071,
+				0.899999976158142
+			]
+		},
+		{
+			"actual_m": [
+				0.810000046491623,
+				0.44999997991782,
+				0.661006530545116
+			],
+			"asset": "modern_coffee_table_01",
+			"scale": 0.540841849687567,
+			"target_m": [
+				1.25,
+				0.449999988079071,
+				0.649999976158142
+			]
+		},
+		{
+			"actual_m": [
+				0.36302712713033,
+				0.799999985925623,
+				0.363036751877793
+			],
+			"asset": "modern_ceiling_lamp_01",
+			"scale": 0.841023293643782,
+			"target_m": [
+				0.449999988079071,
+				0.800000011920929,
+				0.449999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.36302712713033,
+				0.799999985925623,
+				0.363036751877793
+			],
+			"asset": "modern_ceiling_lamp_01",
+			"scale": 0.841023293643782,
+			"target_m": [
+				0.449999988079071,
+				0.800000011920929,
+				0.449999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.140119528718522,
+				0.620000016237128,
+				0.426390841483013
+			],
+			"asset": "desk_lamp_arm_01",
+			"scale": 0.694591747786822,
+			"target_m": [
+				0.449999988079071,
+				0.620000004768372,
+				0.449999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		},
+		{
+			"actual_m": [
+				0.207045501138694,
+				0.301457472404572,
+				0.699999982735903
+			],
+			"asset": "book_encyclopedia_shelf_lod",
+			"scale": 1.26973200813559,
+			"target_m": [
+				0.28999999165535,
+				0.340000003576279,
+				0.699999988079071
+			]
+		}
+	],
+	"furniture_count": 44,
+	"gross_footprint_m2": 207,
+	"limitations": "Independent concept candidate; no construction certification, roof guard and complete door/furniture interaction still under review, staircase incline collision under visual treads.",
+	"physical_door_count": 15,
+	"rendered": true,
+	"roof_height_m": 3.10081744194031,
+	"views": {
+		"actual-cutaway": {
+			"fps_mean": 34.0268381014385,
+			"height": 720,
+			"primitives": 1086426,
+			"width": 1280
+		},
+		"bakery": {
+			"fps_mean": 37.3287078916621,
+			"height": 720,
+			"primitives": 2033277,
+			"width": 1280
+		},
+		"bedroom-2": {
+			"fps_mean": 35.6116901308136,
+			"height": 720,
+			"primitives": 2021630,
+			"width": 1280
+		},
+		"bedroom-3": {
+			"fps_mean": 38.6358455647981,
+			"height": 720,
+			"primitives": 1481087,
+			"width": 1280
+		},
+		"courtyard-exterior": {
+			"fps_mean": 23.1623207718921,
+			"height": 720,
+			"primitives": 2562469,
+			"width": 1280
+		},
+		"front-entry": {
+			"fps_mean": 31.3893556602332,
+			"height": 720,
+			"primitives": 1854530,
+			"width": 1280
+		},
+		"kitchen": {
+			"fps_mean": 30.3577969953876,
+			"height": 720,
+			"primitives": 1503509,
+			"width": 1280
+		},
+		"library": {
+			"fps_mean": 30.2607874663853,
+			"height": 720,
+			"primitives": 1629832,
+			"width": 1280
+		},
+		"living-dining": {
+			"fps_mean": 35.1678031728392,
+			"height": 720,
+			"primitives": 1093684,
+			"width": 1280
+		},
+		"living-toward-kitchen": {
+			"fps_mean": 29.4226684006426,
+			"height": 720,
+			"primitives": 1402242,
+			"width": 1280
+		},
+		"master-bedroom": {
+			"fps_mean": 35.930768595071,
+			"height": 720,
+			"primitives": 2068267,
+			"width": 1280
+		},
+		"office": {
+			"fps_mean": 46.554501354736,
+			"height": 720,
+			"primitives": 709308,
+			"width": 1280
+		},
+		"rooftop": {
+			"fps_mean": 32.0229882358216,
+			"height": 720,
+			"primitives": 1798707,
+			"width": 1280
+		},
+		"shared-bath": {
+			"fps_mean": 36.0570855778869,
+			"height": 720,
+			"primitives": 1030221,
+			"width": 1280
+		},
+		"workshop": {
+			"fps_mean": 47.8108983349058,
+			"height": 720,
+			"primitives": 662460,
+			"width": 1280
+		}
+	},
+	"window_count": 16
+}

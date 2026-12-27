@@ -63,6 +63,8 @@ jobs:
           grep -q 'INVENTORY_WORLD_FLOW_OK' "$RUNNER_TEMP/inventory-world-flow.txt"
           timeout 120 "$godot" --headless --path native -- --gate-smoke --avatar-smoke --audio-smoke | tee "$RUNNER_TEMP/gate-audio-flow.txt"
           grep -q 'AVATAR_CONTROLLER_FLOW_OK' "$RUNNER_TEMP/gate-audio-flow.txt"
+          timeout 180 "$godot" --headless --path native res://house_a15_lab.tscn -- --house-smoke | tee "$RUNNER_TEMP/house-route.txt"
+          grep -q 'HOUSE_A15_ROUTE_OK' "$RUNNER_TEMP/house-route.txt"
           python tools/check-quality-gate.py
       - name: Export native Windows application
         shell: bash

@@ -393,3 +393,26 @@ if (sfx14/'manifest.json').exists():
         assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
         shutil.copyfile(src,target/src.name)
     shutil.copyfile(sfx14/'manifest.json',target/'manifest.json')
+
+
+# Measured house A15 proposal with separately verified materials/furniture.
+house15=root/'assets/source-house-a15'
+if (house15/'house-plan.json').exists():
+    target=out/'house-a15';target.mkdir(exist_ok=True)
+    shutil.copyfile(house15/'house-plan.json',target/'house-plan.json')
+    if (house15/'furniture/manifest.json').exists():
+        fm=json.loads((house15/'furniture/manifest.json').read_text(encoding='utf-8'))
+        dst=target/'furniture';dst.mkdir(exist_ok=True)
+        for item in fm['files']:
+            src=house15/'furniture'/item['file']
+            assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+            shutil.copyfile(src,dst/src.name)
+        shutil.copyfile(house15/'furniture/manifest.json',dst/'manifest.json')
+    if (house15/'materials/manifest.json').exists():
+        mm=json.loads((house15/'materials/manifest.json').read_text(encoding='utf-8'))
+        for name,item in mm.items():
+            dst=target/'materials'/name;dst.mkdir(parents=True,exist_ok=True)
+            for data in item['maps'].values():
+                src=house15/'materials'/name/data['file']
+                assert hashlib.sha256(src.read_bytes()).hexdigest()==data['sha256']
+                shutil.copyfile(src,dst/src.name)

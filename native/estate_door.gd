@@ -7,6 +7,7 @@ const MAX_SWING:=PI*.5
 var panel:AnimatableBody3D
 var opened:bool=false
 var direction_sign:float=1.0
+var fixed_swing:float=0.0
 var angle:float=0.0
 var moving:bool=false
 var blocked:bool=false
@@ -72,7 +73,7 @@ func safe(actor:Vector3)->bool:
 func toggle(actor_world:Vector3)->bool:
 	if moving:last_message="Door moving";return false
 	if opened and not safe(actor_world):last_message="Clear door sweep";return false
-	if not opened:direction_sign=1.0 if to_local(actor_world).z>=0.0 else -1.0
+	if not opened:direction_sign=fixed_swing if fixed_swing!=0.0 else (1.0 if to_local(actor_world).z>=0.0 else -1.0)
 	opened=not opened;moving=true;blocked=false;last_message="";return true
 
 func apply_angle()->void:

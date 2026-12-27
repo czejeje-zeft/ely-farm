@@ -1,0 +1,169 @@
+{
+  "license": "CC0",
+  "files": [
+    {
+      "asset": "sofa_03",
+      "file": "sofa_03.glb",
+      "source_triangles": 8004,
+      "triangles": 4235,
+      "normalized_error": 0.003984020557254553,
+      "sha256": "9a59210b6a7c2ced8b35bd38cd6a7f5f2c0a3e81592aa20b4d388820de035fea",
+      "bytes": 720640
+    },
+    {
+      "asset": "sofa_02",
+      "file": "sofa_02.glb",
+      "source_triangles": 2728,
+      "triangles": 1601,
+      "normalized_error": 0.002532708691433072,
+      "sha256": "abc66447f066c89b883678a6beb0cf98422c2b269eca0a23d0f947b53af4027e",
+      "bytes": 395256
+    },
+    {
+      "asset": "gallinera_chair",
+      "file": "gallinera_chair.glb",
+      "source_triangles": 11560,
+      "triangles": 6011,
+      "normalized_error": 0.00029233642271719873,
+      "sha256": "d4bd1a7d3daed749642fe57560f8b0aafcf483432b9024becc3d93b00a2eb58d",
+      "bytes": 2224224
+    },
+    {
+      "asset": "modern_coffee_table_01",
+      "file": "modern_coffee_table_01.glb",
+      "source_triangles": 4504,
+      "triangles": 2342,
+      "normalized_error": 0.00032258228748105466,
+      "sha256": "caee3fcfec73626abc456f6efba57a89e3290f06f374aaa0c6f1383d9d2adca6",
+      "bytes": 1267236
+    },
+    {
+      "asset": "mid_century_lounge_chair",
+      "file": "mid_century_lounge_chair.glb",
+      "source_triangles": 6148,
+      "triangles": 3196,
+      "normalized_error": 0.0012945389607921243,
+      "sha256": "5c99bc3a25d1fa55b2a19abedf729786b1f43e4f509a87ade173f89de2095bd8",
+      "bytes": 2012688
+    },
+    {
+      "asset": "dining_table",
+      "file": "dining_table.glb",
+      "source_triangles": 1048,
+      "triangles": 620,
+      "normalized_error": 0.0033556947018951178,
+      "sha256": "2148be9e2169b15c2b530783c701928d43adb375a1315068f8efa90448ab6435",
+      "bytes": 2271968
+    },
+    {
+      "asset": "dining_chair_02",
+      "file": "dining_chair_02.glb",
+      "source_triangles": 22013,
+      "triangles": 11445,
+      "normalized_error": 0.0002784767420962453,
+      "sha256": "20af67f9c65bb788bc797da52abc0c1085fbaa85dbd9f8f76471ee0ae288a532",
+      "bytes": 664524
+    },
+    {
+      "asset": "old_bed_frame",
+      "file": "old_bed_frame.glb",
+      "source_triangles": 49990,
+      "triangles": 25275,
+      "normalized_error": 0.0006212760345079005,
+      "sha256": "f9ab1c43d8efa425efb124d2502ce0b9d7afcb2d1ce8e22f9080491dd9ae2f03",
+      "bytes": 3050956
+    },
+    {
+      "asset": "modern_wooden_cabinet",
+      "file": "modern_wooden_cabinet.glb",
+      "source_triangles": 24976,
+      "triangles": 16055,
+      "normalized_error": 0.0038767599035054445,
+      "sha256": "926755767ebc6fc992cb5063583e81ce78d11855e58fe4da73e7828becf4c420",
+      "bytes": 2584512
+    },
+    {
+      "asset": "wooden_bookshelf_worn",
+      "file": "wooden_bookshelf_worn.glb",
+      "source_triangles": 10106,
+      "triangles": 5254,
+      "normalized_error": 0.00013639844837598503,
+      "sha256": "f8a36a217d9988b5b9daf6c538e056e750de9521619d54dae24376537188b46d",
+      "bytes": 2662868
+    },
+    {
+      "asset": "metal_office_desk",
+      "file": "metal_office_desk.glb",
+      "source_triangles": 6898,
+      "triangles": 4888,
+      "normalized_error": 0.00017024108092300594,
+      "sha256": "aef89e5ca11d8c3bb36efd65e9bbc10bb5736a208828948ff068cd6b8ca821cc",
+      "bytes": 1550660
+    },
+    {
+      "asset": "desk_lamp_arm_01",
+      "file": "desk_lamp_arm_01.glb",
+      "source_triangles": 24102,
+      "triangles": 12653,
+      "normalized_error": 0.00399464275687933,
+      "sha256": "ed5233959749159fc31ec167899502f97dc6222392f9fb7a00f9a746458abffb",
+      "bytes": 2573584
+    },
+    {
+      "asset": "electric_stove",
+      "file": "electric_stove.glb",
+      "source_triangles": 13914,
+      "triangles": 8327,
+      "normalized_error": 0.0037624489050358534,
+      "sha256": "5f4d9e90ad9c57faf402ae0fe0ce1213898c75c5085e11c75ab1881f8f782704",
+      "bytes": 2325388
+    },
+    {
+      "asset": "vintage_microwave",
+      "file": "vintage_microwave.glb",
+      "source_triangles": 8120,
+      "triangles": 4256,
+      "normalized_error": 0.0005031294422224164,
+      "sha256": "59f6bc842b4b2eccd38dd922d4785c91ca802550f970acbf1eedd397d497ad37",
+      "bytes": 2018056
+    },
+    {
+      "asset": "worn_metal_rack",
+      "file": "worn_metal_rack.glb",
+      "source_triangles": 6372,
+      "triangles": 3312,
+      "normalized_error": 0.00018721586093306541,
+      "sha256": "f9b9fc437500f4c172c4f3663613969fffe2189c2f94cceb3e7a322a68ad3ab8",
+      "bytes": 1920916
+    },
+    {
+      "asset": "modern_ceiling_lamp_01",
+      "file": "modern_ceiling_lamp_01.glb",
+      "source_triangles": 5602,
+      "triangles": 3855,
+      "normalized_error": 0.0038858545012772083,
+      "sha256": "305d80b7de69de3f9bfcf48084732aaf0d78ca080b1aa040f9f69843de9d507e",
+      "bytes": 390224
+    },
+    {
+      "asset": "book_encyclopedia_set_01",
+      "file": "book_encyclopedia_set_01.glb",
+      "source_triangles": 67306,
+      "triangles": 43322,
+      "normalized_error": 0.0039815520867705345,
+      "sha256": "571cdad7f826b5fe0a8bb2a2b8a7c21e52a5b1a9ac1392c5d83d05f31b1a0f1e",
+      "bytes": 2618076
+    },
+    {
+      "asset": "book_encyclopedia_shelf_lod",
+      "file": "book_encyclopedia_shelf_lod.glb",
+      "source": "book_encyclopedia_set_01.glb",
+      "source_triangles": 43322,
+      "triangles": 24898,
+      "normalized_error": 0.002594997873529792,
+      "meshes": 1,
+      "sha256": "4cb4c54d3581d930fb22a786921a357040d8c235ec4debb9a5487ff4bfae5b6b",
+      "bytes": 2133800
+    }
+  ]
+}

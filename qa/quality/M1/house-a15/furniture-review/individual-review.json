@@ -1,0 +1,167 @@
+{
+  "method": "Actual native render review; candidate means retained in isolated lab, not production acceptance",
+  "items": [
+    {
+      "asset": "book_encyclopedia_set_01",
+      "decision": "reference",
+      "review": "Detailed real book spines, unnecessarily many separate meshes for repeated use.",
+      "views": [
+        "book_encyclopedia_set_01-three-quarter.png",
+        "book_encyclopedia_set_01-macro.png"
+      ]
+    },
+    {
+      "asset": "book_encyclopedia_shelf_lod",
+      "decision": "candidate",
+      "review": "Merged LOD preserves the visible spines but repeated identical sets look artificial.",
+      "views": [
+        "book_encyclopedia_shelf_lod-three-quarter.png",
+        "book_encyclopedia_shelf_lod-macro.png"
+      ]
+    },
+    {
+      "asset": "desk_lamp_arm_01",
+      "decision": "candidate",
+      "review": "Real articulated arm silhouette; orange finish adds a small accent.",
+      "views": [
+        "desk_lamp_arm_01-three-quarter.png",
+        "desk_lamp_arm_01-macro.png"
+      ]
+    },
+    {
+      "asset": "dining_chair_02",
+      "decision": "candidate",
+      "review": "Tufted brown seat; material still a little flat.",
+      "views": [
+        "dining_chair_02-three-quarter.png",
+        "dining_chair_02-macro.png"
+      ]
+    },
+    {
+      "asset": "dining_table",
+      "decision": "rejected",
+      "review": "Checkered cloth and traditional legs conflict with contemporary wood interior.",
+      "views": [
+        "dining_table-three-quarter.png",
+        "dining_table-macro.png"
+      ]
+    },
+    {
+      "asset": "electric_stove",
+      "decision": "candidate",
+      "review": "Real knobs and oven geometry, old white finish; not a fitted premium kitchen.",
+      "views": [
+        "electric_stove-three-quarter.png",
+        "electric_stove-macro.png"
+      ]
+    },
+    {
+      "asset": "gallinera_chair",
+      "decision": "rejected",
+      "review": "Heavy carved antique armchair conflicts with the chosen modern interior.",
+      "views": [
+        "gallinera_chair-three-quarter.png",
+        "gallinera_chair-macro.png"
+      ]
+    },
+    {
+      "asset": "metal_office_desk",
+      "decision": "rejected",
+      "review": "Industrial grey drawers inappropriate for private office; custom timber desk used.",
+      "views": [
+        "metal_office_desk-three-quarter.png",
+        "metal_office_desk-macro.png"
+      ]
+    },
+    {
+      "asset": "mid_century_lounge_chair",
+      "decision": "candidate",
+      "review": "Readable leather shell and stand; highlights unusually bright in lab.",
+      "views": [
+        "mid_century_lounge_chair-three-quarter.png",
+        "mid_century_lounge_chair-macro.png"
+      ]
+    },
+    {
+      "asset": "modern_ceiling_lamp_01",
+      "decision": "candidate",
+      "review": "Round pendant silhouette useful for dining; lighting is not physically calibrated.",
+      "views": [
+        "modern_ceiling_lamp_01-three-quarter.png",
+        "modern_ceiling_lamp_01-macro.png"
+      ]
+    },
+    {
+      "asset": "modern_coffee_table_01",
+      "decision": "candidate",
+      "review": "Recognizable open timber frame, corner geometry too angular.",
+      "views": [
+        "modern_coffee_table_01-three-quarter.png",
+        "modern_coffee_table_01-macro.png"
+      ]
+    },
+    {
+      "asset": "modern_wooden_cabinet",
+      "decision": "candidate",
+      "review": "Slatted cabinet readable and coherent with timber palette.",
+      "views": [
+        "modern_wooden_cabinet-three-quarter.png",
+        "modern_wooden_cabinet-macro.png"
+      ]
+    },
+    {
+      "asset": "old_bed_frame",
+      "decision": "rejected",
+      "review": "Narrow rusty bare frame unsuitable for furnished bedroom.",
+      "views": [
+        "old_bed_frame-three-quarter.png",
+        "old_bed_frame-macro.png"
+      ]
+    },
+    {
+      "asset": "sofa_02",
+      "decision": "rejected",
+      "review": "Dark tufted curving couch incompatible with warm uncluttered aesthetic.",
+      "views": [
+        "sofa_02-three-quarter.png",
+        "sofa_02-macro.png"
+      ]
+    },
+    {
+      "asset": "sofa_03",
+      "decision": "rejected",
+      "review": "Ornate pattern and bulky rolled arms incompatible with minimalist room.",
+      "views": [
+        "sofa_03-three-quarter.png",
+        "sofa_03-macro.png"
+      ]
+    },
+    {
+      "asset": "vintage_microwave",
+      "decision": "candidate",
+      "review": "Detailed appliance face and cable, visibly aged; provisional bakery prop.",
+      "views": [
+        "vintage_microwave-three-quarter.png",
+        "vintage_microwave-macro.png"
+      ]
+    },
+    {
+      "asset": "wooden_bookshelf_worn",
+      "decision": "rejected",
+      "review": "Weathered bookcase inappropriate for built-in clean library.",
+      "views": [
+        "wooden_bookshelf_worn-three-quarter.png",
+        "wooden_bookshelf_worn-macro.png"
+      ]
+    },
+    {
+      "asset": "worn_metal_rack",
+      "decision": "candidate",
+      "review": "Simple worn utility rack usable in service space, not residence living room.",
+      "views": [
+        "worn_metal_rack-three-quarter.png",
+        "worn_metal_rack-macro.png"
+      ]
+    }
+  ]
+}

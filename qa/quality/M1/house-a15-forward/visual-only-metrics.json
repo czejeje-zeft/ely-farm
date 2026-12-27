@@ -1,0 +1,38 @@
+{
+	"actual-cutaway": {
+		"fps_mean": 15.1086919297426,
+		"height": 650,
+		"primitives": 1085455,
+		"width": 1100
+	},
+	"courtyard-exterior": {
+		"fps_mean": 12.0260387791646,
+		"height": 650,
+		"primitives": 2553709,
+		"width": 1100
+	},
+	"kitchen": {
+		"fps_mean": 12.0388227957517,
+		"height": 650,
+		"primitives": 1497329,
+		"width": 1100
+	},
+	"living-dining": {
+		"fps_mean": 13.1335803322008,
+		"height": 650,
+		"primitives": 1084912,
+		"width": 1100
+	},
+	"office": {
+		"fps_mean": 15.2160141448067,
+		"height": 650,
+		"primitives": 709908,
+		"width": 1100
+	},
+	"workshop": {
+		"fps_mean": 15.3925642626731,
+		"height": 650,
+		"primitives": 658860,
+		"width": 1100
+	}
+}

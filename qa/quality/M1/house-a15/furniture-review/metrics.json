@@ -1,0 +1,434 @@
+{
+	"book_encyclopedia_set_01-macro.png": {
+		"bounds_m": [
+			0.551297426223755,
+			0.237418189644814,
+			0.163062334060669
+		],
+		"height": 700.0,
+		"materials": 40.0,
+		"native_rendered_primitives": 64007.0,
+		"triangle_source": 43322.0,
+		"width": 1000.0
+	},
+	"book_encyclopedia_set_01-three-quarter.png": {
+		"bounds_m": [
+			0.551297426223755,
+			0.237418189644814,
+			0.163062334060669
+		],
+		"height": 700.0,
+		"materials": 40.0,
+		"native_rendered_primitives": 33322.0,
+		"triangle_source": 43322.0,
+		"width": 1000.0
+	},
+	"book_encyclopedia_shelf_lod-macro.png": {
+		"bounds_m": [
+			0.551297426223755,
+			0.237418189644814,
+			0.163062334060669
+		],
+		"height": 700,
+		"materials": 2,
+		"native_rendered_primitives": 41106,
+		"triangle_source": 24898.0,
+		"width": 1000
+	},
+	"book_encyclopedia_shelf_lod-three-quarter.png": {
+		"bounds_m": [
+			0.551297426223755,
+			0.237418189644814,
+			0.163062334060669
+		],
+		"height": 700,
+		"materials": 2,
+		"native_rendered_primitives": 20558,
+		"triangle_source": 24898.0,
+		"width": 1000
+	},
+	"desk_lamp_arm_01-macro.png": {
+		"bounds_m": [
+			0.201729327440262,
+			0.892610669136047,
+			0.613872587680817
+		],
+		"height": 700.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 37969.0,
+		"triangle_source": 12653.0,
+		"width": 1000.0
+	},
+	"desk_lamp_arm_01-three-quarter.png": {
+		"bounds_m": [
+			0.201729327440262,
+			0.892610669136047,
+			0.613872587680817
+		],
+		"height": 700.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 36613.0,
+		"triangle_source": 12653.0,
+		"width": 1000.0
+	},
+	"dining_chair_02-macro.png": {
+		"bounds_m": [
+			0.433570772409439,
+			0.973299205303192,
+			0.57642012834549
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 34345.0,
+		"triangle_source": 11445.0,
+		"width": 1000.0
+	},
+	"dining_chair_02-three-quarter.png": {
+		"bounds_m": [
+			0.433570772409439,
+			0.973299205303192,
+			0.57642012834549
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 34345.0,
+		"triangle_source": 11445.0,
+		"width": 1000.0
+	},
+	"dining_table-macro.png": {
+		"bounds_m": [
+			2.25589609146118,
+			0.876989245414734,
+			1.3902360200882
+		],
+		"height": 700.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 1870.0,
+		"triangle_source": 620.0,
+		"width": 1000.0
+	},
+	"dining_table-three-quarter.png": {
+		"bounds_m": [
+			2.25589609146118,
+			0.876989245414734,
+			1.3902360200882
+		],
+		"height": 700.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 1246.0,
+		"triangle_source": 620.0,
+		"width": 1000.0
+	},
+	"electric_stove-macro.png": {
+		"bounds_m": [
+			0.502594828605652,
+			0.858697175979614,
+			0.647621154785156
+		],
+		"height": 700.0,
+		"materials": 20.0,
+		"native_rendered_primitives": 26810.0,
+		"triangle_source": 8327.0,
+		"width": 1000.0
+	},
+	"electric_stove-three-quarter.png": {
+		"bounds_m": [
+			0.502594828605652,
+			0.858697175979614,
+			0.647621154785156
+		],
+		"height": 700.0,
+		"materials": 20.0,
+		"native_rendered_primitives": 20037.0,
+		"triangle_source": 8327.0,
+		"width": 1000.0
+	},
+	"gallinera_chair-macro.png": {
+		"bounds_m": [
+			0.580799162387848,
+			1.03368306159973,
+			0.603882014751434
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 18043,
+		"triangle_source": 6011.0,
+		"width": 1000
+	},
+	"gallinera_chair-three-quarter.png": {
+		"bounds_m": [
+			0.580799162387848,
+			1.03368306159973,
+			0.603882014751434
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 18043,
+		"triangle_source": 6011.0,
+		"width": 1000
+	},
+	"metal_office_desk-macro.png": {
+		"bounds_m": [
+			2.00000047683716,
+			0.787500023841858,
+			0.947213530540466
+		],
+		"height": 700.0,
+		"materials": 9.0,
+		"native_rendered_primitives": 10732.0,
+		"triangle_source": 4888.0,
+		"width": 1000.0
+	},
+	"metal_office_desk-three-quarter.png": {
+		"bounds_m": [
+			2.00000047683716,
+			0.787500023841858,
+			0.947213530540466
+		],
+		"height": 700.0,
+		"materials": 9.0,
+		"native_rendered_primitives": 7070.0,
+		"triangle_source": 4888.0,
+		"width": 1000.0
+	},
+	"mid_century_lounge_chair-macro.png": {
+		"bounds_m": [
+			1.00736224651337,
+			1.16779971122742,
+			1.19031071662903
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 15990.0,
+		"triangle_source": 3196.0,
+		"width": 1000.0
+	},
+	"mid_century_lounge_chair-three-quarter.png": {
+		"bounds_m": [
+			1.00736224651337,
+			1.16779971122742,
+			1.19031071662903
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 9598.0,
+		"triangle_source": 3196.0,
+		"width": 1000.0
+	},
+	"modern_ceiling_lamp_01-macro.png": {
+		"bounds_m": [
+			0.431649327278137,
+			0.95122218132019,
+			0.431660771369934
+		],
+		"height": 700.0,
+		"materials": 3.0,
+		"native_rendered_primitives": 11575.0,
+		"triangle_source": 3855.0,
+		"width": 1000.0
+	},
+	"modern_ceiling_lamp_01-three-quarter.png": {
+		"bounds_m": [
+			0.431649327278137,
+			0.95122218132019,
+			0.431660771369934
+		],
+		"height": 700.0,
+		"materials": 3.0,
+		"native_rendered_primitives": 11575.0,
+		"triangle_source": 3855.0,
+		"width": 1000.0
+	},
+	"modern_coffee_table_01-macro.png": {
+		"bounds_m": [
+			0.600000023841858,
+			0.389999985694885,
+			1.20183002948761
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 9378.0,
+		"triangle_source": 2342.0,
+		"width": 1000.0
+	},
+	"modern_coffee_table_01-three-quarter.png": {
+		"bounds_m": [
+			0.600000023841858,
+			0.389999985694885,
+			1.20183002948761
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 7036.0,
+		"triangle_source": 2342.0,
+		"width": 1000.0
+	},
+	"modern_wooden_cabinet-macro.png": {
+		"bounds_m": [
+			2.44000005722046,
+			0.680142521858215,
+			0.519999980926514
+		],
+		"height": 700.0,
+		"materials": 3.0,
+		"native_rendered_primitives": 44931.0,
+		"triangle_source": 16055.0,
+		"width": 1000.0
+	},
+	"modern_wooden_cabinet-three-quarter.png": {
+		"bounds_m": [
+			2.44000005722046,
+			0.680142521858215,
+			0.519999980926514
+		],
+		"height": 700.0,
+		"materials": 3.0,
+		"native_rendered_primitives": 28870.0,
+		"triangle_source": 16055.0,
+		"width": 1000.0
+	},
+	"old_bed_frame-macro.png": {
+		"bounds_m": [
+			0.90465784072876,
+			1.20148384571075,
+			2.0017261505127
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 101110.0,
+		"triangle_source": 25275.0,
+		"width": 1000.0
+	},
+	"old_bed_frame-three-quarter.png": {
+		"bounds_m": [
+			0.90465784072876,
+			1.20148384571075,
+			2.0017261505127
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 50556.0,
+		"triangle_source": 25275.0,
+		"width": 1000.0
+	},
+	"sofa_02-macro.png": {
+		"bounds_m": [
+			1.80716729164124,
+			0.709488868713379,
+			0.817751407623291
+		],
+		"height": 700,
+		"materials": 2,
+		"native_rendered_primitives": 4813,
+		"triangle_source": 1601.0,
+		"width": 1000
+	},
+	"sofa_02-three-quarter.png": {
+		"bounds_m": [
+			1.80716729164124,
+			0.709488868713379,
+			0.817751407623291
+		],
+		"height": 700,
+		"materials": 2,
+		"native_rendered_primitives": 3210,
+		"triangle_source": 1601.0,
+		"width": 1000
+	},
+	"sofa_03-macro.png": {
+		"bounds_m": [
+			2.73117733001709,
+			1.11826395988464,
+			0.925083637237549
+		],
+		"height": 700.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 12715.0,
+		"triangle_source": 4235.0,
+		"width": 1000.0
+	},
+	"sofa_03-three-quarter.png": {
+		"bounds_m": [
+			2.73117733001709,
+			1.11826395988464,
+			0.925083637237549
+		],
+		"height": 700.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 4239.0,
+		"triangle_source": 4235.0,
+		"width": 1000.0
+	},
+	"vintage_microwave-macro.png": {
+		"bounds_m": [
+			1.07362687587738,
+			0.525758445262909,
+			0.745555281639099
+		],
+		"height": 700.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 17034.0,
+		"triangle_source": 4256.0,
+		"width": 1000.0
+	},
+	"vintage_microwave-three-quarter.png": {
+		"bounds_m": [
+			1.07362687587738,
+			0.525758445262909,
+			0.745555281639099
+		],
+		"height": 700.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 12778.0,
+		"triangle_source": 4256.0,
+		"width": 1000.0
+	},
+	"wooden_bookshelf_worn-macro.png": {
+		"bounds_m": [
+			1.37395179271698,
+			2.06344199180603,
+			0.581302046775818
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 15770.0,
+		"triangle_source": 5254.0,
+		"width": 1000.0
+	},
+	"wooden_bookshelf_worn-three-quarter.png": {
+		"bounds_m": [
+			1.37395179271698,
+			2.06344199180603,
+			0.581302046775818
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 10514.0,
+		"triangle_source": 5254.0,
+		"width": 1000.0
+	},
+	"worn_metal_rack-macro.png": {
+		"bounds_m": [
+			0.915416657924652,
+			1.89999997615814,
+			0.600000023841858
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 9946.0,
+		"triangle_source": 3312.0,
+		"width": 1000.0
+	},
+	"worn_metal_rack-three-quarter.png": {
+		"bounds_m": [
+			0.915416657924652,
+			1.89999997615814,
+			0.600000023841858
+		],
+		"height": 700.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 6630.0,
+		"triangle_source": 3312.0,
+		"width": 1000.0
+	}
+}
