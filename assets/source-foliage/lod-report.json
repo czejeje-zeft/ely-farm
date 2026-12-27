@@ -1,0 +1,30 @@
+[
+  {
+    "asset": "island_tree_02",
+    "primitive": "island_tree_02",
+    "before": 27298,
+    "after": 27298
+  },
+  {
+    "asset": "island_tree_02",
+    "primitive": "island_tree_02_leaves",
+    "before": 714744,
+    "after": 90000
+  },
+  {
+    "asset": "island_tree_02",
+    "primitive": "island_tree_02_branches",
+    "before": 330171,
+    "after": 20546
+  },
+  {
+    "asset": "grass-near",
+    "triangles": 390,
+    "error": 0.009283690713346004
+  },
+  {
+    "asset": "grass-mid",
+    "triangles": 188,
+    "error": 0.014843138866126537
+  }
+]

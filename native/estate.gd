@@ -37,6 +37,7 @@ func _ready()->void:
 		player.set_orientation(float(saved.get("yaw",0)),float(saved.get("pitch",0)))
 		player.set_pov(bool(saved.get("third_person",false)))
 	grass=EstateGrass.new();grass.player=player;grass.quality=GameState.quality;add_child(grass)
+	geometry.foliage.player=player;geometry.foliage.update_near(true)
 	make_hud()
 	player.pause_requested.connect(toggle_pause)
 	player.map_requested.connect(toggle_map)
@@ -51,6 +52,12 @@ func _ready()->void:
 		for b in geometry.static_parts:
 			if b.get_meta("group","") in ["home","greenhouse","farm"]:instances+=b.multimesh.instance_count
 		assert(instances==9189)
+		assert(geometry.foliage.candidates.size()==43)
+		assert(geometry.foliage.flower_count+geometry.foliage.shrub_count==39)
+		assert(grass.near_count>0 and grass.fill_count>0)
+		assert(not grass.vegetated(0,-1)) # road crossing in canonical map
+		assert(not grass.vegetated(99,80)) # duck pond
+		assert(geometry.foliage.active.size()>0)
 		assert(geometry.animal_sites.size()==206 and geometry.plan["points"].size()==171 and geometry.crop_sites.size()==14805)
 		var old:=player.position
 		Input.action_press("forward")
@@ -60,7 +67,7 @@ func _ready()->void:
 		player.set_pov(true);assert(player.third_camera.current)
 		player.set_pov(false);assert(player.first_camera.current)
 		toggle_map();assert(map_ui.visible and not player.control_enabled);toggle_map()
-		print("WORLD_SMOKE_OK exact data, 3 architecture groups, 9189 instance transforms, movement, POV, map")
+		print("WORLD_SMOKE_OK exact data, 3 architecture groups, 9189 instance transforms, movement, POV, map; photo tuft count=",grass.near_count," fine tuft count=",grass.fill_count," near trees=",geometry.foliage.active.size())
 		get_tree().quit(0)
 	elif "--world-qa" in args:
 		await world_qa()
@@ -158,7 +165,7 @@ func save_player()->void:
 func quality_name()->String:
 	return ["Eco","Balanced","Detail"][GameState.quality]
 func apply_quality()->void:
-	initial_scale=[.65,.82,1.0][GameState.quality]
+	initial_scale=[.75,.88,1.0][GameState.quality]
 	get_viewport().scaling_3d_scale=initial_scale
 	Engine.max_fps=30 if GameState.quality==0 else 60
 	geometry.quality=GameState.quality
@@ -170,6 +177,7 @@ func apply_quality()->void:
 		batch.visibility_range_end_margin=8.0
 	for b in geometry.crop_batches:b.visibility_range_end=42.0 if GameState.quality==0 else 65.0
 	grass.quality=GameState.quality;grass.rebuild()
+	geometry.foliage.quality=GameState.quality;geometry.foliage.update_near(true)
 	slow_samples=0
 
 func _process(delta:float)->void:
@@ -189,34 +197,46 @@ func _process(delta:float)->void:
 		last_adapt=0
 		if Engine.get_frames_per_second()<24:slow_samples+=1
 		else:slow_samples=0
-		if slow_samples>=2 and get_viewport().scaling_3d_scale>.55:
-			get_viewport().scaling_3d_scale=maxf(.55,get_viewport().scaling_3d_scale-.1)
+		if slow_samples>=2 and get_viewport().scaling_3d_scale>.65:
+			get_viewport().scaling_3d_scale=maxf(.65,get_viewport().scaling_3d_scale-.05)
 			slow_samples=0
+
+func capture_world_frame(dir:String,name:String,metrics:Dictionary)->void:
+	# Warm the current camera, then record actual frame elapsed time. GPU frame
+	# statistics are read from Godot; no synthetic FPS claims.
+	for i in range(35):await get_tree().process_frame
+	var started:=Time.get_ticks_usec()
+	for i in range(45):await get_tree().process_frame
+	var fps:=45.0/(float(Time.get_ticks_usec()-started)/1000000.0)
+	await RenderingServer.frame_post_draw
+	get_viewport().get_texture().get_image().save_png(dir+"/"+name+".png")
+	metrics[name]={"fps_mean":fps,"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"near_grass_tufts":grass.near_count,"mid_grass_tufts":grass.middle_count,"fine_grass_tufts":grass.fill_count,"near_trees":geometry.foliage.active.size(),"render_scale":get_viewport().scaling_3d_scale}
+	print("WORLD_FRAME ",name," ",JSON.stringify(metrics[name]))
 
 func world_qa()->void:
 	var dir:=ProjectSettings.globalize_path("res://../qa/native-world")
 	DirAccess.make_dir_recursive_absolute(dir)
-	for i in range(25):await get_tree().process_frame
-	await RenderingServer.frame_post_draw
-	get_viewport().get_texture().get_image().save_png(dir+"/spawn.png")
-	print("WORLD_FRAME spawn fps=",Engine.get_frames_per_second())
+	var metrics:Dictionary={}
+	await capture_world_frame(dir,"spawn",metrics)
 	player.set_pov(true)
 	Input.action_press("forward")
 	for i in range(28):await get_tree().physics_frame
 	Input.action_release("forward")
-	for i in range(18):await get_tree().process_frame
-	await RenderingServer.frame_post_draw
-	get_viewport().get_texture().get_image().save_png(dir+"/third-person.png")
+	await capture_world_frame(dir,"third-person",metrics)
 	player.set_pov(false)
-	player.position=Vector3(-90,.08,22);player.set_orientation(-.3,-.10)
-	grass.rebuild()
-	for i in range(25):await get_tree().process_frame
-	await RenderingServer.frame_post_draw
-	get_viewport().get_texture().get_image().save_png(dir+"/field.png")
+	player.position=Vector3(-90,.08,22);player.velocity=Vector3.ZERO;player.set_orientation(-.3,-.10)
+	grass.rebuild();geometry.foliage.update_near(true)
+	await capture_world_frame(dir,"field",metrics)
+	player.position=Vector3(-90.5,.08,-76);player.velocity=Vector3.ZERO;player.set_orientation(PI*.5,-.13)
+	grass.rebuild();geometry.foliage.update_near(true)
+	await capture_world_frame(dir,"tree-near",metrics)
+	var grass_cam:=Camera3D.new();grass_cam.fov=64;add_child(grass_cam)
+	grass_cam.position=player.position+Vector3(.6,.36,.1)
+	grass_cam.look_at(grass_cam.position+Vector3(-1,-.24,-.15));grass_cam.make_current()
+	await capture_world_frame(dir,"grass-close",metrics)
 	var overview:=Camera3D.new();overview.fov=50;overview.far=2200;add_child(overview);overview.position=Vector3(360,395,335);overview.look_at(Vector3.ZERO);overview.make_current()
-	for i in range(25):await get_tree().process_frame
-	await RenderingServer.frame_post_draw
-	get_viewport().get_texture().get_image().save_png(dir+"/overview.png")
+	await capture_world_frame(dir,"overview",metrics)
+	var f:=FileAccess.open(dir+"/landscape-metrics.json",FileAccess.WRITE)
+	if f:f.store_string(JSON.stringify({"resolution":[get_viewport().get_visible_rect().size.x,get_viewport().get_visible_rect().size.y],"quality":quality_name(),"measure":"45 actual Godot frames after 35 frame warmup; desktop only","frames":metrics}, "\t"))
 	print("WORLD_QA_OK native outdoor world; no Android FPS claim")
 	get_tree().quit(0)
-

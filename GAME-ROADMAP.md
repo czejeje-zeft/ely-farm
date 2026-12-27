@@ -50,3 +50,12 @@ A04: integrate only validated terrain/vegetation into the estate, then move to a
 - [ ] Furnished interactable buildings, vehicles, wildlife/livestock animation and player rig.
 - [ ] Farm mechanics, inventory, progression and save-game state beyond player position.
 - [ ] Quality tier effects and test 12 requested rendering features against target-device budgets.
+
+
+## 0.3 Landscape pass
+- [x] Native photographic broadleaf near LOD and chunked far photo impostors.
+- [x] Native Grass Medium 01 photographic mesh LODs and alpha-atlas correction.
+- [x] Canonical grass exclusion mask, native wind and soft canopy shade.
+- [x] Existing HDRI sky and blended ground scans.
+- [ ] Species-specific botanical models, planted crops, water, and individual asset fidelity review.
+- [ ] Android sustained performance and visual acceptance.

@@ -11,7 +11,7 @@ var roots:Dictionary={}
 var quality:int=0
 var crop_batches:Array[MultiMeshInstance3D]=[]
 var source_counts:Dictionary={}
-var tree_materials:Array[StandardMaterial3D]=[]
+var foliage:EstateFoliage
 var static_parts:Array[Node3D]=[]
 
 func v(x:float,z:float,y:float=0.0)->Vector3:
@@ -80,13 +80,13 @@ func build(progress:Callable)->void:
 
 func setup_environment()->void:
 	var env:=Environment.new()
-	var sky:=Sky.new();var sky_mat:=ProceduralSkyMaterial.new()
-	sky_mat.sky_top_color=Color("#7da6c4");sky_mat.sky_horizon_color=Color("#c9dfdb")
-	sky_mat.ground_bottom_color=Color("#526744");sky_mat.ground_horizon_color=Color("#c9d1aa")
+	var sky:=Sky.new();sky.radiance_size=Sky.RADIANCE_SIZE_128
+	var sky_mat:=PanoramaSkyMaterial.new()
+	sky_mat.panorama=load(WM+"sky.hdr");sky_mat.energy_multiplier=.77
 	sky.sky_material=sky_mat;env.sky=sky;env.background_mode=Environment.BG_SKY
 	env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR;env.ambient_light_color=Color("#ccdbe1");env.ambient_light_energy=.35
 	env.tonemap_mode=Environment.TONE_MAPPER_FILMIC
-	env.fog_enabled=true;env.fog_light_color=Color("#cbdad6");env.fog_density=.00018
+	env.fog_enabled=true;env.fog_light_color=Color("#cbdad6");env.fog_density=.00018;env.fog_sky_affect=0.0
 	var node:=WorldEnvironment.new();node.environment=env;add_child(node)
 	sun=DirectionalLight3D.new();sun.rotation_degrees=Vector3(-43,-35,0);sun.light_color=Color("#fff0d8");sun.light_energy=.82
 	sun.shadow_enabled=quality>=2;sun.directional_shadow_max_distance=65.0;add_child(sun)
@@ -94,7 +94,7 @@ func setup_environment()->void:
 func build_terrain()->void:
 	var ground:=ShaderMaterial.new()
 	ground.shader=preload("res://estate_terrain.gdshader")
-	var texs:Dictionary={"ground_macro":WM+"ground-real.jpg","grass_detail":BASE+"terrain/lawn_v5_diff.jpg","grass_normal":BASE+"terrain/lawn_v5_normal.jpg","earth_detail":BASE+"terrain-scans/mud_forest/diffuse.jpg","earth_normal":BASE+"terrain-scans/mud_forest/nor_gl.jpg","earth_rough":BASE+"terrain-scans/mud_forest/rough.jpg"}
+	var texs:Dictionary={"ground_macro":WM+"ground-real.jpg","grass_detail":BASE+"terrain/lawn_v5_diff.jpg","grass_normal":BASE+"terrain/lawn_v5_normal.jpg","earth_detail":BASE+"terrain-scans/mud_forest/diffuse.jpg","earth_normal":BASE+"terrain-scans/mud_forest/nor_gl.jpg","earth_rough":BASE+"terrain-scans/mud_forest/rough.jpg","sparse_detail":BASE+"terrain-scans/sparse_grass/diffuse.jpg","sparse_normal":BASE+"terrain-scans/sparse_grass/nor_gl.jpg","leafy_detail":BASE+"terrain-scans/leafy_grass/diffuse.jpg","shade_map":WM+"canopy-shade.png"}
 	for k in texs:ground.set_shader_parameter(k,load(texs[k]))
 	plane_rect(0,0,400,250,.04,ground).name="Rev07_400x250"
 	collider(-10,-10,438,270,.26,-.22)
@@ -239,53 +239,14 @@ func batch_model(n:String,sites:Array)->void:
 		static_parts.append(obj)
 	model.free()
 
-func tree_height(p:Dictionary)->float:
-	match p.get("category",""):
-		"kayu":return 15.0
-		"naungan":return 9.4
-		"hias":return 2.0
-		"pepaya":return 3.15
-		"naga":return 1.8
-	return 6.8
-
-func tree_transforms(x:float,z:float,h:float,crown:float,rot:float,out:Array[Transform3D])->void:
-	for i in range(2):
-		var basis:=Basis(Vector3.UP,rot+i*PI*.5).scaled(Vector3(crown*2.3,h,1))
-		out.append(Transform3D(basis,v(x,z,h*.5+.04)))
-
 func build_trees()->void:
-	var quad:=QuadMesh.new();quad.size=Vector2.ONE
-	for n in ["tree-photo.png","tree-photo2.png"]:
-		var m:=make_mat(Color("#e3e9d3"))
-		m.albedo_texture=load(WM+n);m.transparency=BaseMaterial3D.TRANSPARENCY_ALPHA_SCISSOR
-		m.alpha_scissor_threshold=.3;m.cull_mode=BaseMaterial3D.CULL_DISABLED
-		m.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED
-		m.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
-		tree_materials.append(m)
-	var variants:Array=[[],[]]
-	var rng:=RandomNumberGenerator.new();rng.seed=62419
-	var serial:=0
+	foliage=EstateFoliage.new();foliage.quality=quality
+	add_child(foliage)
+	foliage.build(plan["points"])
 	for p in plan["points"]:
-		var cat:String=p["category"]
-		var x:=float(p["x"]);var z:=float(p["y"])
-		if cat in ["bambu","sagu","pisang"]:continue
-		if cat=="lebah":
-			box_visual(x-.4,z-.3,.8,.6,.48,.75,make_mat(Color("#b68e54")));continue
-		var h:=tree_height(p);var crown:=float(p["r"])
-		var t:Array[Transform3D]=[]
-		tree_transforms(x,z,h,crown,rng.randf_range(0,TAU),t)
-		variants[serial%2].append_array(t);serial+=1
-	# Perimeter and outside forest remain photo LOD at all times on Eco.
-	for x in range(-190,655,19):
-		for z in range(-205,465,19):
-			if (x>-18 and x<410 and z>-18 and z<270) or (x>410 and x<464):continue
-			if rng.randf()<.28:continue
-			var t:Array[Transform3D]=[]
-			tree_transforms(x+rng.randf_range(0,7),z+rng.randf_range(0,7),rng.randf_range(11,19),rng.randf_range(4,7),rng.randf_range(0,TAU),t)
-			variants[serial%2].append_array(t);serial+=1
-	for i in range(2):
-		var transforms:Array[Transform3D]=[];transforms.assign(variants[i])
-		multi_mesh(quad,transforms,tree_materials[i])
+		if p["category"]=="lebah":
+			var x:=float(p["x"]);var z:=float(p["y"])
+			box_visual(x-.4,z-.3,.8,.6,.48,.75,make_mat(Color("#b68e54")))
 
 func crop_mesh(kind:int)->ArrayMesh:
 	var st:=SurfaceTool.new();st.begin(Mesh.PRIMITIVE_TRIANGLES)

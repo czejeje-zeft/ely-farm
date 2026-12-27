@@ -1,0 +1,70 @@
+{
+	"frames": {
+		"field": {
+			"draw_calls": 278.0,
+			"fine_grass_tufts": 1007,
+			"fps_mean": 29.9702694926633,
+			"mid_grass_tufts": 386,
+			"near_grass_tufts": 452,
+			"near_trees": 0,
+			"primitives": 428593.0,
+			"render_scale": 0.75
+		},
+		"grass-close": {
+			"draw_calls": 201.0,
+			"fine_grass_tufts": 985,
+			"fps_mean": 30.0004800076801,
+			"mid_grass_tufts": 351,
+			"near_grass_tufts": 444,
+			"near_trees": 1,
+			"primitives": 562211.0,
+			"render_scale": 0.699999988079071
+		},
+		"overview": {
+			"draw_calls": 280.0,
+			"fine_grass_tufts": 985,
+			"fps_mean": 30.007521885486,
+			"mid_grass_tufts": 351,
+			"near_grass_tufts": 444,
+			"near_trees": 1,
+			"primitives": 364844.0,
+			"render_scale": 0.699999988079071
+		},
+		"spawn": {
+			"draw_calls": 218.0,
+			"fine_grass_tufts": 624,
+			"fps_mean": 29.9857068130858,
+			"mid_grass_tufts": 307,
+			"near_grass_tufts": 264,
+			"near_trees": 1,
+			"primitives": 286917.0,
+			"render_scale": 0.75
+		},
+		"third-person": {
+			"draw_calls": 221.0,
+			"fine_grass_tufts": 676,
+			"fps_mean": 30.0010000333344,
+			"mid_grass_tufts": 304,
+			"near_grass_tufts": 299,
+			"near_trees": 1,
+			"primitives": 312915.0,
+			"render_scale": 0.75
+		},
+		"tree-near": {
+			"draw_calls": 190.0,
+			"fine_grass_tufts": 985,
+			"fps_mean": 30.0063213316939,
+			"mid_grass_tufts": 351,
+			"near_grass_tufts": 444,
+			"near_trees": 1,
+			"primitives": 532159.0,
+			"render_scale": 0.75
+		}
+	},
+	"measure": "45 actual Godot frames after 35 frame warmup; desktop only",
+	"quality": "Eco",
+	"resolution": [
+		1584.0,
+		720.0
+	]
+}

@@ -1,0 +1,34 @@
+{
+  "island_tree_02": {
+    "author": "Rob Tuytel and Rico Cilliers",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02",
+    "files": {
+      "island_tree_02_1k.gltf": "825057164e987894cbfc6c462977fa71",
+      "textures/island_tree_02_nor_gl_1k.jpg": "d8b8bc86de9934a743fc9b0a5470e695",
+      "textures/island_tree_02_diff_1k.jpg": "b7435527d9628527ce47d89fc1468e9a",
+      "textures/island_tree_02_arm_1k.jpg": "e487f91bcb37a2a1109ef6234f1db27e",
+      "textures/island_tree_02_leaves_nor_gl_1k.jpg": "a08ffb98b5ffb7dfa682e05a1639c642",
+      "textures/island_tree_02_leaves_diff_1k.jpg": "1356cbb5a5dd1318f9f2a01eddbf03e1",
+      "textures/island_tree_02_leaves_arm_1k.jpg": "27b06c4a53ff115ed7d51ee94e417257",
+      "textures/island_tree_02_branches_nor_gl_1k.jpg": "789084affb01f4a22290a848558f5e12",
+      "textures/island_tree_02_branches_diff_1k.jpg": "7792907fe2b2b748c129a2384192a579",
+      "textures/island_tree_02_branches_arm_1k.jpg": "5b6f5b3838f4a8f60fea14fa3a3fef9f",
+      "island_tree_02.bin": "7fa9d6ee752b670cabb65053a5c6395b",
+      "alpha.png": "5ad9fb9a06e70c069bd3d3ba23577375"
+    }
+  },
+  "grass_medium_01": {
+    "author": "Rico Cilliers and Rob Tuytel",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/grass_medium_01",
+    "files": {
+      "grass_medium_01_1k.gltf": "28dd8247f3faa749bf87a0b84be01e7e",
+      "textures/grass_medium_01_nor_gl_1k.jpg": "fcf43dd1253f56e4c361079f34155c37",
+      "textures/grass_medium_01_diff_1k.jpg": "6b18ed50d776fd20c1304d9994bd764e",
+      "textures/grass_medium_01_arm_1k.jpg": "37ed2730a507b681af2e9f9f7ef3ae5e",
+      "grass_medium_01.bin": "e0527a0561c2dae5b7b5c1b478d8c6bf",
+      "alpha.png": "6b5b251ef1ca9a69ab9f49def66d758a"
+    }
+  }
+}

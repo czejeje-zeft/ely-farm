@@ -1,4 +1,4 @@
-# Ely Farm Native 0.2 — outdoor world prototype
+# Ely Farm Native 0.3 — landscape pass
 
 Godot 4.8, GL Compatibility, native Windows x64 and Android arm64. The previous standalone A01 asset lab is still accessible from the main menu. The 400 × 250 m masterplan and original Three.js viewer remain intact.
 
@@ -10,8 +10,15 @@ Godot 4.8, GL Compatibility, native Windows x64 and Android arm64. The previous 
 - Three original architecture groups retain 9,189 GPU instance transforms (home 409, greenhouse 8,624, farm 156) converted to native MultiMesh. Canonical 171 plant/hive sites, 206 livestock positions and 14,805 crop positions. Near-camera grass; distance-limited crop batches.
 - Actual CC0 photographic surface maps from Poly Haven (leafy grass, sparse grass, forest mud), physical texture scale. Independent source manifests retain credit and checksums.
 
+## Landscape 0.3
+- Terrain macro plan preserved, with physically scaled photo-scanned soil/grass, canopy shade mask, and the existing CC0 photographic HDRI sky.
+- Native grass: actual Poly Haven Grass Medium 01 mesh, real alpha masks, RGB padding and two mesh budgets. Grass follows a deterministic vegetation mask that excludes roads, ponds, buildings and non-grass crops; local clumps react to wind.
+- Native tree LOD: original Island Tree 02 (Rob Tuytel / Rico Cilliers) with intact trunk, meshoptimizer surface simplification and leaf opacity atlas; one near tree in Eco, two Balanced, four Detail. Far impostors are chunked. Canonical positions are unchanged. The broadleaf is a visual proxy for several species, not a claim of botanical fidelity.
+- Original asset credit/checksum metadata and derivative triangle counts under assets/source-foliage. Derived GLBs are committed for reproducible offline stage/build; original download cache ignored.
+- Native QA captures ground-level detail and records real 45-frame average, draw calls and rendered primitives. Desktop measurements are not Android benchmarks.
+
 ## Current limits
-Outdoor exploration prototype, not a finished simulation or accepted hyperrealistic result. Animals are static. Some vegetation, garage and crops are proxies. Buildings have outdoor footprint collision, not functional room interiors. Real mobile performance/fullscreen must be re-tested after APK installation. Farm interaction, animated player, realistic trees, denser grass, assets/furnishings, water, gameplay and additional rendering features remain open. Desktop tests are not a phone benchmark.
+Outdoor exploration prototype, not a finished simulation or accepted hyperrealistic result. Animals are static. Some vegetation, including species-specific fruit trees, papaya, dragon fruit, ornamentals, garage and crops are proxies. Buildings have outdoor footprint collision, not functional room interiors. Real mobile performance/fullscreen must be re-tested after APK installation. Farm interaction, animated player, realistic trees, denser grass, assets/furnishings, water, gameplay and additional rendering features remain open. Desktop tests are not a phone benchmark.
 
 ## Rebuild
     python -m pip install Pillow

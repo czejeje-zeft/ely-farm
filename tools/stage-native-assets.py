@@ -1,7 +1,7 @@
 
 from pathlib import Path
 import json, shutil, hashlib, struct
-from PIL import Image, ImageChops
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 root=Path(__file__).resolve().parents[1]
 out=root/'native/assets/generated'
 terrain=out/'terrain'
@@ -113,7 +113,7 @@ for name in ['home','greenhouse','farm','cow','sheep','duck','hen','goose','turk
     (models/(name+'-instances.json')).write_text(json.dumps(groups,separators=(',',':')),encoding='utf-8')
     print('Preserved GPU instance transforms:',name,sum(map(len,groups.values())))
 for name,source in {
-    'ground-real.jpg':root/'dist/ground-real.jpg','denah.png':root/'dist/denah.png',
+    'ground-real.jpg':root/'dist/ground-real.jpg','denah.png':root/'dist/denah.png','sky.hdr':root/'dist/textures/sky.hdr',
     'surround.jpg':root/'dist/textures/surround_diff.jpg',
     'tree-photo.png':root/'dist/models/tree-photo.png','tree-photo2.png':root/'dist/models/tree-photo2.png',
     'water-normal.png':root/'dist/textures/water-normal.png',
@@ -132,3 +132,57 @@ assert len(crop_sites)==14805
 assert len(json.loads((world/'animal-sites.json').read_text(encoding='utf-8')))==206
 print('Native asset staging:',len(names),'source textures; canonical plant sites:',len(plan['points']),'; animals:',206,'; world GLBs:',14)
 
+
+# Semantic vegetation mask: derive from canonical macro raster, then remove
+# hardscape, buildings, ponds and non-grass planted rows. The map itself is unchanged.
+mask_source=Image.open(root/'dist/ground-real.jpg').convert('RGB').resize((1600,1000))
+mask=Image.new('L',mask_source.size)
+mask.putdata([255 if g-r>=17 and g>=90 and g-b>=28 else 0 for r,g,b in mask_source.getdata()])
+draw=ImageDraw.Draw(mask)
+def clear_rect(x,z,w,h):
+    draw.rectangle((int(x*4),int(z*4),int((x+w)*4),int((z+h)*4)),fill=0)
+for x,z,w,h in [(0,0,400,5),(0,245,400,5),(0,0,5,250),(395,0,5,250),(122,26,15,9),(129,35,8,9),(130,50,12,8),(175,132,50,30),(320,25,40,30),(275,25,45,30),(147,82,16,20),(95,220,30,20),(137,177,14,20),(151,177,8,8),(151,187,6,6),(187,182,10,12),(198,182,6,6),(267,137,10,6),(242,190,5,3),(287,192,8,6),(327,192,6,5),(352,173,7,7),(362,173,6,7),(288,201,24,12),(329,201,17,12),(341,226,24,9),(243,132,15,14)]:
+    clear_rect(x,z,w,h)
+for bed in plan['beds']:
+    clear_rect(bed['x'],bed['y'],bed['w'],bed['h'])
+for x,z,kind,spacing,_ in crop_sites:
+    if kind not in ('grass','solarforage','sela_feed'):
+        r=1.15*4
+        draw.ellipse((x*4-r,z*4-r,x*4+r,z*4+r),fill=0)
+mask=mask.filter(ImageFilter.MinFilter(3))
+mask.save(world/'vegetation-mask.png')
+# Baked soft canopy/contact shade for the Eco renderer. No expensive screen-space
+# AO or shadow map is required; strong shadows remain reserved for Detail.
+shade=Image.new('L',mask.size,0);sd=ImageDraw.Draw(shade)
+for item in plan['points']:
+    if item['category'] not in ('buah','kayu','naungan','sagu','bambu','pisang'):continue
+    h={'kayu':15,'naungan':9.4,'sagu':9,'bambu':12,'pisang':3}.get(item['category'],6.8)
+    r=float(item['r'])
+    x=(item['x']+h*.43)*4;z=(item['y']-h*.60)*4
+    sd.ellipse((x-r*4.5,z-r*3.9,x+r*4.5,z+r*3.9),fill=125)
+    x=item['x']*4;z=item['y']*4
+    sd.ellipse((x-r*2,z-r*2,x+r*2,z+r*2),fill=155)
+for x,z,w,h in [(122,26,15,9),(129,35,8,9),(130,50,12,8),(175,132,50,30),(320,25,40,30),(275,25,45,30),(147,82,16,20),(137,177,14,20),(187,182,10,12),(267,137,10,6),(287,192,8,6),(327,192,6,5)]:
+    sd.rectangle((int((x+1.5)*4),int((z-2)*4),int((x+w+2)*4),int((z+h)*4)),fill=130)
+shade=shade.filter(ImageFilter.GaussianBlur(4.5));shade.save(world/'canopy-shade.png')
+# Reuse the existing, credited Poly Haven packed geometry as near-tree LODs.
+# No copied web asset blobs in Git: these are derived during staging.
+foliage=out/'foliage';foliage.mkdir(exist_ok=True)
+for key in ['flower2','fern']:
+    spec=json.loads((root/'dist/models'/(key+'.json')).read_text())
+    for name in [key+'.json',key+'.bin']+list({t for d in spec for t in d['textures']}):
+        source=root/'dist/models'/name
+        target=foliage/name
+        shutil.copyfile(source,target)
+        imp=target.with_suffix(target.suffix+'.import')
+        if imp.exists():
+            t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
+            if 'nor_gl' in name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
+            if name.endswith('.png'):t=t.replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
+            imp.write_text(t,encoding='utf-8')
+for name in ['tree-near.glb','grass-near.glb','grass-mid.glb','sources.json','lod-report.json']:
+    source=root/'assets/source-foliage'/name
+    target=foliage/name
+    assert source.exists(),source
+    if not target.exists() or hashlib.sha256(target.read_bytes()).digest()!=hashlib.sha256(source.read_bytes()).digest():shutil.copyfile(source,target)
+print('Vegetation mask plus three native photo-textured foliage LODs, fern and flower source meshes staged.')
