@@ -1,0 +1,24 @@
+{
+	"detail": {
+		"dimensions_m": [
+			0.3,
+			0.25,
+			2.84
+		],
+		"physical_height_map": true,
+		"relief_max_m": 0.0344823529720306,
+		"relief_min_m": 0.002,
+		"triangles": 44556
+	},
+	"eco": {
+		"dimensions_m": [
+			0.3,
+			0.25,
+			2.84
+		],
+		"physical_height_map": true,
+		"relief_max_m": 0.034223529458046,
+		"relief_min_m": 0.002,
+		"triangles": 12400
+	}
+}

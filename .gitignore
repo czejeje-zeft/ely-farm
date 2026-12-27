@@ -35,3 +35,6 @@ qa/quality/M1/animals-a21/**/*.png
 
 # A22 native PNG originals local; real frame JPEGs tracked.
 qa/quality/M1/pasture-a22/**/*.png
+
+# A23 full-size real PNG evidence stays local; JPEGs and hashes tracked.
+qa/quality/M1/courtyard-a23/**/*.png

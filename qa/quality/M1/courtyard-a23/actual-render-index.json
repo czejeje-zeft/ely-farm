@@ -1,0 +1,1154 @@
+[
+  {
+    "original": "detail/garden-approach.png",
+    "sha256": "0a11f76b2f27b992a2ac2ec228ee83905169e315ca1d68095f963033198a4b5a",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/garden-approach.jpg"
+  },
+  {
+    "original": "detail/garden-overview.png",
+    "sha256": "69e8cd2fa03feb064158abc1f0f1bbb2c425fac34d8ae7d8bc64a9561eb5f835",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/garden-overview.jpg"
+  },
+  {
+    "original": "detail/ground-contact.png",
+    "sha256": "95c7f2aedea8952d4740f6f2684331ca0e39990d165c5acc9dd490f2e6d3487d",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/ground-contact.jpg"
+  },
+  {
+    "original": "detail/inside-entry.png",
+    "sha256": "3ab5abb540646543081d1281c11cf2f75dc60b1a0bd853cd098741b225f91503",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/inside-entry.jpg"
+  },
+  {
+    "original": "detail/reference-angle.png",
+    "sha256": "49a03ef53b90cda1ce6cf8ae1090d355ac275a51f32b941b11ee6f627e180e19",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/reference-angle.jpg"
+  },
+  {
+    "original": "detail/roof-terrace.png",
+    "sha256": "b90c0ec38d782a78dc1f7723164dabdbe77c36c9378c8e44d4cd36fce43a82ff",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/roof-terrace.jpg"
+  },
+  {
+    "original": "detail/shaded-deck.png",
+    "sha256": "0e2b36063a3de06573ca0ea7668524ba54912a3892d85c73d491e6f8ebda010b",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/shaded-deck.jpg"
+  },
+  {
+    "original": "eco/garden-approach.png",
+    "sha256": "02b7784fa3e9431ff16aae734b9bb564808e12563743463fc4042213c41c1256",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/garden-approach.jpg"
+  },
+  {
+    "original": "eco/garden-overview.png",
+    "sha256": "16f87d83d9e790a2d751e5d8c5efd941fef324de41ae637ce671c411b4a9afa1",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/garden-overview.jpg"
+  },
+  {
+    "original": "eco/ground-contact.png",
+    "sha256": "0a1b03c046f68336af538bcd98fe73bc1e4b29030e0609a0d9d0d849ba81ef9a",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/ground-contact.jpg"
+  },
+  {
+    "original": "eco/inside-entry.png",
+    "sha256": "a42e9eb474d0c78ba6fd6b6a4c8098221c6cd14250f087f231340b31e32d72f6",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/inside-entry.jpg"
+  },
+  {
+    "original": "eco/reference-angle.png",
+    "sha256": "469b2cc7cc5081188f297345a235ce551aab4e7b62d923247e15ef5f8a7983b5",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/reference-angle.jpg"
+  },
+  {
+    "original": "eco/roof-terrace.png",
+    "sha256": "143ccef9065a88c9dc9a33d23d9844b5a90a81d9e335696fc61a54da50614aa0",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/roof-terrace.jpg"
+  },
+  {
+    "original": "eco/shaded-deck.png",
+    "sha256": "690838492b94f07c3570eca15ce053575ea38cbdc974ea2554d8e67bcbcd9568",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/shaded-deck.jpg"
+  },
+  {
+    "original": "masonry/detail-grazing.png",
+    "sha256": "3806d4da363a2ad8cbd2ee9708385d0203ed23e1dda5e6930a9d237a8224c82c",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "masonry/detail-grazing.jpg"
+  },
+  {
+    "original": "masonry/detail-macro.png",
+    "sha256": "df4b7fd7e5de62fb45a42dbd3be0c779ba1546b8c8aac6fa6173c03e471e4bd2",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "masonry/detail-macro.jpg"
+  },
+  {
+    "original": "masonry/detail-whole.png",
+    "sha256": "e48aeda8f497cd023c5c2741d51561e66f7a97efd0829cdf0d04ab11e57b9196",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "masonry/detail-whole.jpg"
+  },
+  {
+    "original": "masonry/eco-grazing.png",
+    "sha256": "d5ac9e71438e308319fda58ad9019b92513f96f36d6807e598153c416ada93b9",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "masonry/eco-grazing.jpg"
+  },
+  {
+    "original": "masonry/eco-macro.png",
+    "sha256": "66c556fbc70e48c4642fd2496c391902f79b2fd9ecd415707082f82ddd75e2d6",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "masonry/eco-macro.jpg"
+  },
+  {
+    "original": "masonry/eco-whole.png",
+    "sha256": "744423819b092a1e7c5c3de0da2098c955dd49ccfbbf88a9e23a897ba779b5a3",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "masonry/eco-whole.jpg"
+  },
+  {
+    "original": "specimens/boulder_01-v0-lod0-detail.png",
+    "sha256": "f1854be29255d9005dd66d5b134a657c269872d927f57e99774f04be46d1a14e",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/boulder_01-v0-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/boulder_01-v0-lod0-quarter.png",
+    "sha256": "b27f62807a0491618c0d2a003a41db9d64909762f892d5aaa1a1ec2a94e17997",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/boulder_01-v0-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/boulder_01-v0-lod0-side.png",
+    "sha256": "7fcd1b48e079a3697c578dff95a07245d32309ebf3f44a5e835d1ed609141a9a",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/boulder_01-v0-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/boulder_01-v0-lod1-detail.png",
+    "sha256": "73063db8ed42605a8b7bcc5011dd2b031895ce2980ccab596663739480ac8a4d",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/boulder_01-v0-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/boulder_01-v0-lod1-quarter.png",
+    "sha256": "681d0948b17fb0dcf891a93419af776dbe45864a015484f74324f20605d73e68",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/boulder_01-v0-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/boulder_01-v0-lod1-side.png",
+    "sha256": "b4c87b9ab44920337a085b21f3d41ed291ff94349a63fea157e686e52775ae94",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/boulder_01-v0-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v0-lod0-detail.png",
+    "sha256": "6baa51d358b60f91c537a323de81634611eefc6893b8f7f63f9932151c04e182",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v0-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v0-lod0-quarter.png",
+    "sha256": "eb7dcd8dfe7d2e0979fbf72f2db06845ecd361780215d3c95ed039f9e6c945c4",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v0-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v0-lod0-side.png",
+    "sha256": "b70f115bb9384325719ba8d77fcd1f915b08f245eee2856852c538fef64851d8",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v0-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v0-lod1-detail.png",
+    "sha256": "8bcf67322c40aa12ffa4006ae26a571806fd992bbcae903ffcce2ab23eac96fd",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v0-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v0-lod1-quarter.png",
+    "sha256": "821aadc72f372672dc64c56c61b353267a3fb3d6e68d3fda2b88a541ee910a96",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v0-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v0-lod1-side.png",
+    "sha256": "537305561360e1a089a02acb21cfeb6e4dd113ef760edd301c8459332a9d5f41",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v0-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v1-lod0-detail.png",
+    "sha256": "9ea99e994b5ee3a5807af2ef1872d3f68b4a3b4616da14266045328b7dd01b7b",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v1-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v1-lod0-quarter.png",
+    "sha256": "7b56264d65b9ef4cf2e66bbb35c735b00ffc2c2b1b7588652e3243ab27b3846c",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v1-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v1-lod0-side.png",
+    "sha256": "2c92d7a8eedfb325194a5607c4a974de1daf1df2e43ff5bc449f6a25582eafaa",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v1-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v1-lod1-detail.png",
+    "sha256": "3f408c88c7ef41ec6319313881bf7c37a46ecca32131ecb8c6a66292ad714a71",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v1-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v1-lod1-quarter.png",
+    "sha256": "5ae9e3dde58fd05b90ee15b823bec11abbc1c8a13bb50ed7da2746877bdfec91",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v1-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v1-lod1-side.png",
+    "sha256": "00ec564789051cede01baaa6eb1ca1c705d7c044a70665a36a2939de34304f4d",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v1-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v2-lod0-detail.png",
+    "sha256": "65ba19521836fd8257a44cef16884c2db0239000c4ae6a12803eb250023ef6e9",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v2-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v2-lod0-quarter.png",
+    "sha256": "b4126bcb1255214e66a07506e0477000140f27fde574e5bb73ba27b62744613f",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v2-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v2-lod0-side.png",
+    "sha256": "747b7094b5971ebb774a4406f9c3a7a2e1fe4bbf854c5ddab66bfc79e3a58a85",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v2-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v2-lod1-detail.png",
+    "sha256": "7505644946dbe7a5ebb601375a5e1726bb3819c205c4b1dee395f7bd1ad89fee",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v2-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v2-lod1-quarter.png",
+    "sha256": "1979651f3dde8968ce73957294988ccc49e7628e8235f86808841fa6c2d26351",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v2-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v2-lod1-side.png",
+    "sha256": "f032b4165b5e418f9ffeb61cab36d787644257dc3c5475b106e6191a2cddbd92",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v2-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v3-lod0-detail.png",
+    "sha256": "85cb4cc1485a49f49c16cf5f992d286b28bbab7b8178054643209c848de2851f",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v3-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v3-lod0-quarter.png",
+    "sha256": "a6565b582f9895fdea846fc5ca4c0c38d8a9940c66c85ae7b0da79ae10deba52",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v3-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v3-lod0-side.png",
+    "sha256": "440af4a883a2b5cceb882dfbe88528001089d36ab9f223cffa07a63d15885fcf",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v3-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v3-lod1-detail.png",
+    "sha256": "94443e937680b5f85096bc31189d415bccb4f9eb3aa18db3c63bfa06806cb1ae",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v3-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v3-lod1-quarter.png",
+    "sha256": "e3c54659b69a87cac7af31409ae86563803b7102abac37b263d047cefec23870",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v3-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v3-lod1-side.png",
+    "sha256": "daa159af8a22e24b1642f516f8c22e68b0ba6cf5c4bdca26a26984d0dcc36b6f",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v3-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v4-lod0-detail.png",
+    "sha256": "d164820360a41758e27b6fc5cf0a436a2ae8729e0253d204cb7320732142b9bc",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v4-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v4-lod0-quarter.png",
+    "sha256": "8ad2e6d4033b8fc88a3c4f3188b17ba6721c3f4de2fbc113cac5702295b0466c",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v4-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v4-lod0-side.png",
+    "sha256": "7ae028654bcc102cfcf271598158cef0c5fa5bf09d2ec200913ee556e67cb5da",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v4-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v4-lod1-detail.png",
+    "sha256": "d95246add97f4abe255b4c27bc9ee93c93f4c8967998dfbc165112b6c766dbc2",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v4-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v4-lod1-quarter.png",
+    "sha256": "5a8e2afbcd26e2205ec4fc7cc44d77ce618844382624e72cc993e358bc3598eb",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v4-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v4-lod1-side.png",
+    "sha256": "5c9d8af7749be3dd4de60d0af360133d01ba7f8285f210f540d388ca8571bde1",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v4-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v5-lod0-detail.png",
+    "sha256": "5e83c2311c26723d7567201819360d79f08ec2945f254f0c3bbe5495e29b74b5",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v5-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v5-lod0-quarter.png",
+    "sha256": "4f76797440eee00eb703624e505edb520620d036be8ef371691648451cf347f4",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v5-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v5-lod0-side.png",
+    "sha256": "7bbfa0115e443b8d04dd565e74ce9229b72edf9e9fa7f2ad3c38a836c2247a5b",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v5-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v5-lod1-detail.png",
+    "sha256": "99cff76dc054cb63cbc8a4bf1a5d1e588b49521f2ad8173769fbc7b22b776b91",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v5-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v5-lod1-quarter.png",
+    "sha256": "e4bb7a0fae1a210742151595a35aece3be58f0e6fcdf7de415b3fef751f6449d",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v5-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v5-lod1-side.png",
+    "sha256": "956385dc659f609762a098360c45b7e64e49772ce9d60fa92ab4c81815eb31f4",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v5-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v6-lod0-detail.png",
+    "sha256": "a863b0b38182d7fe8d644b3ea245e40d66b9c9f26f578cab2a3842c87a8a052b",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v6-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v6-lod0-quarter.png",
+    "sha256": "479991025419c0c5abb56076fd43c9126d3849d391117aa802c5c4ac76389264",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v6-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v6-lod0-side.png",
+    "sha256": "534ba67fa33739b1bd052dcc256c4796ff8c4147ff5163f1745b9c143ae0594d",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v6-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v6-lod1-detail.png",
+    "sha256": "d0334ed110625f739bc34bc9375bb83b1ce20a8c11665236ca185a9ce4a59c09",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v6-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v6-lod1-quarter.png",
+    "sha256": "9d422a4825b951f808dacec0e7ce41ece232b0cd4d24a805fe0a4497ade32549",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v6-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v6-lod1-side.png",
+    "sha256": "996fedfa73796af9627a7e2e65413b5f01cab58ee0a41a1a713394d4fe42a8c4",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v6-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v7-lod0-detail.png",
+    "sha256": "85b8cf580e4992f999fb5849ef5718d784fb8a204a943bd008da9b1e0655a15e",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v7-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v7-lod0-quarter.png",
+    "sha256": "906f8e35ce8f15f67aea41499aaaf20fd03a132e05a6e42e21184d2d05201bfe",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v7-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v7-lod0-side.png",
+    "sha256": "917546f504b112100bbe69bdc2280f719ed62ac007f924ee62dd831544ca061c",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v7-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v7-lod1-detail.png",
+    "sha256": "c66a883afb669ba57daa30a4864036a834d11bf2fb78ec0fcbace29b3d8200ce",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v7-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v7-lod1-quarter.png",
+    "sha256": "978e80cb8d6dccdb31a037507082601deec081c77ed87f87b67b086a68411d58",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v7-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/flower_gazania-v7-lod1-side.png",
+    "sha256": "d8cd5fa6b5f848c6936c300c9576b6a6781d638d6422945e2425bf36653c1948",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/flower_gazania-v7-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/rock_07-v0-lod0-detail.png",
+    "sha256": "acdd98286aab3ff2b61b950a96cdc95b87dfe26b2c0703821319441acea2e02a",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_07-v0-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_07-v0-lod0-quarter.png",
+    "sha256": "7563058dfa05df62de236029b00f7d17b340480c30822abdeded12be006ecbfd",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_07-v0-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_07-v0-lod0-side.png",
+    "sha256": "cf7defded5c164dcc40567fc1c5f63e18484ef26aaab5a5053c071ac8bf6dac1",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_07-v0-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/rock_07-v0-lod1-detail.png",
+    "sha256": "48c0d1140a2bef26f6e2a6fd041c6628be0ddb0eb8277e4fd08b40d20ce33199",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_07-v0-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_07-v0-lod1-quarter.png",
+    "sha256": "85499d8cd9e3ae801aa87b836fe5725f5bb939d5d4720816624fd0b2ec78640c",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_07-v0-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_07-v0-lod1-side.png",
+    "sha256": "a3f0f974d9c1afe321e317ca6f324c1cf7768d9c586c2de78b280f3d0f03de07",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_07-v0-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/rock_09-v0-lod0-detail.png",
+    "sha256": "94075a2ce402d2d0afad7a94723150b3dc7940dbfd29660d92d59bc56a7684f8",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_09-v0-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_09-v0-lod0-quarter.png",
+    "sha256": "97ed962374827d6806f2406d249d9f871e871ae38e6d98a9882263c8f151edf8",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_09-v0-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_09-v0-lod0-side.png",
+    "sha256": "c8130cc30129c0c7d28aa3a31d584453cf9992e5253bf7753c70b0a574703b94",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_09-v0-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/rock_09-v0-lod1-detail.png",
+    "sha256": "cf0afe7a4ccc3716c1bfc61c84c0f9b64c2f792132b720ad8069e488c9f627c5",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_09-v0-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_09-v0-lod1-quarter.png",
+    "sha256": "75504e0d79dccf974640c2e941b72ebc739eb9a8df2f99f5faad17072a31f06a",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_09-v0-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_09-v0-lod1-side.png",
+    "sha256": "faeca8d4d29a224ee2a55b5c4d8e88acc59fc2c0f67f4ffceb55ae74fdb57ad6",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_09-v0-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v0-lod0-detail.png",
+    "sha256": "0599de1eaa9e9c899b6a443a1b3f6e704696b806f0006357443dc866fad8ea86",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v0-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v0-lod0-quarter.png",
+    "sha256": "d3be05635c95e940b34cef1bfaa5f173c34f42fb090a54f03bdae48c92dda7c3",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v0-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v0-lod0-side.png",
+    "sha256": "8b6f744973fe72ad45a25482b9f0c18fcd29b0dc6c84c76c65e03428800dcfc4",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v0-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v0-lod1-detail.png",
+    "sha256": "a745782d4a53065d5c6b797a08a91f3df5e714205c8a472479e09add0452589c",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v0-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v0-lod1-quarter.png",
+    "sha256": "1556c21affb86b7f757b348e9da33f46be64ed371651c931e81c72cdf4110a52",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v0-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v0-lod1-side.png",
+    "sha256": "5b522ea45320765a4892a141e8cc2567c1330c4ee8e0322ee7503aed609daadb",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v0-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v1-lod0-detail.png",
+    "sha256": "b38a3dbe3ded7c025873ef2af1dfd433c07415ec7e87cfa99badb7d368900d85",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v1-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v1-lod0-quarter.png",
+    "sha256": "3ce5f10c52cdd219fb7ba953d8a1ae35b751e16da940305540a0fb89d662d5f8",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v1-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v1-lod0-side.png",
+    "sha256": "b809a0422fb630d6d12ba14e2569727632b10b020a3c04197e0bfc87aed5ded5",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v1-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v1-lod1-detail.png",
+    "sha256": "e98c5d986d4638b2b4552e44fef80760353708c9a8eec942f0ab9776b3f78355",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v1-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v1-lod1-quarter.png",
+    "sha256": "72c0049d091d45cf5a2e1be0b042812f4f32c4f6137b039930d2cb89ada0cc7f",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v1-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v1-lod1-side.png",
+    "sha256": "79061d5786ca0de5430748862f8e4611953bcc72a2fcb4e43e367d8782fed07a",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v1-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v2-lod0-detail.png",
+    "sha256": "26ce520c47737337b247eb3bbb7d1cc1a4734fc3ab24396f0f736f4251ee30b9",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v2-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v2-lod0-quarter.png",
+    "sha256": "9cac977b6aed3b256faa737fedbc84e92cbf24a21d3436f3b9d0f5cd9df763fc",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v2-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v2-lod0-side.png",
+    "sha256": "ff73087f2a181fc03f37e25e19141d63acc67e8e20f8b5f8a24b8330906a318d",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v2-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v2-lod1-detail.png",
+    "sha256": "901111416e310fc41afd083466f1865c135e55e46b427528296f838bab283f60",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v2-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v2-lod1-quarter.png",
+    "sha256": "8f5c1776efe707ee326d9c6f5a13ad418499bbc0087b694d0442178174f5e1cd",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v2-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v2-lod1-side.png",
+    "sha256": "e397fa8a2a3aa4ee341ee0da970314725867b7f7caa2af6905d70ccf7375fdfc",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v2-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v3-lod0-detail.png",
+    "sha256": "bb2da9a2e9fe4a4c6f0d3d81c2d7f0895aeb8a120527be68812c381946cbde64",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v3-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v3-lod0-quarter.png",
+    "sha256": "4f252777b25db82fd6ea9b1dc4a2fdec1a797b25d703214ca30984e2dd2f868d",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v3-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v3-lod0-side.png",
+    "sha256": "4dc5c803e599cfe68260d6438f1f3a371cab77f5f7bc93443ec1a959f3b2461f",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v3-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v3-lod1-detail.png",
+    "sha256": "789ee23dc7c821322cd0a49e2ce8bddf6e3f760e7a5b2c2310fe5c0aea78d888",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v3-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v3-lod1-quarter.png",
+    "sha256": "741efc8ea1c980e3049577ce40ff90057a2fb367574fa5d6606cc5616a673c6d",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v3-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v3-lod1-side.png",
+    "sha256": "d44d89fc650550d43c26a15d4a44bff0929c9f0c2a283cbead8876e5b2755d58",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v3-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v4-lod0-detail.png",
+    "sha256": "9a2b97b3370a373fe6a1e6c9efda7abb63243aa61d7d697bfa432249083ddd37",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v4-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v4-lod0-quarter.png",
+    "sha256": "502a4dba5967b8d6a17fcf17afa4693da2fc52c9b855760a0a78826efc6b4afb",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v4-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v4-lod0-side.png",
+    "sha256": "6c6c00104e1e4ea1ba82c258911e4b6f20b3397c4a14921119840c98ec49cb0b",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v4-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v4-lod1-detail.png",
+    "sha256": "a20bd3a5f3b137185e1d3b1e53d44b8cc6344dfd0a26b6f26f867d8883978d75",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v4-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v4-lod1-quarter.png",
+    "sha256": "cb766ea971ec415c0284b463a3c94ac8df1dcb9815340e90d448c37dc4b8e70c",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v4-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v4-lod1-side.png",
+    "sha256": "59be66de4f7b4da9b691791ddcf34c1a9ef5c3dfb7eedd5b24f027f9674810a2",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v4-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v5-lod0-detail.png",
+    "sha256": "973eb9e9557b0e94c94dc012d6e9bb376d6c9ecc272e502939d2662246ec7510",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v5-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v5-lod0-quarter.png",
+    "sha256": "7a48fa0fa71bf4c36464e9275024330f4121e0c0e88c38eb3bbc76e65080c3a3",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v5-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v5-lod0-side.png",
+    "sha256": "362310eaa9b314fba46577a0e8d5ff373b1cb70d65e39289afc836ec9d1100aa",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v5-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v5-lod1-detail.png",
+    "sha256": "ea55b25da14d4f9d45763acdd6421bf2b417652772cf6591e34df9c57711d100",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v5-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v5-lod1-quarter.png",
+    "sha256": "a9e0271eaecb491c4f7237df77fecdb8272207019538d3703a8e3455c61b369a",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v5-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/rock_moss_set_01-v5-lod1-side.png",
+    "sha256": "93b092251b086d201b574db4e5d336fd6d5c2553166cb555dc06b487274dd6b0",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/rock_moss_set_01-v5-lod1-side.jpg"
+  },
+  {
+    "original": "specimens/stone_01-v0-lod0-detail.png",
+    "sha256": "9e5c9dec5eab88b19c89270bc34712e5f2a5ed470e980ed366a9df1ed9cc5fa9",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/stone_01-v0-lod0-detail.jpg"
+  },
+  {
+    "original": "specimens/stone_01-v0-lod0-quarter.png",
+    "sha256": "2d281f09e1a6085d5064c8e68e35b558da83af5eafa0d905399f9935d30e8f8e",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/stone_01-v0-lod0-quarter.jpg"
+  },
+  {
+    "original": "specimens/stone_01-v0-lod0-side.png",
+    "sha256": "7b91d436da68eb038d5fecc2d595e7f92f1d0563a8beb371544ae12f2d581559",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/stone_01-v0-lod0-side.jpg"
+  },
+  {
+    "original": "specimens/stone_01-v0-lod1-detail.png",
+    "sha256": "2eae6b57f1e5cf49446dab9a0e06675e46053daa0a37751fcaa943965184496c",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/stone_01-v0-lod1-detail.jpg"
+  },
+  {
+    "original": "specimens/stone_01-v0-lod1-quarter.png",
+    "sha256": "f98416d5c7a08d03f5e7fdf017c1bb98a094bf42efadff559c49182cb116f726",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/stone_01-v0-lod1-quarter.jpg"
+  },
+  {
+    "original": "specimens/stone_01-v0-lod1-side.png",
+    "sha256": "13228104c086faabdff8da896f562791ae43ed70ee32a7bfcd417b5176edcb46",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/stone_01-v0-lod1-side.jpg"
+  }
+]

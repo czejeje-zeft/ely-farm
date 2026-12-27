@@ -1,0 +1,362 @@
+{
+	"boulder_01-v0-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			1.27213561534882,
+			1.00383019447327,
+			1.83033418655396
+		],
+		"source_triangles": 66122.0,
+		"specimen_scale": 0.655617978845322
+	},
+	"boulder_01-v0-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			1.27201449871063,
+			1.00383019447327,
+			1.82762217521667
+		],
+		"source_triangles": 54106.0,
+		"specimen_scale": 0.656590851365509
+	},
+	"flower_gazania-v0-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.2102190554142,
+			0.0994354039430618,
+			0.211335748434067
+		],
+		"source_triangles": 416.0,
+		"specimen_scale": 5.67816854882164
+	},
+	"flower_gazania-v0-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.210105523467064,
+			0.0987049043178558,
+			0.21118338406086
+		],
+		"source_triangles": 197.0,
+		"specimen_scale": 5.68226522809285
+	},
+	"flower_gazania-v1-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.334375560283661,
+			0.112934701144695,
+			0.335374712944031
+		],
+		"source_triangles": 448.0,
+		"specimen_scale": 3.57808729664202
+	},
+	"flower_gazania-v1-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.334375560283661,
+			0.112934701144695,
+			0.335374712944031
+		],
+		"source_triangles": 211.0,
+		"specimen_scale": 3.57808729664202
+	},
+	"flower_gazania-v2-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.317978054285049,
+			0.182902187108994,
+			0.307307064533234
+		],
+		"source_triangles": 752.0,
+		"specimen_scale": 3.77384534507613
+	},
+	"flower_gazania-v2-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.317978054285049,
+			0.182902187108994,
+			0.307307064533234
+		],
+		"source_triangles": 338.0,
+		"specimen_scale": 3.77384534507613
+	},
+	"flower_gazania-v3-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.332473516464233,
+			0.157019048929214,
+			0.327405989170074
+		],
+		"source_triangles": 1348.0,
+		"specimen_scale": 3.60931003696679
+	},
+	"flower_gazania-v3-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.332473516464233,
+			0.157019048929214,
+			0.327405989170074
+		],
+		"source_triangles": 607.0,
+		"specimen_scale": 3.60931003696679
+	},
+	"flower_gazania-v4-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.407102137804031,
+			0.396262407302856,
+			0.451181530952454
+		],
+		"source_triangles": 3540.0,
+		"specimen_scale": 2.65968333736262
+	},
+	"flower_gazania-v4-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.40706741809845,
+			0.395992934703827,
+			0.451005041599274
+		],
+		"source_triangles": 1590.0,
+		"specimen_scale": 2.66072413679628
+	},
+	"flower_gazania-v5-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.373442649841309,
+			0.362953901290894,
+			0.389546096324921
+		],
+		"source_triangles": 3004.0,
+		"specimen_scale": 3.08050834373932
+	},
+	"flower_gazania-v5-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.373442649841309,
+			0.362953901290894,
+			0.389546096324921
+		],
+		"source_triangles": 1352.0,
+		"specimen_scale": 3.08050834373932
+	},
+	"flower_gazania-v6-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.400005280971527,
+			0.397908627986908,
+			0.42041540145874
+		],
+		"source_triangles": 2728.0,
+		"specimen_scale": 2.85431978903791
+	},
+	"flower_gazania-v6-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.400005280971527,
+			0.397908627986908,
+			0.42041540145874
+		],
+		"source_triangles": 1227.0,
+		"specimen_scale": 2.85431978903791
+	},
+	"flower_gazania-v7-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.319167017936707,
+			0.201857000589371,
+			0.30988135933876
+		],
+		"source_triangles": 2104.0,
+		"specimen_scale": 3.75978698475032
+	},
+	"flower_gazania-v7-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.319151401519775,
+			0.201780989766121,
+			0.309862583875656
+		],
+		"source_triangles": 944.0,
+		"specimen_scale": 3.75997095511938
+	},
+	"rock_07-v0-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.16888190805912,
+			0.143720149993896,
+			0.320276975631714
+		],
+		"source_triangles": 14844.0,
+		"specimen_scale": 3.74675699879182
+	},
+	"rock_07-v0-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.168065071105957,
+			0.143697410821915,
+			0.319875836372375
+		],
+		"source_triangles": 2200.0,
+		"specimen_scale": 3.75145560730336
+	},
+	"rock_09-v0-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.0740098655223846,
+			0.0328694134950638,
+			0.144624516367912
+		],
+		"source_triangles": 12416.0,
+		"specimen_scale": 8.29734840355354
+	},
+	"rock_09-v0-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.0738833695650101,
+			0.0325750485062599,
+			0.144624516367912
+		],
+		"source_triangles": 2200.0,
+		"specimen_scale": 8.29734840355354
+	},
+	"rock_moss_set_01-v0-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			2.23763227462769,
+			1.47269809246063,
+			3.36880445480347
+		],
+		"source_triangles": 11000.0,
+		"specimen_scale": 0.356209455342224
+	},
+	"rock_moss_set_01-v0-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			2.23763227462769,
+			1.47269809246063,
+			3.36436367034912
+		],
+		"source_triangles": 2200.0,
+		"specimen_scale": 0.356679633232241
+	},
+	"rock_moss_set_01-v1-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			2.6553807258606,
+			1.26199114322662,
+			3.26372051239014
+		],
+		"source_triangles": 10996.0,
+		"specimen_scale": 0.367678542155927
+	},
+	"rock_moss_set_01-v1-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			2.6553807258606,
+			1.26199114322662,
+			3.23793888092041
+		],
+		"source_triangles": 2196.0,
+		"specimen_scale": 0.370606130668807
+	},
+	"rock_moss_set_01-v2-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			2.10858249664307,
+			1.09969449043274,
+			2.07958555221558
+		],
+		"source_triangles": 5000.0,
+		"specimen_scale": 0.56910270378818
+	},
+	"rock_moss_set_01-v2-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			2.10813331604004,
+			1.09969449043274,
+			2.07834982872009
+		],
+		"source_triangles": 2200.0,
+		"specimen_scale": 0.56922396267334
+	},
+	"rock_moss_set_01-v3-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			2.12762928009033,
+			1.76831984519959,
+			1.96474134922028
+		],
+		"source_triangles": 10589.0,
+		"specimen_scale": 0.564008030547997
+	},
+	"rock_moss_set_01-v3-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			2.12762928009033,
+			1.76314675807953,
+			1.96224105358124
+		],
+		"source_triangles": 2200.0,
+		"specimen_scale": 0.564008030547997
+	},
+	"rock_moss_set_01-v4-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			1.81732273101807,
+			1.20545077323914,
+			2.99866390228271
+		],
+		"source_triangles": 16548.0,
+		"specimen_scale": 0.400178225737972
+	},
+	"rock_moss_set_01-v4-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			1.81378400325775,
+			1.20089530944824,
+			2.99694538116455
+		],
+		"source_triangles": 2200.0,
+		"specimen_scale": 0.400407697631681
+	},
+	"rock_moss_set_01-v5-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			2.1259822845459,
+			1.26185274124146,
+			2.75730323791504
+		],
+		"source_triangles": 8994.0,
+		"specimen_scale": 0.435207844933077
+	},
+	"rock_moss_set_01-v5-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			2.1259822845459,
+			1.25884890556335,
+			2.75319576263428
+		],
+		"source_triangles": 2196.0,
+		"specimen_scale": 0.435857128754198
+	},
+	"stone_01-v0-lod0": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.146864742040634,
+			0.0717951655387878,
+			0.0890563055872917
+		],
+		"source_triangles": 53520.0,
+		"specimen_scale": 8.17078342511906
+	},
+	"stone_01-v0-lod1": {
+		"actual_rendered": true,
+		"bounds_m": [
+			0.146432995796204,
+			0.0710084438323975,
+			0.0889605581760406
+		],
+		"source_triangles": 2200.0,
+		"specimen_scale": 8.19487434150487
+	}
+}

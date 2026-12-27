@@ -135,7 +135,7 @@ for name in ['home','greenhouse','farm','cow','sheep','duck','hen','goose','turk
     bytes_changed(models/(name+'.glb'),result)
     text_changed(models/(name+'-instances.json'),json.dumps(groups,separators=(',',':')))
     print('Preserved GPU instance transforms:',name,sum(map(len,groups.values())))
-# Archive source garage is an individual M1 candidate; canonical base stays 12×8 m.
+# Archive source garage is an individual M1 candidate; canonical base stays 12Ã—8 m.
 garage_source=root/'dist/models/upgrade/garage_private_13x9_v2_1024px.glb'
 garage_target=models/'garage-lookdev.glb'
 if not garage_target.exists() or hashlib.sha256(garage_source.read_bytes()).digest()!=hashlib.sha256(garage_target.read_bytes()).digest():
@@ -534,4 +534,20 @@ if (a22/'manifest.json').exists():
                 if 'card' in src.name or 'dilated-alpha' in src.name or item.get('alpha_mask',False):t=t.replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true').replace('mipmaps/alpha_test_threshold=0.5','mipmaps/alpha_test_threshold=0.34')
                 text_changed(imp,t)
     copy_changed(a22/'manifest.json',target/'manifest.json')
+# A23 stone and flower source specimens.
+a23=root/'assets/source-courtyard-a23'
+if (a23/'manifest.json').exists():
+    info=json.loads((a23/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'courtyard-a23';target.mkdir(exist_ok=True)
+    for item in info['files']:
+        src=a23/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        copy_changed(src,target/src.name)
+        if src.suffix in ['.jpg','.png']:
+            imp=(target/src.name).with_suffix(src.suffix+'.import')
+            if imp.exists():
+                t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
+                if 'normalgl' in src.name or 'nor_gl' in src.name or 'dilated-normal' in src.name or item.get('normal_map',False):t=t.replace('compress/normal_map=0','compress/normal_map=1')
+                if 'card' in src.name or 'dilated-alpha' in src.name or item.get('alpha_mask',False):t=t.replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true').replace('mipmaps/alpha_test_threshold=0.5','mipmaps/alpha_test_threshold=0.34')
+                text_changed(imp,t)
+    copy_changed(a23/'manifest.json',target/'manifest.json')
 print("NATIVE_STAGE_CHANGED",staging_stats)

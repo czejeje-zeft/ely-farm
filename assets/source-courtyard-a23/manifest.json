@@ -1,0 +1,1191 @@
+{
+  "files": [
+    {
+      "file": "stone_01-v0-lod0.glb",
+      "asset": "stone_01",
+      "source_node": "stone_01",
+      "lod": 0,
+      "source_triangles": 53520,
+      "triangles": 53520,
+      "bounds_m": [
+        0.14686474204063416,
+        0.07179516553878784,
+        0.08905630558729172
+      ],
+      "sha256": "81ecf6058a3456666ff27392745a009fcd0fdf2c30f372f8749849ec89757626",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/stone_01",
+      "pre_texture_sharing_sha256": "324c9d79aa7201ba9ba9fef1d715515aacb88017441f94dfd4d47fe3f738aeee",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "stone_01-v0-lod1.glb",
+      "asset": "stone_01",
+      "source_node": "stone_01",
+      "lod": 1,
+      "source_triangles": 53520,
+      "triangles": 2200,
+      "bounds_m": [
+        0.14686474204063416,
+        0.07179516553878784,
+        0.08905630558729172
+      ],
+      "sha256": "1aad6d526aa8324ca5be6315ea9b4748ba8252976d2a200ca1ba40f7e1438868",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/stone_01",
+      "pre_texture_sharing_sha256": "229b2e7802f5de71081cdcd8312d1b15c140a1d8389185239fe6d4c829658986",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_07-v0-lod0.glb",
+      "asset": "rock_07",
+      "source_node": "rock_07",
+      "lod": 0,
+      "source_triangles": 14844,
+      "triangles": 14844,
+      "bounds_m": [
+        0.16888190805912018,
+        0.14372014999389648,
+        0.3202769607305527
+      ],
+      "sha256": "3f656e8f8e143ec318ac3e15d11b4c4b43fdaf90641273f1a28cd321d6a642ad",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_07",
+      "pre_texture_sharing_sha256": "a52cc4ceecbc3d14bd57d54d0d1bc8c7532284a0ae3a08d69d77da9b70bb64ab",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_07-v0-lod1.glb",
+      "asset": "rock_07",
+      "source_node": "rock_07",
+      "lod": 1,
+      "source_triangles": 14844,
+      "triangles": 2200,
+      "bounds_m": [
+        0.16888190805912018,
+        0.14372014999389648,
+        0.3202769607305527
+      ],
+      "sha256": "b2f9a0092fddccea6d670a45e88ead4ce003caf101036838e14842ebfae0d5de",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_07",
+      "pre_texture_sharing_sha256": "1bc4257629dadaffffe79c581ee3359636fcd6c2f95cf1ce18e33aabe93b1221",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_09-v0-lod0.glb",
+      "asset": "rock_09",
+      "source_node": "rock_09_LOD0",
+      "lod": 0,
+      "source_triangles": 12416,
+      "triangles": 12416,
+      "bounds_m": [
+        0.07400986179709435,
+        0.03286941419355571,
+        0.144624512642622
+      ],
+      "sha256": "34149c0cb9738d9fc0384d2c44d66b911ecbf71bf687715ddb894bddb78da3e1",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_09",
+      "pre_texture_sharing_sha256": "7278efb8c7de86b3d8c063053dd24887eb59647be222074fa8f166b96cc7fc64",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_09-v0-lod1.glb",
+      "asset": "rock_09",
+      "source_node": "rock_09_LOD0",
+      "lod": 1,
+      "source_triangles": 12416,
+      "triangles": 2200,
+      "bounds_m": [
+        0.07400986179709435,
+        0.03286941419355571,
+        0.144624512642622
+      ],
+      "sha256": "99b3e389b195e1085a95a8f229ccc466f259f54c561d5c8beaf3d88c08371b16",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_09",
+      "pre_texture_sharing_sha256": "912c6ab43bc6f07f16e788355543e76c0feb896b2f86402dc1906a6efc9d85e0",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v0-lod0.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock01",
+      "lod": 0,
+      "source_triangles": 11000,
+      "triangles": 11000,
+      "bounds_m": [
+        2.237632155418396,
+        1.4726980924606323,
+        3.3688043355941772
+      ],
+      "sha256": "4f24da796fcd5d82bc6c021dd9f88ea2c938149ab6b3a20d24e360ed2bf5568e",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "6cfeb804dfed62f67cff3cc0332a5448d4cc52c68344dd98677a5fb16bb83fb4",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v0-lod1.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock01",
+      "lod": 1,
+      "source_triangles": 11000,
+      "triangles": 2200,
+      "bounds_m": [
+        2.237632155418396,
+        1.4726980924606323,
+        3.3688043355941772
+      ],
+      "sha256": "c2bd03f46f515bb22808075daeebf008d6b2a15767f1ad8ed2208e431d64299f",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "f1b63e174afa19f727bce2f00f8c50dc47c60b3cc93ef14df2455f75d7545ffa",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v1-lod0.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock02",
+      "lod": 0,
+      "source_triangles": 10996,
+      "triangles": 10996,
+      "bounds_m": [
+        2.6553808450698853,
+        1.261991173028946,
+        3.263720393180847
+      ],
+      "sha256": "f8b164a92acce9e93284fe51cae2dda389266246b64484c4607cf946951d3a58",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "4be55b835a286dc074be4672feb99d688394bd96014b349bc621c5651c7c5e76",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v1-lod1.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock02",
+      "lod": 1,
+      "source_triangles": 10996,
+      "triangles": 2196,
+      "bounds_m": [
+        2.6553808450698853,
+        1.261991173028946,
+        3.263720393180847
+      ],
+      "sha256": "2befd6ac914fe4976f63a8b6275c2476c8116f66bcdf3bac047c3cbcad57849b",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "8c1608985c68317ca1b2a9a64611921f3f996a0db041016e0b5179cf97a5a5c9",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v2-lod0.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock03",
+      "lod": 0,
+      "source_triangles": 5000,
+      "triangles": 5000,
+      "bounds_m": [
+        2.108582615852356,
+        1.0996944606304169,
+        2.0795856714248657
+      ],
+      "sha256": "99e25de8fbf3cdb2188bc6699544fc68d3b18d8dc8d9db23d299e930fb74f061",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "49887ac800037b9e5da49ae58014705508ba3dba35a6d8a279c71aeee182f9ef",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v2-lod1.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock03",
+      "lod": 1,
+      "source_triangles": 5000,
+      "triangles": 2200,
+      "bounds_m": [
+        2.108582615852356,
+        1.0996944606304169,
+        2.0795856714248657
+      ],
+      "sha256": "8b61457b5bdaaf8b285a5add80d251c7aa2ad434a9eb0ef1014fcdbd12c6d5c2",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "88d24bd835381a617dbcb662007fada370e42d5f27ec18f61b0ccd5e998df138",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v3-lod0.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock04",
+      "lod": 0,
+      "source_triangles": 10589,
+      "triangles": 10589,
+      "bounds_m": [
+        2.127629339694977,
+        1.768319845199585,
+        1.9647413492202759
+      ],
+      "sha256": "d1dfa8adfa59f3504854acaaf7b042791e5785c541f42597e9fb425f24ac9556",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "89ab4eb1b71d79eed3b83397d29a933358be5b1d81b9df6a534008115bd44054",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v3-lod1.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock04",
+      "lod": 1,
+      "source_triangles": 10589,
+      "triangles": 2200,
+      "bounds_m": [
+        2.127629339694977,
+        1.768319845199585,
+        1.9647413492202759
+      ],
+      "sha256": "00a3e05dad68bd246bc2360331ebcca96b9bec36363123cfb3bcf65e77526f3d",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "85d446898d4faf7682b24caed0a54f04b440695b6c29a0080c5281788a80f98a",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v4-lod0.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock05",
+      "lod": 0,
+      "source_triangles": 16548,
+      "triangles": 16548,
+      "bounds_m": [
+        1.8173227906227112,
+        1.205450713634491,
+        2.9986637830734253
+      ],
+      "sha256": "51ed1006b6e4409e5291acaf94dc22db6930d2a2281d37ffc56a2fe2ce2282b9",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "22afb5dcba7be17d5e408d432995283207a6b66e996b041150b8ac5cd54cbffb",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v4-lod1.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock05",
+      "lod": 1,
+      "source_triangles": 16548,
+      "triangles": 2200,
+      "bounds_m": [
+        1.8173227906227112,
+        1.205450713634491,
+        2.9986637830734253
+      ],
+      "sha256": "e7f86a78556a6bb324c1a77fb45c149cc80b3fd52ec5d1e5b2b27b717ef81516",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "b60f4d1b6e3f0d37ab9db7a11868ac38259bd3d1cbc6a8221ab592754484befd",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v5-lod0.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock06",
+      "lod": 0,
+      "source_triangles": 8994,
+      "triangles": 8994,
+      "bounds_m": [
+        2.1259822249412537,
+        1.2618526816368103,
+        2.7573031187057495
+      ],
+      "sha256": "82eef9f707df3ccace0c9b826c5d38a5ae51cc808c12779e66c93a24c1bcc55c",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "3bc19cfeebbd658fd8d1324cfd3f073ea6f4ab0bee88796f09f67a7b25d4da88",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "rock_moss_set_01-v5-lod1.glb",
+      "asset": "rock_moss_set_01",
+      "source_node": "rock_moss_set_01_rock06",
+      "lod": 1,
+      "source_triangles": 8994,
+      "triangles": 2196,
+      "bounds_m": [
+        2.1259822249412537,
+        1.2618526816368103,
+        2.7573031187057495
+      ],
+      "sha256": "2be5ed6796d9cee842a49520ee01e993a80bdea9645cef866b6b7bd2f1ed74bf",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "pre_texture_sharing_sha256": "46518cba62977a7e18c1a0d3206c7e7817c5f37de1e96ce14e82ca77da508aef",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "boulder_01-v0-lod0.glb",
+      "asset": "boulder_01",
+      "source_node": "boulder_01",
+      "lod": 0,
+      "source_triangles": 66122,
+      "triangles": 66122,
+      "bounds_m": [
+        1.272135615348816,
+        1.0038301944732666,
+        1.8303342461585999
+      ],
+      "sha256": "01f2b8f822bf3280c934a1a3f907670ca886761add7d3768f5b1f34460d1f6e6",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/boulder_01",
+      "pre_texture_sharing_sha256": "c0a1ef6352d4cfcd9a15dcf1e61db30889e7c1887edfd9ff79f4a30ac624c4aa",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "boulder_01-v0-lod1.glb",
+      "asset": "boulder_01",
+      "source_node": "boulder_01",
+      "lod": 1,
+      "source_triangles": 66122,
+      "triangles": 54106,
+      "bounds_m": [
+        1.272135615348816,
+        1.0038301944732666,
+        1.8303342461585999
+      ],
+      "sha256": "2f30b265f1cb54388e9c427d1b37385bcfe7cc9cfd7b5312f56d6ca8770500df",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/boulder_01",
+      "pre_texture_sharing_sha256": "bd41b0294a135b06360206ca5e90786c5f61a6548d505f632588d626eb809c32",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v0-lod0.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_a_LOD0",
+      "lod": 0,
+      "source_triangles": 416,
+      "triangles": 416,
+      "bounds_m": [
+        0.9787043929100037,
+        0.401854794472456,
+        0.9611984491348267
+      ],
+      "sha256": "267b286e690206fe7230fbe76a5156ec5d35cb4602b0c77d992126bf7cdb64d0",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "0265e213853bbad4a704ed23ce1d454d25d35931090a0d42c540b9f14484c39f",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v0-lod1.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_a_LOD0",
+      "lod": 1,
+      "source_triangles": 416,
+      "triangles": 197,
+      "bounds_m": [
+        0.9787043929100037,
+        0.401854794472456,
+        0.9611984491348267
+      ],
+      "sha256": "c95292b7a1fe4a856428ed9cba19b0110b03bab6444ee0a57b49351f8a0b0c56",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "20064e1cc1e8cc06ef97f4809d18bb72fd5f1bd21fcd5570bb818d9a75aab91d",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v1-lod0.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_b_LOD0",
+      "lod": 0,
+      "source_triangles": 448,
+      "triangles": 448,
+      "bounds_m": [
+        1.221615493297577,
+        0.322356179356575,
+        1.1056729853153229
+      ],
+      "sha256": "238d72839a2c57021d5df47b3b6cb08d8d8e34b43e3d8b8c653df6916bfa7d36",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "82b520fd63ce969a5a2c425408a4bce95ab2357a2371c96c1b758a599abcf2cc",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v1-lod1.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_b_LOD0",
+      "lod": 1,
+      "source_triangles": 448,
+      "triangles": 211,
+      "bounds_m": [
+        1.221615493297577,
+        0.322356179356575,
+        1.1056729853153229
+      ],
+      "sha256": "b7c2ef517dea9a229975bba96a1ccf1a4fa2911b0001ea9fe640368ea7a0da88",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "6c1c0b8c0fb5994286102fe92eec9d149f3ef62d777f8fe818dcafe9980b26f5",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v2-lod0.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_c_LOD0",
+      "lod": 0,
+      "source_triangles": 752,
+      "triangles": 752,
+      "bounds_m": [
+        1.3851092159748077,
+        0.756457082927227,
+        1.7344308495521545
+      ],
+      "sha256": "ab50bff8f2522595fe7e3759f478266c0cd429ae35544b38b950bd8bcd05d5f7",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "905fb77cbf7ce5b4fb27b3102b8184e82eeff15cf9ba230151d443e9cd0a59b9",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v2-lod1.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_c_LOD0",
+      "lod": 1,
+      "source_triangles": 752,
+      "triangles": 338,
+      "bounds_m": [
+        1.3851092159748077,
+        0.756457082927227,
+        1.7344308495521545
+      ],
+      "sha256": "d335ca2146e50921e75a20a9bc4a0d6cbfeec173733f41dbefc1f713f52b368f",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "7f0be570db5699839992239fd263ebdff41b1aed6b4b3ab1e9edc32ab487213d",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v3-lod0.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_d_LOD0",
+      "lod": 0,
+      "source_triangles": 1348,
+      "triangles": 1348,
+      "bounds_m": [
+        0.9295553267002106,
+        0.4866859233006835,
+        1.1644267439842224
+      ],
+      "sha256": "69df9938a9661e956e699d59ea631adbb952984a56a309cd5dfc30fa2d30ee4b",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "5e41db2bb1a6f33c9805a3088d87124ff9aed32bc22253c929ee4de866cb859d",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v3-lod1.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_d_LOD0",
+      "lod": 1,
+      "source_triangles": 1348,
+      "triangles": 607,
+      "bounds_m": [
+        0.9295553267002106,
+        0.4866859233006835,
+        1.1644267439842224
+      ],
+      "sha256": "d95b7285dcbf08c74d4177b7dbf8fc4ceaa840451f2532ae0b8b4e934117f83a",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "e76017b2bdb7246e81d422ede21d6026b54991a42680a13e2989f0f2c361aa56",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v4-lod0.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_h_LOD0",
+      "lod": 0,
+      "source_triangles": 3540,
+      "triangles": 3540,
+      "bounds_m": [
+        1.7208614349365234,
+        1.4458439946174622,
+        1.833400845527649
+      ],
+      "sha256": "3d37b12240dd3c920129442f2895603fb34d26cd7870e7c1193b3b3f1648012f",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "1769eced41f04ccd6e1f8231e9848c4fc92b96d3000a0f96cd8332b5fa449125",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v4-lod1.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_h_LOD0",
+      "lod": 1,
+      "source_triangles": 3540,
+      "triangles": 1590,
+      "bounds_m": [
+        1.7208614349365234,
+        1.4458439946174622,
+        1.833400845527649
+      ],
+      "sha256": "755ab571b140549b1f222c42bb7b0bbd30c2eb601c2177b090262c597fd647c6",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "dfaae2ade0376f9945c2ac3d6a758acdd3dfed79526c02a37789fa736386240c",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v5-lod0.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_g_LOD0",
+      "lod": 0,
+      "source_triangles": 3004,
+      "triangles": 3004,
+      "bounds_m": [
+        1.5310806632041931,
+        1.5245045125484467,
+        1.5598031282424927
+      ],
+      "sha256": "7b99e2e1c7874ab956ed233c5b7cd24a05c97a5661ff9dc17bc0e9539c862a5b",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "baf893cfde1cd58191c36cb139e83d74ed48b07d136162cff9eddec7700106db",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v5-lod1.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_g_LOD0",
+      "lod": 1,
+      "source_triangles": 3004,
+      "triangles": 1352,
+      "bounds_m": [
+        1.5310806632041931,
+        1.5245045125484467,
+        1.5598031282424927
+      ],
+      "sha256": "9e6899389dc857b6655cb69a160126b41f5a01c89c537ca5b1f9e4cffad19df5",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "a4019d8326c199892004165a93a26ccbd3283f833f9b273b0e7f2f2885489ad2",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v6-lod0.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_f_LOD0",
+      "lod": 0,
+      "source_triangles": 2728,
+      "triangles": 2728,
+      "bounds_m": [
+        1.9606326222419739,
+        1.627303659915924,
+        1.4457210898399353
+      ],
+      "sha256": "d05e806b72e769dd6629b403e5f5960a09ac65117114c4db5521942a8ca0b5e8",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "cd0ff46c4b381fb7b6bb4a658c927bdb199126312dcf1c45c64ef733f0bee048",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v6-lod1.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_f_LOD0",
+      "lod": 1,
+      "source_triangles": 2728,
+      "triangles": 1227,
+      "bounds_m": [
+        1.9606326222419739,
+        1.627303659915924,
+        1.4457210898399353
+      ],
+      "sha256": "d6be638f205bb9339d9b5d8158fb9b8ebf64edffdfa0659649e39db6b4abbec4",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "e7c46987762d0c19a663dc7b38b7b6bdd3781a23e70e73ffdce3dbc6b8c5459e",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v7-lod0.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_e_LOD0",
+      "lod": 0,
+      "source_triangles": 2104,
+      "triangles": 2104,
+      "bounds_m": [
+        1.3797765672206879,
+        0.9096414968371391,
+        1.7111707925796509
+      ],
+      "sha256": "f12aa937f6189915bf4a4191ddc445e7d9914e86847facfc8b00dacab2ca33e8",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "dd29b4f13450a0a0ec655a0ad1394c788dcdd8dbe4cd311859c3111347ddda83",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "flower_gazania-v7-lod1.glb",
+      "asset": "flower_gazania",
+      "source_node": "flower_gazania_e_LOD0",
+      "lod": 1,
+      "source_triangles": 2104,
+      "triangles": 944,
+      "bounds_m": [
+        1.3797765672206879,
+        0.9096414968371391,
+        1.7111707925796509
+      ],
+      "sha256": "0bc843a03729fe793e85c5c61268d3edafe0798d2784c877f9d85e4b83cc874f",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "pre_texture_sharing_sha256": "d871f182804db6237e3fb4ea9a9160c008ae82e9f14030404b016a47220bafff",
+      "derivative": "; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched"
+    },
+    {
+      "file": "a23-shared-4d08a934f846913e9615-normal.jpg",
+      "sha256": "4d08a934f846913e96152260c824f7d5e642350ede76569ce82d6dc50c45f535",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a23-shared-c3171a6108bf1b3656b4-material.jpg",
+      "sha256": "c3171a6108bf1b3656b4a3576b329065d7acf6e337506a9e1a15511300c8fc88",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a23-shared-1cb342823b2883e9885b-material.jpg",
+      "sha256": "1cb342823b2883e9885bf7bfe0ed12cd897d2f99a49d3c25b5e2c8f30f38263e",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a23-shared-57cb2210951aeb376164-normal.jpg",
+      "sha256": "57cb2210951aeb376164fce5f7c65f03e5599def04873b56cad0f173c275d78d",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a23-shared-8ff1965aa1664cc4abcc-material.jpg",
+      "sha256": "8ff1965aa1664cc4abcc0131c44ee2b97ab14d6e131d7a51429ff261eeb101c8",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a23-shared-1ed76e9a8542c76bdc6b-material.jpg",
+      "sha256": "1ed76e9a8542c76bdc6b7b018720ae1f52cd75d9f5ae719f613de3f5032cf4da",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a23-shared-2195b5c7da3a23af2a5f-normal.jpg",
+      "sha256": "2195b5c7da3a23af2a5f93dbb20f38bc069028509b106397bc8d2aee0bc55729",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a23-shared-afb7ae5ae82238d304ab-material.jpg",
+      "sha256": "afb7ae5ae82238d304aba589391ac6bc87f7cf1dbfe50980c21f762cfdd87efd",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a23-shared-594e2cec49e6bb40bd9b-material.jpg",
+      "sha256": "594e2cec49e6bb40bd9bab2649e37dcc261079456cf4d6f680f56770c19db5ea",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a23-shared-eb4aad3f207f1dc5b624-normal.jpg",
+      "sha256": "eb4aad3f207f1dc5b624d74ae240372171626a66912bd71adf7bd3e518181d6e",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a23-shared-40cea65d8aa4ee73a93b-material.jpg",
+      "sha256": "40cea65d8aa4ee73a93b04af19963834d061eee9779c3fc2c1cba76eef812ccc",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a23-shared-4d6ec46623abd8e2cdb8-material.jpg",
+      "sha256": "4d6ec46623abd8e2cdb855f59c7ce31873ad61b36b60e4de579e9e776a497c6b",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a23-shared-0810cf6e89d89bb6eb06-normal.jpg",
+      "sha256": "0810cf6e89d89bb6eb065b4d2e2855288f5dcbd2c15c6e40ab90d462021b50aa",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a23-shared-c38f0e918f6dc16b8d38-material.jpg",
+      "sha256": "c38f0e918f6dc16b8d386ba3cdd89805c78320c119a1ceec85856f82b09a65b8",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a23-shared-c57187c5746b6be913fa-material.jpg",
+      "sha256": "c57187c5746b6be913fa53846cb44ff78743e7ca5000f131c9627b99563c2b87",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a23-shared-802d0f9234ccd778c537-normal.jpg",
+      "sha256": "802d0f9234ccd778c537b3b5ea3714f219d73a80ab794ea77271ab47dbbc9789",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a23-shared-344c7d5bdf75eb38a20d-alpha.png",
+      "sha256": "344c7d5bdf75eb38a20d738107405343b5f70ef611d6053472682a4116177356",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": true,
+      "normal_map": false
+    },
+    {
+      "file": "a23-shared-80800dca73ad66b8c51b-material.jpg",
+      "sha256": "80800dca73ad66b8c51b089db771b7a15c9e57dfd959e0da5cde434b3d8151b4",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "masonry-diff.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_stone_wall/japanese_stone_wall_diff_2k.jpg",
+      "md5": "2f5ec4c7871a1c629b8b55026c0aa9bf",
+      "sha256": "a411d298f552c62f9cce4aab216f1cff06391955c5e0e187c6cfae446523a583",
+      "bytes": 4623186,
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/japanese_stone_wall",
+      "normal_map": false
+    },
+    {
+      "file": "masonry-nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_stone_wall/japanese_stone_wall_nor_gl_2k.jpg",
+      "md5": "4c153f8fbcbf5d9d3fa84a83c05d5c7b",
+      "sha256": "9d3486706b09e1860864de236d082f5949dfb16979b5c789202a21b5a3b5e363",
+      "bytes": 4093483,
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/japanese_stone_wall",
+      "normal_map": true
+    },
+    {
+      "file": "masonry-rough.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_stone_wall/japanese_stone_wall_rough_2k.jpg",
+      "md5": "6c286d2f41b5e48a9479703a0030b2e6",
+      "sha256": "49f68275dc40174e115039d2fab9a317ccdcdca9033e77adfb7d6b113a133754",
+      "bytes": 2607278,
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/japanese_stone_wall",
+      "normal_map": false
+    },
+    {
+      "file": "masonry-disp.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_stone_wall/japanese_stone_wall_disp_2k.jpg",
+      "md5": "0bd7532a29118dfa120cf2afce640a7e",
+      "sha256": "b8ec635446fb9d1a589aad8fb8c84eecb86b41e894099e6259c359aae55f2f33",
+      "bytes": 859281,
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/japanese_stone_wall",
+      "normal_map": false
+    },
+    {
+      "file": "masonry-ao.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_stone_wall/japanese_stone_wall_ao_2k.jpg",
+      "md5": "87146eaf777882e911c44af562055077",
+      "sha256": "46965e9a86143041fad0af93793f61b4e7c70b9e0b07fd44e112a2674c717a47",
+      "bytes": 2185746,
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/japanese_stone_wall",
+      "normal_map": false
+    },
+    {
+      "file": "courtyard-sky.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/pretoria_gardens_2k.hdr",
+      "md5": "76d104bbe5b814a112e02ce8c0830306",
+      "sha256": "dc76a645bbd10985171586e042c38ac09e013e59c4013e29eeb9e7e9419c3834",
+      "bytes": 6778011,
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/pretoria_gardens"
+    }
+  ],
+  "sources": [
+    {
+      "asset": "stone_01",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/stone_01",
+      "files": [
+        {
+          "file": "stone_01_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/stone_01/stone_01_1k.gltf",
+          "md5": "3dd857c5c56ce0194869ba53ad003c88",
+          "sha256": "e06d59972ef910acde1cc64f9450ddb9c12dcd052031bc9982a7c46e108f6111",
+          "bytes": 2750
+        },
+        {
+          "file": "textures/stone_01_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/stone_01/stone_01_arm_1k.jpg",
+          "md5": "ab50dacfa41ade6aa3a672935476b320",
+          "sha256": "1cb342823b2883e9885bf7bfe0ed12cd897d2f99a49d3c25b5e2c8f30f38263e",
+          "bytes": 846334
+        },
+        {
+          "file": "stone_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/stone_01/stone_01.bin",
+          "md5": "f64c71f0097f1536c030d397b9783078",
+          "sha256": "ad037d15be3619be6aa3ddb144d450aea43b5efb66b670ba756272bf839418e3",
+          "bytes": 1213536
+        },
+        {
+          "file": "textures/stone_01_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/stone_01/stone_01_diff_1k.jpg",
+          "md5": "9a552588c7f547ae47724fa457d94839",
+          "sha256": "c3171a6108bf1b3656b4a3576b329065d7acf6e337506a9e1a15511300c8fc88",
+          "bytes": 649135
+        },
+        {
+          "file": "textures/stone_01_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/stone_01/stone_01_nor_gl_1k.jpg",
+          "md5": "600500fc78a5aa5ca2a893c9867f268a",
+          "sha256": "4d08a934f846913e96152260c824f7d5e642350ede76569ce82d6dc50c45f535",
+          "bytes": 1012665
+        }
+      ]
+    },
+    {
+      "asset": "rock_07",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/rock_07",
+      "files": [
+        {
+          "file": "rock_07_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_07/rock_07_1k.gltf",
+          "md5": "2bdb563c126a9d284e60e94951759e2f",
+          "sha256": "efcc2dcaa133ff8ad5c865dc2135772e8f5dbc83fa38db2ee2cf25382436b6e6",
+          "bytes": 2979
+        },
+        {
+          "file": "rock_07.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_07/rock_07.bin",
+          "md5": "817b2cfd1626cb06f18a825f87f58ec3",
+          "sha256": "e4a532a6d6cf4a08c288f501b790f32cba0528136a29959ce774c3cd39369e7e",
+          "bytes": 468936
+        },
+        {
+          "file": "textures/rock_07_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_07/rock_07_arm_1k.jpg",
+          "md5": "530bfd2a510fe6f778bb1198a2395574",
+          "sha256": "1ed76e9a8542c76bdc6b7b018720ae1f52cd75d9f5ae719f613de3f5032cf4da",
+          "bytes": 309735
+        },
+        {
+          "file": "textures/rock_07_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_07/rock_07_diff_1k.jpg",
+          "md5": "b68ac1824bb3bd3867641b830ad02099",
+          "sha256": "8ff1965aa1664cc4abcc0131c44ee2b97ab14d6e131d7a51429ff261eeb101c8",
+          "bytes": 635452
+        },
+        {
+          "file": "textures/rock_07_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_07/rock_07_nor_gl_1k.jpg",
+          "md5": "d3a2a0df0db0177c4df8ef644b003652",
+          "sha256": "57cb2210951aeb376164fce5f7c65f03e5599def04873b56cad0f173c275d78d",
+          "bytes": 766986
+        }
+      ]
+    },
+    {
+      "asset": "rock_09",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/rock_09",
+      "files": [
+        {
+          "file": "rock_09_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_09/rock_09_1k.gltf",
+          "md5": "d12ac6e8433fe1346fe6945154269f66",
+          "sha256": "636e57eb0090889627da18edaec202ff9f65f83101b94f91b7da4d21dc080ab9",
+          "bytes": 2745
+        },
+        {
+          "file": "textures/rock_09_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_09/rock_09_arm_1k.jpg",
+          "md5": "323d7cca17cd87656e7f80230a372368",
+          "sha256": "594e2cec49e6bb40bd9bab2649e37dcc261079456cf4d6f680f56770c19db5ea",
+          "bytes": 322950
+        },
+        {
+          "file": "textures/rock_09_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_09/rock_09_nor_gl_1k.jpg",
+          "md5": "dc1a208133a23006582f792a309c2dcc",
+          "sha256": "2195b5c7da3a23af2a5f93dbb20f38bc069028509b106397bc8d2aee0bc55729",
+          "bytes": 757031
+        },
+        {
+          "file": "textures/rock_09_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_09/rock_09_diff_1k.jpg",
+          "md5": "07f92b23d6e05fbd28cbabecdd98b321",
+          "sha256": "afb7ae5ae82238d304aba589391ac6bc87f7cf1dbfe50980c21f762cfdd87efd",
+          "bytes": 595103
+        },
+        {
+          "file": "rock_09.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_09/rock_09.bin",
+          "md5": "6f2f71c9ca594566c1a3b29da27293a1",
+          "sha256": "780c37d6fc11ca3a01c3763535ef883908b6007271a46bd446d2289ded820751",
+          "bytes": 286592
+        }
+      ]
+    },
+    {
+      "asset": "rock_moss_set_01",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/rock_moss_set_01",
+      "files": [
+        {
+          "file": "rock_moss_set_01_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+          "md5": "75113cc1c21806cca5d8badad4737af7",
+          "sha256": "c36675aca9c6b2be7785c2534cf413b03ec82a5a2a5407a2b1c0cdb0346c9727",
+          "bytes": 9987
+        },
+        {
+          "file": "textures/rock_moss_set_01_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_nor_gl_1k.jpg",
+          "md5": "eb7ebd31ad08e78d0497900652ff1568",
+          "sha256": "eb4aad3f207f1dc5b624d74ae240372171626a66912bd71adf7bd3e518181d6e",
+          "bytes": 209975
+        },
+        {
+          "file": "rock_moss_set_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_moss_set_01/rock_moss_set_01.bin",
+          "md5": "207a51c9f56d34732e9814bbf9cc07b1",
+          "sha256": "de8360e6175879aaf02c171911069cf5f1852547f9ca7f10e440085dbcc3315e",
+          "bytes": 1466380
+        },
+        {
+          "file": "textures/rock_moss_set_01_rough_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_rough_1k.jpg",
+          "md5": "ed9d8a2c863262f76f881346e8047c6a",
+          "sha256": "4d6ec46623abd8e2cdb855f59c7ce31873ad61b36b60e4de579e9e776a497c6b",
+          "bytes": 82624
+        },
+        {
+          "file": "textures/rock_moss_set_01_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_diff_1k.jpg",
+          "md5": "b8742301e6b4bc5683d2de712e83f772",
+          "sha256": "40cea65d8aa4ee73a93b04af19963834d061eee9779c3fc2c1cba76eef812ccc",
+          "bytes": 168099
+        }
+      ]
+    },
+    {
+      "asset": "boulder_01",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/boulder_01",
+      "files": [
+        {
+          "file": "boulder_01_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/boulder_01/boulder_01_1k.gltf",
+          "md5": "26e2eef4a1f68c9557c65cd375b21d6c",
+          "sha256": "51487934db898b4c24072780a451e34eca5c02e3ada24a62bbc600bbc4019e92",
+          "bytes": 2773
+        },
+        {
+          "file": "textures/boulder_01_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boulder_01/boulder_01_arm_1k.jpg",
+          "md5": "d632159982cc3121ed3d69b89a122146",
+          "sha256": "c57187c5746b6be913fa53846cb44ff78743e7ca5000f131c9627b99563c2b87",
+          "bytes": 659386
+        },
+        {
+          "file": "textures/boulder_01_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boulder_01/boulder_01_diff_1k.jpg",
+          "md5": "25f8a843f13369d56d37f49db05ea8c3",
+          "sha256": "c38f0e918f6dc16b8d386ba3cdd89805c78320c119a1ceec85856f82b09a65b8",
+          "bytes": 987467
+        },
+        {
+          "file": "boulder_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/boulder_01/boulder_01.bin",
+          "md5": "27a19fa031d8b4c3a09261f19c444dc5",
+          "sha256": "7f5b06503d62bd95bfe9c6b8a354a5cc8ff04a4d271a8cf87a3e3125db4232d7",
+          "bytes": 2938808
+        },
+        {
+          "file": "textures/boulder_01_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boulder_01/boulder_01_nor_gl_1k.jpg",
+          "md5": "0c4da644d901144b53e4fe2446f3c389",
+          "sha256": "0810cf6e89d89bb6eb065b4d2e2855288f5dcbd2c15c6e40ab90d462021b50aa",
+          "bytes": 1183552
+        }
+      ]
+    },
+    {
+      "asset": "flower_gazania",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/flower_gazania",
+      "files": [
+        {
+          "file": "flower_gazania_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/flower_gazania/flower_gazania_1k.gltf",
+          "md5": "78053547581103a0630049ab073e93bd",
+          "sha256": "73c7f4094f2ad78ddfbe6373f8372ddb736a5d9fc6485db08ae32301edc95a24",
+          "bytes": 19686
+        },
+        {
+          "file": "flower_gazania.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/flower_gazania/flower_gazania.bin",
+          "md5": "2ce0f3360d107e2567f8ff47d8fe0d1d",
+          "sha256": "a3864c51fce2dacb01629a0c364730e5988ac5a7a937acc0e2635c946d786797",
+          "bytes": 848136
+        },
+        {
+          "file": "textures/flower_gazania_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/flower_gazania/flower_gazania_nor_gl_1k.jpg",
+          "md5": "072dc75b84857662454cdcac932e4732",
+          "sha256": "802d0f9234ccd778c537b3b5ea3714f219d73a80ab794ea77271ab47dbbc9789",
+          "bytes": 874324
+        },
+        {
+          "file": "textures/flower_gazania_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/flower_gazania/flower_gazania_diff_1k.jpg",
+          "md5": "617b04076469b00d231225d565f520f4",
+          "sha256": "9d3022ebe7bfe0493a3e46aad87ea4746ea51df8c8b3e19294f1bb718a3147bb",
+          "bytes": 435784
+        },
+        {
+          "file": "textures/flower_gazania_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/flower_gazania/flower_gazania_arm_1k.jpg",
+          "md5": "7ccebc1c751aa6a012867583e5380f0c",
+          "sha256": "80800dca73ad66b8c51b089db771b7a15c9e57dfd959e0da5cde434b3d8151b4",
+          "bytes": 670914
+        },
+        {
+          "file": "official-alpha.png",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/flower_gazania/flower_gazania_alpha_1k.png",
+          "md5": "72a02f7f5a2c73e5d61e8f0b22fb3473",
+          "sha256": "b6e4db1c4925217bfbb7da0c030f88acb15cc28fbfbf977a585f6b35fb2cf711",
+          "bytes": 110222
+        }
+      ]
+    }
+  ],
+  "derivative": "Original source model separated per node and each native LOD independently rendered before use.",
+  "shared_texture_bytes": 11772195,
+  "masonry_source": {
+    "asset": "japanese_stone_wall",
+    "page": "https://polyhaven.com/a/japanese_stone_wall",
+    "files": [
+      {
+        "file": "masonry-diff.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_stone_wall/japanese_stone_wall_diff_2k.jpg",
+        "md5": "2f5ec4c7871a1c629b8b55026c0aa9bf",
+        "sha256": "a411d298f552c62f9cce4aab216f1cff06391955c5e0e187c6cfae446523a583",
+        "bytes": 4623186,
+        "license": "CC0",
+        "source": "https://polyhaven.com/a/japanese_stone_wall",
+        "normal_map": false
+      },
+      {
+        "file": "masonry-nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_stone_wall/japanese_stone_wall_nor_gl_2k.jpg",
+        "md5": "4c153f8fbcbf5d9d3fa84a83c05d5c7b",
+        "sha256": "9d3486706b09e1860864de236d082f5949dfb16979b5c789202a21b5a3b5e363",
+        "bytes": 4093483,
+        "license": "CC0",
+        "source": "https://polyhaven.com/a/japanese_stone_wall",
+        "normal_map": true
+      },
+      {
+        "file": "masonry-rough.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_stone_wall/japanese_stone_wall_rough_2k.jpg",
+        "md5": "6c286d2f41b5e48a9479703a0030b2e6",
+        "sha256": "49f68275dc40174e115039d2fab9a317ccdcdca9033e77adfb7d6b113a133754",
+        "bytes": 2607278,
+        "license": "CC0",
+        "source": "https://polyhaven.com/a/japanese_stone_wall",
+        "normal_map": false
+      },
+      {
+        "file": "masonry-disp.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_stone_wall/japanese_stone_wall_disp_2k.jpg",
+        "md5": "0bd7532a29118dfa120cf2afce640a7e",
+        "sha256": "b8ec635446fb9d1a589aad8fb8c84eecb86b41e894099e6259c359aae55f2f33",
+        "bytes": 859281,
+        "license": "CC0",
+        "source": "https://polyhaven.com/a/japanese_stone_wall",
+        "normal_map": false
+      },
+      {
+        "file": "masonry-ao.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_stone_wall/japanese_stone_wall_ao_2k.jpg",
+        "md5": "87146eaf777882e911c44af562055077",
+        "sha256": "46965e9a86143041fad0af93793f61b4e7c70b9e0b07fd44e112a2674c717a47",
+        "bytes": 2185746,
+        "license": "CC0",
+        "source": "https://polyhaven.com/a/japanese_stone_wall",
+        "normal_map": false
+      }
+    ]
+  },
+  "sky_source": {
+    "file": "courtyard-sky.hdr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/pretoria_gardens_2k.hdr",
+    "md5": "76d104bbe5b814a112e02ce8c0830306",
+    "sha256": "dc76a645bbd10985171586e042c38ac09e013e59c4013e29eeb9e7e9419c3834",
+    "bytes": 6778011,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pretoria_gardens",
+    "brightest_pixel_uv": [
+      0.599609375,
+      0.2099609375
+    ],
+    "source_dimensions": [
+      2048,
+      1024
+    ]
+  }
+}

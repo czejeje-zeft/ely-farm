@@ -1,0 +1,120 @@
+{
+	"actual_input_route": [
+		{
+			"event": "stone approach",
+			"input_frames": 80,
+			"position": [
+				-3.62523293495178,
+				0.00083987892139703,
+				6.15175485610962
+			]
+		},
+		{
+			"event": "near deck",
+			"input_frames": 86,
+			"position": [
+				-4.12571954727173,
+				0.0344216637313366,
+				2.86604952812195
+			]
+		},
+		{
+			"event": "entry",
+			"input_frames": 43,
+			"position": [
+				-4.14813089370728,
+				0.120836794376373,
+				1.28193199634552
+			]
+		},
+		{
+			"event": "actual E front door opened"
+		},
+		{
+			"event": "living arrival",
+			"input_frames": 53,
+			"position": [
+				-4.1498589515686,
+				0.120826475322247,
+				-0.726372480392456
+			]
+		}
+	],
+	"doors": 15,
+	"flowering_plants": 22,
+	"furniture": 44,
+	"grass_swards": 509,
+	"plants": 99,
+	"rendered": true,
+	"renderer": "gl_compatibility",
+	"rooms": 17,
+	"scanned_rock_accents": 9,
+	"stone_slabs": 19,
+	"trees": 8,
+	"views": {
+		"garden-approach": {
+			"fps": 18.9953456654283,
+			"p95_ms": 55.293,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 3862929
+		},
+		"garden-overview": {
+			"fps": 16.6877906283037,
+			"p95_ms": 63.641,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 4039867
+		},
+		"ground-contact": {
+			"fps": 21.9356452041002,
+			"p95_ms": 54.536,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 4562843
+		},
+		"inside-entry": {
+			"fps": 27.5389348903847,
+			"p95_ms": 44.856,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 1572853
+		},
+		"reference-angle": {
+			"fps": 17.8950099764681,
+			"p95_ms": 64.945,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 4185674
+		},
+		"roof-terrace": {
+			"fps": 21.6204763207138,
+			"p95_ms": 57.067,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 2945343
+		},
+		"shaded-deck": {
+			"fps": 21.9218922977431,
+			"p95_ms": 47.958,
+			"size": [
+				1280,
+				720
+			],
+			"triangles": 3160815
+		}
+	},
+	"windows": 16
+}

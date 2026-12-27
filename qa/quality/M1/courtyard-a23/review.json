@@ -1,0 +1,137 @@
+{
+  "status": "FAIL",
+  "scope": "Independent measured courtyard exterior, partial functional traversal not release",
+  "actual_models_reviewed": 36,
+  "model_renders": 108,
+  "actual_png_frames_indexed": 128,
+  "asset_groups": {
+    "stone_01": 2,
+    "rock_07": 2,
+    "rock_09": 2,
+    "rock_moss_set_01": 12,
+    "boulder_01": 2,
+    "flower_gazania": 16
+  },
+  "model_decisions": {
+    "rock_09": "retained for thin scaled slate visual path, true mesh and photo PBR; continuous collision below, 19 slabs",
+    "rock_moss_set_01": "retained for 8 garden accents",
+    "boulder_01": "retained one garden boulder",
+    "rock_07": "glossy, unsuitable for current walk; not inserted",
+    "stone_01": "shape unsuitable for flat walking surface; not inserted",
+    "flower_gazania": "four flowering variants used as visual ornament, true source alpha recovered and padded; not an agronomy recommendation"
+  },
+  "masonry": {
+    "detail": {
+      "dimensions_m": [
+        0.3,
+        0.25,
+        2.84
+      ],
+      "physical_height_map": true,
+      "relief_max_m": 0.0344823529720306,
+      "relief_min_m": 0.002,
+      "triangles": 44556
+    },
+    "eco": {
+      "dimensions_m": [
+        0.3,
+        0.25,
+        2.84
+      ],
+      "physical_height_map": true,
+      "relief_max_m": 0.034223529458046,
+      "relief_min_m": 0.002,
+      "triangles": 12400
+    }
+  },
+  "masonry_decision": "Selected Japanese stone wall source from eight actual albedo comparisons; tested two geometry densities, fixed vertical corner seam, six stone pilasters physically displaced 2\u201334 mm. Real geometric surface relief, not just normal map.",
+  "preservation": {
+    "rooms": 17,
+    "doors": 15,
+    "windows": 16,
+    "furniture": 44,
+    "stone_slabs": 19,
+    "scanned_rock_accents": 9,
+    "flowering_plants": 22,
+    "trees": 8,
+    "plants": 99,
+    "grass_swards": 509
+  },
+  "actual_route": [
+    {
+      "event": "stone approach",
+      "input_frames": 80,
+      "position": [
+        -3.62523293495178,
+        0.00083987892139703,
+        6.15175485610962
+      ]
+    },
+    {
+      "event": "near deck",
+      "input_frames": 86,
+      "position": [
+        -4.12571954727173,
+        0.0344216637313366,
+        2.86604952812195
+      ]
+    },
+    {
+      "event": "entry",
+      "input_frames": 43,
+      "position": [
+        -4.14813089370728,
+        0.120836794376373,
+        1.28193199634552
+      ]
+    },
+    {
+      "event": "actual E front door opened"
+    },
+    {
+      "event": "living arrival",
+      "input_frames": 53,
+      "position": [
+        -4.1498589515686,
+        0.120826475322247,
+        -0.726372480392456
+      ]
+    }
+  ],
+  "fps_short_desktop": {
+    "eco": {
+      "min": 16.7294299112169,
+      "max": 28.0844443071427,
+      "p95_max_ms": 72.205
+    },
+    "detail": {
+      "min": 4.9566423902714,
+      "max": 7.55708527755096,
+      "p95_max_ms": 209.243
+    }
+  },
+  "rounds": [
+    "Round 1: unrealistic close HDR forest, invisible paver winding, obstructive tree, shadow overhead",
+    "Round 2: paver visible, wider roof and ridge, altered planting/ground/light, moved tree; low-cost distance cards",
+    "Round 3: original source scan slate/rock/flowers; slate too buried",
+    "Round 4: corrected scan slate embed, real displaced masonry and HDR sky, correct bright reference",
+    "Final: improved sky exposure, small foliage shadow cost reduced; two-tier render, valid traversal"
+  ],
+  "limitations": [
+    "grass black stippling and abrupt flat turf still obvious in both tiers",
+    "unconvincing distant card silhouettes; foliage density still too sparse and tree branching unnatural",
+    "source stone and facade relief improved but architectural composition/materials remain stylized",
+    "interior exposure in Detail washed out and glazing reflections not realistic",
+    "Eco fails 30 FPS and Detail much slower on Intel UHD; no physical Android or sustained 600 second route",
+    "not integrated in entire farm"
+  ],
+  "visual_scores": {
+    "geometry_silhouette": 6,
+    "material_detail": 7,
+    "lighting_integration": 5,
+    "composition_density": 6,
+    "motion_temporal_stability": 5,
+    "platform_fidelity_performance": 4
+  },
+  "next": "A24: diagnose old alpha grass against solid textured blade geometry; build variation and stable camera-distance grass LOD using source photo blade strips, visually inspect individual tiles and density/motion, then revisit courtyard lighting/grass before promotion."
+}
