@@ -1,0 +1,100 @@
+{
+  "candidate": "A27",
+  "rendered_native": true,
+  "visual_acceptance": "FAIL",
+  "desktop_proxy_only": true,
+  "gameflow_verified": true,
+  "source_human_rig": 163,
+  "actual_route_points": 14,
+  "save_restore": true,
+  "actual_touch_m": 0.495707511901855,
+  "weather_indoor_pcm": {
+    "capture_available": true,
+    "frames": 117248,
+    "indoor": true,
+    "player_playing": true,
+    "rms_db": -55.810998115373,
+    "target_volume_db": -24.4455280032166
+  },
+  "outdoor_pcm": {
+    "capture_available": true,
+    "frames": 104960,
+    "indoor": false,
+    "player_playing": true,
+    "rms_db": -38.6162958021606,
+    "target_volume_db": -10.4455280032166
+  },
+  "position_sfx": {
+    "capture_active": true,
+    "captured_frames": 2000384,
+    "events": {
+      "grass": 4,
+      "gravel": 21,
+      "metal": 6,
+      "wood": 19
+    },
+    "max_distance_m": 24.0,
+    "peak_dbfs": -10.7171616780723,
+    "positional_emitters": 8,
+    "rms_dbfs": -39.8556836297039
+  },
+  "actual_frames": [
+    {
+      "image": "01-native-menu.jpg",
+      "width": 1280,
+      "height": 576,
+      "sha256": "3ec698860b17c00a8d707dfda0cbbceccf42cc08833593ef53eb8536d699ddb3",
+      "original_png_sha256": "32308eaaa4e5f8de61e71bc14635e3113289b1d528fac20b464e0ffc83150358"
+    },
+    {
+      "image": "02-equipped-first.jpg",
+      "width": 1280,
+      "height": 576,
+      "sha256": "a43f6083a7906f3b3c6060c82491e4e93c708df2d911398259f8482784d08e0d",
+      "original_png_sha256": "b19456eab45b87978df2b5360a6e5e3549d083b96d9202713bf09ce0d9070105"
+    },
+    {
+      "image": "03-equipped-third.jpg",
+      "width": 1280,
+      "height": 576,
+      "sha256": "a713c3a080304f28eb298d942236450bd8586e5e4cea0273b5127dc019b8bda4",
+      "original_png_sha256": "dbd86cd84c22f1216653229c680c2262892d123fddb825483a22c8f0255c162a"
+    },
+    {
+      "image": "04-rain-through-window.jpg",
+      "width": 1280,
+      "height": 576,
+      "sha256": "cf4ddd35e0ec8b01a2162507f575eb240a01ad474d25c1491236d8422f86ba42",
+      "original_png_sha256": "cbd745e0dc91f993bb394ff45a36fc8a80c680f2ea5c16efe8a973fe5612488d"
+    },
+    {
+      "image": "05-rain-outdoors.jpg",
+      "width": 1280,
+      "height": 576,
+      "sha256": "1d180d140328b8052f0fdf8ff776b522030071925cbe605fc9983e5c2ee63817",
+      "original_png_sha256": "12146982792b2ef3511629a48d9ba0e47b8d15c5fa774828dae8b35653247ca1"
+    },
+    {
+      "image": "06-night-lights.jpg",
+      "width": 1280,
+      "height": 576,
+      "sha256": "85c5e450712ed6f77cac85566341d012fe6983cfb868312d7ecc263a4e9b9499",
+      "original_png_sha256": "ab94d797fff50767d6d33b47375a73b0c32c259a279ae6fb4f61155d36ea31ba"
+    },
+    {
+      "image": "07-resumed-save.jpg",
+      "width": 1280,
+      "height": 576,
+      "sha256": "aaad16410c847a6cf07529fbc851758a49a3bf12bde24eb0dbdfd53af747fc50",
+      "original_png_sha256": "3cde1a828af3411fc83801acc9a580876fafad9e4ac847fb65f9f5ecc7bec6e2"
+    }
+  ],
+  "review": [
+    "Menu text fixed and verified at 1280x576; viewport expands to 1600x720 canvas.",
+    "Visuals remain below target: coarse workwear/skin, excessively wide idle stance, repetitive masonry, glass lacks convincing reflection, sparse lawn and stylized rain, distant landscape is incomplete.",
+    "Rain is actual particles and actual rain PCM; wet/dry material response and puddles not yet implemented.",
+    "Native gameplay flow, not full 10ha game. Physical Android unverified.",
+    "GL Compatibility driver emitted two texture-leak diagnostics on exit; no crash or script error. Investigate before final gate."
+  ],
+  "next": "A28: individually qualify realistic natural standing/locomotion and corrected wardrobe/skin; preserve A27 as separate test package."
+}

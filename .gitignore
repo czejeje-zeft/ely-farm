@@ -47,3 +47,6 @@ qa/quality/M1/tree-a25/**/*.png
 
 # A26 actual full-size native frames local.
 qa/quality/M1/tree-a26/**/*.png
+
+# A27 actual full-size native frames local; compressed native screenshots tracked.
+qa/quality/M1/play-a27/**/*.png
