@@ -9,6 +9,8 @@ var retained_instances:int=0
 var cleared_triangles:int=0
 var retained_triangles:int=0
 var affected_nodes:int=0
+var min_height:float=.08
+var max_height:float=INF
 func _init(r:Rect2)->void:rect=r
 func in_region(p:Vector3)->bool:return rect.has_point(Vector2(p.x+200.,p.z+125.))
 func in_footprint(box:AABB)->bool:
@@ -28,7 +30,7 @@ func apply(root:Node3D,source_groups:Dictionary)->void:
    var basis:=Basis(q.normalized()).scaled_local(Vector3(record[2][0],record[2][1],record[2][2]))
    var t:=Transform3D(basis,Vector3(record[0][0],record[0][1],record[0][2]))
    var b:AABB=n.global_transform*t*bound
-   if in_footprint(b):cleared_instances+=1
+   if b.end.y>min_height and b.end.y<=max_height and in_footprint(b):cleared_instances+=1
    else:retained.append(t);retained_instances+=1
   if retained.size()==multi.instance_count:continue
   affected_nodes+=1
@@ -54,7 +56,7 @@ func apply(root:Node3D,source_groups:Dictionary)->void:
     var center:Vector3=(a+b+c)/3.;var high:float=maxf(a.y,maxf(b.y,c.y))
     # Preserve the broad terrain/base patch, only replace old structure,
     # furniture, plants, glazed surfaces and local object geometry.
-    if high>.08 and in_region(center):removed_local+=1;cleared_triangles+=1
+    if high>min_height and high<=max_height and in_region(center):removed_local+=1;cleared_triangles+=1
     else:dest.append(indices[j]);dest.append(indices[j+1]);dest.append(indices[j+2]);retained_triangles+=1
    if dest.is_empty():continue
    arrays[Mesh.ARRAY_INDEX]=dest

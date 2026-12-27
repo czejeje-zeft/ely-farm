@@ -77,3 +77,6 @@ qa/quality/M3/greenhouse-a33/**/*.png
 
 # A34 actual native vehicle screenshots; JPEG evidence retained.
 qa/quality/M4/vehicles-a34/**/*.png
+
+# A35 full-resolution photos of actual feed bank native route stay local.
+qa/quality/M3/feedbank-a35/**/*.png

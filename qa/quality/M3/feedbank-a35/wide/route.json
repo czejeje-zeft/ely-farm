@@ -1,0 +1,314 @@
+{
+	"actual_travel_m": 125.761031629983,
+	"baseline_totals": {
+		"dry_straw": 18000,
+		"maize": 34000,
+		"rice": 39500,
+		"wet_silage": 42000
+	},
+	"canonical": [
+		175,
+		132,
+		10,
+		20
+	],
+	"final_totals": {
+		"dry_straw": 18000,
+		"maize": 34000,
+		"rice": 39500,
+		"wet_silage": 42000
+	},
+	"limitations": "sample transfer ledger, not actual feed sufficiency or complete farm simulation",
+	"physical_android": false,
+	"removed_proxy": {
+		"affected_nodes": 1,
+		"rect": [
+			174.699996948242,
+			131.699996948242,
+			10.6000003814697,
+			20.6000003814697
+		],
+		"removed_instances": 0,
+		"removed_triangles": 454,
+		"retained_instances": 156,
+		"retained_triangles": 29713
+	},
+	"rendered": true,
+	"renders": [
+		{
+			"file": "01-grain-exterior.png",
+			"median_fps": 24.2859918399067,
+			"native_primitives": 782897,
+			"p95_frame_ms": 47.008,
+			"position_plan": [
+				179.999050140381,
+				153.111368179321
+			]
+		},
+		{
+			"file": "02-grain-warehouse.png",
+			"median_fps": 24.8589255972357,
+			"native_primitives": 752523,
+			"p95_frame_ms": 49.073,
+			"position_plan": [
+				179.99998664856,
+				145.103576660156
+			]
+		},
+		{
+			"file": "03-rice-deposit.png",
+			"median_fps": 30.1977955609241,
+			"native_primitives": 253000,
+			"p95_frame_ms": 38.544,
+			"position_plan": [
+				179.160329818726,
+				145.001592636108
+			]
+		},
+		{
+			"file": "04-maize-deposit.png",
+			"median_fps": 30.0345397206788,
+			"native_primitives": 196052,
+			"p95_frame_ms": 37.055,
+			"position_plan": [
+				180.871410369873,
+				140.992900848389
+			]
+		}
+	],
+	"route": [
+		{
+			"actual_input_frames": 350,
+			"actual_plan": [
+				124.983589172363,
+				102.989748001099
+			],
+			"actual_travel_m": 19.5517290639691,
+			"error_m": 0.0193499028682709,
+			"label": "greenhouse exit",
+			"target_plan": [
+				125.0,
+				103.0
+			]
+		},
+		{
+			"actual_input_frames": 361,
+			"actual_plan": [
+				145.463878631592,
+				104.975986480713
+			],
+			"actual_travel_m": 20.3676734436303,
+			"error_m": 0.0433751344680786,
+			"label": "farm service path",
+			"target_plan": [
+				145.5,
+				105.0
+			]
+		},
+		{
+			"actual_input_frames": 505,
+			"actual_plan": [
+				169.965118408203,
+				119.936948299408
+			],
+			"actual_travel_m": 28.5423100013286,
+			"error_m": 0.0720572173595428,
+			"label": "farm road",
+			"target_plan": [
+				170.0,
+				120.0
+			]
+		},
+		{
+			"actual_input_frames": 198,
+			"actual_plan": [
+				171.959272384644,
+				130.9583568573
+			],
+			"actual_travel_m": 11.0061186868697,
+			"error_m": 0.0582485198974609,
+			"label": "grain bank west",
+			"target_plan": [
+				172.0,
+				131.0
+			]
+		},
+		{
+			"actual_input_frames": 407,
+			"actual_plan": [
+				171.999513626099,
+				154.135683059692
+			],
+			"actual_travel_m": 22.9657047502697,
+			"error_m": 0.0643195435404778,
+			"label": "south of grain bank",
+			"target_plan": [
+				172.0,
+				154.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 141,
+			"actual_plan": [
+				179.965801239014,
+				154.198757171631
+			],
+			"actual_travel_m": 7.76618940476328,
+			"error_m": 0.0342213660478592,
+			"label": "grain receiving apron",
+			"target_plan": [
+				180.0,
+				154.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 45,
+			"actual_plan": [
+				179.999050140381,
+				153.111368179321
+			],
+			"actual_travel_m": 1.06300969980657,
+			"error_m": 0.0613762922585011,
+			"label": "shutter approach",
+			"target_plan": [
+				180.0,
+				153.049999237061
+			]
+		},
+		{
+			"actual_input_frames": 103,
+			"actual_plan": [
+				179.999963760376,
+				150.661664962769
+			],
+			"actual_travel_m": 2.42585394717753,
+			"error_m": 0.061664592474699,
+			"label": "grain entry",
+			"target_plan": [
+				180.0,
+				150.60000038147
+			]
+		},
+		{
+			"actual_input_frames": 230,
+			"actual_plan": [
+				179.99998664856,
+				145.103576660156
+			],
+			"actual_travel_m": 5.52225303649902,
+			"error_m": 0.0735759735107422,
+			"label": "central aisle",
+			"target_plan": [
+				180.0,
+				145.030000686646
+			]
+		},
+		{
+			"actual_input_frames": 36,
+			"actual_plan": [
+				179.160329818726,
+				145.001592636108
+			],
+			"actual_travel_m": 0.81126890424639,
+			"error_m": 0.0614331774413586,
+			"label": "rice deposit",
+			"target_plan": [
+				179.10000038147,
+				144.989999771118
+			]
+		},
+		{
+			"actual_input_frames": 38,
+			"actual_plan": [
+				179.106861114502,
+				144.109039306641
+			],
+			"actual_travel_m": 0.85871580382809,
+			"error_m": 0.0793358236551285,
+			"label": "rice withdrawal",
+			"target_plan": [
+				179.10000038147,
+				144.030000686646
+			]
+		},
+		{
+			"actual_input_frames": 34,
+			"actual_plan": [
+				179.925554275513,
+				144.039346694946
+			],
+			"actual_travel_m": 0.786751804407686,
+			"error_m": 0.0750300884246826,
+			"label": "central aisle return",
+			"target_plan": [
+				180.0,
+				144.030000686646
+			]
+		},
+		{
+			"actual_input_frames": 132,
+			"actual_plan": [
+				180.871410369873,
+				140.992900848389
+			],
+			"actual_travel_m": 3.1621269127354,
+			"error_m": 0.0690928623080254,
+			"label": "maize deposit",
+			"target_plan": [
+				180.89999961853,
+				140.930000305176
+			]
+		},
+		{
+			"actual_input_frames": 41,
+			"actual_plan": [
+				180.897508621216,
+				140.026615142822
+			],
+			"actual_travel_m": 0.931326170451939,
+			"error_m": 0.0566696524620056,
+			"label": "maize withdrawal",
+			"target_plan": [
+				180.89999961853,
+				139.970000267029
+			]
+		}
+	],
+	"stored_snapshot": {
+		"ledger": {
+			"masses": {
+				"hay-bank": 18000.0,
+				"maize-1": 16000.0,
+				"maize-2": 10000.0,
+				"maize-3": 7000.0,
+				"out-maize": 25.0,
+				"out-rice": 25.0,
+				"receive-maize": 975.0,
+				"receive-rice": 975.0,
+				"rice-1": 12500.0,
+				"rice-2": 18000.0,
+				"rice-3": 8000.0,
+				"silage-1": 7000.0,
+				"silage-2": 7000.0,
+				"silage-3": 7000.0,
+				"silage-4": 7000.0,
+				"silage-5": 7000.0,
+				"silage-6": 7000.0,
+				"silage-7": 0.0,
+				"silage-8": 0.0,
+				"silage-9": 0.0
+			},
+			"totals": {
+				"dry_straw": 18000.0,
+				"maize": 34000.0,
+				"rice": 39500.0,
+				"wet_silage": 42000.0
+			},
+			"version": 1.0
+		},
+		"shutter": {
+			"open": true,
+			"version": 1.0
+		}
+	}
+}

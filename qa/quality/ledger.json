@@ -1014,7 +1014,10 @@
         "qa/quality/M3/greenhouse-a32/visual-review.json",
         "qa/quality/M3/greenhouse-a33/wide/route.json",
         "qa/quality/M3/greenhouse-a33/wide/resume.json",
-        "qa/quality/M3/greenhouse-a33/visual-review.json"
+        "qa/quality/M3/greenhouse-a33/visual-review.json",
+        "qa/quality/M3/feedbank-a35/wide/route.json",
+        "qa/quality/M3/feedbank-a35/wide/resume.json",
+        "qa/quality/M3/feedbank-a35/visual-review.json"
       ],
       "required_gameplay_tasks": [
         {
@@ -1041,7 +1044,7 @@
           "status": "NOT_STARTED"
         }
       ],
-      "review": "A32 canonical 10x25m first greenhouse bay replaces 2156 old instances and 5097 triangle faces; native actual 243 crop instances, closed-door collision, real sliding door, irrigation, harvest, pause, disk snapshot, actual menu Continue. Eco desktop 26.22-30.39 median FPS / 35.21-44.92ms p95 on five 45-frame samples. Visual FAIL; other 3 bays are proxies, remaining other architecture and physical mobile unqualified; prerequisite M1 not passed. A33 all four greenhouse bays replaced: 8624 old instances removed, 972 source crops, 36 leaf material corrections, actual 56.440m four-bay route with 4 independent harvest states and actual menu Continue; 28.12\u201329.93 FPS median in 4 short rendered samples. Visual FAIL, no complete growth loop or physical Android test."
+      "review": "A32 canonical 10x25m first greenhouse bay replaces 2156 old instances and 5097 triangle faces; native actual 243 crop instances, closed-door collision, real sliding door, irrigation, harvest, pause, disk snapshot, actual menu Continue. Eco desktop 26.22-30.39 median FPS / 35.21-44.92ms p95 on five 45-frame samples. Visual FAIL; other 3 bays are proxies, remaining other architecture and physical mobile unqualified; prerequisite M1 not passed. A33 all four greenhouse bays replaced: 8624 old instances removed, 972 source crops, 36 leaf material corrections, actual 56.440m four-bay route with 4 independent harvest states and actual menu Continue; 28.12\u201329.93 FPS median in 4 short rendered samples. Visual FAIL, no complete growth loop or physical Android test. A35 actual grain warehouse 10x20m and drying slab native integration: 125.761m input route from greenhouse to 4 grain transfers, conservative ledger and actual Continue. Actual screenshot review exposed misdirected truss look_at, fixed and verified both exterior and interior render. Still visual FAIL, 24.29\u201330.20 FPS short desktop samples, mobile unknown."
     },
     {
       "id": "M4",
@@ -1139,9 +1142,12 @@
     {
       "id": "M5",
       "name": "Farm gameplay and simulation",
-      "status": "NOT_STARTED",
+      "status": "PARTIAL",
       "visual_scores": {},
-      "evidence": [],
+      "evidence": [
+        "qa/quality/M3/feedbank-a35/wide/route.json",
+        "qa/quality/M3/feedbank-a35/wide/resume.json"
+      ],
       "required_gameplay_tasks": [
         {
           "id": "P04",
@@ -1223,7 +1229,8 @@
           ],
           "review": "A16 wide desktop-at-20:9 proxy actual GUI click, responsive HUD, status and pause/resume. Physical Android controls and complete game UI still unqualified. A17 actual wide desktop control clicks start machine and pause freezes motor rotation; not physical Android. A18 true simultaneous native screen-touch events steer and throttle, actual GUI/POV/pause, wide desktop proxy only. A19 real native GUI transfer, save/load and pause/resume tested on wide desktop proxy."
         }
-      ]
+      ],
+      "review": "Real greenhouse and grain transfer interactions on canonical map; sample closed mass reconciliation, not full feed sufficiency or farming simulation. M1 still fails."
     },
     {
       "id": "M6",
@@ -1287,5 +1294,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "A34 real four-angle source/model inspection rejected all seven, no placeholder/denial response integrated. A33 native four-greenhouse functional route PASS, visual FAIL."
+  "last_checkpoint": "A35 real grain-bank traversal+transfer PASS and Continue verified; roof truss coordinate bug fixed through actual visual review. M1 FAIL, M2-M5 PARTIAL; M6/M7 not started."
 }

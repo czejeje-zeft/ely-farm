@@ -11,6 +11,7 @@ var sack_colliders:Dictionary={}
 var mats:Dictionary={}
 var placements:Array=[]
 var rendered:bool
+var estate_mode:bool=false
 var architecture:=Node3D.new()
 var storage:=Node3D.new()
 var props:=Node3D.new()
@@ -25,7 +26,8 @@ func build(has_render:bool)->void:
  mats["gravel"]=photo(Color("#b6b4a4"),"crop-a16/gravel_ground_01-diffuse.jpg","crop-a16/gravel_ground_01-nor_gl.jpg",.36)
  mats["steel"]=plain(Color("#88938c"),.65,.55);mats["dark"]=plain(Color("#35433d"),.72,.40);mats["yellow"]=plain(Color("#bfa043"),.84)
  var rib:=photo(Color("#bcc0b8"),"workshop-a17/materials/corrugated_iron-diffuse.jpg","workshop-a17/materials/corrugated_iron-nor_gl.jpg",.85);rib.metallic=.42;rib.roughness=.68;mats["rib"]=rib
- box(architecture,Vector3(32,.12,38),Vector3(0,-.06,0),mats.gravel,true)
+ if not estate_mode:box(architecture,Vector3(32,.12,38),Vector3(0,-.06,0),mats.gravel,true)
+ else:box(architecture,Vector3(9.8,.025,2.5),Vector3(0,.013,11.25),mats.gravel,false)
  box(architecture,Vector3(10,.14,20),Vector3(0,.07,0),mats.concrete,true)
  # A shallow ramp with proper continuous collider.
  ramp(architecture,Vector3(-2.2,.14,10),Vector3(2.2,.14,10),Vector3(2.2,.001,10.8),Vector3(-2.2,.001,10.8))
@@ -49,6 +51,10 @@ func build(has_render:bool)->void:
   var p:=PackedVector3Array([Vector3(-5,5.04,z),Vector3(5,5.04,z),Vector3(0,6.19,z)]);var su:=SurfaceTool.new();su.begin(Mesh.PRIMITIVE_TRIANGLES);su.set_material(mats.rib)
   for v in p:su.add_vertex(v)
   su.generate_normals();var n:=MeshInstance3D.new();n.mesh=su.commit();architecture.add_child(n)
+  if estate_mode:
+   var gable:=mats.rib.duplicate() as StandardMaterial3D;gable.cull_mode=BaseMaterial3D.CULL_DISABLED;n.material_override=gable
+ for z in [-10.,-6.,-2.,2.,6.,10.]:
+  if estate_mode:beam(architecture,Vector3(-4.85,4.99,z),Vector3(4.85,4.99,z),.105,mats.dark)
  # Two separated lines of sealed, nominal bulk cells. No physical grain loading assumed.
  for i in range(3):
   add_bin("rice-%d"%(i+1),-3.37,-5.65+i*4.1,-1.)
@@ -76,7 +82,7 @@ func box(p:Node3D,s:Vector3,pos:Vector3,mat:Material,collision:bool=false)->Mesh
   var body:=StaticBody3D.new();body.position=pos;var c:=CollisionShape3D.new();var shape:=BoxShape3D.new();shape.size=s;c.shape=shape;body.add_child(c);p.add_child(body)
  return n
 func beam(p:Node3D,a:Vector3,b:Vector3,width:float,mat:Material)->void:
- var v:=b-a;var n:=box(p,Vector3(width,width,v.length()),(a+b)*.5,mat);n.look_at(b,Vector3.UP)
+ var v:=b-a;var n:=box(p,Vector3(width,width,v.length()),(a+b)*.5,mat);n.look_at(p.to_global(b),Vector3.UP)
 func ramp(p:Node3D,a:Vector3,b:Vector3,c:Vector3,d:Vector3)->void:
  var st:=SurfaceTool.new();st.begin(Mesh.PRIMITIVE_TRIANGLES);st.set_material(mats.concrete)
  for pt in [a,b,c,a,c,d]:st.add_vertex(pt)
@@ -84,7 +90,10 @@ func ramp(p:Node3D,a:Vector3,b:Vector3,c:Vector3,d:Vector3)->void:
 func add_bin(id:String,x:float,z:float,s:float)->void:
  var node:=Node3D.new();node.name=id;storage.add_child(node);node.position=Vector3(x,.14,z)
  # Closed steel panel storage with external ribs and integral low service base.
- box(node,Vector3(2.38,2.60,3.85),Vector3(0,2.09,0),mats.steel,true)
+ var skin:Material=mats.steel
+ if estate_mode:
+  var panel:=mats.rib.duplicate() as StandardMaterial3D;panel.albedo_color=Color("#a8ada9");panel.roughness=.63;panel.metallic=.38;panel.normal_scale=.20;skin=panel
+ box(node,Vector3(2.38,2.60,3.85),Vector3(0,2.09,0),skin,true)
  # Visible converging hopper, feet, and outlet spout at actual scale; still conceptual.
  var hopper:=SurfaceTool.new();hopper.begin(Mesh.PRIMITIVE_TRIANGLES);hopper.set_material(mats.steel)
  var upper:=[Vector3(-1.18,.79,-1.91),Vector3(1.18,.79,-1.91),Vector3(1.18,.79,1.91),Vector3(-1.18,.79,1.91)]

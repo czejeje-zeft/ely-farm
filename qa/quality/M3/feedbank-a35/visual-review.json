@@ -1,0 +1,23 @@
+{
+  "status": "FAIL",
+  "type": "actual native route and separately verified material/geometry fixes",
+  "verified": [
+    "original full actual 125.761m traversal from greenhouse to grain warehouse and four transfers at 25kg each; rice and maize totals conserved",
+    "six sealed bulk bins and receiving/dispatch bag staging with responsive port labels",
+    "native Continue restored out-rice, out-maize, open rolling shutter and actor position",
+    "native visual inspection identified open gable plus protruding beams; isolated old farm root and diagnosed local-to-global look_at error in new grain builder; corrected beams and visible roof gaps",
+    "expanded exact previous roof overhang, removed 494 old merged faces, removed 42 dry-floor faces, rebuilt measured 30x10m drying slab; final normal estate exterior no rogue beams"
+  ],
+  "remaining": [
+    "grain warehouse materials flat and repetitive, labels jagged, simplistic stock handling",
+    "surrounding crop sprites and farm building proxies weak",
+    "24\u201330fps short native desktop samples only, not sustained or physical Android",
+    "headless ObjectDB leak warning on initial exit, needs profiling; no crash"
+  ],
+  "scores": {
+    "grain_interior": 4,
+    "grain_exterior": 4,
+    "grain_controls": 5
+  },
+  "physical_android": false
+}
