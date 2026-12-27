@@ -1,0 +1,12 @@
+{
+	"bank_triangles": 5340,
+	"bridge_y": 0.0399999916553497,
+	"collision_channels": 5,
+	"ditch_bed_y": -0.862462997436523,
+	"ditch_width_m": 2,
+	"frames": {},
+	"note": "Visual candidate; water depth reference not site surveyed; not flow hydrology or swimming simulation",
+	"planar_enabled": false,
+	"river_width_m": 20,
+	"water_surfaces": 6
+}

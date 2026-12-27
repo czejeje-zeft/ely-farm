@@ -16,6 +16,7 @@ var static_parts:Array[Node3D]=[]
 var courtyard_relief:ShaderMaterial
 var world_environment:Environment
 var main_gate:EstateGate
+var hydrography:Node3D
 var terrain_materials:Array[ShaderMaterial]=[]
 var material_audit:Dictionary={"glass":0,"wood":0,"stone":0,"plant_alpha":0,"planter_soil":0}
 
@@ -62,7 +63,7 @@ func build(progress:Callable)->void:
 	if "--lookdev-v9" in OS.get_cmdline_user_args():show_v9_exterior_candidate()
 	build_architecture_collisions()
 	build_fences()
-	if "--gate-smoke" in OS.get_cmdline_user_args() or "--gate-qa" in OS.get_cmdline_user_args() or "--gate-play" in OS.get_cmdline_user_args():
+	if "--gate-smoke" in OS.get_cmdline_user_args() or "--gate-qa" in OS.get_cmdline_user_args() or "--gate-play" in OS.get_cmdline_user_args() or "--water-qa" in OS.get_cmdline_user_args() or "--water-eco-qa" in OS.get_cmdline_user_args() or "--water-play" in OS.get_cmdline_user_args():
 		main_gate=EstateGate.new();main_gate.position=v(400,123,.04);add_child(main_gate)
 	progress.call("Placing livestock and farm machines…",0.55)
 	for typ in ["cow","sheep","hen","duck","goose","turkey"]:
@@ -121,11 +122,13 @@ func setup_environment()->void:
 	sun.shadow_enabled=quality>=2;sun.directional_shadow_max_distance=65.0;add_child(sun)
 
 func build_terrain()->void:
+	var hydro_trial:bool="--water-qa" in OS.get_cmdline_user_args() or "--water-eco-qa" in OS.get_cmdline_user_args() or "--water-play" in OS.get_cmdline_user_args()
 	var ground:=ShaderMaterial.new()
 	ground.shader=preload("res://estate_terrain.gdshader")
 	var texs:Dictionary={"ground_macro":WM+"ground-real.jpg","grass_detail":BASE+"terrain/lawn_v5_diff.jpg","grass_normal":BASE+"terrain/lawn_v5_normal.jpg","earth_detail":BASE+"terrain-scans/mud_forest/diffuse.jpg","earth_normal":BASE+"terrain-scans/mud_forest/nor_gl.jpg","earth_rough":BASE+"terrain-scans/mud_forest/rough.jpg","sparse_detail":BASE+"terrain-scans/sparse_grass/diffuse.jpg","sparse_normal":BASE+"terrain-scans/sparse_grass/nor_gl.jpg","leafy_detail":BASE+"terrain-scans/leafy_grass/diffuse.jpg","shade_map":WM+"canopy-shade.png","bed_mask":WM+"bed-material-mask.png","moss_detail":BASE+"courtyard-ground/Ground037/diffuse.jpg","moss_normal":BASE+"courtyard-ground/Ground037/nor_gl.jpg","moss_rough":BASE+"courtyard-ground/Ground037/rough.jpg"}
 	for k in texs:ground.set_shader_parameter(k,load(texs[k]))
 	ground.set_shader_parameter("contact_map",load(WM+"ground-contact.png"))
+	ground.set_shader_parameter("hydro_trial",hydro_trial)
 	ground.set_shader_parameter("contact_strength",.48 if soft_lookdev() else 0.0)
 	# Split the 400x250 canonical surface without any overlaps or gaps.
 	# A denser M1 courtyard patch samples real height maps at vertices;
@@ -141,7 +144,17 @@ func build_terrain()->void:
 	courtyard_relief.set_shader_parameter("relief_strength",.025 if quality>=2 else .012)
 	var tile:=plane_rect(108,16,38,50,.04,courtyard_relief)
 	tile.name="Rev07_M1_CourtyardRelief";(tile.mesh as PlaneMesh).subdivide_width=95;(tile.mesh as PlaneMesh).subdivide_depth=125
-	collider(-10,-10,438,270,.26,-.22)
+	if hydro_trial:
+		# Split only the ground collision surface, exclude the precise ditch cells.
+		var xs:Array=[-10,1,3,397,399,427]
+		var zs:Array=[-10,1,3,120,126,247,249,260]
+		for ix in range(xs.size()-1):
+			for iz in range(zs.size()-1):
+				var x0:float=xs[ix];var x1:float=xs[ix+1];var z0:float=zs[iz];var z1:float=zs[iz+1]
+				var x:float=(x0+x1)*.5;var z:float=(z0+z1)*.5
+				var iscut:bool=(x>1 and x<399 and (z>1 and z<3 or z>247 and z<249)) or (x>1 and x<3 and z>3 and z<247) or (x>397 and x<399 and (z>3 and z<120 or z>126 and z<247))
+				if not iscut:collider(x0,z0,x1-x0,z1-z0,.26,-.22)
+	else:collider(-10,-10,438,270,.26,-.22)
 	var outside:=make_mat(Color("#c4d0a6"));outside.albedo_texture=load(WM+"surround.jpg");outside.uv1_scale=Vector3(9,9,1);outside.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	plane_rect(-650,-500,650,1250,-.10,outside)
 	plane_rect(0,-500,427,500,-.10,outside)
@@ -153,16 +166,27 @@ func build_terrain()->void:
 	var shoulder:=make_mat(Color("#b7b39b"))
 	plane_rect(416,-150,6,550,.01,road)
 	plane_rect(415,-150,1,550,.015,shoulder);plane_rect(422,-150,1,550,.015,shoulder)
-	plane_rect(400,120,16,6,.07,make_mat(Color("#a29b7c")))
-	var water:=make_mat(Color("#407877"),.31)
-	water.normal_enabled=true;water.normal_texture=load(WM+"water-normal.png");water.normal_scale=.3;water.uv1_scale=Vector3(6,70,1)
-	plane_rect(427,-500,20,1250,-.08,water).name="River_20m"
-	# Perimeter ditch width 2m, gate crossing preserved.
-	var ditch:=make_mat(Color("#4c8580"),.31)
-	for r in [[1,1,398,2],[1,247,398,2],[1,3,2,244],[397,3,2,117],[397,126,2,121]]:
-		plane_rect(r[0],r[1],r[2],r[3],.075,ditch)
-	for r in [[3,3,394,2],[3,245,394,2],[3,5,2,240],[395,5,2,115],[395,126,2,119]]:
-		box_visual(r[0],r[1],r[2],r[3],.22,.04,verge)
+	var crossing:=make_mat(Color("#a29b7c"))
+	if hydro_trial:
+		crossing.albedo_color=Color("#a8a18d");crossing.albedo_texture=load(BASE+"courtyard-ground/Ground037/diffuse.jpg")
+		crossing.normal_enabled=true;crossing.normal_texture=load(BASE+"courtyard-ground/Ground037/nor_gl.jpg")
+		crossing.uv1_scale=Vector3(8,3,1)
+		verge.albedo_color=Color("#c2c2b9");verge.albedo_texture=load(BASE+"terrain/lawn_v5_diff.jpg");verge.uv1_scale=Vector3(8,100,1)
+	plane_rect(400,120,16,6,.07,crossing)
+	if hydro_trial:
+		hydrography=load("res://estate_hydrography.gd").new()
+		add_child(hydrography)
+		hydrography.build(self,"--water-qa" in OS.get_cmdline_user_args())
+	else:
+		var water:=make_mat(Color("#407877"),.31)
+		water.normal_enabled=true;water.normal_texture=load(WM+"water-normal.png");water.normal_scale=.3;water.uv1_scale=Vector3(6,70,1)
+		plane_rect(427,-500,20,1250,-.08,water).name="River_20m"
+		# Perimeter ditch width 2m, gate crossing preserved.
+		var ditch:=make_mat(Color("#4c8580"),.31)
+		for r in [[1,1,398,2],[1,247,398,2],[1,3,2,244],[397,3,2,117],[397,126,2,121]]:
+			plane_rect(r[0],r[1],r[2],r[3],.075,ditch)
+		for r in [[3,3,394,2],[3,245,394,2],[3,5,2,240],[395,5,2,115],[395,126,2,119]]:
+			box_visual(r[0],r[1],r[2],r[3],.22,.04,verge)
 	for z in range(-146,400,12):
 		plane_rect(418.93,float(z),.14,5,.028,shoulder)
 
@@ -337,7 +361,7 @@ func fence_segment(a:Vector3,b:Vector3,posts:Array[Transform3D],rails:Array[Tran
 		var p0:=a+d*t0;var p1:=a+d*t1;var mid:=(p0+p1)*.5
 		if gap and absf(mid.z+2.0)<4.0:continue
 		var angle:=atan2(-d.z,d.x)
-		var basis:=Basis(Vector3.UP,angle).scaled(Vector3(p0.distance_to(p1),.055,.055))
+		var basis:=Basis(Vector3.UP,angle).scaled_local(Vector3(p0.distance_to(p1),.055,.055))
 		for h in [.49,1.05]:rails.append(Transform3D(basis,mid+Vector3.UP*h))
 
 func multi_mesh(mesh:Mesh,transforms:Array[Transform3D],mat:Material=null)->MultiMeshInstance3D:
@@ -350,17 +374,56 @@ func multi_mesh(mesh:Mesh,transforms:Array[Transform3D],mat:Material=null)->Mult
 
 func build_fences()->void:
 	var posts:Array[Transform3D]=[];var rails:Array[Transform3D]=[]
-	var corners:=[v(0,0),v(400,0),v(400,250),v(0,250)]
-	for i in range(4):fence_segment(corners[i],corners[(i+1)%4],posts,rails,i==1)
+	if is_instance_valid(hydrography):
+		build_wire_perimeter()
+	else:
+		var corners:=[v(0,0),v(400,0),v(400,250),v(0,250)]
+		for i in range(4):fence_segment(corners[i],corners[(i+1)%4],posts,rails,i==1)
 	for key in ["sapi","domba","ayam","kalkun","itik","angsa","isolation"]:
 		var r:Array=plan["zones"][key]
 		var xy:=[v(r[0],r[1]),v(r[0]+r[2],r[1]),v(r[0]+r[2],r[1]+r[3]),v(r[0],r[1]+r[3])]
 		for i in range(4):fence_segment(xy[i],xy[(i+1)%4],posts,rails)
 	var cube:=BoxMesh.new();cube.size=Vector3.ONE
 	multi_mesh(cube,posts,make_mat(Color("#657365")));multi_mesh(cube,rails,make_mat(Color("#91998c")))
-	# Outer fence collision with exact gate at z 119–127.
+	# Outer fence collision with exact gate at z 119-127.
 	collider(-.12,0,.24,250,1.2);collider(0,-.12,400,.24,1.2);collider(0,249.88,400,.24,1.2)
 	collider(399.88,0,.24,119,1.2);collider(399.88,127,.24,123,1.2)
+
+func build_wire_perimeter()->void:
+	var panels:Array[Transform3D]=[];var posts:Array[Transform3D]=[];var braces:Array[Transform3D]=[]
+	var segments:Array=[[v(0,0),v(400,0)],[v(400,0),v(400,119)],[v(400,127),v(400,250)],[v(400,250),v(0,250)],[v(0,250),v(0,0)]]
+	for pair in segments:
+		var a:Vector3=pair[0];var b:Vector3=pair[1];var delta:=b-a
+		var n:=ceili(delta.length()/5.0);var angle:=atan2(-delta.z,delta.x)
+		var rot:=Basis(Vector3.UP,angle)
+		for k in range(n+1):
+			var p:=a+delta*float(k)/n
+			posts.append(Transform3D(Basis.IDENTITY.scaled(Vector3(.10,1.61,.10)),p+Vector3.UP*.80))
+		for k in range(n):
+			var p0:=a+delta*float(k)/n;var p1:=a+delta*float(k+1)/n;var mid:=(p0+p1)*.5
+			var span:=p0.distance_to(p1)
+			panels.append(Transform3D(rot.scaled_local(Vector3(span/5.0,1,1)),mid+Vector3.UP*.80))
+			for h in [.145,1.455]:
+				braces.append(Transform3D(rot.scaled_local(Vector3(span,.033,.033)),mid+Vector3.UP*h))
+	# Generate an alpha-masked galvanized wire swatch in the correct panel ratio.
+	var im:=Image.create(1024,256,true,Image.FORMAT_RGBA8)
+	for y in range(256):
+		for x in range(1024):
+			var u:float=(float(x)+.5)/1024.0*5.0
+			var v0:float=(float(y)+.5)/256.0*1.30
+			var d1:float=absf(fposmod(u+v0,.125)-.0625)
+			var d2:float=absf(fposmod(u-v0,.125)-.0625)
+			var coverage:float=1.0-smoothstep(.002,.007,minf(d1,d2))
+			im.set_pixel(x,y,Color(.58,.61,.60,coverage))
+	im.generate_mipmaps()
+	var wire:=make_mat(Color.WHITE,.57);wire.albedo_texture=ImageTexture.create_from_image(im);wire.metallic=.65
+	wire.transparency=BaseMaterial3D.TRANSPARENCY_ALPHA_SCISSOR;wire.alpha_scissor_threshold=.30;wire.cull_mode=BaseMaterial3D.CULL_DISABLED
+	wire.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
+	var quad:=QuadMesh.new();quad.size=Vector2(5,1.30)
+	var cube:=BoxMesh.new();cube.size=Vector3.ONE
+	var steel:=make_mat(Color("#536062"),.56);steel.metallic=.6
+	multi_mesh(cube,posts,steel);multi_mesh(cube,braces,steel)
+	var mm:=multi_mesh(quad,panels,wire);mm.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 
 func parts(node:Node,parent_transform:Transform3D,output:Array)->void:
 	var t:=parent_transform

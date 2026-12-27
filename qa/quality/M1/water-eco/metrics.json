@@ -1,0 +1,63 @@
+{
+  "bank_triangles": 5340,
+  "bridge_y": 0.0399999916553497,
+  "collision_channels": 5,
+  "ditch_bed_y": -0.862462997436523,
+  "ditch_width_m": 2,
+  "frames": {
+    "ditch-bank": {
+      "coarse_grass_tufts": 1214,
+      "draw_calls": 105.0,
+      "far_grass_tufts": 880,
+      "fine_grass_tufts": 947,
+      "fps_mean": 30.019612813705,
+      "mid_grass_tufts": 276,
+      "near_grass_tufts": 407,
+      "near_trees": 0,
+      "primitives": 452347.0,
+      "render_scale": 0.75
+    },
+    "gate-approach": {
+      "coarse_grass_tufts": 1256,
+      "draw_calls": 93.0,
+      "far_grass_tufts": 1086,
+      "fine_grass_tufts": 102,
+      "fps_mean": 29.9929016799357,
+      "mid_grass_tufts": 192,
+      "near_grass_tufts": 15,
+      "near_trees": 0,
+      "primitives": 132560.0,
+      "render_scale": 0.75
+    },
+    "river-bank": {
+      "coarse_grass_tufts": 370,
+      "draw_calls": 62.0,
+      "far_grass_tufts": 222,
+      "fine_grass_tufts": 575,
+      "fps_mean": 29.993781289346,
+      "mid_grass_tufts": 100,
+      "near_grass_tufts": 274,
+      "near_trees": 0,
+      "primitives": 259541.0,
+      "render_scale": 0.75
+    },
+    "water-close": {
+      "coarse_grass_tufts": 773,
+      "draw_calls": 149.0,
+      "far_grass_tufts": 798,
+      "fine_grass_tufts": 456,
+      "fps_mean": 30.0016200874847,
+      "mid_grass_tufts": 148,
+      "near_grass_tufts": 189,
+      "near_trees": 0,
+      "primitives": 265201.0,
+      "render_scale": 0.75
+    }
+  },
+  "note": "Visual candidate; water depth reference not site surveyed; not flow hydrology or swimming simulation",
+  "planar_enabled": false,
+  "river_width_m": 20,
+  "water_surfaces": 6,
+  "water_roi_motion_mean_abs_rgb_255": 2.010660173160173,
+  "water_roi_changed_fraction": 0.22548701298701299
+}

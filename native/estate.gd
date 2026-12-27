@@ -27,7 +27,7 @@ var interaction_button:Button
 func _ready()->void:
 	var started:=Time.get_ticks_msec()
 	var args:=OS.get_cmdline_user_args()
-	lookdev_mode="--avatar-qa" in args or "--avatar-smoke" in args or "--gate-qa" in args or "--gate-smoke" in args or "--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--lookdev-climate" in args or "--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
+	lookdev_mode="--water-qa" in args or "--water-eco-qa" in args or "--avatar-qa" in args or "--avatar-smoke" in args or "--gate-qa" in args or "--gate-smoke" in args or "--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--lookdev-climate" in args or "--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
 	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args or "--lookdev-climate" in args or "--lookdev-lawn" in args or "--gate-qa" in args) else 0
 	make_loading()
 	geometry=EstateGeometry.new()
@@ -100,6 +100,8 @@ func _ready()->void:
 		get_tree().quit(0)
 	elif "--world-qa" in args:
 		await world_qa()
+	elif "--water-qa" in args or "--water-eco-qa" in args:
+		await water_lookdev("--water-qa" in args)
 	elif "--avatar-qa" in args or "--avatar-smoke" in args:
 		await avatar_lookdev("--avatar-qa" in args)
 	elif "--gate-smoke" in args or "--gate-qa" in args:
@@ -492,3 +494,41 @@ func avatar_lookdev(rendered:bool)->void:
 	f.store_string(JSON.stringify(result,"	"));f.close()
 	print("AVATAR_CONTROLLER_FLOW_OK ",JSON.stringify(result))
 	get_tree().quit()
+
+
+func water_lookdev(planar:bool)->void:
+	assert(is_instance_valid(geometry.hydrography))
+	var h:Node3D=geometry.hydrography
+	var dir:=ProjectSettings.globalize_path("res://../qa/quality/M1/water-"+("planar" if planar else "eco"))
+	DirAccess.make_dir_recursive_absolute(dir)
+	# Prove actual recessed surface with a downward physics ray.
+	for i in range(4):await get_tree().physics_frame
+	var space:=get_world_3d().direct_space_state
+	var ray:=PhysicsRayQueryParameters3D.create(geometry.v(398,112,2),geometry.v(398,112,-2),1)
+	var hit:=space.intersect_ray(ray)
+	assert(not hit.is_empty())
+	var bed:Vector3=hit["position"]
+	assert(bed.y<-.5,"ditch must not have old flat collision")
+	var bridge_ray:=PhysicsRayQueryParameters3D.create(geometry.v(398,123,2),geometry.v(398,123,-2),1)
+	var bridge_hit:=space.intersect_ray(bridge_ray)
+	assert(not bridge_hit.is_empty() and bridge_hit.position.y>.0,"gate crossing must remain solid")
+	var camera:=Camera3D.new();camera.fov=62;camera.near=.04;camera.far=1000;add_child(camera)
+	camera.make_current();hud.hide()
+	var metrics:Dictionary={}
+	if DisplayServer.get_name()!="headless":
+		for p in [["ditch-bank",Vector3(393.8,1.2,113.5),Vector3(398,-.30,109)],["gate-approach",Vector3(391.5,1.65,123.0),Vector3(400,.70,123)],["water-close",Vector3(398.2,.22,114.8),Vector3(398.15,-.43,108)],["river-bank",Vector3(424,1.35,119),Vector3(437,-.42,113)]]:
+			var pos:Vector3=p[1];var tgt:Vector3=p[2]
+			camera.position=geometry.v(pos.x,pos.z,pos.y);camera.look_at(geometry.v(tgt.x,tgt.z,tgt.y))
+			player.position=geometry.v(pos.x,pos.z,.08);grass.rebuild();geometry.foliage.update_near(true)
+			await capture_world_frame(dir,p[0],metrics)
+			if p[0]=="water-close":
+				await get_tree().create_timer(.8).timeout
+				await RenderingServer.frame_post_draw
+				assert(get_viewport().get_texture().get_image().save_png(dir+"/water-close-later.png")==OK)
+		if planar:
+			var mirror:Image=h.reflection.get_texture().get_image()
+			assert(mirror.get_width()>0 and mirror.get_height()>0)
+			assert(mirror.save_png(dir+"/actual-mirror-viewport.png")==OK)
+	var result:Dictionary={"ditch_width_m":2,"river_width_m":20,"ditch_bed_y":bed.y,"bridge_y":bridge_hit.position.y,"bank_triangles":h.bank_triangles,"collision_channels":h.bank_colliders,"water_surfaces":h.surface_count,"planar_enabled":planar,"frames":metrics,"note":"Visual candidate; water depth reference not site surveyed; not flow hydrology or swimming simulation"}
+	var f:=FileAccess.open(dir+"/metrics.json",FileAccess.WRITE);f.store_string(JSON.stringify(result,"	"));f.close()
+	print("HYDRO_REVIEW_REQUIRED ",JSON.stringify(result));get_tree().quit()

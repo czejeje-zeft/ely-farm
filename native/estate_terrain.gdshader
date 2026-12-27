@@ -14,6 +14,7 @@ uniform sampler2D bed_mask : filter_linear_mipmap;
 uniform sampler2D contact_map : filter_linear_mipmap;
 uniform float contact_strength=0.0;
 uniform float wetness=0.0;
+uniform bool hydro_trial=false;
 uniform sampler2D moss_detail : source_color, repeat_enable, filter_linear_mipmap;
 uniform sampler2D moss_normal : hint_normal, repeat_enable, filter_linear_mipmap;
 uniform sampler2D moss_rough : repeat_enable, filter_linear_mipmap;
@@ -47,6 +48,13 @@ float n2(vec2 p){
 }
 void fragment(){
     vec2 p=world_pos.xz;
+    if(hydro_trial){
+        vec2 q=p+vec2(200.0,125.0);
+        bool edge_x=q.x>1.0&&q.x<399.0&&(q.y>1.0&&q.y<3.0||q.y>247.0&&q.y<249.0);
+        bool edge_w=q.x>1.0&&q.x<3.0&&q.y>3.0&&q.y<247.0;
+        bool edge_e=q.x>397.0&&q.x<399.0&&(q.y>3.0&&q.y<120.0||q.y>126.0&&q.y<247.0);
+        if(edge_x||edge_w||edge_e)discard;
+    }
     vec2 uv=clamp((p+vec2(200.0,125.0))/vec2(400.0,250.0),vec2(0.0),vec2(1.0));
     vec3 macro=texture(ground_macro,uv).rgb;
     // Preserve the brown road/plot boundaries but replace the colored raster

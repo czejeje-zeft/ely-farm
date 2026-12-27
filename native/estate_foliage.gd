@@ -55,7 +55,7 @@ func add_card(x:float,z:float,h:float,crown:float,rot:float,typ:int,eligible:boo
 	var position:=Vector3(x-200,.04,z-125)
 	var entry:Dictionary={"position":position,"height":h,"crown":crown,"rot":rot,"typ":typ,"id":id,"idx":idx,"poses":[]}
 	for q in range(2):
-		var b:=Basis(Vector3.UP,rot+q*PI*.5).scaled(Vector3(crown*2.3,h,1))
+		var b:=Basis(Vector3.UP,rot+q*PI*.5).scaled_local(Vector3(crown*2.3,h,1))
 		var tf:=Transform3D(b,position+Vector3.UP*h*.5)
 		poses.append(tf);entry["poses"].append(tf)
 	if eligible:candidates.append(entry)

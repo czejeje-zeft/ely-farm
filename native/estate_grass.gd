@@ -15,9 +15,11 @@ var mask:Image
 var near_count:int=0
 var middle_count:int=0
 var lawn_trial:bool=false
+var bank_trial:bool=false
 
 func _ready()->void:
-	lawn_trial="--lookdev-lawn" in OS.get_cmdline_user_args() or "--lookdev-lawn-eco" in OS.get_cmdline_user_args()
+	bank_trial="--water-qa" in OS.get_cmdline_user_args() or "--water-eco-qa" in OS.get_cmdline_user_args() or "--water-play" in OS.get_cmdline_user_args()
+	lawn_trial=bank_trial or "--lookdev-lawn" in OS.get_cmdline_user_args() or "--lookdev-lawn-eco" in OS.get_cmdline_user_args()
 	var texture:Texture2D=load("res://assets/generated/world/vegetation-mask.png")
 	mask=texture.get_image()
 	if mask.is_compressed():mask.decompress()
@@ -114,6 +116,16 @@ func _process(_delta:float)->void:
 	if is_instance_valid(player) and player.position.distance_to(old_pos)>1.0:rebuild()
 
 func vegetated(x:float,z:float)->bool:
+	if bank_trial:
+		var cx:=x+200.0;var cz:=z+125.0
+		# No grass in depth or on gateway/road; rooted lip and verge only.
+		if cx>1 and cx<399 and (cz>1 and cz<3 or cz>247 and cz<249):return false
+		if cx>1 and cx<3 and cz>3 and cz<247:return false
+		if cx>397 and cx<399 and (cz>3 and cz<120 or cz>126 and cz<247):return false
+		if cx>395.1 and cx<400 and cz>4 and cz<246 and not (cz>118.6 and cz<127.4):return true
+		if cx>=3.12 and cx<5.1 and cz>3.2 and cz<246.8:return true
+		if cx>3.3 and cx<396.7 and (cz>3.1 and cz<5.1 or cz>244.9 and cz<246.9):return true
+		if cx>423.1 and cx<426.8 and cz>-150 and cz<400:return true
 	var u:=(x+200.0)/400.0;var v:=(z+125.0)/250.0
 	if u<=0.0 or u>=1.0 or v<=0.0 or v>=1.0:return false
 	return mask.get_pixel(clampi(int(u*mask.get_width()),0,mask.get_width()-1),clampi(int(v*mask.get_height()),0,mask.get_height()-1)).r>.5
