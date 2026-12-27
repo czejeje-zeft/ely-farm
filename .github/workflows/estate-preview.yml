@@ -1,0 +1,92 @@
+name: Estate WebGL preview
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/estate-preview.yml'
+permissions:
+  contents: read
+jobs:
+  screenshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - view: estate
+            upgrade: none
+          - view: house
+            upgrade: house
+          - view: energy
+            upgrade: solar
+          - view: feed
+            upgrade: straw
+          - view: garden
+            upgrade: greenhouse
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Playwright Chromium
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Render real estate view
+        env:
+          VIEW: ${{ matrix.view }}
+          UPGRADE: ${{ matrix.upgrade }}
+        run: |
+          mkdir -p ci-preview
+          node <<'JS'
+          const {chromium} = require('playwright');
+          const {spawn} = require('child_process');
+          const fs = require('fs');
+          (async () => {
+            const server=spawn('python3',['-m','http.server','8772','--bind','127.0.0.1','--directory','dist'],{stdio:'ignore'});
+            const view=process.env.VIEW, upgrade=process.env.UPGRADE;
+            const report={view,upgrade,errors:[],failedRequests:[],notes:'Actual WebGL2 software-rendered browser screenshot on GitHub runner, not physical Android or a realism certification'};
+            let browser;
+            const save=()=>fs.writeFileSync('ci-preview/'+view+'.json',JSON.stringify(report,null,2));
+            try {
+              await new Promise(r=>setTimeout(r,1000));
+              browser=await chromium.launch({headless:true,args:['--disable-dev-shm-usage','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+              const page=await browser.newPage({viewport:{width:640,height:480},deviceScaleFactor:1});
+              page.on('pageerror',e=>report.errors.push(String(e)));
+              page.on('console',m=>{if(m.type()==='error')report.errors.push(m.text());});
+              page.on('response',r=>{if(r.status()>=400)report.failedRequests.push({status:r.status(),url:r.url()});});
+              await page.goto('http://127.0.0.1:8772/?manual=1&upgrade='+encodeURIComponent(upgrade),{waitUntil:'domcontentloaded',timeout:120000});
+              await page.waitForFunction(()=>!!window.estate,{},{timeout:180000});
+              report.initial=await page.evaluate(()=>({software:estate.software,revision:estate.revision,points:estate.plan.points.length,groups:Object.keys(estate.upgradeState?.groups??{})}));
+              save();
+              if(report.initial.software)throw Error('WebGL unavailable');
+              await page.evaluate(({view,upgrade})=>{
+                estate.setView(view);
+                if(upgrade!=='none')estate.upgradeState.update(performance.now()+1000,estate.camera.position,estate.controls.target);
+              },{view,upgrade});
+              if(upgrade!=='none'){
+                await page.waitForFunction(name=>['loaded','failed'].includes(estate.upgradeState.groups[name].status),upgrade,{timeout:180000});
+                report.asset=await page.evaluate(name=>{
+                  const e=estate.upgradeState.groups[name];return {status:e.status,count:e.count,source:e.source,error:e.error,removed:e.replacedTriangles}
+                },upgrade);save();
+                if(report.asset.status!=='loaded')throw Error('Upgrade failed: '+report.asset.error);
+              }
+              // Manual rendering uses the exact production scene and camera view, avoiding an infinite software-rendered animation loop.
+              await page.evaluate(()=>{estate.renderFrame()});
+              report.frame=await page.evaluate(()=>({title:document.getElementById('infoTitle').textContent,glError:estate.renderer.getContext().getError(),calls:estate.renderer.info.render.calls,triangles:estate.renderer.info.render.triangles}));
+              await page.screenshot({path:'ci-preview/'+view+'.png',timeout:240000});
+              save();
+              if(report.frame.glError||report.errors.length||report.failedRequests.length)throw Error('Renderer or resource errors detected');
+            } catch(e){report.error=String(e);save();console.error(e);process.exitCode=1;}
+            finally{if(browser)await browser.close();server.kill()}
+          })();
+          JS
+      - name: Publish screenshot and verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: estate-${{ matrix.view }}
+          path: ci-preview/
+          if-no-files-found: warn
+          retention-days: 7
