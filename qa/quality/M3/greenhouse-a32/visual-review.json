@@ -1,0 +1,24 @@
+{
+  "status": "FAIL",
+  "type": "actual screenshots, subjectively reviewed",
+  "verified": [
+    "one of four 10x25m canonical bays has actual source modeled plants and more detailed structure",
+    "2156 proxy instances (one quarter of 8624) removed using source transform rather than dummy renderer readback; 5097 merged triangles removed",
+    "243 cultivated plant instances, physical sliding entrance blocks body until opened, functional valve, harvest exactly one basket",
+    "pause holds moisture, disk data and actual menu Continue restored harvest, valve, door, position"
+  ],
+  "remaining": [
+    "plant brightness too neon and leaf detail still synthetic at close view",
+    "roof film and metal trusses need physical material and lighting refinement",
+    "adjacent three greenhouse bays remain old proxies",
+    "old outdoor crop sprites and dead landscape visible through glass",
+    "mobile performance and long duration not qualified"
+  ],
+  "visual_scores": {
+    "exterior": 4,
+    "cultivation_beds": 5,
+    "leaf_realism": 4,
+    "roof_and_steel": 4
+  },
+  "physical_android": false
+}

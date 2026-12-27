@@ -1,0 +1,141 @@
+{
+	"after": 0.277891999999997,
+	"closed_door_blocked_at_z": 12.88303565979,
+	"harvest": {
+		"basket_lettuce": 1,
+		"harvested": true,
+		"version": 1
+	},
+	"limitations": "one real functional bay; remaining three original proxies, not visual acceptance",
+	"moisture_before": 0.259411999999999,
+	"persisted_snapshot": {
+		"front": {
+			"open": true,
+			"version": 1.0
+		},
+		"harvest": {
+			"basket_lettuce": 1.0,
+			"harvested": true,
+			"version": 1.0
+		},
+		"rear": {
+			"open": false,
+			"version": 1.0
+		},
+		"valve": {
+			"active": false,
+			"moisture": 0.277017999999996,
+			"version": 1.0
+		},
+		"version": 1.0
+	},
+	"physical_android": false,
+	"real_route": [
+		{
+			"actual_input_frames": 25,
+			"actual_plan": [
+				75.25,
+				100.988117218018
+			],
+			"actual_travel_m": 0.574538781773299,
+			"error_m": 0.0618820190429688,
+			"label": "front-clear",
+			"target_plan": [
+				75.25,
+				101.049999237061
+			]
+		},
+		{
+			"actual_input_frames": 75,
+			"actual_plan": [
+				75.0131378173828,
+				99.2232036590576
+			],
+			"actual_travel_m": 1.75586032681167,
+			"error_m": 0.0645548105239868,
+			"label": "front entrance",
+			"target_plan": [
+				75.0,
+				99.1599998474121
+			]
+		},
+		{
+			"actual_input_frames": 7,
+			"actual_plan": [
+				75.1302185058594,
+				99.1011219024658
+			],
+			"actual_travel_m": 0.14674215298146,
+			"error_m": 0.0713565349578857,
+			"label": "valve approach",
+			"target_plan": [
+				75.1800003051758,
+				99.0499992370605
+			]
+		},
+		{
+			"actual_input_frames": 57,
+			"actual_plan": [
+				75.1207275390625,
+				97.723653793335
+			],
+			"actual_travel_m": 1.34167184261605,
+			"error_m": 0.0736577361822128,
+			"label": "crop approach",
+			"target_plan": [
+				75.120002746582,
+				97.6499996185303
+			]
+		},
+		{
+			"actual_input_frames": 11,
+			"actual_plan": [
+				75.0346374511719,
+				97.9752979278564
+			],
+			"actual_travel_m": 0.23660425003618,
+			"error_m": 0.0823409929871559,
+			"label": "aisle",
+			"target_plan": [
+				75.0,
+				98.0499992370605
+			]
+		},
+		{
+			"actual_input_frames": 431,
+			"actual_plan": [
+				75.0003051757813,
+				87.5596122741699
+			],
+			"actual_travel_m": 10.3808396360837,
+			"error_m": 0.0596130564808846,
+			"label": "middle aisle",
+			"target_plan": [
+				75.0,
+				87.5
+			]
+		}
+	],
+	"rendered": false,
+	"renders": [],
+	"replacement": {
+		"affected_nodes": 24,
+		"rect": [
+			69.6500015258789,
+			74.6500015258789,
+			10.6999998092651,
+			25.7000007629395
+		],
+		"removed_instances": 2156,
+		"removed_triangles": 5097,
+		"retained_instances": 6468,
+		"retained_triangles": 11911
+	},
+	"source_plant_instances": 0,
+	"world_footprint": [
+		70.0,
+		75.0,
+		10.0,
+		25.0
+	]
+}

@@ -1001,9 +1001,18 @@
     {
       "id": "M3",
       "name": "Furnished architecture",
-      "status": "NOT_STARTED",
-      "visual_scores": {},
-      "evidence": [],
+      "status": "PARTIAL",
+      "visual_scores": {
+        "greenhouse_exterior": 4,
+        "greenhouse_beds": 5,
+        "greenhouse_leaf_realism": 4,
+        "greenhouse_steel_roof": 4
+      },
+      "evidence": [
+        "qa/quality/M3/greenhouse-a32/wide/route.json",
+        "qa/quality/M3/greenhouse-a32/wide/resume.json",
+        "qa/quality/M3/greenhouse-a32/visual-review.json"
+      ],
       "required_gameplay_tasks": [
         {
           "id": "P03",
@@ -1028,7 +1037,8 @@
           "task": "Door and room spatial audio foundations",
           "status": "NOT_STARTED"
         }
-      ]
+      ],
+      "review": "A32 canonical 10x25m first greenhouse bay replaces 2156 old instances and 5097 triangle faces; native actual 243 crop instances, closed-door collision, real sliding door, irrigation, harvest, pause, disk snapshot, actual menu Continue. Eco desktop 26.22-30.39 median FPS / 35.21-44.92ms p95 on five 45-frame samples. Visual FAIL; other 3 bays are proxies, remaining other architecture and physical mobile unqualified; prerequisite M1 not passed."
     },
     {
       "id": "M4",
@@ -1270,5 +1280,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "A31 six actual rendered iterations, road/forest/grass and river-lip improvements, visual FAIL. A30 native lean build and full map route passed technical checks; M1 remains FAIL."
+  "last_checkpoint": "A32 first canonical greenhouse bay actual native input and menu Continue technical PASS, visual FAIL. M1 FAIL, M2/M3 PARTIAL, remaining gates not passed."
 }

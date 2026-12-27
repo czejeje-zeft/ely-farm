@@ -23,6 +23,7 @@ var beds:Array[Dictionary]=[]
 var plant_instances:int=0
 var plant_batches:int=0
 var rng:=RandomNumberGenerator.new()
+var estate_mode:bool=false
 func mat(col:Color,rough:float=.85,metal:float=0.0)->StandardMaterial3D:
  var m:=StandardMaterial3D.new();m.albedo_color=col;m.roughness=rough;m.metallic=metal;return m
 func photo(col:Color,base:String,norm:String,scale:float)->StandardMaterial3D:
@@ -43,10 +44,13 @@ func build(with_plants:bool)->void:
  crops=Node3D.new();crops.name="CropInstances";add_child(crops)
  # True foundations and paths, no full opaque floating slab blocking garden view.
  var turf:=photo(Color("#a1aa8c"),"terrain/lawn_v5_diff.jpg","terrain/lawn_v5_normal.jpg",.62)
- body_box(self,Vector3(40,.12,48),Vector3(0,-.06,0),turf)
+ if not estate_mode:body_box(self,Vector3(40,.12,48),Vector3(0,-.06,0),turf)
  # Gravel working apron only around access and service edges, not the whole landscape.
- for x in [-5.85,5.85]:box_visual(frame,Vector3(1.65,.025,27),Vector3(x,.013,0),gravel)
- for z in [-14.35,14.35]:box_visual(frame,Vector3(12.0,.025,3.7),Vector3(0,.013,z),gravel)
+ if estate_mode:
+  box_visual(frame,Vector3(10.,.025,2.5),Vector3(0,.013,13.75),gravel)
+ else:
+  for x in [-5.85,5.85]:box_visual(frame,Vector3(1.65,.025,27),Vector3(x,.013,0),gravel)
+  for z in [-14.35,14.35]:box_visual(frame,Vector3(12.0,.025,3.7),Vector3(0,.013,z),gravel)
  body_box(self,Vector3(10,.12,25),Vector3(0,.06,0),foundation)
  for sign in [-1.0,1.0]:
   var a:=Vector3(-.90,.12,sign*12.50);var b:=Vector3(.90,.12,sign*12.50);var c:=Vector3(.90,.001,sign*13.25);var d:=Vector3(-.90,.001,sign*13.25)

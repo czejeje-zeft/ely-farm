@@ -68,3 +68,6 @@ qa/quality/M2/estate-a30/*-local.txt
 
 # A31 actual visual captures; JPEG evidence retained.
 qa/quality/M2/landscape-a31/**/*.png
+
+# A32 actual greenhouse PNG originals local.
+qa/quality/M3/greenhouse-a32/**/*.png

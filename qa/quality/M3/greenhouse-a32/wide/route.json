@@ -1,0 +1,192 @@
+{
+	"after": 0.277417999999997,
+	"closed_door_blocked_at_z": 12.88303565979,
+	"harvest": {
+		"basket_lettuce": 1,
+		"harvested": true,
+		"version": 1
+	},
+	"limitations": "one real functional bay; remaining three original proxies, not visual acceptance",
+	"moisture_before": 0.258937999999999,
+	"persisted_snapshot": {
+		"front": {
+			"open": true,
+			"version": 1.0
+		},
+		"harvest": {
+			"basket_lettuce": 1.0,
+			"harvested": true,
+			"version": 1.0
+		},
+		"rear": {
+			"open": false,
+			"version": 1.0
+		},
+		"valve": {
+			"active": false,
+			"moisture": 0.275889999999995,
+			"version": 1.0
+		},
+		"version": 1.0
+	},
+	"physical_android": false,
+	"real_route": [
+		{
+			"actual_input_frames": 25,
+			"actual_plan": [
+				75.25,
+				100.988117218018
+			],
+			"actual_travel_m": 0.574538781773299,
+			"error_m": 0.0618820190429688,
+			"label": "front-clear",
+			"target_plan": [
+				75.25,
+				101.049999237061
+			]
+		},
+		{
+			"actual_input_frames": 75,
+			"actual_plan": [
+				75.0131454467773,
+				99.2232322692871
+			],
+			"actual_travel_m": 1.75583023391664,
+			"error_m": 0.0645843744277954,
+			"label": "front entrance",
+			"target_plan": [
+				75.0,
+				99.1599998474121
+			]
+		},
+		{
+			"actual_input_frames": 8,
+			"actual_plan": [
+				75.1302185058594,
+				99.1011238098145
+			],
+			"actual_travel_m": 0.146755917929113,
+			"error_m": 0.071357898414135,
+			"label": "valve approach",
+			"target_plan": [
+				75.1800003051758,
+				99.0499992370605
+			]
+		},
+		{
+			"actual_input_frames": 57,
+			"actual_plan": [
+				75.1207275390625,
+				97.7236557006836
+			],
+			"actual_travel_m": 1.34167184261605,
+			"error_m": 0.0736596509814262,
+			"label": "crop approach",
+			"target_plan": [
+				75.120002746582,
+				97.6499996185303
+			]
+		},
+		{
+			"actual_input_frames": 12,
+			"actual_plan": [
+				75.0346374511719,
+				97.9752979278564
+			],
+			"actual_travel_m": 0.23660425003618,
+			"error_m": 0.0823409929871559,
+			"label": "aisle",
+			"target_plan": [
+				75.0,
+				98.0499992370605
+			]
+		},
+		{
+			"actual_input_frames": 431,
+			"actual_plan": [
+				75.0003128051758,
+				87.5595970153809
+			],
+			"actual_travel_m": 10.3806475359015,
+			"error_m": 0.059597834944725,
+			"label": "middle aisle",
+			"target_plan": [
+				75.0,
+				87.5
+			]
+		}
+	],
+	"rendered": true,
+	"renders": [
+		{
+			"file": "01-greenhouse-source-exterior.png",
+			"median_fps": 28.4341323324519,
+			"native_primitives": 788732,
+			"p95_frame_ms": 44.917,
+			"position_plan": [
+				75.25,
+				101.64999961853
+			]
+		},
+		{
+			"file": "02-greenhouse-aisle.png",
+			"median_fps": 26.2205674130788,
+			"native_primitives": 927699,
+			"p95_frame_ms": 40.855,
+			"position_plan": [
+				75.0131454467773,
+				99.2232322692871
+			]
+		},
+		{
+			"file": "03-greenhouse-valve.png",
+			"median_fps": 30.3932891617531,
+			"native_primitives": 948923,
+			"p95_frame_ms": 40.865,
+			"position_plan": [
+				75.1302185058594,
+				99.1011238098145
+			]
+		},
+		{
+			"file": "04-greenhouse-harvest.png",
+			"median_fps": 29.8498552282021,
+			"native_primitives": 349279,
+			"p95_frame_ms": 35.21,
+			"position_plan": [
+				75.1207275390625,
+				97.7236557006836
+			]
+		},
+		{
+			"file": "05-greenhouse-crop-rows.png",
+			"median_fps": 28.5322985619722,
+			"native_primitives": 982789,
+			"p95_frame_ms": 41.185,
+			"position_plan": [
+				75.0003128051758,
+				87.5595970153809
+			]
+		}
+	],
+	"replacement": {
+		"affected_nodes": 24,
+		"rect": [
+			69.6500015258789,
+			74.6500015258789,
+			10.6999998092651,
+			25.7000007629395
+		],
+		"removed_instances": 2156,
+		"removed_triangles": 5097,
+		"retained_instances": 6468,
+		"retained_triangles": 11911
+	},
+	"source_plant_instances": 243,
+	"world_footprint": [
+		70.0,
+		75.0,
+		10.0,
+		25.0
+	]
+}

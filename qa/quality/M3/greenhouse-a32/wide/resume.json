@@ -1,0 +1,29 @@
+{
+	"greenhouse": {
+		"front": {
+			"open": true,
+			"version": 1
+		},
+		"harvest": {
+			"basket_lettuce": 1,
+			"harvested": true,
+			"version": 1
+		},
+		"rear": {
+			"open": false,
+			"version": 1
+		},
+		"valve": {
+			"active": false,
+			"moisture": 0.275639999999995,
+			"version": 1
+		},
+		"version": 1
+	},
+	"position_plan": [
+		75.0003128051758,
+		87.5595970153809
+	],
+	"rendered": true,
+	"restored_saved_position": true
+}

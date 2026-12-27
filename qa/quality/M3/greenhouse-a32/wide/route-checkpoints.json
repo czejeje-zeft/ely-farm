@@ -1,0 +1,89 @@
+{
+	"actual_travel_m": 14.4360485621728,
+	"route": [
+		{
+			"actual_input_frames": 25,
+			"actual_plan": [
+				75.25,
+				100.988117218018
+			],
+			"actual_travel_m": 0.574538781773299,
+			"error_m": 0.0618820190429688,
+			"label": "front-clear",
+			"target_plan": [
+				75.25,
+				101.049999237061
+			]
+		},
+		{
+			"actual_input_frames": 75,
+			"actual_plan": [
+				75.0131454467773,
+				99.2232322692871
+			],
+			"actual_travel_m": 1.75583023391664,
+			"error_m": 0.0645843744277954,
+			"label": "front entrance",
+			"target_plan": [
+				75.0,
+				99.1599998474121
+			]
+		},
+		{
+			"actual_input_frames": 8,
+			"actual_plan": [
+				75.1302185058594,
+				99.1011238098145
+			],
+			"actual_travel_m": 0.146755917929113,
+			"error_m": 0.071357898414135,
+			"label": "valve approach",
+			"target_plan": [
+				75.1800003051758,
+				99.0499992370605
+			]
+		},
+		{
+			"actual_input_frames": 57,
+			"actual_plan": [
+				75.1207275390625,
+				97.7236557006836
+			],
+			"actual_travel_m": 1.34167184261605,
+			"error_m": 0.0736596509814262,
+			"label": "crop approach",
+			"target_plan": [
+				75.120002746582,
+				97.6499996185303
+			]
+		},
+		{
+			"actual_input_frames": 12,
+			"actual_plan": [
+				75.0346374511719,
+				97.9752979278564
+			],
+			"actual_travel_m": 0.23660425003618,
+			"error_m": 0.0823409929871559,
+			"label": "aisle",
+			"target_plan": [
+				75.0,
+				98.0499992370605
+			]
+		},
+		{
+			"actual_input_frames": 431,
+			"actual_plan": [
+				75.0003128051758,
+				87.5595970153809
+			],
+			"actual_travel_m": 10.3806475359015,
+			"error_m": 0.059597834944725,
+			"label": "middle aisle",
+			"target_plan": [
+				75.0,
+				87.5
+			]
+		}
+	]
+}
