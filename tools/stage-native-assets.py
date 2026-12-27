@@ -336,3 +336,13 @@ if (audio_source/'manifest.json').exists():
     m=json.loads((audio_source/'manifest.json').read_text(encoding='utf-8'))
     src=audio_source/m['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==m['sha256']
     shutil.copyfile(src,target/m['file'])
+
+# Isolated interior door lookdev uses existing credited oak photo PBR.
+doorlab=out/'door-lab';doorlab.mkdir(exist_ok=True)
+for name in ['oak_diff.jpg','oak_nor_gl.jpg']:
+    dst=doorlab/name;shutil.copyfile(root/'dist/textures'/name,dst)
+    imp=dst.with_suffix(dst.suffix+'.import')
+    if imp.exists():
+        t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
+        if 'nor_gl' in name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
+        imp.write_text(t,encoding='utf-8')

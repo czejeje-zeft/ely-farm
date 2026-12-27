@@ -1,0 +1,15 @@
+{
+	"E_raycast_open": true,
+	"canonical_gate": [
+		400,
+		119,
+		127
+	],
+	"closed_gate_blocked_at_canonical_x": 399.648391723633,
+	"note": "Real input-driven native world candidate at existing gate crossing, not house doors or final gameplay qualification.",
+	"open_gate_passed_x": 402.937408447266,
+	"rendered_frames": {},
+	"state_round_trip": true,
+	"touch_button_queue_close": true,
+	"unsafe_close_rejected": true
+}

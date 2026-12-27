@@ -3,6 +3,8 @@ class_name EstatePlayer
 signal pause_requested
 signal map_requested
 signal pov_changed(third:bool)
+signal interaction_focus_changed(text:String)
+signal interaction_result(text:String)
 var head:Node3D
 var first_camera:Camera3D
 var third_camera:Camera3D
@@ -16,9 +18,14 @@ var touch_move_id:int=-1
 var touch_look_id:int=-1
 var touch_origin:=Vector2.ZERO
 var touch_move:=Vector2.ZERO
+var interaction_enabled:bool=false
+var focused_interactable:EstateInteractable
+var last_prompt:String=""
+var pending_interact:bool=false
 
 func _ready()->void:
 	name="Player"
+	add_to_group("estate_player")
 	collision_layer=2;collision_mask=1
 	var col:=CollisionShape3D.new()
 	var capsule:=CapsuleShape3D.new()
@@ -52,7 +59,7 @@ func _ready()->void:
 	set_pov(false)
 
 func _setup_input()->void:
-	for a in [["forward",KEY_W],["back",KEY_S],["left",KEY_A],["right",KEY_D],["run",KEY_SHIFT],["jump",KEY_SPACE]]:
+	for a in [["forward",KEY_W],["back",KEY_S],["left",KEY_A],["right",KEY_D],["run",KEY_SHIFT],["jump",KEY_SPACE],["interact",KEY_E]]:
 		var action:StringName=a[0]
 		if not InputMap.has_action(action):
 			InputMap.add_action(action)
@@ -74,7 +81,9 @@ func set_orientation(y:float,p:float)->void:
 func set_control(enabled:bool)->void:
 	control_enabled=enabled
 	touch_move_id=-1;touch_look_id=-1;touch_move=Vector2.ZERO
-	if not enabled:Input.mouse_mode=Input.MOUSE_MODE_VISIBLE
+	if not enabled:
+		Input.mouse_mode=Input.MOUSE_MODE_VISIBLE
+		set_focus_interactable(null);pending_interact=false
 
 func look(delta:Vector2)->void:
 	set_orientation(yaw-delta.x*.003*GameState.sensitivity,pitch-delta.y*.003*GameState.sensitivity)
@@ -119,6 +128,37 @@ func _physics_process(delta:float)->void:
 	# The estate boundary, approach road, and river bank are walkable; water is not.
 	position.x=clampf(position.x,-205,224.5)
 	position.z=clampf(position.z,-130,130)
+	if interaction_enabled:update_interaction()
 	if position.y < -5:
 		position=Vector3(202,0.35,-2);velocity=Vector3.ZERO
 
+
+func queue_interact()->void:
+	if control_enabled:pending_interact=true
+
+func hit_interactable()->EstateInteractable:
+	if not interaction_enabled:return null
+	var origin:=head.global_position
+	var dir:Vector3=-head.global_transform.basis.z.normalized()
+	var query:=PhysicsRayQueryParameters3D.create(origin,origin+dir*3.8,1,[get_rid()])
+	query.collide_with_areas=false
+	var hit:=get_world_3d().direct_space_state.intersect_ray(query)
+	if hit.is_empty():return null
+	var obj:Node=hit.get("collider")
+	if not is_instance_valid(obj) or not obj.is_in_group("estate_interactable"):return null
+	return obj.get_parent() as EstateInteractable
+
+func set_focus_interactable(target:EstateInteractable)->void:
+	focused_interactable=target
+	var prompt:String=target.prompt() if is_instance_valid(target) else ""
+	if prompt!=last_prompt:
+		last_prompt=prompt;interaction_focus_changed.emit(prompt)
+
+func update_interaction()->void:
+	set_focus_interactable(hit_interactable())
+	if pending_interact or Input.is_action_just_pressed("interact"):
+		pending_interact=false
+		if is_instance_valid(focused_interactable):
+			if not focused_interactable.toggle(global_position):
+				interaction_result.emit(focused_interactable.last_message)
+			set_focus_interactable(focused_interactable)

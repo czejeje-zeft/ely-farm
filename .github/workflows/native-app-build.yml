@@ -49,6 +49,12 @@ jobs:
           grep -q 'WORLD_SMOKE_OK' "$RUNNER_TEMP/world-smoke.txt"
           timeout 120 "$godot" --headless --path native --script res://test_world_climate.gd | tee "$RUNNER_TEMP/climate-smoke.txt"
           grep -q 'CLIMATE_STATE_TEST_OK' "$RUNNER_TEMP/climate-smoke.txt"
+          timeout 120 "$godot" --headless --path native --script res://test_estate_gate.gd | tee "$RUNNER_TEMP/gate-unit.txt"
+          grep -q 'ESTATE_GATE_COMPONENT_TEST_OK' "$RUNNER_TEMP/gate-unit.txt"
+          timeout 120 "$godot" --headless --path native -- --gate-smoke | tee "$RUNNER_TEMP/gate-flow.txt"
+          grep -q 'ESTATE_GATE_FLOW_OK' "$RUNNER_TEMP/gate-flow.txt"
+          timeout 120 "$godot" --headless --path native res://door_lab.tscn | tee "$RUNNER_TEMP/door-flow.txt"
+          grep -q 'ESTATE_DOOR_FLOW_OK' "$RUNNER_TEMP/door-flow.txt"
           python tools/check-quality-gate.py
       - name: Export native Windows application
         shell: bash

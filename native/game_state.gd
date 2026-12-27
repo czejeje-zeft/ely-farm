@@ -28,8 +28,8 @@ func has_save() -> bool:
 	var v := read_json(SAVE_PATH)
 	return v.get("version",0)==1 and v.get("position",[]) is Array and v["position"].size()==3
 
-func save_player(pos: Vector3,yaw: float,pitch: float,third: bool, climate: Dictionary = {}) -> void:
-	write_json(SAVE_PATH,{"version":1,"position":[pos.x,pos.y,pos.z],"yaw":yaw,"pitch":pitch,"third_person":third,"climate":climate})
+func save_player(pos: Vector3,yaw: float,pitch: float,third: bool, climate: Dictionary = {}, interactables: Dictionary = {}) -> void:
+	write_json(SAVE_PATH,{"version":1,"position":[pos.x,pos.y,pos.z],"yaw":yaw,"pitch":pitch,"third_person":third,"climate":climate,"interactables":interactables})
 
 func get_saved_player() -> Dictionary:
 	return read_json(SAVE_PATH) if resume_requested and has_save() else {}

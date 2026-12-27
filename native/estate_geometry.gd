@@ -15,6 +15,7 @@ var foliage:EstateFoliage
 var static_parts:Array[Node3D]=[]
 var courtyard_relief:ShaderMaterial
 var world_environment:Environment
+var main_gate:EstateGate
 var terrain_materials:Array[ShaderMaterial]=[]
 var material_audit:Dictionary={"glass":0,"wood":0,"stone":0,"plant_alpha":0,"planter_soil":0}
 
@@ -61,6 +62,8 @@ func build(progress:Callable)->void:
 	if "--lookdev-v9" in OS.get_cmdline_user_args():show_v9_exterior_candidate()
 	build_architecture_collisions()
 	build_fences()
+	if "--gate-smoke" in OS.get_cmdline_user_args() or "--gate-qa" in OS.get_cmdline_user_args() or "--gate-play" in OS.get_cmdline_user_args():
+		main_gate=EstateGate.new();main_gate.position=v(400,123,.04);add_child(main_gate)
 	progress.call("Placing livestock and farm machines…",0.55)
 	for typ in ["cow","sheep","hen","duck","goose","turkey"]:
 		var sites:Array=[]

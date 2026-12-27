@@ -22,12 +22,13 @@ var initial_scale:float=.65
 var lookdev_mode:bool=false
 var climate:WorldClimate
 var climate_director:ClimateDirector
+var interaction_button:Button
 
 func _ready()->void:
 	var started:=Time.get_ticks_msec()
 	var args:=OS.get_cmdline_user_args()
-	lookdev_mode="--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--lookdev-climate" in args or "--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
-	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args or "--lookdev-climate" in args or "--lookdev-lawn" in args) else 0
+	lookdev_mode="--gate-qa" in args or "--gate-smoke" in args or "--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--lookdev-climate" in args or "--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
+	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args or "--lookdev-climate" in args or "--lookdev-lawn" in args or "--gate-qa" in args) else 0
 	make_loading()
 	geometry=EstateGeometry.new()
 	geometry.quality=GameState.quality
@@ -42,6 +43,9 @@ func _ready()->void:
 		player.position=Vector3(clampf(float(xyz[0]),-200,222),clampf(float(xyz[1]),.08,5),clampf(float(xyz[2]),-125,125))
 		player.set_orientation(float(saved.get("yaw",0)),float(saved.get("pitch",0)))
 		player.set_pov(bool(saved.get("third_person",false)))
+	if geometry.main_gate:
+		player.interaction_enabled=true
+		geometry.main_gate.restore(saved.get("interactables",{}).get("main_gate",{}))
 	climate=WorldClimate.new()
 	climate.restore(saved.get("climate",{}))
 	climate_director=ClimateDirector.new();add_child(climate_director)
@@ -53,6 +57,8 @@ func _ready()->void:
 	player.pause_requested.connect(toggle_pause)
 	player.map_requested.connect(toggle_map)
 	player.pov_changed.connect(func(third:bool):pov_button.text="First person" if third else "Third person")
+	player.interaction_focus_changed.connect(func(prompt:String):interaction_button.visible=not prompt.is_empty();interaction_button.text=prompt if OS.has_feature("mobile") else "E  "+prompt)
+	player.interaction_result.connect(func(message:String):if not message.is_empty():zone_label.text=message)
 	apply_quality()
 	loading_layer.queue_free()
 	print("ESTATE_READY_MS=",Time.get_ticks_msec()-started," roots=",geometry.roots.size()," plants=",geometry.source_counts["plants"]," animals=",geometry.source_counts["animals"]," crop_positions=",geometry.source_counts["crop_positions"])
@@ -94,6 +100,8 @@ func _ready()->void:
 		get_tree().quit(0)
 	elif "--world-qa" in args:
 		await world_qa()
+	elif "--gate-smoke" in args or "--gate-qa" in args:
+		await gate_lookdev("--gate-qa" in args)
 	elif "--lookdev-climate" in args:
 		await climate_lookdev()
 	elif lookdev_mode:
@@ -145,6 +153,8 @@ func make_hud()->void:
 	hint.text="Left drag: move  •  Right drag: look" if OS.has_feature("mobile") else "WASD · Shift run · Space jump · V POV · M map · Esc pause"
 	hint.add_theme_color_override("font_color",Color("#f4eee0"));hint.add_theme_color_override("font_shadow_color",Color("#15271e"));bottom.add_child(hint)
 	var bspace:=Control.new();bspace.size_flags_horizontal=Control.SIZE_EXPAND_FILL;bspace.mouse_filter=Control.MOUSE_FILTER_IGNORE;bottom.add_child(bspace)
+	interaction_button=ui_button(bottom,"Interact",player.queue_interact)
+	interaction_button.custom_minimum_size=Vector2(120,54);interaction_button.hide()
 	if OS.has_feature("mobile"):
 		run_button=ui_button(bottom,"Run",func():player.mobile_run=not player.mobile_run;run_button.text="Walk" if player.mobile_run else "Run")
 	var joystick:=JoystickOverlay.new();joystick.player=player;overlay_root.add_child(joystick)
@@ -188,7 +198,9 @@ func toggle_map()->void:
 	map_ui.visible=not map_ui.visible
 	player.set_control(not map_ui.visible)
 func save_player()->void:
-	GameState.save_player(player.position,player.yaw,player.pitch,player.third_person,climate.state())
+	var interactables:Dictionary={}
+	if geometry.main_gate:interactables["main_gate"]=geometry.main_gate.state()
+	GameState.save_player(player.position,player.yaw,player.pitch,player.third_person,climate.state(),interactables)
 func quality_name()->String:
 	return ["Eco","Balanced","Detail"][GameState.quality]
 func apply_quality()->void:
@@ -349,3 +361,59 @@ func climate_lookdev()->void:
 	f.store_string(JSON.stringify({"states":states,"frames":metrics,"note":"native temporal lookdev; physical weather and lighting candidate, no save writes; engine bus audio measurement, not physical speaker/device qualification"},"	"))
 	f.close();print("CLIMATE_LOOKDEV_CAPTURED ",states)
 	get_tree().quit(0)
+
+func gate_lookdev(rendered:bool)->void:
+	var gate:=geometry.main_gate
+	assert(is_instance_valid(gate))
+	var dir:=ProjectSettings.globalize_path("res://../qa/quality/M1/gate-candidate")
+	DirAccess.make_dir_recursive_absolute(dir)
+	var metrics:Dictionary={};var camera:Camera3D
+	if rendered:
+		camera=Camera3D.new();camera.fov=62;camera.near=.04;camera.far=1000;add_child(camera)
+		camera.position=geometry.v(391.5,123,2.0);camera.look_at(geometry.v(400,123,1.0));camera.make_current()
+		hud.hide()
+		player.position=geometry.v(393,123,.08);grass.rebuild();geometry.foliage.update_near(true)
+		await capture_world_frame(dir,"closed",metrics)
+		player.first_camera.make_current();hud.show()
+	player.position=geometry.v(396.5,122,.10);player.velocity=Vector3.ZERO;player.set_orientation(-PI*.5,-.16)
+	for i in range(15):await get_tree().physics_frame
+	Input.action_press("forward")
+	for i in range(122):await get_tree().physics_frame
+	Input.action_release("forward")
+	var blocked_x:=player.position.x+200
+	assert(blocked_x>398.5 and blocked_x<399.82, "closed gate collision failed: "+str(blocked_x))
+	# Setup at a natural interaction distance; the action itself uses raycast + E.
+	player.position=geometry.v(397.25,122,.10);player.velocity=Vector3.ZERO;player.set_orientation(-PI*.5,-.16)
+	for i in range(5):await get_tree().physics_frame
+	assert(player.focused_interactable==gate,"no focused gate: raycast")
+	Input.action_press("interact")
+	for i in range(2):await get_tree().physics_frame
+	Input.action_release("interact")
+	for i in range(90):await get_tree().physics_frame
+	assert(gate.target_open and not gate.moving and is_equal_approx(gate.swing,PI*.5))
+	if rendered:
+		hud.hide();camera.make_current()
+		player.position=geometry.v(393,123,.08);player.velocity=Vector3.ZERO;grass.rebuild();geometry.foliage.update_near(true)
+		await capture_world_frame(dir,"open",metrics)
+		player.first_camera.make_current();hud.show()
+		player.position=geometry.v(397.25,122,.10);player.velocity=Vector3.ZERO;player.set_orientation(-PI*.5,-.16)
+		for i in range(5):await get_tree().physics_frame
+	Input.action_press("forward")
+	for i in range(145):await get_tree().physics_frame
+	Input.action_release("forward")
+	var passed_x:=player.position.x+200
+	assert(passed_x>401.3,"open gate collision failed: "+str(passed_x))
+	var saved:Dictionary=JSON.parse_string(JSON.stringify(gate.state()))
+	assert(not gate.toggle(player.global_position),"unsafe close from occupied swing side")
+	player.position=geometry.v(397.3,119.09,.10);player.velocity=Vector3.ZERO;player.set_orientation(-PI*.5,-.06)
+	for i in range(6):await get_tree().physics_frame
+	assert(player.focused_interactable==gate,"open gate post must remain interactable")
+	# Button path uses the same queue_interact() as touch HUD.
+	player.queue_interact()
+	for i in range(100):await get_tree().physics_frame
+	assert(not gate.target_open and not gate.moving and gate.swing==0.0)
+	assert(gate.restore(saved) and gate.target_open and is_equal_approx(gate.swing,PI*.5))
+	var result:Dictionary={"closed_gate_blocked_at_canonical_x":blocked_x,"open_gate_passed_x":passed_x,"E_raycast_open":true,"touch_button_queue_close":true,"unsafe_close_rejected":true,"state_round_trip":true,"canonical_gate":[400,119,127],"rendered_frames":metrics,"note":"Real input-driven native world candidate at existing gate crossing, not house doors or final gameplay qualification."}
+	var f:=FileAccess.open(dir+("/native-flow.json" if rendered else "/headless-flow.json"),FileAccess.WRITE);f.store_string(JSON.stringify(result,"	"));f.close()
+	print("ESTATE_GATE_FLOW_OK ",JSON.stringify(result))
+	get_tree().quit()

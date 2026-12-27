@@ -1,0 +1,12 @@
+{
+	"button_queue": true,
+	"closed_blocked_z": 0.327318787574768,
+	"height_m": 2.1,
+	"key_E_raycast": true,
+	"note": "Independent native room-scale door specimen, not installed in existing house; avatar remains placeholder.",
+	"open_passed_z": -1.84833419322968,
+	"rendered": true,
+	"state_round_trip": true,
+	"unsafe_sweep_rejected": true,
+	"width_m": 0.9
+}
