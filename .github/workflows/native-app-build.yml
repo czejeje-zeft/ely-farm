@@ -1,4 +1,4 @@
-name: Native asset lab builds
+name: Native Ely Farm builds
 on:
   workflow_dispatch:
   push:
@@ -45,19 +45,21 @@ jobs:
           "$godot" --headless --path native --editor --import --quit
           timeout 120 "$godot" --headless --path native -- --smoke | tee "$RUNNER_TEMP/native-smoke.txt"
           grep -q 'NATIVE_SMOKE_OK' "$RUNNER_TEMP/native-smoke.txt"
+          timeout 120 "$godot" --headless --path native -- --world-smoke | tee "$RUNNER_TEMP/world-smoke.txt"
+          grep -q 'WORLD_SMOKE_OK' "$RUNNER_TEMP/world-smoke.txt"
       - name: Export native Windows application
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p native-build
-          Godot_v4.8-stable_linux.x86_64 --headless --path native --export-debug Windows "$PWD/native-build/ElyFarm-AssetLab.exe"
-          file native-build/ElyFarm-AssetLab.exe
-          test -s native-build/ElyFarm-AssetLab.exe
-          sha256sum native-build/ElyFarm-AssetLab.exe
+          Godot_v4.8-stable_linux.x86_64 --headless --path native --export-debug Windows "$PWD/native-build/ElyFarm-World.exe"
+          file native-build/ElyFarm-World.exe
+          test -s native-build/ElyFarm-World.exe
+          sha256sum native-build/ElyFarm-World.exe
       - uses: actions/upload-artifact@v4
         with:
-          name: ElyFarm-AssetLab-Windows-x64
-          path: native-build/ElyFarm-AssetLab.exe
+          name: ElyFarm-World-Windows-x64
+          path: native-build/ElyFarm-World.exe
           if-no-files-found: error
           retention-days: 7
       - name: Prepare Android SDK and debug signing
@@ -91,14 +93,14 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          Godot_v4.8-stable_linux.x86_64 --headless --path native --export-debug Android "$PWD/native-build/ElyFarm-AssetLab.apk"
-          test -s native-build/ElyFarm-AssetLab.apk
-          "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --verbose native-build/ElyFarm-AssetLab.apk
-          unzip -l native-build/ElyFarm-AssetLab.apk | grep -E 'lib/arm64-v8a/libgodot_android.so|assets/_cl_'
-          sha256sum native-build/ElyFarm-AssetLab.apk
+          Godot_v4.8-stable_linux.x86_64 --headless --path native --export-debug Android "$PWD/native-build/ElyFarm-World.apk"
+          test -s native-build/ElyFarm-World.apk
+          "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --verbose native-build/ElyFarm-World.apk
+          unzip -l native-build/ElyFarm-World.apk | grep -E 'lib/arm64-v8a/libgodot_android.so|assets/_cl_'
+          sha256sum native-build/ElyFarm-World.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: ElyFarm-AssetLab-Android-arm64
-          path: native-build/ElyFarm-AssetLab.apk
+          name: ElyFarm-World-Android-arm64
+          path: native-build/ElyFarm-World.apk
           if-no-files-found: error
           retention-days: 7
