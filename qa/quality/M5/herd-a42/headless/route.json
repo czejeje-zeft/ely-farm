@@ -1,0 +1,1727 @@
+{
+	"actual_station_interactions": [
+		{
+			"actual_raycast_interaction": true,
+			"local_setup": "cow feeding"
+		},
+		{
+			"actual_raycast_interaction": true,
+			"local_setup": "sheep feeding"
+		},
+		{
+			"actual_raycast_interaction": true,
+			"local_setup": "grain blend feeding"
+		},
+		{
+			"actual_raycast_interaction": true,
+			"local_setup": "water supply"
+		}
+	],
+	"actual_world_clock_hour": 1,
+	"all_agents": {
+		"all_walk_distance_m": 210.188464142678,
+		"far": 0,
+		"far_pose_batch_changes": 0,
+		"far_pose_meshes": 0,
+		"individuals": 206,
+		"max_near": 0,
+		"max_wander_m": 2.17461490631104,
+		"moving_now": 70,
+		"near": 0,
+		"near_high": 0,
+		"walk_distance_by_species": {
+			"cow": 29.0141438926757,
+			"dorper": 39.53376735,
+			"duck": 37.4237319999999,
+			"goose": 22.61242165,
+			"hen": 79.36010115,
+			"turkey": 2.2442981
+		}
+	},
+	"feed_totals": {
+		"dry_straw": 18900,
+		"maize": 34000,
+		"rice": 39500,
+		"wet_silage": 45000
+	},
+	"herd": {
+		"animals": {
+			"cow-001": {
+				"drunk_ml": 0,
+				"fed_g": 1000,
+				"health": 1000,
+				"hunger": 0,
+				"species": "cow",
+				"thirst": 80
+			},
+			"cow-002": {
+				"drunk_ml": 2400,
+				"fed_g": 1000,
+				"health": 1000,
+				"hunger": 0,
+				"species": "cow",
+				"thirst": 0
+			},
+			"cow-003": {
+				"drunk_ml": 2400,
+				"fed_g": 1000,
+				"health": 1000,
+				"hunger": 0,
+				"species": "cow",
+				"thirst": 0
+			},
+			"cow-004": {
+				"drunk_ml": 2400,
+				"fed_g": 1000,
+				"health": 1000,
+				"hunger": 0,
+				"species": "cow",
+				"thirst": 0
+			},
+			"cow-005": {
+				"drunk_ml": 2400,
+				"fed_g": 1000,
+				"health": 1000,
+				"hunger": 0,
+				"species": "cow",
+				"thirst": 0
+			},
+			"cow-006": {
+				"drunk_ml": 2400,
+				"fed_g": 1000,
+				"health": 1000,
+				"hunger": 0,
+				"species": "cow",
+				"thirst": 0
+			},
+			"cow-007": {
+				"drunk_ml": 2400,
+				"fed_g": 1000,
+				"health": 1000,
+				"hunger": 0,
+				"species": "cow",
+				"thirst": 0
+			},
+			"cow-008": {
+				"drunk_ml": 2400,
+				"fed_g": 1000,
+				"health": 1000,
+				"hunger": 0,
+				"species": "cow",
+				"thirst": 0
+			},
+			"cow-009": {
+				"drunk_ml": 2400,
+				"fed_g": 1000,
+				"health": 1000,
+				"hunger": 0,
+				"species": "cow",
+				"thirst": 0
+			},
+			"cow-010": {
+				"drunk_ml": 800,
+				"fed_g": 1000,
+				"health": 1000,
+				"hunger": 0,
+				"species": "cow",
+				"thirst": 44
+			},
+			"dorper-001": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-002": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-003": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-004": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-005": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-006": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-007": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-008": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-009": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-010": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-011": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-012": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-013": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-014": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-015": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-016": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-017": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-018": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-019": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-020": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-021": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-022": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-023": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"dorper-024": {
+				"drunk_ml": 0,
+				"fed_g": 125,
+				"health": 1000,
+				"hunger": 0,
+				"species": "dorper",
+				"thirst": 80
+			},
+			"duck-001": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-002": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-003": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-004": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-005": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-006": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-007": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-008": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-009": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-010": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-011": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-012": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-013": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-014": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-015": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-016": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-017": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-018": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-019": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-020": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-021": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-022": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-023": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-024": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-025": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-026": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-027": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-028": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-029": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-030": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-031": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-032": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-033": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-034": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-035": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-036": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-037": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-038": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-039": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-040": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-041": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-042": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-043": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-044": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-045": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-046": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-047": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-048": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-049": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"duck-050": {
+				"drunk_ml": 0,
+				"fed_g": 7,
+				"health": 1000,
+				"hunger": 0,
+				"species": "duck",
+				"thirst": 80
+			},
+			"goose-001": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-002": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-003": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-004": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-005": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-006": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-007": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-008": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-009": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-010": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-011": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-012": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-013": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-014": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-015": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-016": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-017": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-018": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-019": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"goose-020": {
+				"drunk_ml": 0,
+				"fed_g": 10,
+				"health": 1000,
+				"hunger": 0,
+				"species": "goose",
+				"thirst": 80
+			},
+			"hen-001": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-002": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-003": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-004": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-005": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-006": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-007": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-008": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-009": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-010": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-011": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-012": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-013": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-014": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-015": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-016": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-017": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-018": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-019": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-020": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-021": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-022": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-023": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-024": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-025": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-026": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-027": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-028": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-029": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-030": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-031": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-032": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-033": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-034": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-035": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-036": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-037": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-038": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-039": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-040": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-041": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-042": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-043": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-044": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-045": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-046": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-047": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-048": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-049": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-050": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-051": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-052": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-053": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-054": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-055": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-056": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-057": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-058": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-059": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-060": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-061": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-062": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-063": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-064": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-065": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-066": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-067": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-068": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-069": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-070": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-071": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-072": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-073": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-074": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-075": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-076": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-077": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-078": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-079": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-080": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-081": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-082": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-083": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-084": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-085": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-086": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-087": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-088": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-089": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-090": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-091": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-092": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-093": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-094": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-095": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-096": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-097": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-098": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-099": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"hen-100": {
+				"drunk_ml": 0,
+				"fed_g": 5,
+				"health": 1000,
+				"hunger": 0,
+				"species": "hen",
+				"thirst": 80
+			},
+			"turkey-001": {
+				"drunk_ml": 0,
+				"fed_g": 15,
+				"health": 1000,
+				"hunger": 0,
+				"species": "turkey",
+				"thirst": 80
+			},
+			"turkey-002": {
+				"drunk_ml": 0,
+				"fed_g": 15,
+				"health": 1000,
+				"hunger": 0,
+				"species": "turkey",
+				"thirst": 80
+			}
+		},
+		"consumed_g": {
+			"dry_straw": 3000,
+			"poultry_mix": 1080,
+			"wet_silage": 10000
+		},
+		"delivered_g": {
+			"dry_straw": 15000,
+			"poultry_mix": 5000,
+			"wet_silage": 25000
+		},
+		"feed_g": {
+			"dry_straw": 12000,
+			"poultry_mix": 3920,
+			"wet_silage": 15000
+		},
+		"hour": 1,
+		"water_consumed_ml": 20000,
+		"water_delivered_ml": 20000,
+		"water_ml": 0
+	},
+	"physical_android": false,
+	"rendered": false,
+	"renders": [],
+	"scope": "sample game rations; separate local QA setups, no veterinary nutrition or continuous logistics route",
+	"stock_conserved": true,
+	"water": {
+		"tank_ml": 480000,
+		"version": 1
+	}
+}

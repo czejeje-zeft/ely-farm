@@ -100,3 +100,7 @@ qa/quality/M3/workshop-a40/**/*.png
 # A41 actual native test originals and raw trace local.
 qa/quality/M4/tractor-a41/**/*.png
 qa/quality/M4/tractor-a41/*-local.txt
+
+# A42 actual native full-size renders and verbose trace retained locally.
+qa/quality/M5/herd-a42/**/*.png
+qa/quality/M5/herd-a42/*-local.txt

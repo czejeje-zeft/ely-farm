@@ -1,0 +1,160 @@
+{
+  "technical": "PASS real 206 individual agents and six species source rigs/baked far poses, actual warehouse/silage dispatch and focused E station deliveries, world-clock consumption, stock and individual motion Continue",
+  "visual": "FAIL",
+  "performance": "FAIL full device target",
+  "samples": [
+    {
+      "file": "animal-cow.png",
+      "median_fps": 16.9348010160881,
+      "native_primitives": 1611285,
+      "p95_frame_ms": 69.076,
+      "position_plan": [
+        140.932334899902,
+        209.759696960449
+      ]
+    },
+    {
+      "file": "animal-dorper.png",
+      "median_fps": 16.7448091091762,
+      "native_primitives": 1502947,
+      "p95_frame_ms": 71.881,
+      "position_plan": [
+        189.437206268311,
+        202.876266479492
+      ]
+    },
+    {
+      "file": "animal-hen.png",
+      "median_fps": 30.0507858280494,
+      "native_primitives": 670237,
+      "p95_frame_ms": 36.551,
+      "position_plan": [
+        267.619430541992,
+        150.359199523926
+      ]
+    },
+    {
+      "file": "animal-duck.png",
+      "median_fps": 29.9275752678518,
+      "native_primitives": 686067,
+      "p95_frame_ms": 37.533,
+      "position_plan": [
+        287.148544311523,
+        218.453132629395
+      ]
+    },
+    {
+      "file": "animal-goose.png",
+      "median_fps": 23.4796900680911,
+      "native_primitives": 1387031,
+      "p95_frame_ms": 46.819,
+      "position_plan": [
+        327.693901062012,
+        218.267051696777
+      ]
+    },
+    {
+      "file": "animal-turkey.png",
+      "median_fps": 18.1937268029983,
+      "native_primitives": 1644525,
+      "p95_frame_ms": 62.827,
+      "position_plan": [
+        244.593090057373,
+        204.216102600098
+      ]
+    }
+  ],
+  "before_cull": [
+    {
+      "file": "animal-cow.png",
+      "median_fps": 15.2550646814742,
+      "native_primitives": 1675023,
+      "p95_frame_ms": 89.18,
+      "position_plan": [
+        140.932334899902,
+        209.759696960449
+      ]
+    },
+    {
+      "file": "animal-dorper.png",
+      "median_fps": 14.9857635246516,
+      "native_primitives": 1515529,
+      "p95_frame_ms": 75.617,
+      "position_plan": [
+        189.476833343506,
+        202.957878112793
+      ]
+    },
+    {
+      "file": "animal-hen.png",
+      "median_fps": 30.2874276887664,
+      "native_primitives": 765493,
+      "p95_frame_ms": 37.172,
+      "position_plan": [
+        267.619430541992,
+        150.359199523926
+      ]
+    },
+    {
+      "file": "animal-duck.png",
+      "median_fps": 30.0192122958694,
+      "native_primitives": 700749,
+      "p95_frame_ms": 36.873,
+      "position_plan": [
+        287.159187316895,
+        218.370445251465
+      ]
+    },
+    {
+      "file": "animal-goose.png",
+      "median_fps": 23.8401754636914,
+      "native_primitives": 1409911,
+      "p95_frame_ms": 46.673,
+      "position_plan": [
+        327.696746826172,
+        218.266860961914
+      ]
+    },
+    {
+      "file": "animal-turkey.png",
+      "median_fps": 17.1238741052776,
+      "native_primitives": 1684590,
+      "p95_frame_ms": 65.8,
+      "position_plan": [
+        244.800895690918,
+        203.737449645996
+      ]
+    }
+  ],
+  "individuals": {
+    "all_walk_distance_m": 502.754496742522,
+    "culled_visual_only": 104,
+    "far": 100,
+    "far_pose_batch_changes": 1686,
+    "far_pose_meshes": 48,
+    "individuals": 206,
+    "max_near": 8,
+    "max_wander_m": 1.88472473621368,
+    "moving_now": 65,
+    "near": 2,
+    "near_high": 1,
+    "walk_distance_by_species": {
+      "cow": 72.9733468927442,
+      "dorper": 92.69908615,
+      "duck": 85.8985808999998,
+      "goose": 53.9950133000001,
+      "hen": 191.171547599999,
+      "turkey": 6.01692189999999
+    }
+  },
+  "stock_mass_conserved": true,
+  "observations": [
+    "Cow recognizable black/white with grazing pose but overly smooth surface. Dorper white body with black head, coat over-bright and little fur.",
+    "Hen red feathers simplified, white duck shape too bright, goose grey body more recognizable but little feather detail, turkey tail geometry silhouette good but flat texture.",
+    "Legacy pens, flat cyan ponds, black sparse grass and simplistic fencing are unacceptable source proxies; fix them separately rather than calling this realistic.",
+    "Native optimization renders only visible/near animals; 104 visually culled at final site but all 206 state agents continue moving, 8 near max, 48 baked poses. 502.75 cumulative animal movement metres.",
+    "Camera snapshots small sample, 16.7\u201330.1 FPS; no strict 600 s qualification. Local test starts were explicit, not a claimed continuous cross-farm traversal.",
+    "Continue failure caused by validator using isolated sample ledger instead of extended archive schema; clone real schema fixed and actual native Continue passed."
+  ],
+  "physical_android": false
+}

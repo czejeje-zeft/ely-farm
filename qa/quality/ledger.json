@@ -1071,7 +1071,10 @@
         "qa/quality/M4/vehicles-a38/native/specimens.json",
         "qa/quality/M4/tractor-a41/review.json",
         "qa/quality/M4/tractor-a41/wide/route.json",
-        "qa/quality/M4/tractor-a41/wide/resume.json"
+        "qa/quality/M4/tractor-a41/wide/resume.json",
+        "qa/quality/M5/herd-a42/review.json",
+        "qa/quality/M5/herd-a42/wide/route.json",
+        "qa/quality/M5/herd-a42/wide/resume.json"
       ],
       "required_gameplay_tasks": [
         {
@@ -1155,7 +1158,7 @@
           "review": "Unique item state and input equip/drop proven; actual source first-person right arm and wrist model attached. Fixed baked arm and actual speed bob, no live finger grip, synchronous pickup or tool use. Not mobile verified."
         }
       ],
-      "review": "A34 seven independent native source-response/model reviews: five provider-denial signs rejected; two genuine CC0 models (offroad 4x4 and generic retro scooter) both rejected for warps, fused mesh and appearance. No vehicle was integrated from A34. Original vehicle modeling remains necessary; M1 failed. A36 own parameterized sedan three actual renders; corrected winding and curvature, separate four doors/wheels and actual 4.98MB GLB exported. Still visually unacceptable toy-like silhouette, incomplete wheel wells and cabin; stored but not integrated. No driving proof. A38 seven individually reviewed authored CC BY source models; 3 cars six actual hinged panels each, 4 bikes imported lean animation pose; six interim candidates, one incorrect scooter; all below final hyperreal gate. A41 real canonical tractor: 24.24m, native keyboard and simultaneous screen touch, actual GUI, corrected chase collision, park/Continue. Rendered visuals FAIL."
+      "review": "A34 seven independent native source-response/model reviews: five provider-denial signs rejected; two genuine CC0 models (offroad 4x4 and generic retro scooter) both rejected for warps, fused mesh and appearance. No vehicle was integrated from A34. Original vehicle modeling remains necessary; M1 failed. A36 own parameterized sedan three actual renders; corrected winding and curvature, separate four doors/wheels and actual 4.98MB GLB exported. Still visually unacceptable toy-like silhouette, incomplete wheel wells and cabin; stored but not integrated. No driving proof. A38 seven individually reviewed authored CC BY source models; 3 cars six actual hinged panels each, 4 bikes imported lean animation pose; six interim candidates, one incorrect scooter; all below final hyperreal gate. A41 real canonical tractor: 24.24m, native keyboard and simultaneous screen touch, actual GUI, corrected chase collision, park/Continue. Rendered visuals FAIL. A42 real 206 livestock individuals source rigs, shared feed mass, clock-based feeding, saved needs and individual motion all restored. Visual and performance FAIL; legacy pens and ponds not yet replaced."
     },
     {
       "id": "M5",
@@ -1173,7 +1176,10 @@
         "qa/quality/M3/workshop-a40/wide/resume.json",
         "qa/quality/M4/tractor-a41/review.json",
         "qa/quality/M4/tractor-a41/wide/route.json",
-        "qa/quality/M4/tractor-a41/wide/resume.json"
+        "qa/quality/M4/tractor-a41/wide/resume.json",
+        "qa/quality/M5/herd-a42/review.json",
+        "qa/quality/M5/herd-a42/wide/route.json",
+        "qa/quality/M5/herd-a42/wide/resume.json"
       ],
       "required_gameplay_tasks": [
         {
@@ -1257,7 +1263,7 @@
           "review": "A16 wide desktop-at-20:9 proxy actual GUI click, responsive HUD, status and pause/resume. Physical Android controls and complete game UI still unqualified. A17 actual wide desktop control clicks start machine and pause freezes motor rotation; not physical Android. A18 true simultaneous native screen-touch events steer and throttle, actual GUI/POV/pause, wide desktop proxy only. A19 real native GUI transfer, save/load and pause/resume tested on wide desktop proxy."
         }
       ],
-      "review": "Real greenhouse and grain transfer interactions on canonical map; sample closed mass reconciliation, not full feed sufficiency or farming simulation. M1 still fails. A37 actual shared forage/grain stock ledger, 77m input route, bunker cover/dispatch and Continue PASS; visuals FAIL; sampled stock is not feed sufficiency. A40 actual workshop input 25.46m, closed shutter collision and opening, drill guard/motor operation, pause freeze, Continue verified; visuals fail. A41 real canonical tractor: 24.24m, native keyboard and simultaneous screen touch, actual GUI, corrected chase collision, park/Continue. Rendered visuals FAIL."
+      "review": "Real greenhouse and grain transfer interactions on canonical map; sample closed mass reconciliation, not full feed sufficiency or farming simulation. M1 still fails. A37 actual shared forage/grain stock ledger, 77m input route, bunker cover/dispatch and Continue PASS; visuals FAIL; sampled stock is not feed sufficiency. A40 actual workshop input 25.46m, closed shutter collision and opening, drill guard/motor operation, pause freeze, Continue verified; visuals fail. A41 real canonical tractor: 24.24m, native keyboard and simultaneous screen touch, actual GUI, corrected chase collision, park/Continue. Rendered visuals FAIL. A42 real 206 livestock individuals source rigs, shared feed mass, clock-based feeding, saved needs and individual motion all restored. Visual and performance FAIL; legacy pens and ponds not yet replaced."
     },
     {
       "id": "M6",
@@ -1325,5 +1331,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "A41 canonical drivable tractor real native tests and Continue PASS, camera collision/HUD repaired. Visual FAIL. A42 herd simulation and A43 opaque grass trial in progress."
+  "last_checkpoint": "A42 rendered six species and 206 simulated individuals, actual feed and water delivery and clock consumption; native Continue verified after shared-schema restore fix. Visual and performance fail. A43 grass comparison and A44 specimen review pending."
 }

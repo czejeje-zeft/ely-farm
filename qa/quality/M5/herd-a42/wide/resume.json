@@ -1,0 +1,11 @@
+{
+	"animal_motion_restored": true,
+	"herd_hour": 1,
+	"herd_restored": true,
+	"rendered": true,
+	"stock_conserved": true,
+	"water": {
+		"tank_ml": 480000,
+		"version": 1
+	}
+}

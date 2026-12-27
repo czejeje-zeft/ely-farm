@@ -42,10 +42,15 @@ func restore(data:Dictionary)->bool:
  if data.get("version")!=1 or not data.get("closed") is Dictionary or not data.get("stock") is Dictionary:return false
  var incoming:Dictionary=data.closed
  if incoming.size()!=sealed.size():return false
- var candidate:=ForageA20State.new()
- if not candidate.ledger.restore(data.stock):return false
+ # Clone the actual shared schema, including integrated delivery archive
+ # bins. A fresh isolated sample cannot validate an extended estate ledger.
+ var candidate:=FeedBankA19Ledger.new()
+ for id in ledger.stores:
+  var r:Dictionary=ledger.stores[id]
+  assert(candidate.add(id,r.kind,int(r.capacity),int(r.mass)))
+ if not candidate.restore(data.stock):return false
  for id in sealed:
-  if not incoming.has(id) or typeof(incoming[id])!=TYPE_BOOL or (incoming[id] and candidate.ledger.mass(id)==0):return false
+  if not incoming.has(id) or typeof(incoming[id])!=TYPE_BOOL or (incoming[id] and candidate.mass(id)==0):return false
  for id in sealed:sealed[id]=incoming[id]
  assert(ledger.restore(data.stock));changed.emit();return true
 func save(path:String)->bool:

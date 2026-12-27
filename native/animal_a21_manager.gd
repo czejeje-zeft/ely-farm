@@ -14,6 +14,8 @@ var visual_nodes:Dictionary={}
 var far_batches:Dictionary={}
 var near_scene_cache:Dictionary={}
 var rendered:bool
+var estate_mode:bool=false
+var culled_current:int=0
 var tick:float=0.
 var draw_tick:float=0.
 var selection_tick:float=0.
@@ -73,7 +75,7 @@ func _physics_process(dt:float)->void:
 func step(dt:float)->void:
  for a in agents:
   a.timer=float(a.timer)-dt;var kind:String=a.species
-  if a.mode=="walk" and is_instance_valid(player_ref) and Vector2(player_ref.position.x,player_ref.position.z).distance_to(a.position)<float(RADIUS[kind])+.55:
+  if a.mode=="walk" and is_instance_valid(player_ref) and Vector2(to_local(player_ref.global_position).x,to_local(player_ref.global_position).z).distance_to(a.position)<float(RADIUS[kind])+.55:
    a.mode="idle";a.timer=1.3
   if a.mode=="walk":
    var diff:Vector2=a.goal-a.position;var travel:float=minf(diff.length(),float(SPEED[kind])*dt)
@@ -91,7 +93,7 @@ func update_visuals(select:bool)->void:
   var distances:Array=[]
   for i in range(agents.size()):
    var a:Dictionary=agents[i];var dist:float=Vector2(point.x,point.z).distance_to(a.position)
-   if dist<20.:distances.append([dist,i])
+   if dist<(10. if estate_mode else 20.):distances.append([dist,i])
   distances.sort_custom(func(a,b):return a[0]<b[0]);var selected:Dictionary={};near_high=0
   for j in range(mini(near_limit,distances.size())):
    var hit:Array=distances[j];var a:Dictionary=agents[hit[1]];var lod:int=0 if hit[0]<6.0 and near_high<high_limit else 1
@@ -107,6 +109,8 @@ func update_visuals(select:bool)->void:
    var ap:AnimationPlayer=n.find_children("*","AnimationPlayer",true,false)[0];var clip:="graze" if a.species in ["cow","dorper"] else "peck";visual_nodes[id]={"node":n,"lod":lod,"animation":ap,"feed":clip,"mode":""}
   near_current=visual_nodes.size();max_near=maxi(max_near,near_current)
  var indices:Dictionary={}
+ culled_current=0
+ var cam:=get_viewport().get_camera_3d()
  for key in far_batches:indices[key]=0
  for a in agents:
   var origin:=Vector3(a.position.x,0.,a.position.y);var basis:=Basis(Vector3.UP,a.heading);var transform:=Transform3D(basis,origin)
@@ -117,16 +121,25 @@ func update_visuals(select:bool)->void:
     ap.play(clip,.13);ap.seek(ap.get_animation(clip).length*a.phase,true);ap.speed_scale=1.;v.mode=clip
    elif not ap.is_playing():ap.play(clip);ap.seek(ap.get_animation(clip).length*a.phase,true)
   else:
+   if estate_mode and cam:
+    var world:=to_global(origin);var distance:=cam.global_position.distance_to(world);var radius:float=RADIUS[a.species];var height:float=BODY_H[a.species]
+    if distance>88.:
+     culled_current+=1;continue
+    if distance>10. and not cam.is_position_in_frustum(world+Vector3.UP*height*.5):
+     var inside:=false
+     for delta in [Vector3(radius,height,0),Vector3(-radius,height,0),Vector3(0,height,radius),Vector3(0,height,-radius)]:
+      if cam.is_position_in_frustum(world+delta):inside=true;break
+     if not inside:culled_current+=1;continue
    var pose:int=4+mini(3,int(float(a.phase)*4.)) if a.mode=="walk" else 2+mini(1,int(float(a.phase)*2.)) if a.mode=="feed" else mini(1,int(float(a.phase)*2.))
    var k:String=a.species+"-"+str(pose);var mm:MultiMesh=far_batches[k];mm.set_instance_transform(indices[k],transform);indices[k]=int(indices[k])+1
  far_current=0
  for key in far_batches:
   var mm:MultiMesh=far_batches[key];var visible:int=indices[key];phase_changes+=absi(mm.visible_instance_count-visible);mm.visible_instance_count=visible;far_current+=visible
- assert(far_current+near_current==agents.size())
+ assert(far_current+near_current+culled_current==agents.size())
 func summary()->Dictionary:
  var maxwander:=0.;var active_moving:=0;var distances:Dictionary={}
  for a in agents:
   maxwander=maxf(maxwander,a.position.distance_to(a.home))
   if a.mode=="walk":active_moving+=1
   distances[a.species]=float(distances.get(a.species,0.))+float(a.distance)
- return {"individuals":agents.size(),"moving_now":active_moving,"all_walk_distance_m":moved_distance,"walk_distance_by_species":distances,"max_wander_m":maxwander,"near":near_current,"near_high":near_high,"far":far_current,"max_near":max_near,"far_pose_meshes":far_pose_count,"far_pose_batch_changes":phase_changes}
+ return {"individuals":agents.size(),"moving_now":active_moving,"all_walk_distance_m":moved_distance,"walk_distance_by_species":distances,"max_wander_m":maxwander,"near":near_current,"near_high":near_high,"far":far_current,"culled_visual_only":culled_current,"max_near":max_near,"far_pose_meshes":far_pose_count,"far_pose_batch_changes":phase_changes}
