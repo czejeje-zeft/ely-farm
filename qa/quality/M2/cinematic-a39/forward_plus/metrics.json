@@ -1,0 +1,59 @@
+{
+	"actual_reflection_updates": 20,
+	"native_glow": true,
+	"native_ssao": true,
+	"native_ssil": true,
+	"native_volumetric": true,
+	"qualification": "Forward+ desktop cinematic comparison only; not Eco or Android performance",
+	"rendered": true,
+	"renderer": "forward_plus",
+	"renders": [
+		{
+			"file": "01-home-lighting.png",
+			"median_fps": 11.6767865483419,
+			"mirror_updates": 1,
+			"native_primitives": 1436532,
+			"p95_frame_ms": 86.816,
+			"position_plan": [
+				125.349998474121,
+				44.1999969482422
+			]
+		},
+		{
+			"file": "02-greenhouse-sss.png",
+			"median_fps": 10.3677438752553,
+			"mirror_updates": 1,
+			"native_primitives": 1524850,
+			"p95_frame_ms": 106.127,
+			"position_plan": [
+				75.0,
+				99.2300033569336
+			]
+		},
+		{
+			"file": "03-actual-river-planar.png",
+			"median_fps": 26.3921879123779,
+			"mirror_updates": 10,
+			"native_primitives": 131154,
+			"p95_frame_ms": 52.961,
+			"position_plan": [
+				418.0,
+				122.0
+			]
+		},
+		{
+			"file": "04-river-close.png",
+			"median_fps": 25.6686688228348,
+			"mirror_updates": 20,
+			"native_primitives": 237390,
+			"p95_frame_ms": 52.754,
+			"position_plan": [
+				424.299987792969,
+				111.5
+			]
+		}
+	],
+	"soft_light_angular_distance": 0.479999989271164,
+	"source_displacement_meshes": 1,
+	"sss_material_count": 36
+}

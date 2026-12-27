@@ -1,0 +1,121 @@
+{
+  "technical_probe": "PASS_FEATURES_RENDERED",
+  "visual_gate": "FAIL",
+  "performance": "FAIL_DESKTOP",
+  "physical_android": false,
+  "actual_render_metrics": {
+    "actual_reflection_updates": 20,
+    "native_glow": true,
+    "native_ssao": true,
+    "native_ssil": true,
+    "native_volumetric": true,
+    "qualification": "Forward+ desktop cinematic comparison only; not Eco or Android performance",
+    "rendered": true,
+    "renderer": "forward_plus",
+    "renders": [
+      {
+        "file": "01-home-lighting.png",
+        "median_fps": 11.6767865483419,
+        "mirror_updates": 1,
+        "native_primitives": 1436532,
+        "p95_frame_ms": 86.816,
+        "position_plan": [
+          125.349998474121,
+          44.1999969482422
+        ]
+      },
+      {
+        "file": "02-greenhouse-sss.png",
+        "median_fps": 10.3677438752553,
+        "mirror_updates": 1,
+        "native_primitives": 1524850,
+        "p95_frame_ms": 106.127,
+        "position_plan": [
+          75.0,
+          99.2300033569336
+        ]
+      },
+      {
+        "file": "03-actual-river-planar.png",
+        "median_fps": 26.3921879123779,
+        "mirror_updates": 10,
+        "native_primitives": 131154,
+        "p95_frame_ms": 52.961,
+        "position_plan": [
+          418.0,
+          122.0
+        ]
+      },
+      {
+        "file": "04-river-close.png",
+        "median_fps": 25.6686688228348,
+        "mirror_updates": 20,
+        "native_primitives": 237390,
+        "p95_frame_ms": 52.754,
+        "position_plan": [
+          424.299987792969,
+          111.5
+        ]
+      }
+    ],
+    "soft_light_angular_distance": 0.479999989271164,
+    "source_displacement_meshes": 1,
+    "sss_material_count": 36
+  },
+  "review": [
+    "Native rendered water has actual far trees in reflection, but water color is pale and river edges too straight; ripples too repetitive.",
+    "Courtyard grass still sparse/noisy, repetitive masonry modules and flat wood, insufficient landscaping density; renderer does not fix poor source assets.",
+    "Greenhouse canopy leaves and steel edges remain visibly synthetic/jagged with repetitive spacing, despite 36 actual SSS materials.",
+    "Full-world high renderer is not acceptable at 10.4-11.7 FPS in home and greenhouse. Eco remains the supported test mode. This was camera sampling, not full gameplay."
+  ],
+  "features": [
+    {
+      "name": "displacement mapping",
+      "evidence": "Actual Grass005 displacement texture bound to subdivided courtyard plane; visually needs stronger realistic relief."
+    },
+    {
+      "name": "fractal branching",
+      "evidence": "Previously source A25/A26 procedural branches, visible trees; crown/source realism still below target."
+    },
+    {
+      "name": "alpha masking",
+      "evidence": "Actual leaf alpha scissor materials and forest card shaders; aliasing remains."
+    },
+    {
+      "name": "procedural texture",
+      "evidence": "Actual ground/weather shaders and procedural blend; visible repetitive patterns."
+    },
+    {
+      "name": "soft shadows",
+      "evidence": "Forward+ sun angular distance .48, native shadow render; visual qualification failed."
+    },
+    {
+      "name": "ambient occlusion",
+      "evidence": "Forward+ native SSAO enabled and render; no controlled on/off visual test here."
+    },
+    {
+      "name": "subsurface scattering",
+      "evidence": "36 actual greenhouse leaf materials with enabled SSS; no isolated effect comparison."
+    },
+    {
+      "name": "planar reflection",
+      "evidence": "Native reflection camera 20 real updates, trees visible in river reflection."
+    },
+    {
+      "name": "flow map",
+      "evidence": "Existing hydrography water shader; actual ripples visible but flow visual needs work."
+    },
+    {
+      "name": "particle system",
+      "evidence": "Rain visible in actual river frames; not a full weather device test."
+    },
+    {
+      "name": "volumetric light",
+      "evidence": "Native volumetric fog property enabled, distant trees hazy; no qualified sun-shaft test."
+    },
+    {
+      "name": "emissive + bloom",
+      "evidence": "Native glow enabled, emissive sources in world; daylight probe does not establish quality of night bloom."
+    }
+  ]
+}

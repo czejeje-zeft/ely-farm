@@ -90,3 +90,6 @@ qa/quality/M3/forage-a37/*-local.txt
 
 # A38 full-resolution actual specimen screenshots kept local.
 qa/quality/M4/vehicles-a38/**/*.png
+
+# A39 true native Forward+ original PNGs retained locally.
+qa/quality/M2/cinematic-a39/**/*.png
