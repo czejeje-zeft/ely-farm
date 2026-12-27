@@ -45,7 +45,7 @@
         "material_detail": 6,
         "lighting_integration": 5,
         "composition_density": 5,
-        "motion_temporal_stability": 3,
+        "motion_temporal_stability": 4,
         "platform_fidelity_performance": 5
       },
       "evidence": [
@@ -93,12 +93,25 @@
         "assets/source-tree-candidate/manifest.json",
         "assets/source-tree-candidate/impostor-manifest.json",
         "assets/source-house-materials/manifest.json",
-        "assets/source-lighting/manifest.json"
+        "assets/source-lighting/manifest.json",
+        "qa/quality/M1/climate-candidate/state-test.txt",
+        "qa/quality/M1/climate-candidate/world-smoke.txt",
+        "qa/quality/M1/climate-candidate/metrics.json",
+        "qa/quality/M1/climate-candidate/dawn.png",
+        "qa/quality/M1/climate-candidate/rain.png",
+        "qa/quality/M1/climate-candidate/night.png",
+        "qa/quality/M1/climate-candidate/export-test.json",
+        "qa/quality/M1/lawn-detail-candidate/metrics.json",
+        "qa/quality/M1/lawn-detail-candidate/lawn-close.png",
+        "qa/quality/M1/lawn-detail-candidate/lawn-walking.png",
+        "qa/quality/M1/lawn-eco-candidate/metrics.json",
+        "qa/quality/M1/lawn-eco-candidate/lawn-walking.png",
+        "assets/source-audio/manifest.json"
       ],
-      "next": "M1 A7: temporal lighting/vegetation and realistic grounded lawn: test deterministic day-night/weather scene and real wind dynamics as M1 visual motion foundation (P05/P06 technical foundation, not full gameplay pass); compare actual native close lawn coverage and a denser photo-derived grass asset. Refine morphology/lighting before promoting assets; no M2 advancement.",
-      "candidate": "M1 A6 - native overcast, verified photo PBR and separately rendered tree",
-      "review": "Actual 5 Eco, 5 Compatibility Detail and one Forward+ fixed estate views. Verified overcast_soil HDRI candidate, new low-cost ground contact AO proxy (not SSAO), corrected solid rock photo PBR on 3D stones, reduced wood saturation, accurate material scale, mipmap/normal import and additional external-only grove of actual tree-derived impostors. Corrected prior speckled textures after second import; deck much less orange; stone faces more coherent. Broadleaf source Tree Small 02 (Burkea africana) reviewed separately with 2 mesh LODs and 4 true alpha orthographic cards; direct surface simplification retains canopy better than random whole-leaf deletion. Trunk looks more convincing, but canopy still thin/jagged and root contact poor, not approved as any estate fruit tree. Optional outside grove uses the reviewed cards only for lookdev; no canonical coordinates/counts changed. Sky remains too bright, ground patchy and simple, hard/absent shadows, artificial patio/empty interior, crop proxies and foliage not photo-quality. Better candidate, visual gate remains FAIL. Default world still A5; neither soft profile nor botanical, tree, garage or V9 candidates promoted.",
-      "technical": "Actual native default smoke and Windows resource ZIP packed-world smoke PASS; pack 178816039 bytes, 537 entries, no candidate file matches, all required resources present. In 1100x500 fixed 45-frame samples, soft Eco ~30 cap, soft Compatibility Detail 42.43-50.55 FPS. One real Vulkan Forward+ with SSAO+SSIL at 1100x500 only 16.76 FPS (load 26.3s), cannot qualify on Intel UHD. No 10min sustained or physical Android qualification. Tree original 1,939,380 leaf tris simplified to 338,875/120,000 with normalized errors .001036/.002674. Source and derivative checksum verification. CI A5 commit workflow 52122074349 succeeded; not release acceptance.",
+      "next": "M1 A8: improve actual grass/scene geometry and executable interaction foundation independently of visual gate: test an individually modeled hinged main estate gate, E/touch raycast input, collision traversal and saved state. No claim of finished interior/equip/human. Continue M1 aesthetic iteration and reject bad assets before promotion; M3 gameplay dependencies remain open.",
+      "candidate": "M1 A7 - temporal climate foundation and physically shaded lawn trials",
+      "review": "Real native world clock now advances during normal gameplay, pauses with pause menu, shows day/time and stores backward-compatible climate state in player save. Deterministic weather schedule and continuous transitions tested; optional temporal lookdev actually renders dawn, clear, cloudy, rain and night, with dynamic sun/sky, rain CPU particles, ground wetness, weather-driven grass wind, darkened unshaded foliage at night and practical lamps at original pendant locations. Actual CC0 field rain loop with crossfades and level conditioning plays in weather bus with captured engine PCM RMS. Profile is still visually unaccepted, weather audio/visuals are candidate-only (not default, not physical device playback tested); rain still static-looking streaks and fog merely distance fog, no claimed volumetric light. Independent lawn trial uses inverse-scaled true mesh normals, lit/backlight shader, denser near blades and coarse mid-distance layer (actual native 7 views per preset). Coverage improves visibly, but blade shapes, crop stand-ins, flat terrain and architecture remain game-like; gate FAIL, do not advance M2 or promote candidates.",
+      "technical": "Actual headless climate state test and world smoke passed including live clock/pause. Source JSON serialization covers state recovery, legacy saves load default climate. Actual five fixed climate view 45-frame means 38.93-42.91 FPS at 1100x500 Intel UHD. Engine Weather bus in rain 179200 frames / 48kHz RMS -40.11dB peak -20.22dB; clear/cloudy ~-108dB, proves engine mix only. Actual lawn Eco seven samples ~30 cap and Detail ~33.92-43.73 FPS; coarse instances accounted. Exported Windows resource pack 178837830 bytes, 545 entries, no candidate file matches, world clock smoke passed from pack. A6 native CI 52123844555 passed. No 10-minute benchmark, phone qualification or final gameplay release.",
       "history": [
         {
           "candidate": "A2",
@@ -235,6 +248,66 @@
             "qa/quality/M1/botany-candidates/jasmine-0-lod0-macro.png",
             "qa/quality/M1/botany-candidates/portulaca-0-lod0-macro.png"
           ]
+        },
+        {
+          "candidate": "A6",
+          "commit": "d5a85aa8eb308a052c986fea00c1ec48068a4c99",
+          "visual_scores": {
+            "geometry_silhouette": 5,
+            "material_detail": 6,
+            "lighting_integration": 5,
+            "composition_density": 5,
+            "motion_temporal_stability": 3,
+            "platform_fidelity_performance": 5
+          },
+          "review": "Actual 5 Eco, 5 Compatibility Detail and one Forward+ fixed estate views. Verified overcast_soil HDRI candidate, new low-cost ground contact AO proxy (not SSAO), corrected solid rock photo PBR on 3D stones, reduced wood saturation, accurate material scale, mipmap/normal import and additional external-only grove of actual tree-derived impostors. Corrected prior speckled textures after second import; deck much less orange; stone faces more coherent. Broadleaf source Tree Small 02 (Burkea africana) reviewed separately with 2 mesh LODs and 4 true alpha orthographic cards; direct surface simplification retains canopy better than random whole-leaf deletion. Trunk looks more convincing, but canopy still thin/jagged and root contact poor, not approved as any estate fruit tree. Optional outside grove uses the reviewed cards only for lookdev; no canonical coordinates/counts changed. Sky remains too bright, ground patchy and simple, hard/absent shadows, artificial patio/empty interior, crop proxies and foliage not photo-quality. Better candidate, visual gate remains FAIL. Default world still A5; neither soft profile nor botanical, tree, garage or V9 candidates promoted.",
+          "evidence": [
+            "qa/quality/M1/eco/approach.png",
+            "qa/quality/M1/eco/courtyard.png",
+            "qa/quality/M1/eco/garden-macro.png",
+            "qa/quality/M1/eco/metrics.json",
+            "qa/quality/M1/detail/courtyard.png",
+            "qa/quality/M1/detail/glazing.png",
+            "qa/quality/M1/detail/garden-macro.png",
+            "qa/quality/M1/detail/metrics.json",
+            "qa/quality/M1/forward-probe/approach.png",
+            "qa/quality/M1/forward-probe/metrics.json",
+            "qa/quality/M1/garage-candidate/garage-approach.png",
+            "qa/quality/M1/garage-candidate/garage-door-and-detail.png",
+            "qa/quality/M1/garage-candidate/metrics.json",
+            "assets/source-courtyard-plants/manifest.json",
+            "assets/source-architecture/home-courtyard-report.json",
+            "qa/quality/M1/detail/approach.png",
+            "qa/quality/M1/detail/roofline.png",
+            "qa/quality/M1/v9-exterior-candidate/approach.png",
+            "qa/quality/M1/v9-exterior-candidate/courtyard.png",
+            "qa/quality/M1/v9-exterior-candidate/glazing.png",
+            "qa/quality/M1/v9-exterior-candidate/metrics.json",
+            "assets/source-courtyard-ground/manifest.json",
+            "assets/source-architecture/home-v9-exterior-report.json",
+            "assets/source-botany/manifest.json",
+            "assets/source-botany/photo-material-manifest.json",
+            "qa/quality/M1/botany-candidates/contact-sheet.jpg",
+            "qa/quality/M1/botany-candidates/metrics.json",
+            "qa/quality/M1/botany-candidates/jasmine-0-lod0-macro.png",
+            "qa/quality/M1/botany-candidates/portulaca-0-lod0-macro.png",
+            "qa/quality/M1/soft-light-candidate/approach.png",
+            "qa/quality/M1/soft-light-candidate/courtyard.png",
+            "qa/quality/M1/soft-light-candidate/metrics.json",
+            "qa/quality/M1/soft-light-eco-candidate/courtyard.png",
+            "qa/quality/M1/soft-light-eco-candidate/metrics.json",
+            "qa/quality/M1/soft-forward-probe/approach.png",
+            "qa/quality/M1/soft-forward-probe/metrics.json",
+            "qa/quality/M1/tree-candidates/metrics.json",
+            "qa/quality/M1/tree-candidates/broadleaf-detail-three-quarter.png",
+            "qa/quality/M1/tree-candidates/broadleaf-detail-trunk.png",
+            "qa/quality/M1/tree-candidates/broadleaf-mid-three-quarter.png",
+            "qa/quality/M1/export-filter-test.json",
+            "assets/source-tree-candidate/manifest.json",
+            "assets/source-tree-candidate/impostor-manifest.json",
+            "assets/source-house-materials/manifest.json",
+            "assets/source-lighting/manifest.json"
+          ]
         }
       ]
     },
@@ -308,17 +381,32 @@
         {
           "id": "P05",
           "task": "Persistent world clock and day/night driving farm state",
-          "status": "NOT_STARTED"
+          "status": "PARTIAL",
+          "evidence": [
+            "qa/quality/M1/climate-candidate/metrics.json",
+            "qa/quality/M1/climate-candidate/state-test.txt"
+          ],
+          "review": "Live clock and save/pause proven; not yet driving farm production."
         },
         {
           "id": "P06",
           "task": "Weather transitions and persistence",
-          "status": "NOT_STARTED"
+          "status": "PARTIAL",
+          "evidence": [
+            "qa/quality/M1/climate-candidate/metrics.json",
+            "qa/quality/M1/climate-candidate/state-test.txt"
+          ],
+          "review": "Actual native candidate weather scenes/particles/wetness, not promoted or long-run qualified."
         },
         {
           "id": "P07",
           "task": "Footstep, tool, vehicle, animal/rain and room positional audio",
-          "status": "NOT_STARTED"
+          "status": "PARTIAL",
+          "evidence": [
+            "qa/quality/M1/climate-candidate/metrics.json",
+            "assets/source-audio/manifest.json"
+          ],
+          "review": "Single verified rain ambience bus PCM; no environment-wide sound, positional effects or device qualification."
         },
         {
           "id": "P08",
@@ -376,5 +464,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "M1 A6: actual overcast/photo PBR/broadleaf tree and packed-game exclusion tested. Visual gate still FAIL; default unchanged except release package filtering. Next A7 temporal realism and lawn."
+  "last_checkpoint": "M1 A7 real clock/pause, climate candidate, rain audio engine evidence and lawn LOD trials; visual FAIL. P05/P06/P07 foundations marked partial, not milestone PASS. A8 starts independent functional gate and further visual assets."
 }

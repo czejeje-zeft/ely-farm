@@ -15,6 +15,7 @@ var flower_count:int=0
 var shrub_count:int=0
 var cards:Array[MultiMeshInstance3D]=[]
 var card_mats:Array[StandardMaterial3D]=[]
+var card_base_colors:Array[Color]=[]
 
 func load_packed(key:String)->ArrayMesh:
 	var shapes:Array=JSON.parse_string(FileAccess.get_file_as_string(BASE+key+".json"))
@@ -90,13 +91,14 @@ func build(points:Array)->void:
 	var shrubs:Array[Transform3D]=[];var blossoms:Array[Transform3D]=[]
 	var rng:=RandomNumberGenerator.new();rng.seed=62419
 	var serial:=0
-	var soft:bool="--lookdev-soft" in OS.get_cmdline_user_args() or "--lookdev-soft-eco" in OS.get_cmdline_user_args()
+	var soft:bool="--lookdev-climate" in OS.get_cmdline_user_args() or "--lookdev-soft" in OS.get_cmdline_user_args() or "--lookdev-soft-eco" in OS.get_cmdline_user_args()
 	if soft:
 		for k in range(4):
 			var mat:=card_mats[0].duplicate() as StandardMaterial3D
 			mat.albedo_texture=load("res://assets/generated/tree-candidates/broadleaf-card-"+str(k)+".png")
 			mat.albedo_color=Color("#b2c3b0");mat.alpha_scissor_threshold=.24
 			card_mats.append(mat)
+	for m in card_mats:card_base_colors.append(m.albedo_color)
 	for p in points:
 		var cat:String=p["category"]
 		var x:=float(p["x"]);var z:=float(p["y"])
@@ -194,3 +196,8 @@ func _process(delta:float)->void:
 	if elapsed>.5:
 		elapsed=0
 		update_near()
+
+func set_climate_lighting(light:float)->void:
+	for i in range(card_mats.size()):
+		var base:Color=card_base_colors[i]
+		card_mats[i].albedo_color=Color(base.r*light,base.g*light,base.b*light,base.a)

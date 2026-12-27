@@ -1,0 +1,5 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+M1_HOUSE_MATERIAL_AUDIT {"glass":1,"plant_alpha":5,"planter_soil":1,"stone":2,"wood":2}
+ESTATE_READY_MS=8859 roots=3 plants=171 animals=206 crop_positions=14805
+WORLD_SMOKE_OK exact data, 3 architecture groups, 9189 instance transforms, movement, POV, map, live clock and pause; photo tuft count=127 fine tuft count=329 near trees=1

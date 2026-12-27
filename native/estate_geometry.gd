@@ -14,6 +14,8 @@ var source_counts:Dictionary={}
 var foliage:EstateFoliage
 var static_parts:Array[Node3D]=[]
 var courtyard_relief:ShaderMaterial
+var world_environment:Environment
+var terrain_materials:Array[ShaderMaterial]=[]
 var material_audit:Dictionary={"glass":0,"wood":0,"stone":0,"plant_alpha":0,"planter_soil":0}
 
 func v(x:float,z:float,y:float=0.0)->Vector3:
@@ -82,7 +84,7 @@ func build(progress:Callable)->void:
 	await get_tree().process_frame
 
 func soft_lookdev()->bool:
-	return "--lookdev-soft" in OS.get_cmdline_user_args() or "--lookdev-soft-eco" in OS.get_cmdline_user_args()
+	return "--lookdev-climate" in OS.get_cmdline_user_args() or "--lookdev-soft" in OS.get_cmdline_user_args() or "--lookdev-soft-eco" in OS.get_cmdline_user_args()
 
 func environment_panorama()->Texture2D:
 	return load(BASE+"lighting/overcast_soil.hdr") if soft_lookdev() else load(WM+"sky.hdr")
@@ -108,6 +110,7 @@ func setup_environment()->void:
 		print("M1_FORWARD_RENDERER active SSAO, SSIL and environment sky")
 
 	env.fog_enabled=true;env.fog_light_color=Color("#cbdad6");env.fog_density=.00018;env.fog_sky_affect=0.0
+	world_environment=env
 	var node:=WorldEnvironment.new();node.environment=env;add_child(node)
 	sun=DirectionalLight3D.new();sun.rotation_degrees=Vector3(-43,-35,0);sun.light_color=Color("#fff0d8");sun.light_energy=.70
 	if soft_lookdev():
@@ -127,6 +130,7 @@ func build_terrain()->void:
 	for region in [[0,0,400,16],[0,16,108,50],[146,16,254,50],[0,66,400,184]]:
 		plane_rect(region[0],region[1],region[2],region[3],.04,ground)
 	courtyard_relief=ground.duplicate() as ShaderMaterial
+	terrain_materials=[ground,courtyard_relief]
 	courtyard_relief.set_shader_parameter("grass_height",load(BASE+"courtyard-ground/Grass005/displacement.jpg"))
 	courtyard_relief.set_shader_parameter("earth_height",load(BASE+"terrain-scans/mud_forest/displacement.jpg"))
 	courtyard_relief.set_shader_parameter("relief_center",Vector2(127.0-200.0,41.0-125.0))

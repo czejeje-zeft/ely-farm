@@ -6,21 +6,26 @@ var patch:MultiMeshInstance3D
 var middle:MultiMeshInstance3D
 var fill:MultiMeshInstance3D
 var far:MultiMeshInstance3D
+var coarse:MultiMeshInstance3D
+var coarse_count:int=0
 var far_count:int=0
 var fill_count:int=0
 var old_pos:=Vector3.INF
 var mask:Image
 var near_count:int=0
 var middle_count:int=0
+var lawn_trial:bool=false
 
 func _ready()->void:
+	lawn_trial="--lookdev-lawn" in OS.get_cmdline_user_args() or "--lookdev-lawn-eco" in OS.get_cmdline_user_args()
 	var texture:Texture2D=load("res://assets/generated/world/vegetation-mask.png")
 	mask=texture.get_image()
 	if mask.is_compressed():mask.decompress()
-	patch=make_patch(photo_mesh("grass-near",.34,.125),900)
-	middle=make_patch(photo_mesh("grass-mid",.48,.105),620)
+	patch=make_patch(photo_mesh("grass-near",.40 if lawn_trial else .34,.164 if lawn_trial else .125),900)
+	middle=make_patch(photo_mesh("grass-mid",.55 if lawn_trial else .48,.136 if lawn_trial else .105),620)
 	fill=make_patch(fine_tuft(),2700)
 	far=make_patch(far_impostor(),3600)
+	if lawn_trial:coarse=make_patch(fine_tuft(true),5400)
 	rebuild()
 
 func make_patch(mesh:ArrayMesh,capacity:int)->MultiMeshInstance3D:
@@ -47,9 +52,14 @@ func photo_mesh(key:String,width:float,height:float)->ArrayMesh:
 		for i in range(vertices.size()):
 			vertices[i]=(vertices[i]-Vector3(bound.get_center().x,bound.position.y,bound.get_center().z))*scale_factor
 		arrays[Mesh.ARRAY_VERTEX]=vertices
+		if lawn_trial:
+			var normals:PackedVector3Array=arrays[Mesh.ARRAY_NORMAL]
+			for k in range(normals.size()):
+				normals[k]=Vector3(normals[k].x/scale_factor.x,normals[k].y/scale_factor.y,normals[k].z/scale_factor.z).normalized()
+			arrays[Mesh.ARRAY_NORMAL]=normals
 		result.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES,arrays)
 		var mat:=original.surface_get_material(index) as StandardMaterial3D
-		var shader_mat:=ShaderMaterial.new();shader_mat.shader=preload("res://estate_grass_blade.gdshader")
+		var shader_mat:=ShaderMaterial.new();shader_mat.shader=preload("res://estate_grass_lawn_trial.gdshader") if lawn_trial else preload("res://estate_grass_blade.gdshader")
 		shader_mat.set_shader_parameter("blade_atlas",mat.albedo_texture)
 		shader_mat.set_shader_parameter("blade_height",height)
 		shader_mat.set_shader_parameter("shade_map",load("res://assets/generated/world/canopy-shade.png"))
@@ -70,31 +80,33 @@ func far_impostor()->ArrayMesh:
 		for i in range(6):
 			st.set_uv(texcoords[i]);st.set_normal(Vector3.UP);st.add_vertex(vertices[i])
 	var mesh:=st.commit()
-	var mat:=ShaderMaterial.new();mat.shader=preload("res://estate_grass_blade.gdshader")
+	var mat:=ShaderMaterial.new();mat.shader=preload("res://estate_grass_lawn_trial.gdshader") if lawn_trial else preload("res://estate_grass_blade.gdshader")
 	mat.set_shader_parameter("blade_atlas",load("res://assets/generated/foliage/grass-far.png"))
 	mat.set_shader_parameter("blade_height",.14)
 	mat.set_shader_parameter("shade_map",load("res://assets/generated/world/canopy-shade.png"))
 	mesh.surface_set_material(0,mat);return mesh
 
-func fine_tuft()->ArrayMesh:
+func fine_tuft(coarse_lod:bool=false)->ArrayMesh:
 	var rng:=RandomNumberGenerator.new();rng.seed=713
 	var st:=SurfaceTool.new();st.begin(Mesh.PRIMITIVE_TRIANGLES)
-	for i in range(42):
+	for i in range(14 if coarse_lod else (61 if lawn_trial else 42)):
 		var a:=rng.randf_range(0,TAU)
-		var r:=sqrt(rng.randf())*.165
+		var r:=sqrt(rng.randf())*(.245 if coarse_lod else .165)
 		var root:=Vector3(cos(a)*r,0,sin(a)*r)
 		var heading:=rng.randf_range(0,TAU)
 		var side:=Vector3(cos(heading),0,sin(heading));var lean:=Vector3(-side.z,0,side.x)
-		var h:=rng.randf_range(.045,.095);var w:=rng.randf_range(.0024,.0042)
+		var h:=rng.randf_range(.075,.138) if lawn_trial else rng.randf_range(.045,.095);var w:=rng.randf_range(.0055,.008) if coarse_lod else (rng.randf_range(.003,.0055) if lawn_trial else rng.randf_range(.0024,.0042))
 		var mid:=root+Vector3.UP*h*.52+lean*h*.19
 		var tip:=root+Vector3.UP*h+lean*h*rng.randf_range(.23,.72)
 		var verts:=[root-side*w,root+side*w,mid+side*w*.65,root-side*w,mid+side*w*.65,mid-side*w*.65,mid-side*w*.65,mid+side*w*.65,tip]
 		var levels:=[0.0,0.0,.54,0.0,.54,.54,.54,.54,1.0]
 		var tint:=rng.randf_range(.74,1.12)
 		for j in range(9):
-			st.set_uv(Vector2(tint,levels[j]));st.set_normal(Vector3.UP);st.add_vertex(verts[j])
+			st.set_uv(Vector2(tint,levels[j]));st.set_normal(Vector3(-side.z,.5,side.x).normalized() if lawn_trial else Vector3.UP);st.add_vertex(verts[j])
 	var result:=st.commit();var m:=ShaderMaterial.new()
-	m.shader=preload("res://estate_grass_fill.gdshader")
+	m.shader=preload("res://estate_grass_lawn_trial.gdshader") if lawn_trial else preload("res://estate_grass_fill.gdshader")
+	if lawn_trial:
+		m.set_shader_parameter("photo",false);m.set_shader_parameter("blade_height",.138)
 	m.set_shader_parameter("shade_map",load("res://assets/generated/world/canopy-shade.png"))
 	result.surface_set_material(0,m);return result
 
@@ -142,3 +154,15 @@ func rebuild()->void:
 	middle_count=populate(middle,.53,radius-.16,outer,620)
 	fill_count=populate(fill,.22 if quality==0 else .205,0.0,radius+.42,1400 if quality==0 else 2700)
 	far_count=populate(far,.60 if quality==0 else .53,outer-.25,17.0 if quality==0 else 20.0,2200 if quality==0 else 3600)
+	if lawn_trial and coarse:
+		coarse_count=populate(coarse,.37 if quality==0 else .34,radius+.23,10.5 if quality==0 else 13.0,2400 if quality==0 else 5400)
+
+func set_wind_force(strength:float,light:float=1.0)->void:
+	for node in [patch,middle,fill,far,coarse]:
+		if not is_instance_valid(node):continue
+		var mesh:Mesh=node.multimesh.mesh
+		for i in range(mesh.get_surface_count()):
+			var mat:=mesh.surface_get_material(i) as ShaderMaterial
+			if mat:
+				mat.set_shader_parameter("wind_strength",clampf(strength,.2,3.0))
+				mat.set_shader_parameter("climate_light",clampf(light,.04,1.0))

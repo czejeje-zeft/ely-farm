@@ -13,6 +13,7 @@ uniform sampler2D shade_map : filter_linear_mipmap;
 uniform sampler2D bed_mask : filter_linear_mipmap;
 uniform sampler2D contact_map : filter_linear_mipmap;
 uniform float contact_strength=0.0;
+uniform float wetness=0.0;
 uniform sampler2D moss_detail : source_color, repeat_enable, filter_linear_mipmap;
 uniform sampler2D moss_normal : hint_normal, repeat_enable, filter_linear_mipmap;
 uniform sampler2D moss_rough : repeat_enable, filter_linear_mipmap;
@@ -78,5 +79,7 @@ void fragment(){
     NORMAL_MAP=mix(vec3(.5,.5,1.0),mix(texture(earth_normal,p/2.3).rgb,gn,green),blend*.72);
     NORMAL_MAP_DEPTH=.75;
     ROUGHNESS=mix(mix(.91,texture(moss_rough,p/2.1).r,moss_mix*green),texture(earth_rough,p/2.3).r,blend*(1.0-green));
-    SPECULAR=.12;
+    ALBEDO *= mix(1.0,.72,wetness);
+    ROUGHNESS=mix(ROUGHNESS,max(.33,ROUGHNESS*.54),wetness);
+    SPECULAR=mix(.12,.28,wetness);
 }

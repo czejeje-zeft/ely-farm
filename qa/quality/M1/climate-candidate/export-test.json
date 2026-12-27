@@ -1,0 +1,16 @@
+{
+  "resource_pack_bytes": 178837830,
+  "entries": 545,
+  "excluded_candidate_matches": [],
+  "required_resources": {
+    "world-plan.json": true,
+    "vegetation-mask": true,
+    "ground-contact": true,
+    "home.glb": true,
+    "estate.gd": true,
+    "world_climate": true,
+    "climate_director": true
+  },
+  "headless_packed_game_world_smoke": "PASS",
+  "note": "Windows resource pack with live clock, candidate audio/HDRI excluded; not actual Android size or audio device verification"
+}

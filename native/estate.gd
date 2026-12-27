@@ -20,12 +20,14 @@ var last_adapt:float=0.0
 var slow_samples:int=0
 var initial_scale:float=.65
 var lookdev_mode:bool=false
+var climate:WorldClimate
+var climate_director:ClimateDirector
 
 func _ready()->void:
 	var started:=Time.get_ticks_msec()
 	var args:=OS.get_cmdline_user_args()
-	lookdev_mode="--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
-	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args) else 0
+	lookdev_mode="--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--lookdev-climate" in args or "--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
+	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args or "--lookdev-climate" in args or "--lookdev-lawn" in args) else 0
 	make_loading()
 	geometry=EstateGeometry.new()
 	geometry.quality=GameState.quality
@@ -40,7 +42,12 @@ func _ready()->void:
 		player.position=Vector3(clampf(float(xyz[0]),-200,222),clampf(float(xyz[1]),.08,5),clampf(float(xyz[2]),-125,125))
 		player.set_orientation(float(saved.get("yaw",0)),float(saved.get("pitch",0)))
 		player.set_pov(bool(saved.get("third_person",false)))
+	climate=WorldClimate.new()
+	climate.restore(saved.get("climate",{}))
+	climate_director=ClimateDirector.new();add_child(climate_director)
+	climate_director.setup(geometry,player,climate,GameState.quality,"--lookdev-climate" in args)
 	grass=EstateGrass.new();grass.player=player;grass.quality=GameState.quality;add_child(grass)
+	climate_director.grass_layer=grass
 	geometry.foliage.player=player;geometry.foliage.update_near(true)
 	make_hud()
 	player.pause_requested.connect(toggle_pause)
@@ -68,17 +75,27 @@ func _ready()->void:
 		assert(geometry.foliage.active.size()>0)
 		assert(geometry.animal_sites.size()==206 and geometry.plan["points"].size()==171 and geometry.crop_sites.size()==14805)
 		var old:=player.position
+		var old_time:=climate.absolute_minute
 		Input.action_press("forward")
 		for i in range(35):await get_tree().physics_frame
 		Input.action_release("forward")
 		assert(player.position.distance_to(old)>.1)
+		assert(climate.absolute_minute>old_time)
+		toggle_pause()
+		await get_tree().process_frame
+		var paused_time:=climate.absolute_minute
+		for tick in range(6):await get_tree().process_frame
+		assert(is_equal_approx(climate.absolute_minute,paused_time))
+		toggle_pause()
 		player.set_pov(true);assert(player.third_camera.current)
 		player.set_pov(false);assert(player.first_camera.current)
 		toggle_map();assert(map_ui.visible and not player.control_enabled);toggle_map()
-		print("WORLD_SMOKE_OK exact data, 3 architecture groups, 9189 instance transforms, movement, POV, map; photo tuft count=",grass.near_count," fine tuft count=",grass.fill_count," near trees=",geometry.foliage.active.size())
+		print("WORLD_SMOKE_OK exact data, 3 architecture groups, 9189 instance transforms, movement, POV, map, live clock and pause; photo tuft count=",grass.near_count," fine tuft count=",grass.fill_count," near trees=",geometry.foliage.active.size())
 		get_tree().quit(0)
 	elif "--world-qa" in args:
 		await world_qa()
+	elif "--lookdev-climate" in args:
+		await climate_lookdev()
 	elif lookdev_mode:
 		await courtyard_lookdev()
 
@@ -171,7 +188,7 @@ func toggle_map()->void:
 	map_ui.visible=not map_ui.visible
 	player.set_control(not map_ui.visible)
 func save_player()->void:
-	GameState.save_player(player.position,player.yaw,player.pitch,player.third_person)
+	GameState.save_player(player.position,player.yaw,player.pitch,player.third_person,climate.state())
 func quality_name()->String:
 	return ["Eco","Balanced","Detail"][GameState.quality]
 func apply_quality()->void:
@@ -198,6 +215,9 @@ func apply_quality()->void:
 
 func _process(delta:float)->void:
 	if not is_instance_valid(player) or not is_instance_valid(zone_label):return
+	if not lookdev_mode and climate:
+		climate.running=not pause_ui.visible
+		climate.advance(delta)
 	last_hud+=delta;last_adapt+=delta
 	if last_hud>.5:
 		last_hud=0
@@ -208,6 +228,8 @@ func _process(delta:float)->void:
 			var r:Array=geometry.plan["zones"][key]
 			if Rect2(r[0],r[1],r[2],r[3]).has_point(Vector2(x,z)):zone=str(key).capitalize()
 		zone_label.text="%s  ·  x %.0f  z %.0f" % [zone,x,z]
+		if climate:
+			zone_label.text+="  |  Day %d  %s"%[climate.sample()["day"],climate.time_label()]
 		fps_label.text="%d FPS  ·  %s" % [Engine.get_frames_per_second(),quality_name()]
 	if last_adapt>2.0 and not lookdev_mode:
 		last_adapt=0
@@ -226,7 +248,7 @@ func capture_world_frame(dir:String,name:String,metrics:Dictionary)->void:
 	var fps:=45.0/(float(Time.get_ticks_usec()-started)/1000000.0)
 	await RenderingServer.frame_post_draw
 	get_viewport().get_texture().get_image().save_png(dir+"/"+name+".png")
-	metrics[name]={"fps_mean":fps,"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"near_grass_tufts":grass.near_count,"mid_grass_tufts":grass.middle_count,"fine_grass_tufts":grass.fill_count,"far_grass_tufts":grass.far_count,"near_trees":geometry.foliage.active.size(),"render_scale":get_viewport().scaling_3d_scale}
+	metrics[name]={"fps_mean":fps,"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"near_grass_tufts":grass.near_count,"mid_grass_tufts":grass.middle_count,"fine_grass_tufts":grass.fill_count,"coarse_grass_tufts":grass.coarse_count,"far_grass_tufts":grass.far_count,"near_trees":geometry.foliage.active.size(),"render_scale":get_viewport().scaling_3d_scale}
 	print("WORLD_FRAME ",name," ",JSON.stringify(metrics[name]))
 
 func world_qa()->void:
@@ -267,6 +289,8 @@ func courtyard_lookdev()->void:
 	if "--lookdev-v9" in OS.get_cmdline_user_args():tier="v9-exterior-candidate"
 	if "--lookdev-soft" in OS.get_cmdline_user_args():tier="soft-forward-probe" if "--lookdev-probe" in OS.get_cmdline_user_args() else "soft-light-candidate"
 	if "--lookdev-soft-eco" in OS.get_cmdline_user_args():tier="soft-light-eco-candidate"
+	if "--lookdev-lawn" in OS.get_cmdline_user_args():tier="lawn-detail-candidate"
+	if "--lookdev-lawn-eco" in OS.get_cmdline_user_args():tier="lawn-eco-candidate"
 	var dir:=ProjectSettings.globalize_path("res://../qa/quality/M1/"+tier)
 	DirAccess.make_dir_recursive_absolute(dir)
 	hud.hide();player.set_control(false)
@@ -280,6 +304,9 @@ func courtyard_lookdev()->void:
 		["roofline",113.0,43.0,5.2,128.0,31.0,2.4]
 	]
 	if "--lookdev-probe" in OS.get_cmdline_user_args():points.resize(1)
+	if "--lookdev-lawn" in OS.get_cmdline_user_args() or "--lookdev-lawn-eco" in OS.get_cmdline_user_args():
+		points.append(["lawn-close",118.2,56.0,.30,120.3,58.7,.07])
+		points.append(["lawn-walking",118.2,56.0,1.65,120.3,58.7,.20])
 	if "--lookdev-garage" in OS.get_cmdline_user_args():
 		points=[["garage-approach",125.0,60.0,1.68,136.0,54.0,1.6],["garage-door-and-detail",137.0,62.0,1.68,136.0,54.0,1.7],["garage-roofline",142.0,62.0,4.6,136.0,54.0,2.1]]
 	var metrics:Dictionary={}
@@ -291,4 +318,34 @@ func courtyard_lookdev()->void:
 	var f:=FileAccess.open(dir+"/metrics.json",FileAccess.WRITE)
 	if f:f.store_string(JSON.stringify({"quality":tier,"renderer":renderer,"material_surface_counts":geometry.material_audit,"fixed_viewpoints":points,"frames":metrics},"\t"))
 	print("M1_LOOKDEV_CAPTURED ",tier,"; actual visual review required")
+	get_tree().quit(0)
+
+func climate_lookdev()->void:
+	var dir:=ProjectSettings.globalize_path("res://../qa/quality/M1/climate-candidate")
+	DirAccess.make_dir_recursive_absolute(dir)
+	hud.hide();player.set_control(false)
+	var cam:=Camera3D.new();cam.fov=61;cam.near=.04;cam.far=1000;add_child(cam);cam.make_current()
+	player.position=geometry.v(116,55,.08);grass.rebuild();geometry.foliage.update_near(true)
+	cam.position=geometry.v(116,55,1.68);cam.look_at(geometry.v(129,35,2.15))
+	var minutes:Dictionary={"night":1320.0}
+	for day in range(14):
+		var dawn:=float(day)*1440.0+380.0
+		if climate.weather_at(dawn).x<.35 and not minutes.has("dawn"):minutes["dawn"]=dawn
+		var m:=float(day)*1440.0+780.0
+		var w:=climate.weather_at(m)
+		if w.y>.8 and not minutes.has("rain"):minutes["rain"]=m
+		elif w.x>.5 and w.y<.02 and not minutes.has("cloudy"):minutes["cloudy"]=m
+		elif w.x<.3 and not minutes.has("clear"):minutes["clear"]=m
+	assert(minutes.size()==5)
+	var metrics:Dictionary={};var states:Dictionary={}
+	for label in ["dawn","clear","cloudy","rain","night"]:
+		climate.absolute_minute=minutes[label]
+		climate_director.apply_sample()
+		states[label]=climate.sample()
+		for i in range(40):await RenderingServer.frame_post_draw
+		await capture_world_frame(dir,label,metrics)
+		states[label]["engine_audio"]=climate_director.audio_evidence()
+	var f:=FileAccess.open(dir+"/metrics.json",FileAccess.WRITE)
+	f.store_string(JSON.stringify({"states":states,"frames":metrics,"note":"native temporal lookdev; physical weather and lighting candidate, no save writes; engine bus audio measurement, not physical speaker/device qualification"},"	"))
+	f.close();print("CLIMATE_LOOKDEV_CAPTURED ",states)
 	get_tree().quit(0)

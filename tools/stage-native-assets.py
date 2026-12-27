@@ -328,3 +328,11 @@ if (materials/'manifest.json').exists():
                 t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
                 if name=='nor_gl':t=t.replace('compress/normal_map=0','compress/normal_map=1')
                 imp.write_text(t,encoding='utf-8')
+
+# CC0 non-musical field rain loop for climate lookdev only.
+audio_source=root/'assets/source-audio'
+if (audio_source/'manifest.json').exists():
+    target=out/'audio-candidate';target.mkdir(exist_ok=True)
+    m=json.loads((audio_source/'manifest.json').read_text(encoding='utf-8'))
+    src=audio_source/m['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==m['sha256']
+    shutil.copyfile(src,target/m['file'])

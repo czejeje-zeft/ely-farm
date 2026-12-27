@@ -1,0 +1,167 @@
+{
+	"frames": {
+		"clear": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 355.0,
+			"far_grass_tufts": 1408,
+			"fine_grass_tufts": 1910,
+			"fps_mean": 41.1315001480734,
+			"mid_grass_tufts": 590,
+			"near_grass_tufts": 767,
+			"near_trees": 4,
+			"primitives": 1746664.0,
+			"render_scale": 1.0
+		},
+		"cloudy": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 355.0,
+			"far_grass_tufts": 1408,
+			"fine_grass_tufts": 1910,
+			"fps_mean": 41.3280445681633,
+			"mid_grass_tufts": 590,
+			"near_grass_tufts": 767,
+			"near_trees": 4,
+			"primitives": 1746664.0,
+			"render_scale": 1.0
+		},
+		"dawn": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 374.0,
+			"far_grass_tufts": 1408,
+			"fine_grass_tufts": 1910,
+			"fps_mean": 40.0568985990767,
+			"mid_grass_tufts": 590,
+			"near_grass_tufts": 767,
+			"near_trees": 4,
+			"primitives": 1752186.0,
+			"render_scale": 1.0
+		},
+		"night": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 369.0,
+			"far_grass_tufts": 1408,
+			"fine_grass_tufts": 1910,
+			"fps_mean": 42.9070785237677,
+			"mid_grass_tufts": 590,
+			"near_grass_tufts": 767,
+			"near_trees": 4,
+			"primitives": 2009908.0,
+			"render_scale": 1.0
+		},
+		"rain": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 356.0,
+			"far_grass_tufts": 1408,
+			"fine_grass_tufts": 1910,
+			"fps_mean": 38.9267631877386,
+			"mid_grass_tufts": 590,
+			"near_grass_tufts": 767,
+			"near_trees": 4,
+			"primitives": 1750744.0,
+			"render_scale": 1.0
+		}
+	},
+	"note": "native temporal lookdev; physical weather and lighting candidate, no save writes; engine bus audio measurement, not physical speaker/device qualification",
+	"states": {
+		"clear": {
+			"cloud": 0.159999966621399,
+			"day": 4,
+			"daylight": 1.0,
+			"elevation": 1.45658183029555,
+			"engine_audio": {
+				"audio_player_playing": true,
+				"capture_available": true,
+				"frames": 164352,
+				"mix_rate": 48000.0,
+				"peak_db": -86.2498802191633,
+				"rms_db": -107.652553889113
+			},
+			"minute": 780.0,
+			"rain": 0.0,
+			"time": "13:00",
+			"twilight": 0.0,
+			"wetness": 0.0400000214576721,
+			"wind": 0.247999981641769
+		},
+		"cloudy": {
+			"cloud": 0.649999976158142,
+			"day": 2,
+			"daylight": 1.0,
+			"elevation": 1.45658183029555,
+			"engine_audio": {
+				"audio_player_playing": true,
+				"capture_available": true,
+				"frames": 165888,
+				"mix_rate": 48000.0,
+				"peak_db": -89.0137545230854,
+				"rms_db": -108.497381811573
+			},
+			"minute": 780.0,
+			"rain": 0.0,
+			"time": "13:00",
+			"twilight": 0.0,
+			"wetness": 0.169999986886978,
+			"wind": 0.517499986886978
+		},
+		"dawn": {
+			"cloud": 0.257142841815948,
+			"day": 7,
+			"daylight": 0.792215290473089,
+			"elevation": 0.131427763744418,
+			"engine_audio": {
+				"audio_player_playing": true,
+				"capture_available": true,
+				"frames": 221184,
+				"mix_rate": 48000.0,
+				"peak_db": -88.7343138686475,
+				"rms_db": -108.437358313915
+			},
+			"minute": 380.0,
+			"rain": 0.0,
+			"time": "06:20",
+			"twilight": 0.767520613021855,
+			"wetness": 0.0657726004719734,
+			"wind": 0.301428562998772
+		},
+		"night": {
+			"cloud": 0.159999996423721,
+			"day": 1,
+			"daylight": 0.0,
+			"elevation": -1.30593554224864,
+			"engine_audio": {
+				"audio_player_playing": true,
+				"capture_available": true,
+				"frames": 158720,
+				"mix_rate": 48000.0,
+				"peak_db": -21.0539946964533,
+				"rms_db": -54.0189243774319
+			},
+			"minute": 1320.0,
+			"rain": 0.0,
+			"time": "22:00",
+			"twilight": 0.0,
+			"wetness": 0.0400000065565109,
+			"wind": 0.247999998033047
+		},
+		"rain": {
+			"cloud": 0.980000019073486,
+			"day": 1,
+			"daylight": 1.0,
+			"elevation": 1.45658183029555,
+			"engine_audio": {
+				"audio_player_playing": true,
+				"capture_available": true,
+				"frames": 179200,
+				"mix_rate": 48000.0,
+				"peak_db": -20.216988690684,
+				"rms_db": -40.1147475016142
+			},
+			"minute": 780.0,
+			"rain": 0.949999988079071,
+			"time": "13:00",
+			"twilight": 0.0,
+			"wetness": 0.819999992847443,
+			"wind": 0.927000007629395
+		}
+	}
+}
