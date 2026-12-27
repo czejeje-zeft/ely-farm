@@ -1,0 +1,86 @@
+name: Free GPU botanical asset previews
+on:
+  push:
+    paths:
+      - '.github/workflows/gpu-botany.yml'
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Render existing public botanical GLBs under zero-cost cap
+        env:
+          EXISTING_KEY: ${{ secrets.JANCTION_RENDER_API_KEY }}
+        run: |
+          mkdir -p gpu-botany
+          python3 - <<'PY'
+          import os,json,time,urllib.request,urllib.error,urllib.parse
+          from pathlib import Path
+          base="https://render.janction.jp"
+          out=Path("gpu-botany")
+          report={"provider":"JANCTION Render","limit":"max_yen=0; no payment; one key for this batch","assets":[]}
+          def call(path,body=None,key=None):
+              h={"Accept":"application/json"}
+              if body is not None:h["Content-Type"]="application/json"
+              if key:h["X-API-Key"]=key
+              req=urllib.request.Request(base+path,data=json.dumps(body).encode() if body is not None else None,headers=h)
+              with urllib.request.urlopen(req,timeout=80) as r:return json.load(r)
+          def save(): (out/"report.json").write_text(json.dumps(report,indent=2))
+          try:
+              key=os.environ.get("EXISTING_KEY") or call("/v1/keys",{"label":"ely-farm-botany"}).get("api_key")
+              if not key:raise RuntimeError("no API key issued")
+              report["connected"]=True
+              for short,model,license in [
+                ("mango","mango_compact_dense_canopy_v5_lod1.glb","CC BY-SA 3.0 (texture derivative; credits/SOURCES-BOTANICAL.md)"),
+                ("grass","lawn_bermuda_trimmed_v6_lod2.glb","CC0 source texture; credits/SOURCES-BOTANICAL.md")]:
+                  rec={"name":short,"model":model,"license":license}
+                  report["assets"].append(rec)
+                  url="https://raw.githubusercontent.com/czejeje-zeft/ely-farm/a7f6d30bec625700668e81f70368506160168efd/dist/models/upgrade/"+model
+                  args={"scene_url":url,"kind":"preview","preset":"product","width":720,"height":720,"samples":32,"environment":"overcast","engine":"cycles","max_yen":0}
+                  try:
+                      # The API refuses any render that cannot fit the free balance.
+                      response=call("/v1/jobs",args,key)
+                      jid=response.get("job_id")
+                      if not jid:raise RuntimeError("no job id")
+                      j=response
+                      for _ in range(48):
+                          j=call("/v1/jobs/"+jid,key=key);status=j.get("status")
+                          if status in {"done","succeeded","completed","success","failed","error","cancelled","canceled"}:break
+                          time.sleep(5)
+                      rec.update({"status":j.get("status"),"gpu_seconds":j.get("gpu_seconds"),"device":j.get("device"),"cost":j.get("cost")})
+                      arts=j.get("artifacts") or []
+                      if isinstance(arts,dict):arts=[{"name":n,**(v if isinstance(v,dict) else {})} for n,v in arts.items()]
+                      files=[]
+                      for a in arts:
+                          n=(a.get("name") or a.get("filename")) if isinstance(a,dict) else str(a)
+                          if n and n.endswith((".png",".jpg",".jpeg",".webp")) and "/" not in n:
+                              req=urllib.request.Request(base+"/v1/jobs/"+jid+"/artifacts/"+urllib.parse.quote(n),headers={"X-API-Key":key})
+                              try:
+                                  with urllib.request.urlopen(req,timeout=60) as f:
+                                      data=f.read()
+                                      if data[:8]==b"\x89PNG\r\n\x1a\n" or data[:2]==b"\xff\xd8" or data[:4]==b"RIFF":
+                                          dest=out/(short+"-"+n);dest.write_bytes(data);files.append(dest.name)
+                              except Exception:pass
+                      rec["downloaded_images"]=files
+                  except urllib.error.HTTPError as e:
+                      rec["http_status"]=e.code
+                      if e.code in (402,429):
+                          rec["status"]="zero-cost limit or quota reached"
+                          save();break
+                  except Exception as e:
+                      rec["error_type"]=type(e).__name__
+                  save()
+          except urllib.error.HTTPError as e:report["http_status"]=e.code
+          except Exception as e:report["error_type"]=type(e).__name__
+          finally:
+              save()
+              print(json.dumps(report,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: free-gpu-botany-preview
+          path: gpu-botany/
+          retention-days: 7
