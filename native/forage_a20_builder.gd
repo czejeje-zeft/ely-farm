@@ -11,6 +11,7 @@ var bale_batches:Dictionary={}
 var stack_colliders:Dictionary={}
 var positions:Array=[]
 var rendered:bool
+var estate_mode:bool=false
 var lod_timer:float=0.
 var last_near:Array=[]
 var last_far:Array=[]
@@ -24,7 +25,7 @@ func build(r:bool)->void:
  rendered=r;structure.name="DryForageAndSilage";add_child(structure)
  materials["concrete"]=photo(Color("#b7bab0"),"crop-a16/concrete-neutral.jpg","crop-a16/concrete_floor-nor_gl.jpg",.55);materials["gravel"]=photo(Color("#b6b4a4"),"crop-a16/gravel_ground_01-diffuse.jpg","crop-a16/gravel_ground_01-nor_gl.jpg",.35)
  materials["steel"]=mat(Color("#67776b"),.60,.52);materials["dark"]=mat(Color("#39453e"),.71,.44);materials["roof"]=photo(Color("#aeb4ab"),"workshop-a17/materials/corrugated_iron-diffuse.jpg","workshop-a17/materials/corrugated_iron-nor_gl.jpg",.9)
- box(structure,Vector3(44,.12,36),Vector3(9,-.06,0),materials.gravel,true)
+ if not estate_mode:box(structure,Vector3(44,.12,36),Vector3(9,-.06,0),materials.gravel,true)
  box(structure,Vector3(15,.14,20),Vector3(0,.07,0),materials.concrete,true)
  ramp(Vector3(-2.1,.14,10),Vector3(2.1,.14,10),Vector3(2.1,.002,10.85),Vector3(-2.1,.002,10.85))
  ramp(Vector3(2.1,.14,-10),Vector3(-2.1,.14,-10),Vector3(-2.1,.002,-10.85),Vector3(2.1,.002,-10.85))
@@ -44,7 +45,10 @@ func build(r:bool)->void:
   box(structure,Vector3(.14,.14,21.4),Vector3(s*8.06,5.68,0),materials.dark)
  for z in [-10.,10.]:
   label(structure,"DRY STRAW / HAY STORAGE",Vector3(0,5.15,z+.05),0 if z>0 else PI,.005)
- hay_label=label(structure,"",Vector3(0,1.82,8.85),0,.003)
+ if estate_mode:
+  box(structure,Vector3(2.20,.62,.08),Vector3(0,3.66,9.80),materials.dark)
+  hay_label=label(structure,"",Vector3(0,3.66,9.85),0,.00165)
+ else:hay_label=label(structure,"",Vector3(0,1.82,8.85),0,.003)
  for a in ["in","out"]:
   var pos:=Vector3(-.85 if a=="in" else .85,1.22,8.9);var p:=ForageA20Port.new();p.setup(stock,"hay-bank",a);p.position=pos;structure.add_child(p);ports["hay-"+a]=p
   box(structure,Vector3(.08,1.06,.08),Vector3(pos.x,.66,pos.z-.05),materials.steel,true)
@@ -70,7 +74,7 @@ func ramp(a:Vector3,b:Vector3,c:Vector3,d:Vector3)->void:
  for pt in [a,b,c,a,c,d]:st.add_vertex(pt)
  st.generate_normals();var n:=MeshInstance3D.new();n.mesh=st.commit();structure.add_child(n);n.create_trimesh_collision()
 func beam(a:Vector3,b:Vector3,w:float,material:Material)->void:
- var n:=box(structure,Vector3(w,w,a.distance_to(b)),(a+b)*.5,material);n.look_at(b,Vector3.UP)
+ var n:=box(structure,Vector3(w,w,a.distance_to(b)),(a+b)*.5,material);n.look_at(structure.to_global(b),Vector3.UP)
 func add_bales()->void:
  var cols:Array=[-6.45,-4.65,-2.85,4.25,6.05]
  # Slots fill bottom-first. Each stack has collision height derived from actual count.
@@ -96,7 +100,14 @@ func update_lod(force:bool=false)->void:
  var count:int=stock.ledger.mass("hay-bank")/150;var near:Array=[];var far:Array=[]
  for i in range(count):
   var s:Dictionary=bale_slots[i]
-  if pos.distance_to(s.position)<4.5:near.append(i)
+  if estate_mode and camera:
+   var world_pos:=to_global(s.position+Vector3(0,.34,0))
+   var visible_slot:bool=camera.is_position_in_frustum(world_pos)
+   if not visible_slot:
+    for corner in [Vector3(-.9,-.38,-.68),Vector3(.9,-.38,.68),Vector3(-.9,.38,.68),Vector3(.9,.38,-.68)]:
+     if camera.is_position_in_frustum(world_pos+corner):visible_slot=true;break
+   if not visible_slot:continue
+  if pos.distance_to(s.position)<(3.15 if estate_mode else 4.5):near.append(i)
   else:far.append(i)
  if not force and near==last_near and far==last_far:return
  last_near=near;last_far=far
@@ -109,7 +120,7 @@ func update_lod(force:bool=false)->void:
    mm.visible_instance_count=slots.size()
 func _process(dt:float)->void:
  lod_timer+=dt
- if lod_timer>.35:lod_timer=0.;update_lod()
+ if lod_timer>(.16 if estate_mode else .35):lod_timer=0.;update_lod()
 func refresh()->void:
  var count:int=stock.ledger.mass("hay-bank")/150
  hay_label.text="DRY STRAW  %d / 160 BALES\n%d kg"%[count,stock.ledger.mass("hay-bank")]

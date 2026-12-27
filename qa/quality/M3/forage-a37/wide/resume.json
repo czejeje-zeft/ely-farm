@@ -1,0 +1,51 @@
+{
+	"position_restored": true,
+	"rendered": true,
+	"seals": {
+		"silage-1": true,
+		"silage-2": true,
+		"silage-3": true,
+		"silage-4": true,
+		"silage-5": true,
+		"silage-6": true,
+		"silage-7": false,
+		"silage-8": false,
+		"silage-9": true
+	},
+	"shared_stock_ledger": true,
+	"stock": {
+		"masses": {
+			"hay-bank": 18000,
+			"maize-1": 16000,
+			"maize-2": 10000,
+			"maize-3": 7000,
+			"out-maize": 0,
+			"out-rice": 0,
+			"out-silage": 250,
+			"out-straw": 150,
+			"receive-maize": 1000,
+			"receive-rice": 1000,
+			"receive-silage": 2750,
+			"receive-straw": 750,
+			"rice-1": 12500,
+			"rice-2": 18000,
+			"rice-3": 8000,
+			"silage-1": 7000,
+			"silage-2": 7000,
+			"silage-3": 6750,
+			"silage-4": 7000,
+			"silage-5": 7000,
+			"silage-6": 7000,
+			"silage-7": 0,
+			"silage-8": 0,
+			"silage-9": 250
+		},
+		"totals": {
+			"dry_straw": 18900,
+			"maize": 34000,
+			"rice": 39500,
+			"wet_silage": 45000
+		},
+		"version": 1
+	}
+}

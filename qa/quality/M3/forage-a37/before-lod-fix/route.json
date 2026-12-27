@@ -1,0 +1,317 @@
+{
+	"actual_travel_m": 77.0492898002267,
+	"baseline_totals": {
+		"dry_straw": 18900,
+		"maize": 34000,
+		"rice": 39500,
+		"wet_silage": 45000
+	},
+	"final_totals": {
+		"dry_straw": 18900,
+		"maize": 34000,
+		"rice": 39500,
+		"wet_silage": 45000
+	},
+	"physical_android": false,
+	"rendered": true,
+	"renders": [
+		{
+			"file": "01-straw-intake.png",
+			"median_fps": 17.4468307831882,
+			"native_primitives": 1072980,
+			"p95_frame_ms": 70.71,
+			"position_plan": [
+				191.573708534241,
+				152.173652648926
+			]
+		},
+		{
+			"file": "02-hay-storage.png",
+			"median_fps": 28.4640783331436,
+			"native_primitives": 1149463,
+			"p95_frame_ms": 38.637,
+			"position_plan": [
+				192.500215530396,
+				134.558213233948
+			]
+		},
+		{
+			"file": "03-open-silage.png",
+			"median_fps": 26.6148564128497,
+			"native_primitives": 1077492,
+			"p95_frame_ms": 46.96,
+			"position_plan": [
+				203.569308042526,
+				151.2141456604
+			]
+		},
+		{
+			"file": "04-resealed-bunker.png",
+			"median_fps": 28.9059112588524,
+			"native_primitives": 1188253,
+			"p95_frame_ms": 44.79,
+			"position_plan": [
+				216.442209243774,
+				151.210861206055
+			]
+		}
+	],
+	"replacement": {
+		"affected_nodes": 2,
+		"rect": [
+			184.199996948242,
+			131.25,
+			35.5999984741211,
+			21.5
+		],
+		"removed_instances": 108,
+		"removed_triangles": 13167,
+		"retained_instances": 48,
+		"retained_triangles": 16464
+	},
+	"route": [
+		{
+			"actual_input_frames": 490,
+			"actual_plan": [
+				191.573708534241,
+				152.173652648926
+			],
+			"actual_travel_m": 11.747052368708,
+			"error_m": 0.0798736214637756,
+			"label": "straw receiving port",
+			"target_plan": [
+				191.64999961853,
+				152.14999961853
+			]
+		},
+		{
+			"actual_input_frames": 72,
+			"actual_plan": [
+				193.288826465607,
+				152.155710220337
+			],
+			"actual_travel_m": 1.68022401956841,
+			"error_m": 0.0614394061267376,
+			"label": "straw dispatch port",
+			"target_plan": [
+				193.349999904633,
+				152.14999961853
+			]
+		},
+		{
+			"actual_input_frames": 90,
+			"actual_plan": [
+				192.535788536072,
+				150.121576309204
+			],
+			"actual_travel_m": 2.14214842300862,
+			"error_m": 0.0800255984067917,
+			"label": "barn central aisle",
+			"target_plan": [
+				192.5,
+				150.049999237061
+			]
+		},
+		{
+			"actual_input_frames": 644,
+			"actual_plan": [
+				192.500215530396,
+				134.558213233948
+			],
+			"actual_travel_m": 15.5294831269421,
+			"error_m": 0.0582136325538158,
+			"label": "walk through dry feed storage",
+			"target_plan": [
+				192.5,
+				134.5
+			]
+		},
+		{
+			"actual_input_frames": 749,
+			"actual_plan": [
+				192.500002861023,
+				152.636182785034
+			],
+			"actual_travel_m": 18.0515633299947,
+			"error_m": 0.0638179779052734,
+			"label": "return from barn",
+			"target_plan": [
+				192.5,
+				152.700000762939
+			]
+		},
+		{
+			"actual_input_frames": 452,
+			"actual_plan": [
+				203.423733949661,
+				152.699645996094
+			],
+			"actual_travel_m": 10.8954705973156,
+			"error_m": 0.0762668773531914,
+			"label": "yard silo lane",
+			"target_plan": [
+				203.5,
+				152.700000762939
+			]
+		},
+		{
+			"actual_input_frames": 63,
+			"actual_plan": [
+				203.928530693054,
+				151.263235092163
+			],
+			"actual_travel_m": 1.49331128783524,
+			"error_m": 0.0706321448087692,
+			"label": "sealed withdrawal port",
+			"target_plan": [
+				203.960000038147,
+				151.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 15,
+			"actual_plan": [
+				203.569308042526,
+				151.2141456604
+			],
+			"actual_travel_m": 0.328360870946199,
+			"error_m": 0.0707367211580276,
+			"label": "cover control",
+			"target_plan": [
+				203.5,
+				151.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 14,
+			"actual_plan": [
+				203.883303642273,
+				151.203695297241
+			],
+			"actual_travel_m": 0.278440634720027,
+			"error_m": 0.0767853260040283,
+			"label": "opened withdrawal port",
+			"target_plan": [
+				203.960000038147,
+				151.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 13,
+			"actual_plan": [
+				203.569151639938,
+				151.20092010498
+			],
+			"actual_travel_m": 0.278339111246169,
+			"error_m": 0.069157749414444,
+			"label": "reseal",
+			"target_plan": [
+				203.5,
+				151.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 39,
+			"actual_plan": [
+				203.506296634674,
+				152.141315460205
+			],
+			"actual_travel_m": 0.907057370059192,
+			"error_m": 0.0590221360325813,
+			"label": "service lane",
+			"target_plan": [
+				203.5,
+				152.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 516,
+			"actual_plan": [
+				215.975845336914,
+				152.19952583313
+			],
+			"actual_travel_m": 12.4345710822381,
+			"error_m": 0.0641573369503021,
+			"label": "empty bunker approach",
+			"target_plan": [
+				216.040000915527,
+				152.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 39,
+			"actual_plan": [
+				216.034152984619,
+				151.258836746216
+			],
+			"actual_travel_m": 0.907006653957069,
+			"error_m": 0.0591258928179741,
+			"label": "empty bunker intake",
+			"target_plan": [
+				216.040000915527,
+				151.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 17,
+			"actual_plan": [
+				216.442209243774,
+				151.210861206055
+			],
+			"actual_travel_m": 0.376260923687369,
+			"error_m": 0.0588023848831654,
+			"label": "empty bunker now loaded",
+			"target_plan": [
+				216.5,
+				151.200000762939
+			]
+		}
+	],
+	"seal_state": {
+		"silage-1": true,
+		"silage-2": true,
+		"silage-3": true,
+		"silage-4": true,
+		"silage-5": true,
+		"silage-6": true,
+		"silage-7": false,
+		"silage-8": false,
+		"silage-9": true
+	},
+	"shared_stock_ledger": true,
+	"storage_snapshot": {
+		"masses": {
+			"hay-bank": 18000.0,
+			"maize-1": 16000.0,
+			"maize-2": 10000.0,
+			"maize-3": 7000.0,
+			"out-maize": 0.0,
+			"out-rice": 0.0,
+			"out-silage": 250.0,
+			"out-straw": 150.0,
+			"receive-maize": 1000.0,
+			"receive-rice": 1000.0,
+			"receive-silage": 2750.0,
+			"receive-straw": 750.0,
+			"rice-1": 12500.0,
+			"rice-2": 18000.0,
+			"rice-3": 8000.0,
+			"silage-1": 7000.0,
+			"silage-2": 7000.0,
+			"silage-3": 6750.0,
+			"silage-4": 7000.0,
+			"silage-5": 7000.0,
+			"silage-6": 7000.0,
+			"silage-7": 0.0,
+			"silage-8": 0.0,
+			"silage-9": 250.0
+		},
+		"totals": {
+			"dry_straw": 18900.0,
+			"maize": 34000.0,
+			"rice": 39500.0,
+			"wet_silage": 45000.0
+		},
+		"version": 1.0
+	}
+}

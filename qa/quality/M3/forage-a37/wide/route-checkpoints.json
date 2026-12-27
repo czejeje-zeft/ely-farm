@@ -1,0 +1,201 @@
+{
+	"actual_travel_m": 77.0490993447602,
+	"route": [
+		{
+			"actual_input_frames": 490,
+			"actual_plan": [
+				191.573708534241,
+				152.173652648926
+			],
+			"actual_travel_m": 11.747052368708,
+			"error_m": 0.0798736214637756,
+			"label": "straw receiving port",
+			"target_plan": [
+				191.64999961853,
+				152.14999961853
+			]
+		},
+		{
+			"actual_input_frames": 72,
+			"actual_plan": [
+				193.288826465607,
+				152.155710220337
+			],
+			"actual_travel_m": 1.68022401956841,
+			"error_m": 0.0614394061267376,
+			"label": "straw dispatch port",
+			"target_plan": [
+				193.349999904633,
+				152.14999961853
+			]
+		},
+		{
+			"actual_input_frames": 90,
+			"actual_plan": [
+				192.535788536072,
+				150.121576309204
+			],
+			"actual_travel_m": 2.14214842300862,
+			"error_m": 0.0800255984067917,
+			"label": "barn central aisle",
+			"target_plan": [
+				192.5,
+				150.049999237061
+			]
+		},
+		{
+			"actual_input_frames": 644,
+			"actual_plan": [
+				192.500215530396,
+				134.558213233948
+			],
+			"actual_travel_m": 15.5294831269421,
+			"error_m": 0.0582136325538158,
+			"label": "walk through dry feed storage",
+			"target_plan": [
+				192.5,
+				134.5
+			]
+		},
+		{
+			"actual_input_frames": 749,
+			"actual_plan": [
+				192.500002861023,
+				152.636276245117
+			],
+			"actual_travel_m": 18.0516341086477,
+			"error_m": 0.0637245178222656,
+			"label": "return from barn",
+			"target_plan": [
+				192.5,
+				152.700000762939
+			]
+		},
+		{
+			"actual_input_frames": 452,
+			"actual_plan": [
+				203.423993349075,
+				152.699636459351
+			],
+			"actual_travel_m": 10.895365673583,
+			"error_m": 0.0760075226426125,
+			"label": "yard silo lane",
+			"target_plan": [
+				203.5,
+				152.700000762939
+			]
+		},
+		{
+			"actual_input_frames": 63,
+			"actual_plan": [
+				203.928556442261,
+				151.263206481934
+			],
+			"actual_travel_m": 1.49324890971184,
+			"error_m": 0.0705950632691383,
+			"label": "sealed withdrawal port",
+			"target_plan": [
+				203.960000038147,
+				151.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 15,
+			"actual_plan": [
+				203.569329977036,
+				151.214134216309
+			],
+			"actual_travel_m": 0.328361621592194,
+			"error_m": 0.0707559213042259,
+			"label": "cover control",
+			"target_plan": [
+				203.5,
+				151.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 14,
+			"actual_plan": [
+				203.883327245712,
+				151.203693389893
+			],
+			"actual_travel_m": 0.278441271744668,
+			"error_m": 0.0767616629600525,
+			"label": "opened withdrawal port",
+			"target_plan": [
+				203.960000038147,
+				151.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 13,
+			"actual_plan": [
+				203.569174289703,
+				151.200922012329
+			],
+			"actual_travel_m": 0.278339548967779,
+			"error_m": 0.0691804215312004,
+			"label": "reseal",
+			"target_plan": [
+				203.5,
+				151.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 39,
+			"actual_plan": [
+				203.50629901886,
+				152.141317367554
+			],
+			"actual_travel_m": 0.90706082014367,
+			"error_m": 0.0590204931795597,
+			"label": "service lane",
+			"target_plan": [
+				203.5,
+				152.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 516,
+			"actual_plan": [
+				215.975875854492,
+				152.19952583313
+			],
+			"actual_travel_m": 12.4344765511341,
+			"error_m": 0.0641268193721771,
+			"label": "empty bunker approach",
+			"target_plan": [
+				216.040000915527,
+				152.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 39,
+			"actual_plan": [
+				216.034151077271,
+				151.258832931519
+			],
+			"actual_travel_m": 0.90700627816841,
+			"error_m": 0.0591222830116749,
+			"label": "empty bunker intake",
+			"target_plan": [
+				216.040000915527,
+				151.200000762939
+			]
+		},
+		{
+			"actual_input_frames": 17,
+			"actual_plan": [
+				216.442205429077,
+				151.210861206055
+			],
+			"actual_travel_m": 0.376256622839719,
+			"error_m": 0.0588061362504959,
+			"label": "empty bunker now loaded",
+			"target_plan": [
+				216.5,
+				151.200000762939
+			]
+		}
+	]
+}

@@ -1,0 +1,66 @@
+{
+  "technical": "PASS",
+  "visual": "FAIL",
+  "physical_android": false,
+  "observations": [
+    "Actual hay bale shapes and geometry do not yet meet photoreal standard; surface is repetitive and blocky.",
+    "Bunker labels look like debug floating UI, silo cover and fill too uniform; background visible tree card and greenhouse texture flaws remain.",
+    "Aisle and storage location accessible; actual native route and Continue verified."
+  ],
+  "route_m": 77.0490993447602,
+  "baseline_totals": {
+    "dry_straw": 18900,
+    "maize": 34000,
+    "rice": 39500,
+    "wet_silage": 45000
+  },
+  "final_totals": {
+    "dry_straw": 18900,
+    "maize": 34000,
+    "rice": 39500,
+    "wet_silage": 45000
+  },
+  "samples": [
+    {
+      "file": "01-straw-intake.png",
+      "median_fps": 21.6174149895156,
+      "native_primitives": 1059312,
+      "p95_frame_ms": 54.996,
+      "position_plan": [
+        191.573708534241,
+        152.173652648926
+      ]
+    },
+    {
+      "file": "02-hay-storage.png",
+      "median_fps": 29.9715270493032,
+      "native_primitives": 510022,
+      "p95_frame_ms": 38.305,
+      "position_plan": [
+        192.500215530396,
+        134.558213233948
+      ]
+    },
+    {
+      "file": "03-open-silage.png",
+      "median_fps": 27.6563969246087,
+      "native_primitives": 974308,
+      "p95_frame_ms": 46.64,
+      "position_plan": [
+        203.569329977036,
+        151.214134216309
+      ]
+    },
+    {
+      "file": "04-resealed-bunker.png",
+      "median_fps": 31.2705212795897,
+      "native_primitives": 945053,
+      "p95_frame_ms": 45.765,
+      "position_plan": [
+        216.442205429077,
+        151.210861206055
+      ]
+    }
+  ],
+  "continue_verified": true
+}

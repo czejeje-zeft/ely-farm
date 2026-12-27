@@ -83,3 +83,7 @@ qa/quality/M3/feedbank-a35/**/*.png
 
 # A36 native source PNG originals local, actual GLB and JPEGs retained.
 qa/quality/M4/sedan-a36/**/*.png
+
+# A37 true native full-resolution renders and raw trace local.
+qa/quality/M3/forage-a37/**/*.png
+qa/quality/M3/forage-a37/*-local.txt

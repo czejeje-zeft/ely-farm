@@ -11,7 +11,22 @@ func _init()->void:
  assert(ledger.add("receive-silage","wet_silage",4000,3000))
  assert(ledger.add("out-silage","wet_silage",2000,0))
  for i in range(9):sealed["silage-%d"%(i+1)]=i<6
- ledger.changed.connect(func():changed.emit())
+ ledger.changed.connect(_ledger_changed)
+func _ledger_changed()->void:changed.emit()
+func bind_shared(feed:FeedBankA19Ledger)->bool:
+ # One estate ledger, not two duplicate stocks. Create only the additional
+ # receiving/dispatch ports; hay and silo cells already exist in the feed bank.
+ if feed==null:return false
+ var extra:Array=[["receive-straw","dry_straw",2400,900],["out-straw","dry_straw",1800,0],["receive-silage","wet_silage",4000,3000],["out-silage","wet_silage",2000,0]]
+ for r in extra:
+  if feed.stores.has(r[0]):
+   if feed.stores[r[0]].kind!=r[1] or feed.capacity(r[0])!=r[2]:return false
+  else:
+   if not feed.add(r[0],r[1],r[2],r[3]):return false
+ if ledger.changed.is_connected(_ledger_changed):ledger.changed.disconnect(_ledger_changed)
+ ledger=feed
+ if not ledger.changed.is_connected(_ledger_changed):ledger.changed.connect(_ledger_changed)
+ return true
 func toggle_seal(id:String)->bool:
  if not sealed.has(id):last_error="Unknown bunker";return false
  if not sealed[id] and ledger.mass(id)==0:last_error="Cannot seal empty bunker";return false
