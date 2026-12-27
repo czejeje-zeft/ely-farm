@@ -134,10 +134,10 @@ function building(x,z,w,d,h,wall,roof,detail=true){
    for(let k=1;k<Math.floor(d/3.2);k++){let zz=z+k*3.2;B(x-.06,zz,.1,1.6,1.0,0x73969a,1.25);for(let y of [1.18,2.25])B(x-.12,zz,.10,1.60,.08,0x4d4941,y);for(let zz2 of [zz,zz+.8,zz+1.6])B(x-.12,zz2,.12,.055,1.08,0x4d4941,1.2);}
   }
 }
-const turfMat=new THREE.MeshStandardMaterial({map:texture('lawn_v5',8),normalMap:texture('lawn_v5',8,'normal'),roughnessMap:texture('lawn_v5',8,'rough'),normalScale:new THREE.Vector2(.35,.35),roughness:.96,color:0xa6b69b});turfMat.userData.residentialTurf=true;
+const turfMat=new THREE.MeshStandardMaterial({map:texture('lawn_v5',8),normalMap:texture('lawn_v5',8,'normal'),roughnessMap:texture('lawn_v5',8,'rough'),normalScale:new THREE.Vector2(.35,.35),roughness:.96,color:0x899b80});turfMat.userData.residentialTurf=true;
 const lawnRects=[[112,20,30,5.8],[112,26,9.8,8.8],[112,35,1.9,12],[112,47.1,5.8,12.9],[122.5,47.1,6.2,12.9],[138,20,4,29]];
 for(const [x,z,w,d] of lawnRects){const t=texture('lawn_v5').clone();t.repeat.set(w/1.5,d/1.5);t.needsUpdate=true;const m=turfMat.clone();m.map=t;for(const key of ['normalMap','roughnessMap'])if(m[key]){m[key]=m[key].clone();m[key].repeat.copy(t.repeat);m[key].needsUpdate=true;}plane(x,z,w,d,m,.075)}
-const lawnDetail=software?null:createLawnDetail(scene,lawnRects,mobile);
+const lawnDetail=software?null:createLawnDetail(scene,lawnRects,mobile,tex);
 let furnitureSites=[];
 if(!useV5){
 // Residence: exact L footprint, actual window openings and an open covered terrace.
@@ -471,7 +471,7 @@ async function packed(name,capacity){
  return desc.map(d=>{const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(buf,d.pos,d.verts*3),3));g.setAttribute('normal',new THREE.BufferAttribute(new Float32Array(buf,d.normal,d.verts*3),3));g.setAttribute('uv',new THREE.BufferAttribute(new Float32Array(buf,d.uv,d.verts*2),2));g.setIndex(new THREE.BufferAttribute(new Uint32Array(buf,d.index,d.indices),1));g.computeBoundingSphere();
  const tm=trackedLoad(loader,'models/'+d.textures[0]+'?v=5',()=>renderer.shadowMap.needsUpdate=true);tm.colorSpace=THREE.SRGBColorSpace;tm.flipY=false;tm.wrapS=tm.wrapT=THREE.RepeatWrapping;tm.anisotropy=4;
  const nm=d.textures[1]?trackedLoad(loader,'models/'+d.textures[1]+'?v=5',()=>renderer.shadowMap.needsUpdate=true):null;if(nm){nm.flipY=false;nm.wrapS=nm.wrapT=THREE.RepeatWrapping;}
- const m=new THREE.MeshStandardMaterial({map:tm,normalMap:nm,normalScale:new THREE.Vector2(.38,.38),side:THREE.DoubleSide,roughness:.83,color:d.textures[0].includes('_leaves_')?0xc3eab8:0xffffff,alphaTest:d.textures[0].endsWith('.png')?.40:0});const o=new THREE.InstancedMesh(g,m,capacity);o.count=0;o.castShadow=true;o.receiveShadow=true;o.frustumCulled=false;scene.add(o);return o});
+ const m=new THREE.MeshStandardMaterial({map:tm,normalMap:nm,normalScale:new THREE.Vector2(.38,.38),side:THREE.DoubleSide,roughness:.83,color:d.textures[0].includes('_leaves_')?0xc3eab8:0xffffff,alphaTest:d.textures[0].endsWith('.png')?.40:0});if(d.textures[0].includes('_leaves_')){m.color.setHex(0xd5e6d0);m.emissive.setHex(0x345326);m.emissiveMap=tm;m.emissiveIntensity=.18;}const o=new THREE.InstancedMesh(g,m,capacity);o.count=0;o.castShadow=true;o.receiveShadow=true;o.frustumCulled=false;scene.add(o);return o});
 }
 if(!software){botanyPromise=Promise.all([packed('tree',mobile?6:12),packed('tree2',mobile?6:12),packed('turf',mobile?380:900),packed('fern',90),packed('flower',mobile?80:150),packed('flower2',mobile?80:150),packed('flower3',mobile?80:150),packed('shrub',170)]).then(async ([a,b,turf,fern,flowers,flowers2,flowers3,shrubs])=>{
  const proxies=[null,null];scene.traverse(o=>{if(o.isInstancedMesh&&o.material.userData.treeProxy&&!o.userData.upgradeGroup){proxies[o.material.userData.variant]=o;o.frustumCulled=false}});
