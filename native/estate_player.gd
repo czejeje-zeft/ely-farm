@@ -23,6 +23,10 @@ var focused_interactable:EstateInteractable
 var last_prompt:String=""
 var pending_interact:bool=false
 var human_candidate:bool=false
+var human_source_path:String=""
+var walk_motion_reference:float=1.45
+var jog_motion_reference:float=3.4
+var max_walk_animation_rate:float=1.45
 var human_model:Node3D
 var human_animator:AnimationPlayer
 var motion_state:String="Idle"
@@ -206,9 +210,8 @@ func update_interaction()->void:
 			if control_enabled:set_focus_interactable(target)
 
 
-func setup_human_candidate(body:MeshInstance3D,face:MeshInstance3D)->void:
+func setup_human_candidate(body:MeshInstance3D,face:MeshInstance3D,path:String="res://assets/generated/human-candidates/farmer-adult-asian-animated.glb")->void:
 	# Optional source candidate only; never silently replace the accepted build.
-	var path:String="res://assets/generated/human-candidates/farmer-adult-asian-animated.glb"
 	if not ResourceLoader.exists(path):return
 	var scene:=load(path) as PackedScene
 	if not scene:return
@@ -222,7 +225,7 @@ func setup_human_candidate(body:MeshInstance3D,face:MeshInstance3D)->void:
 		assert(human_animator.has_animation(label))
 		human_animator.get_animation(label).loop_mode=Animation.LOOP_LINEAR if label in ["Idle","Walk","Jog"] else Animation.LOOP_NONE
 	body.hide();face.hide()
-	human_candidate=true
+	human_candidate=true;human_source_path=path
 	human_animator.play("Idle")
 	motion_transitions.append("Idle")
 	print("HUMAN_CONTROLLER_READY")
@@ -255,8 +258,8 @@ func update_human_motion(delta:float)->void:
 		desired="Idle"
 	# Real displacement drives playback, not wish velocity: blocked player idles.
 	var ratio:float=1.0
-	if desired=="Walk":ratio=clampf(speed/1.45,.6,1.45)
-	elif desired=="Jog":ratio=clampf(speed/3.4,.65,1.3)
+	if desired=="Walk":ratio=clampf(speed/walk_motion_reference,.6,max_walk_animation_rate)
+	elif desired=="Jog":ratio=clampf(speed/jog_motion_reference,.62,1.3)
 	human_animator.speed_scale=ratio
 	if motion_state!=desired:
 		motion_state=desired

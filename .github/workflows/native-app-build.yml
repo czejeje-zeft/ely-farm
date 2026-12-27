@@ -113,6 +113,15 @@ jobs:
           timeout 180 "$godot" --headless --path native res://tree_a26_courtyard_lab.tscn | tee "$RUNNER_TEMP/tree-a26-route.txt"
           grep -q 'COURTYARD_A23_ROUTE_OK' "$RUNNER_TEMP/tree-a26-route.txt"
           ! grep -E 'SCRIPT ERROR|Parse Error' "$RUNNER_TEMP/tree-root.txt" "$RUNNER_TEMP/tree-a26-route.txt"
+          timeout 180 "$godot" --headless --path native res://human_a28_lab.tscn -- --a28-eco | tee "$RUNNER_TEMP/human-a28.txt"
+          grep -q 'HUMAN_A28_NATIVE_REVIEW_OK' "$RUNNER_TEMP/human-a28.txt"
+          timeout 180 "$godot" --headless --path native res://test_human_a28_walk.tscn --quit-after 8000 | tee "$RUNNER_TEMP/a28-contact.txt"
+          grep -q 'A28_CONTACT_TEST_OK' "$RUNNER_TEMP/a28-contact.txt"
+          timeout 180 "$godot" --headless --path native res://play_a27.tscn --quit-after 6000 -- --courtyard-play --a27-qa | tee "$RUNNER_TEMP/a27-regression.txt"
+          grep -q 'PLAY_A27_FLOW_OK' "$RUNNER_TEMP/a27-regression.txt"
+          timeout 180 "$godot" --headless --path native res://play_a28.tscn --quit-after 6000 -- --courtyard-play --a27-qa | tee "$RUNNER_TEMP/a28-gameflow.txt"
+          grep -q 'PLAY_A28_FLOW_OK' "$RUNNER_TEMP/a28-gameflow.txt"
+          ! grep -E 'SCRIPT ERROR|Parse Error' "$RUNNER_TEMP/human-a28.txt" "$RUNNER_TEMP/a28-contact.txt" "$RUNNER_TEMP/a28-gameflow.txt"
           python tools/check-quality-gate.py
       - name: Export native Windows application
         shell: bash

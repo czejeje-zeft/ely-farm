@@ -1,12 +1,6 @@
 name: A27 native courtyard candidate
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/native-playable-a27.yml'
-      - 'native/play_a27.*'
-      - 'native/courtyard_climate_a27.gd'
-      - 'tools/prepare-playable-a27-export.py'
 permissions:
   contents: read
 jobs:

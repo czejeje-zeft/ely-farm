@@ -599,3 +599,16 @@ if (a26/'manifest.json').exists():
                 text_changed(imp,t)
     copy_changed(a26/'manifest.json',target/'manifest.json')
 print("NATIVE_STAGE_CHANGED",staging_stats)
+
+# A28 anatomically corrected source avatar tiers, isolated candidate.
+a28=root/'assets/source-human-a28'
+if (a28/'manifest.json').exists():
+    info=json.loads((a28/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'human-a28';target.mkdir(exist_ok=True)
+    for item in info['files']:
+        src=a28/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        copy_changed(src,target/src.name)
+    copy_changed(a28/'manifest.json',target/'manifest.json')
+
+if (a26/'root-metrics-native.json').exists():
+    copy_changed(a26/'root-metrics-native.json',out/'tree-a26'/'root-metrics-native.json')

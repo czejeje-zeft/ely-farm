@@ -1,0 +1,277 @@
+{
+  "source": "assets/source-human-a28/manifest.json",
+  "variants": {
+    "baseline": {
+      "triangles": 28600,
+      "bones": 163,
+      "actual_idle_ankle_width_m": 0.534401714801788,
+      "rendered_frames": 16,
+      "images": [
+        {
+          "name": "01-idle-front.jpg",
+          "sha256": "d5bf9f3c1b976355e9ff458731d8a891e9401980d3194e1a289732324f11b8ff",
+          "original_png_sha256": "3b40bd127564e7226ce140367066182cec9a010afb4a69681fc8a4b58513d44c"
+        },
+        {
+          "name": "02-idle-side.jpg",
+          "sha256": "b582afd370aabad9e3965093f09aeb15142d392c986224bbf6fb05845d4cf37d",
+          "original_png_sha256": "40c192bac226a0023bce62b0f044ca3b7fdf0b1b6043294d278de11109086c63"
+        },
+        {
+          "name": "03-idle-back.jpg",
+          "sha256": "f2fbe8321570fe0988f0838da7369b5e834f2def01a7f13d54e8a89ba8018efb",
+          "original_png_sha256": "d1e369e9bb79bd5da9ebc51e54c4705b210c226b2dcc1137e7a334ecf2915a22"
+        },
+        {
+          "name": "04-face.jpg",
+          "sha256": "6009132c07a179b34d7307c35100a119414aebd9ef093ac3df46c66967862713",
+          "original_png_sha256": "18eae67146e6ddd235adaab5634153ee603a807017e42d8938dbb0eb55c44623"
+        },
+        {
+          "name": "05-cloth.jpg",
+          "sha256": "7da59c0050cf5281b0bba339f53afca1ca604b3fd16edface1095280c4cfa288",
+          "original_png_sha256": "8c1126bd63ad7069b9c2ba17f9ead0cc009953bf641e14578d91e0d4af287bb6"
+        },
+        {
+          "name": "06-feet.jpg",
+          "sha256": "70c96b18d863717ee6f422400b781da1d7d9f411891fe79a0f2616a66ba5a7b9",
+          "original_png_sha256": "d8834f0145f609b63d0358d1748751be2acf42a0c8314100c2855fe1195ac978"
+        },
+        {
+          "name": "07-walk-0.jpg",
+          "sha256": "3a142d17d25138bf20555135186b0229fc727d690e2c5d8839420b83f86ab0db",
+          "original_png_sha256": "66d5ab44af67f7e0229a8bbf31641b1bcd408fd3cf7ff356d998a5e3c96a8749"
+        },
+        {
+          "name": "07-walk-1.jpg",
+          "sha256": "c6bf5005ae63f220fcdc534ebea5b6e446808e54affebafe9611f677e4314b2b",
+          "original_png_sha256": "42d513d5e9f216d6a73dc79b53cfe0f51182ad48f317f5fb59f4366395124713"
+        },
+        {
+          "name": "07-walk-2.jpg",
+          "sha256": "3bc722bd7073ede6ed6a8bd7fb7c854ed8228fbc17c9981a80c82f1ac5882104",
+          "original_png_sha256": "906b8f0341d5e8f490fffc28ebc0397a5159958ab2b64349d5aad84c6d8bf7bf"
+        },
+        {
+          "name": "07-walk-3.jpg",
+          "sha256": "11d087856d7dc2a73cac57db6d712a5c0010a44d4a055c84d4bba4e050591fac",
+          "original_png_sha256": "bf7964dd3762c408c205f956c984c95d074ff472dda0d7e233a54f372900f8b2"
+        },
+        {
+          "name": "08-jog-0.jpg",
+          "sha256": "09f318a0144f376660db6f1c5cef82e7138c865e845e7fbd7963fbbfecf6d1c1",
+          "original_png_sha256": "c514a7c57af91a866d3863683fbebe7e61a36b6d6a9d2b7b9c5ac1294ddf4ae4"
+        },
+        {
+          "name": "08-jog-1.jpg",
+          "sha256": "b0b81650db9ccb8e959b403581c3797e3a2a0ed95a15755fda89c9a7f46c8c02",
+          "original_png_sha256": "a3dc4d9dd2924f0047fe84953261250342b7ccacdeab2433eb5e9206d54d4df0"
+        },
+        {
+          "name": "08-jog-2.jpg",
+          "sha256": "53dda75b7a3d9475bca9ac2807c18f0ecc029c5baa6472d26394dfe94d8a694b",
+          "original_png_sha256": "c687dacfb902bed6e3268c29da4503e884d7118fd725c5da801c97bb905c76be"
+        },
+        {
+          "name": "08-jog-3.jpg",
+          "sha256": "4b57a142ab9d28a58b9227dad21661eb19de9aec868107a72f9befae93289e61",
+          "original_png_sha256": "b341e0e173a5d41505ddf3131885c1e1edec8ff418283289813f733e120b1e27"
+        },
+        {
+          "name": "09-interact.jpg",
+          "sha256": "584667f9aca2bd13ff93e9bc4b21185701c900fc1d0baa3b942cfe5854ac88fc",
+          "original_png_sha256": "ba5eafe3e343c601fa29e6807c9db1374aad2a0b2ee33e9df91207b87360067f"
+        },
+        {
+          "name": "10-pickup.jpg",
+          "sha256": "92491fc8e062e0d69c1bff85abdf7ed318ab9cf37cca886fd9653543b9e6f241",
+          "original_png_sha256": "c4e14293e2bc175ded0e629974f7d33d5656c58c7da0b4f321c3d7fbc3f0d468"
+        }
+      ]
+    },
+    "eco": {
+      "triangles": 28600,
+      "bones": 163,
+      "actual_idle_ankle_width_m": 0.275999903678894,
+      "rendered_frames": 16,
+      "images": [
+        {
+          "name": "01-idle-front.jpg",
+          "sha256": "2961d7a715835c2b43d141ce32b835c351258b04dc6fc2ccdefebf2d032ef3ad",
+          "original_png_sha256": "f8c8aeb9a10f83a1e1f87586b4c4c916961295722ee855e78325e53708f5621e"
+        },
+        {
+          "name": "02-idle-side.jpg",
+          "sha256": "12f480d701686c67380953cf61c5452738a9de4e2ca251c61b82e46662b7b137",
+          "original_png_sha256": "781678b7cf14750b90d291ddf458cf30483320f1cb931576939d67b74995ea1d"
+        },
+        {
+          "name": "03-idle-back.jpg",
+          "sha256": "73bc14cd8f51b4b72b688881e28533fdb70ad0f9ec2a6f07014464378d4bb2d1",
+          "original_png_sha256": "af4b73d81fbdbf0181cbeda3b1f56e1a3491f7a0ef42e7280dc64a9bd2bba094"
+        },
+        {
+          "name": "04-face.jpg",
+          "sha256": "26095489b998825a6816bfe3a89be6345bad5778a05c0ae099833ee8b0b90a14",
+          "original_png_sha256": "02c8ac5a23d18db39fd9e50f56e42bae83b149d33cf705b5a3479f474597b02d"
+        },
+        {
+          "name": "05-cloth.jpg",
+          "sha256": "8976671fd152aae12a10be3099634c6e1ae3c28db570ac678d782230a06f7917",
+          "original_png_sha256": "e99a87bb071b53f0b4ac420682bc7089470d5d2aa7abcd073cae9dfc8f0f6bf5"
+        },
+        {
+          "name": "06-feet.jpg",
+          "sha256": "04f7ca76b961f7ea689374f00a45f02cf5aa9a3537baff939909e08ab2a84ecf",
+          "original_png_sha256": "561e5b16737efbe98c456c2bd8fe8df7df2dba5a7a365840b44b05bd8e0238f6"
+        },
+        {
+          "name": "07-walk-0.jpg",
+          "sha256": "f7d914d8c793c7868f8734336f90c813eb5c5870114f5d20d320895fbfc43d94",
+          "original_png_sha256": "9123e7b3ebac5caaabb09102f8c9c8cc244dad66864fe5d200d6bf12ed621942"
+        },
+        {
+          "name": "07-walk-1.jpg",
+          "sha256": "6eee653a6264cec162e76f650ca51b539df7127d14bb1ef500c3b5e781991059",
+          "original_png_sha256": "5af16c6daec00d29755659f9ab65649fe91a9b0a9b8621337a07bc0902a8d9f3"
+        },
+        {
+          "name": "07-walk-2.jpg",
+          "sha256": "f671f4e82b7ed314a6672af21a2ffbd304acc1df30901b4f20e199c55fa78a44",
+          "original_png_sha256": "21ac5d1fc09a1f84ebfc27550e5ce8c90f8a4cc9b807e5db9002b106dfa28b08"
+        },
+        {
+          "name": "07-walk-3.jpg",
+          "sha256": "46e8af4b4343cc3e8b5c13418ad863509b709acd1cfe0e0d31f09c55c35b89f4",
+          "original_png_sha256": "711fca46bce0e3227d6af812d77fa59960bb8f74e8dbd5c56b87bf108f9ee913"
+        },
+        {
+          "name": "08-jog-0.jpg",
+          "sha256": "fa46ef73b9f2d7206487e99cca85d3892bc5c43ddd6acc5c6fc1b3b6b421b891",
+          "original_png_sha256": "46bda4d1f7b1528fa3b78dfb54cbbc7083de54ca06e5898886a06d884e53daef"
+        },
+        {
+          "name": "08-jog-1.jpg",
+          "sha256": "eca8869d07f2fbe052f40997985fb6540817d6c33cc8ada1dd568fe6adc492ea",
+          "original_png_sha256": "74bd4e173e234791fa8e00ca8e1c53c30b398afab94af9adebe00b1b0ec48587"
+        },
+        {
+          "name": "08-jog-2.jpg",
+          "sha256": "9a29da97e7b7fa38ddd9b6acc2200d68efc0566cb4382eb05e33023ed3613b77",
+          "original_png_sha256": "436d07862cbe7c0cddc10b3fa767fd8250aa059b8eb8d30488742f25118b4783"
+        },
+        {
+          "name": "08-jog-3.jpg",
+          "sha256": "f48839b223b7e95a4b517ea10ab43cf3b8b3f5194e2f59afda9caf1bd81eb835",
+          "original_png_sha256": "c80a44acc9e4d2dd72ed984e4376fbd05553083fe052de36b91339f2f688c2dd"
+        },
+        {
+          "name": "09-interact.jpg",
+          "sha256": "213fcf6092cea8291e31814785abdca3732c979de12df873793779908e1b4313",
+          "original_png_sha256": "fa529c349b21b9b4a07ab9edd8b88eb5eead057895c9922f7b7b84929163c07a"
+        },
+        {
+          "name": "10-pickup.jpg",
+          "sha256": "91615bbe9bf87f2f9b423432b99e6795e92dfe214eb7c24dc1f47013d5d9830e",
+          "original_png_sha256": "49f0fcd6ccc73caf9a39ff374185440b6e826729cf6802d589fc077ccb978666"
+        }
+      ]
+    },
+    "detail": {
+      "triangles": 78904,
+      "bones": 163,
+      "actual_idle_ankle_width_m": 0.275999903678894,
+      "rendered_frames": 16,
+      "images": [
+        {
+          "name": "01-idle-front.jpg",
+          "sha256": "76a232ec842e7ee24d80b9d6812aa2137a688766f88ce35ef0e8e454c961b4a8",
+          "original_png_sha256": "504531e751e720fcf039ad85832b0e467ab3571d15ea5530afe94070d0c7bdc3"
+        },
+        {
+          "name": "02-idle-side.jpg",
+          "sha256": "379a567c644d50781838e7e10799c72980f1c319b2c0312850dff3f52922f764",
+          "original_png_sha256": "be4e0028a8a1d597b9507241bb3f9d6655ffda548f3f3ecb540676453a0578f8"
+        },
+        {
+          "name": "03-idle-back.jpg",
+          "sha256": "5f7969517a88ea8df235c4fe51fd165038c908ae713dc40e8e8a0986e4ff20e2",
+          "original_png_sha256": "3fc7f3a71c24fa525d68c102218d42e812e1668126b5c991c49d1e2d45bf2ee0"
+        },
+        {
+          "name": "04-face.jpg",
+          "sha256": "c385f6ae951d466c5ee9f159fb954da2f9a9a39c4c7c04d9f87b2053cd667b04",
+          "original_png_sha256": "67a725eebb60afcf35950dd863e4cc41f8a25cd122412aa5db3040ce28065132"
+        },
+        {
+          "name": "05-cloth.jpg",
+          "sha256": "00765544e77f2ca0faeb849ba271e1a3e330f7df768f4055efee2a2b5b8a2011",
+          "original_png_sha256": "520fae41d9b8002f8a7e8ce9fb85f8d94dde20d5a9e722f95b570c2c68a5c7a4"
+        },
+        {
+          "name": "06-feet.jpg",
+          "sha256": "04f7ca76b961f7ea689374f00a45f02cf5aa9a3537baff939909e08ab2a84ecf",
+          "original_png_sha256": "561e5b16737efbe98c456c2bd8fe8df7df2dba5a7a365840b44b05bd8e0238f6"
+        },
+        {
+          "name": "07-walk-0.jpg",
+          "sha256": "da17839a71733f1c34a2f8dcac94977e9d5b5898d5961591c9f1cf44cd88ac6d",
+          "original_png_sha256": "d9a157131c24408f73a87ee41242a4fca5584184f933b85433b4ddf41ce77e85"
+        },
+        {
+          "name": "07-walk-1.jpg",
+          "sha256": "690e63df3b12371c2265c5c40c4cd02e64d85aa7b7461ca77d3fc34bb38544f5",
+          "original_png_sha256": "c8d72820d36f940479da2621d8fb5a976dacbf5f61ff29e9f7bb61254685596f"
+        },
+        {
+          "name": "07-walk-2.jpg",
+          "sha256": "dfb41d8ce7a39700fbdae3e6b4ee83c6010498a7bde951d8aa94d1c26c3dc478",
+          "original_png_sha256": "a1fb36b5ab0dbceafc38143090122576469dc0c14be558d21e6adf123928d285"
+        },
+        {
+          "name": "07-walk-3.jpg",
+          "sha256": "20515caad67b8125270a68f2680de4156bd785da47087926ebc512f71e158ba7",
+          "original_png_sha256": "6b248b51580226843d06be21e675023d438e419419cb83053a2710697ca7d8b7"
+        },
+        {
+          "name": "08-jog-0.jpg",
+          "sha256": "b0119a470a781638ee4fb73fab2641bef306348de701462a11556cb754fa7321",
+          "original_png_sha256": "e10efa28af44cd49b07036be03360b7361a84a5c7717b88ef8057d182cbe10af"
+        },
+        {
+          "name": "08-jog-1.jpg",
+          "sha256": "d3bab788401f64b4654e05228cf17bc8ed8d27a8f0e8f91bd28426ce217cf233",
+          "original_png_sha256": "6324dd8a919d44b90f045e11d75636a41f98cdd9fcaf5b38baad443a1b61cee3"
+        },
+        {
+          "name": "08-jog-2.jpg",
+          "sha256": "9b8c3e88d9ab37cd8add3c0d38f8111da3b72da375215aa736cd85280816286c",
+          "original_png_sha256": "43154d9658d4ec80bdfc34aa3bb7a1a1a8c3706abe769731781da670baad7768"
+        },
+        {
+          "name": "08-jog-3.jpg",
+          "sha256": "6dccf841aa8f67c41b5a99124569ee38fb162c005ed8428eb4b1351528457ee0",
+          "original_png_sha256": "cf0a2fca8d4692a9e5c960d55e8d16a3f7c8f58fb77921123e8a34bf57c07b4d"
+        },
+        {
+          "name": "09-interact.jpg",
+          "sha256": "c03daeaeee838c652ac61a0adce60754d167f5305336fc70002fd931882517fc",
+          "original_png_sha256": "2adbd2aa323b7ae085b43ff9f1e2604fd0f1a6b1b20fa710735597f8e9ee0398"
+        },
+        {
+          "name": "10-pickup.jpg",
+          "sha256": "45d0e0120e3771d1ebf47a1425c5c8f533c319d7b92683a80e6c8e086316e750",
+          "original_png_sha256": "959ceade038918295eef483d4861dfdb70a7369fca4bed22269a99eb57a5a64d"
+        }
+      ]
+    }
+  },
+  "visual_gate": "FAIL",
+  "review": [
+    "Natural idle stance visibly improved; actual anatomical correction from 0.53 to 0.276m. Both soles mathematically grounded in source pose; source skin weights and UV unchanged.",
+    "Distinct 28,600 triangle Eco and 78,904 Detail. Detail shows stronger clothing folds, but skin and hair remain visibly CGI.",
+    "Reduced red iris diameter, improved neutral gaze, corrected muted source denim; still hard eyebrows/hairline, stiff wrists; full face rig and realistic facial animation absent.",
+    "Walk/jog source poses physically corrected; not full real world foot IK on terrain, contact slip remains to be quantified.",
+    "A28 temporary integration candidate only; before promotion validate whole scene and native performance."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+	"cases": [
+		{
+			"actual_contact_samples": 221,
+			"actual_distance_m": 6.9841423034668,
+			"case": "A27 original",
+			"fraction_under_025": 0.0904977375565611,
+			"median_ankle_world_speed_m_s": 0.512040462344885,
+			"p95_ankle_world_speed_m_s": 1.75684813410044,
+			"reference_m_s": 1.45,
+			"source": "res://assets/generated/human-candidates/farmer-adult-asian-animated.glb"
+		},
+		{
+			"actual_contact_samples": 221,
+			"actual_distance_m": 6.9841423034668,
+			"case": "A28 1.45",
+			"fraction_under_025": 0.108597285067873,
+			"median_ankle_world_speed_m_s": 0.492770187556744,
+			"p95_ankle_world_speed_m_s": 1.75282582640648,
+			"reference_m_s": 1.45,
+			"source": "res://assets/generated/human-a28/farmer-a28-eco.glb"
+		},
+		{
+			"actual_contact_samples": 212,
+			"actual_distance_m": 6.9841423034668,
+			"case": "A28 1.18",
+			"fraction_under_025": 0.35377358490566,
+			"median_ankle_world_speed_m_s": 0.310171097517014,
+			"p95_ankle_world_speed_m_s": 1.82872172445059,
+			"reference_m_s": 1.18,
+			"source": "res://assets/generated/human-a28/farmer-a28-eco.glb"
+		},
+		{
+			"actual_contact_samples": 210,
+			"actual_distance_m": 6.9841423034668,
+			"case": "A28 1.05",
+			"fraction_under_025": 0.533333333333333,
+			"median_ankle_world_speed_m_s": 0.232480298727751,
+			"p95_ankle_world_speed_m_s": 1.86824630945921,
+			"reference_m_s": 1.05,
+			"source": "res://assets/generated/human-a28/farmer-a28-eco.glb"
+		},
+		{
+			"actual_contact_samples": 199,
+			"actual_distance_m": 6.9841423034668,
+			"case": "A28 0.90",
+			"fraction_under_025": 0.603015075376884,
+			"median_ankle_world_speed_m_s": 0.208145342767239,
+			"p95_ankle_world_speed_m_s": 1.93222805857658,
+			"reference_m_s": 0.9,
+			"source": "res://assets/generated/human-a28/farmer-a28-eco.glb"
+		},
+		{
+			"actual_contact_samples": 195,
+			"actual_distance_m": 6.9841423034668,
+			"case": "A28 0.80",
+			"fraction_under_025": 0.225641025641026,
+			"median_ankle_world_speed_m_s": 0.39411666803062,
+			"p95_ankle_world_speed_m_s": 1.97121754288673,
+			"reference_m_s": 0.8,
+			"source": "res://assets/generated/human-a28/farmer-a28-eco.glb"
+		}
+	],
+	"method": "actual world ankle velocity during measured low and vertically stable contact phase proxy; not shoe contact IK",
+	"physics_hz": 60
+}

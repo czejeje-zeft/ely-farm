@@ -1,0 +1,56 @@
+{
+  "source": "qa/quality/M1/tree-a26/specimens/metrics.json",
+  "method": "actual native mesh vertices and root anchor previously measured; scale inversion exact",
+  "trees": {
+    "island_tree_01": {
+      "source_glb_sha256": "ecd11da8fbf1581fb5d6465183e12b1c7d98863ae3df2081634abaec08b9b2cf",
+      "anchor": [
+        -0.00167679786682129,
+        -0.0203278996050358,
+        -0.0648599863052368
+      ],
+      "bounds_position": [
+        -2.3478932353519073,
+        -0.020327715214446762,
+        -2.5829794496696783
+      ],
+      "bounds_size": [
+        4.76047372817993,
+        5.02703619003296,
+        4.82270383834839
+      ],
+      "root_radius_p90_m": 0.4383821785449984,
+      "trunk_sample_vertices": 2039,
+      "canopy_center_offset": [
+        0.034020426604879105,
+        2.513518279407069,
+        -0.10676754419024663
+      ]
+    },
+    "island_tree_02": {
+      "source_glb_sha256": "99679fdbabf20885c918060fca97f251a0d1e78f0d702c5fb811897422926b4d",
+      "anchor": [
+        -0.0219199657440186,
+        -0.0170117188245058,
+        -0.00913861393928528
+      ],
+      "bounds_position": [
+        -2.0523378841812443,
+        -0.017011718824505806,
+        -1.1161910397808383
+      ],
+      "bounds_size": [
+        4.20774555206299,
+        3.4039933681488,
+        4.074303150177
+      ],
+      "root_radius_p90_m": 0.3407191932201382,
+      "trunk_sample_vertices": 1435,
+      "canopy_center_offset": [
+        0.07345485759426913,
+        1.7019966840744,
+        0.9300991492469469
+      ]
+    }
+  }
+}

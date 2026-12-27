@@ -1,0 +1,254 @@
+{
+  "name": "A28 native human candidate",
+  "license": "CC0 MakeHuman source mesh and textures; CC0 source locomotion clips, exact provenance inherited from source-human-candidate/manifest-motion.json",
+  "source_geometry_unchanged": true,
+  "source_skin_weights_unchanged": true,
+  "source_texture": "original cloth luminance/detail preserved with muted indigo color adaptation; measured source eye atlas iris 78% radius, natural brown, alpha corrected",
+  "files": [
+    {
+      "file": "farmer-a28-eco.glb",
+      "sha256": "c9e80f22f0727778deaaef1bcdaec6de9b47389eefd93e435f4edcc877d6d29b",
+      "bytes": 8120764,
+      "source_file": "farmer-adult-asian-rigged.glb",
+      "source_sha256": "63723b1dc79335d893f1e48bd7ed3e51be6743c05d1e0766b9788a6903193a6e",
+      "triangles": 28600,
+      "rig_joints": 163,
+      "animation_source_sha256": "177c3842d1db25aa952b78bfb87c34cebeac368ab1de85aa53716dbbf05100b1",
+      "clips": [
+        {
+          "clip": "Idle",
+          "samples": 76,
+          "duration_s": 2.5,
+          "original_ankle_width_m": [
+            0.5321861978489688,
+            0.5349049204207174
+          ],
+          "corrected_ankle_width_m": [
+            0.2759999999999995,
+            0.27600000000000036
+          ],
+          "max_ik_error_m": 7.54810059417834e-16,
+          "sole_min_m": 4.5832750973015035e-10,
+          "lowest_sole_max_m": 4.583290422116332e-10,
+          "both_soles_max_idle_m": 4.9340805306531e-10,
+          "root_ground_adjustment_m": [
+            0.016556023695930226,
+            0.01655602369593137
+          ],
+          "estimated_contact_speed_m_s": null
+        },
+        {
+          "clip": "Walk",
+          "samples": 40,
+          "duration_s": 1.2999999523162842,
+          "original_ankle_width_m": [
+            0.3562423411419936,
+            0.4009750038186235
+          ],
+          "corrected_ankle_width_m": [
+            0.280209053513897,
+            0.30033875171838037
+          ],
+          "max_ik_error_m": 6.218832445846322e-16,
+          "sole_min_m": -6.013670250664957e-16,
+          "lowest_sole_max_m": 2.922773631175765e-16,
+          "both_soles_max_idle_m": null,
+          "root_ground_adjustment_m": [
+            -3.9429174566685315e-08,
+            3.646657224451455e-08
+          ],
+          "estimated_contact_speed_m_s": 0.8997836695964629
+        },
+        {
+          "clip": "Jog",
+          "samples": 27,
+          "duration_s": 0.8666666746139526,
+          "original_ankle_width_m": [
+            0.3469469321320442,
+            0.3985368668177248
+          ],
+          "corrected_ankle_width_m": [
+            0.27602611945941974,
+            0.2992415900679762
+          ],
+          "max_ik_error_m": 6.061909215660398e-16,
+          "sole_min_m": -4.85722573273506e-17,
+          "lowest_sole_max_m": 0.19977894940727392,
+          "both_soles_max_idle_m": null,
+          "root_ground_adjustment_m": [
+            0.0,
+            2.821578664463642e-08
+          ],
+          "estimated_contact_speed_m_s": 5.153708667145925
+        },
+        {
+          "clip": "Interact",
+          "samples": 61,
+          "duration_s": 2.0,
+          "original_ankle_width_m": [
+            0.5321209134316036,
+            0.5349019750572783
+          ],
+          "corrected_ankle_width_m": [
+            0.3907665023873822,
+            0.39229608628150303
+          ],
+          "max_ik_error_m": 8.715427528620302e-16,
+          "sole_min_m": -5.265630431898118e-16,
+          "lowest_sole_max_m": 6.770661572124445e-16,
+          "both_soles_max_idle_m": null,
+          "root_ground_adjustment_m": [
+            -3.9220589489288935e-08,
+            4.40795504210984e-08
+          ],
+          "estimated_contact_speed_m_s": null
+        },
+        {
+          "clip": "Pickup",
+          "samples": 25,
+          "duration_s": 0.800000011920929,
+          "original_ankle_width_m": [
+            0.519582576059257,
+            0.5360828443725469
+          ],
+          "corrected_ankle_width_m": [
+            0.38387041683259127,
+            0.3929455644049009
+          ],
+          "max_ik_error_m": 7.027150473277823e-16,
+          "sole_min_m": -6.767288665237807e-16,
+          "lowest_sole_max_m": 7.725738078593423e-16,
+          "both_soles_max_idle_m": null,
+          "root_ground_adjustment_m": [
+            -4.661703312693852e-08,
+            5.513684356829059e-08
+          ],
+          "estimated_contact_speed_m_s": null
+        }
+      ]
+    },
+    {
+      "file": "farmer-a28-detail.glb",
+      "sha256": "ce6c6c97e8da79824d89a1d2d33076b28510b3c4e5010e2fd367ebe637156131",
+      "bytes": 10173924,
+      "source_file": "farmer-adult-asian-rigged-detail.glb",
+      "source_sha256": "f87f183d552f621833e661d16ae1b05746abe5dc2fae35a2c48e32169fdc3631",
+      "triangles": 78904,
+      "rig_joints": 163,
+      "animation_source_sha256": "177c3842d1db25aa952b78bfb87c34cebeac368ab1de85aa53716dbbf05100b1",
+      "clips": [
+        {
+          "clip": "Idle",
+          "samples": 76,
+          "duration_s": 2.5,
+          "original_ankle_width_m": [
+            0.5321861978489688,
+            0.5349049204207174
+          ],
+          "corrected_ankle_width_m": [
+            0.2759999999999995,
+            0.27600000000000036
+          ],
+          "max_ik_error_m": 7.54810059417834e-16,
+          "sole_min_m": 4.5832750973015035e-10,
+          "lowest_sole_max_m": 4.583290422116332e-10,
+          "both_soles_max_idle_m": 4.9340805306531e-10,
+          "root_ground_adjustment_m": [
+            0.016556023695930226,
+            0.01655602369593137
+          ],
+          "estimated_contact_speed_m_s": null
+        },
+        {
+          "clip": "Walk",
+          "samples": 40,
+          "duration_s": 1.2999999523162842,
+          "original_ankle_width_m": [
+            0.3562423411419936,
+            0.4009750038186235
+          ],
+          "corrected_ankle_width_m": [
+            0.280209053513897,
+            0.30033875171838037
+          ],
+          "max_ik_error_m": 6.218832445846322e-16,
+          "sole_min_m": -6.013670250664957e-16,
+          "lowest_sole_max_m": 2.922773631175765e-16,
+          "both_soles_max_idle_m": null,
+          "root_ground_adjustment_m": [
+            -3.9429174566685315e-08,
+            3.646657224451455e-08
+          ],
+          "estimated_contact_speed_m_s": 0.8997836695964629
+        },
+        {
+          "clip": "Jog",
+          "samples": 27,
+          "duration_s": 0.8666666746139526,
+          "original_ankle_width_m": [
+            0.3469469321320442,
+            0.3985368668177248
+          ],
+          "corrected_ankle_width_m": [
+            0.27602611945941974,
+            0.2992415900679762
+          ],
+          "max_ik_error_m": 6.061909215660398e-16,
+          "sole_min_m": -4.85722573273506e-17,
+          "lowest_sole_max_m": 0.19977894940727392,
+          "both_soles_max_idle_m": null,
+          "root_ground_adjustment_m": [
+            0.0,
+            2.821578664463642e-08
+          ],
+          "estimated_contact_speed_m_s": 5.153708667145925
+        },
+        {
+          "clip": "Interact",
+          "samples": 61,
+          "duration_s": 2.0,
+          "original_ankle_width_m": [
+            0.5321209134316036,
+            0.5349019750572783
+          ],
+          "corrected_ankle_width_m": [
+            0.3907665023873822,
+            0.39229608628150303
+          ],
+          "max_ik_error_m": 8.715427528620302e-16,
+          "sole_min_m": -5.265630431898118e-16,
+          "lowest_sole_max_m": 6.770661572124445e-16,
+          "both_soles_max_idle_m": null,
+          "root_ground_adjustment_m": [
+            -3.9220589489288935e-08,
+            4.40795504210984e-08
+          ],
+          "estimated_contact_speed_m_s": null
+        },
+        {
+          "clip": "Pickup",
+          "samples": 25,
+          "duration_s": 0.800000011920929,
+          "original_ankle_width_m": [
+            0.519582576059257,
+            0.5360828443725469
+          ],
+          "corrected_ankle_width_m": [
+            0.38387041683259127,
+            0.3929455644049009
+          ],
+          "max_ik_error_m": 7.027150473277823e-16,
+          "sole_min_m": -6.767288665237807e-16,
+          "lowest_sole_max_m": 7.725738078593423e-16,
+          "both_soles_max_idle_m": null,
+          "root_ground_adjustment_m": [
+            -4.661703312693852e-08,
+            5.513684356829059e-08
+          ],
+          "estimated_contact_speed_m_s": null
+        }
+      ]
+    }
+  ],
+  "notes": "2-bone anatomical alignment. Not an assertion of photorealism or runtime foot IK; actual native visual gate remains required."
+}

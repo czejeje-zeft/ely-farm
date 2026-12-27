@@ -37,13 +37,17 @@ var settings_from_pause:bool=false
 func _ready()->void:
  qa="--a27-qa" in OS.get_cmdline_user_args()
  super._ready()
- out=ProjectSettings.globalize_path("res://../qa/quality/M1/play-a27/"+("headless" if not rendered else "wide" if "--a25-wide" in OS.get_cmdline_user_args() else "desktop"));DirAccess.make_dir_recursive_absolute(out)
- save_path="user://elyfarm-courtyard-a27-qa.json" if qa else "user://elyfarm-courtyard-a27-save.json"
+ out=ProjectSettings.globalize_path("res://../qa/quality/M1/play-"+candidate_id()+"/"+("headless" if not rendered else "wide" if "--a25-wide" in OS.get_cmdline_user_args() else "desktop"));DirAccess.make_dir_recursive_absolute(out)
+ save_path="user://elyfarm-courtyard-"+candidate_id()+("-qa.json" if qa else "-save.json")
+ var source:String=player_source()
+ if player.human_candidate and player.human_source_path!=source:
+  player.human_model.free();player.human_candidate=false;player.human_model=null;player.human_animator=null;player.motion_transitions.clear()
  if not player.human_candidate:
   var meshes:=player.avatar.find_children("*","MeshInstance3D",false,false)
   assert(meshes.size()>=2)
-  player.setup_human_candidate(meshes[0],meshes[1])
- assert(player.human_candidate,"A27 source human rig missing")
+  player.setup_human_candidate(meshes[0],meshes[1],source)
+ assert(player.human_candidate,"Candidate source human rig missing")
+ configure_motion()
  if not is_instance_valid(player.sfx):
   player.sfx=EstateSFX.new();player.add_child(player.sfx)
  if OS.has_feature("mobile"):
@@ -59,6 +63,12 @@ func _ready()->void:
  player.surface_resolver=surface_at
  make_ui();show_menu()
  if qa:call_deferred("qa_flow")
+func candidate_id()->String:
+ return "a27"
+func player_source()->String:
+ return "res://assets/generated/human-candidates/farmer-adult-asian-animated.glb"
+func configure_motion()->void:
+ pass
 func verify()->void:
  pass
 func setup_tools()->void:
@@ -89,7 +99,7 @@ func make_ui()->void:
  menu=Control.new();screen.add_child(menu);menu.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);menu.mouse_filter=Control.MOUSE_FILTER_STOP
  var shade:=ColorRect.new();shade.color=Color(.02,.05,.03,.22);shade.mouse_filter=Control.MOUSE_FILTER_IGNORE;menu.add_child(shade);shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
  var main:=panel(menu,Control.PRESET_CENTER_LEFT,Vector4(35.,-219.,407.,219.));var stack:=VBoxContainer.new();stack.add_theme_constant_override("separation",10);main.add_child(stack)
- label(stack,"ELY FARM",40);label(stack,"A quiet life, cultivated.",20,Color("#cad6bd"));label(stack,"COURTYARD | NATIVE PLAYABLE CANDIDATE",12,Color("#8fac90"))
+ label(stack,"ELY FARM",40);label(stack,"A quiet life, cultivated.",20,Color("#cad6bd"));label(stack,"COURTYARD | NATIVE CANDIDATE "+candidate_id().to_upper(),12,Color("#8fac90"))
  new_button=button(stack,"New estate",func():begin(false));continue_button=button(stack,"Continue estate",func():begin(true));button(stack,"Options",func():show_options(false));button(stack,"Quit",func():get_tree().quit())
  label(stack,"Explore freely | Save your progress",13,Color("#a8bda3"))
  hud=Control.new();screen.add_child(hud);hud.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);hud.mouse_filter=Control.MOUSE_FILTER_IGNORE
@@ -257,6 +267,8 @@ func qa_flow()->void:
  for i in range(28):await get_tree().physics_frame
  touch=InputEventScreenTouch.new();touch.index=1;touch.position=Vector2(120,278);touch.pressed=false;get_viewport().push_input(touch,true);for i in range(4):await get_tree().physics_frame
  var touch_m:float=before.distance_to(player.position);assert(touch_m>.12,"native touch movement")
+ if candidate_id()=="a28":
+  weather.clock.absolute_minute=620.;weather.apply_sample();player.set_pov(true);player.set_orientation(0.,-.11);await capture("08-character-actual");player.set_pov(false)
  var audio:Dictionary=player.sfx.evidence() if is_instance_valid(player.sfx) else {}
  assert(inv.items.size()==2 and inv.slots().size()==1 and inv.equipped=="watering-can")
  if rendered:
@@ -264,5 +276,5 @@ func qa_flow()->void:
   assert(indoor_audio.frames>0 and indoor_audio.rms_db>-85.,"actual indoor weather PCM")
   assert(outdoor_audio.target_volume_db-indoor_audio.target_volume_db>=13.,"indoor attenuation")
   assert(audio.captured_frames>0 and audio.peak_dbfs>-60.,"actual positional SFX PCM")
- var result:={"rendered":rendered,"renderer":RenderingServer.get_current_rendering_method(),"source_human":player.human_candidate,"animations":player.motion_transitions,"actual_route":route,"events":source_events,"actual_inventory":inv.state(),"save_restore":true,"weather_indoor_audio":indoor_audio,"weather_outdoor_audio":outdoor_audio,"footstep_and_interaction_audio":audio,"real_touch_displacement_m":touch_m,"physical_android":false,"final_state":state(),"size":[get_viewport().get_visible_rect().size.x,get_viewport().get_visible_rect().size.y]}
- var f:=FileAccess.open(out.path_join("metrics.json"),FileAccess.WRITE);f.store_string(JSON.stringify(result,"\t"));f.close();print("PLAY_A27_FLOW_OK ",result);get_tree().quit()
+ var result:={"rendered":rendered,"renderer":RenderingServer.get_current_rendering_method(),"source_human":player.human_candidate,"source_human_path":player.human_source_path,"animations":player.motion_transitions,"actual_route":route,"events":source_events,"actual_inventory":inv.state(),"save_restore":true,"weather_indoor_audio":indoor_audio,"weather_outdoor_audio":outdoor_audio,"footstep_and_interaction_audio":audio,"real_touch_displacement_m":touch_m,"physical_android":false,"final_state":state(),"size":[get_viewport().get_visible_rect().size.x,get_viewport().get_visible_rect().size.y]}
+ var f:=FileAccess.open(out.path_join("metrics.json"),FileAccess.WRITE);f.store_string(JSON.stringify(result,"\t"));f.close();print("PLAY_"+candidate_id().to_upper()+"_FLOW_OK ",result);get_tree().quit()

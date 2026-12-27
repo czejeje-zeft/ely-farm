@@ -2,6 +2,11 @@ extends SceneTree
 func _initialize()->void:
  call_deferred("test")
 func test()->void:
+ for id in ["island_tree_01","island_tree_02"]:
+  var measure_space:=Node3D.new();root.add_child(measure_space);var scene:=load("res://assets/generated/tree-a26/"+id+"-detail.glb") as PackedScene;var n:=scene.instantiate() as Node3D;measure_space.add_child(n);var actual:=TreeA26Root.measure(n,measure_space);var cached:=TreeA26Root.cached_measure(id)
+  assert(not cached.is_empty() and actual.anchor.distance_to(cached.anchor)<.0001,"cached source anchor exact")
+  assert(actual.bounds.position.distance_to(cached.bounds.position)<.0001 and actual.bounds.size.distance_to(cached.bounds.size)<.0001,"cached exact source bounds")
+  assert(absf(actual.root_radius_p90_m-cached.root_radius_p90_m)<.0001,"cached actual root radius");measure_space.free()
  var tree:=TreeA26.new();root.add_child(tree);tree.build("island_tree_02",6.5,false)
  assert(absf(tree.canopy_offset.z)>1.0,"root not separated from asymmetric canopy center")
  assert(tree.root_radius>.2 and tree.trunk_collision_radius>.18)

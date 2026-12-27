@@ -1,0 +1,129 @@
+{
+  "candidate": "A28",
+  "visual_acceptance": "FAIL",
+  "actual_native_lean_route_pass": true,
+  "desktop_proxy_only": true,
+  "lean_source_assets": 234,
+  "lean_source_bytes": 251348733,
+  "imported_etc2_ctex_bytes": 217859544,
+  "imported_s3tc_ctex_bytes": 217859544,
+  "imported_non_vram_textures_bytes": 16777320,
+  "imported_scene_bytes": 42595564,
+  "actual_frame_comparison": {
+    "frame": "08-character-actual",
+    "mean_absolute_RGB_difference_0to255": 2.119782967762801,
+    "PSNR_dB": 34.62080696903481,
+    "note": "same native camera, gameplay state and lighting nominal; dynamic foliage and rendering may differ, not a texture-only metric"
+  },
+  "old_a27_ci": {
+    "baseline": "52171039520 success",
+    "candidate": "52171039517 success",
+    "signed_apk_and_windows_artifact_id": 17999793780,
+    "combined_archive_bytes": 1937669351,
+    "accepted_for_download": false,
+    "reason": "oversized combined archive contains unused assets; replaced by lean candidate workflow"
+  },
+  "actual_route": 14,
+  "actual_touch_m": 0.495703309774399,
+  "source_human": "res://assets/generated/human-a28/farmer-a28-eco.glb",
+  "save_restore": true,
+  "renders": [
+    {
+      "variant": "full-source",
+      "file": "qa/quality/M1/play-a28/wide/01-native-menu.jpg",
+      "sha256": "3282c37c3c4f95491adbcd35b100bb7b7e0ee50e15af8ac30c3f625013275b01",
+      "source_png_sha256": "90c373bbeb4afc6a75dcf2abe01397bc666262df49118055a56ae4d3c2c64a26"
+    },
+    {
+      "variant": "full-source",
+      "file": "qa/quality/M1/play-a28/wide/02-equipped-first.jpg",
+      "sha256": "47d8cac87a3c48357faad7aa1c7337a229bd7f605815f2177a847704ba3a3e2d",
+      "source_png_sha256": "50b51e884f9f2948bb2c3215621a88110999c3b57ce8fbe977c4f19686247ee6"
+    },
+    {
+      "variant": "full-source",
+      "file": "qa/quality/M1/play-a28/wide/03-equipped-third.jpg",
+      "sha256": "3052b2a93e29eb0b2acaee829d1cde9a5dce8b95d9703e1b4933704f6d235f71",
+      "source_png_sha256": "75227d2e0d4cc3573c70e99438c291d9e6d7d06e4be52b74753bb52cef42eb2a"
+    },
+    {
+      "variant": "full-source",
+      "file": "qa/quality/M1/play-a28/wide/04-rain-through-window.jpg",
+      "sha256": "fa491d324c5701bcb2d0d45ca88457c7f355306ca51c1a9cbb11779d7964c095",
+      "source_png_sha256": "76ad6a03e9783e8583e7c4abe086962bff4425af7d1c9a48fc6828701b3556ee"
+    },
+    {
+      "variant": "full-source",
+      "file": "qa/quality/M1/play-a28/wide/05-rain-outdoors.jpg",
+      "sha256": "420383e0debcab4afde8c5e5cd431a53ca94033b34017538ca72b6af6ff85b18",
+      "source_png_sha256": "02383b466b0e080266fa72a3501693aeb33102b815edb8b946f1de7ca28868c0"
+    },
+    {
+      "variant": "full-source",
+      "file": "qa/quality/M1/play-a28/wide/06-night-lights.jpg",
+      "sha256": "73b4cde399ec52556d0846a76d846581e474c4cdf816244015fb8d67ef91d789",
+      "source_png_sha256": "e4d7e2244bd8940a071501b74f9a4fb95a6ceffa33f3cb3d1c96c52f651c755f"
+    },
+    {
+      "variant": "full-source",
+      "file": "qa/quality/M1/play-a28/wide/07-resumed-save.jpg",
+      "sha256": "bdf7e82cbe4fc1f6f58161d77e13ba7afc07144ea25dd4b70d80b3407e690d8e",
+      "source_png_sha256": "14da3491c7edad90848f876fc595f3401a25e210ff722c2abe2fab469225b800"
+    },
+    {
+      "variant": "full-source",
+      "file": "qa/quality/M1/play-a28/wide/08-character-actual.jpg",
+      "sha256": "bcb0425baa2675454f6f63d95344d0ea37580690f4963d423a2154e918b36c77",
+      "source_png_sha256": "c0adb914378d2d8590a46be9f4026ef1186c655f40f5ecc4c1e211b5bbbbdd16"
+    },
+    {
+      "variant": "lean-compressed",
+      "file": "qa/quality/M1/play-a28/lean/01-native-menu.jpg",
+      "sha256": "4b3ba67ab92f75903b0efd4bd6a6f52086926178faf2883afd24bffa2dee3674",
+      "source_png_sha256": "64c53651db6128d650e29a44ebc86b218060fd943bde05afb1a81f3f14dd3a82"
+    },
+    {
+      "variant": "lean-compressed",
+      "file": "qa/quality/M1/play-a28/lean/02-equipped-first.jpg",
+      "sha256": "f874e1a894b447e1c5f5de380be22ee9d8635b5779f766bdf3e8e9d0b79ef01b",
+      "source_png_sha256": "ca9a2919c12f8b919d57aa344e6091bf67a0f88b253214f3173135390a7716c4"
+    },
+    {
+      "variant": "lean-compressed",
+      "file": "qa/quality/M1/play-a28/lean/03-equipped-third.jpg",
+      "sha256": "d17e146950b7441e5b3b9eb5eefbe9c0c8159f44916af53010dae8ee875ade80",
+      "source_png_sha256": "baa7c6ae097dfa4233e466dfbee24afec2912f4f39ac2b8900ae4fc63a86740d"
+    },
+    {
+      "variant": "lean-compressed",
+      "file": "qa/quality/M1/play-a28/lean/04-rain-through-window.jpg",
+      "sha256": "a4805d48d419bf132a5fe3050d127bd5fe5e097cca132b88e016396ac9ac1aea",
+      "source_png_sha256": "20662d62d32e8300324e98b14a33357982f79fe0101d0cfcad60a437291c20b6"
+    },
+    {
+      "variant": "lean-compressed",
+      "file": "qa/quality/M1/play-a28/lean/05-rain-outdoors.jpg",
+      "sha256": "09d26f09de4ae3262c93ba38fb15d3df51797bb6b2301c05b5142b42b6c3f9cd",
+      "source_png_sha256": "423788562b45d2f765bac082e6a224945baf0466a3dd48a605484b2d223fc91a"
+    },
+    {
+      "variant": "lean-compressed",
+      "file": "qa/quality/M1/play-a28/lean/06-night-lights.jpg",
+      "sha256": "c880e87a7ab0dcd63a3a5db2a0184e1d1702bee8af3586fb6a938e96c6432eb7",
+      "source_png_sha256": "0136c5239c38c468da71eca994682bec3c0494e3365e31f1443c133a91205156"
+    },
+    {
+      "variant": "lean-compressed",
+      "file": "qa/quality/M1/play-a28/lean/07-resumed-save.jpg",
+      "sha256": "76935ff5c79c81c8c20dc8c2b6df13beeca7e6d1b225c295dee7d4f318a9bb03",
+      "source_png_sha256": "ae36702a8f623d3205a167ef244f5672921b7a1d08307cf480d6c1e683f01319"
+    },
+    {
+      "variant": "lean-compressed",
+      "file": "qa/quality/M1/play-a28/lean/08-character-actual.jpg",
+      "sha256": "857d7e271dbc7956bfe427c829f78d8a1c909db717d9834e638df05b618ab592",
+      "source_png_sha256": "575b2cec0cdf43878114890dabb6718ab24fa63dd03d15b0bebe90b6e4cbb75f"
+    }
+  ],
+  "review": "Actual lean compressed scene preserved composition, generated letterboxing-free wide view and completed all gameplay. Facade is smoother with native GPU compression, not photoreal. Source root exact cache avoids full Detail tree runtime loading. Character stance and median contact proxy better; p95 sliding still unresolved. Physical Android unverified."
+}

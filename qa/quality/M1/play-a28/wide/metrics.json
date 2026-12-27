@@ -1,0 +1,355 @@
+{
+	"actual_inventory": {
+		"equipped": "watering-can",
+		"items": {
+			"watering-can": {
+				"kind": "watering_can_metal_01",
+				"location": "inventory",
+				"position": [
+					-4.13415193557739,
+					0.135000005364418,
+					1.11609172821045
+				]
+			},
+			"wooden-bucket": {
+				"kind": "wooden_bucket_01",
+				"location": "world",
+				"position": [
+					-5.78000020980835,
+					0.834999978542328,
+					1.28999996185303
+				]
+			}
+		},
+		"version": 1
+	},
+	"actual_route": [
+		{
+			"event": "actual lawn walk",
+			"input_frames": 130,
+			"position": [
+				-3.6274402141571,
+				0.000838605919852853,
+				6.16141223907471
+			]
+		},
+		{
+			"event": "actual stone ramp",
+			"input_frames": 140,
+			"position": [
+				-4.12628173828125,
+				0.0354721322655678,
+				2.8604838848114
+			]
+		},
+		{
+			"event": "deck",
+			"input_frames": 67,
+			"position": [
+				-4.14777994155884,
+				0.120836310088634,
+				1.30497753620148
+			]
+		},
+		{
+			"event": "tool bench approach",
+			"input_frames": 109,
+			"position": [
+				-6.28485918045044,
+				0.120831623673439,
+				2.02350449562073
+			]
+		},
+		{
+			"event": "equipped real walk",
+			"input_frames": 66,
+			"position": [
+				-4.8979024887085,
+				0.120817288756371,
+				1.59219944477081
+			]
+		},
+		{
+			"event": "entry approach",
+			"input_frames": 30,
+			"position": [
+				-4.29991102218628,
+				0.120835177600384,
+				1.22884523868561
+			]
+		},
+		{
+			"event": "interior",
+			"input_frames": 83,
+			"position": [
+				-4.16131830215454,
+				0.120826430618763,
+				-0.736536085605621
+			]
+		},
+		{
+			"event": "outdoors deck",
+			"input_frames": 73,
+			"position": [
+				-4.15102100372314,
+				0.120827190577984,
+				0.967581033706665
+			]
+		},
+		{
+			"event": "rain exposed ramp",
+			"input_frames": 66,
+			"position": [
+				-4.1500997543335,
+				0.0977834165096283,
+				2.52690505981445
+			]
+		},
+		{
+			"event": "outdoors weather",
+			"input_frames": 140,
+			"position": [
+				-3.62576031684875,
+				0.000839754706248641,
+				5.83571434020996
+			]
+		},
+		{
+			"event": "night ramp",
+			"input_frames": 127,
+			"position": [
+				-4.12122201919556,
+				0.0325857326388359,
+				2.8757803440094
+			]
+		},
+		{
+			"event": "night deck",
+			"input_frames": 68,
+			"position": [
+				-4.14746713638306,
+				0.120835475623608,
+				1.29664969444275
+			]
+		},
+		{
+			"event": "post-restore clear ramp",
+			"input_frames": 54,
+			"position": [
+				-4.1497220993042,
+				0.0948799476027489,
+				2.54197216033936
+			]
+		},
+		{
+			"event": "post-restore clear lawn",
+			"input_frames": 139,
+			"position": [
+				-3.62729454040527,
+				0.00084029056597501,
+				5.82656049728394
+			]
+		}
+	],
+	"animations": [
+		"Idle",
+		"Walk",
+		"Idle",
+		"Pickup",
+		"Idle",
+		"Walk",
+		"Idle",
+		"Pickup",
+		"Walk",
+		"Idle",
+		"Interact",
+		"Interact",
+		"Interact",
+		"Walk",
+		"Idle",
+		"Walk",
+		"Idle",
+		"Walk",
+		"Idle",
+		"Walk",
+		"Idle",
+		"Walk",
+		"Idle"
+	],
+	"events": [
+		{
+			"event": "new estate"
+		},
+		{
+			"event": "actual door close ray"
+		},
+		{
+			"event": "saved",
+			"minute": 1200.13962737778
+		},
+		{
+			"event": "restored"
+		},
+		{
+			"event": "continue"
+		}
+	],
+	"final_state": {
+		"climate": {
+			"absolute_minute": 620.182684888889,
+			"seed": 149217,
+			"version": 1
+		},
+		"doors": {
+			"bakery-cross": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"bakery-service": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"bath-entry": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"bed2-entry": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"bed3-entry": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"ensuite-door": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"front-entry": {
+				"direction": 1.0,
+				"open": true,
+				"version": 1
+			},
+			"kitchen-bakery-door": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"kitchen-service": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"laundry-door": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"library-door": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"master-entry": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"office-entry": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"service-exit": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			},
+			"workshop-door": {
+				"direction": 1.0,
+				"open": false,
+				"version": 1
+			}
+		},
+		"inventory": {
+			"equipped": "watering-can",
+			"items": {
+				"watering-can": {
+					"kind": "watering_can_metal_01",
+					"location": "inventory",
+					"position": [
+						-4.13415193557739,
+						0.135000005364418,
+						1.11609172821045
+					]
+				},
+				"wooden-bucket": {
+					"kind": "wooden_bucket_01",
+					"location": "world",
+					"position": [
+						-5.78000020980835,
+						0.834999978542328,
+						1.28999996185303
+					]
+				}
+			},
+			"version": 1
+		},
+		"pitch": -0.11,
+		"position": [
+			-3.62729454040527,
+			0.000837796367704868,
+			6.32226848602295
+		],
+		"third_person": false,
+		"version": 2,
+		"yaw": 0.0
+	},
+	"footstep_and_interaction_audio": {
+		"capture_active": true,
+		"captured_frames": 2076160,
+		"events": {
+			"grass": 4,
+			"gravel": 21,
+			"metal": 6,
+			"wood": 19
+		},
+		"max_distance_m": 24.0,
+		"peak_dbfs": -10.6671161266697,
+		"positional_emitters": 8,
+		"rms_dbfs": -40.0281707475549
+	},
+	"physical_android": false,
+	"real_touch_displacement_m": 0.495707988739014,
+	"rendered": true,
+	"renderer": "gl_compatibility",
+	"save_restore": true,
+	"size": [
+		1600.0,
+		720.0
+	],
+	"source_human": true,
+	"source_human_path": "res://assets/generated/human-a28/farmer-a28-eco.glb",
+	"weather_indoor_audio": {
+		"capture_available": true,
+		"frames": 119296,
+		"indoor": true,
+		"player_playing": true,
+		"rms_db": -55.8832034285291,
+		"target_volume_db": -24.4455280032166
+	},
+	"weather_outdoor_audio": {
+		"capture_available": true,
+		"frames": 103424,
+		"indoor": false,
+		"player_playing": true,
+		"rms_db": -38.4912221932824,
+		"target_volume_db": -10.4455280032166
+	}
+}

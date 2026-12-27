@@ -25,7 +25,10 @@ func attach_root(path:String,anchor:Vector3,b:AABB,shade:bool)->Node3D:
  n.set_meta("triangles",tris);return n
 func build(id:String,h:float,quality:bool)->void:
  species=id;height=h;high=quality
- var paths:=source_paths(id,quality);var ref:=load(paths.reference).instantiate() as Node3D;add_child(ref);root_measure=TreeA26Root.measure(ref,self);ref.free()
+ var paths:=source_paths(id,quality)
+ root_measure=TreeA26Root.cached_measure(id) if not quality else {}
+ if root_measure.is_empty():
+  var ref:=load(paths.reference).instantiate() as Node3D;add_child(ref);root_measure=TreeA26Root.measure(ref,self);ref.free()
  rect=root_measure.bounds;original_root=root_measure.anchor;root_radius=float(root_measure.root_radius_p90_m)*height/rect.size.y;canopy_offset=(rect.get_center()-original_root)*height/rect.size.y
  near_model=attach_root(paths.near,original_root,rect,false);mid_model=attach_root(paths.mid,original_root,rect,false);shade_model=attach_root(paths.shadow,original_root,rect,true)
  tri_counts[0]=near_model.get_meta("triangles");tri_counts[1]=mid_model.get_meta("triangles");tri_counts[3]=shade_model.get_meta("triangles")

@@ -50,3 +50,10 @@ qa/quality/M1/tree-a26/**/*.png
 
 # A27 actual full-size native frames local; compressed native screenshots tracked.
 qa/quality/M1/play-a27/**/*.png
+
+# A28 actual full-size native specimen PNGs retained locally.
+qa/quality/M1/avatar-a28/**/*.png
+
+# A28 actual native render PNGs and local resource traces stay local.
+qa/quality/M1/play-a28/**/*.png
+qa/quality/M1/play-a28/*-local.txt

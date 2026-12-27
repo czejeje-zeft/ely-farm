@@ -24,3 +24,10 @@ static func measure(root:Node3D,space:Node3D)->Dictionary:
  for v in points:radii.append(Vector2(v.x-anchor.x,v.z-anchor.z).length())
  radii.sort()
  return {"anchor":anchor,"bounds":bb,"trunk_sample_vertices":points.size(),"root_radius_p90_m":radii[int(radii.size()*.90)],"canopy_center_offset":bb.get_center()-anchor}
+
+static func cached_measure(id:String)->Dictionary:
+ var path:="res://assets/generated/tree-a26/root-metrics-native.json"
+ if not FileAccess.file_exists(path):return {}
+ var data:Dictionary=JSON.parse_string(FileAccess.get_file_as_string(path));if not data.trees.has(id):return {}
+ var m:Dictionary=data.trees[id];var a:Array=m.anchor;var b:Array=m.bounds_position;var sz:Array=m.bounds_size;var c:Array=m.canopy_center_offset
+ return {"anchor":Vector3(a[0],a[1],a[2]),"bounds":AABB(Vector3(b[0],b[1],b[2]),Vector3(sz[0],sz[1],sz[2])),"root_radius_p90_m":float(m.root_radius_p90_m),"trunk_sample_vertices":int(m.trunk_sample_vertices),"canopy_center_offset":Vector3(c[0],c[1],c[2])}
