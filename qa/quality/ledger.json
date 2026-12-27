@@ -140,12 +140,25 @@
         "qa/quality/M1/water-planar/metrics.json",
         "qa/quality/M1/water-planar/water-close.png",
         "qa/quality/M1/water-planar/river-bank.png",
-        "qa/quality/M1/water-planar/actual-mirror-viewport.png"
+        "qa/quality/M1/water-planar/actual-mirror-viewport.png",
+        "assets/source-plant-a12/source-manifest.json",
+        "assets/source-plant-a12/manifest.json",
+        "qa/quality/M1/plant-a12/metrics.json",
+        "qa/quality/M1/plant-a12/individual-review.json",
+        "qa/quality/M1/plant-a12/contact-grass.jpg",
+        "qa/quality/M1/plant-a12/contact-broadleaf.jpg",
+        "qa/quality/M1/plant-a12/contact-sward.jpg",
+        "qa/quality/M1/bermuda-eco-candidate/lawn-close.png",
+        "qa/quality/M1/bermuda-eco-candidate/courtyard.png",
+        "qa/quality/M1/bermuda-eco-candidate/metrics.json",
+        "qa/quality/M1/bermuda-detail-candidate/lawn-close.png",
+        "qa/quality/M1/bermuda-detail-candidate/courtyard.png",
+        "qa/quality/M1/bermuda-detail-candidate/metrics.json"
       ],
-      "next": "A12: acquire and individually inspect original CC0 botanical meshes (Bermuda grass, taller Grass Medium 02, calathea, anthurium, shrub), compare real silhouette and texture, create LODs and native review, then only integrate qualifying assets and continue courtyard quality. P04 inventory/equip foundation remains upcoming.",
-      "candidate": "M1 A11 - physically recessed perimeter channels and reflected flow water",
-      "review": "Actual 2m perimeter channels and 20m river at canonical coordinates; recessed mesh (5340 triangles, 5 actual ditch collider channels), photo mud/grass/moss texture, 6 water surfaces below ground with moving analytic multi-frequency wave normal and directional flow texture. Actual native mirrored camera SubViewport produces trees/cloud reflection at shared trial water height. Bank meshes excluded from mirror to avoid underside artifacts; not a perfect planar clipping solution. Alpha-masked galvanized wire panels border the perimeter; grass lip/river verge populated selectively. Fixed genuine local-axis scale bug in legacy fence rails and crossed tree impostors: far trees now have correct wide silhouettes and rails connect. Actual rendered comparison is markedly clearer than A10 flat cyan blocks, but bank still unnaturally uniform, grass has obvious artifacts, distant trees are not species-correct, and area lacks realistic landscaping. No courtyard visual gate pass or approved water asset.",
-      "technical": "Native physics ray shows ditch bed y=-0.86246m and gate crossing y=.04m; 2m and 20m map widths preserved, trial depths not measured site elevations or hydrology. Eco and optional mirror each rendered four native viewpoints at 30fps cap, render scale .75; planar roughly doubles primitives/draw calls (up to 901660 triangles); short Intel desktop samples only. Actual changing frame comparison in water ROI and reflected viewport capture. Default world smoke with canonical source counts passed. Only generic local-scale bug corrections affect default; hydro trial opt-in.",
+      "next": "A13: licensed realistic tool prop models and inventory/pickup/equip/unequip/drop tests linked to native player rig and hand attachment; maintain M1 visual FAIL, later revisit floor macro material, ground coverage and furnished architecture.",
+      "candidate": "M1 A12 - verified original CC0 botanical assets, native individual and courtyard review",
+      "review": "Five official Poly Haven CC0 species/sets downloaded and each supplied checksum verified: Bermuda grass, Grass Medium 02, anthurium, calathea, shrub04. 14 original specimens, 8 reduced surface LODs, six actual 121/49/16 shoot Bermuda patch derivatives. 44 actual Godot views individually reviewed. Initial native Bermuda showed terrible black cards: glTF source declared OPAQUE but separate verified alpha map existed; merged alpha and corrected native PBR. Corrected source renders have readable individual grass blades and recognizable tropical broadleaf, high/medium source bounds close. Opt-in courtyard uses real wind-shaded Bermuda patches and 73 original generic shrub sites with real ornamental models, preserving canonical planting data and other flowers/ferns. Actual world review still FAIL: dark aliasing, visible LOD transitions, low ground cover, greenhouse and house geometry/materials not hyperreal. MSAA and transmission trial modestly improved leaf shading but Detail performance worsened. No candidate asset in normal production exports.",
+      "technical": "All source checksum provenance retained, 28 individual GLBs, 44 native captures and 14 actual courtyard captures. Eco 2x MSAA at .75 render scale averages 30fps cap short frame samples; Detail 4x MSAA 21.6\u201333.3fps at 1100x500, fails performance goal, not physical Android. A8/A9/A10/A11 GitHub Native Ely Farm builds 52128076201/52130260424/52130764095/52131935849 succeeded. Original fields, zones and plant positions preserved, shrub trial map count exact 73. Default world regression and real avatar gate route independently tested.",
       "history": [
         {
           "candidate": "A2",
@@ -485,6 +498,30 @@
             "qa/quality/M1/avatar-controller/interacting.png",
             "qa/quality/M1/avatar-controller/interaction.png"
           ]
+        },
+        {
+          "candidate": "A11",
+          "commit": "c6d0101de94f40e4ccdd3265e54a38a898dbf19d",
+          "visual_scores": {
+            "geometry_silhouette": 5,
+            "material_detail": 6,
+            "lighting_integration": 5,
+            "composition_density": 5,
+            "motion_temporal_stability": 4,
+            "platform_fidelity_performance": 5
+          },
+          "review": "Actual 2m perimeter channels and 20m river at canonical coordinates; recessed mesh (5340 triangles, 5 actual ditch collider channels), photo mud/grass/moss texture, 6 water surfaces below ground with moving analytic multi-frequency wave normal and directional flow texture. Actual native mirrored camera SubViewport produces trees/cloud reflection at shared trial water height. Bank meshes excluded from mirror to avoid underside artifacts; not a perfect planar clipping solution. Alpha-masked galvanized wire panels border the perimeter; grass lip/river verge populated selectively. Fixed genuine local-axis scale bug in legacy fence rails and crossed tree impostors: far trees now have correct wide silhouettes and rails connect. Actual rendered comparison is markedly clearer than A10 flat cyan blocks, but bank still unnaturally uniform, grass has obvious artifacts, distant trees are not species-correct, and area lacks realistic landscaping. No courtyard visual gate pass or approved water asset.",
+          "evidence": [
+            "qa/quality/M1/water-eco/headless-flow.json",
+            "qa/quality/M1/water-eco/metrics.json",
+            "qa/quality/M1/water-eco/ditch-bank.png",
+            "qa/quality/M1/water-eco/gate-approach.png",
+            "qa/quality/M1/water-eco/river-bank.png",
+            "qa/quality/M1/water-planar/metrics.json",
+            "qa/quality/M1/water-planar/water-close.png",
+            "qa/quality/M1/water-planar/river-bank.png",
+            "qa/quality/M1/water-planar/actual-mirror-viewport.png"
+          ]
         }
       ]
     },
@@ -672,5 +709,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "M1 A11: actual recessed bank/flow/reflection and fence/tree axis fix tested. Visual FAIL unchanged; next original botanical model candidates."
+  "last_checkpoint": "M1 A12 five source botanical sets, 28 derivative GLBs, 44 isolated native frames and real Eco/Detail courtyard reviewed; visual and Detail perf fail, next P04 tool inventory."
 }

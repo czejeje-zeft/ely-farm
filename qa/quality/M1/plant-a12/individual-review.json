@@ -1,0 +1,397 @@
+{
+  "method": "Reviewed 44 actual Godot images (individual full/macro and mid LOD, grouped contact sheets); initial Bermuda black card defect corrected using source alpha map; not hyperreal certification.",
+  "items": [
+    {
+      "asset": "grass_bermuda_01",
+      "variant": "grass_bermuda_01_medium_a",
+      "lod": "original",
+      "triangles": 17,
+      "review": "Leaf silhouette readable after official alpha mask merged; stem straight, tiny fringe edge at macro.",
+      "actual_render": "grass_bermuda_01_medium_a-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.0385122448205948,
+        0.0977500230073929,
+        0.0285673327744007
+      ]
+    },
+    {
+      "asset": "grass_bermuda_01",
+      "variant": "grass_bermuda_01_medium_c",
+      "lod": "original",
+      "triangles": 20,
+      "review": "Wider bent leaf shape useful for variation; visible dark border at extreme macro.",
+      "actual_render": "grass_bermuda_01_medium_c-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.0569814220070839,
+        0.0666733607649803,
+        0.0916188955307007
+      ]
+    },
+    {
+      "asset": "grass_bermuda_01",
+      "variant": "grass_bermuda_01_medium_f",
+      "lod": "original",
+      "triangles": 30,
+      "review": "Tall narrow silhouette, good mixed sward rather than repeating only this shape.",
+      "actual_render": "grass_bermuda_01_medium_f-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.0407008528709412,
+        0.113004244863987,
+        0.026102602481842
+      ]
+    },
+    {
+      "asset": "grass_bermuda_01",
+      "variant": "grass_bermuda_01_seedling_a",
+      "lod": "original",
+      "triangles": 147,
+      "review": "Distinct flowering seedhead, extremely thin stem; use sparsely, not manicured lawn mass.",
+      "actual_render": "grass_bermuda_01_seedling_a-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.0678350403904915,
+        0.150886446237564,
+        0.0455812066793442
+      ]
+    },
+    {
+      "asset": "grass_bermuda_01",
+      "variant": "grass_bermuda_01_seedling_d",
+      "lod": "original",
+      "triangles": 268,
+      "review": "Multiple seedheads and curved blades, distinct from a; thin geometry aliases at lower render scale.",
+      "actual_render": "grass_bermuda_01_seedling_d-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.0696470588445663,
+        0.152189001441002,
+        0.0831337794661522
+      ]
+    },
+    {
+      "asset": "grass_bermuda_01",
+      "variant": "grass_bermuda_01_small_c",
+      "lod": "original",
+      "triangles": 18,
+      "review": "Short broad curved foliage good ground-cover variation; alpha fringe and hard shadow remain.",
+      "actual_render": "grass_bermuda_01_small_c-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.0539996102452278,
+        0.0551652126014233,
+        0.0414659194648266
+      ]
+    },
+    {
+      "asset": "grass_medium_02",
+      "variant": "grass_medium_02_b",
+      "lod": "original",
+      "triangles": 1760,
+      "review": "Authentic dry/tall weed outline; not a dense lawn replacement. Mid LOD retains bounds.",
+      "actual_render": "grass_medium_02_b-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.179127007722855,
+        0.179564014077187,
+        0.199268370866776
+      ]
+    },
+    {
+      "asset": "grass_medium_02",
+      "variant": "grass_medium_02_b",
+      "lod": "mid",
+      "triangles": 704,
+      "review": "Authentic dry/tall weed outline; not a dense lawn replacement. Mid LOD retains bounds. Mid LOD compared with original; shape preserved at reviewed distance.",
+      "actual_render": "grass_medium_02_b-mid-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.178975239396095,
+        0.177821666002274,
+        0.199026554822922
+      ]
+    },
+    {
+      "asset": "grass_medium_02",
+      "variant": "grass_medium_02_d",
+      "lod": "original",
+      "triangles": 2489,
+      "review": "Wiry straw with mixed green/dry tones; good selective verge candidate, not tropical species verified.",
+      "actual_render": "grass_medium_02_d-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.31737607717514,
+        0.260376513004303,
+        0.361925721168518
+      ]
+    },
+    {
+      "asset": "grass_medium_02",
+      "variant": "grass_medium_02_d",
+      "lod": "mid",
+      "triangles": 995,
+      "review": "Wiry straw with mixed green/dry tones; good selective verge candidate, not tropical species verified. Mid LOD compared with original; shape preserved at reviewed distance.",
+      "actual_render": "grass_medium_02_d-mid-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.313812077045441,
+        0.260376513004303,
+        0.361244082450867
+      ]
+    },
+    {
+      "asset": "grass_medium_02",
+      "variant": "grass_medium_02_e",
+      "lod": "original",
+      "triangles": 1664,
+      "review": "Tallest wispy tuft in source set about 40cm; light geometry works for occasional unmanaged edge.",
+      "actual_render": "grass_medium_02_e-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.355569332838058,
+        0.403236120939255,
+        0.433246552944183
+      ]
+    },
+    {
+      "asset": "grass_medium_02",
+      "variant": "grass_medium_02_e",
+      "lod": "mid",
+      "triangles": 665,
+      "review": "Tallest wispy tuft in source set about 40cm; light geometry works for occasional unmanaged edge. Mid LOD compared with original; shape preserved at reviewed distance.",
+      "actual_render": "grass_medium_02_e-mid-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.354236602783203,
+        0.403236120939255,
+        0.432581424713135
+      ]
+    },
+    {
+      "asset": "anthurium_botany_01",
+      "variant": "anthurium_botany_01_a",
+      "lod": "original",
+      "triangles": 15808,
+      "review": "Believable broad curled green leaves with visible photo surface veins; hard shadows, still game-like PBR.",
+      "actual_render": "anthurium_botany_01_a-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.8962162733078,
+        0.49968433380127,
+        1.14189076423645
+      ]
+    },
+    {
+      "asset": "anthurium_botany_01",
+      "variant": "anthurium_botany_01_a",
+      "lod": "mid",
+      "triangles": 6322,
+      "review": "Believable broad curled green leaves with visible photo surface veins; hard shadows, still game-like PBR. Mid LOD compared with original; shape preserved at reviewed distance.",
+      "actual_render": "anthurium_botany_01_a-mid-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.8962162733078,
+        0.499561369419098,
+        1.14091360569
+      ]
+    },
+    {
+      "asset": "anthurium_botany_01",
+      "variant": "anthurium_botany_01_b",
+      "lod": "original",
+      "triangles": 15544,
+      "review": "Different compact leaf arrangement and size; strong silhouette retained after mid simplification.",
+      "actual_render": "anthurium_botany_01_b-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.75666743516922,
+        0.471739500761032,
+        0.571620583534241
+      ]
+    },
+    {
+      "asset": "anthurium_botany_01",
+      "variant": "anthurium_botany_01_b",
+      "lod": "mid",
+      "triangles": 6216,
+      "review": "Different compact leaf arrangement and size; strong silhouette retained after mid simplification. Mid LOD compared with original; shape preserved at reviewed distance.",
+      "actual_render": "anthurium_botany_01_b-mid-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.756325840950012,
+        0.470481604337692,
+        0.571620583534241
+      ]
+    },
+    {
+      "asset": "calathea_orbifolia_01",
+      "variant": "calathea_orbifolia_01_a",
+      "lod": "original",
+      "triangles": 5904,
+      "review": "Distinct striped leaves with real thin stems; best identifiable ornamental candidate, texture/geometry much stronger than proxy.",
+      "actual_render": "calathea_orbifolia_01_a-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.600599884986877,
+        0.424294263124466,
+        0.525627672672272
+      ]
+    },
+    {
+      "asset": "calathea_orbifolia_01",
+      "variant": "calathea_orbifolia_01_a",
+      "lod": "mid",
+      "triangles": 2360,
+      "review": "Distinct striped leaves with real thin stems; best identifiable ornamental candidate, texture/geometry much stronger than proxy. Mid LOD compared with original; shape preserved at reviewed distance.",
+      "actual_render": "calathea_orbifolia_01_a-mid-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.600599884986877,
+        0.424294263124466,
+        0.525627672672272
+      ]
+    },
+    {
+      "asset": "calathea_orbifolia_01",
+      "variant": "calathea_orbifolia_01_c",
+      "lod": "original",
+      "triangles": 3542,
+      "review": "Smaller sparse variant, useful contrast; explicit natural scale, not an oversized decorative model.",
+      "actual_render": "calathea_orbifolia_01_c-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.375218361616135,
+        0.28397724032402,
+        0.383839666843414
+      ]
+    },
+    {
+      "asset": "calathea_orbifolia_01",
+      "variant": "calathea_orbifolia_01_c",
+      "lod": "mid",
+      "triangles": 1415,
+      "review": "Smaller sparse variant, useful contrast; explicit natural scale, not an oversized decorative model. Mid LOD compared with original; shape preserved at reviewed distance.",
+      "actual_render": "calathea_orbifolia_01_c-mid-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.375218361616135,
+        0.28397724032402,
+        0.383839666843414
+      ]
+    },
+    {
+      "asset": "shrub_04",
+      "variant": "shrub_04",
+      "lod": "original",
+      "triangles": 27327,
+      "review": "Thin multi-shrub grouping with believable stem and leaves, but sparse, pale color, small 22cm height; not a full hedge.",
+      "actual_render": "shrub_04-original-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.583690166473389,
+        0.219199687242508,
+        0.146097287535667
+      ]
+    },
+    {
+      "asset": "shrub_04",
+      "variant": "shrub_04",
+      "lod": "mid",
+      "triangles": 10896,
+      "review": "Thin multi-shrub grouping with believable stem and leaves, but sparse, pale color, small 22cm height; not a full hedge. Mid LOD compared with original; shape preserved at reviewed distance.",
+      "actual_render": "shrub_04-mid-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.583690166473389,
+        0.219199687242508,
+        0.146097287535667
+      ]
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "variant": "bermuda-sward-0-near",
+      "lod": "near",
+      "triangles": 4332,
+      "review": "Brightened leaf tissue and real silhouette after alpha correction; dense near patch still aliased and dark in world; no promotion.",
+      "actual_render": "bermuda-sward-0-near-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.426426351070404,
+        0.165885120630264,
+        0.425394415855408
+      ]
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "variant": "bermuda-sward-1-near",
+      "lod": "near",
+      "triangles": 2984,
+      "review": "Brightened leaf tissue and real silhouette after alpha correction; dense near patch still aliased and dark in world; no promotion.",
+      "actual_render": "bermuda-sward-1-near-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.402352124452591,
+        0.147344350814819,
+        0.391434788703918
+      ]
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "variant": "bermuda-sward-0-mid",
+      "lod": "mid",
+      "triangles": 1226,
+      "review": "Lower density and fewer seedheads; transition conspicuous in low camera; no promotion.",
+      "actual_render": "bermuda-sward-0-mid-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.435728788375854,
+        0.14122074842453,
+        0.420247554779053
+      ]
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "variant": "bermuda-sward-1-mid",
+      "lod": "mid",
+      "triangles": 683,
+      "review": "Lower density and fewer seedheads; transition conspicuous in low camera; no promotion.",
+      "actual_render": "bermuda-sward-1-mid-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.366952300071716,
+        0.108589880168438,
+        0.371514141559601
+      ]
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "variant": "bermuda-sward-0-low",
+      "lod": "low",
+      "triangles": 197,
+      "review": "Very sparse geometry, only distance fallback; ground remains visibly uncovered; no promotion.",
+      "actual_render": "bermuda-sward-0-low-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.39491879940033,
+        0.0909366756677628,
+        0.390491127967834
+      ]
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "variant": "bermuda-sward-1-low",
+      "lod": "low",
+      "triangles": 207,
+      "review": "Very sparse geometry, only distance fallback; ground remains visibly uncovered; no promotion.",
+      "actual_render": "bermuda-sward-1-low-three-quarter.png",
+      "status": "CANDIDATE_ONLY",
+      "bounds_m": [
+        0.374954968690872,
+        0.0863252654671669,
+        0.351751327514648
+      ]
+    }
+  ]
+}

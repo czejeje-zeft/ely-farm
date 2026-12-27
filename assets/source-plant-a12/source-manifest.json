@@ -1,0 +1,401 @@
+{
+  "grass_bermuda_01": {
+    "name": "Grass Bermuda 01",
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/grass_bermuda_01",
+    "files": {
+      "grass_bermuda_01_1k.gltf": {
+        "md5": "a1bdd74118d2387a42dba4f605226f87",
+        "bytes": 32912,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_bermuda_01/grass_bermuda_01_1k.gltf"
+      },
+      "textures/grass_bermuda_01_nor_gl_1k.jpg": {
+        "md5": "73a585e0963ff6bf3cefa845cbee0645",
+        "bytes": 709845,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_bermuda_01/grass_bermuda_01_nor_gl_1k.jpg"
+      },
+      "textures/grass_bermuda_01_diff_1k.jpg": {
+        "md5": "234be9f52cfcd3380c7f782baaa841c3",
+        "bytes": 175425,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_bermuda_01/grass_bermuda_01_diff_1k.jpg"
+      },
+      "textures/grass_bermuda_01_arm_1k.jpg": {
+        "md5": "87c58d5d3345d579eab570f7eb446313",
+        "bytes": 500088,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_bermuda_01/grass_bermuda_01_arm_1k.jpg"
+      },
+      "grass_bermuda_01.bin": {
+        "md5": "2940aa3405004b62983fd70bede8e47f",
+        "bytes": 32260,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/grass_bermuda_01/grass_bermuda_01.bin"
+      },
+      "alpha.png": {
+        "md5": "274285abb11b3b7a0fd277b9923d1074",
+        "bytes": 59564,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/grass_bermuda_01/grass_bermuda_01_alpha_1k.png"
+      }
+    },
+    "source_meshes": [
+      {
+        "name": "Plane.007",
+        "triangles": 12
+      },
+      {
+        "name": "Plane.010",
+        "triangles": 12
+      },
+      {
+        "name": "Plane.012",
+        "triangles": 19
+      },
+      {
+        "name": "Plane.014",
+        "triangles": 17
+      },
+      {
+        "name": "Plane.021",
+        "triangles": 8
+      },
+      {
+        "name": "Plane.022",
+        "triangles": 20
+      },
+      {
+        "name": "Plane.023",
+        "triangles": 14
+      },
+      {
+        "name": "Plane.024",
+        "triangles": 24
+      },
+      {
+        "name": "Plane.025",
+        "triangles": 30
+      },
+      {
+        "name": "Plane.026",
+        "triangles": 147
+      },
+      {
+        "name": "Plane.027",
+        "triangles": 140
+      },
+      {
+        "name": "Plane.028",
+        "triangles": 128
+      },
+      {
+        "name": "Plane.029",
+        "triangles": 268
+      },
+      {
+        "name": "Plane.030",
+        "triangles": 15
+      },
+      {
+        "name": "Plane.031",
+        "triangles": 15
+      },
+      {
+        "name": "Plane.035",
+        "triangles": 12
+      },
+      {
+        "name": "Plane.039",
+        "triangles": 12
+      },
+      {
+        "name": "Plane.041",
+        "triangles": 18
+      },
+      {
+        "name": "Plane.042",
+        "triangles": 10
+      },
+      {
+        "name": "Plane.043",
+        "triangles": 10
+      },
+      {
+        "name": "Plane.046",
+        "triangles": 10
+      }
+    ],
+    "node_count": 21,
+    "materials": [
+      [
+        "grass_bermuda_01",
+        "MASK"
+      ]
+    ]
+  },
+  "grass_medium_02": {
+    "name": "Grass Medium 02",
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/grass_medium_02",
+    "files": {
+      "grass_medium_02_1k.gltf": {
+        "md5": "dd8f166a6399238553bc3b2931677b68",
+        "bytes": 8864,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_02/grass_medium_02_1k.gltf"
+      },
+      "textures/grass_medium_02_nor_gl_1k.jpg": {
+        "md5": "90b4c27b0c0ff058bd37b88bb70784c1",
+        "bytes": 118146,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_nor_gl_1k.jpg"
+      },
+      "textures/grass_medium_02_diff_1k.jpg": {
+        "md5": "4bb5230e09358d60dd767331685b2d36",
+        "bytes": 161235,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_diff_1k.jpg"
+      },
+      "textures/grass_medium_02_arm_1k.jpg": {
+        "md5": "2b7a7e6f8b71fd2da62cf172d4784bbb",
+        "bytes": 241181,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_arm_1k.jpg"
+      },
+      "grass_medium_02.bin": {
+        "md5": "145041ae03fe02783a0adbd1cdcb4988",
+        "bytes": 272048,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/grass_medium_02/grass_medium_02.bin"
+      },
+      "alpha.png": {
+        "md5": "b231cd6a1b5eb7ae21e7c2e626f8318c",
+        "bytes": 110617,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/grass_medium_02/grass_medium_02_alpha_1k.png"
+      }
+    },
+    "source_meshes": [
+      {
+        "name": "Plane.001",
+        "triangles": 714
+      },
+      {
+        "name": "Plane.002",
+        "triangles": 1760
+      },
+      {
+        "name": "Plane.003",
+        "triangles": 1215
+      },
+      {
+        "name": "Plane.004",
+        "triangles": 2489
+      },
+      {
+        "name": "Plane.005",
+        "triangles": 1664
+      }
+    ],
+    "node_count": 5,
+    "materials": [
+      [
+        "grass_medium_02",
+        "MASK"
+      ]
+    ]
+  },
+  "anthurium_botany_01": {
+    "name": "Anthurium Botany 01",
+    "authors": {
+      "Rob Tuytel": "scanning",
+      "Rico Cilliers": "modeling"
+    },
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/anthurium_botany_01",
+    "files": {
+      "anthurium_botany_01_1k.gltf": {
+        "md5": "2a55f9ff4645ec45971e4796acad5d1f",
+        "bytes": 10675,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/anthurium_botany_01/anthurium_botany_01_1k.gltf"
+      },
+      "textures/anthurium_botany_01_nor_gl_1k.jpg": {
+        "md5": "b9f023a3bf6f30ed293a35722ab14f06",
+        "bytes": 494107,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/anthurium_botany_01/anthurium_botany_01_nor_gl_1k.jpg"
+      },
+      "textures/anthurium_botany_01_arm_1k.jpg": {
+        "md5": "2c48d7e4b92b422a68c2ce579351de50",
+        "bytes": 542795,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/anthurium_botany_01/anthurium_botany_01_arm_1k.jpg"
+      },
+      "anthurium_botany_01.bin": {
+        "md5": "121f1e490c98ea71ebb1a61a2246c585",
+        "bytes": 1744256,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/anthurium_botany_01/anthurium_botany_01.bin"
+      },
+      "textures/anthurium_botany_01_diff_1k.jpg": {
+        "md5": "b78dfe5b3c265e5d9290c0f75a2801f3",
+        "bytes": 448508,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/anthurium_botany_01/anthurium_botany_01_diff_1k.jpg"
+      },
+      "alpha.png": {
+        "md5": "2eeff7ab974784e30a9efa30abea8f3d",
+        "bytes": 45560,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/anthurium_botany_01/anthurium_botany_01_alpha_1k.png"
+      }
+    },
+    "source_meshes": [
+      {
+        "name": "Plane.016",
+        "triangles": 15808
+      },
+      {
+        "name": "Plane.026",
+        "triangles": 15544
+      },
+      {
+        "name": "Plane.032",
+        "triangles": 10360
+      },
+      {
+        "name": "Plane.039",
+        "triangles": 9072
+      },
+      {
+        "name": "Plane.019",
+        "triangles": 7664
+      },
+      {
+        "name": "Plane.020",
+        "triangles": 8704
+      }
+    ],
+    "node_count": 6,
+    "materials": [
+      [
+        "anthurium_botany_01",
+        "MASK"
+      ]
+    ]
+  },
+  "calathea_orbifolia_01": {
+    "name": "Calathea Orbifolia 01",
+    "authors": {
+      "Rob Tuytel": "scanning",
+      "Rico Cilliers": "modeling"
+    },
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/calathea_orbifolia_01",
+    "files": {
+      "calathea_orbifolia_01_1k.gltf": {
+        "md5": "7ff4de041509fbaa45f8f3dd52b3113d",
+        "bytes": 9309,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/calathea_orbifolia_01/calathea_orbifolia_01_1k.gltf"
+      },
+      "textures/calathea_orbifolia_01_arm_1k.jpg": {
+        "md5": "195b131e3812528555d2f8c18e148910",
+        "bytes": 421555,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/calathea_orbifolia_01/calathea_orbifolia_01_arm_1k.jpg"
+      },
+      "textures/calathea_orbifolia_01_diff_1k.jpg": {
+        "md5": "a84ed342fdc66b44ddebdb1fd9bee1d5",
+        "bytes": 455819,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/calathea_orbifolia_01/calathea_orbifolia_01_diff_1k.jpg"
+      },
+      "calathea_orbifolia_01.bin": {
+        "md5": "71dd2ea7aaba98bbd675db12ae382bbd",
+        "bytes": 407968,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/calathea_orbifolia_01/calathea_orbifolia_01.bin"
+      },
+      "textures/calathea_orbifolia_01_nor_gl_1k.jpg": {
+        "md5": "93ff03e73a6483a29c272f8704f9d8dd",
+        "bytes": 581558,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/calathea_orbifolia_01/calathea_orbifolia_01_nor_gl_1k.jpg"
+      },
+      "alpha.png": {
+        "md5": "42012873854ca2c4d5908e8d359d10c7",
+        "bytes": 57282,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/calathea_orbifolia_01/calathea_orbifolia_01_alpha_1k.png"
+      }
+    },
+    "source_meshes": [
+      {
+        "name": "Plane.014",
+        "triangles": 5904
+      },
+      {
+        "name": "Plane.003",
+        "triangles": 3446
+      },
+      {
+        "name": "Cylinder.012",
+        "triangles": 3542
+      },
+      {
+        "name": "Plane.019",
+        "triangles": 1802
+      },
+      {
+        "name": "Cylinder.015",
+        "triangles": 1994
+      }
+    ],
+    "node_count": 5,
+    "materials": [
+      [
+        "calathea_orbifolia_01",
+        "MASK"
+      ]
+    ]
+  },
+  "shrub_04": {
+    "name": "Shrub 04",
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/shrub_04",
+    "files": {
+      "shrub_04_1k.gltf": {
+        "md5": "eba22f7e018dd3d9ed951150c2092f17",
+        "bytes": 2882,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_04/shrub_04_1k.gltf"
+      },
+      "textures/shrub_04_nor_gl_1k.jpg": {
+        "md5": "b08f500d19ee9b29d7da06fc0e874bb2",
+        "bytes": 449241,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_04/shrub_04_nor_gl_1k.jpg"
+      },
+      "textures/shrub_04_diff_1k.jpg": {
+        "md5": "b2b4682a82f44be10b8d4b4d481a4fe8",
+        "bytes": 373350,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_04/shrub_04_diff_1k.jpg"
+      },
+      "textures/shrub_04_arm_1k.jpg": {
+        "md5": "65e414abd3533b7157f05aed63f5f329",
+        "bytes": 332957,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_04/shrub_04_arm_1k.jpg"
+      },
+      "shrub_04.bin": {
+        "md5": "987a672e598f9dc04b6d23cb8f36d697",
+        "bytes": 749084,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/shrub_04/shrub_04.bin"
+      },
+      "alpha.png": {
+        "md5": "c899653f9884941bdb2ada187809f4c8",
+        "bytes": 42906,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/shrub_04/shrub_04_alpha_1k.png"
+      }
+    },
+    "source_meshes": [
+      {
+        "name": "Plane.063",
+        "triangles": 27327
+      }
+    ],
+    "node_count": 1,
+    "materials": [
+      [
+        "shrub_04",
+        "MASK"
+      ]
+    ]
+  }
+}

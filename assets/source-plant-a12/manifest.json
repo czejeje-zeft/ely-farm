@@ -1,0 +1,466 @@
+{
+  "source": "source-manifest.json",
+  "license": "CC0",
+  "files": [
+    {
+      "asset": "grass_bermuda_01",
+      "node": "grass_bermuda_01_medium_a",
+      "file": "grass_bermuda_01_medium_a-original.glb",
+      "lod": "original",
+      "triangles": 17,
+      "bytes": 1512876,
+      "sha256": "ae2f9dc697b4e728f4c2c83e6df00d1137483273e4401025c6b16ca70bff1435",
+      "bounds": [
+        {
+          "min": [
+            -0.01621454767882824,
+            5.208975958903572e-11,
+            -0.020826347172260284
+          ],
+          "max": [
+            0.0222976952791214,
+            0.09775002300739288,
+            0.007740985602140427
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "grass_bermuda_01",
+      "node": "grass_bermuda_01_medium_c",
+      "file": "grass_bermuda_01_medium_c-original.glb",
+      "lod": "original",
+      "triangles": 20,
+      "bytes": 1513052,
+      "sha256": "d208418198e20c8e1ed135a1e75f5bc066573e7ede32ad2a18a90584a84fc032",
+      "bounds": [
+        {
+          "min": [
+            -0.03562713414430618,
+            -0.002356935990974307,
+            -0.04930823668837547
+          ],
+          "max": [
+            0.02135428600013256,
+            0.06431642174720764,
+            0.04231066256761551
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "grass_bermuda_01",
+      "node": "grass_bermuda_01_medium_f",
+      "file": "grass_bermuda_01_medium_f-original.glb",
+      "lod": "original",
+      "triangles": 30,
+      "bytes": 1513344,
+      "sha256": "92ae6532546f31257bc536fa5d4143382af68a61899409898e83fe31d4e989d5",
+      "bounds": [
+        {
+          "min": [
+            -0.01644243486225605,
+            -0.0010610375320538878,
+            -0.008381367661058903
+          ],
+          "max": [
+            0.02425841987133026,
+            0.11194320768117905,
+            0.017721235752105713
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "grass_bermuda_01",
+      "node": "grass_bermuda_01_seedling_a",
+      "file": "grass_bermuda_01_seedling_a-original.glb",
+      "lod": "original",
+      "triangles": 147,
+      "bytes": 1517160,
+      "sha256": "686c67578bdfcef3260af9605528ea1d206844cea58e4ad5dfb19fdca02efa07",
+      "bounds": [
+        {
+          "min": [
+            -0.04856491461396217,
+            -0.0023396017495542765,
+            -0.011859199963510036
+          ],
+          "max": [
+            0.019270125776529312,
+            0.14854684472084045,
+            0.033722005784511566
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "grass_bermuda_01",
+      "node": "grass_bermuda_01_seedling_d",
+      "file": "grass_bermuda_01_seedling_d-original.glb",
+      "lod": "original",
+      "triangles": 268,
+      "bytes": 1521108,
+      "sha256": "f628a6fa9701f5fc33cef9d39df729c99d9a547a4e12635592f87e1a2fdb4a89",
+      "bounds": [
+        {
+          "min": [
+            -0.04122733697295189,
+            -0.0021185795776546,
+            -0.014265934936702251
+          ],
+          "max": [
+            0.028419720008969307,
+            0.1500704288482666,
+            0.06886784732341766
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "grass_bermuda_01",
+      "node": "grass_bermuda_01_small_c",
+      "file": "grass_bermuda_01_small_c-original.glb",
+      "lod": "original",
+      "triangles": 18,
+      "bytes": 1513012,
+      "sha256": "c48da719be3b94b6248d07ee472f859582ec398cf344345885cde56fd185bb6c",
+      "bounds": [
+        {
+          "min": [
+            -0.021995004266500473,
+            -0.002323571825399995,
+            -0.022866396233439445
+          ],
+          "max": [
+            0.03200460597872734,
+            0.05284164100885391,
+            0.01859952323138714
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "grass_medium_02",
+      "node": "grass_medium_02_b",
+      "file": "grass_medium_02_b-original.glb",
+      "lod": "original",
+      "triangles": 1760,
+      "bytes": 733836,
+      "sha256": "f1588aa4b386d694a20406208f9489cbbc925e925493b4bd2c91d18cc82a70cf",
+      "bounds": [
+        {
+          "min": [
+            -0.060163434594869614,
+            -0.0040363832376897335,
+            -0.10509301722049713
+          ],
+          "max": [
+            0.1189635768532753,
+            0.1755276322364807,
+            0.09417536109685898
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "grass_medium_02",
+      "node": "grass_medium_02_b",
+      "file": "grass_medium_02_b-mid.glb",
+      "lod": "mid",
+      "triangles": 704,
+      "bytes": 702056,
+      "sha256": "4c49951bcc9bc0c1629f6dc84274f24d04ab82463f727a9e25abb6c9b1ff6029"
+    },
+    {
+      "asset": "grass_medium_02",
+      "node": "grass_medium_02_d",
+      "file": "grass_medium_02_d-original.glb",
+      "lod": "original",
+      "triangles": 2489,
+      "bytes": 758112,
+      "sha256": "73f533d4cb8275e70b8fab345c60307cb5543580f1999e0158dddcbdd330abe1",
+      "bounds": [
+        {
+          "min": [
+            -0.18113653361797333,
+            -0.005133261438459158,
+            -0.15386725962162018
+          ],
+          "max": [
+            0.13623955845832825,
+            0.2552432417869568,
+            0.20805847644805908
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "grass_medium_02",
+      "node": "grass_medium_02_d",
+      "file": "grass_medium_02_d-mid.glb",
+      "lod": "mid",
+      "triangles": 995,
+      "bytes": 713432,
+      "sha256": "2ec48719016ebd85c9fa557f3369ed770692c354d2086b9554e4c9b9fd31a35f"
+    },
+    {
+      "asset": "grass_medium_02",
+      "node": "grass_medium_02_e",
+      "file": "grass_medium_02_e-original.glb",
+      "lod": "original",
+      "triangles": 1664,
+      "bytes": 732200,
+      "sha256": "7024a10e030b0f0a62e1bc524c19a31ae1f00409f3c789f4b9b6f84bf1485e16",
+      "bounds": [
+        {
+          "min": [
+            -0.21328848600387573,
+            -0.0034316747914999723,
+            -0.1754019558429718
+          ],
+          "max": [
+            0.14228084683418274,
+            0.3998044431209564,
+            0.25784459710121155
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "grass_medium_02",
+      "node": "grass_medium_02_e",
+      "file": "grass_medium_02_e-mid.glb",
+      "lod": "mid",
+      "triangles": 665,
+      "bytes": 700764,
+      "sha256": "1fba2e4faf049f2713c93764c64400a6c1e12ddab8bb12777db25073a2630533"
+    },
+    {
+      "asset": "anthurium_botany_01",
+      "node": "anthurium_botany_01_a",
+      "file": "anthurium_botany_01_a-original.glb",
+      "lod": "original",
+      "triangles": 15808,
+      "bytes": 2580684,
+      "sha256": "b860a498581e00f15042509585e427ca825c9272e18b1a8f5c3fd3ad6de6e1a8",
+      "bounds": [
+        {
+          "min": [
+            -0.41998744010925293,
+            -0.010338996537029743,
+            -0.49014970660209656
+          ],
+          "max": [
+            0.47622883319854736,
+            0.48934534192085266,
+            0.6517410278320312
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "anthurium_botany_01",
+      "node": "anthurium_botany_01_a",
+      "file": "anthurium_botany_01_a-mid.glb",
+      "lod": "mid",
+      "triangles": 6322,
+      "bytes": 2343316,
+      "sha256": "16a7251d2d2b8e7b90fa16c38917006196963683a019016fd0ae8a336b8802df"
+    },
+    {
+      "asset": "anthurium_botany_01",
+      "node": "anthurium_botany_01_b",
+      "file": "anthurium_botany_01_b-original.glb",
+      "lod": "original",
+      "triangles": 15544,
+      "bytes": 2574776,
+      "sha256": "6ba0a5c016f43310fd357ed62c642aae46023067d1f57d5455c1b71d4c6c6043",
+      "bounds": [
+        {
+          "min": [
+            -0.3784608840942383,
+            -0.006753928028047085,
+            -0.3043639361858368
+          ],
+          "max": [
+            0.3782065510749817,
+            0.46498557925224304,
+            0.26725661754608154
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "anthurium_botany_01",
+      "node": "anthurium_botany_01_b",
+      "file": "anthurium_botany_01_b-mid.glb",
+      "lod": "mid",
+      "triangles": 6216,
+      "bytes": 2341016,
+      "sha256": "ee1438cb4a6a950b337a22cde86077b7ec8976ebb237e7877ef01c179ac4eff5"
+    },
+    {
+      "asset": "calathea_orbifolia_01",
+      "node": "calathea_orbifolia_01_a",
+      "file": "calathea_orbifolia_01_a-original.glb",
+      "lod": "original",
+      "triangles": 5904,
+      "bytes": 2295896,
+      "sha256": "b2615e364bce8ae26b1a67eb4e305985cfb87056005771a125e5f98055d63f68",
+      "bounds": [
+        {
+          "min": [
+            -0.2937181890010834,
+            -0.008426041342318058,
+            -0.315498024225235
+          ],
+          "max": [
+            0.30688172578811646,
+            0.41586822271347046,
+            0.21012963354587555
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "calathea_orbifolia_01",
+      "node": "calathea_orbifolia_01_a",
+      "file": "calathea_orbifolia_01_a-mid.glb",
+      "lod": "mid",
+      "triangles": 2360,
+      "bytes": 2214372,
+      "sha256": "e03600a4237c6a544423643cd86bcf9a5274094711c458f406bf8ad3eec68ec3"
+    },
+    {
+      "asset": "calathea_orbifolia_01",
+      "node": "calathea_orbifolia_01_c",
+      "file": "calathea_orbifolia_01_c-original.glb",
+      "lod": "original",
+      "triangles": 3542,
+      "bytes": 2238656,
+      "sha256": "af04b324bb451ce7f847ba8d1b87f64948302a259f8928c9cad399231bd3b221",
+      "bounds": [
+        {
+          "min": [
+            -0.17742910981178284,
+            -0.004648428410291672,
+            -0.22870343923568726
+          ],
+          "max": [
+            0.1977892518043518,
+            0.2793288230895996,
+            0.15513624250888824
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "calathea_orbifolia_01",
+      "node": "calathea_orbifolia_01_c",
+      "file": "calathea_orbifolia_01_c-mid.glb",
+      "lod": "mid",
+      "triangles": 1415,
+      "bytes": 2189092,
+      "sha256": "f86f760960e7e565b724bdce8e8e6dbdee45e037ca7b62170d50e08ee8ff4b8d"
+    },
+    {
+      "asset": "shrub_04",
+      "node": "shrub_04",
+      "file": "shrub_04-original.glb",
+      "lod": "original",
+      "triangles": 27327,
+      "bytes": 2464392,
+      "sha256": "49fe3c9333c9edf0fe761970918d852d6e88faea232e766365cc931af2785b13",
+      "bounds": [
+        {
+          "min": [
+            -0.5347539782524109,
+            -0.005937241483479738,
+            -0.07500956952571869
+          ],
+          "max": [
+            0.048936210572719574,
+            0.2132624387741089,
+            0.07108771800994873
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "shrub_04",
+      "node": "shrub_04",
+      "file": "shrub_04-mid.glb",
+      "lod": "mid",
+      "triangles": 10896,
+      "bytes": 2070572,
+      "sha256": "142bd6b38cbf03f85bc6dcf4407e29d7f91e93265aea399b798866a0a0955cd1"
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "node": "bermuda-sward-0-near",
+      "file": "bermuda-sward-0-near.glb",
+      "lod": "near",
+      "triangles": 4332,
+      "source_shoots": 121,
+      "bytes": 1689928,
+      "sha256": "d69d9b668c3399e231cb6c93aea71ac2e6d0525c0007fd5a63fd5cd4502c0364",
+      "nominal_patch_m": 0.34
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "node": "bermuda-sward-1-near",
+      "file": "bermuda-sward-1-near.glb",
+      "lod": "near",
+      "triangles": 2984,
+      "source_shoots": 121,
+      "bytes": 1638360,
+      "sha256": "becb561daca473689a150da4c192ae0ae8f51eb01bc39c9d7d14475a974aae99",
+      "nominal_patch_m": 0.34
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "node": "bermuda-sward-0-mid",
+      "file": "bermuda-sward-0-mid.glb",
+      "lod": "mid",
+      "triangles": 1226,
+      "source_shoots": 49,
+      "bytes": 1564012,
+      "sha256": "4dafa3a96710c82c960479a8a515a36d5c7a3ba7fbfadd5572c28cf439cfa6a8",
+      "nominal_patch_m": 0.34
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "node": "bermuda-sward-1-mid",
+      "file": "bermuda-sward-1-mid.glb",
+      "lod": "mid",
+      "triangles": 683,
+      "source_shoots": 49,
+      "bytes": 1543096,
+      "sha256": "d74bdc27acf6615dbbcee74b372abecd04c146a67318be3d2c130c8bc60b8cd9",
+      "nominal_patch_m": 0.34
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "node": "bermuda-sward-0-low",
+      "file": "bermuda-sward-0-low.glb",
+      "lod": "low",
+      "triangles": 197,
+      "source_shoots": 16,
+      "bytes": 1521100,
+      "sha256": "a7180f0bccb91ef6e8e711db4e7fea272b59461d605c6a229ebac7045194c267",
+      "nominal_patch_m": 0.34
+    },
+    {
+      "asset": "bermuda-sward-derived",
+      "node": "bermuda-sward-1-low",
+      "file": "bermuda-sward-1-low.glb",
+      "lod": "low",
+      "triangles": 207,
+      "source_shoots": 16,
+      "bytes": 1521700,
+      "sha256": "186f567f6cd68a81bd1d04be323e46bbeb3414a4db0cadef179512d1926b1574",
+      "nominal_patch_m": 0.34
+    }
+  ]
+}

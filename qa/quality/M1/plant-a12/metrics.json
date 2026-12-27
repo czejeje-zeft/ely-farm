@@ -1,0 +1,530 @@
+{
+	"anthurium_botany_01_a-mid-three-quarter.png": {
+		"bounds_m": [
+			0.8962162733078,
+			0.499561369419098,
+			1.14091360569
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 18976,
+		"triangle_source": 6322.0,
+		"width": 1000
+	},
+	"anthurium_botany_01_a-original-macro.png": {
+		"bounds_m": [
+			0.8962162733078,
+			0.49968433380127,
+			1.14189076423645
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 79050,
+		"triangle_source": 15808.0,
+		"width": 1000
+	},
+	"anthurium_botany_01_a-original-three-quarter.png": {
+		"bounds_m": [
+			0.8962162733078,
+			0.49968433380127,
+			1.14189076423645
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 47434,
+		"triangle_source": 15808.0,
+		"width": 1000
+	},
+	"anthurium_botany_01_b-mid-three-quarter.png": {
+		"bounds_m": [
+			0.756325840950012,
+			0.470481604337692,
+			0.571620583534241
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 18658,
+		"triangle_source": 6216.0,
+		"width": 1000
+	},
+	"anthurium_botany_01_b-original-macro.png": {
+		"bounds_m": [
+			0.75666743516922,
+			0.471739500761032,
+			0.571620583534241
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 62186,
+		"triangle_source": 15544.0,
+		"width": 1000
+	},
+	"anthurium_botany_01_b-original-three-quarter.png": {
+		"bounds_m": [
+			0.75666743516922,
+			0.471739500761032,
+			0.571620583534241
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 46642,
+		"triangle_source": 15544.0,
+		"width": 1000
+	},
+	"bermuda-sward-0-low-three-quarter.png": {
+		"bounds_m": [
+			0.39491879940033,
+			0.0909366756677628,
+			0.390491127967834
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 798,
+		"triangle_source": 197.0,
+		"width": 1000
+	},
+	"bermuda-sward-0-mid-three-quarter.png": {
+		"bounds_m": [
+			0.435728788375854,
+			0.14122074842453,
+			0.420247554779053
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 4914,
+		"triangle_source": 1226.0,
+		"width": 1000
+	},
+	"bermuda-sward-0-near-macro.png": {
+		"bounds_m": [
+			0.426426351070404,
+			0.165885120630264,
+			0.425394415855408
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 17338,
+		"triangle_source": 4332.0,
+		"width": 1000
+	},
+	"bermuda-sward-0-near-three-quarter.png": {
+		"bounds_m": [
+			0.426426351070404,
+			0.165885120630264,
+			0.425394415855408
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 17338,
+		"triangle_source": 4332.0,
+		"width": 1000
+	},
+	"bermuda-sward-1-low-three-quarter.png": {
+		"bounds_m": [
+			0.374954968690872,
+			0.0863252654671669,
+			0.351751327514648
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 838,
+		"triangle_source": 207.0,
+		"width": 1000
+	},
+	"bermuda-sward-1-mid-three-quarter.png": {
+		"bounds_m": [
+			0.366952300071716,
+			0.108589880168438,
+			0.371514141559601
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 2742,
+		"triangle_source": 683.0,
+		"width": 1000
+	},
+	"bermuda-sward-1-near-macro.png": {
+		"bounds_m": [
+			0.402352124452591,
+			0.147344350814819,
+			0.391434788703918
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 8962,
+		"triangle_source": 2984.0,
+		"width": 1000
+	},
+	"bermuda-sward-1-near-three-quarter.png": {
+		"bounds_m": [
+			0.402352124452591,
+			0.147344350814819,
+			0.391434788703918
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 11946,
+		"triangle_source": 2984.0,
+		"width": 1000
+	},
+	"calathea_orbifolia_01_a-mid-three-quarter.png": {
+		"bounds_m": [
+			0.600599884986877,
+			0.424294263124466,
+			0.525627672672272
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 7090,
+		"triangle_source": 2360.0,
+		"width": 1000
+	},
+	"calathea_orbifolia_01_a-original-macro.png": {
+		"bounds_m": [
+			0.600599884986877,
+			0.424294263124466,
+			0.525627672672272
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 23626,
+		"triangle_source": 5904.0,
+		"width": 1000
+	},
+	"calathea_orbifolia_01_a-original-three-quarter.png": {
+		"bounds_m": [
+			0.600599884986877,
+			0.424294263124466,
+			0.525627672672272
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 17722,
+		"triangle_source": 5904.0,
+		"width": 1000
+	},
+	"calathea_orbifolia_01_c-mid-three-quarter.png": {
+		"bounds_m": [
+			0.375218361616135,
+			0.28397724032402,
+			0.383839666843414
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 5670,
+		"triangle_source": 1415.0,
+		"width": 1000
+	},
+	"calathea_orbifolia_01_c-original-macro.png": {
+		"bounds_m": [
+			0.375218361616135,
+			0.28397724032402,
+			0.383839666843414
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 10636,
+		"triangle_source": 3542.0,
+		"width": 1000
+	},
+	"calathea_orbifolia_01_c-original-three-quarter.png": {
+		"bounds_m": [
+			0.375218361616135,
+			0.28397724032402,
+			0.383839666843414
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 14178,
+		"triangle_source": 3542.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_medium_a-original-macro.png": {
+		"bounds_m": [
+			0.0385122448205948,
+			0.0977500230073929,
+			0.0285673327744007
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 44,
+		"triangle_source": 17.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_medium_a-original-three-quarter.png": {
+		"bounds_m": [
+			0.0385122448205948,
+			0.0977500230073929,
+			0.0285673327744007
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 44,
+		"triangle_source": 17.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_medium_c-original-macro.png": {
+		"bounds_m": [
+			0.0569814220070839,
+			0.0666733607649803,
+			0.0916188955307007
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 50,
+		"triangle_source": 20.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_medium_c-original-three-quarter.png": {
+		"bounds_m": [
+			0.0569814220070839,
+			0.0666733607649803,
+			0.0916188955307007
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 50,
+		"triangle_source": 20.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_medium_f-original-macro.png": {
+		"bounds_m": [
+			0.0407008528709412,
+			0.113004244863987,
+			0.026102602481842
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 70,
+		"triangle_source": 30.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_medium_f-original-three-quarter.png": {
+		"bounds_m": [
+			0.0407008528709412,
+			0.113004244863987,
+			0.026102602481842
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 70,
+		"triangle_source": 30.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_seedling_a-original-macro.png": {
+		"bounds_m": [
+			0.0678350403904915,
+			0.150886446237564,
+			0.0455812066793442
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 304,
+		"triangle_source": 147.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_seedling_a-original-three-quarter.png": {
+		"bounds_m": [
+			0.0678350403904915,
+			0.150886446237564,
+			0.0455812066793442
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 304,
+		"triangle_source": 147.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_seedling_d-original-macro.png": {
+		"bounds_m": [
+			0.0696470588445663,
+			0.152189001441002,
+			0.0831337794661522
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 546,
+		"triangle_source": 268.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_seedling_d-original-three-quarter.png": {
+		"bounds_m": [
+			0.0696470588445663,
+			0.152189001441002,
+			0.0831337794661522
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 546,
+		"triangle_source": 268.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_small_c-original-macro.png": {
+		"bounds_m": [
+			0.0539996102452278,
+			0.0551652126014233,
+			0.0414659194648266
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 46,
+		"triangle_source": 18.0,
+		"width": 1000
+	},
+	"grass_bermuda_01_small_c-original-three-quarter.png": {
+		"bounds_m": [
+			0.0539996102452278,
+			0.0551652126014233,
+			0.0414659194648266
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 46,
+		"triangle_source": 18.0,
+		"width": 1000
+	},
+	"grass_medium_02_b-mid-three-quarter.png": {
+		"bounds_m": [
+			0.178975239396095,
+			0.177821666002274,
+			0.199026554822922
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 2122,
+		"triangle_source": 704.0,
+		"width": 1000
+	},
+	"grass_medium_02_b-original-macro.png": {
+		"bounds_m": [
+			0.179127007722855,
+			0.179564014077187,
+			0.199268370866776
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 5290,
+		"triangle_source": 1760.0,
+		"width": 1000
+	},
+	"grass_medium_02_b-original-three-quarter.png": {
+		"bounds_m": [
+			0.179127007722855,
+			0.179564014077187,
+			0.199268370866776
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 5290,
+		"triangle_source": 1760.0,
+		"width": 1000
+	},
+	"grass_medium_02_d-mid-three-quarter.png": {
+		"bounds_m": [
+			0.313812077045441,
+			0.260376513004303,
+			0.361244082450867
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 3990,
+		"triangle_source": 995.0,
+		"width": 1000
+	},
+	"grass_medium_02_d-original-macro.png": {
+		"bounds_m": [
+			0.31737607717514,
+			0.260376513004303,
+			0.361925721168518
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 7477,
+		"triangle_source": 2489.0,
+		"width": 1000
+	},
+	"grass_medium_02_d-original-three-quarter.png": {
+		"bounds_m": [
+			0.31737607717514,
+			0.260376513004303,
+			0.361925721168518
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 9966,
+		"triangle_source": 2489.0,
+		"width": 1000
+	},
+	"grass_medium_02_e-mid-three-quarter.png": {
+		"bounds_m": [
+			0.354236602783203,
+			0.403236120939255,
+			0.432581424713135
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 2670,
+		"triangle_source": 665.0,
+		"width": 1000
+	},
+	"grass_medium_02_e-original-macro.png": {
+		"bounds_m": [
+			0.355569332838058,
+			0.403236120939255,
+			0.433246552944183
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 6666,
+		"triangle_source": 1664.0,
+		"width": 1000
+	},
+	"grass_medium_02_e-original-three-quarter.png": {
+		"bounds_m": [
+			0.355569332838058,
+			0.403236120939255,
+			0.433246552944183
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 6666,
+		"triangle_source": 1664.0,
+		"width": 1000
+	},
+	"shrub_04-mid-three-quarter.png": {
+		"bounds_m": [
+			0.583690166473389,
+			0.219199687242508,
+			0.146097287535667
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 32698,
+		"triangle_source": 10896.0,
+		"width": 1000
+	},
+	"shrub_04-original-macro.png": {
+		"bounds_m": [
+			0.583690166473389,
+			0.219199687242508,
+			0.146097287535667
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 109318,
+		"triangle_source": 27327.0,
+		"width": 1000
+	},
+	"shrub_04-original-three-quarter.png": {
+		"bounds_m": [
+			0.583690166473389,
+			0.219199687242508,
+			0.146097287535667
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 81991,
+		"triangle_source": 27327.0,
+		"width": 1000
+	}
+}

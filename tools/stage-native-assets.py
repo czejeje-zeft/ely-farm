@@ -357,3 +357,15 @@ if (human/'manifest.json').exists():
         src=human/hm.get('file',hm.get('artifact'));assert hashlib.sha256(src.read_bytes()).hexdigest()==hm['sha256']
         target=out/'human-candidates';target.mkdir(exist_ok=True)
         shutil.copyfile(src,target/src.name)
+
+
+# A12 individual CC0 botanical candidates, never shipped until visual gate passes.
+plant=root/'assets/source-plant-a12'
+if (plant/'manifest.json').exists():
+    pm=json.loads((plant/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'plant-a12';target.mkdir(exist_ok=True)
+    for item in pm['files']:
+        src=plant/item['file']
+        assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        shutil.copyfile(src,target/src.name)
+    shutil.copyfile(plant/'manifest.json',target/'manifest.json')

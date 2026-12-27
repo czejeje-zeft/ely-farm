@@ -17,6 +17,7 @@ var courtyard_relief:ShaderMaterial
 var world_environment:Environment
 var main_gate:EstateGate
 var hydrography:Node3D
+var botanical_candidate_count:int=0
 var terrain_materials:Array[ShaderMaterial]=[]
 var material_audit:Dictionary={"glass":0,"wood":0,"stone":0,"plant_alpha":0,"planter_soil":0}
 
@@ -61,6 +62,7 @@ func build(progress:Callable)->void:
 			add_child(model)
 		await get_tree().process_frame
 	if "--lookdev-v9" in OS.get_cmdline_user_args():show_v9_exterior_candidate()
+	if "--lookdev-bermuda" in OS.get_cmdline_user_args() or "--lookdev-bermuda-eco" in OS.get_cmdline_user_args():adapt_courtyard_shrubs()
 	build_architecture_collisions()
 	build_fences()
 	if "--gate-smoke" in OS.get_cmdline_user_args() or "--gate-qa" in OS.get_cmdline_user_args() or "--gate-play" in OS.get_cmdline_user_args() or "--water-qa" in OS.get_cmdline_user_args() or "--water-eco-qa" in OS.get_cmdline_user_args() or "--water-play" in OS.get_cmdline_user_args():
@@ -495,3 +497,51 @@ func build_crops()->void:
 		node.visibility_range_end_margin=4.0;node.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		crop_batches.append(node)
 
+
+
+func adapt_courtyard_shrubs()->void:
+	# Original 73 generic ornamental shrub placements, preserve actual world
+	# centers and do not replace flowering plants or fern species.
+	var batch:MultiMeshInstance3D
+	for node in static_parts:
+		if node.get_meta("group","")=="home" and node.name=="batch_010_instances":
+			batch=node as MultiMeshInstance3D;break
+	if not is_instance_valid(batch):return
+	var paths:Array=["anthurium_botany_01_a-mid","anthurium_botany_01_b-mid","calathea_orbifolia_01_a-mid","calathea_orbifolia_01_c-mid","shrub_04-mid"]
+	var collections:Array=[]
+	for path in paths:
+		var scene:=load(BASE+"plant-a12/"+str(path)+".glb") as PackedScene
+		assert(scene)
+		var model:=scene.instantiate();var source:=model as MeshInstance3D
+		if not source:
+			var nodes:=model.find_children("*","MeshInstance3D",true,false)
+			assert(not nodes.is_empty());source=nodes[0]
+		var mesh:=source.mesh as ArrayMesh
+		for i in range(mesh.get_surface_count()):
+			var mat:=mesh.surface_get_material(i) as StandardMaterial3D
+			if mat:
+				mat.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
+				mat.cull_mode=BaseMaterial3D.CULL_DISABLED
+		collections.append({"mesh":mesh,"transforms":[],"bounds":mesh.get_aabb()})
+		model.free()
+	var original:=batch.multimesh.mesh.get_aabb()
+	for i in range(batch.multimesh.instance_count):
+		var t:Transform3D=batch.global_transform*batch.multimesh.get_instance_transform(i)
+		var bounds:AABB=t*original
+		var rec:Dictionary=collections[i%collections.size()]
+		var src:AABB=rec["bounds"]
+		var diameter:float=maxf(bounds.size.x,bounds.size.z)
+		var scale:float=clampf(diameter/maxf(src.size.x,src.size.z),.52,1.18)
+		var rot:=Basis(Vector3.UP,float(i)*2.399).scaled_local(Vector3.ONE*scale)
+		var localbase:=Vector3(src.get_center().x,src.position.y,src.get_center().z)
+		var worldbase:=Vector3(bounds.get_center().x,maxf(bounds.position.y,.045),bounds.get_center().z)
+		rec["transforms"].append(Transform3D(rot,worldbase-rot*localbase))
+		botanical_candidate_count+=1
+	for rec in collections:
+		var array:Array[Transform3D]=[];array.assign(rec["transforms"])
+		var obj:=multi_mesh(rec["mesh"],array)
+		obj.name="OriginalShrubSites_BotanicalCandidate"
+		obj.visibility_range_end=45 if quality==0 else 70
+		obj.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF if quality==0 else GeometryInstance3D.SHADOW_CASTING_SETTING_ON
+	batch.hide()
+	print("BOTANICAL_SITE_CANDIDATE ",botanical_candidate_count," original shrub sites retained")

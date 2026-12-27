@@ -1,0 +1,162 @@
+{
+	"fixed_viewpoints": [
+		[
+			"approach",
+			116.0,
+			55.0,
+			1.68,
+			129.0,
+			35.0,
+			2.15
+		],
+		[
+			"courtyard",
+			119.0,
+			47.5,
+			1.68,
+			131.0,
+			35.0,
+			2.15
+		],
+		[
+			"glazing",
+			125.0,
+			45.3,
+			1.6,
+			131.0,
+			35.0,
+			1.6
+		],
+		[
+			"garden-macro",
+			116.0,
+			50.6,
+			0.34,
+			121.0,
+			46.0,
+			0.21
+		],
+		[
+			"roofline",
+			113.0,
+			43.0,
+			5.2,
+			128.0,
+			31.0,
+			2.4
+		],
+		[
+			"lawn-close",
+			118.2,
+			56.0,
+			0.3,
+			120.3,
+			58.7,
+			0.07
+		],
+		[
+			"lawn-walking",
+			118.2,
+			56.0,
+			1.65,
+			120.3,
+			58.7,
+			0.2
+		]
+	],
+	"frames": {
+		"approach": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 382.0,
+			"far_grass_tufts": 912,
+			"fine_grass_tufts": 860,
+			"fps_mean": 24.1583110226857,
+			"mid_grass_tufts": 728,
+			"near_grass_tufts": 314,
+			"near_trees": 4,
+			"primitives": 1334818.0,
+			"render_scale": 1.0
+		},
+		"courtyard": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 353.0,
+			"far_grass_tufts": 1561,
+			"fine_grass_tufts": 766,
+			"fps_mean": 28.5465613446572,
+			"mid_grass_tufts": 321,
+			"near_grass_tufts": 122,
+			"near_trees": 4,
+			"primitives": 817230.0,
+			"render_scale": 1.0
+		},
+		"garden-macro": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 367.0,
+			"far_grass_tufts": 1179,
+			"fine_grass_tufts": 965,
+			"fps_mean": 29.3575396033209,
+			"mid_grass_tufts": 596,
+			"near_grass_tufts": 138,
+			"near_trees": 4,
+			"primitives": 941970.0,
+			"render_scale": 1.0
+		},
+		"glazing": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 347.0,
+			"far_grass_tufts": 1795,
+			"fine_grass_tufts": 370,
+			"fps_mean": 29.1983495795113,
+			"mid_grass_tufts": 329,
+			"near_grass_tufts": 53,
+			"near_trees": 4,
+			"primitives": 817862.0,
+			"render_scale": 1.0
+		},
+		"lawn-close": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 370.0,
+			"far_grass_tufts": 904,
+			"fine_grass_tufts": 772,
+			"fps_mean": 24.3763315571113,
+			"mid_grass_tufts": 728,
+			"near_grass_tufts": 291,
+			"near_trees": 4,
+			"primitives": 677977.0,
+			"render_scale": 1.0
+		},
+		"lawn-walking": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 364.0,
+			"far_grass_tufts": 904,
+			"fine_grass_tufts": 772,
+			"fps_mean": 21.6150371490438,
+			"mid_grass_tufts": 728,
+			"near_grass_tufts": 291,
+			"near_trees": 4,
+			"primitives": 693252.0,
+			"render_scale": 1.0
+		},
+		"roofline": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 362.0,
+			"far_grass_tufts": 1363,
+			"fine_grass_tufts": 870,
+			"fps_mean": 33.3367163927006,
+			"mid_grass_tufts": 685,
+			"near_grass_tufts": 140,
+			"near_trees": 4,
+			"primitives": 774902.0,
+			"render_scale": 1.0
+		}
+	},
+	"material_surface_counts": {
+		"glass": 1,
+		"plant_alpha": 5,
+		"planter_soil": 1,
+		"stone": 2,
+		"wood": 2
+	},
+	"quality": "bermuda-detail-candidate",
+	"renderer": "gl_compatibility"
+}

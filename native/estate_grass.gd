@@ -16,18 +16,28 @@ var near_count:int=0
 var middle_count:int=0
 var lawn_trial:bool=false
 var bank_trial:bool=false
+var bermuda_trial:bool=false
+var patch_b:MultiMeshInstance3D
+var middle_b:MultiMeshInstance3D
+var low_b:MultiMeshInstance3D
 
 func _ready()->void:
+	bermuda_trial="--lookdev-bermuda" in OS.get_cmdline_user_args() or "--lookdev-bermuda-eco" in OS.get_cmdline_user_args()
 	bank_trial="--water-qa" in OS.get_cmdline_user_args() or "--water-eco-qa" in OS.get_cmdline_user_args() or "--water-play" in OS.get_cmdline_user_args()
 	lawn_trial=bank_trial or "--lookdev-lawn" in OS.get_cmdline_user_args() or "--lookdev-lawn-eco" in OS.get_cmdline_user_args()
 	var texture:Texture2D=load("res://assets/generated/world/vegetation-mask.png")
 	mask=texture.get_image()
 	if mask.is_compressed():mask.decompress()
-	patch=make_patch(photo_mesh("grass-near",.40 if lawn_trial else .34,.164 if lawn_trial else .125),900)
-	middle=make_patch(photo_mesh("grass-mid",.55 if lawn_trial else .48,.136 if lawn_trial else .105),620)
-	fill=make_patch(fine_tuft(),2700)
+	if bermuda_trial:
+		patch=make_patch(bermuda_mesh("0-near"),340);patch_b=make_patch(bermuda_mesh("1-near"),340)
+		middle=make_patch(bermuda_mesh("0-mid"),650);middle_b=make_patch(bermuda_mesh("1-mid"),650)
+		fill=make_patch(bermuda_mesh("0-low"),1800);low_b=make_patch(bermuda_mesh("1-low"),1800)
+	else:
+		patch=make_patch(photo_mesh("grass-near",.40 if lawn_trial else .34,.164 if lawn_trial else .125),900)
+		middle=make_patch(photo_mesh("grass-mid",.55 if lawn_trial else .48,.136 if lawn_trial else .105),620)
+		fill=make_patch(fine_tuft(),2700)
 	far=make_patch(far_impostor(),3600)
-	if lawn_trial:coarse=make_patch(fine_tuft(true),5400)
+	if lawn_trial and not bermuda_trial:coarse=make_patch(fine_tuft(true),5400)
 	rebuild()
 
 func make_patch(mesh:ArrayMesh,capacity:int)->MultiMeshInstance3D:
@@ -134,7 +144,7 @@ func noise2(x:float,z:float)->float:
 	var a:=sin(x*12.9898+z*78.233)*43758.5453
 	return a-floor(a)
 
-func populate(node:MultiMeshInstance3D,spacing:float,inside:float,outside:float,limit:int)->int:
+func populate(node:MultiMeshInstance3D,spacing:float,inside:float,outside:float,limit:int,variant:int=-1)->int:
 	var spots:Array=[]
 	var ix:=floori(player.position.x/spacing);var iz:=floori(player.position.z/spacing)
 	var extent:=ceili(outside/spacing)+1
@@ -144,6 +154,7 @@ func populate(node:MultiMeshInstance3D,spacing:float,inside:float,outside:float,
 			var z:=float(iz+j)*spacing
 			x+=(noise2(x,z)-.5)*spacing*.76;z+=(noise2(z,x)-.5)*spacing*.76
 			var d:=Vector2(x,z).distance_to(Vector2(player.position.x,player.position.z))
+			if variant>=0 and posmod(ix+i+iz+j,2)!=variant:continue
 			if d<inside or d>outside or not vegetated(x,z):continue
 			spots.append({"p":Vector3(x,.045,z),"d":d})
 	spots.sort_custom(func(a,b):return a["d"]<b["d"])
@@ -162,6 +173,15 @@ func rebuild()->void:
 	old_pos=player.position
 	var radius:=3.6 if quality==0 else (4.5 if quality==1 else 5.4)
 	var outer:=6.8 if quality==0 else (8.5 if quality==1 else 10.0)
+	if bermuda_trial:
+		var rnear:float=2.05 if quality==0 else 3.4
+		var rmid:float=4.9 if quality==0 else 7.2
+		var rlow:float=9.0 if quality==0 else 13.0
+		near_count=populate(patch,.315,0,rnear,340,0)+populate(patch_b,.315,0,rnear,340,1)
+		middle_count=populate(middle,.36,rnear-.12,rmid,650,0)+populate(middle_b,.36,rnear-.12,rmid,650,1)
+		fill_count=populate(fill,.53,rmid-.15,rlow,1800,0)+populate(low_b,.53,rmid-.15,rlow,1800,1)
+		far_count=populate(far,.60,rlow-.25,18.0 if quality==0 else 22.0,2600)
+		return
 	near_count=populate(patch,.30,0.0,radius,900)
 	middle_count=populate(middle,.53,radius-.16,outer,620)
 	fill_count=populate(fill,.22 if quality==0 else .205,0.0,radius+.42,1400 if quality==0 else 2700)
@@ -170,7 +190,7 @@ func rebuild()->void:
 		coarse_count=populate(coarse,.37 if quality==0 else .34,radius+.23,10.5 if quality==0 else 13.0,2400 if quality==0 else 5400)
 
 func set_wind_force(strength:float,light:float=1.0)->void:
-	for node in [patch,middle,fill,far,coarse]:
+	for node in [patch,patch_b,middle,middle_b,fill,low_b,far,coarse]:
 		if not is_instance_valid(node):continue
 		var mesh:Mesh=node.multimesh.mesh
 		for i in range(mesh.get_surface_count()):
@@ -178,3 +198,22 @@ func set_wind_force(strength:float,light:float=1.0)->void:
 			if mat:
 				mat.set_shader_parameter("wind_strength",clampf(strength,.2,3.0))
 				mat.set_shader_parameter("climate_light",clampf(light,.04,1.0))
+
+
+func bermuda_mesh(key:String)->ArrayMesh:
+	var scene:=load("res://assets/generated/plant-a12/bermuda-sward-"+key+".glb") as PackedScene
+	assert(scene!=null,"real Bermuda sward candidate missing")
+	var model:=scene.instantiate()
+	var source:=model as MeshInstance3D
+	if not source:
+		var children:=model.find_children("*","MeshInstance3D",true,false)
+		assert(not children.is_empty());source=children[0] as MeshInstance3D
+	var result:=source.mesh.duplicate() as ArrayMesh
+	for i in range(result.get_surface_count()):
+		var original:=result.surface_get_material(i) as StandardMaterial3D
+		var mat:=ShaderMaterial.new();mat.shader=preload("res://estate_grass_bermuda_trial.gdshader")
+		mat.set_shader_parameter("original_color",original.albedo_texture)
+		mat.set_shader_parameter("original_normal",original.normal_texture)
+		result.surface_set_material(i,mat)
+	model.free()
+	return result

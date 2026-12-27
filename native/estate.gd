@@ -27,8 +27,8 @@ var interaction_button:Button
 func _ready()->void:
 	var started:=Time.get_ticks_msec()
 	var args:=OS.get_cmdline_user_args()
-	lookdev_mode="--water-qa" in args or "--water-eco-qa" in args or "--avatar-qa" in args or "--avatar-smoke" in args or "--gate-qa" in args or "--gate-smoke" in args or "--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--lookdev-climate" in args or "--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
-	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args or "--lookdev-climate" in args or "--lookdev-lawn" in args or "--gate-qa" in args) else 0
+	lookdev_mode="--lookdev-bermuda" in args or "--lookdev-bermuda-eco" in args or "--water-qa" in args or "--water-eco-qa" in args or "--avatar-qa" in args or "--avatar-smoke" in args or "--gate-qa" in args or "--gate-smoke" in args or "--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--lookdev-climate" in args or "--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
+	if lookdev_mode:GameState.quality=2 if ("--lookdev-bermuda" in args or "--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args or "--lookdev-climate" in args or "--lookdev-lawn" in args or "--gate-qa" in args) else 0
 	make_loading()
 	geometry=EstateGeometry.new()
 	geometry.quality=GameState.quality
@@ -307,6 +307,10 @@ func courtyard_lookdev()->void:
 	if "--lookdev-soft-eco" in OS.get_cmdline_user_args():tier="soft-light-eco-candidate"
 	if "--lookdev-lawn" in OS.get_cmdline_user_args():tier="lawn-detail-candidate"
 	if "--lookdev-lawn-eco" in OS.get_cmdline_user_args():tier="lawn-eco-candidate"
+	if "--lookdev-bermuda" in OS.get_cmdline_user_args():tier="bermuda-detail-candidate"
+	if "--lookdev-bermuda-eco" in OS.get_cmdline_user_args():tier="bermuda-eco-candidate"
+	if "--lookdev-bermuda" in OS.get_cmdline_user_args():get_viewport().msaa_3d=Viewport.MSAA_4X
+	if "--lookdev-bermuda-eco" in OS.get_cmdline_user_args():get_viewport().msaa_3d=Viewport.MSAA_2X
 	var dir:=ProjectSettings.globalize_path("res://../qa/quality/M1/"+tier)
 	DirAccess.make_dir_recursive_absolute(dir)
 	hud.hide();player.set_control(false)
@@ -320,7 +324,7 @@ func courtyard_lookdev()->void:
 		["roofline",113.0,43.0,5.2,128.0,31.0,2.4]
 	]
 	if "--lookdev-probe" in OS.get_cmdline_user_args():points.resize(1)
-	if "--lookdev-lawn" in OS.get_cmdline_user_args() or "--lookdev-lawn-eco" in OS.get_cmdline_user_args():
+	if "--lookdev-lawn" in OS.get_cmdline_user_args() or "--lookdev-lawn-eco" in OS.get_cmdline_user_args() or "--lookdev-bermuda" in OS.get_cmdline_user_args() or "--lookdev-bermuda-eco" in OS.get_cmdline_user_args():
 		points.append(["lawn-close",118.2,56.0,.30,120.3,58.7,.07])
 		points.append(["lawn-walking",118.2,56.0,1.65,120.3,58.7,.20])
 	if "--lookdev-garage" in OS.get_cmdline_user_args():
