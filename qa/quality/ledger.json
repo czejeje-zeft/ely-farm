@@ -983,13 +983,20 @@
       "visual_scores": {
         "native_estate_courtyard": 4,
         "native_full_map_landscape": 2,
-        "native_greenhouse_proxy": 3
+        "native_greenhouse_proxy": 3,
+        "road_a31": 5,
+        "river_a31": 3,
+        "grass_a31": 4,
+        "forest_a31": 4
       },
       "evidence": [
         "qa/quality/M2/estate-a30/wide/route.json",
-        "qa/quality/M2/estate-a30/visual-review.json"
+        "qa/quality/M2/estate-a30/visual-review.json",
+        "qa/quality/M2/estate-a30/lean-wide/compression-review.json",
+        "qa/quality/M2/landscape-a31/visual-review.json",
+        "qa/quality/M2/landscape-a31/wide/visual.json"
       ],
-      "review": "A30 native 10-ha integration: actual input-driven 494.769m route, furnished 17-room source homestead, door/equip/POV/map/gate mechanics; 26.58-30.18 FPS median over seven 45-frame samples at Eco desktop. Full world visual FAIL; old farm/vehicle/animal proxies still present, physical Android not tested. M1 remains failed, M2 is isolated progress only, not gate pass."
+      "review": "A30 native 10-ha integration: actual input-driven 494.769m route, furnished 17-room source homestead, door/equip/POV/map/gate mechanics; 26.58-30.18 FPS median over seven 45-frame samples at Eco desktop. Full world visual FAIL; old farm/vehicle/animal proxies still present, physical Android not tested. M1 remains failed, M2 is isolated progress only, not gate pass. A31 six actual render iterations correct forest white silhouettes, add original CC0 asphalt/gravel PBR, bounded 3D verge blade patches and fill visible black bank gap; 29.16-30.27 FPS median on five 45-frame samples. Still FAIL on photorealism; measured frames not full route or device qualification."
     },
     {
       "id": "M3",
@@ -1263,5 +1270,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "A30 actual native full 10-ha route PASS (494.769m), visual FAIL; M1 remains failed and subsequent gates not passed."
+  "last_checkpoint": "A31 six actual rendered iterations, road/forest/grass and river-lip improvements, visual FAIL. A30 native lean build and full map route passed technical checks; M1 remains FAIL."
 }

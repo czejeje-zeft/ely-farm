@@ -1,0 +1,66 @@
+{
+	"bank_blade_tiles_at_last_view": 0,
+	"card_batches": 293,
+	"method": "matched actual native camera positions, not traversal",
+	"original_canopy_sites": 1130,
+	"rendered": true,
+	"renders": [
+		{
+			"bank_blade_tiles": 1802,
+			"file": "01-river-matched.png",
+			"median_fps": 30.1859454238107,
+			"native_primitives": 131148,
+			"p95_frame_ms": 35.691,
+			"position_plan": [
+				418.0,
+				122.0
+			]
+		},
+		{
+			"bank_blade_tiles": 1817,
+			"file": "02-road-along.png",
+			"median_fps": 29.9850074962519,
+			"native_primitives": 242314,
+			"p95_frame_ms": 37.942,
+			"position_plan": [
+				419.200012207031,
+				110.0
+			]
+		},
+		{
+			"bank_blade_tiles": 1684,
+			"file": "03-gate-matched.png",
+			"median_fps": 30.1631828190511,
+			"native_primitives": 160378,
+			"p95_frame_ms": 38.029,
+			"position_plan": [
+				403.0,
+				122.0
+			]
+		},
+		{
+			"bank_blade_tiles": 1232,
+			"file": "05-roadside-blades-near.png",
+			"median_fps": 30.269092229924,
+			"native_primitives": 305416,
+			"p95_frame_ms": 37.2,
+			"position_plan": [
+				424.299987792969,
+				111.5
+			]
+		},
+		{
+			"bank_blade_tiles": 0,
+			"file": "04-homestead-matched.png",
+			"median_fps": 29.1570691314109,
+			"native_primitives": 1247354,
+			"p95_frame_ms": 40.96,
+			"position_plan": [
+				125.349998474121,
+				44.1999969482422
+			]
+		}
+	],
+	"road_surfaces": 4,
+	"status": "visual_candidate_not_qualified"
+}

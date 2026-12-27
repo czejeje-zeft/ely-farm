@@ -1,0 +1,50 @@
+{
+	"card_batches": 293,
+	"method": "matched actual native camera positions, not traversal",
+	"original_canopy_sites": 1130,
+	"rendered": true,
+	"renders": [
+		{
+			"file": "01-river-matched.png",
+			"median_fps": 30.0102034691795,
+			"native_primitives": 23448,
+			"p95_frame_ms": 34.251,
+			"position_plan": [
+				418.0,
+				122.0
+			]
+		},
+		{
+			"file": "02-road-along.png",
+			"median_fps": 30.1795684321714,
+			"native_primitives": 124804,
+			"p95_frame_ms": 37.342,
+			"position_plan": [
+				419.200012207031,
+				110.0
+			]
+		},
+		{
+			"file": "03-gate-matched.png",
+			"median_fps": 30.0480769230769,
+			"native_primitives": 81646,
+			"p95_frame_ms": 37.161,
+			"position_plan": [
+				403.0,
+				122.0
+			]
+		},
+		{
+			"file": "04-homestead-matched.png",
+			"median_fps": 31.1798453479671,
+			"native_primitives": 1228920,
+			"p95_frame_ms": 36.389,
+			"position_plan": [
+				125.349998474121,
+				44.1999969482422
+			]
+		}
+	],
+	"road_surfaces": 3,
+	"status": "visual_candidate_not_qualified"
+}

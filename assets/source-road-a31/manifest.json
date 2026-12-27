@@ -1,0 +1,30 @@
+{
+  "source": "https://polyhaven.com/a/asphalt_01",
+  "provider": "Poly Haven",
+  "license": "CC0",
+  "asset": "asphalt_01",
+  "width_m": 2,
+  "maps": [
+    {
+      "map": "Diffuse",
+      "file": "asphalt-diffuse.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_diff_1k.jpg",
+      "sha256": "99b6f6bdfbd09279f3f550ac9593336df541aa2319537566eeb3e737d8512010",
+      "bytes": 739513
+    },
+    {
+      "map": "nor_gl",
+      "file": "asphalt-nor_gl.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_nor_gl_1k.jpg",
+      "sha256": "b745fd20cfb775ae907786ff0ffe200cedf73f3a6ef4e60c637b85b08e0a4f9a",
+      "bytes": 1237059
+    },
+    {
+      "map": "Rough",
+      "file": "asphalt-rough.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_rough_1k.jpg",
+      "sha256": "147891957807bb03cc565c9daa8a16a4af7713449a0f475c638f78f833ad0646",
+      "bytes": 344964
+    }
+  ]
+}

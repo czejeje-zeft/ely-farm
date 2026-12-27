@@ -65,3 +65,6 @@ qa/quality/M1/play-a29/**/*.png
 # A30 full estate native screenshot originals are kept locally.
 qa/quality/M2/estate-a30/**/*.png
 qa/quality/M2/estate-a30/*-local.txt
+
+# A31 actual visual captures; JPEG evidence retained.
+qa/quality/M2/landscape-a31/**/*.png

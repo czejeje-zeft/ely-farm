@@ -612,3 +612,17 @@ if (a28/'manifest.json').exists():
 
 if (a26/'root-metrics-native.json').exists():
     copy_changed(a26/'root-metrics-native.json',out/'tree-a26'/'root-metrics-native.json')
+# A31 source CC0 asphalt texture maps; SHA verification before staging.
+a31=root/'assets/source-road-a31'
+if (a31/'manifest.json').exists():
+    info=json.loads((a31/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'road-a31';target.mkdir(exist_ok=True)
+    for item in info['maps']:
+        src=a31/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        copy_changed(src,target/src.name)
+        imp=(target/src.name).with_suffix(src.suffix+'.import')
+        if imp.exists():
+            t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
+            if 'nor_gl' in src.name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
+            text_changed(imp,t)
+    copy_changed(a31/'manifest.json',target/'manifest.json')

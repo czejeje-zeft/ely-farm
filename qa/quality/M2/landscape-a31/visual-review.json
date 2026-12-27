@@ -1,0 +1,32 @@
+{
+  "status": "FAIL",
+  "type": "actual native matched camera review; partial improvement only",
+  "changes_verified": [
+    "293 photo impostor batches preserve dark foliage in rain rather than white silhouettes",
+    "CC0 asphalt PBR and gravel at world scale",
+    "bounded rooted roadside blades, 1232-1817 patches in roadside views",
+    "continuous river lip eliminates black void observed at close river view"
+  ],
+  "rejected_iterations": [
+    "first blocky photo-clump cards",
+    "second sand-colored ground",
+    "third sparse patch",
+    "fourth hard-edged small patch",
+    "fifth black river bank gap"
+  ],
+  "remaining": [
+    "road shoulders too uniform",
+    "grass brightness and distance transition still synthetic",
+    "far tree cross-card silhouettes too obvious in close viewpoints",
+    "river reflections still sky approximation in Eco, straight bank without natural variation",
+    "house/crops/farm proxy visual acceptance not achieved"
+  ],
+  "scores": {
+    "road": 5,
+    "river": 3,
+    "grass": 4,
+    "forest": 4,
+    "homestead": 4
+  },
+  "physical_android": false
+}
