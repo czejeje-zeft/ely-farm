@@ -1,0 +1,25 @@
+{
+  "status": "FAIL",
+  "type": "independent actual source model render and actual GLB export",
+  "verified": [
+    "original geometry rendered in 3 iterations",
+    "reversed roof, hood, tire winding corrected; real physical source 2.219m width incl mirrors, 4.779m length, 1.465m height",
+    "four separate door nodes, four independent rolling wheel roots, steering pivots",
+    "smooth monotonic body station interpolation reduces scalloped hood reflections",
+    "GLB actually written and parsed, 203 meshes, 735 nodes, 12 materials (export expanded tread instances)",
+    "exported_glb_sha256:f18954725f2763bf3ed747d2ccb2bbd53f8a7a1148fd98e84c5728791a182180"
+  ],
+  "rejected": [
+    "aesthetic still simple and toy-like, unrealistic roof/pillar to body transition",
+    "wheel wells show daylight around tire because underbody/inner fender incomplete",
+    "door/window frames and cabin are too primitive and thin",
+    "headlight trims and fascia look bolted onto body instead of recessed industrial surfaces",
+    "no actual driving controller or door input/collision yet; no mobile optimization"
+  ],
+  "scores": {
+    "exterior": 3,
+    "interior": 3,
+    "physical_components": 5
+  },
+  "not_integrated": true
+}

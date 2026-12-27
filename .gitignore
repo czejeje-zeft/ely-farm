@@ -80,3 +80,6 @@ qa/quality/M4/vehicles-a34/**/*.png
 
 # A35 full-resolution photos of actual feed bank native route stay local.
 qa/quality/M3/feedbank-a35/**/*.png
+
+# A36 native source PNG originals local, actual GLB and JPEGs retained.
+qa/quality/M4/sedan-a36/**/*.png

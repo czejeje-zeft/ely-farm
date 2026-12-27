@@ -1,0 +1,16 @@
+{
+	"bounds_m": [
+		2.21906161308289,
+		1.4650000333786,
+		4.77590608596802
+	],
+	"exported_GLTF": true,
+	"mesh_nodes": 157,
+	"original_geometry": true,
+	"qualification": "actual visual review pending; door transforms manually posed, no vehicle dynamics or collision gameplay",
+	"rendered": true,
+	"rolling_wheels": 4,
+	"separate_doors": 4,
+	"steering_pivots": 4,
+	"triangle_count": 108740
+}

@@ -1053,7 +1053,10 @@
       "visual_scores": {},
       "evidence": [
         "qa/quality/M4/vehicles-a34/native/specimens.json",
-        "qa/quality/M4/vehicles-a34/visual-review.json"
+        "qa/quality/M4/vehicles-a34/visual-review.json",
+        "qa/quality/M4/sedan-a36/native/specimen.json",
+        "qa/quality/M4/sedan-a36/visual-review.json",
+        "qa/quality/M4/sedan-a36/native/sedan-a36-original.glb"
       ],
       "required_gameplay_tasks": [
         {
@@ -1137,7 +1140,7 @@
           "review": "Unique item state and input equip/drop proven; actual source first-person right arm and wrist model attached. Fixed baked arm and actual speed bob, no live finger grip, synchronous pickup or tool use. Not mobile verified."
         }
       ],
-      "review": "A34 seven independent native source-response/model reviews: five provider-denial signs rejected; two genuine CC0 models (offroad 4x4 and generic retro scooter) both rejected for warps, fused mesh and appearance. No vehicle was integrated from A34. Original vehicle modeling remains necessary; M1 failed."
+      "review": "A34 seven independent native source-response/model reviews: five provider-denial signs rejected; two genuine CC0 models (offroad 4x4 and generic retro scooter) both rejected for warps, fused mesh and appearance. No vehicle was integrated from A34. Original vehicle modeling remains necessary; M1 failed. A36 own parameterized sedan three actual renders; corrected winding and curvature, separate four doors/wheels and actual 4.98MB GLB exported. Still visually unacceptable toy-like silhouette, incomplete wheel wells and cabin; stored but not integrated. No driving proof."
     },
     {
       "id": "M5",
@@ -1294,5 +1297,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "A35 real grain-bank traversal+transfer PASS and Continue verified; roof truss coordinate bug fixed through actual visual review. M1 FAIL, M2-M5 PARTIAL; M6/M7 not started."
+  "last_checkpoint": "A36 own sedan actual exported GLB and three native visual reviews, FAIL; alternative higher-quality CC BY source candidate awaiting review. A35 functional feed bank PASS and visual FAIL; M1 remains failed."
 }
