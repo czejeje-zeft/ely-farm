@@ -431,12 +431,12 @@ function instanceAsset(root,positions,group=''){
  const meshes=[];root.traverse(o=>{if(o.isMesh)meshes.push(o)});
  const base=new THREE.Matrix4(),qtemp=new THREE.Quaternion(),vtemp=new THREE.Vector3(),st=new THREE.Vector3(),qrot=new THREE.Quaternion();
  for(const o of meshes){
-  const n=o.isInstancedMesh?o.count:1,out=new THREE.InstancedMesh(o.geometry,o.material,positions.length*n);out.frustumCulled=false;out.castShadow=true;out.receiveShadow=true;
+  const n=o.isInstancedMesh?o.count:1,out=new THREE.InstancedMesh(o.geometry,o.material,positions.length*n);out.frustumCulled=true;out.castShadow=true;out.receiveShadow=true;
   let i=0;
   for(const site of positions){base.compose(vtemp.set(X(site.x),site.h||0.04,Z(site.z)),qrot.setFromAxisAngle(new THREE.Vector3(0,1,0),site.rot||0),st.setScalar(site.scale||1));
    for(let j=0;j<n;j++){let M=o.matrixWorld.clone();if(o.isInstancedMesh){let local=new THREE.Matrix4();o.getMatrixAt(j,local);M.multiply(local)}out.setMatrixAt(i++,base.clone().multiply(M));}
   }
-  out.instanceMatrix.needsUpdate=true;out.userData.upgradeGroup=group;scene.add(out);
+  out.instanceMatrix.needsUpdate=true;out.computeBoundingSphere();out.userData.upgradeGroup=group;scene.add(out);
  }
 }
 if(useV5){
