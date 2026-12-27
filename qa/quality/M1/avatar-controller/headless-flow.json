@@ -1,0 +1,23 @@
+{
+	"actual_input_walk_run": true,
+	"button_queue": true,
+	"closed_blocked_x": 399.648941040039,
+	"interaction_E": true,
+	"limitations": "No foot IK, jump clip, door grip IK or real Android qualification. Candidate only.",
+	"motion_states": [
+		"Idle",
+		"Walk",
+		"Jog",
+		"Walk",
+		"Idle",
+		"Interact",
+		"Idle",
+		"Walk",
+		"Idle",
+		"Interact"
+	],
+	"open_passed_x": 402.773086547852,
+	"pause_animator": true,
+	"pov_toggle": true,
+	"rendered_frames": {}
+}

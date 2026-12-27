@@ -22,6 +22,13 @@ var interaction_enabled:bool=false
 var focused_interactable:EstateInteractable
 var last_prompt:String=""
 var pending_interact:bool=false
+var human_candidate:bool=false
+var human_model:Node3D
+var human_animator:AnimationPlayer
+var motion_state:String="Idle"
+var action_remaining:float=0.0
+var motion_transitions:Array[String]=[]
+
 
 func _ready()->void:
 	name="Player"
@@ -55,6 +62,8 @@ func _ready()->void:
 	var face_mat:=StandardMaterial3D.new();face_mat.albedo_color=Color("#b18d6b")
 	face.mesh=face_mesh;face.material_override=face_mat;face.position.y=1.52
 	avatar.add_child(face);add_child(avatar)
+	if "--avatar-qa" in OS.get_cmdline_user_args() or "--avatar-play" in OS.get_cmdline_user_args() or "--avatar-smoke" in OS.get_cmdline_user_args():
+		setup_human_candidate(body,face)
 	_setup_input()
 	set_pov(false)
 
@@ -80,6 +89,7 @@ func set_orientation(y:float,p:float)->void:
 
 func set_control(enabled:bool)->void:
 	control_enabled=enabled
+	if is_instance_valid(human_animator):human_animator.active=enabled
 	touch_move_id=-1;touch_look_id=-1;touch_move=Vector2.ZERO
 	if not enabled:
 		Input.mouse_mode=Input.MOUSE_MODE_VISIBLE
@@ -118,6 +128,7 @@ func _physics_process(delta:float)->void:
 	var move:=transform.basis*Vector3(inputs.x,0,inputs.y)
 	var run:=Input.is_action_pressed("run") or mobile_run
 	var speed:=5.1 if run else 2.4
+	if human_candidate:speed=3.4 if run else 1.45
 	var target:=move*speed
 	velocity.x=move_toward(velocity.x,target.x,delta*22.0)
 	velocity.z=move_toward(velocity.z,target.z,delta*22.0)
@@ -129,6 +140,7 @@ func _physics_process(delta:float)->void:
 	position.x=clampf(position.x,-205,224.5)
 	position.z=clampf(position.z,-130,130)
 	if interaction_enabled:update_interaction()
+	if human_candidate:update_human_motion(delta)
 	if position.y < -5:
 		position=Vector3(202,0.35,-2);velocity=Vector3.ZERO
 
@@ -161,4 +173,64 @@ func update_interaction()->void:
 		if is_instance_valid(focused_interactable):
 			if not focused_interactable.toggle(global_position):
 				interaction_result.emit(focused_interactable.last_message)
+			elif human_candidate:play_human_action("Interact")
 			set_focus_interactable(focused_interactable)
+
+
+func setup_human_candidate(body:MeshInstance3D,face:MeshInstance3D)->void:
+	# Optional source candidate only; never silently replace the accepted build.
+	var path:String="res://assets/generated/human-candidates/farmer-adult-asian-animated.glb"
+	if not ResourceLoader.exists(path):return
+	var scene:=load(path) as PackedScene
+	if not scene:return
+	human_model=scene.instantiate() as Node3D
+	avatar.add_child(human_model)
+	var players:=human_model.find_children("*","AnimationPlayer",true,false)
+	if players.size()!=1:
+		human_model.queue_free();return
+	human_animator=players[0] as AnimationPlayer
+	for label in ["Idle","Walk","Jog","Interact","Pickup"]:
+		assert(human_animator.has_animation(label))
+		human_animator.get_animation(label).loop_mode=Animation.LOOP_LINEAR if label in ["Idle","Walk","Jog"] else Animation.LOOP_NONE
+	body.hide();face.hide()
+	human_candidate=true
+	human_animator.play("Idle")
+	motion_transitions.append("Idle")
+	print("HUMAN_CONTROLLER_READY")
+
+func play_human_action(label:String)->void:
+	if not is_instance_valid(human_animator) or not human_animator.has_animation(label):return
+	human_animator.speed_scale=1
+	motion_state=label;motion_transitions.append(label)
+	action_remaining=human_animator.get_animation(label).length
+	human_animator.play(label,.14)
+
+func update_human_motion(delta:float)->void:
+	var actual:=get_real_velocity()
+	var planar:=Vector3(actual.x,0,actual.z)
+	var speed:=planar.length()
+	var desired:String="Idle"
+	if action_remaining>0.0:
+		action_remaining=maxf(action_remaining-delta,0.0)
+		if speed<.22 and action_remaining>0.0:
+			human_model.rotation.y=lerp_angle(human_model.rotation.y,0.0,minf(delta*12,1.0))
+			return
+		action_remaining=0.0
+	if speed>.12 and is_on_floor():
+		desired="Jog" if speed>1.93 else "Walk"
+		var local:=global_transform.basis.inverse()*planar
+		var angle:=atan2(-local.x,-local.z)
+		human_model.rotation.y=lerp_angle(human_model.rotation.y,angle,minf(delta*14,1.0))
+	elif not is_on_floor():
+		# No jump clip accepted yet; no false claim of full airborne animation.
+		desired="Idle"
+	# Real displacement drives playback, not wish velocity: blocked player idles.
+	var ratio:float=1.0
+	if desired=="Walk":ratio=clampf(speed/1.45,.6,1.45)
+	elif desired=="Jog":ratio=clampf(speed/3.4,.65,1.3)
+	human_animator.speed_scale=ratio
+	if motion_state!=desired:
+		motion_state=desired
+		motion_transitions.append(desired)
+		if motion_transitions.size()>100:motion_transitions.pop_front()
+		human_animator.play(desired,.17)

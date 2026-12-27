@@ -27,7 +27,7 @@ var interaction_button:Button
 func _ready()->void:
 	var started:=Time.get_ticks_msec()
 	var args:=OS.get_cmdline_user_args()
-	lookdev_mode="--gate-qa" in args or "--gate-smoke" in args or "--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--lookdev-climate" in args or "--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
+	lookdev_mode="--avatar-qa" in args or "--avatar-smoke" in args or "--gate-qa" in args or "--gate-smoke" in args or "--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--lookdev-climate" in args or "--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
 	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args or "--lookdev-climate" in args or "--lookdev-lawn" in args or "--gate-qa" in args) else 0
 	make_loading()
 	geometry=EstateGeometry.new()
@@ -100,6 +100,8 @@ func _ready()->void:
 		get_tree().quit(0)
 	elif "--world-qa" in args:
 		await world_qa()
+	elif "--avatar-qa" in args or "--avatar-smoke" in args:
+		await avatar_lookdev("--avatar-qa" in args)
 	elif "--gate-smoke" in args or "--gate-qa" in args:
 		await gate_lookdev("--gate-qa" in args)
 	elif "--lookdev-climate" in args:
@@ -416,4 +418,77 @@ func gate_lookdev(rendered:bool)->void:
 	var result:Dictionary={"closed_gate_blocked_at_canonical_x":blocked_x,"open_gate_passed_x":passed_x,"E_raycast_open":true,"touch_button_queue_close":true,"unsafe_close_rejected":true,"state_round_trip":true,"canonical_gate":[400,119,127],"rendered_frames":metrics,"note":"Real input-driven native world candidate at existing gate crossing, not house doors or final gameplay qualification."}
 	var f:=FileAccess.open(dir+("/native-flow.json" if rendered else "/headless-flow.json"),FileAccess.WRITE);f.store_string(JSON.stringify(result,"	"));f.close()
 	print("ESTATE_GATE_FLOW_OK ",JSON.stringify(result))
+	get_tree().quit()
+
+
+func avatar_lookdev(rendered:bool)->void:
+	assert(player.human_candidate)
+	var gate:=geometry.main_gate
+	assert(is_instance_valid(gate))
+	var dir:=ProjectSettings.globalize_path("res://../qa/quality/M1/avatar-controller")
+	DirAccess.make_dir_recursive_absolute(dir)
+	var metrics:Dictionary={}
+	player.position=geometry.v(390.5 if rendered else 393.5,122,.10);player.velocity=Vector3.ZERO;player.set_orientation(-PI*.5,-.14)
+	player.set_pov(true)
+	for i in range(18):await get_tree().physics_frame
+	assert(player.avatar.visible and player.third_camera.current)
+	assert(player.motion_state=="Idle")
+	if rendered:await capture_world_frame(dir,"idle",metrics)
+	var start:=player.position
+	Input.action_press("forward")
+	for i in range(45):await get_tree().physics_frame
+	assert(player.motion_state=="Walk" and player.position.distance_to(start)>.75)
+	if rendered:await capture_world_frame(dir,"walking",metrics)
+	Input.action_press("run")
+	for i in range(24):await get_tree().physics_frame
+	assert(player.motion_state=="Jog")
+	if rendered:await capture_world_frame(dir,"jogging",metrics)
+	Input.action_release("run")
+	for i in range(230):await get_tree().physics_frame
+	var blocked:=player.position.x+200.0
+	assert(blocked>398.5 and blocked<399.82)
+	assert(player.motion_state=="Idle","blocked movement must not play walking")
+	Input.action_release("forward")
+	player.position=geometry.v(397.25,122,.10);player.velocity=Vector3.ZERO;player.set_orientation(-PI*.5,-.16)
+	for i in range(8):await get_tree().physics_frame
+	assert(player.focused_interactable==gate)
+	Input.action_press("interact")
+	for i in range(3):await get_tree().physics_frame
+	Input.action_release("interact")
+	assert(player.motion_state=="Interact" and gate.target_open)
+	if rendered:
+		for i in range(35):await get_tree().physics_frame
+		assert(player.motion_state=="Interact")
+		await RenderingServer.frame_post_draw
+		var action_frame:=get_viewport().get_texture().get_image()
+		assert(action_frame.save_png(dir+"/interacting.png")==OK)
+		await capture_world_frame(dir,"interaction",metrics)
+	for i in range(125):await get_tree().physics_frame
+	assert(player.motion_state=="Idle","action should return to idle")
+	player.set_pov(false)
+	assert(not player.avatar.visible and player.first_camera.current)
+	player.set_pov(true)
+	Input.action_press("forward")
+	for i in range(230):await get_tree().physics_frame
+	Input.action_release("forward")
+	assert(player.position.x+200>401.3,"open gate traversal")
+	var passed:=player.position.x+200
+	player.position=geometry.v(397.3,119.09,.10);player.velocity=Vector3.ZERO
+	player.set_orientation(-PI*.5,-.06)
+	for i in range(8):await get_tree().physics_frame
+	assert(player.focused_interactable==gate)
+	player.queue_interact()
+	for i in range(3):await get_tree().physics_frame
+	assert(player.motion_state=="Interact" and not gate.target_open)
+	player.set_control(false)
+	assert(not player.human_animator.active)
+	var paused:=player.human_animator.current_animation_position
+	for i in range(20):await get_tree().physics_frame
+	assert(is_equal_approx(paused,player.human_animator.current_animation_position))
+	player.set_control(true)
+	assert(player.human_animator.active)
+	var result:Dictionary={"actual_input_walk_run":true,"closed_blocked_x":blocked,"open_passed_x":passed,"interaction_E":true,"button_queue":true,"pov_toggle":true,"pause_animator":true,"motion_states":player.motion_transitions,"rendered_frames":metrics,"limitations":"No foot IK, jump clip, door grip IK or real Android qualification. Candidate only."}
+	var f:=FileAccess.open(dir+("/native-flow.json" if rendered else "/headless-flow.json"),FileAccess.WRITE)
+	f.store_string(JSON.stringify(result,"	"));f.close()
+	print("AVATAR_CONTROLLER_FLOW_OK ",JSON.stringify(result))
 	get_tree().quit()
