@@ -1,0 +1,44 @@
+{
+	"SSS_requested_for_skin": false,
+	"bone_count": 163,
+	"detail": false,
+	"face-detail": {
+		"height": 780,
+		"primitives": 85810,
+		"width": 1100
+	},
+	"hand-detail": {
+		"height": 780,
+		"primitives": 85810,
+		"width": 1100
+	},
+	"msaa_3d": "4x",
+	"posed-back": {
+		"height": 780,
+		"primitives": 59818,
+		"width": 1100
+	},
+	"posed-front": {
+		"height": 780,
+		"primitives": 39882,
+		"width": 1100
+	},
+	"posed-three-quarter": {
+		"height": 780,
+		"primitives": 56650,
+		"width": 1100
+	},
+	"renderer": "gl_compatibility",
+	"rest-front": {
+		"height": 780,
+		"primitives": 56650,
+		"width": 1100
+	},
+	"rest-three-quarter": {
+		"height": 780,
+		"primitives": 56650,
+		"width": 1100
+	},
+	"skinned_mesh_instances": 1,
+	"wrist_pose_delta_m": 0.190297022461891
+}

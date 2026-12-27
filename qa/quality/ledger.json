@@ -117,12 +117,20 @@
         "qa/quality/M1/door-candidate/closed.png",
         "qa/quality/M1/door-candidate/open.png",
         "qa/quality/M1/door-candidate/handle.png",
-        "qa/quality/M1/human-candidate/source-manifest.json"
+        "qa/quality/M1/human-candidate/source-manifest.json",
+        "assets/source-human-candidate/manifest.json",
+        "assets/source-human-candidate/manifest-detail.json",
+        "assets/source-human-candidate/manifest-motion.json",
+        "qa/quality/M1/human-candidate/base/native-rig-report.json",
+        "qa/quality/M1/human-candidate/detail-forward/face-detail.png",
+        "qa/quality/M1/human-candidate/detail-forward/native-rig-report.json",
+        "qa/quality/M1/human-candidate/motion/contact-sheet.jpg",
+        "qa/quality/M1/human-candidate/motion/native-motion-report.json"
       ],
-      "next": "M1 A9: build a real clothed adult MakeHuman CC0 candidate with body morphology, actual UV/textures, full rig/weights, shoes/hair/eyes, validate skinning in native asset lab, not a capsule. No bad asset integration. Continue M1 visual iteration (later gate corridor water/banks and ground realism), P01/P02 still not passed.",
-      "candidate": "M1 A8 - reusable actual gate and door interaction foundations",
-      "review": "M1 aesthetics remain FAIL (courtyard A7 still unaccepted). Independently rendered physical 8m double-leaf main farm gate at existing x400/z119-127 crossing: true hinges, galvanized diamond mesh rods, latch, animated collision and sweep safety. Actual native input-driven E raycast opened the gate; closed collision blocked player at canonical x399.648, open traversal passed x402.937; button queue closing and JSON state recovery verified, plus unsafe closing rejected. Door lab tests a 0.90 x 2.10m wood door in separate room-scale geometry (true bevel, jamb, handle, physical hinge). E and touch button queue drive the same reusable EstateInteractable contract; closed collision stops at z0.327, open player walked to z-1.848, unsafe sweep refused and state round-trip. Actual native GPU screenshots inspected, dark wood/mipmaps/lighting refined. Door/yard still visually simple; exterior terrain/water/fence proxies fail realism. Gate is optional candidate, door not inserted into unapproved house, no full M3 or actual Android touch qualification. Human CC0 source selected/verified from official MakeHuman core and system pack via HTTP range (24.36MB of 280.74MB), not yet modeled/rigged into game. Do not claim character delivered.",
-      "technical": "Actual component gate test, input-driven gate smoke and native render-flow passed; two native gate 45-frame samples ~60 cap at 1100x500, not a sustained/Android performance result. Actual isolated door headless and GPU input-driven flows passed, including generic interaction regression. Native CI A7 52126194975 passed. Clock/save integration preserved; candidate room source excluded from release pack. P03 remains partial, not full door/interior/equip/character gameplay.",
+      "next": "A10: connect animation candidate to actual input-driven native locomotion and interaction as opt-in, test first/third-person, blocked motion, touch queue and transitions. Improve wet bank/flow and courtyard materials; continue M1 visual iteration, do not promote failed models.",
+      "candidate": "M1 A9 - real clothed articulated human and five CC0 retargeted native animations",
+      "review": "Actual clothed 1.73m Asian adult body from official MakeHuman CC0 geometry/morph, supported skin, 163 bone rig/weights, workwear PBR, alpha hair/lashes and eyes. 28,600 triangle base; 78,904 triangle candidate after real topology subdivision with low-poly iris mesh retained (high-poly opaque cornea failed initial review). Native Compatibility and Forward+ screenshots confirm skinning, MSAA and skin SSS trial. Native imported Idle/Walk/Jog/Interact/Pickup each has 51 tracks and actual sampled moving joints; 20 GPU frames reviewed on contact sheet. Poses readable but idle stance wide, walk/jog contact not runtime IK, fingers stiff, clothing texture seams and hairline/skin still game-like, lighting hard in Compatibility and facial shading flat. NOT hyperrealistic, not approved, excluded from normal builds. M1 courtyard visual FAIL unchanged.",
+      "technical": "World smoke passes with all canonical counts and live clock. Base 7.09MB; high-detail 9.14MB; animated derivative 7.33MB with five named clips, actual imported AnimationPlayer and native pose delta up to 1.127m at foot. Approximate root height correction computed from skin-transformed shoe vertices, not contact IK. No actual controller state-machine or Android performance qualification; static avatar unchanged in release.",
       "history": [
         {
           "candidate": "A2",
@@ -392,6 +400,31 @@
             "qa/quality/M1/lawn-eco-candidate/lawn-walking.png",
             "assets/source-audio/manifest.json"
           ]
+        },
+        {
+          "candidate": "A8",
+          "commit": "9b7ef0a01c73399457a5c134268d8a77a5312d8f",
+          "visual_scores": {
+            "geometry_silhouette": 5,
+            "material_detail": 6,
+            "lighting_integration": 5,
+            "composition_density": 5,
+            "motion_temporal_stability": 4,
+            "platform_fidelity_performance": 5
+          },
+          "review": "M1 aesthetics remain FAIL (courtyard A7 still unaccepted). Independently rendered physical 8m double-leaf main farm gate at existing x400/z119-127 crossing: true hinges, galvanized diamond mesh rods, latch, animated collision and sweep safety. Actual native input-driven E raycast opened the gate; closed collision blocked player at canonical x399.648, open traversal passed x402.937; button queue closing and JSON state recovery verified, plus unsafe closing rejected. Door lab tests a 0.90 x 2.10m wood door in separate room-scale geometry (true bevel, jamb, handle, physical hinge). E and touch button queue drive the same reusable EstateInteractable contract; closed collision stops at z0.327, open player walked to z-1.848, unsafe sweep refused and state round-trip. Actual native GPU screenshots inspected, dark wood/mipmaps/lighting refined. Door/yard still visually simple; exterior terrain/water/fence proxies fail realism. Gate is optional candidate, door not inserted into unapproved house, no full M3 or actual Android touch qualification. Human CC0 source selected/verified from official MakeHuman core and system pack via HTTP range (24.36MB of 280.74MB), not yet modeled/rigged into game. Do not claim character delivered.",
+          "evidence": [
+            "qa/quality/M1/gate-candidate/component-test.txt",
+            "qa/quality/M1/gate-candidate/headless-flow.json",
+            "qa/quality/M1/gate-candidate/native-flow.json",
+            "qa/quality/M1/gate-candidate/closed.png",
+            "qa/quality/M1/gate-candidate/open.png",
+            "qa/quality/M1/door-candidate/headless-flow.json",
+            "qa/quality/M1/door-candidate/render-flow.json",
+            "qa/quality/M1/door-candidate/closed.png",
+            "qa/quality/M1/door-candidate/open.png",
+            "qa/quality/M1/door-candidate/handle.png"
+          ]
         }
       ]
     },
@@ -436,12 +469,26 @@
         {
           "id": "P01",
           "task": "Licensed realistic human mesh/rig/material and LOD",
-          "status": "NOT_STARTED"
+          "status": "PARTIAL",
+          "evidence": [
+            "assets/source-human-candidate/manifest.json",
+            "assets/source-human-candidate/manifest-detail.json",
+            "assets/source-human-candidate/manifest-motion.json",
+            "qa/quality/M1/human-candidate/base/native-rig-report.json",
+            "qa/quality/M1/human-candidate/detail-forward/face-detail.png"
+          ],
+          "review": "Verified licensed clothed humanoid/rig/material and actual high-detail comparison. Face, hair, clothing, and runtime distance LOD still fail visual/device standards."
         },
         {
           "id": "P02",
           "task": "Locomotion state machine, foot contact and first/third-person",
-          "status": "NOT_STARTED"
+          "status": "PARTIAL",
+          "evidence": [
+            "assets/source-human-candidate/manifest-motion.json",
+            "qa/quality/M1/human-candidate/motion/contact-sheet.jpg",
+            "qa/quality/M1/human-candidate/motion/native-motion-report.json"
+          ],
+          "review": "Five real imported clips retargeted and rendered, native moving joints measured. No input-driven animation controller, foot IK, or device qualification yet."
         },
         {
           "id": "P03",
@@ -558,5 +605,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "M1 A8 tested real gate and room door interactions and reviewed actual meshes, still visual FAIL. P03 partial; verified MakeHuman source ready for A9 character build."
+  "last_checkpoint": "M1 A9: actual human and five native animation clips reviewed; P01/P02 PARTIAL; visual gate remains FAIL. Next A10 actual input-driven controller and water/ground improvements."
 }

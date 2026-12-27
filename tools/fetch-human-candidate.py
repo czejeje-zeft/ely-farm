@@ -36,7 +36,7 @@ class RangeFile(io.RawIOBase):
         return b''.join(chunks)
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers=HEADER),timeout=45) as r:return r.read()
-core=['3dobjs/base.obj','rigs/default.mhskel','rigs/default_weights.mhw','targets/macrodetails/asian-male-young.target','targets/macrodetails/universal-male-young-averagemuscle-averageweight.target','eyes/low-poly/low-poly.mhclo','eyes/low-poly/low-poly.obj']
+core=['3dobjs/base.obj','rigs/default.mhskel','rigs/default_weights.mhw','targets/macrodetails/asian-male-young.target','targets/macrodetails/universal-male-young-averagemuscle-averageweight.target','eyes/low-poly/low-poly.mhclo','eyes/low-poly/low-poly.obj','eyes/high-poly/high-poly.obj','eyes/high-poly/high-poly.mhclo']
 manifest={'license':'CC0 core/system assets, official license confirmed https://static.makehumancommunity.org/about/license.html','core':{},'pack_source':PACK,'pack_page':'https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html','pack':{}}
 for rel in core:
     meta=json.loads(get('https://api.github.com/repos/makehumancommunity/makehuman/contents/makehuman/data/'+rel+'?ref=v1.3.0'))

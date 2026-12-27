@@ -1,0 +1,339 @@
+{
+  "type": "CC0 actual MakeHuman body mesh and rig, clothed adult male Asian morphology; independent candidate only",
+  "source_manifest": {
+    "license": "CC0 core/system assets, official license confirmed https://static.makehumancommunity.org/about/license.html",
+    "core": {
+      "3dobjs/base.obj": {
+        "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+        "git_blob_sha1": "d26635e9326e3cca30778fd7b9c00062b03cce09",
+        "source": "https://raw.githubusercontent.com/makehumancommunity/makehuman/v1.3.0/makehuman/data/3dobjs/base.obj"
+      },
+      "rigs/default.mhskel": {
+        "sha256": "99f179bce0aa850b45d4191a1d0d234c5851f881c057439470ded3bddf729a24",
+        "git_blob_sha1": "b02cbecae00143856410d7561adf006d83bf9b3e",
+        "source": "https://raw.githubusercontent.com/makehumancommunity/makehuman/v1.3.0/makehuman/data/rigs/default.mhskel"
+      },
+      "rigs/default_weights.mhw": {
+        "sha256": "0f3641d651ae3d00ad6b4ccee43142edb109d3bd909d27d9e4139ef1beed8625",
+        "git_blob_sha1": "66185806afacf87749be8e5cf6dbf66496b2a6b0",
+        "source": "https://raw.githubusercontent.com/makehumancommunity/makehuman/v1.3.0/makehuman/data/rigs/default_weights.mhw"
+      },
+      "targets/macrodetails/asian-male-young.target": {
+        "sha256": "ed2e8c191cb6b87b4a2d97c80486acb2604fa549316c7aa2a738a5d5a14334dc",
+        "git_blob_sha1": "8cd3ef3e9ddb06ee2d166f75f9ac10871251f938",
+        "source": "https://raw.githubusercontent.com/makehumancommunity/makehuman/v1.3.0/makehuman/data/targets/macrodetails/asian-male-young.target"
+      },
+      "targets/macrodetails/universal-male-young-averagemuscle-averageweight.target": {
+        "sha256": "4ba5396ddabda448ece15650a566fbebfbb10239256ccb201e8f883429e12249",
+        "git_blob_sha1": "3f92e2939e50403aa89607e4889639ab337bcead",
+        "source": "https://raw.githubusercontent.com/makehumancommunity/makehuman/v1.3.0/makehuman/data/targets/macrodetails/universal-male-young-averagemuscle-averageweight.target"
+      },
+      "eyes/low-poly/low-poly.mhclo": {
+        "sha256": "68582e28e9176cba7cfcf35208f671b6201b8d1bc95c32decff61a3160ec34d8",
+        "git_blob_sha1": "fdf7e4089fa66d7dcd6fc277d028884fbce1f410",
+        "source": "https://raw.githubusercontent.com/makehumancommunity/makehuman/v1.3.0/makehuman/data/eyes/low-poly/low-poly.mhclo"
+      },
+      "eyes/low-poly/low-poly.obj": {
+        "sha256": "783fe1e6331162c876520b4c2bed7a8ca06354ca15497e8ebd68bb1b59f4d3de",
+        "git_blob_sha1": "ec35d14bd580ed9ec80ac57d48a4f01377b5f899",
+        "source": "https://raw.githubusercontent.com/makehumancommunity/makehuman/v1.3.0/makehuman/data/eyes/low-poly/low-poly.obj"
+      },
+      "animations/walks/walk1.bvh": {
+        "sha256": "e6b30b03133b5f54799e62962d3d6c2393771c15fd5a5a2be434358fc332b6bc",
+        "git_blob_sha1": "2eb82ed386190e51a4a48ccec04730514ccaf02d",
+        "source": "https://raw.githubusercontent.com/makehumancommunity/makehuman/v1.3.0/makehuman/data/animations/walks/walk1.bvh",
+        "license_note": "Excluded from character and animation builds (AGPL3 metadata)."
+      },
+      "animations/walks/walks.mhanim": {
+        "sha256": "34c65b1a450a4fdbae93a54909f14b5983b9b17e8504b57589b8385ccbbffddc",
+        "git_blob_sha1": "76ef62e77bcee37ed98e45add2685bf8a4e891b2",
+        "source": "https://raw.githubusercontent.com/makehumancommunity/makehuman/v1.3.0/makehuman/data/animations/walks/walks.mhanim",
+        "license_note": "Excluded from character and animation builds (AGPL3 metadata)."
+      },
+      "eyes/high-poly/high-poly.mhclo": {
+        "sha256": "b183cfe37120ab726f9b3f2ea6cd3a64c44ce7b4bd91a77c841cf70c04f83a0d",
+        "git_blob_sha1": "22bc5f77f398c59088804f7f4c9bb0e39d38661d",
+        "source": "https://raw.githubusercontent.com/makehumancommunity/makehuman/v1.3.0/makehuman/data/eyes/high-poly/high-poly.mhclo"
+      },
+      "eyes/high-poly/high-poly.obj": {
+        "sha256": "da2493215b708a344c33dc72f2a9a5b8fa985dcc5a70ad3b208995cf871da8e1",
+        "git_blob_sha1": "01562a9caf4dca9ebb1fd5c24db083c17e724330",
+        "source": "https://raw.githubusercontent.com/makehumancommunity/makehuman/v1.3.0/makehuman/data/eyes/high-poly/high-poly.obj"
+      }
+    },
+    "pack_source": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "pack_page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+    "pack": {
+      "skins/young_asian_male/young_asian_male.mhmat": {
+        "sha256": "9fdfc9863cd15d1359311435f2da7de3906f81d6eea549fba6bf14cd82ceb6a0",
+        "crc32": "12535e90",
+        "bytes": 1452
+      },
+      "skins/young_asian_male/young_lightskinned_male_diffuse3.png": {
+        "sha256": "f50016a5507fc687dc8df06599c8ea48de950cd185de33a71cafc1319ddab4d5",
+        "crc32": "f1aa4548",
+        "bytes": 3593099
+      },
+      "clothes/male_worksuit01/male_worksuit01.obj": {
+        "sha256": "d8ef4bf71aa6bd386958921c17e0eed263ef63abc8b50a2c8be6d482f6e1d3f7",
+        "crc32": "6bcb1662",
+        "bytes": 302272
+      },
+      "clothes/male_worksuit01/male_worksuit01_diffuse.png": {
+        "sha256": "4b59b50f7a8a0325c33e86e29f160f59b2385a6f413fccc88287a1c951c39901",
+        "crc32": "3097b2fb",
+        "bytes": 3230491
+      },
+      "clothes/male_worksuit01/male_worksuit01_normal.png": {
+        "sha256": "53f51fd31ec6760c26d377b250bfcdde84be46953f4c72821892b76d13055073",
+        "crc32": "0a656ea6",
+        "bytes": 7345267
+      },
+      "clothes/male_worksuit01/male_worksuit01.mhmat": {
+        "sha256": "9af03afa0f8cf2d24b4fceb0bd0e3c400ae0975b402e0ea491a33fa32c3b560b",
+        "crc32": "0dfbf707",
+        "bytes": 1389
+      },
+      "clothes/male_worksuit01/male_worksuit01.mhclo": {
+        "sha256": "77561689f0e9eb13537f67e0582ce4e8b93fc7291ea87f57fd86b38b9114d4e1",
+        "crc32": "e7719579",
+        "bytes": 254911
+      },
+      "clothes/male_worksuit01/male_worksuit01_ao.png": {
+        "sha256": "1ed5f23c5efab316b98a295e1be7905009e61603657577eb922b4d1c99c46810",
+        "crc32": "fa8ae545",
+        "bytes": 1205288
+      },
+      "clothes/shoes02/shoes02.mhw": {
+        "sha256": "dba34894b93f102ea64d7ad21968894a9788c7a0770c066584a66a536a3e92b6",
+        "crc32": "3693bfa1",
+        "bytes": 309023
+      },
+      "clothes/shoes02/shoes02.mhclo": {
+        "sha256": "0d447fd6b7415d6b2603e91697336ee51ac2f00ef85878d6667e9acfb45a20fe",
+        "crc32": "2822a541",
+        "bytes": 110217
+      },
+      "clothes/shoes02/shoes02.mhmat": {
+        "sha256": "7f2cb19506784fbe22ba3f766f94bb13d1eee1712dd29ed10b926c5905bab924",
+        "crc32": "7addd50b",
+        "bytes": 1184
+      },
+      "clothes/shoes02/shoes02_diffuse.png": {
+        "sha256": "efef94ea34b0e0c2283095cb47a9e0389b55449c61a4f4972d0ad4d2bf06b4f0",
+        "crc32": "5cac84b5",
+        "bytes": 1282057
+      },
+      "clothes/shoes02/shoes02.obj": {
+        "sha256": "5726aabac42ff489998d0a769545dea013961bbb71b9c6024d75170181a98818",
+        "crc32": "84227b27",
+        "bytes": 125457
+      },
+      "eyelashes/eyelashes01/eyelashes01.obj": {
+        "sha256": "f78f5b93fea1946fcae103d32c4f082dd9612a1ec2e7e2f90b03ebe59b0baf20",
+        "crc32": "c57f8242",
+        "bytes": 18832
+      },
+      "eyelashes/eyelashes01/eyelashes01.mhclo": {
+        "sha256": "5a86b29c15649273d723084954b7fa7bf199112571d4f58539b46734d397ee6b",
+        "crc32": "5bc81988",
+        "bytes": 2265
+      },
+      "eyelashes/eyelashes01/eyelashes01.png": {
+        "sha256": "4b69c0fff2648874460e9caf80c31413c444218a5c50afebc425aeaa65484a35",
+        "crc32": "c9506eef",
+        "bytes": 91600
+      },
+      "eyelashes/eyelashes01/eyelashes01.mhmat": {
+        "sha256": "8029c99d94f3d87a1e81825fad6b90eec773ae6955a5b2592222ef237377e190",
+        "crc32": "8e1cee4a",
+        "bytes": 1074
+      },
+      "hair/short04/short04.mhmat": {
+        "sha256": "7a3ac74db8478aa0afdb8a596c6fe3997d1a8a09d12211d70e8f1e9f0b7e0e97",
+        "crc32": "37db0419",
+        "bytes": 1316
+      },
+      "hair/short04/short04.obj": {
+        "sha256": "676964a133ee35ffcea1195382bf75542da7a298931e4001bc7b0d7b707225de",
+        "crc32": "1ce9632e",
+        "bytes": 55152
+      },
+      "hair/short04/short04.mhclo": {
+        "sha256": "d60640aa4c4ffce1aa269647ba436b6ee0bb21bb948f927b84e27a48d2107157",
+        "crc32": "fd151b21",
+        "bytes": 59195
+      },
+      "hair/short04/short04_diffuse.png": {
+        "sha256": "0bef7fc0e403db5a40fabb2111ebfa6f7e8158e204c6e56b8da98e9ef527846e",
+        "crc32": "59bf6c12",
+        "bytes": 2308132
+      },
+      "eyebrows/eyebrow001/eyebrow001.obj": {
+        "sha256": "88b13146395133f3901715e11706cdfd293e5d6087ad7c5e01efe1485a26b513",
+        "crc32": "07e9d5f6",
+        "bytes": 8227
+      },
+      "eyebrows/eyebrow001/eyebrow001.png": {
+        "sha256": "9940f7d0b1b223709a19b05156ba6f6e9e4dbdbced02d7574f4d51d72c58967b",
+        "crc32": "d5ee806a",
+        "bytes": 89619
+      },
+      "eyebrows/eyebrow001/eyebrow001.mhclo": {
+        "sha256": "54c8892c2ba577f4152d779ce1f20f7cd323beb8cbd9cb701796165c221b4f5b",
+        "crc32": "593a400e",
+        "bytes": 9141
+      },
+      "eyebrows/eyebrow001/eyebrow001.mhmat": {
+        "sha256": "976e5f4f1d3922d7a11c6e2db233f8b4584b068d00619d5749687e81c92d61fc",
+        "crc32": "63d073c4",
+        "bytes": 1098
+      },
+      "eyes/materials/brown.mhmat": {
+        "sha256": "4abad93ce50541c08127721e77bce035640c9f16bed16cd0f5524b1cd5908465",
+        "crc32": "81e28c32",
+        "bytes": 1247
+      },
+      "eyes/materials/brown_eye.png": {
+        "sha256": "4659691c7295ad6206c78b003e5fd0e5f91dcd53032fa914a229bb48cabe424b",
+        "crc32": "633ddf33",
+        "bytes": 610817
+      }
+    },
+    "excluded_animation_note": "Downloaded MakeHuman walk1.bvh and walks.mhanim are NOT used or exported because clip metadata declares AGPL3, unlike explicitly CC0 core meshes/system assets."
+  },
+  "file": "farmer-adult-asian-rigged-detail.glb",
+  "sha256": "f87f183d552f621833e661d16ae1b05746abe5dc2fae35a2c48e32169fdc3631",
+  "bytes": 9141840,
+  "body_height_target_m": 1.73,
+  "bone_count": 163,
+  "parts": [
+    {
+      "part": "visible clothed body (face/hands)",
+      "vertices": 35002,
+      "triangles": 67072,
+      "bounds_m": [
+        [
+          -0.5659500360488892,
+          0.9115774631500244,
+          -0.3655332922935486
+        ],
+        [
+          0.5659500360488892,
+          1.728823184967041,
+          0.0642770379781723
+        ]
+      ]
+    },
+    {
+      "part": "workwear",
+      "vertices": 4166,
+      "triangles": 6986,
+      "bounds_m": [
+        [
+          -0.3190472722053528,
+          0.03800807148218155,
+          -0.15291203558444977
+        ],
+        [
+          0.3216506540775299,
+          1.4859834909439087,
+          0.11765405535697937
+        ]
+      ]
+    },
+    {
+      "part": "shoes",
+      "vertices": 1744,
+      "triangles": 3064,
+      "bounds_m": [
+        [
+          -0.25277286767959595,
+          -0.0165560245513916,
+          -0.20829501748085022
+        ],
+        [
+          0.25277286767959595,
+          0.1963982880115509,
+          0.06126885488629341
+        ]
+      ]
+    },
+    {
+      "part": "hair",
+      "vertices": 991,
+      "triangles": 1050,
+      "bounds_m": [
+        [
+          -0.08192110061645508,
+          1.5097482204437256,
+          -0.1356605440378189
+        ],
+        [
+          0.08110981434583664,
+          1.7333834171295166,
+          0.0719858780503273
+        ]
+      ]
+    },
+    {
+      "part": "eyebrows",
+      "vertices": 126,
+      "triangles": 192,
+      "bounds_m": [
+        [
+          -0.060352623462677,
+          1.619711995124817,
+          -0.1496131867170334
+        ],
+        [
+          0.060352623462677,
+          1.629935383796692,
+          -0.12228474020957947
+        ]
+      ]
+    },
+    {
+      "part": "eyelashes",
+      "vertices": 250,
+      "triangles": 368,
+      "bounds_m": [
+        [
+          -0.049489282071590424,
+          1.6072860956192017,
+          -0.1504758894443512
+        ],
+        [
+          0.049489282071590424,
+          1.6215336322784424,
+          -0.1360795944929123
+        ]
+      ]
+    },
+    {
+      "part": "eyes",
+      "vertices": 96,
+      "triangles": 172,
+      "bounds_m": [
+        [
+          -0.04673751816153526,
+          1.6009857654571533,
+          -0.1420506089925766
+        ],
+        [
+          0.04673751816153526,
+          1.630235195159912,
+          -0.11879340559244156
+        ]
+      ]
+    }
+  ],
+  "body_triangle_count_original": 26756,
+  "original_visible_body_triangles": 16768,
+  "body_triangle_count_at_lod": 107024,
+  "visible_body_triangles": 67072,
+  "hidden_body_faces_removed": 39952,
+  "skin_weights_normalized_top4": true,
+  "body_detail_subdivision": 1,
+  "animation_status": "rest rig only, needs native import, posed visual review and actual motion tests"
+}

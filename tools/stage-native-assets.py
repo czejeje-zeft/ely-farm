@@ -346,3 +346,14 @@ for name in ['oak_diff.jpg','oak_nor_gl.jpg']:
         t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
         if 'nor_gl' in name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
         imp.write_text(t,encoding='utf-8')
+
+# Independent clothed MakeHuman CC0 character source; no candidate avatar
+# replaces current gameplay avatar until visual, animation and device gates pass.
+human=root/'assets/source-human-candidate'
+if (human/'manifest.json').exists():
+    for mfile in ['manifest.json','manifest-detail.json','manifest-motion.json']:
+        if not (human/mfile).exists():continue
+        hm=json.loads((human/mfile).read_text(encoding='utf-8'))
+        src=human/hm.get('file',hm.get('artifact'));assert hashlib.sha256(src.read_bytes()).hexdigest()==hm['sha256']
+        target=out/'human-candidates';target.mkdir(exist_ok=True)
+        shutil.copyfile(src,target/src.name)

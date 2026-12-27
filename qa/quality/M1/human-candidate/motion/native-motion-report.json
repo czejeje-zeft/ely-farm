@@ -1,0 +1,140 @@
+{
+	"SSS_requested_for_skin": false,
+	"animations": {
+		"Idle": {
+			"sampled_foot_delta_m": 0.0041008060798049,
+			"sampled_wrist_delta_m": 0.0402592420578003,
+			"seconds": 2.5,
+			"tracks": 51
+		},
+		"Interact": {
+			"sampled_foot_delta_m": 0.00400986196473241,
+			"sampled_wrist_delta_m": 0.623208522796631,
+			"seconds": 2.0,
+			"tracks": 51
+		},
+		"Jog": {
+			"sampled_foot_delta_m": 1.1268595457077,
+			"sampled_wrist_delta_m": 0.665858447551727,
+			"seconds": 0.866666674613953,
+			"tracks": 51
+		},
+		"Pickup": {
+			"sampled_foot_delta_m": 0.0135329691693187,
+			"sampled_wrist_delta_m": 0.645744562149048,
+			"seconds": 0.800000011920929,
+			"tracks": 51
+		},
+		"Walk": {
+			"sampled_foot_delta_m": 0.574993491172791,
+			"sampled_wrist_delta_m": 0.321529239416122,
+			"seconds": 1.29999995231628,
+			"tracks": 51
+		}
+	},
+	"bone_count": 163,
+	"detail": false,
+	"idle-0": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"idle-1": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"idle-2": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"idle-3": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"interact-0": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"interact-1": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"interact-2": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"interact-3": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"jog-0": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"jog-1": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"jog-2": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"jog-3": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"msaa_3d": "4x",
+	"pickup-0": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"pickup-1": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"pickup-2": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"pickup-3": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"renderer": "gl_compatibility",
+	"skinned_mesh_instances": 1,
+	"walk-0": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"walk-1": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"walk-2": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	},
+	"walk-3": {
+		"height": 780,
+		"primitives": 84970,
+		"width": 1100
+	}
+}
