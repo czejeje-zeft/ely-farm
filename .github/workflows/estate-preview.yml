@@ -1,4 +1,4 @@
-name: Estate WebGL landscape preview
+name: Estate WebGL landscape V3 preview
 on:
   workflow_dispatch:
   push:
@@ -89,7 +89,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: landscape-${{ matrix.view }}
+          name: landscape-v3-${{ matrix.view }}
           path: ci-preview/
           if-no-files-found: warn
           retention-days: 7
