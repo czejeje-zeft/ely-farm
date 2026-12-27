@@ -186,6 +186,19 @@ for item in plan['points']:
 for x,z,w,h in [(122,26,15,9),(129,35,8,9),(130,50,12,8),(175,132,50,30),(320,25,40,30),(275,25,45,30),(147,82,16,20),(137,177,14,20),(187,182,10,12),(267,137,10,6),(287,192,8,6),(327,192,6,5)]:
     sd.rectangle((int((x+1.5)*4),int((z-2)*4),int((x+w+2)*4),int((z+h)*4)),fill=130)
 shade=shade.filter(ImageFilter.GaussianBlur(4.5));shade.save(world/'canopy-shade.png')
+# Tight omnidirectional contact occlusion separately from time-dependent canopy
+# cast shade. This is an inexpensive baked ground AO proxy, NOT screen-space AO.
+contact=Image.new('L',mask.size,0);cd=ImageDraw.Draw(contact)
+for x,z,w,h in [(122,26,15,9),(129,35,8,9),(114,35,15,5.5),(122.7,40.5,6.3,5.2),(121.75,45.7,4.5,1.2),(130,50,12,8),(175,132,50,30),(320,25,40,30),(275,25,45,30),(147,82,16,20),(137,177,14,20),(187,182,10,12),(267,137,10,6),(287,192,8,6),(327,192,6,5)]:
+    cd.rectangle(((x-.18)*4,(z-.18)*4,(x+w+.18)*4,(z+h+.18)*4),fill=235)
+for point in plan['points']:
+    if point['category'] in ('buah','kayu','naungan','sagu','bambu','pisang'):
+        x,z=point['x'],point['y'];r=max(.3,min(.85,float(point['r'])*.13))
+        cd.ellipse(((x-r)*4,(z-r)*4,(x+r)*4,(z+r)*4),fill=210)
+for x,z,w,h in [(112.1,40.5,3.5,7.5),(112.3,23.3,3.5,8.8),(116.9,45.0,4.9,2.2),(126.4,47.5,3.4,1.8),(138.0,30,2.7,12),(117.0,51.8,3.5,2.8),(124.8,52.2,4.1,3.8)]:
+    cd.ellipse((x*4,z*4,(x+w)*4,(z+h)*4),fill=145)
+contact.filter(ImageFilter.GaussianBlur(1.6)).save(world/'ground-contact.png')
+
 # Reuse the existing, credited Poly Haven packed geometry as near-tree LODs.
 # No copied web asset blobs in Git: these are derived during staging.
 foliage=out/'foliage';foliage.mkdir(exist_ok=True)
@@ -268,3 +281,50 @@ if (botany/'manifest.json').exists():
             src=botany/sp['file']
             assert hashlib.sha256(src.read_bytes()).hexdigest()==sp['sha256']
             shutil.copyfile(src,bd/sp['file'])
+
+# Independent HDRI weather candidates with official verified source metadata.
+lighting=root/'assets/source-lighting'
+if (lighting/'manifest.json').exists():
+    target=out/'lighting';target.mkdir(exist_ok=True)
+    for record in json.loads((lighting/'manifest.json').read_text(encoding='utf-8')).values():
+        m=record['map'];source=lighting/m['file']
+        assert hashlib.sha256(source.read_bytes()).hexdigest()==m['sha256']
+        if not (target/m['file']).exists():shutil.copyfile(source,target/m['file'])
+
+# Independently inspected broadleaf tree candidate; not a fruit species proxy
+# in the default world until its lookdev review passes.
+tree_candidate=root/'assets/source-tree-candidate'
+if (tree_candidate/'manifest.json').exists():
+    target=out/'tree-candidates';target.mkdir(exist_ok=True)
+    for r in json.loads((tree_candidate/'manifest.json').read_text(encoding='utf-8'))['lods']:
+        source=tree_candidate/r['file']
+        assert hashlib.sha256(source.read_bytes()).hexdigest()==r['sha256']
+        if not (target/r['file']).exists():shutil.copyfile(source,target/r['file'])
+
+
+    impostors=tree_candidate/'impostor-manifest.json'
+    if impostors.exists():
+        target=out/'tree-candidates';target.mkdir(exist_ok=True)
+        for r in json.loads(impostors.read_text(encoding='utf-8'))['cards']:
+            src=tree_candidate/r['file']
+            assert hashlib.sha256(src.read_bytes()).hexdigest()==r['sha256']
+            dst=target/r['file'];shutil.copyfile(src,dst)
+            imp=dst.with_suffix(dst.suffix+'.import')
+            if imp.exists():
+                t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true').replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
+                imp.write_text(t,encoding='utf-8')
+
+# Verified photo PBR test maps for individual stone faces, timber and facade.
+materials=root/'assets/source-house-materials'
+if (materials/'manifest.json').exists():
+    for key,record in json.loads((materials/'manifest.json').read_text(encoding='utf-8')).items():
+        target=out/'house-materials'/key;target.mkdir(parents=True,exist_ok=True)
+        for name,m in record['maps'].items():
+            source=materials/key/m['file']
+            assert hashlib.sha256(source.read_bytes()).hexdigest()==m['sha256']
+            dst=target/m['file'];shutil.copyfile(source,dst)
+            imp=dst.with_suffix(dst.suffix+'.import')
+            if imp.exists():
+                t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
+                if name=='nor_gl':t=t.replace('compress/normal_map=0','compress/normal_map=1')
+                imp.write_text(t,encoding='utf-8')

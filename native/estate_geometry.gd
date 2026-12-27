@@ -81,14 +81,22 @@ func build(progress:Callable)->void:
 	progress.call("Estate ready",1.0)
 	await get_tree().process_frame
 
+func soft_lookdev()->bool:
+	return "--lookdev-soft" in OS.get_cmdline_user_args() or "--lookdev-soft-eco" in OS.get_cmdline_user_args()
+
+func environment_panorama()->Texture2D:
+	return load(BASE+"lighting/overcast_soil.hdr") if soft_lookdev() else load(WM+"sky.hdr")
+
 func setup_environment()->void:
 	var env:=Environment.new()
 	var sky:=Sky.new();sky.radiance_size=Sky.RADIANCE_SIZE_128
 	var sky_mat:=PanoramaSkyMaterial.new()
-	sky_mat.panorama=load(WM+"sky.hdr");sky_mat.energy_multiplier=1.15
+	sky_mat.panorama=environment_panorama();sky_mat.energy_multiplier=.85 if soft_lookdev() else 1.15
 	sky.sky_material=sky_mat;env.sky=sky;env.background_mode=Environment.BG_SKY
 	env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR;env.ambient_light_color=Color("#ccdbe1");env.ambient_light_energy=.35
 	env.tonemap_mode=Environment.TONE_MAPPER_FILMIC
+	if soft_lookdev():
+		env.ambient_light_color=Color("#dbe6e4");env.ambient_light_energy=.62
 	# Only capable native Forward+ renders true screen-space AO/indirect light.
 	# Compatibility default retains inexpensive baked ground contact shading.
 	if RenderingServer.get_current_rendering_method()=="forward_plus" and quality>=2:
@@ -102,6 +110,8 @@ func setup_environment()->void:
 	env.fog_enabled=true;env.fog_light_color=Color("#cbdad6");env.fog_density=.00018;env.fog_sky_affect=0.0
 	var node:=WorldEnvironment.new();node.environment=env;add_child(node)
 	sun=DirectionalLight3D.new();sun.rotation_degrees=Vector3(-43,-35,0);sun.light_color=Color("#fff0d8");sun.light_energy=.70
+	if soft_lookdev():
+		sun.light_energy=.24;sun.light_color=Color("#e8f1ee");sun.rotation_degrees=Vector3(-55,-35,0)
 	sun.shadow_enabled=quality>=2;sun.directional_shadow_max_distance=65.0;add_child(sun)
 
 func build_terrain()->void:
@@ -109,6 +119,8 @@ func build_terrain()->void:
 	ground.shader=preload("res://estate_terrain.gdshader")
 	var texs:Dictionary={"ground_macro":WM+"ground-real.jpg","grass_detail":BASE+"terrain/lawn_v5_diff.jpg","grass_normal":BASE+"terrain/lawn_v5_normal.jpg","earth_detail":BASE+"terrain-scans/mud_forest/diffuse.jpg","earth_normal":BASE+"terrain-scans/mud_forest/nor_gl.jpg","earth_rough":BASE+"terrain-scans/mud_forest/rough.jpg","sparse_detail":BASE+"terrain-scans/sparse_grass/diffuse.jpg","sparse_normal":BASE+"terrain-scans/sparse_grass/nor_gl.jpg","leafy_detail":BASE+"terrain-scans/leafy_grass/diffuse.jpg","shade_map":WM+"canopy-shade.png","bed_mask":WM+"bed-material-mask.png","moss_detail":BASE+"courtyard-ground/Ground037/diffuse.jpg","moss_normal":BASE+"courtyard-ground/Ground037/nor_gl.jpg","moss_rough":BASE+"courtyard-ground/Ground037/rough.jpg"}
 	for k in texs:ground.set_shader_parameter(k,load(texs[k]))
+	ground.set_shader_parameter("contact_map",load(WM+"ground-contact.png"))
+	ground.set_shader_parameter("contact_strength",.48 if soft_lookdev() else 0.0)
 	# Split the 400x250 canonical surface without any overlaps or gaps.
 	# A denser M1 courtyard patch samples real height maps at vertices;
 	# the flat collision surface remains within a few centimetres of it.
@@ -181,6 +193,20 @@ func load_scene_model(n:String)->Node3D:
 			static_parts.append(batch)
 	return model
 
+# Apply physical-scale candidate textures without changing structural geometry.
+func house_photo_pbr(mat:StandardMaterial3D,key:String,meters:float,tint:Color)->void:
+	var base:=BASE+"house-materials/"+key+"/"
+	mat.albedo_texture=load(base+"diffuse.jpg")
+	mat.albedo_color=tint
+	mat.normal_enabled=true;mat.normal_texture=load(base+"nor_gl.jpg");mat.normal_scale=.27 if key.begins_with("brown") or key.begins_with("wood") else .42
+	mat.roughness_texture=load(base+"rough.jpg");mat.roughness=1.0
+	mat.ao_enabled=true;mat.ao_texture=load(base+"ao.jpg");mat.ao_light_affect=.10
+	mat.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
+	mat.uv1_triplanar=true;mat.uv1_world_triplanar=true
+	mat.uv1_triplanar_sharpness=8.0
+	mat.uv1_scale=Vector3.ONE/meters;mat.uv1_offset=Vector3.ZERO
+	mat.metallic=0.0;mat.metallic_specular=.22
+
 func adapt_house_materials(model:Node3D)->void:
 	# glTF transmission is not a reliable real-time material in GL Compatibility.
 	# The archive GLBs remain untouched; replace only named home surfaces.
@@ -199,21 +225,30 @@ func adapt_house_materials(model:Node3D)->void:
 				var glazing:=ShaderMaterial.new()
 				glazing.resource_name="ElyFarm Native Glazing M1"
 				glazing.shader=preload("res://estate_glazing.gdshader")
-				glazing.set_shader_parameter("environment_panorama",load(WM+"sky.hdr"))
+				glazing.set_shader_parameter("environment_panorama",environment_panorama())
 				mesh.surface_set_material(i,glazing);material_audit["glass"]+=1
-			elif "tropical hardwood" in label or "dark hardwood" in label:
+			elif "tropical hardwood" in label or "dark hardwood" in label or (soft_lookdev() and "deck timber board" in label):
 				var wood:=original.duplicate() as StandardMaterial3D
 				wood.albedo_color=Color(.73,.64,.54) if "oiled" in label else Color(.56,.47,.37)
 				wood.roughness=.89;wood.metallic=0.0;wood.metallic_specular=.17;wood.normal_scale=.48
 				wood.roughness_texture=null
 				wood.uv1_triplanar=true;wood.uv1_world_triplanar=true;wood.uv1_triplanar_sharpness=8.0
 				wood.uv1_scale=Vector3(.66,.66,.66);wood.uv1_offset=Vector3.ZERO
+				if soft_lookdev():
+					if "deck timber board" in label:
+						house_photo_pbr(wood,"wood_floor_deck",1.8,Color(.68,.67,.65))
+					else:
+						house_photo_pbr(wood,"brown_planks_08",1.0,Color(.45,.39,.34) if "dark" in label else Color(.60,.52,.45))
 				mesh.surface_set_material(i,wood);material_audit["wood"]+=1
 			elif "fieldstones" in label or "weathered natural grey stone" in label:
 				var stone:=original.duplicate() as StandardMaterial3D
 				stone.albedo_color=Color(.82,.82,.79);stone.roughness=.89
 				stone.uv1_triplanar=true;stone.uv1_world_triplanar=true;stone.uv1_triplanar_sharpness=10.0
 				stone.uv1_scale=Vector3(.75,.75,.75);stone.uv1_offset=Vector3.ZERO;stone.normal_scale=.45
+				if soft_lookdev():
+					# Solid rock texture on actual individual stones, not fake repeated
+					# mortar printed within each 3D stone.
+					house_photo_pbr(stone,"rock_01",1.5,Color(.79,.78,.76))
 				mesh.surface_set_material(i,stone);material_audit["stone"]+=1
 			elif "flower" in label or "fern source" in label or "shrub source" in label:
 				var foliage_mat:=original.duplicate() as StandardMaterial3D

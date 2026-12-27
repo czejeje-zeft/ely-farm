@@ -1,0 +1,69 @@
+{
+  "source": "Actual native orthographic render of CC0 source-tree-candidate/broadleaf-detail.glb, alpha verified, not species-matched fruit tree.",
+  "cards": [
+    {
+      "file": "broadleaf-card-0.png",
+      "sha256": "ae07ac830e7df7a89ec9cdc2629d043dcf514251592b444b4a745b84ab38f251",
+      "source": "qa/quality/M1/tree-candidates/impostor-0.png",
+      "crop": [
+        272,
+        38,
+        688,
+        682
+      ],
+      "size": [
+        416,
+        644
+      ],
+      "angle_degrees": 0
+    },
+    {
+      "file": "broadleaf-card-1.png",
+      "sha256": "69f9205e48605f124ab747d515ae3abe010e3f79ad95c30f17b57569fff2bde3",
+      "source": "qa/quality/M1/tree-candidates/impostor-1.png",
+      "crop": [
+        181,
+        38,
+        782,
+        682
+      ],
+      "size": [
+        601,
+        644
+      ],
+      "angle_degrees": 90
+    },
+    {
+      "file": "broadleaf-card-2.png",
+      "sha256": "826b219022d0951c7bb35adc235f48b4de494ba1d79f5ccc075373d56b6ae95e",
+      "source": "qa/quality/M1/tree-candidates/impostor-2.png",
+      "crop": [
+        272,
+        38,
+        688,
+        682
+      ],
+      "size": [
+        416,
+        644
+      ],
+      "angle_degrees": 180
+    },
+    {
+      "file": "broadleaf-card-3.png",
+      "sha256": "9975fb16557e55ee5ba54211fc109e45c8778fca54302c7462e8561e6e0ebf3c",
+      "source": "qa/quality/M1/tree-candidates/impostor-3.png",
+      "crop": [
+        178,
+        38,
+        779,
+        682
+      ],
+      "size": [
+        601,
+        644
+      ],
+      "angle_degrees": 270
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+	"fixed_viewpoints": [
+		[
+			"approach",
+			116.0,
+			55.0,
+			1.68,
+			129.0,
+			35.0,
+			2.15
+		],
+		[
+			"courtyard",
+			119.0,
+			47.5,
+			1.68,
+			131.0,
+			35.0,
+			2.15
+		],
+		[
+			"glazing",
+			125.0,
+			45.3,
+			1.6,
+			131.0,
+			35.0,
+			1.6
+		],
+		[
+			"garden-macro",
+			116.0,
+			50.6,
+			0.34,
+			121.0,
+			46.0,
+			0.21
+		],
+		[
+			"roofline",
+			113.0,
+			43.0,
+			5.2,
+			128.0,
+			31.0,
+			2.4
+		]
+	],
+	"frames": {
+		"approach": {
+			"draw_calls": 366.0,
+			"far_grass_tufts": 1408,
+			"fine_grass_tufts": 1910,
+			"fps_mean": 42.4340551208946,
+			"mid_grass_tufts": 590,
+			"near_grass_tufts": 767,
+			"near_trees": 4,
+			"primitives": 1898956.0,
+			"render_scale": 1.0
+		},
+		"courtyard": {
+			"draw_calls": 338.0,
+			"far_grass_tufts": 2130,
+			"fine_grass_tufts": 827,
+			"fps_mean": 49.1874775240554,
+			"mid_grass_tufts": 376,
+			"near_grass_tufts": 325,
+			"near_trees": 4,
+			"primitives": 1032602.0,
+			"render_scale": 1.0
+		},
+		"garden-macro": {
+			"draw_calls": 351.0,
+			"far_grass_tufts": 1822,
+			"fine_grass_tufts": 1250,
+			"fps_mean": 50.5512331130797,
+			"mid_grass_tufts": 579,
+			"near_grass_tufts": 478,
+			"near_trees": 4,
+			"primitives": 1308754.0,
+			"render_scale": 1.0
+		},
+		"glazing": {
+			"draw_calls": 330.0,
+			"far_grass_tufts": 1886,
+			"fine_grass_tufts": 623,
+			"fps_mean": 47.2616098144509,
+			"mid_grass_tufts": 234,
+			"near_grass_tufts": 232,
+			"near_trees": 4,
+			"primitives": 942624.0,
+			"render_scale": 1.0
+		},
+		"roofline": {
+			"draw_calls": 349.0,
+			"far_grass_tufts": 1821,
+			"fine_grass_tufts": 1503,
+			"fps_mean": 49.2670162800118,
+			"mid_grass_tufts": 543,
+			"near_grass_tufts": 584,
+			"near_trees": 4,
+			"primitives": 1248604.0,
+			"render_scale": 1.0
+		}
+	},
+	"material_surface_counts": {
+		"glass": 1,
+		"plant_alpha": 5,
+		"planter_soil": 1,
+		"stone": 2,
+		"wood": 2
+	},
+	"quality": "soft-light-candidate",
+	"renderer": "gl_compatibility"
+}

@@ -1,0 +1,174 @@
+{
+  "wood_floor_deck": {
+    "source": "https://polyhaven.com/a/wood_floor_deck",
+    "license": "CC0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "dimensions": [
+      1799.9999523162842,
+      1799.9999523162842
+    ],
+    "maps": {
+      "Diffuse": {
+        "file": "diffuse.jpg",
+        "sha256": "1b55c67104cf6398ab976ee7fe4f0d0831c8c9808c13ab286dfc1cf0e4fcf2d0",
+        "md5": "c272fb52a326a8724a409bdb33db1ba0",
+        "size": 3804436
+      },
+      "nor_gl": {
+        "file": "nor_gl.jpg",
+        "sha256": "6d452c7511ca6797e9bb6809a1ae054d7448725b966d7d2f85ff139648ddd7ec",
+        "md5": "4c4b56a2db12514e0e96abe57a4f4d03",
+        "size": 3121998
+      },
+      "Rough": {
+        "file": "rough.jpg",
+        "sha256": "5754d2c2a91a288bb257e0fa8c697d97b48472c9fb77c4c7f0ffcc302f3f60a2",
+        "md5": "ff891ac48e0a9db02a665d2ae9bba36a",
+        "size": 658448
+      },
+      "Displacement": {
+        "file": "displacement.jpg",
+        "sha256": "ad618fa392898d17c7fec201afd9539d1213b8f749513b1a0b9ec13c0be33cea",
+        "md5": "6b498dfb70a191483b144b2a41c8cac1",
+        "size": 233901
+      },
+      "AO": {
+        "file": "ao.jpg",
+        "sha256": "7b94640a2bca0f482ae10693ff1082de5f245dbdf3df1ea8f0f2dc8effcc92c1",
+        "md5": "f9d89a98b31d8616f7726702bf30211e",
+        "size": 611114
+      }
+    }
+  },
+  "brown_planks_08": {
+    "source": "https://polyhaven.com/a/brown_planks_08",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions": [
+      1000,
+      1000
+    ],
+    "maps": {
+      "Diffuse": {
+        "file": "diffuse.jpg",
+        "sha256": "b4558fa34195613dfd82cfa4d51f6e07d48f26399d5df6b8ede875402343d6c4",
+        "md5": "60a151bcb48021217ec92bbac2412e7a",
+        "size": 3015260
+      },
+      "nor_gl": {
+        "file": "nor_gl.jpg",
+        "sha256": "931d993ecb73a2bf382e68b4ea80571cdf68e2ce0948f17082b8b94d205cebcb",
+        "md5": "539b68e112d0efe41b6eac43b55e4505",
+        "size": 3092665
+      },
+      "Rough": {
+        "file": "rough.jpg",
+        "sha256": "fb3128ff3f5a8cfe83af866e5a930a03d658ed934c76e880fca9eb2b81cc8753",
+        "md5": "7d451f85d8af24d47efab8fc7c464618",
+        "size": 668281
+      },
+      "Displacement": {
+        "file": "displacement.jpg",
+        "sha256": "d7945ca6e725dd1601fcf55ef396c812b473dd90ff65cf66fad69b3945820a6b",
+        "md5": "f1a37780deb864cce7b408e4a5d7d040",
+        "size": 279555
+      },
+      "AO": {
+        "file": "ao.jpg",
+        "sha256": "f955b0561d5a868c7fc67f5d6dcb540b4d5c85234a0060164ef5d0d20cdb50f8",
+        "md5": "09104620a8c827a0b5f9bcd4926f6337",
+        "size": 12710
+      }
+    }
+  },
+  "rock_wall_14": {
+    "source": "https://polyhaven.com/a/rock_wall_14",
+    "license": "CC0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "dimensions": [
+      1800.0000715255737,
+      1800.0000715255737
+    ],
+    "maps": {
+      "Diffuse": {
+        "file": "diffuse.jpg",
+        "sha256": "fdd5de74512dad2b57cef2dba6caad1fd6df76e3065b62b957eb9190ac7b2028",
+        "md5": "e0d603bd1050d4ce1776ba3b7d60d3dd",
+        "size": 3712411
+      },
+      "nor_gl": {
+        "file": "nor_gl.jpg",
+        "sha256": "14ade9c8ea7fbbadcc28877b94f9fc4567648936fda2c7e77690e5a74b544d56",
+        "md5": "05606fa03d68185cfdc21c68bebd712a",
+        "size": 4186019
+      },
+      "Rough": {
+        "file": "rough.jpg",
+        "sha256": "3b6b4e9a8bef7d183ec0923bde8b140c28484031cd495e7562d1d4dbf12f3795",
+        "md5": "879eb15caf3bc21d8d55b0112a33b03b",
+        "size": 294166
+      },
+      "Displacement": {
+        "file": "displacement.jpg",
+        "sha256": "3e04687e966309a116656b4201dc2c06157f64b4845d26dccfec072594c478ba",
+        "md5": "298451455dd2e5fd19614e3247a9cddd",
+        "size": 330490
+      },
+      "AO": {
+        "file": "ao.jpg",
+        "sha256": "04c95cafa533c3f896b675d006ad79858d3bd971f7484317c6f4dbb2d6af518b",
+        "md5": "e5ba59a8b7e0a9c02ba28e4930ff3526",
+        "size": 693903
+      }
+    }
+  },
+  "rock_01": {
+    "source": "https://polyhaven.com/a/rock_01",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions": [
+      1500,
+      1500
+    ],
+    "maps": {
+      "Diffuse": {
+        "file": "diffuse.jpg",
+        "sha256": "fe9013368539b5604602e64bfa48bef1a2a4c452fcb6894868fb556d0b14501c",
+        "md5": "fd84a894b55e56b17bdfdeec99277f92",
+        "size": 3020379
+      },
+      "nor_gl": {
+        "file": "nor_gl.jpg",
+        "sha256": "70427a2c81f85c0e1ee4a147e273d028c3d0188bad2583f2509d6df9a3d55b89",
+        "md5": "1b75b6018dcaa4a6335b9a9b70352651",
+        "size": 2989093
+      },
+      "Rough": {
+        "file": "rough.jpg",
+        "sha256": "e98b9c8ffb35513bd7b36a8730bf9745d05325376a85fae87ebf56a7c071a123",
+        "md5": "d524d822733ce9958a74ef89285ca99b",
+        "size": 383709
+      },
+      "Displacement": {
+        "file": "displacement.jpg",
+        "sha256": "9083e0d7b67c493f4bc092df332667189e979dcf7fc6aa218f5366ee9a2770ca",
+        "md5": "9147e3b6a93d7cfa584d1e87819fe036",
+        "size": 239516
+      },
+      "AO": {
+        "file": "ao.jpg",
+        "sha256": "325310f01d860786f8b984082286933c8198639ed8fbe0eaea1c83cd07411466",
+        "md5": "4d281da6775b88e60e277a4acf53e837",
+        "size": 429977
+      }
+    }
+  }
+}

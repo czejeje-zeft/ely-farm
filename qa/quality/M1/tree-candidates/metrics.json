@@ -1,0 +1,78 @@
+{
+	"broadleaf-detail": {
+		"bounds_m": [
+			2.9163875579834,
+			4.55674076080322,
+			4.29004573822021
+		],
+		"height_m": 4.55674076080322
+	},
+	"broadleaf-detail-canopy.png": {
+		"format": 5,
+		"height": 720,
+		"primitives": 1591758,
+		"width": 960
+	},
+	"broadleaf-detail-three-quarter.png": {
+		"format": 5,
+		"height": 720,
+		"primitives": 1193821,
+		"width": 960
+	},
+	"broadleaf-detail-trunk.png": {
+		"format": 5,
+		"height": 720,
+		"primitives": 1591758,
+		"width": 960
+	},
+	"broadleaf-mid": {
+		"bounds_m": [
+			2.9076247215271,
+			4.55026006698608,
+			4.23691749572754
+		],
+		"height_m": 4.55026006698608
+	},
+	"broadleaf-mid-canopy.png": {
+		"format": 5,
+		"height": 720,
+		"primitives": 560830,
+		"width": 960
+	},
+	"broadleaf-mid-three-quarter.png": {
+		"format": 5,
+		"height": 720,
+		"primitives": 280420,
+		"width": 960
+	},
+	"broadleaf-mid-trunk.png": {
+		"format": 5,
+		"height": 720,
+		"primitives": 560830,
+		"width": 960
+	},
+	"impostor-0.png": {
+		"format": 5,
+		"height": 720,
+		"primitives": 1095525,
+		"width": 960
+	},
+	"impostor-1.png": {
+		"format": 5,
+		"height": 720,
+		"primitives": 1095525,
+		"width": 960
+	},
+	"impostor-2.png": {
+		"format": 5,
+		"height": 720,
+		"primitives": 1095525,
+		"width": 960
+	},
+	"impostor-3.png": {
+		"format": 5,
+		"height": 720,
+		"primitives": 1095525,
+		"width": 960
+	}
+}

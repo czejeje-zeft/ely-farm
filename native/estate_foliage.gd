@@ -90,6 +90,13 @@ func build(points:Array)->void:
 	var shrubs:Array[Transform3D]=[];var blossoms:Array[Transform3D]=[]
 	var rng:=RandomNumberGenerator.new();rng.seed=62419
 	var serial:=0
+	var soft:bool="--lookdev-soft" in OS.get_cmdline_user_args() or "--lookdev-soft-eco" in OS.get_cmdline_user_args()
+	if soft:
+		for k in range(4):
+			var mat:=card_mats[0].duplicate() as StandardMaterial3D
+			mat.albedo_texture=load("res://assets/generated/tree-candidates/broadleaf-card-"+str(k)+".png")
+			mat.albedo_color=Color("#b2c3b0");mat.alpha_scissor_threshold=.24
+			card_mats.append(mat)
 	for p in points:
 		var cat:String=p["category"]
 		var x:=float(p["x"]);var z:=float(p["y"])
@@ -115,6 +122,18 @@ func build(points:Array)->void:
 			if rng.randf()>.67+noise_density*.26:continue
 			add_card(x+rng.randf_range(-7.5,7.5),z+rng.randf_range(-7.5,7.5),rng.randf_range(10,20),rng.randf_range(3.8,7.2),rng.randf_range(0,TAU),serial%2,false)
 			serial+=1
+	# Dense irregular buffer and understory strictly beyond the canonical estate
+	# boundary. Do not alter housing/plant coordinates or road/river corridor.
+	if soft:
+		for x in range(-20,421,10):
+			for z in [-14,-24,-39]:
+				if x>405:continue
+				if rng.randf()<.83:
+					var h:=rng.randf_range(9,18)
+					var typ:=rng.randi_range(2,5) if rng.randf()<.32 else rng.randi_range(0,1)
+					add_card(x+rng.randf_range(-3.0,3.0),z+rng.randf_range(-2.0,2.0),h,h*rng.randf_range(.31,.48),rng.randf_range(0,TAU),typ,false)
+				if rng.randf()<.38:
+					add_card(x+rng.randf_range(-3.0,3.0),z+rng.randf_range(-2.0,2.0),rng.randf_range(3.0,6.0),rng.randf_range(2.1,3.8),rng.randf_range(0,TAU),rng.randi_range(0,1),false)
 	for key in groups:
 		var group:Dictionary=groups[key]
 		var poses:Array[Transform3D]=[];poses.assign(group["positions"])

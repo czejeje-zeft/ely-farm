@@ -1,0 +1,22 @@
+{
+  "overcast_soil": {
+    "source": "https://polyhaven.com/a/overcast_soil",
+    "license": "CC0",
+    "map": {
+      "file": "overcast_soil.hdr",
+      "md5": "2ce2de5d4e7a31286e249ccec631707b",
+      "sha256": "fca17ff8eb5836bf954deaf3d5b8feb7b42b4aedd614fe88fc4996be6bae21a9",
+      "size": 6502864
+    }
+  },
+  "rainforest_trail": {
+    "source": "https://polyhaven.com/a/rainforest_trail",
+    "license": "CC0",
+    "map": {
+      "file": "rainforest_trail.hdr",
+      "md5": "367d54be2b9e67b600e6c035f602f953",
+      "sha256": "2e90cae8db4d85d50040d4e57bd1448d7ddc29d2f795c902896763fd4011cee0",
+      "size": 7671316
+    }
+  }
+}

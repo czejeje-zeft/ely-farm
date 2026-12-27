@@ -24,8 +24,8 @@ var lookdev_mode:bool=false
 func _ready()->void:
 	var started:=Time.get_ticks_msec()
 	var args:=OS.get_cmdline_user_args()
-	lookdev_mode="--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args
-	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args) else 0
+	lookdev_mode="--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
+	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args) else 0
 	make_loading()
 	geometry=EstateGeometry.new()
 	geometry.quality=GameState.quality
@@ -265,6 +265,8 @@ func courtyard_lookdev()->void:
 	if "--lookdev-probe" in OS.get_cmdline_user_args():tier="forward-probe"
 	if "--lookdev-garage" in OS.get_cmdline_user_args():tier="garage-candidate"
 	if "--lookdev-v9" in OS.get_cmdline_user_args():tier="v9-exterior-candidate"
+	if "--lookdev-soft" in OS.get_cmdline_user_args():tier="soft-forward-probe" if "--lookdev-probe" in OS.get_cmdline_user_args() else "soft-light-candidate"
+	if "--lookdev-soft-eco" in OS.get_cmdline_user_args():tier="soft-light-eco-candidate"
 	var dir:=ProjectSettings.globalize_path("res://../qa/quality/M1/"+tier)
 	DirAccess.make_dir_recursive_absolute(dir)
 	hud.hide();player.set_control(false)

@@ -1,0 +1,14 @@
+{
+  "resource_pack_bytes": 178816039,
+  "entries": 537,
+  "excluded_candidate_matches": [],
+  "required_resources": {
+    "world-plan.json": true,
+    "vegetation-mask": true,
+    "ground-contact": true,
+    "home.glb": true,
+    "estate.gd": true
+  },
+  "headless_packed_game_world_smoke": "PASS",
+  "note": "Windows resource pack verification, not Android APK size or physical device benchmark"
+}

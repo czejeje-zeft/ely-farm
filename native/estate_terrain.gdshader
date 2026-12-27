@@ -11,6 +11,8 @@ uniform sampler2D sparse_normal : hint_normal, repeat_enable, filter_linear_mipm
 uniform sampler2D leafy_detail : source_color, repeat_enable, filter_linear_mipmap;
 uniform sampler2D shade_map : filter_linear_mipmap;
 uniform sampler2D bed_mask : filter_linear_mipmap;
+uniform sampler2D contact_map : filter_linear_mipmap;
+uniform float contact_strength=0.0;
 uniform sampler2D moss_detail : source_color, repeat_enable, filter_linear_mipmap;
 uniform sampler2D moss_normal : hint_normal, repeat_enable, filter_linear_mipmap;
 uniform sampler2D moss_rough : repeat_enable, filter_linear_mipmap;
@@ -70,7 +72,7 @@ void fragment(){
     vec3 base=mix(macro,macro*vec3(.51,.50,.51),green*.7);
     base=mix(base,earth,planted_bed*.88);
     float canopy=texture(shade_map,uv).r;
-    ALBEDO=mix(base,micro*broad,blend*.94)*(1.0-canopy*.53);
+    ALBEDO=mix(base,micro*broad,blend*.94)*(1.0-canopy*.53)*(1.0-texture(contact_map,uv).r*contact_strength);
     vec3 gn=mix(texture(grass_normal,p*.7142857).rgb,texture(sparse_normal,p*.5).rgb,patch*.5);
     gn=mix(gn,texture(moss_normal,p/2.1).rgb,clamp(moss_mix,0.0,.76));
     NORMAL_MAP=mix(vec3(.5,.5,1.0),mix(texture(earth_normal,p/2.3).rgb,gn,green),blend*.72);
