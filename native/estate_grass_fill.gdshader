@@ -9,7 +9,8 @@ void vertex(){
     VERTEX.x+=wind*UV.y*UV.y;
 }
 void fragment(){
-    vec3 root=vec3(.17,.26,.063);
-    vec3 tip=vec3(.32,.43,.131);
+    vec3 root=vec3(.15,.235,.060);
+    vec3 tip=vec3(.30,.395,.13);
+    if(!OUTPUT_IS_SRGB){root=pow(root,vec3(2.2));tip=pow(tip,vec3(2.2));}
     ALBEDO=mix(root,tip,sqrt(clamp(UV.y,0.0,1.0)))*UV.x*(1.0-texture(shade_map,world_uv).r*.53);
 }

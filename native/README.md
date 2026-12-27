@@ -34,3 +34,5 @@ Run native project via ElyFarm.cmd. QA arguments save actual GPU screenshots to 
 
 ## M1 look-development candidate (not accepted)
 Run `godot --path native --resolution 1100x500 -- --lookdev-eco` or `godot --path native --resolution 1280x720 -- --lookdev`. Five fixed viewpoints in the real native courtyard; no HUD or settings/save writes; reports under qa/quality/M1. M1 uses original continuous exterior mesh topology (122,750 triangles, unchanged instance placements), native transparent glass with sky reflection fallback and physically scaled matte wood/stone. See qa/quality/ledger.json for failed visual review and next iteration. Do not treat Compatibility Detail as a high-end GPU qualification.
+
+M1 A3 optional `--lookdev-probe --rendering-method forward_plus` produces a single real Forward+ scene; Intel UHD probe ~15.94 FPS, so not default or performance pass. `--lookdev-garage` shows existing garage candidate at canonical footprint for individual review only; candidate failed, is not used in normal game. Verified vegetation alpha masks, actual small vertex displacement on M1 ground patch, and fixed native views are in ledger.

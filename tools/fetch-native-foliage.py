@@ -45,4 +45,7 @@ for name,alpha_key,author in [('island_tree_02','leaves_alpha','Rob Tuytel and R
             material['alphaMode']='MASK';material['alphaCutoff']=.35
     (folder/'masked.gltf').write_text(json.dumps(d),encoding='utf-8')
     manifest[name]={'author':author,'license':'CC0','source':'https://polyhaven.com/a/'+name,'files':{name+'_1k.gltf':gltf['md5'],**{k:v['md5'] for k,v in gltf['include'].items()},'alpha.png':alpha['md5']}}
+# Far LOD crop from the official Grass Medium 01 alpha atlas, separate UVs.
+atlas=cache/'grass_medium_01'/'textures'/'grass_medium_01_diff_1k.png'
+Image.open(atlas).convert('RGBA').crop((190,772,515,910)).save(out/'grass-far.png')
 (out/'sources.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')

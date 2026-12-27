@@ -1,0 +1,50 @@
+{
+  "flower_gazania": {
+    "source": "https://polyhaven.com/a/flower_gazania",
+    "authors": {
+      "James Ray Cock": "modeling",
+      "Jenelle van Heerden": "Photography"
+    },
+    "license": "CC0",
+    "diffuse_md5": "617b04076469b00d231225d565f520f4",
+    "alpha_md5": "72a02f7f5a2c73e5d61e8f0b22fb3473",
+    "derived_sha256": "2d271748c89d1e48e1bac9fd21f638b98d4f7c942a7eba48cda027b7db7a1c9e",
+    "bytes": 936864
+  },
+  "flower_ursinia": {
+    "source": "https://polyhaven.com/a/flower_ursinia",
+    "authors": {
+      "Jenelle van Heerden": "photography",
+      "Rico Cilliers": "modeling"
+    },
+    "license": "CC0",
+    "diffuse_md5": "4317f9c3b79a7fa55450f1af82330ec9",
+    "alpha_md5": "0d18365ea414162ef9320d3b0e62abb7",
+    "derived_sha256": "8b841dcd343c619b968bf75bda375058f5082d8b3fb946cb3b9d6ebd94bc8e6d",
+    "bytes": 845678
+  },
+  "nettle_plant": {
+    "source": "https://polyhaven.com/a/nettle_plant",
+    "authors": {
+      "Rob Tuytel": "Photography",
+      "Rico Cilliers": "modeling"
+    },
+    "license": "CC0",
+    "diffuse_md5": "efa546b37e9a8669b214b1fea1422892",
+    "alpha_md5": "57a0ce5b6285f558786511ccff178aa1",
+    "derived_sha256": "b94f16fb7b1f999c370b638dada7873763654dd23dcf9f993fa3988c4c5aa118",
+    "bytes": 842477
+  },
+  "fern_02": {
+    "source": "https://polyhaven.com/a/fern_02",
+    "authors": {
+      "Rob Tuytel": "scanning",
+      "Rico Cilliers": "modeling"
+    },
+    "license": "CC0",
+    "diffuse_md5": "82c18a6cfd5ae91c37c0e078f591181c",
+    "alpha_md5": "1421e5e36946c23a7ddcc907de89025c",
+    "derived_sha256": "904d187bae8a445ed633a12b1bd78162dc06265c2887bb447d18de32236c6367",
+    "bytes": 786796
+  }
+}

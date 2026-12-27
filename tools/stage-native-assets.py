@@ -113,6 +113,11 @@ for name in ['home','greenhouse','farm','cow','sheep','duck','hen','goose','turk
     (models/(name+'.glb')).write_bytes(result)
     (models/(name+'-instances.json')).write_text(json.dumps(groups,separators=(',',':')),encoding='utf-8')
     print('Preserved GPU instance transforms:',name,sum(map(len,groups.values())))
+# Archive source garage is an individual M1 candidate; canonical base stays 12×8 m.
+garage_source=root/'dist/models/upgrade/garage_private_13x9_v2_1024px.glb'
+garage_target=models/'garage-lookdev.glb'
+if not garage_target.exists() or hashlib.sha256(garage_source.read_bytes()).digest()!=hashlib.sha256(garage_target.read_bytes()).digest():
+    shutil.copyfile(garage_source,garage_target)
 for name,source in {
     'ground-real.jpg':root/'dist/ground-real.jpg','denah.png':root/'dist/denah.png','sky.hdr':root/'dist/textures/sky.hdr',
     'surround.jpg':root/'dist/textures/surround_diff.jpg',
@@ -181,9 +186,28 @@ for key in ['flower2','fern']:
             if 'nor_gl' in name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
             if name.endswith('.png'):t=t.replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
             imp.write_text(t,encoding='utf-8')
-for name in ['tree-near.glb','grass-near.glb','grass-mid.glb','sources.json','lod-report.json']:
+for name in ['tree-near.glb','grass-near.glb','grass-mid.glb','grass-far.png','sources.json','lod-report.json']:
     source=root/'assets/source-foliage'/name
     target=foliage/name
     assert source.exists(),source
     if not target.exists() or hashlib.sha256(target.read_bytes()).digest()!=hashlib.sha256(source.read_bytes()).digest():shutil.copyfile(source,target)
+    if name.endswith('.png'):
+        imp=target.with_suffix(target.suffix+'.import')
+        if imp.exists():
+            old=imp.read_text(encoding='utf-8')
+            t=old.replace('mipmaps/generate=false','mipmaps/generate=true').replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
+            if t!=old:imp.write_text(t,encoding='utf-8')
 print('Vegetation mask plus three native photo-textured foliage LODs, fern and flower source meshes staged.')
+
+# Verified original alpha atlases for actual home garden instances.
+plant_source=root/'assets/source-courtyard-plants';plant_target=out/'courtyard-plants';plant_target.mkdir(exist_ok=True)
+plant_manifest=json.loads((plant_source/'manifest.json').read_text(encoding='utf-8'))
+for asset,meta in plant_manifest.items():
+    source=plant_source/(asset+'.png');target=plant_target/source.name
+    assert hashlib.sha256(source.read_bytes()).hexdigest()==meta['derived_sha256']
+    if not target.exists() or hashlib.sha256(target.read_bytes()).hexdigest()!=meta['derived_sha256']:shutil.copyfile(source,target)
+    imp=target.with_suffix(target.suffix+'.import')
+    if imp.exists():
+        old=imp.read_text(encoding='utf-8')
+        t=old.replace('mipmaps/generate=false','mipmaps/generate=true').replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
+        if t!=old:imp.write_text(t,encoding='utf-8')

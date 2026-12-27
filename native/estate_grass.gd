@@ -61,8 +61,8 @@ func far_impostor()->ArrayMesh:
 	# Distant tuft from the original Grass Medium 01 atlas's full-clump
 	# photographic region. Four triangles, never used at close distance.
 	var st:=SurfaceTool.new();st.begin(Mesh.PRIMITIVE_TRIANGLES)
-	var uv0:=Vector2(190.0/1024.0,772.0/1024.0)
-	var uv1:=Vector2(515.0/1024.0,924.0/1024.0)
+	var uv0:=Vector2.ZERO
+	var uv1:=Vector2.ONE
 	for angle in [0.0,PI*.5]:
 		var side:=Vector3(cos(angle),0,sin(angle))*.31
 		var vertices:=[-side,side,side+Vector3.UP*.14,-side,side+Vector3.UP*.14,-side+Vector3.UP*.14]
@@ -71,8 +71,7 @@ func far_impostor()->ArrayMesh:
 			st.set_uv(texcoords[i]);st.set_normal(Vector3.UP);st.add_vertex(vertices[i])
 	var mesh:=st.commit()
 	var mat:=ShaderMaterial.new();mat.shader=preload("res://estate_grass_blade.gdshader")
-	var photo:=patch.multimesh.mesh.surface_get_material(0) as ShaderMaterial
-	mat.set_shader_parameter("blade_atlas",photo.get_shader_parameter("blade_atlas"))
+	mat.set_shader_parameter("blade_atlas",load("res://assets/generated/foliage/grass-far.png"))
 	mat.set_shader_parameter("blade_height",.14)
 	mat.set_shader_parameter("shade_map",load("res://assets/generated/world/canopy-shade.png"))
 	mesh.surface_set_material(0,mat);return mesh

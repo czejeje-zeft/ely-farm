@@ -26,5 +26,16 @@
     "asset": "grass-mid",
     "triangles": 188,
     "error": 0.014843138866126537
+  },
+  {
+    "asset": "grass-far",
+    "source": "grass_medium_01 1k diffuse + verified alpha atlas",
+    "crop_xyxy": [
+      190,
+      772,
+      515,
+      910
+    ],
+    "triangles_per_cross_card": 4
   }
 ]

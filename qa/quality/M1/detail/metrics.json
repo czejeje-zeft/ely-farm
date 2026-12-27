@@ -48,66 +48,68 @@
 	],
 	"frames": {
 		"approach": {
-			"draw_calls": 504.0,
+			"draw_calls": 523.0,
 			"far_grass_tufts": 1078,
 			"fine_grass_tufts": 1100,
-			"fps_mean": 34.199804377119,
+			"fps_mean": 29.6174803685468,
 			"mid_grass_tufts": 620,
 			"near_grass_tufts": 900,
 			"near_trees": 4,
-			"primitives": 2884542.0,
+			"primitives": 3005530.0,
 			"render_scale": 1.0
 		},
 		"courtyard": {
-			"draw_calls": 449.0,
+			"draw_calls": 466.0,
 			"far_grass_tufts": 1278,
 			"fine_grass_tufts": 1100,
-			"fps_mean": 40.1238310590551,
+			"fps_mean": 34.3131648175683,
 			"mid_grass_tufts": 620,
 			"near_grass_tufts": 729,
 			"near_trees": 4,
-			"primitives": 1855452.0,
+			"primitives": 1976436.0,
 			"render_scale": 1.0
 		},
 		"garden-macro": {
-			"draw_calls": 481.0,
+			"draw_calls": 499.0,
 			"far_grass_tufts": 1329,
 			"fine_grass_tufts": 1100,
-			"fps_mean": 38.4348640089101,
+			"fps_mean": 33.7386975363253,
 			"mid_grass_tufts": 620,
 			"near_grass_tufts": 758,
 			"near_trees": 4,
-			"primitives": 2383596.0,
+			"primitives": 2504582.0,
 			"render_scale": 1.0
 		},
 		"glazing": {
-			"draw_calls": 427.0,
+			"draw_calls": 446.0,
 			"far_grass_tufts": 1045,
 			"fine_grass_tufts": 1100,
-			"fps_mean": 36.7811131436082,
+			"fps_mean": 32.6253156499289,
 			"mid_grass_tufts": 575,
 			"near_grass_tufts": 900,
 			"near_trees": 4,
-			"primitives": 1893150.0,
+			"primitives": 2014138.0,
 			"render_scale": 1.0
 		},
 		"roofline": {
-			"draw_calls": 461.0,
+			"draw_calls": 479.0,
 			"far_grass_tufts": 1275,
 			"fine_grass_tufts": 1100,
-			"fps_mean": 38.4066530564868,
+			"fps_mean": 33.2479968081923,
 			"mid_grass_tufts": 620,
 			"near_grass_tufts": 900,
 			"near_trees": 4,
-			"primitives": 2149738.0,
+			"primitives": 2270724.0,
 			"render_scale": 1.0
 		}
 	},
 	"material_surface_counts": {
 		"glass": 1,
+		"plant_alpha": 5,
+		"planter_soil": 1,
 		"stone": 2,
 		"wood": 2
 	},
 	"quality": "detail",
-	"renderer": "GL Compatibility"
+	"renderer": "gl_compatibility"
 }

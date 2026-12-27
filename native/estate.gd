@@ -24,8 +24,8 @@ var lookdev_mode:bool=false
 func _ready()->void:
 	var started:=Time.get_ticks_msec()
 	var args:=OS.get_cmdline_user_args()
-	lookdev_mode="--lookdev" in args or "--lookdev-eco" in args
-	if lookdev_mode:GameState.quality=2 if "--lookdev" in args else 0
+	lookdev_mode="--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args
+	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args) else 0
 	make_loading()
 	geometry=EstateGeometry.new()
 	geometry.quality=GameState.quality
@@ -52,6 +52,8 @@ func _ready()->void:
 	if "--world-smoke" in args:
 		assert(geometry.roots.size()==3)
 		assert(geometry.material_audit["glass"]>0)
+		assert(geometry.material_audit["plant_alpha"]==5 and geometry.material_audit["planter_soil"]==1)
+		assert(geometry.courtyard_relief!=null)
 		var instances:=0
 		for b in geometry.static_parts:
 			if b.get_meta("group","") in ["home","greenhouse","farm"]:instances+=b.multimesh.instance_count
@@ -176,6 +178,7 @@ func apply_quality()->void:
 	Engine.max_fps=30 if GameState.quality==0 else 60
 	geometry.quality=GameState.quality
 	geometry.sun.shadow_enabled=GameState.quality>=2
+	if geometry.courtyard_relief:geometry.courtyard_relief.set_shader_parameter("relief_strength",.025 if GameState.quality>=2 else .012)
 	for batch in geometry.static_parts:
 		var group:String=batch.get_meta("group","")
 		var distance:float=85.0 if group=="greenhouse" else (100.0 if group=="home" else 90.0)
@@ -252,6 +255,9 @@ func world_qa()->void:
 # Quality stays fixed; HUD off to show the render clearly. No settings/save writes.
 func courtyard_lookdev()->void:
 	var tier:="detail" if GameState.quality==2 else "eco"
+	var renderer:=RenderingServer.get_current_rendering_method()
+	if "--lookdev-probe" in OS.get_cmdline_user_args():tier="forward-probe"
+	if "--lookdev-garage" in OS.get_cmdline_user_args():tier="garage-candidate"
 	var dir:=ProjectSettings.globalize_path("res://../qa/quality/M1/"+tier)
 	DirAccess.make_dir_recursive_absolute(dir)
 	hud.hide();player.set_control(false)
@@ -264,6 +270,9 @@ func courtyard_lookdev()->void:
 		["garden-macro",116.0,50.6,.34,121.0,46.0,.21],
 		["roofline",113.0,43.0,5.2,128.0,31.0,2.4]
 	]
+	if "--lookdev-probe" in OS.get_cmdline_user_args():points.resize(1)
+	if "--lookdev-garage" in OS.get_cmdline_user_args():
+		points=[["garage-approach",125.0,60.0,1.68,136.0,54.0,1.6],["garage-door-and-detail",137.0,62.0,1.68,136.0,54.0,1.7],["garage-roofline",142.0,62.0,4.6,136.0,54.0,2.1]]
 	var metrics:Dictionary={}
 	for p in points:
 		player.position=geometry.v(p[1],p[2],.08);player.velocity=Vector3.ZERO
@@ -271,6 +280,6 @@ func courtyard_lookdev()->void:
 		camera.position=geometry.v(p[1],p[2],p[3]);camera.look_at(geometry.v(p[4],p[5],p[6]))
 		await capture_world_frame(dir,p[0],metrics)
 	var f:=FileAccess.open(dir+"/metrics.json",FileAccess.WRITE)
-	if f:f.store_string(JSON.stringify({"quality":tier,"renderer":"GL Compatibility","material_surface_counts":geometry.material_audit,"fixed_viewpoints":points,"frames":metrics},"\t"))
+	if f:f.store_string(JSON.stringify({"quality":tier,"renderer":renderer,"material_surface_counts":geometry.material_audit,"fixed_viewpoints":points,"frames":metrics},"\t"))
 	print("M1_LOOKDEV_CAPTURED ",tier,"; actual visual review required")
 	get_tree().quit(0)

@@ -1,0 +1,73 @@
+{
+	"fixed_viewpoints": [
+		[
+			"garage-approach",
+			125.0,
+			60.0,
+			1.68,
+			136.0,
+			54.0,
+			1.6
+		],
+		[
+			"garage-door-and-detail",
+			137.0,
+			62.0,
+			1.68,
+			136.0,
+			54.0,
+			1.7
+		],
+		[
+			"garage-roofline",
+			142.0,
+			62.0,
+			4.6,
+			136.0,
+			54.0,
+			2.1
+		]
+	],
+	"frames": {
+		"garage-approach": {
+			"draw_calls": 534.0,
+			"far_grass_tufts": 653,
+			"fine_grass_tufts": 1100,
+			"fps_mean": 46.6879079355956,
+			"mid_grass_tufts": 458,
+			"near_grass_tufts": 900,
+			"near_trees": 4,
+			"primitives": 1857676.0,
+			"render_scale": 1.0
+		},
+		"garage-door-and-detail": {
+			"draw_calls": 514.0,
+			"far_grass_tufts": 622,
+			"fine_grass_tufts": 810,
+			"fps_mean": 44.9859194072255,
+			"mid_grass_tufts": 257,
+			"near_grass_tufts": 386,
+			"near_trees": 3,
+			"primitives": 2169793.0,
+			"render_scale": 1.0
+		},
+		"garage-roofline": {
+			"draw_calls": 512.0,
+			"far_grass_tufts": 464,
+			"fine_grass_tufts": 1084,
+			"fps_mean": 47.3101548619069,
+			"mid_grass_tufts": 208,
+			"near_grass_tufts": 540,
+			"near_trees": 3,
+			"primitives": 1783869.0,
+			"render_scale": 1.0
+		}
+	},
+	"material_surface_counts": {
+		"glass": 2,
+		"stone": 2,
+		"wood": 4
+	},
+	"quality": "garage-candidate",
+	"renderer": "gl_compatibility"
+}

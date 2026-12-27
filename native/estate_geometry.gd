@@ -13,7 +13,8 @@ var crop_batches:Array[MultiMeshInstance3D]=[]
 var source_counts:Dictionary={}
 var foliage:EstateFoliage
 var static_parts:Array[Node3D]=[]
-var material_audit:Dictionary={"glass":0,"wood":0,"stone":0}
+var courtyard_relief:ShaderMaterial
+var material_audit:Dictionary={"glass":0,"wood":0,"stone":0,"plant_alpha":0,"planter_soil":0}
 
 func v(x:float,z:float,y:float=0.0)->Vector3:
 	return Vector3(x-200.0,y,z-125.0)
@@ -87,6 +88,16 @@ func setup_environment()->void:
 	sky.sky_material=sky_mat;env.sky=sky;env.background_mode=Environment.BG_SKY
 	env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR;env.ambient_light_color=Color("#ccdbe1");env.ambient_light_energy=.35
 	env.tonemap_mode=Environment.TONE_MAPPER_FILMIC
+	# Only capable native Forward+ renders true screen-space AO/indirect light.
+	# Compatibility default retains inexpensive baked ground contact shading.
+	if RenderingServer.get_current_rendering_method()=="forward_plus" and quality>=2:
+		env.ambient_light_source=Environment.AMBIENT_SOURCE_SKY
+		env.ambient_light_energy=.72
+		env.ssao_enabled=true;env.ssao_radius=1.0;env.ssao_intensity=1.5
+		env.ssil_enabled=true;env.ssil_radius=1.5;env.ssil_intensity=.5
+		env.glow_enabled=true;env.glow_bloom=.035
+		print("M1_FORWARD_RENDERER active SSAO, SSIL and environment sky")
+
 	env.fog_enabled=true;env.fog_light_color=Color("#cbdad6");env.fog_density=.00018;env.fog_sky_affect=0.0
 	var node:=WorldEnvironment.new();node.environment=env;add_child(node)
 	sun=DirectionalLight3D.new();sun.rotation_degrees=Vector3(-43,-35,0);sun.light_color=Color("#fff0d8");sun.light_energy=.70
@@ -97,7 +108,19 @@ func build_terrain()->void:
 	ground.shader=preload("res://estate_terrain.gdshader")
 	var texs:Dictionary={"ground_macro":WM+"ground-real.jpg","grass_detail":BASE+"terrain/lawn_v5_diff.jpg","grass_normal":BASE+"terrain/lawn_v5_normal.jpg","earth_detail":BASE+"terrain-scans/mud_forest/diffuse.jpg","earth_normal":BASE+"terrain-scans/mud_forest/nor_gl.jpg","earth_rough":BASE+"terrain-scans/mud_forest/rough.jpg","sparse_detail":BASE+"terrain-scans/sparse_grass/diffuse.jpg","sparse_normal":BASE+"terrain-scans/sparse_grass/nor_gl.jpg","leafy_detail":BASE+"terrain-scans/leafy_grass/diffuse.jpg","shade_map":WM+"canopy-shade.png"}
 	for k in texs:ground.set_shader_parameter(k,load(texs[k]))
-	plane_rect(0,0,400,250,.04,ground).name="Rev07_400x250"
+	# Split the 400x250 canonical surface without any overlaps or gaps.
+	# A denser M1 courtyard patch samples real height maps at vertices;
+	# the flat collision surface remains within a few centimetres of it.
+	for region in [[0,0,400,16],[0,16,108,50],[146,16,254,50],[0,66,400,184]]:
+		plane_rect(region[0],region[1],region[2],region[3],.04,ground)
+	courtyard_relief=ground.duplicate() as ShaderMaterial
+	courtyard_relief.set_shader_parameter("grass_height",load(BASE+"terrain-scans/leafy_grass/displacement.jpg"))
+	courtyard_relief.set_shader_parameter("earth_height",load(BASE+"terrain-scans/mud_forest/displacement.jpg"))
+	courtyard_relief.set_shader_parameter("relief_center",Vector2(127.0-200.0,41.0-125.0))
+	courtyard_relief.set_shader_parameter("relief_half_size",Vector2(19.0,25.0))
+	courtyard_relief.set_shader_parameter("relief_strength",.025 if quality>=2 else .012)
+	var tile:=plane_rect(108,16,38,50,.04,courtyard_relief)
+	tile.name="Rev07_M1_CourtyardRelief";(tile.mesh as PlaneMesh).subdivide_width=95;(tile.mesh as PlaneMesh).subdivide_depth=125
 	collider(-10,-10,438,270,.26,-.22)
 	var outside:=make_mat(Color("#c4d0a6"));outside.albedo_texture=load(WM+"surround.jpg");outside.uv1_scale=Vector3(9,9,1);outside.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	plane_rect(-650,-500,650,1250,-.10,outside)
@@ -131,7 +154,7 @@ func load_scene_model(n:String)->Node3D:
 	var packed:PackedScene=load(path)
 	if packed==null:return null
 	var model:=packed.instantiate() as Node3D
-	if n=="home":adapt_house_materials(model)
+	if n in ["home","garage-lookdev"]:adapt_house_materials(model)
 	var instance_path:=WM+"models/"+n+"-instances.json"
 	if FileAccess.file_exists(instance_path):
 		var groups:Dictionary=read_data(instance_path)
@@ -171,7 +194,7 @@ func adapt_house_materials(model:Node3D)->void:
 			var original:Material=mesh.surface_get_material(i)
 			if not original is StandardMaterial3D:continue
 			var label:=original.resource_name.to_lower()
-			if "architectural glass" in label:
+			if "architectural glass" in label or "architectural glazing" in label:
 				var glazing:=ShaderMaterial.new()
 				glazing.resource_name="ElyFarm Native Glazing M1"
 				glazing.shader=preload("res://estate_glazing.gdshader")
@@ -191,6 +214,29 @@ func adapt_house_materials(model:Node3D)->void:
 				stone.uv1_triplanar=true;stone.uv1_world_triplanar=true;stone.uv1_triplanar_sharpness=10.0
 				stone.uv1_scale=Vector3(.75,.75,.75);stone.uv1_offset=Vector3.ZERO;stone.normal_scale=.45
 				mesh.surface_set_material(i,stone);material_audit["stone"]+=1
+			elif "flower" in label or "fern source" in label or "shrub source" in label:
+				var foliage_mat:=original.duplicate() as StandardMaterial3D
+				var atlas:=""
+				if "flower2" in label:atlas="flower_gazania"
+				elif "flower3" in label:atlas="flower_ursinia"
+				elif "fern source" in label:atlas="fern_02"
+				elif "shrub source" in label:atlas="nettle_plant"
+				if not atlas.is_empty():
+					foliage_mat.albedo_texture=load(BASE+"courtyard-plants/"+atlas+".png")
+				foliage_mat.transparency=BaseMaterial3D.TRANSPARENCY_ALPHA_SCISSOR
+				foliage_mat.alpha_scissor_threshold=.36
+				foliage_mat.cull_mode=BaseMaterial3D.CULL_DISABLED
+				foliage_mat.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
+				foliage_mat.albedo_color=Color(.81,.86,.76)
+				foliage_mat.roughness=.92;foliage_mat.metallic_specular=.15;foliage_mat.normal_scale=.42
+				mesh.surface_set_material(i,foliage_mat);material_audit["plant_alpha"]+=1
+			elif "dark moist tropical soil" in label:
+				var soil:=original.duplicate() as StandardMaterial3D
+				soil.albedo_texture=load(BASE+"terrain-scans/mud_forest/diffuse.jpg")
+				soil.normal_enabled=true;soil.normal_texture=load(BASE+"terrain-scans/mud_forest/nor_gl.jpg");soil.normal_scale=.44
+				soil.roughness=.94;soil.metallic_specular=.1
+				soil.uv1_world_triplanar=true;soil.uv1_triplanar=true;soil.uv1_scale=Vector3(.44,.44,.44);soil.uv1_offset=Vector3.ZERO
+				mesh.surface_set_material(i,soil);material_audit["planter_soil"]+=1
 	print("M1_HOUSE_MATERIAL_AUDIT ",JSON.stringify(material_audit))
 
 func build_architecture_collisions()->void:
@@ -206,10 +252,17 @@ func build_architecture_collisions()->void:
 	 [267,137,10,6,2.6],[242,190,5,3,2.25],[287,192,8,6,2.8],[327,192,6,5,2.8],[352,173,7,7,2.8],[362,173,6,7,2.8]
 	]
 	for r in rects:collider(r[0],r[1],r[2],r[3],r[4],.04)
-	# Small detached garage, not in original detailed farm group, preserve footprint.
-	var wall:=make_mat(Color("#807468"));var roof:=make_mat(Color("#3f3b34"))
-	box_visual(130,50,12,8,2.8,.04,wall)
-	box_visual(129.7,49.7,12.6,8.6,.24,2.84,roof)
+	# Garage remains a preview-only M1 candidate until inspected. Source base
+	# nominal 13×9 m is scaled to the canonical 12×8 m footprint; eaves overhang.
+	if "--lookdev-garage" in OS.get_cmdline_user_args():
+		var garage:=load_scene_model("garage-lookdev")
+		if garage:
+			garage.position=v(136,54,.04);garage.scale=Vector3(12.0/13.0,.80,8.0/9.0)
+			garage.name="M1_GarageCandidate";add_child(garage)
+	else:
+		var wall:=make_mat(Color("#807468"));var roof:=make_mat(Color("#3f3b34"))
+		box_visual(130,50,12,8,2.8,.04,wall)
+		box_visual(129.7,49.7,12.6,8.6,.24,2.84,roof)
 	# Water pond in duck and goose yards (concept positions).
 	var pond:=make_mat(Color("#4a8586"),.3)
 	plane_rect(288,201,24,12,.09,pond)

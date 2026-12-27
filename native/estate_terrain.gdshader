@@ -10,8 +10,26 @@ uniform sampler2D sparse_detail : source_color, repeat_enable, filter_linear_mip
 uniform sampler2D sparse_normal : hint_normal, repeat_enable, filter_linear_mipmap;
 uniform sampler2D leafy_detail : source_color, repeat_enable, filter_linear_mipmap;
 uniform sampler2D shade_map : filter_linear_mipmap;
+uniform sampler2D grass_height : repeat_enable, filter_linear_mipmap;
+uniform sampler2D earth_height : repeat_enable, filter_linear_mipmap;
+uniform vec2 relief_center=vec2(0.0);
+uniform vec2 relief_half_size=vec2(1.0);
+uniform float relief_strength=0.0;
 varying vec3 world_pos;
-void vertex(){world_pos=(MODEL_MATRIX*vec4(VERTEX,1.0)).xyz;}
+void vertex(){
+    world_pos=(MODEL_MATRIX*vec4(VERTEX,1.0)).xyz;
+    if(relief_strength>0.0){
+        vec2 p=world_pos.xz;
+        vec2 uv=clamp((p+vec2(200.0,125.0))/vec2(400.0,250.0),vec2(0.0),vec2(1.0));
+        vec3 macro=textureLod(ground_macro,uv,0.0).rgb;
+        float vegetation=smoothstep(-.015,.043,macro.g-macro.r);
+        float h=mix(textureLod(earth_height,p/2.3,0.0).r,textureLod(grass_height,p*.5,0.0).r,vegetation);
+        vec2 edge=relief_half_size-abs(p-relief_center);
+        float taper=smoothstep(0.0,1.3,min(edge.x,edge.y));
+        VERTEX.y += h*relief_strength*taper;
+        world_pos=(MODEL_MATRIX*vec4(VERTEX,1.0)).xyz;
+    }
+}
 void fragment(){
     vec2 p=world_pos.xz;
     vec2 uv=clamp((p+vec2(200.0,125.0))/vec2(400.0,250.0),vec2(0.0),vec2(1.0));
@@ -24,9 +42,11 @@ void fragment(){
     vec3 grass=texture(leafy_detail,p*.5).rgb;
     vec3 sparse=texture(sparse_detail,p*.5).rgb;
     vec3 lawn=texture(grass_detail,p*.8).rgb;
-    vec3 turf=mix(lawn,grass,.15+patch*.11);
+    vec3 turf=mix(lawn,grass,.20+patch*.12);
     turf=mix(turf,sparse,smoothstep(.78,.99,patch)*.15);
-    turf*=vec3(.72,.77,.65);
+    turf*=vec3(.75,.76,.69);
+    float neutral=dot(turf,vec3(.2126,.7152,.0722));
+    turf=mix(turf,vec3(neutral),.10);
     vec3 earth=texture(earth_detail,p/2.3).rgb;
     vec3 micro=mix(earth,turf,green);
     float broad=clamp(dot(macro,vec3(.2126,.7152,.0722))/.15,.78,1.12);
