@@ -75,6 +75,7 @@ world=out/'world';world.mkdir(exist_ok=True)
 models=world/'models';models.mkdir(exist_ok=True)
 for name in ['home','greenhouse','farm','cow','sheep','duck','hen','goose','turkey','tractor','banana','bamboo','palm','corn']:
     source=root/'dist/models/preview-candidate'/(name+'.glb')
+    if name=='home' and (root/'assets/source-architecture/home-courtyard.glb').exists():source=root/'assets/source-architecture/home-courtyard.glb'
     raw_glb=source.read_bytes()
     js_len=struct.unpack_from('<I',raw_glb,12)[0]
     doc=json.loads(raw_glb[20:20+js_len])

@@ -31,3 +31,6 @@ Outdoor exploration prototype, not a finished simulation or accepted hyperrealis
     godot --path native --resolution 1100x500 -- --world-qa
 
 Run native project via ElyFarm.cmd. QA arguments save actual GPU screenshots to qa/native-world or qa/native-lab. Android package com.elyfarm.game is distinct from the older lab APK.
+
+## M1 look-development candidate (not accepted)
+Run `godot --path native --resolution 1100x500 -- --lookdev-eco` or `godot --path native --resolution 1280x720 -- --lookdev`. Five fixed viewpoints in the real native courtyard; no HUD or settings/save writes; reports under qa/quality/M1. M1 uses original continuous exterior mesh topology (122,750 triangles, unchanged instance placements), native transparent glass with sky reflection fallback and physically scaled matte wood/stone. See qa/quality/ledger.json for failed visual review and next iteration. Do not treat Compatibility Detail as a high-end GPU qualification.

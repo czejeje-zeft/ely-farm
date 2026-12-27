@@ -1,0 +1,115 @@
+{
+  "source": "dist/models/v5/home.glb",
+  "reference": "dist/models/preview-candidate/home.glb",
+  "purpose": "Restore exactly original continuous shell topology, preserve instance transforms; compare native M1 views",
+  "records": [
+    {
+      "mesh": 0,
+      "before": 2728,
+      "after": 420,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 1,
+      "before": 4504,
+      "after": 472,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 2,
+      "before": 5608,
+      "after": 601,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 3,
+      "before": 3308,
+      "after": 492,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 4,
+      "before": 360,
+      "after": 256,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 5,
+      "before": 8929,
+      "after": 1493,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 6,
+      "before": 122750,
+      "after": 122750,
+      "continuous_shell": true
+    },
+    {
+      "mesh": 7,
+      "before": 4108,
+      "after": 704,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 8,
+      "before": 416,
+      "after": 195,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 9,
+      "before": 10631,
+      "after": 1383,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 10,
+      "before": 5896,
+      "after": 904,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 11,
+      "before": 2384,
+      "after": 546,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 12,
+      "before": 11000,
+      "after": 1644,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 13,
+      "before": 10996,
+      "after": 1546,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 14,
+      "before": 5000,
+      "after": 750,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 15,
+      "before": 10589,
+      "after": 1582,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 16,
+      "before": 16548,
+      "after": 2434,
+      "continuous_shell": false
+    },
+    {
+      "mesh": 17,
+      "before": 8994,
+      "after": 1344,
+      "continuous_shell": false
+    }
+  ]
+}

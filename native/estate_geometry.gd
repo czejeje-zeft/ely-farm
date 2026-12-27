@@ -13,6 +13,7 @@ var crop_batches:Array[MultiMeshInstance3D]=[]
 var source_counts:Dictionary={}
 var foliage:EstateFoliage
 var static_parts:Array[Node3D]=[]
+var material_audit:Dictionary={"glass":0,"wood":0,"stone":0}
 
 func v(x:float,z:float,y:float=0.0)->Vector3:
 	return Vector3(x-200.0,y,z-125.0)
@@ -82,13 +83,13 @@ func setup_environment()->void:
 	var env:=Environment.new()
 	var sky:=Sky.new();sky.radiance_size=Sky.RADIANCE_SIZE_128
 	var sky_mat:=PanoramaSkyMaterial.new()
-	sky_mat.panorama=load(WM+"sky.hdr");sky_mat.energy_multiplier=.77
+	sky_mat.panorama=load(WM+"sky.hdr");sky_mat.energy_multiplier=1.15
 	sky.sky_material=sky_mat;env.sky=sky;env.background_mode=Environment.BG_SKY
 	env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR;env.ambient_light_color=Color("#ccdbe1");env.ambient_light_energy=.35
 	env.tonemap_mode=Environment.TONE_MAPPER_FILMIC
 	env.fog_enabled=true;env.fog_light_color=Color("#cbdad6");env.fog_density=.00018;env.fog_sky_affect=0.0
 	var node:=WorldEnvironment.new();node.environment=env;add_child(node)
-	sun=DirectionalLight3D.new();sun.rotation_degrees=Vector3(-43,-35,0);sun.light_color=Color("#fff0d8");sun.light_energy=.82
+	sun=DirectionalLight3D.new();sun.rotation_degrees=Vector3(-43,-35,0);sun.light_color=Color("#fff0d8");sun.light_energy=.70
 	sun.shadow_enabled=quality>=2;sun.directional_shadow_max_distance=65.0;add_child(sun)
 
 func build_terrain()->void:
@@ -130,6 +131,7 @@ func load_scene_model(n:String)->Node3D:
 	var packed:PackedScene=load(path)
 	if packed==null:return null
 	var model:=packed.instantiate() as Node3D
+	if n=="home":adapt_house_materials(model)
 	var instance_path:=WM+"models/"+n+"-instances.json"
 	if FileAccess.file_exists(instance_path):
 		var groups:Dictionary=read_data(instance_path)
@@ -154,6 +156,42 @@ func load_scene_model(n:String)->Node3D:
 			batch.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 			static_parts.append(batch)
 	return model
+
+func adapt_house_materials(model:Node3D)->void:
+	# glTF transmission is not a reliable real-time material in GL Compatibility.
+	# The archive GLBs remain untouched; replace only named home surfaces.
+	var visited:Dictionary={}
+	var nodes:=model.find_children("*","MeshInstance3D",true,false)
+	if model is MeshInstance3D:nodes.append(model)
+	for node in nodes:
+		var mesh:Mesh=node.mesh
+		if mesh==null or visited.has(mesh.get_instance_id()):continue
+		visited[mesh.get_instance_id()]=true
+		for i in range(mesh.get_surface_count()):
+			var original:Material=mesh.surface_get_material(i)
+			if not original is StandardMaterial3D:continue
+			var label:=original.resource_name.to_lower()
+			if "architectural glass" in label:
+				var glazing:=ShaderMaterial.new()
+				glazing.resource_name="ElyFarm Native Glazing M1"
+				glazing.shader=preload("res://estate_glazing.gdshader")
+				glazing.set_shader_parameter("environment_panorama",load(WM+"sky.hdr"))
+				mesh.surface_set_material(i,glazing);material_audit["glass"]+=1
+			elif "tropical hardwood" in label or "dark hardwood" in label:
+				var wood:=original.duplicate() as StandardMaterial3D
+				wood.albedo_color=Color(.73,.64,.54) if "oiled" in label else Color(.56,.47,.37)
+				wood.roughness=.89;wood.metallic=0.0;wood.metallic_specular=.17;wood.normal_scale=.48
+				wood.roughness_texture=null
+				wood.uv1_triplanar=true;wood.uv1_world_triplanar=true;wood.uv1_triplanar_sharpness=8.0
+				wood.uv1_scale=Vector3(.66,.66,.66);wood.uv1_offset=Vector3.ZERO
+				mesh.surface_set_material(i,wood);material_audit["wood"]+=1
+			elif "fieldstones" in label or "weathered natural grey stone" in label:
+				var stone:=original.duplicate() as StandardMaterial3D
+				stone.albedo_color=Color(.82,.82,.79);stone.roughness=.89
+				stone.uv1_triplanar=true;stone.uv1_world_triplanar=true;stone.uv1_triplanar_sharpness=10.0
+				stone.uv1_scale=Vector3(.75,.75,.75);stone.uv1_offset=Vector3.ZERO;stone.normal_scale=.45
+				mesh.surface_set_material(i,stone);material_audit["stone"]+=1
+	print("M1_HOUSE_MATERIAL_AUDIT ",JSON.stringify(material_audit))
 
 func build_architecture_collisions()->void:
 	# Exact footprints follow existing Rev07 visual geometry. Outdoor free roam:

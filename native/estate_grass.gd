@@ -5,6 +5,8 @@ var quality:int=0
 var patch:MultiMeshInstance3D
 var middle:MultiMeshInstance3D
 var fill:MultiMeshInstance3D
+var far:MultiMeshInstance3D
+var far_count:int=0
 var fill_count:int=0
 var old_pos:=Vector3.INF
 var mask:Image
@@ -18,6 +20,7 @@ func _ready()->void:
 	patch=make_patch(photo_mesh("grass-near",.34,.125),900)
 	middle=make_patch(photo_mesh("grass-mid",.48,.105),620)
 	fill=make_patch(fine_tuft(),1100)
+	far=make_patch(far_impostor(),1800)
 	rebuild()
 
 func make_patch(mesh:ArrayMesh,capacity:int)->MultiMeshInstance3D:
@@ -53,6 +56,26 @@ func photo_mesh(key:String,width:float,height:float)->ArrayMesh:
 		result.surface_set_material(result.get_surface_count()-1,shader_mat)
 	model.free()
 	return result
+
+func far_impostor()->ArrayMesh:
+	# Distant tuft from the original Grass Medium 01 atlas's full-clump
+	# photographic region. Four triangles, never used at close distance.
+	var st:=SurfaceTool.new();st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var uv0:=Vector2(190.0/1024.0,772.0/1024.0)
+	var uv1:=Vector2(515.0/1024.0,924.0/1024.0)
+	for angle in [0.0,PI*.5]:
+		var side:=Vector3(cos(angle),0,sin(angle))*.31
+		var vertices:=[-side,side,side+Vector3.UP*.14,-side,side+Vector3.UP*.14,-side+Vector3.UP*.14]
+		var texcoords:=[Vector2(uv0.x,uv1.y),uv1,Vector2(uv1.x,uv0.y),Vector2(uv0.x,uv1.y),Vector2(uv1.x,uv0.y),uv0]
+		for i in range(6):
+			st.set_uv(texcoords[i]);st.set_normal(Vector3.UP);st.add_vertex(vertices[i])
+	var mesh:=st.commit()
+	var mat:=ShaderMaterial.new();mat.shader=preload("res://estate_grass_blade.gdshader")
+	var photo:=patch.multimesh.mesh.surface_get_material(0) as ShaderMaterial
+	mat.set_shader_parameter("blade_atlas",photo.get_shader_parameter("blade_atlas"))
+	mat.set_shader_parameter("blade_height",.14)
+	mat.set_shader_parameter("shade_map",load("res://assets/generated/world/canopy-shade.png"))
+	mesh.surface_set_material(0,mat);return mesh
 
 func fine_tuft()->ArrayMesh:
 	var rng:=RandomNumberGenerator.new();rng.seed=713
@@ -119,3 +142,4 @@ func rebuild()->void:
 	near_count=populate(patch,.30,0.0,radius,900)
 	middle_count=populate(middle,.53,radius-.16,outer,620)
 	fill_count=populate(fill,.22,0.0,radius+.35,1100)
+	far_count=populate(far,.64,outer-.25,15.5 if quality==0 else 17.5,1800)

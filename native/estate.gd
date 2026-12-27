@@ -19,9 +19,13 @@ var last_hud:float=0.0
 var last_adapt:float=0.0
 var slow_samples:int=0
 var initial_scale:float=.65
+var lookdev_mode:bool=false
 
 func _ready()->void:
 	var started:=Time.get_ticks_msec()
+	var args:=OS.get_cmdline_user_args()
+	lookdev_mode="--lookdev" in args or "--lookdev-eco" in args
+	if lookdev_mode:GameState.quality=2 if "--lookdev" in args else 0
 	make_loading()
 	geometry=EstateGeometry.new()
 	geometry.quality=GameState.quality
@@ -45,9 +49,9 @@ func _ready()->void:
 	apply_quality()
 	loading_layer.queue_free()
 	print("ESTATE_READY_MS=",Time.get_ticks_msec()-started," roots=",geometry.roots.size()," plants=",geometry.source_counts["plants"]," animals=",geometry.source_counts["animals"]," crop_positions=",geometry.source_counts["crop_positions"])
-	var args:=OS.get_cmdline_user_args()
 	if "--world-smoke" in args:
 		assert(geometry.roots.size()==3)
+		assert(geometry.material_audit["glass"]>0)
 		var instances:=0
 		for b in geometry.static_parts:
 			if b.get_meta("group","") in ["home","greenhouse","farm"]:instances+=b.multimesh.instance_count
@@ -71,6 +75,8 @@ func _ready()->void:
 		get_tree().quit(0)
 	elif "--world-qa" in args:
 		await world_qa()
+	elif lookdev_mode:
+		await courtyard_lookdev()
 
 func make_loading()->void:
 	loading_layer=CanvasLayer.new();loading_layer.layer=100;add_child(loading_layer)
@@ -175,6 +181,7 @@ func apply_quality()->void:
 		var distance:float=85.0 if group=="greenhouse" else (100.0 if group=="home" else 90.0)
 		batch.visibility_range_end=distance if GameState.quality==0 else (distance*1.5 if GameState.quality==1 else 0.0)
 		batch.visibility_range_end_margin=8.0
+		if group=="home":batch.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_ON if GameState.quality>=2 else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	for b in geometry.crop_batches:b.visibility_range_end=42.0 if GameState.quality==0 else 65.0
 	grass.quality=GameState.quality;grass.rebuild()
 	geometry.foliage.quality=GameState.quality;geometry.foliage.update_near(true)
@@ -193,7 +200,7 @@ func _process(delta:float)->void:
 			if Rect2(r[0],r[1],r[2],r[3]).has_point(Vector2(x,z)):zone=str(key).capitalize()
 		zone_label.text="%s  ·  x %.0f  z %.0f" % [zone,x,z]
 		fps_label.text="%d FPS  ·  %s" % [Engine.get_frames_per_second(),quality_name()]
-	if last_adapt>2.0:
+	if last_adapt>2.0 and not lookdev_mode:
 		last_adapt=0
 		if Engine.get_frames_per_second()<24:slow_samples+=1
 		else:slow_samples=0
@@ -210,7 +217,7 @@ func capture_world_frame(dir:String,name:String,metrics:Dictionary)->void:
 	var fps:=45.0/(float(Time.get_ticks_usec()-started)/1000000.0)
 	await RenderingServer.frame_post_draw
 	get_viewport().get_texture().get_image().save_png(dir+"/"+name+".png")
-	metrics[name]={"fps_mean":fps,"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"near_grass_tufts":grass.near_count,"mid_grass_tufts":grass.middle_count,"fine_grass_tufts":grass.fill_count,"near_trees":geometry.foliage.active.size(),"render_scale":get_viewport().scaling_3d_scale}
+	metrics[name]={"fps_mean":fps,"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"near_grass_tufts":grass.near_count,"mid_grass_tufts":grass.middle_count,"fine_grass_tufts":grass.fill_count,"far_grass_tufts":grass.far_count,"near_trees":geometry.foliage.active.size(),"render_scale":get_viewport().scaling_3d_scale}
 	print("WORLD_FRAME ",name," ",JSON.stringify(metrics[name]))
 
 func world_qa()->void:
@@ -239,4 +246,31 @@ func world_qa()->void:
 	var f:=FileAccess.open(dir+"/landscape-metrics.json",FileAccess.WRITE)
 	if f:f.store_string(JSON.stringify({"resolution":[get_viewport().get_visible_rect().size.x,get_viewport().get_visible_rect().size.y],"quality":quality_name(),"measure":"45 actual Godot frames after 35 frame warmup; desktop only","frames":metrics}, "\t"))
 	print("WORLD_QA_OK native outdoor world; no Android FPS claim")
+	get_tree().quit(0)
+
+# Fixed viewpoints in the actual playable courtyard, not an isolated mockup.
+# Quality stays fixed; HUD off to show the render clearly. No settings/save writes.
+func courtyard_lookdev()->void:
+	var tier:="detail" if GameState.quality==2 else "eco"
+	var dir:=ProjectSettings.globalize_path("res://../qa/quality/M1/"+tier)
+	DirAccess.make_dir_recursive_absolute(dir)
+	hud.hide();player.set_control(false)
+	var camera:=Camera3D.new();camera.fov=61.0;camera.near=.04;camera.far=1000
+	add_child(camera);camera.make_current()
+	var points:Array=[
+		["approach",116.0,55.0,1.68,129.0,35.0,2.15],
+		["courtyard",119.0,47.5,1.68,131.0,35.0,2.15],
+		["glazing",125.0,45.3,1.60,131.0,35.0,1.60],
+		["garden-macro",116.0,50.6,.34,121.0,46.0,.21],
+		["roofline",113.0,43.0,5.2,128.0,31.0,2.4]
+	]
+	var metrics:Dictionary={}
+	for p in points:
+		player.position=geometry.v(p[1],p[2],.08);player.velocity=Vector3.ZERO
+		grass.rebuild();geometry.foliage.update_near(true)
+		camera.position=geometry.v(p[1],p[2],p[3]);camera.look_at(geometry.v(p[4],p[5],p[6]))
+		await capture_world_frame(dir,p[0],metrics)
+	var f:=FileAccess.open(dir+"/metrics.json",FileAccess.WRITE)
+	if f:f.store_string(JSON.stringify({"quality":tier,"renderer":"GL Compatibility","material_surface_counts":geometry.material_audit,"fixed_viewpoints":points,"frames":metrics},"\t"))
+	print("M1_LOOKDEV_CAPTURED ",tier,"; actual visual review required")
 	get_tree().quit(0)

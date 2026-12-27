@@ -7,7 +7,7 @@ func _ready() -> void:
 	if "--smoke" in args or "--qa" in args:
 		get_tree().call_deferred("change_scene_to_file","res://main.tscn")
 		return
-	if "--world-smoke" in args or "--world-qa" in args:
+	if "--world-smoke" in args or "--world-qa" in args or "--lookdev" in args or "--lookdev-eco" in args:
 		get_tree().call_deferred("change_scene_to_file","res://estate.tscn")
 		return
 	var bg:=ColorRect.new()
