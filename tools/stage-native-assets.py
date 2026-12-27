@@ -500,4 +500,13 @@ if (feed19/'manifest.json').exists():
         src=feed19/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
         copy_changed(src,target/src.name)
     copy_changed(feed19/'manifest.json',target/'manifest.json')
+# A20 silage cover and forage specimens, source hashes before stage.
+f20=root/'assets/source-forage-a20'
+if (f20/'manifest.json').exists():
+    info=json.loads((f20/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'forage-a20';target.mkdir(exist_ok=True)
+    for item in info['files']:
+        src=f20/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        copy_changed(src,target/src.name)
+    copy_changed(f20/'manifest.json',target/'manifest.json')
 print("NATIVE_STAGE_CHANGED",staging_stats)

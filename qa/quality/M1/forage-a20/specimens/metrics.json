@@ -1,0 +1,290 @@
+{
+	"chopped-forage-lod0-macro.png": {
+		"bounds_m": [
+			4.69999980926514,
+			0.766183733940125,
+			3.55999994277954
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 60010,
+		"triangle_source": 15000.0,
+		"width": 1024
+	},
+	"chopped-forage-lod0-three-quarter.png": {
+		"bounds_m": [
+			4.69999980926514,
+			0.766183733940125,
+			3.55999994277954
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 45006,
+		"triangle_source": 15000.0,
+		"width": 1024
+	},
+	"chopped-forage-lod1-macro.png": {
+		"bounds_m": [
+			4.69999980926514,
+			0.7608682513237,
+			3.55999994277954
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 10826,
+		"triangle_source": 2704.0,
+		"width": 1024
+	},
+	"chopped-forage-lod1-three-quarter.png": {
+		"bounds_m": [
+			4.69999980926514,
+			0.7608682513237,
+			3.55999994277954
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 8118,
+		"triangle_source": 2704.0,
+		"width": 1024
+	},
+	"chopped-forage-lod2-macro.png": {
+		"bounds_m": [
+			4.69999980926514,
+			0.739895284175873,
+			3.55999994277954
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 650,
+		"triangle_source": 160.0,
+		"width": 1024
+	},
+	"chopped-forage-lod2-three-quarter.png": {
+		"bounds_m": [
+			4.69999980926514,
+			0.739895284175873,
+			3.55999994277954
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 486,
+		"triangle_source": 160.0,
+		"width": 1024
+	},
+	"silage-cover-lod0-macro.png": {
+		"bounds_m": [
+			4.84000015258789,
+			0.784915089607239,
+			3.72000002861023
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 33610,
+		"triangle_source": 8400.0,
+		"width": 1024
+	},
+	"silage-cover-lod0-three-quarter.png": {
+		"bounds_m": [
+			4.84000015258789,
+			0.784915089607239,
+			3.72000002861023
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 8406,
+		"triangle_source": 8400.0,
+		"width": 1024
+	},
+	"silage-cover-lod1-macro.png": {
+		"bounds_m": [
+			4.84000015258789,
+			0.784252285957336,
+			3.72000002861023
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 8170,
+		"triangle_source": 2040.0,
+		"width": 1024
+	},
+	"silage-cover-lod1-three-quarter.png": {
+		"bounds_m": [
+			4.84000015258789,
+			0.784252285957336,
+			3.72000002861023
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 4086,
+		"triangle_source": 2040.0,
+		"width": 1024
+	},
+	"silage-cover-lod2-macro.png": {
+		"bounds_m": [
+			4.84000015258789,
+			0.766437590122223,
+			3.72000002861023
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 1354,
+		"triangle_source": 336.0,
+		"width": 1024
+	},
+	"silage-cover-lod2-three-quarter.png": {
+		"bounds_m": [
+			4.84000015258789,
+			0.766437590122223,
+			3.72000002861023
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 678,
+		"triangle_source": 336.0,
+		"width": 1024
+	},
+	"straw-bale-a20-lod0-macro.png": {
+		"bounds_m": [
+			1.63211584091187,
+			0.72839230298996,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 3,
+		"native_rendered_primitives": 161290,
+		"triangle_source": 40320.0,
+		"width": 1024
+	},
+	"straw-bale-a20-lod0-three-quarter.png": {
+		"bounds_m": [
+			1.63211584091187,
+			0.72839230298996,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 3,
+		"native_rendered_primitives": 120970,
+		"triangle_source": 40320.0,
+		"width": 1024
+	},
+	"straw-bale-a20-lod1-macro.png": {
+		"bounds_m": [
+			1.62968993186951,
+			0.730000019073486,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 3,
+		"native_rendered_primitives": 32298,
+		"triangle_source": 8072.0,
+		"width": 1024
+	},
+	"straw-bale-a20-lod1-three-quarter.png": {
+		"bounds_m": [
+			1.62968993186951,
+			0.730000019073486,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 3,
+		"native_rendered_primitives": 24226,
+		"triangle_source": 8072.0,
+		"width": 1024
+	},
+	"straw-bale-a20-lod2-macro.png": {
+		"bounds_m": [
+			1.61360263824463,
+			0.730000019073486,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 6330,
+		"triangle_source": 1580.0,
+		"width": 1024
+	},
+	"straw-bale-a20-lod2-three-quarter.png": {
+		"bounds_m": [
+			1.61360263824463,
+			0.730000019073486,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 4750,
+		"triangle_source": 1580.0,
+		"width": 1024
+	},
+	"tire-weight-lod0-macro.png": {
+		"bounds_m": [
+			0.643400013446808,
+			0.189999997615814,
+			0.643400013446808
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 23914,
+		"triangle_source": 7968.0,
+		"width": 1024
+	},
+	"tire-weight-lod0-three-quarter.png": {
+		"bounds_m": [
+			0.643400013446808,
+			0.189999997615814,
+			0.643400013446808
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 23914,
+		"triangle_source": 7968.0,
+		"width": 1024
+	},
+	"tire-weight-lod1-macro.png": {
+		"bounds_m": [
+			0.643400013446808,
+			0.189999997615814,
+			0.643365323543549
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 9754,
+		"triangle_source": 3248.0,
+		"width": 1024
+	},
+	"tire-weight-lod1-three-quarter.png": {
+		"bounds_m": [
+			0.643400013446808,
+			0.189999997615814,
+			0.643365323543549
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 9754,
+		"triangle_source": 3248.0,
+		"width": 1024
+	},
+	"tire-weight-lod2-macro.png": {
+		"bounds_m": [
+			0.63400000333786,
+			0.189999997615814,
+			0.63400000333786
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 1162,
+		"triangle_source": 384.0,
+		"width": 1024
+	},
+	"tire-weight-lod2-three-quarter.png": {
+		"bounds_m": [
+			0.63400000333786,
+			0.189999997615814,
+			0.63400000333786
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 1162,
+		"triangle_source": 384.0,
+		"width": 1024
+	}
+}

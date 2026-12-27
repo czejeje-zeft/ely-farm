@@ -1,0 +1,386 @@
+{
+	"canonical": [
+		{
+			"canonical": [
+				201.0,
+				134.0,
+				5,
+				4
+			],
+			"capacity_kg": 11000,
+			"id": "silage-1"
+		},
+		{
+			"canonical": [
+				201.0,
+				140.0,
+				5,
+				4
+			],
+			"capacity_kg": 11000,
+			"id": "silage-2"
+		},
+		{
+			"canonical": [
+				201.0,
+				146.0,
+				5,
+				4
+			],
+			"capacity_kg": 11000,
+			"id": "silage-3"
+		},
+		{
+			"canonical": [
+				208.0,
+				134.0,
+				5,
+				4
+			],
+			"capacity_kg": 11000,
+			"id": "silage-4"
+		},
+		{
+			"canonical": [
+				208.0,
+				140.0,
+				5,
+				4
+			],
+			"capacity_kg": 11000,
+			"id": "silage-5"
+		},
+		{
+			"canonical": [
+				208.0,
+				146.0,
+				5,
+				4
+			],
+			"capacity_kg": 11000,
+			"id": "silage-6"
+		},
+		{
+			"canonical": [
+				214.0,
+				134.0,
+				5,
+				4
+			],
+			"capacity_kg": 11000,
+			"id": "silage-7"
+		},
+		{
+			"canonical": [
+				214.0,
+				140.0,
+				5,
+				4
+			],
+			"capacity_kg": 11000,
+			"id": "silage-8"
+		},
+		{
+			"canonical": [
+				214.0,
+				146.0,
+				5,
+				4
+			],
+			"capacity_kg": 11000,
+			"id": "silage-9"
+		},
+		{
+			"bale_slots": 160,
+			"canonical": [
+				185,
+				132,
+				15,
+				20
+			],
+			"capacity_kg": 24000,
+			"id": "hay-bank"
+		}
+	],
+	"events": [
+		{
+			"physics_frames": 22,
+			"position": [
+				-0.721447944641113,
+				0.112148322165012,
+				10.2008810043335
+			],
+			"walk": "straw receiving port"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "hay-bank_in",
+			"state": {
+				"action": "in",
+				"id": "hay-bank",
+				"last_message": "Done",
+				"mass_kg": 18150,
+				"sealed": false,
+				"totals": {
+					"dry_straw": 18900,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 45000
+				}
+			}
+		},
+		{
+			"physics_frames": 38,
+			"position": [
+				0.685821413993835,
+				0.119132876396179,
+				10.157862663269
+			],
+			"walk": "straw dispatch port"
+		},
+		{
+			"actual_E": false,
+			"actual_button_queue": true,
+			"interaction": "hay-bank_out",
+			"state": {
+				"action": "out",
+				"id": "hay-bank",
+				"last_message": "Done",
+				"mass_kg": 18000,
+				"sealed": false,
+				"totals": {
+					"dry_straw": 18900,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 45000
+				}
+			}
+		},
+		{
+			"physics_frames": 54,
+			"position": [
+				0.0476228222250938,
+				0.140833973884583,
+				8.20222187042236
+			],
+			"walk": "barn central aisle"
+		},
+		{
+			"physics_frames": 392,
+			"position": [
+				0.00040348744369112,
+				0.140834376215935,
+				-7.36600637435913
+			],
+			"walk": "walk through dry feed storage"
+		},
+		{
+			"physics_frames": 451,
+			"position": [
+				0.00000303683123092924,
+				0.0519915036857128,
+				10.5633306503296
+			],
+			"walk": "return from barn"
+		},
+		{
+			"physics_frames": 274,
+			"position": [
+				10.8483695983887,
+				0.000833605066873133,
+				10.6983871459961
+			],
+			"walk": "yard silo lane"
+		},
+		{
+			"physics_frames": 39,
+			"position": [
+				11.4052362442017,
+				0.000839030486531556,
+				9.34035873413086
+			],
+			"walk": "sealed withdrawal port"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "silage-3_out",
+			"state": {
+				"action": "out",
+				"id": "silage-3",
+				"last_message": "Open cover first",
+				"mass_kg": 7000,
+				"sealed": true,
+				"totals": {
+					"dry_straw": 18900,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 45000
+				}
+			}
+		},
+		{
+			"physics_frames": 9,
+			"position": [
+				11.1612672805786,
+				0.000839004351291806,
+				9.24472045898438
+			],
+			"walk": "cover control"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "silage-3_seal",
+			"state": {
+				"action": "seal",
+				"id": "silage-3",
+				"last_message": "Done",
+				"mass_kg": 7000,
+				"sealed": false,
+				"totals": {
+					"dry_straw": 18900,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 45000
+				}
+			}
+		},
+		{
+			"physics_frames": 7,
+			"position": [
+				11.3294143676758,
+				0.000839036132674664,
+				9.21258640289307
+			],
+			"walk": "opened withdrawal port"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "silage-3_out",
+			"state": {
+				"action": "out",
+				"id": "silage-3",
+				"last_message": "Done",
+				"mass_kg": 6750,
+				"sealed": false,
+				"totals": {
+					"dry_straw": 18900,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 45000
+				}
+			}
+		},
+		{
+			"physics_frames": 7,
+			"position": [
+				11.1610946655273,
+				0.000839039625134319,
+				9.20413589477539
+			],
+			"walk": "reseal"
+		},
+		{
+			"actual_E": false,
+			"actual_button_queue": true,
+			"interaction": "silage-3_seal",
+			"state": {
+				"action": "seal",
+				"id": "silage-3",
+				"last_message": "Done",
+				"mass_kg": 6750,
+				"sealed": true,
+				"totals": {
+					"dry_straw": 18900,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 45000
+				}
+			}
+		},
+		{
+			"physics_frames": 24,
+			"position": [
+				11.022385597229,
+				0.000834008620586246,
+				10.0450649261475
+			],
+			"walk": "main service lane"
+		},
+		{
+			"physics_frames": 312,
+			"position": [
+				23.3895645141602,
+				0.000836060440633446,
+				10.1981573104858
+			],
+			"walk": "empty bunker approach"
+		},
+		{
+			"physics_frames": 24,
+			"position": [
+				23.5190086364746,
+				0.000839002488646656,
+				9.35624599456787
+			],
+			"walk": "empty bunker intake"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "silage-9_in",
+			"state": {
+				"action": "in",
+				"id": "silage-9",
+				"last_message": "Done",
+				"mass_kg": 250,
+				"sealed": false,
+				"totals": {
+					"dry_straw": 18900,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 45000
+				}
+			}
+		},
+		{
+			"physics_frames": 11,
+			"position": [
+				23.8405017852783,
+				0.000838950276374817,
+				9.24279880523682
+			],
+			"walk": "empty bunker now has stock"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "silage-9_seal",
+			"state": {
+				"action": "seal",
+				"id": "silage-9",
+				"last_message": "Done",
+				"mass_kg": 250,
+				"sealed": true,
+				"totals": {
+					"dry_straw": 18900,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 45000
+				}
+			}
+		}
+	],
+	"rendered": false,
+	"sample_only": "Conceptual inventory, 150kg per dry bale, 250kg wet silage per transfer; no engineering/nutrition proof or animal consumption integration.",
+	"save_restore": true,
+	"totals": {
+		"dry_straw": 18900,
+		"maize": 34000,
+		"rice": 39500,
+		"wet_silage": 45000
+	}
+}

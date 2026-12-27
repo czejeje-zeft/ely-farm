@@ -1,0 +1,20 @@
+{
+  "models": 12,
+  "views": 24,
+  "reviewed": true,
+  "visual_gate": "FAIL",
+  "source": "Original tyre/tarp geometry, chopped forage and revised straw photo-derived from previously verified CC0 reed, no actual silage/bale scan.",
+  "review": {
+    "silage-cover": "Reduced repeat sinusoidal gloss and changed to narrow irregular folds, still clean synthetic sheet; cover anim is scale/translation not physical cloth.",
+    "tire-weight": "Added sidewall ridges and shoulder tread to LOD0/1, far simplified donut acceptable only far.",
+    "chopped-forage": "Actual tiny fibre geometry and mottled texture, but close texture still soft, not convincing chopped silage.",
+    "straw-bale-a20": "Reoriented photo patches eliminate obvious bands, actual dry fibre and ties remain; uniform shape and dark repeated stacks still synthetic."
+  },
+  "qa": "Headless and actual native 22-step walk route, real E and button queue, covered reject, uncover/reseal and stock changes, empty bunker receives, disk restore. 1200 randomized actions conserved all commodity mass, 34 accepted moves/926 rejected/240 seal attempts. First route blocked by threshold; fixed ramps and abort-on-failure, reran without errors.",
+  "short_gpu_fps": [
+    28.0681729139792,
+    33.8002937808868
+  ],
+  "lod": "Camera-distance batches (4.5m), 120 sample visible bales out of 160 slots, 0-18 near and 102-120 far across final views; no physical Android test.",
+  "scene": "Canonical hay 15x20 and 9 bunkers 5x4, separate real colliders. Still visually poor isolated surroundings, simplistic roof, concrete and signs, no actual loading machinery or feed delivery. No release promotion."
+}

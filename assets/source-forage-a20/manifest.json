@@ -1,0 +1,120 @@
+{
+  "files": [
+    {
+      "asset": "silage-cover",
+      "file": "silage-cover-lod0.glb",
+      "triangles": 8400,
+      "sha256": "4dfcfe120015da058aa5ebead982dc7f579e6d4bc8b454a134cdf01c2b1ca249",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "asset": "silage-cover",
+      "file": "silage-cover-lod1.glb",
+      "triangles": 2040,
+      "sha256": "69db7156f1b95b1ca42c9eab23009c44b6852fa8cbbdbae4b4ea3b1f38a9a295",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "asset": "silage-cover",
+      "file": "silage-cover-lod2.glb",
+      "triangles": 336,
+      "sha256": "21acad6eab2e444e6db49dd208062d3294b4abdb3e26b18711351c4ed541022a",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "asset": "chopped-forage",
+      "file": "chopped-forage-lod0.glb",
+      "triangles": 15000,
+      "sha256": "ca0592ae9fd1f7f333ac4220d8630e95ca765c42794682b267dbb9e8be731172",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "asset": "chopped-forage",
+      "file": "chopped-forage-lod1.glb",
+      "triangles": 2704,
+      "sha256": "63fd3e5f7f0d010ce62147092dbaeeb0cb3c150b8f4a92c19090fb331efc626a",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "asset": "chopped-forage",
+      "file": "chopped-forage-lod2.glb",
+      "triangles": 160,
+      "sha256": "9984153dcaf8399cf2428901deec4b0d3206155afe7543c3ea5d08321f239967",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "asset": "tire-weight",
+      "file": "tire-weight-lod0.glb",
+      "triangles": 7968,
+      "sha256": "7ac340750e5692491ac3436ec5daea1bff0f8d016ce57e44f431c1f19fe28481",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "asset": "tire-weight",
+      "file": "tire-weight-lod1.glb",
+      "triangles": 3248,
+      "sha256": "d844f958bf592ba70f8b59855845ac2e65c6f982591c3eb268422d9ec59b2600",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "asset": "tire-weight",
+      "file": "tire-weight-lod2.glb",
+      "triangles": 384,
+      "sha256": "1851e382694150ba9b2f0af368dec988b7bf3ba85614558be2b8c6ba6ff81dd7",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "asset": "straw-bale-a20",
+      "file": "straw-bale-a20-lod0.glb",
+      "triangles": 40320,
+      "sha256": "0392e44d1bb44c79874db3bf7d35615c3dfd174e796f763fe612776b4abac00c",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "asset": "straw-bale-a20",
+      "file": "straw-bale-a20-lod1.glb",
+      "triangles": 8072,
+      "sha256": "9c214806fa04faa30e30cc94531e60b08b4bba80891ece8725071960ceffdc91",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "asset": "straw-bale-a20",
+      "file": "straw-bale-a20-lod2.glb",
+      "triangles": 1580,
+      "sha256": "1279023aa9192f404404879656e16a3173bcdeb13b662de0f8efb7d05b2884d4",
+      "note": "Original geometry; tarp and tyre procedural, forage photo-derived approximation from CC0 Poly Haven reed_roof_03, no silage photograph."
+    },
+    {
+      "file": "forage-diffuse.jpg",
+      "sha256": "c27a73dabaa377dc7b65316dcef5d370f8ba9800835fb5d13424577c1a2e1833"
+    },
+    {
+      "file": "forage-normal.jpg",
+      "sha256": "63fa6d64010b589af0046255dde95501523c9b5dee5cff14abf4fd0999fdec84"
+    },
+    {
+      "file": "straw-diffuse.jpg",
+      "sha256": "b59a8f8f75999eac82b5e09cd1f81af70b5c91f7d8e7c6d144504d567fc59081"
+    },
+    {
+      "file": "straw-normal.jpg",
+      "sha256": "63fa6d64010b589af0046255dde95501523c9b5dee5cff14abf4fd0999fdec84"
+    },
+    {
+      "file": "tarp-diffuse.jpg",
+      "sha256": "e93cf593e0e5530980ac7133ff176e6cc4a2c5f4deb8c3d294b8b4e24bc3af67"
+    },
+    {
+      "file": "tarp-normal.jpg",
+      "sha256": "e5bee023dc289243e7c5634726d3fc943f451e8319a9c863db38642dc623b688"
+    }
+  ],
+  "sources": [
+    {
+      "page": "https://polyhaven.com/a/reed_roof_03",
+      "license": "CC0",
+      "sha256": "be5e3d941b4c46215a2198f8b641df820b198afc6790149394299ec3c5e8d98d",
+      "derivative": "randomly reoriented photo patches and colour adjustment, not verified silage scan"
+    }
+  ]
+}
