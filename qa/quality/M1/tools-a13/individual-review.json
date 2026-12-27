@@ -1,0 +1,82 @@
+[
+  {
+    "asset": "watering_can_metal_01",
+    "file": "watering_can_metal_01-original.glb",
+    "lod": "original",
+    "triangles": 11837,
+    "review": "Convincing worn galvanized metal texture, curved body, thin handle and spout; original and mid preserve shape. Handle measured near (0,.087,-.164)m in source coordinates; held orientation adjusted after native visual review.",
+    "status": "candidate_only"
+  },
+  {
+    "asset": "watering_can_metal_01",
+    "file": "watering_can_metal_01-mid.glb",
+    "lod": "mid",
+    "triangles": 5917,
+    "review": "Convincing worn galvanized metal texture, curved body, thin handle and spout; original and mid preserve shape. Handle measured near (0,.087,-.164)m in source coordinates; held orientation adjusted after native visual review.",
+    "status": "candidate_only"
+  },
+  {
+    "asset": "rusted_spade_01",
+    "file": "rusted_spade_01-original.glb",
+    "lod": "original",
+    "triangles": 11436,
+    "review": "Real weathered wooden handle and rusty digging blade with plausible 1.10m overall size; mid retains silhouette. Preview prop only; actual digging not implemented.",
+    "status": "candidate_only"
+  },
+  {
+    "asset": "rusted_spade_01",
+    "file": "rusted_spade_01-mid.glb",
+    "lod": "mid",
+    "triangles": 5718,
+    "review": "Real weathered wooden handle and rusty digging blade with plausible 1.10m overall size; mid retains silhouette. Preview prop only; actual digging not implemented.",
+    "status": "candidate_only"
+  },
+  {
+    "asset": "wooden_bucket_01",
+    "file": "wooden_bucket_01-original.glb",
+    "lod": "original",
+    "triangles": 5116,
+    "review": "Good stave grain, metal bands and curved handle; bucket upright grip visible after orientation correction. Mid shape and 0.55m handle-inclusive height preserved.",
+    "status": "candidate_only"
+  },
+  {
+    "asset": "wooden_bucket_01",
+    "file": "wooden_bucket_01-mid.glb",
+    "lod": "mid",
+    "triangles": 2558,
+    "review": "Good stave grain, metal bands and curved handle; bucket upright grip visible after orientation correction. Mid shape and 0.55m handle-inclusive height preserved.",
+    "status": "candidate_only"
+  },
+  {
+    "asset": "metal_toolbox",
+    "file": "metal_toolbox-original.glb",
+    "lod": "original",
+    "triangles": 14228,
+    "review": "Weathered box with separate lid and latches/tray; source open, actual lid mechanism not yet wired.",
+    "status": "candidate_only"
+  },
+  {
+    "asset": "metal_toolbox",
+    "file": "metal_toolbox-mid.glb",
+    "lod": "mid",
+    "triangles": 7194,
+    "review": "Weathered box with separate lid and latches/tray; source open, actual lid mechanism not yet wired.",
+    "status": "candidate_only"
+  },
+  {
+    "asset": "metal_tool_chest",
+    "file": "metal_tool_chest-original.glb",
+    "lod": "original",
+    "triangles": 13360,
+    "review": "Red shop chest with textured scratches, separate hinges and lid, source partly open; drawer/lid interactions not yet implemented or placed in furnishing.",
+    "status": "candidate_only"
+  },
+  {
+    "asset": "metal_tool_chest",
+    "file": "metal_tool_chest-mid.glb",
+    "lod": "mid",
+    "triangles": 6678,
+    "review": "Red shop chest with textured scratches, separate hinges and lid, source partly open; drawer/lid interactions not yet implemented or placed in furnishing.",
+    "status": "candidate_only"
+  }
+]

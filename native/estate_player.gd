@@ -28,6 +28,14 @@ var human_animator:AnimationPlayer
 var motion_state:String="Idle"
 var action_remaining:float=0.0
 var motion_transitions:Array[String]=[]
+var inventory:EstateInventory
+var equip_attachment:BoneAttachment3D
+var equipped_model:Node3D
+var first_equipped_model:Node3D
+var pending_inventory_action:String=""
+var last_equipped_id:String=""
+signal inventory_updated
+
 
 
 func _ready()->void:
@@ -62,7 +70,7 @@ func _ready()->void:
 	var face_mat:=StandardMaterial3D.new();face_mat.albedo_color=Color("#b18d6b")
 	face.mesh=face_mesh;face.material_override=face_mat;face.position.y=1.52
 	avatar.add_child(face);add_child(avatar)
-	if "--avatar-qa" in OS.get_cmdline_user_args() or "--avatar-play" in OS.get_cmdline_user_args() or "--avatar-smoke" in OS.get_cmdline_user_args():
+	if "--avatar-qa" in OS.get_cmdline_user_args() or "--avatar-play" in OS.get_cmdline_user_args() or "--avatar-smoke" in OS.get_cmdline_user_args() or "--equip-smoke" in OS.get_cmdline_user_args() or "--equip-qa" in OS.get_cmdline_user_args() or "--equip-play" in OS.get_cmdline_user_args() or "--inventory-qa" in OS.get_cmdline_user_args() or "--inventory-smoke" in OS.get_cmdline_user_args() or "--inventory-play" in OS.get_cmdline_user_args():
 		setup_human_candidate(body,face)
 	_setup_input()
 	set_pov(false)
@@ -81,6 +89,7 @@ func set_pov(enabled:bool)->void:
 	avatar.visible=enabled
 	if enabled:third_camera.make_current()
 	else:first_camera.make_current()
+	if is_instance_valid(first_equipped_model):first_equipped_model.visible=not enabled
 	pov_changed.emit(enabled)
 
 func set_orientation(y:float,p:float)->void:
@@ -141,6 +150,7 @@ func _physics_process(delta:float)->void:
 	position.z=clampf(position.z,-130,130)
 	if interaction_enabled:update_interaction()
 	if human_candidate:update_human_motion(delta)
+	if inventory!=null:update_inventory_actions()
 	if position.y < -5:
 		position=Vector3(202,0.35,-2);velocity=Vector3.ZERO
 
@@ -173,7 +183,7 @@ func update_interaction()->void:
 		if is_instance_valid(focused_interactable):
 			if not focused_interactable.toggle(global_position):
 				interaction_result.emit(focused_interactable.last_message)
-			elif human_candidate:play_human_action("Interact")
+			elif human_candidate:play_human_action(focused_interactable.interaction_animation())
 			set_focus_interactable(focused_interactable)
 
 
@@ -234,3 +244,74 @@ func update_human_motion(delta:float)->void:
 		motion_transitions.append(desired)
 		if motion_transitions.size()>100:motion_transitions.pop_front()
 		human_animator.play(desired,.17)
+
+
+func configure_inventory(inv:EstateInventory)->void:
+	assert(human_candidate,"inventory candidate requires verified rig")
+	inventory=inv
+	inventory.changed.connect(sync_equipped_visual)
+	for a in [["equip_toggle",KEY_Q],["drop_equipped",KEY_G],["equip_next",KEY_R]]:
+		var action:StringName=a[0]
+		if not InputMap.has_action(action):
+			InputMap.add_action(action)
+			var event:=InputEventKey.new();event.physical_keycode=a[1];InputMap.action_add_event(action,event)
+	var rigs:=human_model.find_children("*","Skeleton3D",true,false)
+	assert(rigs.size()==1)
+	var rig:=rigs[0] as Skeleton3D
+	assert(rig.find_bone("wrist.R")>=0)
+	equip_attachment=BoneAttachment3D.new();equip_attachment.bone_name="wrist.R";rig.add_child(equip_attachment)
+	sync_equipped_visual()
+
+func queue_inventory_action(action:String)->void:
+	if control_enabled and action in ["equip_toggle","drop_equipped","equip_next"]:pending_inventory_action=action
+
+func update_inventory_actions()->void:
+	var action:=pending_inventory_action;pending_inventory_action=""
+	for a in ["equip_toggle","drop_equipped","equip_next"]:
+		if Input.is_action_just_pressed(a):action=a
+	match action:
+		"equip_toggle":
+			if not inventory.equipped.is_empty():inventory.unequip()
+			elif not inventory.slots().is_empty():inventory.equip(inventory.slots()[0])
+		"equip_next":
+			var slots:=inventory.slots()
+			if not slots.is_empty():
+				var next:=posmod(slots.find(inventory.equipped)+1,slots.size())
+				inventory.equip(slots[next])
+		"drop_equipped":
+			if not inventory.equipped.is_empty():
+				var ahead:=global_position-global_transform.basis.z*.90
+				var query:=PhysicsRayQueryParameters3D.create(ahead+Vector3.UP*.8,ahead+Vector3.DOWN*1.6,1,[get_rid()])
+				var hit:=get_world_3d().direct_space_state.intersect_ray(query)
+				if not hit.is_empty() and (hit["normal"] as Vector3).dot(Vector3.UP)>.6:
+					inventory.drop(inventory.equipped,hit["position"]+Vector3.UP*.015)
+
+func sync_equipped_visual()->void:
+	if inventory==null:return
+	var id:=inventory.equipped
+	if id==last_equipped_id:
+		inventory_updated.emit();return
+	last_equipped_id=id
+	if is_instance_valid(equipped_model):equipped_model.queue_free();equipped_model=null
+	if is_instance_valid(first_equipped_model):first_equipped_model.queue_free();first_equipped_model=null
+	if id!="":
+		var kind:String=inventory.items[id]["kind"]
+		var scene:=load("res://assets/generated/tools-a13/"+kind+"-mid.glb") as PackedScene
+		assert(scene!=null)
+		# Tool source handle anchor. This follows the actual wrist pose; finger
+		# grip and hand IK are still not accepted and are not simulated here.
+		var grip:Vector3=Vector3.ZERO
+		if kind=="watering_can_metal_01":grip=Vector3(0,.087,-.164)
+		elif kind=="wooden_bucket_01":grip=Vector3(0,.53,0)
+		elif kind=="rusted_spade_01":grip=Vector3(0,.50,0)
+		equipped_model=scene.instantiate() as Node3D;equip_attachment.add_child(equipped_model)
+		# Calibrate the grip upright in the current idle pose. Subsequent
+		# motion follows the wrist via the real attachment, not a floating prop.
+		var desired_basis:=global_transform.basis.orthonormalized()*Basis(Vector3.UP,PI if kind=="watering_can_metal_01" else 0)
+		var rot:=equip_attachment.global_transform.basis.orthonormalized().inverse()*desired_basis
+		equipped_model.transform=Transform3D(rot,Vector3(0,.065,0)-rot*grip)
+		first_equipped_model=scene.instantiate() as Node3D;first_camera.add_child(first_equipped_model)
+		var first_rot:=Basis(Vector3.UP,PI*.85 if kind=="watering_can_metal_01" else 0.0)
+		first_equipped_model.transform=Transform3D(first_rot,Vector3(.32,-.23,-.88)-first_rot*grip)
+		first_equipped_model.visible=not third_person
+	inventory_updated.emit()

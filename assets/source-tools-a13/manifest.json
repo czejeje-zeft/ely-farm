@@ -1,0 +1,96 @@
+{
+  "license": "CC0",
+  "source": "source-manifest.json",
+  "files": [
+    {
+      "asset": "watering_can_metal_01",
+      "file": "watering_can_metal_01-original.glb",
+      "lod": "original",
+      "triangles": 11837,
+      "normalized_max_error": 0,
+      "sha256": "7fa6d7c6952eef17ba0d8286961464cd45c87c440cfdd594890fa669ea413568",
+      "bytes": 2609992
+    },
+    {
+      "asset": "watering_can_metal_01",
+      "file": "watering_can_metal_01-mid.glb",
+      "lod": "mid",
+      "triangles": 5917,
+      "normalized_max_error": 0.0003164711524732411,
+      "sha256": "59a86e85beea9f05dfb50c19a4eda0344036dcf04fa464f6be12d52f5c0ab2f6",
+      "bytes": 2464904
+    },
+    {
+      "asset": "rusted_spade_01",
+      "file": "rusted_spade_01-original.glb",
+      "lod": "original",
+      "triangles": 11436,
+      "normalized_max_error": 0,
+      "sha256": "468b9b134b3438ffbda1c362e4248374c35a018d5fd48a6c3c14f6743922316c",
+      "bytes": 2422128
+    },
+    {
+      "asset": "rusted_spade_01",
+      "file": "rusted_spade_01-mid.glb",
+      "lod": "mid",
+      "triangles": 5718,
+      "normalized_max_error": 0.00008891610195860267,
+      "sha256": "4fb939e266d12117d8e423109dcb23fb222559272906fa25150cbe49fa9a1c5f",
+      "bytes": 2289544
+    },
+    {
+      "asset": "wooden_bucket_01",
+      "file": "wooden_bucket_01-original.glb",
+      "lod": "original",
+      "triangles": 5116,
+      "normalized_max_error": 0,
+      "sha256": "ceaf887e847db024269948b4b313d41d6672df5131b9f697b95c2da46e470674",
+      "bytes": 2330004
+    },
+    {
+      "asset": "wooden_bucket_01",
+      "file": "wooden_bucket_01-mid.glb",
+      "lod": "mid",
+      "triangles": 2558,
+      "normalized_max_error": 0.003311289008706808,
+      "sha256": "d06eac29b71a5dfcdd0792d40ab17126882f8c50b427a1dcfcb4538e55e619de",
+      "bytes": 2263328
+    },
+    {
+      "asset": "metal_toolbox",
+      "file": "metal_toolbox-original.glb",
+      "lod": "original",
+      "triangles": 14228,
+      "normalized_max_error": 0,
+      "sha256": "47204f2b56d32a612434438d8e7b485e8f9be53341c3fe7feb5afe90a7e06695",
+      "bytes": 2741972
+    },
+    {
+      "asset": "metal_toolbox",
+      "file": "metal_toolbox-mid.glb",
+      "lod": "mid",
+      "triangles": 7194,
+      "normalized_max_error": 0.005995547864586115,
+      "sha256": "d043bd4a7657596ad200ca272a35f79cf3dff6a93290379e7a23d0030c0554ab",
+      "bytes": 2546356
+    },
+    {
+      "asset": "metal_tool_chest",
+      "file": "metal_tool_chest-original.glb",
+      "lod": "original",
+      "triangles": 13360,
+      "normalized_max_error": 0,
+      "sha256": "38135e288963e5b779fba78312846fd89f8cfe9ffed2b9fc2653ed3495a53493",
+      "bytes": 2353784
+    },
+    {
+      "asset": "metal_tool_chest",
+      "file": "metal_tool_chest-mid.glb",
+      "lod": "mid",
+      "triangles": 6678,
+      "normalized_max_error": 0.004979300778359175,
+      "sha256": "a1b6eb1fa38be3528c4056ee9a535a5590a6f23d840a4396edfd4fc4e3ade33a",
+      "bytes": 2181624
+    }
+  ]
+}

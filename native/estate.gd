@@ -23,11 +23,17 @@ var lookdev_mode:bool=false
 var climate:WorldClimate
 var climate_director:ClimateDirector
 var interaction_button:Button
+var candidate_inventory:EstateInventory
+var candidate_tools:Dictionary={}
+var inventory_label:Label
+const INVENTORY_CANDIDATE_SAVE:String="user://elyfarm-inventory-candidate.json"
+
 
 func _ready()->void:
 	var started:=Time.get_ticks_msec()
 	var args:=OS.get_cmdline_user_args()
-	lookdev_mode="--lookdev-bermuda" in args or "--lookdev-bermuda-eco" in args or "--water-qa" in args or "--water-eco-qa" in args or "--avatar-qa" in args or "--avatar-smoke" in args or "--gate-qa" in args or "--gate-smoke" in args or "--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--lookdev-climate" in args or "--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
+	lookdev_mode="--inventory-qa" in args or "--inventory-smoke" in args or "--lookdev-bermuda" in args or "--lookdev-bermuda-eco" in args or "--water-qa" in args or "--water-eco-qa" in args or "--avatar-qa" in args or "--avatar-smoke" in args or "--gate-qa" in args or "--gate-smoke" in args or "--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--lookdev-climate" in args or "--lookdev-soft-eco" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args
+	if "--inventory-play" in args:GameState.quality=0
 	if lookdev_mode:GameState.quality=2 if ("--lookdev-bermuda" in args or "--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args or "--lookdev-climate" in args or "--lookdev-lawn" in args or "--gate-qa" in args) else 0
 	make_loading()
 	geometry=EstateGeometry.new()
@@ -37,7 +43,12 @@ func _ready()->void:
 	player=EstatePlayer.new();add_child(player)
 	player.position=Vector3(-81.5,.08,-76.5)
 	player.set_orientation(-.78,-.06)
+	if "--inventory-qa" in args or "--inventory-smoke" in args or "--inventory-play" in args:
+		setup_inventory_candidate()
 	var saved:=GameState.get_saved_player()
+	if candidate_inventory!=null and "--inventory-play" in args:
+		saved=GameState.read_json(INVENTORY_CANDIDATE_SAVE)
+		if saved.has("inventory"):candidate_inventory.restore(saved["inventory"])
 	if not saved.is_empty():
 		var xyz:Array=saved["position"]
 		player.position=Vector3(clampf(float(xyz[0]),-200,222),clampf(float(xyz[1]),.08,5),clampf(float(xyz[2]),-125,125))
@@ -100,6 +111,8 @@ func _ready()->void:
 		get_tree().quit(0)
 	elif "--world-qa" in args:
 		await world_qa()
+	elif "--inventory-qa" in args or "--inventory-smoke" in args:
+		await inventory_world_lookdev("--inventory-qa" in args)
 	elif "--water-qa" in args or "--water-eco-qa" in args:
 		await water_lookdev("--water-qa" in args)
 	elif "--avatar-qa" in args or "--avatar-smoke" in args:
@@ -159,6 +172,13 @@ func make_hud()->void:
 	var bspace:=Control.new();bspace.size_flags_horizontal=Control.SIZE_EXPAND_FILL;bspace.mouse_filter=Control.MOUSE_FILTER_IGNORE;bottom.add_child(bspace)
 	interaction_button=ui_button(bottom,"Interact",player.queue_interact)
 	interaction_button.custom_minimum_size=Vector2(120,54);interaction_button.hide()
+	if candidate_inventory!=null:
+		inventory_label=Label.new();inventory_label.text="0/8 | Empty";bottom.add_child(inventory_label)
+		ui_button(bottom,"Equip",func():player.queue_inventory_action("equip_toggle"))
+		ui_button(bottom,"Next",func():player.queue_inventory_action("equip_next"))
+		ui_button(bottom,"Drop",func():player.queue_inventory_action("drop_equipped"))
+		player.inventory_updated.connect(refresh_inventory_label)
+		refresh_inventory_label()
 	if OS.has_feature("mobile"):
 		run_button=ui_button(bottom,"Run",func():player.mobile_run=not player.mobile_run;run_button.text="Walk" if player.mobile_run else "Run")
 	var joystick:=JoystickOverlay.new();joystick.player=player;overlay_root.add_child(joystick)
@@ -175,8 +195,11 @@ func make_pause()->void:
 	ui_button(box,"Resume",toggle_pause)
 	quality_button=ui_button(box,"Graphics: "+quality_name(),func():GameState.quality=(GameState.quality+1)%3;GameState.save_settings();apply_quality();quality_button.text="Graphics: "+quality_name())
 	ui_button(box,"Save",func():save_player();zone_label.text="Position saved")
-	ui_button(box,"Save & Main Menu",func():save_player();Input.mouse_mode=Input.MOUSE_MODE_VISIBLE;get_tree().change_scene_to_file("res://menu.tscn"))
-	ui_button(box,"Save & Quit",func():save_player();get_tree().quit())
+	if candidate_inventory!=null:
+		ui_button(box,"Save & Exit Preview",func():save_player();get_tree().quit())
+	else:
+		ui_button(box,"Save & Main Menu",func():save_player();Input.mouse_mode=Input.MOUSE_MODE_VISIBLE;get_tree().change_scene_to_file("res://menu.tscn"))
+		ui_button(box,"Save & Quit",func():save_player();get_tree().quit())
 	pause_ui.hide()
 
 func make_map()->void:
@@ -204,7 +227,9 @@ func toggle_map()->void:
 func save_player()->void:
 	var interactables:Dictionary={}
 	if geometry.main_gate:interactables["main_gate"]=geometry.main_gate.state()
-	GameState.save_player(player.position,player.yaw,player.pitch,player.third_person,climate.state(),interactables)
+	if candidate_inventory!=null:
+		GameState.write_json(INVENTORY_CANDIDATE_SAVE,{"version":1,"position":[player.position.x,player.position.y,player.position.z],"yaw":player.yaw,"pitch":player.pitch,"third_person":player.third_person,"climate":climate.state(),"interactables":interactables,"inventory":candidate_inventory.state()})
+	else:GameState.save_player(player.position,player.yaw,player.pitch,player.third_person,climate.state(),interactables)
 func quality_name()->String:
 	return ["Eco","Balanced","Detail"][GameState.quality]
 func apply_quality()->void:
@@ -536,3 +561,68 @@ func water_lookdev(planar:bool)->void:
 	var result:Dictionary={"ditch_width_m":2,"river_width_m":20,"ditch_bed_y":bed.y,"bridge_y":bridge_hit.position.y,"bank_triangles":h.bank_triangles,"collision_channels":h.bank_colliders,"water_surfaces":h.surface_count,"planar_enabled":planar,"frames":metrics,"note":"Visual candidate; water depth reference not site surveyed; not flow hydrology or swimming simulation"}
 	var f:=FileAccess.open(dir+"/metrics.json",FileAccess.WRITE);f.store_string(JSON.stringify(result,"	"));f.close()
 	print("HYDRO_REVIEW_REQUIRED ",JSON.stringify(result));get_tree().quit()
+
+
+func setup_inventory_candidate()->void:
+	candidate_inventory=EstateInventory.new()
+	# Developer-only outdoor tool station in canonical machinery yard, not
+	# a permanent building or claimed finished workshop furnishing.
+	var mat:=StandardMaterial3D.new()
+	mat.albedo_texture=load("res://assets/generated/house-materials/wood_floor_deck/diffuse.jpg")
+	mat.albedo_color=Color("#a99a82");mat.roughness=.83;mat.uv1_triplanar=true;mat.uv1_scale=Vector3.ONE
+	geometry.box_visual(349.15,44.67,1.7,.66,.08,.75,mat)
+	geometry.collider(349.15,44.67,1.7,.66,.08,.75)
+	for x in [349.25,350.65]:
+		for z in [44.76,45.18]:
+			geometry.box_visual(x,z,.085,.085,.75,.04,mat)
+	for row in [["01-can","watering_can_metal_01",349.65,45.0],["02-bucket","wooden_bucket_01",350.42,45.0]]:
+		var node:=EstatePickup.new();node.setup(candidate_inventory,row[0],row[1],geometry.v(row[2],row[3],.835))
+		add_child(node);candidate_tools[row[0]]=node
+	player.configure_inventory(candidate_inventory);player.interaction_enabled=true
+	player.position=geometry.v(349.65,47.2,.10);player.set_orientation(0,-.34)
+
+func refresh_inventory_label()->void:
+	if not is_instance_valid(inventory_label):return
+	var held:String=candidate_inventory.equipped
+	inventory_label.text=str(candidate_inventory.slots().size())+"/8 | "+("Empty hand" if held=="" else str(candidate_inventory.items[held]["kind"]).replace("_"," ").replace(" 01",""))
+
+func inventory_world_lookdev(rendered:bool)->void:
+	assert(candidate_inventory!=null and player.human_candidate)
+	var dir:=ProjectSettings.globalize_path("res://../qa/quality/M1/inventory-world")
+	DirAccess.make_dir_recursive_absolute(dir)
+	player.set_pov(true);player.position=geometry.v(349.65,47.2,.10);player.velocity=Vector3.ZERO;player.set_orientation(0,-.34)
+	for i in range(15):await get_tree().physics_frame
+	assert(player.focused_interactable==candidate_tools["01-can"],"actual world pickup ray failed")
+	Input.action_press("interact")
+	for i in range(3):await get_tree().physics_frame
+	Input.action_release("interact")
+	assert(candidate_inventory.slots()==["01-can"] and player.motion_state=="Pickup")
+	for i in range(60):await get_tree().physics_frame
+	player.queue_inventory_action("equip_toggle")
+	for i in range(5):await get_tree().physics_frame
+	assert(candidate_inventory.equipped=="01-can" and player.equipped_model.get_parent()==player.equip_attachment)
+	var metrics:Dictionary={}
+	if rendered:
+		await capture_world_frame(dir,"equipped-third-person",metrics)
+		player.set_pov(false);await capture_world_frame(dir,"equipped-first-person",metrics);player.set_pov(true)
+	var before:=player.equipped_model.global_position
+	player.set_orientation(PI*.5,-.1)
+	Input.action_press("forward")
+	for i in range(45):await get_tree().physics_frame
+	Input.action_release("forward")
+	var moved:=player.equipped_model.global_position.distance_to(before)
+	assert(moved>.65)
+	var stored:Dictionary=candidate_inventory.state()
+	var f:=FileAccess.open(dir+"/state-roundtrip.json",FileAccess.WRITE)
+	f.store_string(JSON.stringify(stored));f.close()
+	for i in range(12):await get_tree().physics_frame
+	player.queue_inventory_action("drop_equipped")
+	for i in range(4):await get_tree().physics_frame
+	assert(candidate_inventory.equipped=="" and candidate_inventory.slots().is_empty() and candidate_tools["01-can"].mesh_model.visible)
+	if rendered:await capture_world_frame(dir,"dropped",metrics)
+	var recovered:Dictionary=JSON.parse_string(FileAccess.get_file_as_string(dir+"/state-roundtrip.json"))
+	assert(candidate_inventory.restore(recovered) and candidate_inventory.equipped=="01-can")
+	var result:Dictionary={"actual_estate_zone":"machinery","canonical_station":[350,45],"pickup_E":true,"equip_button":true,"rig_wrist":true,"first_third_pov":true,"held_movement_m":moved,"drop_ground":true,"file_state_roundtrip":true,"rendered_frames":metrics,"candidate_save_separate":true}
+	f=FileAccess.open(dir+("/native-flow.json" if rendered else "/headless-flow.json"),FileAccess.WRITE)
+	f.store_string(JSON.stringify(result,"	"));f.close()
+	print("INVENTORY_WORLD_FLOW_OK ",JSON.stringify(result));get_tree().quit()

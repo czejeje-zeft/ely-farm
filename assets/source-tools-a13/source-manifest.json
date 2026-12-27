@@ -1,0 +1,251 @@
+{
+  "watering_can_metal_01": {
+    "source": "https://polyhaven.com/a/watering_can_metal_01",
+    "authors": {
+      "Charles Nderitu": "All"
+    },
+    "license": "CC0",
+    "files": {
+      "watering_can_metal_01_1k.gltf": {
+        "md5": "38a69c7bdf66a2a9e3348b4c766c8d64",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/watering_can_metal_01/watering_can_metal_01_1k.gltf",
+        "bytes": 3183
+      },
+      "textures/watering_can_metal_01_nor_gl_1k.jpg": {
+        "md5": "a94eebe05e42b53dd3b8f75a9a341598",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/watering_can_metal_01/watering_can_metal_01_nor_gl_1k.jpg",
+        "bytes": 725001
+      },
+      "watering_can_metal_01.bin": {
+        "md5": "26a41806730e420dc894a685d9a80fe3",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/watering_can_metal_01/watering_can_metal_01.bin",
+        "bytes": 318736
+      },
+      "textures/watering_can_metal_01_arm_1k.jpg": {
+        "md5": "ccc868c2394c1d085f1f76997626ccac",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/watering_can_metal_01/watering_can_metal_01_arm_1k.jpg",
+        "bytes": 944654
+      },
+      "textures/watering_can_metal_01_diff_1k.jpg": {
+        "md5": "ea49aa546a86f15b6401b1a1bdc8cac2",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/watering_can_metal_01/watering_can_metal_01_diff_1k.jpg",
+        "bytes": 619613
+      }
+    },
+    "meshes": [
+      [
+        "Cylinder",
+        11837
+      ]
+    ]
+  },
+  "rusted_spade_01": {
+    "source": "https://polyhaven.com/a/rusted_spade_01",
+    "authors": {
+      "Blemonade": "All"
+    },
+    "license": "CC0",
+    "files": {
+      "rusted_spade_01_1k.gltf": {
+        "md5": "491c4e090b3e836c79a3c954ba3ee213",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rusted_spade_01/rusted_spade_01_1k.gltf",
+        "bytes": 2799
+      },
+      "textures/rusted_spade_01_nor_gl_1k.jpg": {
+        "md5": "e74e88df7540d62a922a682c69cc7065",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rusted_spade_01/rusted_spade_01_nor_gl_1k.jpg",
+        "bytes": 737050
+      },
+      "rusted_spade_01.bin": {
+        "md5": "711dd23b96e5083ab06623eb7660dacd",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/rusted_spade_01/rusted_spade_01.bin",
+        "bytes": 281064
+      },
+      "textures/rusted_spade_01_arm_1k.jpg": {
+        "md5": "7f044d6fe73243259de3d3e2a9f32f26",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rusted_spade_01/rusted_spade_01_arm_1k.jpg",
+        "bytes": 776600
+      },
+      "textures/rusted_spade_01_diff_1k.jpg": {
+        "md5": "f45b63ecdafaf0b2a9ba11af71d499d4",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rusted_spade_01/rusted_spade_01_diff_1k.jpg",
+        "bytes": 625643
+      }
+    },
+    "meshes": [
+      [
+        "Cylinder.001",
+        11436
+      ]
+    ]
+  },
+  "wooden_bucket_01": {
+    "source": "https://polyhaven.com/a/wooden_bucket_01",
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "license": "CC0",
+    "files": {
+      "wooden_bucket_01_1k.gltf": {
+        "md5": "d3a6ff00895b69406b203dc417113d9a",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bucket_01/wooden_bucket_01_1k.gltf",
+        "bytes": 4248
+      },
+      "textures/wooden_bucket_01_arm_1k.jpg": {
+        "md5": "9f42842024b3117b557348ec265cfeee",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_01/wooden_bucket_01_arm_1k.jpg",
+        "bytes": 777463
+      },
+      "wooden_bucket_01.bin": {
+        "md5": "a93114e5fadd149de908464de7b42550",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_bucket_01/wooden_bucket_01.bin",
+        "bytes": 158408
+      },
+      "textures/wooden_bucket_01_diff_1k.jpg": {
+        "md5": "d6296adf55e03bb1acc5de3e5fc8b10f",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_01/wooden_bucket_01_diff_1k.jpg",
+        "bytes": 698083
+      },
+      "textures/wooden_bucket_01_nor_gl_1k.jpg": {
+        "md5": "68ad3de3f685798a8d46c070da840e5a",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_01/wooden_bucket_01_nor_gl_1k.jpg",
+        "bytes": 693440
+      }
+    },
+    "meshes": [
+      [
+        "Cylinder",
+        4484
+      ],
+      [
+        "Plane",
+        632
+      ]
+    ]
+  },
+  "metal_toolbox": {
+    "source": "https://polyhaven.com/a/metal_toolbox",
+    "authors": {
+      "Mateusz Sadek": "All"
+    },
+    "license": "CC0",
+    "files": {
+      "metal_toolbox_1k.gltf": {
+        "md5": "bffa3fc13c4599e731df432257f11e3a",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_toolbox/metal_toolbox_1k.gltf",
+        "bytes": 10717
+      },
+      "textures/metal_toolbox_nor_gl_1k.jpg": {
+        "md5": "3e06f4331bd197819713b359af2b3eec",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_toolbox/metal_toolbox_nor_gl_1k.jpg",
+        "bytes": 572273
+      },
+      "textures/metal_toolbox_diff_1k.jpg": {
+        "md5": "63f1832b685c2e55594b6bb82739dacb",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_toolbox/metal_toolbox_diff_1k.jpg",
+        "bytes": 661804
+      },
+      "textures/metal_toolbox_arm_1k.jpg": {
+        "md5": "56cabca578fbafd172ab31b8f0a67a49",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_toolbox/metal_toolbox_arm_1k.jpg",
+        "bytes": 1033149
+      },
+      "metal_toolbox.bin": {
+        "md5": "0a7b37a276056e8c1c714dd4af0351f9",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/metal_toolbox/metal_toolbox.bin",
+        "bytes": 468892
+      }
+    },
+    "meshes": [
+      [
+        "Cube.012",
+        3975
+      ],
+      [
+        "Cube.013",
+        136
+      ],
+      [
+        "Cylinder.021",
+        3682
+      ],
+      [
+        "Cylinder.003",
+        192
+      ],
+      [
+        "Cylinder.006",
+        192
+      ],
+      [
+        "Cylinder.015",
+        6051
+      ]
+    ]
+  },
+  "metal_tool_chest": {
+    "source": "https://polyhaven.com/a/metal_tool_chest",
+    "authors": {
+      "Yann Kervran": "Rigging",
+      "John Hutcheson": "Modeling & Texturing"
+    },
+    "license": "CC0",
+    "files": {
+      "metal_tool_chest_1k.gltf": {
+        "md5": "21cb18a2e84ed49f23a98578c543e5ad",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_tool_chest/metal_tool_chest_1k.gltf",
+        "bytes": 12256
+      },
+      "metal_tool_chest.bin": {
+        "md5": "b62c394a4f6764df8993a8965564b390",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_tool_chest/metal_tool_chest.bin",
+        "bytes": 434496
+      },
+      "textures/metal_tool_chest_nor_gl_1k.jpg": {
+        "md5": "1d53f8a77b5789f6b4e5d72a004bb5bd",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_tool_chest/metal_tool_chest_nor_gl_1k.jpg",
+        "bytes": 604781
+      },
+      "textures/metal_tool_chest_arm_1k.jpg": {
+        "md5": "981d128104104cdb6ab86c648e1d7f46",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_tool_chest/metal_tool_chest_arm_1k.jpg",
+        "bytes": 755794
+      },
+      "textures/metal_tool_chest_diff_1k.jpg": {
+        "md5": "4deaf0af07e8cadbfbd4975b49f597df",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_tool_chest/metal_tool_chest_diff_1k.jpg",
+        "bytes": 552016
+      }
+    },
+    "meshes": [
+      [
+        "Cube.031",
+        5910
+      ],
+      [
+        "Plane.011",
+        1218
+      ],
+      [
+        "Cube.035",
+        2476
+      ],
+      [
+        "BezierCurve.003",
+        576
+      ],
+      [
+        "Cylinder.001",
+        1016
+      ],
+      [
+        "Plane.001",
+        1588
+      ],
+      [
+        "BezierCurve.001",
+        576
+      ]
+    ]
+  }
+}

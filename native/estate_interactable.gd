@@ -10,3 +10,6 @@ func state()->Dictionary:
 	return {}
 func restore(_data:Dictionary)->bool:
 	return false
+
+func interaction_animation()->String:
+	return "Interact"

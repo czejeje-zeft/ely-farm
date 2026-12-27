@@ -1,0 +1,1 @@
+INVENTORY_CONSERVATION_OK unique registered=10 capacity=8; distance, duplicate, invalid equip, forged save, overflow save, drop and JSON restoration verified

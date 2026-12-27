@@ -7,7 +7,7 @@ func _ready() -> void:
 	if "--smoke" in args or "--qa" in args:
 		get_tree().call_deferred("change_scene_to_file","res://main.tscn")
 		return
-	if "--world-smoke" in args or "--world-qa" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args or "--lookdev-soft-eco" in args or "--lookdev-climate" in args or "--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--gate-smoke" in args or "--gate-qa" in args or "--gate-play" in args or "--water-qa" in args or "--water-eco-qa" in args or "--water-play" in args or "--lookdev-bermuda" in args or "--lookdev-bermuda-eco" in args:
+	if "--world-smoke" in args or "--world-qa" in args or "--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args or "--lookdev-soft-eco" in args or "--lookdev-climate" in args or "--lookdev-lawn" in args or "--lookdev-lawn-eco" in args or "--gate-smoke" in args or "--gate-qa" in args or "--gate-play" in args or "--water-qa" in args or "--water-eco-qa" in args or "--water-play" in args or "--lookdev-bermuda" in args or "--lookdev-bermuda-eco" in args or "--inventory-qa" in args or "--inventory-smoke" in args or "--inventory-play" in args:
 		get_tree().call_deferred("change_scene_to_file","res://estate.tscn")
 		return
 	var bg:=ColorRect.new()

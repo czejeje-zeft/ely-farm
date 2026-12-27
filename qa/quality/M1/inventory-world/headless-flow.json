@@ -1,0 +1,16 @@
+{
+	"actual_estate_zone": "machinery",
+	"candidate_save_separate": true,
+	"canonical_station": [
+		350,
+		45
+	],
+	"drop_ground": true,
+	"equip_button": true,
+	"file_state_roundtrip": true,
+	"first_third_pov": true,
+	"held_movement_m": 1.42615222930908,
+	"pickup_E": true,
+	"rendered_frames": {},
+	"rig_wrist": true
+}

@@ -369,3 +369,15 @@ if (plant/'manifest.json').exists():
         assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
         shutil.copyfile(src,target/src.name)
     shutil.copyfile(plant/'manifest.json',target/'manifest.json')
+
+
+# Individually reviewed CC0 farm tools/workshop props, candidates only.
+tools13=root/'assets/source-tools-a13'
+if (tools13/'manifest.json').exists():
+    tm=json.loads((tools13/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'tools-a13';target.mkdir(exist_ok=True)
+    for item in tm['files']:
+        src=tools13/item['file']
+        assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        shutil.copyfile(src,target/src.name)
+    shutil.copyfile(tools13/'manifest.json',target/'manifest.json')

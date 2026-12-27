@@ -55,6 +55,12 @@ jobs:
           grep -q 'ESTATE_GATE_FLOW_OK' "$RUNNER_TEMP/gate-flow.txt"
           timeout 120 "$godot" --headless --path native res://door_lab.tscn | tee "$RUNNER_TEMP/door-flow.txt"
           grep -q 'ESTATE_DOOR_FLOW_OK' "$RUNNER_TEMP/door-flow.txt"
+          timeout 120 "$godot" --headless --path native --script res://test_estate_inventory.gd | tee "$RUNNER_TEMP/inventory-unit.txt"
+          grep -q 'INVENTORY_CONSERVATION_OK' "$RUNNER_TEMP/inventory-unit.txt"
+          timeout 120 "$godot" --headless --path native res://equip_lab.tscn -- --equip-smoke | tee "$RUNNER_TEMP/equip-flow.txt"
+          grep -q 'EQUIP_FLOW_OK' "$RUNNER_TEMP/equip-flow.txt"
+          timeout 120 "$godot" --headless --path native -- --inventory-smoke | tee "$RUNNER_TEMP/inventory-world-flow.txt"
+          grep -q 'INVENTORY_WORLD_FLOW_OK' "$RUNNER_TEMP/inventory-world-flow.txt"
           python tools/check-quality-gate.py
       - name: Export native Windows application
         shell: bash

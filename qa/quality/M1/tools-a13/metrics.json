@@ -1,0 +1,182 @@
+{
+	"metal_tool_chest-mid-three-quarter.png": {
+		"bounds_m": [
+			0.685388445854187,
+			0.651835560798645,
+			0.407153248786926
+		],
+		"height": 700,
+		"materials": 7,
+		"native_rendered_primitives": 16320,
+		"triangle_source": 6678.0,
+		"width": 1000
+	},
+	"metal_tool_chest-original-macro.png": {
+		"bounds_m": [
+			0.685388445854187,
+			0.651835560798645,
+			0.407153248786926
+		],
+		"height": 700,
+		"materials": 7,
+		"native_rendered_primitives": 39282,
+		"triangle_source": 13360.0,
+		"width": 1000
+	},
+	"metal_tool_chest-original-three-quarter.png": {
+		"bounds_m": [
+			0.685388445854187,
+			0.651835560798645,
+			0.407153248786926
+		],
+		"height": 700,
+		"materials": 7,
+		"native_rendered_primitives": 28816,
+		"triangle_source": 13360.0,
+		"width": 1000
+	},
+	"metal_toolbox-mid-three-quarter.png": {
+		"bounds_m": [
+			0.400009900331497,
+			0.347105860710144,
+			0.292328774929047
+		],
+		"height": 700,
+		"materials": 6,
+		"native_rendered_primitives": 21462,
+		"triangle_source": 7194.0,
+		"width": 1000
+	},
+	"metal_toolbox-original-macro.png": {
+		"bounds_m": [
+			0.400009900331497,
+			0.347105860710144,
+			0.292328774929047
+		],
+		"height": 700,
+		"materials": 6,
+		"native_rendered_primitives": 42502,
+		"triangle_source": 14228.0,
+		"width": 1000
+	},
+	"metal_toolbox-original-three-quarter.png": {
+		"bounds_m": [
+			0.400009900331497,
+			0.347105860710144,
+			0.292328774929047
+		],
+		"height": 700,
+		"materials": 6,
+		"native_rendered_primitives": 27898,
+		"triangle_source": 14228.0,
+		"width": 1000
+	},
+	"rusted_spade_01-mid-three-quarter.png": {
+		"bounds_m": [
+			0.168114811182022,
+			1.10090470314026,
+			0.0455642640590668
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 4294,
+		"triangle_source": 5718.0,
+		"width": 1000
+	},
+	"rusted_spade_01-original-macro.png": {
+		"bounds_m": [
+			0.168114811182022,
+			1.10090470314026,
+			0.0455642640590668
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 5726,
+		"triangle_source": 11436.0,
+		"width": 1000
+	},
+	"rusted_spade_01-original-three-quarter.png": {
+		"bounds_m": [
+			0.168114811182022,
+			1.10090470314026,
+			0.0455642640590668
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 4294,
+		"triangle_source": 11436.0,
+		"width": 1000
+	},
+	"watering_can_metal_01-mid-three-quarter.png": {
+		"bounds_m": [
+			0.191018581390381,
+			0.19681853055954,
+			0.452290266752243
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 17761,
+		"triangle_source": 5917.0,
+		"width": 1000
+	},
+	"watering_can_metal_01-original-macro.png": {
+		"bounds_m": [
+			0.191018581390381,
+			0.19681853055954,
+			0.452336072921753
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 35521,
+		"triangle_source": 11837.0,
+		"width": 1000
+	},
+	"watering_can_metal_01-original-three-quarter.png": {
+		"bounds_m": [
+			0.191018581390381,
+			0.19681853055954,
+			0.452336072921753
+		],
+		"height": 700,
+		"materials": 1,
+		"native_rendered_primitives": 35521,
+		"triangle_source": 11837.0,
+		"width": 1000
+	},
+	"wooden_bucket_01-mid-three-quarter.png": {
+		"bounds_m": [
+			0.366342097520828,
+			0.549862384796143,
+			0.341860145330429
+		],
+		"height": 700,
+		"materials": 2,
+		"native_rendered_primitives": 7684,
+		"triangle_source": 2558.0,
+		"width": 1000
+	},
+	"wooden_bucket_01-original-macro.png": {
+		"bounds_m": [
+			0.366970837116241,
+			0.549862384796143,
+			0.342221200466156
+		],
+		"height": 700,
+		"materials": 2,
+		"native_rendered_primitives": 20474,
+		"triangle_source": 5116.0,
+		"width": 1000
+	},
+	"wooden_bucket_01-original-three-quarter.png": {
+		"bounds_m": [
+			0.366970837116241,
+			0.549862384796143,
+			0.342221200466156
+		],
+		"height": 700,
+		"materials": 2,
+		"native_rendered_primitives": 15358,
+		"triangle_source": 5116.0,
+		"width": 1000
+	}
+}

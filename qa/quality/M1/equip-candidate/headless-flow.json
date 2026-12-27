@@ -1,0 +1,20 @@
+{
+	"E_raycast_pickup": true,
+	"G_drop_ground_ray": true,
+	"POV_visibility": true,
+	"Q_equip": true,
+	"bone": "wrist.R",
+	"duplicate_rejected": true,
+	"held_motion_delta_m": 1.22657883167267,
+	"invalid_save_rejected": true,
+	"known_items": 2,
+	"limitations": "Isolated candidate; wrist attachment and first person tool view, no finger IK or true first person hands, pickup animation not grip synchronized, no farm water use yet.",
+	"next_item": true,
+	"owned_items": [
+		"01-can",
+		"02-bucket"
+	],
+	"rendered": false,
+	"roundtrip": true,
+	"touch_button_queue": true
+}
