@@ -1,0 +1,132 @@
+{
+  "status": "Only two genuine static source specimens retained; no vehicle accepted for production. Provider denial responses excluded.",
+  "entries": [
+    {
+      "file": "offroad-4x4.glb",
+      "source": "https://mint.gg/free-3d-models/off-road-4x4-vehicle",
+      "download": "https://mint.gg/free-3d-models/download/off-road-4x4-vehicle.glb",
+      "license": "CC0 (provider page)",
+      "sha256": "f10c5758d53848b117454b49c8d4f9747f07e22a42030aed084415a4318bdfee",
+      "bytes": 2132212,
+      "nodes": 1,
+      "meshes": 1,
+      "materials": 1,
+      "triangles": 19482,
+      "target_game_dimensions_width_length_height_m": [
+        1.85,
+        4.15,
+        1.9
+      ],
+      "limitations": "single mesh static specimen; no working wheels or interior guaranteed",
+      "status": "REJECTED for production: single mesh, warped details, static only"
+    },
+    {
+      "file": "commuter-scooter.glb",
+      "source": "https://mint.gg/free-3d-models/modern-commuter-scooter",
+      "download": "https://mint.gg/free-3d-models/download/modern-commuter-scooter.glb",
+      "license": "CC0 (provider page)",
+      "sha256": "6a58a2ee6cbd4d5645bc55698bc8f7f729f8cb63286b7fa61d1095e51046c882",
+      "bytes": 1873920,
+      "nodes": 1,
+      "meshes": 1,
+      "materials": 1,
+      "triangles": 18280,
+      "target_game_dimensions_width_length_height_m": [
+        0.7,
+        1.9,
+        1.13
+      ],
+      "limitations": "single mesh static specimen; no working wheels or interior guaranteed",
+      "status": "REJECTED for production: single mesh, warped details, static only"
+    }
+  ],
+  "failed": [],
+  "rejected_provider_responses": [
+    {
+      "file": "sedan.glb",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/four-door-saloon-car-silver-with-interior-0ee4e4ad",
+      "download": "https://www.innerscene.com/api/library/four-door-saloon-car-silver-with-interior-0ee4e4ad/download",
+      "license": "CC0 (provider page)",
+      "sha256": "a29274985cc4100ebfc5055cdd68772d0f1e3191c7ea835ab349c7d57ba50d88",
+      "bytes": 241984,
+      "nodes": 1,
+      "meshes": 1,
+      "materials": 2,
+      "triangles": 3336,
+      "advertised_dimensions_width_length_height_m": [
+        2.13,
+        4.727,
+        1.46
+      ],
+      "status": "REJECTED: actual GLB contains provider bulk-download denial sign, not vehicle"
+    },
+    {
+      "file": "family-suv.glb",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/family-suv-white-with-interior-53c8af1b",
+      "download": "https://www.innerscene.com/api/library/family-suv-white-with-interior-53c8af1b/download",
+      "license": "CC0 (provider page)",
+      "sha256": "a6edc08e91601a6285a90b601a966bcc6db63613848921a666b34128be35bd94",
+      "bytes": 232480,
+      "nodes": 1,
+      "meshes": 1,
+      "materials": 2,
+      "triangles": 3204,
+      "advertised_dimensions_width_length_height_m": [
+        2.18,
+        4.577,
+        1.7
+      ],
+      "status": "REJECTED: actual GLB contains provider bulk-download denial sign, not vehicle"
+    },
+    {
+      "file": "dirt-motorbike.glb",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/dirt-motorcycle-0a9c8589",
+      "download": "https://www.innerscene.com/api/library/dirt-motorcycle-0a9c8589/download",
+      "license": "CC0 (provider page)",
+      "sha256": "e1e1c3b967a2f0122913d618bdfbf9f2d72312d3a7fafa928d45c5b059a3c1b4",
+      "bytes": 233344,
+      "nodes": 1,
+      "meshes": 1,
+      "materials": 2,
+      "triangles": 3216,
+      "advertised_dimensions_width_length_height_m": null,
+      "status": "REJECTED: actual GLB contains provider bulk-download denial sign, not vehicle"
+    },
+    {
+      "file": "sport-bike.glb",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/600-cc-supersport-fc3a0b51",
+      "download": "https://www.innerscene.com/api/library/600-cc-supersport-fc3a0b51/download",
+      "license": "CC0 (provider page)",
+      "sha256": "d276126feebd6000fd5d4c680d579179db811c9b4f8e2b05117c42f0b461bc13",
+      "bytes": 227296,
+      "nodes": 1,
+      "meshes": 1,
+      "materials": 2,
+      "triangles": 3132,
+      "advertised_dimensions_width_length_height_m": [
+        0.705,
+        2.02,
+        1.052
+      ],
+      "status": "REJECTED: actual GLB contains provider bulk-download denial sign, not vehicle"
+    },
+    {
+      "file": "touring-bike.glb",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/sport-touring-motorcycle-with-panniers-923e44d8",
+      "download": "https://www.innerscene.com/api/library/sport-touring-motorcycle-with-panniers-923e44d8/download",
+      "license": "CC0 (provider page)",
+      "sha256": "11a53c310813c6644be6e57833c69d7eaa2b3aa51287f57d85b1c166be085572",
+      "bytes": 234208,
+      "nodes": 1,
+      "meshes": 1,
+      "materials": 2,
+      "triangles": 3228,
+      "advertised_dimensions_width_length_height_m": [
+        0.75,
+        2.08,
+        1.18
+      ],
+      "status": "REJECTED: actual GLB contains provider bulk-download denial sign, not vehicle"
+    }
+  ]
+}

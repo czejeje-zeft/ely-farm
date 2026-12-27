@@ -74,3 +74,6 @@ qa/quality/M3/greenhouse-a32/**/*.png
 
 # A33 source render PNGs retained locally.
 qa/quality/M3/greenhouse-a33/**/*.png
+
+# A34 actual native vehicle screenshots; JPEG evidence retained.
+qa/quality/M4/vehicles-a34/**/*.png

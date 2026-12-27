@@ -1,0 +1,52 @@
+{
+  "status": "FAIL",
+  "type": "actual four-angle native model specimen review",
+  "not_integrated": true,
+  "results": {
+    "sedan": {
+      "decision": "REJECTED",
+      "reason": "provider returned a 3D warning sign saying bulk downloads not allowed; not the listed vehicle; no attempt to bypass provider restriction",
+      "actual_evidence": "sedan-three-quarter.jpg"
+    },
+    "family-suv": {
+      "decision": "REJECTED",
+      "reason": "provider returned a 3D warning sign saying bulk downloads not allowed; not the listed vehicle; no attempt to bypass provider restriction",
+      "actual_evidence": "family-suv-three-quarter.jpg"
+    },
+    "dirt-motorbike": {
+      "decision": "REJECTED",
+      "reason": "provider returned a 3D warning sign saying bulk downloads not allowed; not the listed vehicle; no attempt to bypass provider restriction",
+      "actual_evidence": "dirt-motorbike-three-quarter.jpg"
+    },
+    "sport-bike": {
+      "decision": "REJECTED",
+      "reason": "provider returned a 3D warning sign saying bulk downloads not allowed; not the listed vehicle; no attempt to bypass provider restriction",
+      "actual_evidence": "sport-bike-three-quarter.jpg"
+    },
+    "touring-bike": {
+      "decision": "REJECTED",
+      "reason": "provider returned a 3D warning sign saying bulk downloads not allowed; not the listed vehicle; no attempt to bypass provider restriction",
+      "actual_evidence": "touring-bike-three-quarter.jpg"
+    },
+    "offroad-4x4": {
+      "decision": "REJECTED",
+      "reason": "Warps and melted seams on hood/roll cage/tires; single fused mesh; no independent wheel/interior animation.",
+      "actual_evidence": [
+        "offroad-4x4-detail.jpg",
+        "offroad-4x4-opposite-quarter.jpg",
+        "offroad-4x4-profile.jpg",
+        "offroad-4x4-three-quarter.jpg"
+      ]
+    },
+    "commuter-scooter": {
+      "decision": "REJECTED",
+      "reason": "Wrong retro Vespa-like proportions for modern Vario-type scooter, warped/fused panels, fake details, single static mesh.",
+      "actual_evidence": [
+        "commuter-scooter-detail.jpg",
+        "commuter-scooter-opposite-quarter.jpg",
+        "commuter-scooter-profile.jpg",
+        "commuter-scooter-three-quarter.jpg"
+      ]
+    }
+  }
+}

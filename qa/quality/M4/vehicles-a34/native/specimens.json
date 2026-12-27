@@ -1,0 +1,205 @@
+[
+	{
+		"file": "sedan.glb",
+		"normalized_extent": [
+			0.0646854788064957,
+			0.94539999961853,
+			4.72700023651123
+		],
+		"qualification": "visual review pending; original static specimen, no wheel/door/cabin guarantee",
+		"qualified_for_driving": false,
+		"raw_extent": [
+			0.189999997615814,
+			0.0379999987781048,
+			0.0026000002399087
+		],
+		"rendered": true,
+		"source_triangle_count": 3336.0,
+		"target_width_length_height": [
+			2.13,
+			4.727,
+			1.46
+		],
+		"uniform_scale": 24.8789476806107,
+		"views": [
+			"sedan-three-quarter.png",
+			"sedan-opposite-quarter.png",
+			"sedan-profile.png",
+			"sedan-detail.png"
+		]
+	},
+	{
+		"file": "family-suv.glb",
+		"normalized_extent": [
+			0.0626328364014626,
+			0.915399968624115,
+			4.5770001411438
+		],
+		"qualification": "visual review pending; original static specimen, no wheel/door/cabin guarantee",
+		"qualified_for_driving": false,
+		"raw_extent": [
+			0.189999997615814,
+			0.0379999987781048,
+			0.0026000002399087
+		],
+		"rendered": true,
+		"source_triangle_count": 3204.0,
+		"target_width_length_height": [
+			2.18,
+			4.577,
+			1.7
+		],
+		"uniform_scale": 24.0894739864936,
+		"views": [
+			"family-suv-three-quarter.png",
+			"family-suv-opposite-quarter.png",
+			"family-suv-profile.png",
+			"family-suv-detail.png"
+		]
+	},
+	{
+		"file": "dirt-motorbike.glb",
+		"normalized_extent": [
+			0.0290106236934662,
+			0.42399999499321,
+			2.12000012397766
+		],
+		"qualification": "visual review pending; original static specimen, no wheel/door/cabin guarantee",
+		"qualified_for_driving": false,
+		"raw_extent": [
+			0.189999997615814,
+			0.0379999987781048,
+			0.0026000002399087
+		],
+		"rendered": true,
+		"source_triangle_count": 3216.0,
+		"target_width_length_height": [
+			0.82,
+			2.12,
+			1.15
+		],
+		"uniform_scale": 11.1578948768552,
+		"views": [
+			"dirt-motorbike-three-quarter.png",
+			"dirt-motorbike-opposite-quarter.png",
+			"dirt-motorbike-profile.png",
+			"dirt-motorbike-detail.png"
+		]
+	},
+	{
+		"file": "sport-bike.glb",
+		"normalized_extent": [
+			0.027642197906971,
+			0.404000014066696,
+			2.01999998092651
+		],
+		"qualification": "visual review pending; original static specimen, no wheel/door/cabin guarantee",
+		"qualified_for_driving": false,
+		"raw_extent": [
+			0.189999997615814,
+			0.0379999987781048,
+			0.0026000002399087
+		],
+		"rendered": true,
+		"source_triangle_count": 3132.0,
+		"target_width_length_height": [
+			0.705,
+			2.02,
+			1.052
+		],
+		"uniform_scale": 10.6315790807772,
+		"views": [
+			"sport-bike-three-quarter.png",
+			"sport-bike-opposite-quarter.png",
+			"sport-bike-profile.png",
+			"sport-bike-detail.png"
+		]
+	},
+	{
+		"file": "touring-bike.glb",
+		"normalized_extent": [
+			0.028463251888752,
+			0.416000008583069,
+			2.07999992370605
+		],
+		"qualification": "visual review pending; original static specimen, no wheel/door/cabin guarantee",
+		"qualified_for_driving": false,
+		"raw_extent": [
+			0.189999997615814,
+			0.0379999987781048,
+			0.0026000002399087
+		],
+		"rendered": true,
+		"source_triangle_count": 3228.0,
+		"target_width_length_height": [
+			0.75,
+			2.08,
+			1.18
+		],
+		"uniform_scale": 10.947368558424,
+		"views": [
+			"touring-bike-three-quarter.png",
+			"touring-bike-opposite-quarter.png",
+			"touring-bike-profile.png",
+			"touring-bike-detail.png"
+		]
+	},
+	{
+		"file": "offroad-4x4.glb",
+		"normalized_extent": [
+			2.05347776412964,
+			2.11711859703064,
+			4.15000057220459
+		],
+		"qualification": "visual review pending; original static specimen, no wheel/door/cabin guarantee",
+		"qualified_for_driving": false,
+		"raw_extent": [
+			0.933570742607117,
+			0.962503731250763,
+			1.88671088218689
+		],
+		"rendered": true,
+		"source_triangle_count": 19482.0,
+		"target_width_length_height": [
+			1.85,
+			4.15,
+			1.9
+		],
+		"uniform_scale": 2.19959509386501,
+		"views": [
+			"offroad-4x4-three-quarter.png",
+			"offroad-4x4-opposite-quarter.png",
+			"offroad-4x4-profile.png",
+			"offroad-4x4-detail.png"
+		]
+	},
+	{
+		"file": "commuter-scooter.glb",
+		"normalized_extent": [
+			0.885395407676697,
+			1.43326091766357,
+			1.89999997615814
+		],
+		"qualification": "visual review pending; original static specimen, no wheel/door/cabin guarantee",
+		"qualified_for_driving": false,
+		"raw_extent": [
+			0.886845529079437,
+			1.43560838699341,
+			1.90311193466187
+		],
+		"rendered": true,
+		"source_triangle_count": 18280.0,
+		"target_width_length_height": [
+			0.7,
+			1.9,
+			1.13
+		],
+		"uniform_scale": 0.998364817851653,
+		"views": [
+			"commuter-scooter-three-quarter.png",
+			"commuter-scooter-opposite-quarter.png",
+			"commuter-scooter-profile.png",
+			"commuter-scooter-detail.png"
+		]
+	}
+]

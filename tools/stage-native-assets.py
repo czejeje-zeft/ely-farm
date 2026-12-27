@@ -626,3 +626,13 @@ if (a31/'manifest.json').exists():
             if 'nor_gl' in src.name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
             text_changed(imp,t)
     copy_changed(a31/'manifest.json',target/'manifest.json')
+
+# A34 seven independent vehicle specimens. Visual/driveability unqualified.
+vehicles_a34=root/'assets/source-vehicles-a32'
+if (vehicles_a34/'manifest.json').exists():
+    info=json.loads((vehicles_a34/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'vehicles-a34';target.mkdir(exist_ok=True)
+    for item in info['entries']:
+        src=vehicles_a34/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        copy_changed(src,target/src.name)
+    copy_changed(vehicles_a34/'manifest.json',target/'manifest.json')
