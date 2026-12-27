@@ -1,0 +1,48 @@
+{
+  "view": "garden",
+  "upgrade": "greenhouse",
+  "errors": [],
+  "failedRequests": [],
+  "notes": "Actual WebGL2 software-rendered browser screenshot on GitHub runner, not physical Android or a realism certification",
+  "initial": {
+    "software": false,
+    "revision": "180",
+    "points": 171,
+    "groups": [
+      "sedan",
+      "family",
+      "offroad",
+      "vario",
+      "trail",
+      "sport",
+      "touring",
+      "garage",
+      "tractor",
+      "solar",
+      "straw",
+      "Pisang kepok",
+      "Pisang raja",
+      "Bambu petung",
+      "Bambu apus",
+      "Sagu",
+      "Pepaya California",
+      "Buah naga",
+      "Mangga kompak",
+      "greenhouse",
+      "lawn",
+      "house"
+    ]
+  },
+  "asset": {
+    "status": "loaded",
+    "count": 4,
+    "source": "greenhouse_tropical_detail_v2",
+    "removed": 0
+  },
+  "frame": {
+    "title": "Kebun & agroforestri",
+    "glError": 0,
+    "calls": 260,
+    "triangles": 22246946
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "provider": "JANCTION Render",
+  "limit": "max_yen=0; no payment; one key for this batch",
+  "assets": [
+    {
+      "name": "mango",
+      "model": "mango_compact_dense_canopy_v5_lod1.glb",
+      "license": "CC BY-SA 3.0 (texture derivative; credits/SOURCES-BOTANICAL.md)",
+      "status": "done",
+      "gpu_seconds": 6.35,
+      "device": "GPU/CUDA",
+      "cost": {
+        "free": true,
+        "reserved_yen": 0,
+        "charged_yen": 0,
+        "settled": false,
+        "free_gpu_seconds": 4.0,
+        "charge_yen_max": 0,
+        "free_covered_yen": 1,
+        "final_yen": 0
+      },
+      "downloaded_images": [
+        "mango-frame_0001.png",
+        "mango-frame_0002.png",
+        "mango-frame_0003.png",
+        "mango-frame_0004.png",
+        "mango-sheet.png"
+      ]
+    },
+    {
+      "name": "grass",
+      "model": "lawn_bermuda_trimmed_v6_lod2.glb",
+      "license": "CC0 source texture; credits/SOURCES-BOTANICAL.md",
+      "status": "done",
+      "gpu_seconds": 4.39,
+      "device": "GPU/CUDA",
+      "cost": {
+        "free": true,
+        "reserved_yen": 0,
+        "charged_yen": 0,
+        "settled": false,
+        "free_gpu_seconds": 4.0,
+        "charge_yen_max": 0,
+        "free_covered_yen": 1,
+        "final_yen": 0
+      },
+      "downloaded_images": [
+        "grass-frame_0001.png",
+        "grass-frame_0002.png",
+        "grass-frame_0003.png",
+        "grass-frame_0004.png",
+        "grass-sheet.png"
+      ]
+    }
+  ],
+  "connected": true
+}
