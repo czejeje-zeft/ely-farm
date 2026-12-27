@@ -1,0 +1,43 @@
+{
+  "scope": "Native Godot 4.8 Compatibility Intel UHD; screenshots are isolated specimen, not final realism; sampled FPS unstable at shader warmup and not mobile performance",
+  "smoke": "NATIVE_SMOKE_OK tiles=204 high_clusters=204 mobile_triangles=66028",
+  "frames": [
+    [
+      "mobile-ground",
+      187,
+      66028,
+      1
+    ],
+    [
+      "mobile-macro",
+      187,
+      66028,
+      24
+    ],
+    [
+      "mobile-overview",
+      0,
+      0,
+      25
+    ],
+    [
+      "detail-ground",
+      204,
+      127438,
+      25
+    ],
+    [
+      "detail-macro",
+      213,
+      154086,
+      25
+    ],
+    [
+      "detail-overview",
+      0,
+      0,
+      25
+    ]
+  ],
+  "quality": "candidate, not accepted"
+}

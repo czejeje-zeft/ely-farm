@@ -16,3 +16,12 @@ flower-sites.json
 node_modules/
 preview-performance-*.png
 
+
+native/.godot/
+native/assets/generated/
+native-build/
+native-texture-reference.jpg
+
+
+native-grass-atlas-reference.png
+
