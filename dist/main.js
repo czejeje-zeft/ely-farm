@@ -412,7 +412,7 @@ for(let z=-205;z<465;z+=13)for(let x=-190;x<655;x+=13){if((x>-18&&x<410&&z>-18&&
 // Fine garden vegetation for close shots. No grass on footpaths or structures.
 if(!software){for(let i=0;i<3800;i++){let x=108+rand()*35,z=17+rand()*45;
  if((x>=121.5&&x<=137.5&&z>=25.5&&z<=44.5)||(x>=113.5&&x<=126.5&&z>=34.5&&z<=47.5&&!(x>114.5&&x<119.7&&z>41.1&&z<45.8&&!(x>118.2&&x<119.7)))||(x>=129.5&&z>=49.5)||(x>117.5&&x<122.5&&z>46&&z<54))continue;
- rand();rand(); // preserve seeded downstream placements; replaced by dense curved lawn blades}}
+ rand();rand(); /* preserve seeded downstream placements; replaced by dense curved lawn blades */}}
 // GPU instance tufts are synchronized to the Rev07 cultivable-cell raster.
 {for(const [x,z,kind,spacing,rot] of plantRows){const grass=kind==='grass'||kind==='solarforage'||kind==='sela_feed',maize=kind==='feedcrop';const col=maize?0xc1de9c:grass?0xa5d891:0xb8dda1,geo=maize?lowCrop[1]:grass?lowCrop[0]:lowCrop[2];batch(geo,col,x,.08,z,spacing,maize?1.30:grass?.56:.75,spacing,[0,maize?0:rot,0],{kind:'cropLeaf'});}
 }
