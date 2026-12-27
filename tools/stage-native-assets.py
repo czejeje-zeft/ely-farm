@@ -509,4 +509,13 @@ if (f20/'manifest.json').exists():
         src=f20/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
         copy_changed(src,target/src.name)
     copy_changed(f20/'manifest.json',target/'manifest.json')
+# A21 separately qualified livestock models.
+a21=root/'assets/source-animals-a21'
+if (a21/'manifest.json').exists():
+    info=json.loads((a21/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'animals-a21';target.mkdir(exist_ok=True)
+    for item in info['files']:
+        src=a21/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        copy_changed(src,target/src.name)
+    copy_changed(a21/'manifest.json',target/'manifest.json')
 print("NATIVE_STAGE_CHANGED",staging_stats)

@@ -1,0 +1,1007 @@
+{
+  "files": [
+    {
+      "asset": "tevy-cow-lod0",
+      "file": "tevy-cow-lod0.glb",
+      "source_url": "https://tevy.dev/models/dairy-cow/v2/lod0.glb",
+      "page": "https://tevy.dev/models/dairy-cow",
+      "license": "CC0 per Tevy listing",
+      "source_sha256": "d2788dd56c326be88149bc1b08f15365e94c6a91f2f719c4c1bd981c4601f4bf",
+      "source_bytes": 2066640,
+      "triangles": 24480,
+      "source_triangles": 24480,
+      "normalized_error": 0,
+      "animations": [
+        "idle",
+        "graze",
+        "trot",
+        "walk"
+      ],
+      "joints": [
+        29
+      ],
+      "sha256": "8de128c79de1c3b15171422667392c0c2b7b1a9987f9c5641d7aa0e9fe39baa5",
+      "bytes": 2954848,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers; baked uniform skin quantization into native metre vertices, adjusted inverse bind matrices, unchanged source joint transforms and clips",
+      "bind_rest_identity_error": 4.295656419461835e-07
+    },
+    {
+      "asset": "tevy-cow-lod1",
+      "file": "tevy-cow-lod1.glb",
+      "source_url": "https://tevy.dev/models/dairy-cow/v2/lod1.glb",
+      "page": "https://tevy.dev/models/dairy-cow",
+      "license": "CC0 per Tevy listing",
+      "source_sha256": "4dd5e3d6770f7c262fbe775a8c0a9e83112d9978d2349f82938fba1de58dc8db",
+      "source_bytes": 712912,
+      "triangles": 7000,
+      "source_triangles": 7000,
+      "normalized_error": 0,
+      "animations": [
+        "idle",
+        "graze",
+        "trot",
+        "walk"
+      ],
+      "joints": [
+        29
+      ],
+      "sha256": "7fd16b56a717b83f8bf2ca624657576f23b103e0c6cece2824347ee5cf253637",
+      "bytes": 922320,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers; baked uniform skin quantization into native metre vertices, adjusted inverse bind matrices, unchanged source joint transforms and clips",
+      "bind_rest_identity_error": 4.6779255002959985e-07
+    },
+    {
+      "asset": "tevy-cow-lod2",
+      "file": "tevy-cow-lod2.glb",
+      "source_url": "https://tevy.dev/models/dairy-cow/v2/lod2.glb",
+      "page": "https://tevy.dev/models/dairy-cow",
+      "license": "CC0 per Tevy listing",
+      "source_sha256": "8f18d6d4b7c9c49ba5292f4c7096589d8a50832e71bab4d9ab863f0b9d9920c0",
+      "source_bytes": 222088,
+      "triangles": 900,
+      "source_triangles": 900,
+      "normalized_error": 0,
+      "animations": [
+        "idle",
+        "graze",
+        "trot",
+        "walk"
+      ],
+      "joints": [
+        29
+      ],
+      "sha256": "e9b400a3a1c1a6a4b2b7142b5af1fe432c439ae53dfea9c735069907903fa464",
+      "bytes": 227820,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers; baked uniform skin quantization into native metre vertices, adjusted inverse bind matrices, unchanged source joint transforms and clips",
+      "bind_rest_identity_error": 4.4447336655650815e-07
+    },
+    {
+      "asset": "rigged-dorper-sheep",
+      "file": "rigged-dorper-sheep-lod0.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/2f5f158e92fd94b36d9d1197d6dd72eafb7d7c9637c8025b1beae9eae65f1c42",
+      "page": "https://mint.gg/free-3d-models/dorper-sheep",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "6c2d09196e496d438bc7e0c1893b75999371960096ca823c1f2c86aff003a28c",
+      "source_bytes": 1280868,
+      "triangles": 19558,
+      "source_triangles": 19558,
+      "normalized_error": 0,
+      "animations": [
+        "idle",
+        "walk",
+        "graze"
+      ],
+      "joints": [
+        18
+      ],
+      "sha256": "0871a1b7716e340063f4990b2e06343e4f10e00f0fbb49c9d4df2d6379a79b9d",
+      "bytes": 2067412,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.96,
+      "walk_speed_m_s": 0.45362903225806456,
+      "peak_muzzle_y_m": 0.12674879753656215,
+      "peak_head_min_y_m": 0.12259274298383462,
+      "peak_pitch_deg": [
+        39.99999999999999,
+        100.67286265790683,
+        -14.725456336252554,
+        -59.99999927064731
+      ]
+    },
+    {
+      "asset": "rigged-dorper-sheep",
+      "file": "rigged-dorper-sheep-lod1.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/2f5f158e92fd94b36d9d1197d6dd72eafb7d7c9637c8025b1beae9eae65f1c42",
+      "page": "https://mint.gg/free-3d-models/dorper-sheep",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "6c2d09196e496d438bc7e0c1893b75999371960096ca823c1f2c86aff003a28c",
+      "source_bytes": 1280868,
+      "triangles": 5476,
+      "source_triangles": 19558,
+      "normalized_error": 0.00158063939306885,
+      "animations": [
+        "idle",
+        "walk",
+        "graze"
+      ],
+      "joints": [
+        18
+      ],
+      "sha256": "d35e9c3b9c7aca35aec4d7267b440d21e80848a95246348991a20fd958ca1edc",
+      "bytes": 638512,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.96,
+      "walk_speed_m_s": 0.45362903225806456,
+      "peak_muzzle_y_m": 0.12726717893449846,
+      "peak_head_min_y_m": 0.12274757910783816,
+      "peak_pitch_deg": [
+        39.99999999999999,
+        100.67286265790683,
+        -14.725456336252554,
+        -59.99999927064731
+      ]
+    },
+    {
+      "asset": "rigged-dorper-sheep",
+      "file": "rigged-dorper-sheep-lod2.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/2f5f158e92fd94b36d9d1197d6dd72eafb7d7c9637c8025b1beae9eae65f1c42",
+      "page": "https://mint.gg/free-3d-models/dorper-sheep",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "6c2d09196e496d438bc7e0c1893b75999371960096ca823c1f2c86aff003a28c",
+      "source_bytes": 1280868,
+      "triangles": 1172,
+      "source_triangles": 19558,
+      "normalized_error": 0.008915816433727741,
+      "animations": [
+        "idle",
+        "walk",
+        "graze"
+      ],
+      "joints": [
+        18
+      ],
+      "sha256": "3728038085ef6273ecb34b5ee843cc3b89e6017a1b1766c76491d35b84cea722",
+      "bytes": 204212,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.96,
+      "walk_speed_m_s": 0.45362903225806456,
+      "peak_muzzle_y_m": 0.12924526530940914,
+      "peak_head_min_y_m": 0.124592870145332,
+      "peak_pitch_deg": [
+        39.99999999999999,
+        100.67286265790683,
+        -14.725456336252554,
+        -59.99999927064731
+      ]
+    },
+    {
+      "asset": "rigged-rhode-island-red-chicken",
+      "file": "rigged-rhode-island-red-chicken-lod0.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/68d83fc6e0f439bca33951b73184c507ee81d9e28a37982e0879ff79a424592a",
+      "page": "https://mint.gg/free-3d-models/rhode-island-red-chicken",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "2f35de2f0f7a8023b1e6e025cb05fbb0785e05e14491e9812c382e68cd3ef211",
+      "source_bytes": 1509908,
+      "triangles": 19888,
+      "source_triangles": 19888,
+      "normalized_error": 0,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "4ce997ba3004f290fc7330765cf404df35a8b0989a89429fa5098c2a624c43ed",
+      "bytes": 2436264,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.46,
+      "walk_speed_m_s": 0.24905123339658441,
+      "peak_muzzle_y_m": 0.059514614814722186,
+      "peak_head_min_y_m": 0.05834994877915306,
+      "peak_pitch_deg": [
+        39.99999999999999,
+        115.21407827719148,
+        -17.20690840655274,
+        -59.999999842870125
+      ]
+    },
+    {
+      "asset": "rigged-rhode-island-red-chicken",
+      "file": "rigged-rhode-island-red-chicken-lod1.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/68d83fc6e0f439bca33951b73184c507ee81d9e28a37982e0879ff79a424592a",
+      "page": "https://mint.gg/free-3d-models/rhode-island-red-chicken",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "2f35de2f0f7a8023b1e6e025cb05fbb0785e05e14491e9812c382e68cd3ef211",
+      "source_bytes": 1509908,
+      "triangles": 5568,
+      "source_triangles": 19888,
+      "normalized_error": 0.001941179041750729,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "b6dd329f2b05ac1048214eaceee3a999a0121f75cdf75eeb8234c16cff58957e",
+      "bytes": 774160,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.46,
+      "walk_speed_m_s": 0.24905123339658441,
+      "peak_muzzle_y_m": 0.0598519151737686,
+      "peak_head_min_y_m": 0.058123055489509204,
+      "peak_pitch_deg": [
+        39.99999999999999,
+        115.21407827719148,
+        -17.20690840655274,
+        -59.999999842870125
+      ]
+    },
+    {
+      "asset": "rigged-rhode-island-red-chicken",
+      "file": "rigged-rhode-island-red-chicken-lod2.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/68d83fc6e0f439bca33951b73184c507ee81d9e28a37982e0879ff79a424592a",
+      "page": "https://mint.gg/free-3d-models/rhode-island-red-chicken",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "2f35de2f0f7a8023b1e6e025cb05fbb0785e05e14491e9812c382e68cd3ef211",
+      "source_bytes": 1509908,
+      "triangles": 1992,
+      "source_triangles": 19888,
+      "normalized_error": 0.024510663002729416,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "9785260cdef9e83f0ee60a8beff55b89c583a0ce29ef8277236e40a3e6139e59",
+      "bytes": 305980,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.46,
+      "walk_speed_m_s": 0.24905123339658441,
+      "peak_muzzle_y_m": 0.06114305398851999,
+      "peak_head_min_y_m": 0.058123055489509204,
+      "peak_pitch_deg": [
+        39.99999999999999,
+        115.21407827719148,
+        -17.20690840655274,
+        -59.999999842870125
+      ]
+    },
+    {
+      "asset": "rigged-farm-duck",
+      "file": "rigged-farm-duck-lod0.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/a0f9fa81f5fe8ad149866fb52851221883ce840621e2870cce6a5bf97d4e8113",
+      "page": "https://mint.gg/free-3d-models/farm-duck",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "63745cf9ebe437e81891e9f153e5bd801698d66d3f29645c4866ce059bcb15df",
+      "source_bytes": 1326612,
+      "triangles": 19130,
+      "source_triangles": 19130,
+      "normalized_error": 0,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "32fccc233772637d94f9d5fcddc1a2528f3563675adf30ea51cd963330c9fdae",
+      "bytes": 2095132,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.47,
+      "walk_speed_m_s": 0.1852659110723627,
+      "peak_muzzle_y_m": 0.026488477389735615,
+      "peak_head_min_y_m": 0.025123372326074908,
+      "peak_pitch_deg": [
+        37.847589307542236,
+        78.30453288221375,
+        13.239982957698482,
+        -35.52130266332512
+      ]
+    },
+    {
+      "asset": "rigged-farm-duck",
+      "file": "rigged-farm-duck-lod1.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/a0f9fa81f5fe8ad149866fb52851221883ce840621e2870cce6a5bf97d4e8113",
+      "page": "https://mint.gg/free-3d-models/farm-duck",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "63745cf9ebe437e81891e9f153e5bd801698d66d3f29645c4866ce059bcb15df",
+      "source_bytes": 1326612,
+      "triangles": 5356,
+      "source_triangles": 19130,
+      "normalized_error": 0.0010218268726021051,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "7b82b2714aeece51b39b9830a69349b4cc29a182f8fdaf7cf7ce6730bc9c3d3a",
+      "bytes": 615936,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.47,
+      "walk_speed_m_s": 0.1852659110723627,
+      "peak_muzzle_y_m": 0.026683737715812915,
+      "peak_head_min_y_m": 0.025137218435225206,
+      "peak_pitch_deg": [
+        37.847589307542236,
+        78.30453288221375,
+        13.239982957698482,
+        -35.52130266332512
+      ]
+    },
+    {
+      "asset": "rigged-farm-duck",
+      "file": "rigged-farm-duck-lod2.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/a0f9fa81f5fe8ad149866fb52851221883ce840621e2870cce6a5bf97d4e8113",
+      "page": "https://mint.gg/free-3d-models/farm-duck",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "63745cf9ebe437e81891e9f153e5bd801698d66d3f29645c4866ce059bcb15df",
+      "source_bytes": 1326612,
+      "triangles": 1148,
+      "source_triangles": 19130,
+      "normalized_error": 0.0055046468041837215,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "e552d359ae7021a1ac6fceab012c25ac920db9f7e45b3f3a49f3b8a7af8fe752",
+      "bytes": 186204,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.47,
+      "walk_speed_m_s": 0.1852659110723627,
+      "peak_muzzle_y_m": 0.02885354963807575,
+      "peak_head_min_y_m": 0.024978698821585738,
+      "peak_pitch_deg": [
+        37.847589307542236,
+        78.30453288221375,
+        13.239982957698482,
+        -35.52130266332512
+      ]
+    },
+    {
+      "asset": "rigged-farm-goose",
+      "file": "rigged-farm-goose-lod0.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/cd02d7160aa451a986252f633f2d0bb8390026c57b98bcf63aff9352db65bda7",
+      "page": "https://mint.gg/free-3d-models/farm-goose",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "c429436f8eaaf84c9820933e9449da72f0779e28c401c7769df4ee3350d1e404",
+      "source_bytes": 1964172,
+      "triangles": 19146,
+      "source_triangles": 19146,
+      "normalized_error": 0,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "1c9427581ff7da81078fa950aa481129de4fdc8dfc767ad09f8c25a083936da1",
+      "bytes": 3030076,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.71,
+      "walk_speed_m_s": 0.2923387096774193,
+      "peak_muzzle_y_m": 0.025887143308043325,
+      "peak_head_min_y_m": 0.0234979367453374,
+      "peak_pitch_deg": [
+        35.369322252165446,
+        81.04360332159521,
+        13.222625944482726,
+        -36.41195034556366
+      ]
+    },
+    {
+      "asset": "rigged-farm-goose",
+      "file": "rigged-farm-goose-lod1.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/cd02d7160aa451a986252f633f2d0bb8390026c57b98bcf63aff9352db65bda7",
+      "page": "https://mint.gg/free-3d-models/farm-goose",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "c429436f8eaaf84c9820933e9449da72f0779e28c401c7769df4ee3350d1e404",
+      "source_bytes": 1964172,
+      "triangles": 5360,
+      "source_triangles": 19146,
+      "normalized_error": 0.0015022563748061657,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "056a2d9567dc573d7f8b16461fd00ee5d33358da67c032f0cb5508cf4b17364b",
+      "bytes": 875620,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.71,
+      "walk_speed_m_s": 0.2923387096774193,
+      "peak_muzzle_y_m": 0.026800708010331784,
+      "peak_head_min_y_m": 0.0230786785985663,
+      "peak_pitch_deg": [
+        35.369322252165446,
+        81.04360332159521,
+        13.222625944482726,
+        -36.41195034556366
+      ]
+    },
+    {
+      "asset": "rigged-farm-goose",
+      "file": "rigged-farm-goose-lod2.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/cd02d7160aa451a986252f633f2d0bb8390026c57b98bcf63aff9352db65bda7",
+      "page": "https://mint.gg/free-3d-models/farm-goose",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "c429436f8eaaf84c9820933e9449da72f0779e28c401c7769df4ee3350d1e404",
+      "source_bytes": 1964172,
+      "triangles": 1788,
+      "source_triangles": 19146,
+      "normalized_error": 0.024479640647768974,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "6b92062b1522e80306f0875ca6538fee57e7ce922726960bf27b7e8174e5704a",
+      "bytes": 308388,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.71,
+      "walk_speed_m_s": 0.2923387096774193,
+      "peak_muzzle_y_m": 0.07293947035189319,
+      "peak_head_min_y_m": 0.02305363130329749,
+      "peak_pitch_deg": [
+        35.369322252165446,
+        81.04360332159521,
+        13.222625944482726,
+        -36.41195034556366
+      ]
+    },
+    {
+      "asset": "rigged-turkey",
+      "file": "rigged-turkey-lod0.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/5597c5f7f0047d5bf830ca227659f0e00c2e57deb94a1e4207a28bc77c9ed507",
+      "page": "https://mint.gg/free-3d-models/turkey",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "ad11da2e26c1de49ae6c1f301f9a82483b5ad579774f108cefbec96fa332f1de",
+      "source_bytes": 2594932,
+      "triangles": 19682,
+      "source_triangles": 19682,
+      "normalized_error": 0,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "8b9c7e331e162e71e78613b75760c1c686629ef19589e0783023d2b82bededa6",
+      "bytes": 3716776,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.86,
+      "walk_speed_m_s": 0.27537372147915035,
+      "peak_muzzle_y_m": 0.15721094179971676,
+      "peak_head_min_y_m": 0.11701578172629966,
+      "peak_pitch_deg": [
+        39.99999999999996,
+        100.75317700289402,
+        -13.174149665909688,
+        -59.999993920507414
+      ]
+    },
+    {
+      "asset": "rigged-turkey",
+      "file": "rigged-turkey-lod1.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/5597c5f7f0047d5bf830ca227659f0e00c2e57deb94a1e4207a28bc77c9ed507",
+      "page": "https://mint.gg/free-3d-models/turkey",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "ad11da2e26c1de49ae6c1f301f9a82483b5ad579774f108cefbec96fa332f1de",
+      "source_bytes": 2594932,
+      "triangles": 5612,
+      "source_triangles": 19682,
+      "normalized_error": 0.00893216673284769,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "681cba8306a429da7489632cb207296cfc40176449c9a346a436dbe45eed2166",
+      "bytes": 1144436,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.86,
+      "walk_speed_m_s": 0.27537372147915035,
+      "peak_muzzle_y_m": 0.17713121277174732,
+      "peak_head_min_y_m": 0.12152753211260536,
+      "peak_pitch_deg": [
+        39.99999999999996,
+        100.75317700289402,
+        -13.174149665909688,
+        -59.999993920507414
+      ]
+    },
+    {
+      "asset": "rigged-turkey",
+      "file": "rigged-turkey-lod2.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/5597c5f7f0047d5bf830ca227659f0e00c2e57deb94a1e4207a28bc77c9ed507",
+      "page": "https://mint.gg/free-3d-models/turkey",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "ad11da2e26c1de49ae6c1f301f9a82483b5ad579774f108cefbec96fa332f1de",
+      "source_bytes": 2594932,
+      "triangles": 5364,
+      "source_triangles": 19682,
+      "normalized_error": 0.02469019405543804,
+      "animations": [
+        "idle",
+        "walk",
+        "peck"
+      ],
+      "joints": [
+        14
+      ],
+      "sha256": "82fe415540f7234b11655b4b52f2b892f587ef9bf388b8ccce5fb0aef8078134",
+      "bytes": 684996,
+      "derivative": "Original landmarked skeleton + anatomical vertex masks + two-link gait, source material retained except modest brightness calibration; experimental, does not certify realistic motion.",
+      "meters_height_target": 0.86,
+      "walk_speed_m_s": 0.27537372147915035,
+      "peak_muzzle_y_m": 0.1799869262613198,
+      "peak_head_min_y_m": 0.1264812193159854,
+      "peak_pitch_deg": [
+        39.99999999999996,
+        100.75317700289402,
+        -13.174149665909688,
+        -59.999993920507414
+      ]
+    }
+  ],
+  "reviewed_comparators": [
+    {
+      "asset": "grab3d-cow",
+      "file": "grab3d-cow-full.glb",
+      "source_url": "https://grab3d.com/dl/cow/cow.glb",
+      "page": "https://grab3d.com/models/animals/cow/",
+      "license": "CC0 per source listing, verified 2026-12-27",
+      "source_sha256": "52484c114937aee259478c0a00b7c1d754b17948fcc1fda5cebce8c26a8cd1b2",
+      "source_bytes": 14143308,
+      "triangles": 385450,
+      "source_triangles": 385450,
+      "normalized_error": 0,
+      "animations": [],
+      "joints": [],
+      "sha256": "ba44d7939526f7ad2e369b6766e777f478220ef7ed533702513cb04b9d8f63e1",
+      "bytes": 23391924,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Static comparison only; excessive full model and retarget distorted forelegs. Source Tevy rig selected for playable candidate."
+    },
+    {
+      "asset": "grab3d-cow",
+      "file": "grab3d-cow-lod0.glb",
+      "source_url": "https://grab3d.com/dl/cow/cow.glb",
+      "page": "https://grab3d.com/models/animals/cow/",
+      "license": "CC0 per source listing, verified 2026-12-27",
+      "source_sha256": "52484c114937aee259478c0a00b7c1d754b17948fcc1fda5cebce8c26a8cd1b2",
+      "source_bytes": 14143308,
+      "triangles": 53958,
+      "source_triangles": 385450,
+      "normalized_error": 0.0002924226864706725,
+      "animations": [],
+      "joints": [],
+      "sha256": "7f2c3f402e665601ba41f45cfa91d2f77d3ee92ff7f86779434555b7f6292764",
+      "bytes": 6365192,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Static comparison only; excessive full model and retarget distorted forelegs. Source Tevy rig selected for playable candidate."
+    },
+    {
+      "asset": "grab3d-cow",
+      "file": "grab3d-cow-lod1.glb",
+      "source_url": "https://grab3d.com/dl/cow/cow.glb",
+      "page": "https://grab3d.com/models/animals/cow/",
+      "license": "CC0 per source listing, verified 2026-12-27",
+      "source_sha256": "52484c114937aee259478c0a00b7c1d754b17948fcc1fda5cebce8c26a8cd1b2",
+      "source_bytes": 14143308,
+      "triangles": 13490,
+      "source_triangles": 385450,
+      "normalized_error": 0.0010879066539928317,
+      "animations": [],
+      "joints": [],
+      "sha256": "cdde0746b4a3e5969ffb18f275b201e1e9bc8fdacc2b47e613e89400dfa97797",
+      "bytes": 920836,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Static comparison only; excessive full model and retarget distorted forelegs. Source Tevy rig selected for playable candidate."
+    },
+    {
+      "asset": "innerscene-cow",
+      "file": "innerscene-cow.glb",
+      "source_url": "https://www.innerscene.com/api/library/dairy-cow-black-and-white-0d7bff75/download",
+      "page": "https://www.innerscene.com/tools/library/3d-parts/dairy-cow-black-and-white-0d7bff75",
+      "license": "CC0 per source listing, verified 2026-12-27",
+      "source_sha256": "5433bbe75bdcc131f815278534e529c3e546712f277e6758f8fbdea7804aa381",
+      "source_bytes": 248032,
+      "triangles": 3420,
+      "source_triangles": 3420,
+      "normalized_error": 0,
+      "animations": [],
+      "joints": [],
+      "sha256": "9d523e935f30800c38049215c298ff83817d3f33d500038f75edc3a52dab45a8",
+      "bytes": 248008,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Rejected: download returned warning sign geometry rather than cow; no retry or bulk requests."
+    },
+    {
+      "asset": "mint-dorper-sheep",
+      "file": "mint-dorper-sheep-lod0.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/2f5f158e92fd94b36d9d1197d6dd72eafb7d7c9637c8025b1beae9eae65f1c42",
+      "page": "https://mint.gg/free-3d-models/dorper-sheep",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "6c2d09196e496d438bc7e0c1893b75999371960096ca823c1f2c86aff003a28c",
+      "source_bytes": 1280868,
+      "triangles": 19558,
+      "source_triangles": 19558,
+      "normalized_error": 0,
+      "animations": [],
+      "joints": [],
+      "sha256": "fe73c62e459efe00a1917cf95bebe55f9a414b52cd9199d9673aacf756492612",
+      "bytes": 1752824,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-dorper-sheep",
+      "file": "mint-dorper-sheep-lod1.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/2f5f158e92fd94b36d9d1197d6dd72eafb7d7c9637c8025b1beae9eae65f1c42",
+      "page": "https://mint.gg/free-3d-models/dorper-sheep",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "6c2d09196e496d438bc7e0c1893b75999371960096ca823c1f2c86aff003a28c",
+      "source_bytes": 1280868,
+      "triangles": 5476,
+      "source_triangles": 19558,
+      "normalized_error": 0.00158063939306885,
+      "animations": [],
+      "joints": [],
+      "sha256": "80d3386301e964ffa524f1676978d63e24f36413d1cc3e499da2412df3fd5943",
+      "bytes": 504460,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-dorper-sheep",
+      "file": "mint-dorper-sheep-lod2.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/2f5f158e92fd94b36d9d1197d6dd72eafb7d7c9637c8025b1beae9eae65f1c42",
+      "page": "https://mint.gg/free-3d-models/dorper-sheep",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "6c2d09196e496d438bc7e0c1893b75999371960096ca823c1f2c86aff003a28c",
+      "source_bytes": 1280868,
+      "triangles": 1172,
+      "source_triangles": 19558,
+      "normalized_error": 0.008915816433727741,
+      "animations": [],
+      "joints": [],
+      "sha256": "8c36e398be3f05b19768e8814f99f4885aff6b404f0a5760c37dc6329f56e969",
+      "bytes": 150448,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-rhode-island-red-chicken",
+      "file": "mint-rhode-island-red-chicken-lod0.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/68d83fc6e0f439bca33951b73184c507ee81d9e28a37982e0879ff79a424592a",
+      "page": "https://mint.gg/free-3d-models/rhode-island-red-chicken",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "2f35de2f0f7a8023b1e6e025cb05fbb0785e05e14491e9812c382e68cd3ef211",
+      "source_bytes": 1509908,
+      "triangles": 19888,
+      "source_triangles": 19888,
+      "normalized_error": 0,
+      "animations": [],
+      "joints": [],
+      "sha256": "a2bf148bbfb7ba98e5b9624120c2de1b851f9b15548c0cd2f9843b00f228e00e",
+      "bytes": 2084016,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-rhode-island-red-chicken",
+      "file": "mint-rhode-island-red-chicken-lod1.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/68d83fc6e0f439bca33951b73184c507ee81d9e28a37982e0879ff79a424592a",
+      "page": "https://mint.gg/free-3d-models/rhode-island-red-chicken",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "2f35de2f0f7a8023b1e6e025cb05fbb0785e05e14491e9812c382e68cd3ef211",
+      "source_bytes": 1509908,
+      "triangles": 5568,
+      "source_triangles": 19888,
+      "normalized_error": 0.001941179041750729,
+      "animations": [],
+      "joints": [],
+      "sha256": "a6733627e6dcc93c29809e7a6ce13930af1d730a75e0decf98f3044c61be8284",
+      "bytes": 618640,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-rhode-island-red-chicken",
+      "file": "mint-rhode-island-red-chicken-lod2.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/68d83fc6e0f439bca33951b73184c507ee81d9e28a37982e0879ff79a424592a",
+      "page": "https://mint.gg/free-3d-models/rhode-island-red-chicken",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "2f35de2f0f7a8023b1e6e025cb05fbb0785e05e14491e9812c382e68cd3ef211",
+      "source_bytes": 1509908,
+      "triangles": 1992,
+      "source_triangles": 19888,
+      "normalized_error": 0.024510663002729416,
+      "animations": [],
+      "joints": [],
+      "sha256": "9d36eb6bdcddd9a3770f86b1c8c92c36f4075f98fa76bf1732db4881b828af57",
+      "bytes": 224140,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-farm-duck",
+      "file": "mint-farm-duck-lod0.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/a0f9fa81f5fe8ad149866fb52851221883ce840621e2870cce6a5bf97d4e8113",
+      "page": "https://mint.gg/free-3d-models/farm-duck",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "63745cf9ebe437e81891e9f153e5bd801698d66d3f29645c4866ce059bcb15df",
+      "source_bytes": 1326612,
+      "triangles": 19130,
+      "source_triangles": 19130,
+      "normalized_error": 0,
+      "animations": [],
+      "joints": [],
+      "sha256": "d1b6f032e523175fcb114a948ce86aa911d840df73e14c92fb7b871a49efc4ef",
+      "bytes": 1803968,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-farm-duck",
+      "file": "mint-farm-duck-lod1.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/a0f9fa81f5fe8ad149866fb52851221883ce840621e2870cce6a5bf97d4e8113",
+      "page": "https://mint.gg/free-3d-models/farm-duck",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "63745cf9ebe437e81891e9f153e5bd801698d66d3f29645c4866ce059bcb15df",
+      "source_bytes": 1326612,
+      "triangles": 5356,
+      "source_triangles": 19130,
+      "normalized_error": 0.0010218268726021051,
+      "animations": [],
+      "joints": [],
+      "sha256": "e30944a2746ff1a76f0bb1d2b7d89e528526052efd7901f2451c93b6a29dbde0",
+      "bytes": 497608,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-farm-duck",
+      "file": "mint-farm-duck-lod2.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/a0f9fa81f5fe8ad149866fb52851221883ce840621e2870cce6a5bf97d4e8113",
+      "page": "https://mint.gg/free-3d-models/farm-duck",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "63745cf9ebe437e81891e9f153e5bd801698d66d3f29645c4866ce059bcb15df",
+      "source_bytes": 1326612,
+      "triangles": 1148,
+      "source_triangles": 19130,
+      "normalized_error": 0.0055046468041837215,
+      "animations": [],
+      "joints": [],
+      "sha256": "480e6c314cb8269a4fb9600ea984600eb7f60ec3991f0dcd40b41ef01c577219",
+      "bytes": 141280,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-farm-goose",
+      "file": "mint-farm-goose-lod0.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/cd02d7160aa451a986252f633f2d0bb8390026c57b98bcf63aff9352db65bda7",
+      "page": "https://mint.gg/free-3d-models/farm-goose",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "c429436f8eaaf84c9820933e9449da72f0779e28c401c7769df4ee3350d1e404",
+      "source_bytes": 1964172,
+      "triangles": 19146,
+      "source_triangles": 19146,
+      "normalized_error": 0,
+      "animations": [],
+      "joints": [],
+      "sha256": "0d4047ba778817a50f251cf580be858a631d5c284b4ec3a3cfd6c0e7bc640aa0",
+      "bytes": 2694604,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-farm-goose",
+      "file": "mint-farm-goose-lod1.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/cd02d7160aa451a986252f633f2d0bb8390026c57b98bcf63aff9352db65bda7",
+      "page": "https://mint.gg/free-3d-models/farm-goose",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "c429436f8eaaf84c9820933e9449da72f0779e28c401c7769df4ee3350d1e404",
+      "source_bytes": 1964172,
+      "triangles": 5360,
+      "source_triangles": 19146,
+      "normalized_error": 0.0015022563748061657,
+      "animations": [],
+      "joints": [],
+      "sha256": "727b32aa15c7d979400cc81766db044189ae53c80a9267a7a16e6195964ada07",
+      "bytes": 725140,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-farm-goose",
+      "file": "mint-farm-goose-lod2.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/cd02d7160aa451a986252f633f2d0bb8390026c57b98bcf63aff9352db65bda7",
+      "page": "https://mint.gg/free-3d-models/farm-goose",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "c429436f8eaaf84c9820933e9449da72f0779e28c401c7769df4ee3350d1e404",
+      "source_bytes": 1964172,
+      "triangles": 1788,
+      "source_triangles": 19146,
+      "normalized_error": 0.024479640647768974,
+      "animations": [],
+      "joints": [],
+      "sha256": "be5c85b9a994d218d8fab91998880764a951f485dc6c749596ddd7f73b299357",
+      "bytes": 231836,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-turkey",
+      "file": "mint-turkey-lod0.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/5597c5f7f0047d5bf830ca227659f0e00c2e57deb94a1e4207a28bc77c9ed507",
+      "page": "https://mint.gg/free-3d-models/turkey",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "ad11da2e26c1de49ae6c1f301f9a82483b5ad579774f108cefbec96fa332f1de",
+      "source_bytes": 2594932,
+      "triangles": 19682,
+      "source_triangles": 19682,
+      "normalized_error": 0,
+      "animations": [],
+      "joints": [],
+      "sha256": "dde849a1cc494828bb5aec34bc03124d60c8b72a889001677856fca8ae77c85e",
+      "bytes": 3253316,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-turkey",
+      "file": "mint-turkey-lod1.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/5597c5f7f0047d5bf830ca227659f0e00c2e57deb94a1e4207a28bc77c9ed507",
+      "page": "https://mint.gg/free-3d-models/turkey",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "ad11da2e26c1de49ae6c1f301f9a82483b5ad579774f108cefbec96fa332f1de",
+      "source_bytes": 2594932,
+      "triangles": 5612,
+      "source_triangles": 19682,
+      "normalized_error": 0.00893216673284769,
+      "animations": [],
+      "joints": [],
+      "sha256": "cd5ff188f17c9727d3701963e379da10a02839a74b56d74fce3bab65e672a257",
+      "bytes": 921416,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "mint-turkey",
+      "file": "mint-turkey-lod2.glb",
+      "source_url": "https://cdn.mint.gg/owned-artifacts/5597c5f7f0047d5bf830ca227659f0e00c2e57deb94a1e4207a28bc77c9ed507",
+      "page": "https://mint.gg/free-3d-models/turkey",
+      "license": "CC0 per Mint listing (generated model; no claim of scan)",
+      "source_sha256": "ad11da2e26c1de49ae6c1f301f9a82483b5ad579774f108cefbec96fa332f1de",
+      "source_bytes": 2594932,
+      "triangles": 5364,
+      "source_triangles": 19682,
+      "normalized_error": 0.02469019405543804,
+      "animations": [],
+      "joints": [],
+      "sha256": "5e20176d590e88a20a1583dceeaaa1356111336ad0a025273b16f617d7c7a5e6",
+      "bytes": 468144,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers",
+      "disposition": "Source-only comparison; not staged in candidate. Reconstruct using source URL and recorded hash."
+    },
+    {
+      "asset": "tevy-sheep-lod0",
+      "file": "tevy-sheep-lod0.glb",
+      "source_url": "https://tevy.dev/models/sheep/v1/lod0.glb",
+      "page": "https://tevy.dev/models/sheep",
+      "license": "CC0 per Tevy listing",
+      "source_sha256": "876dae14723dffdbd28e35479604d90724f54f730d8e9872823b52a98851228c",
+      "source_bytes": 1916740,
+      "triangles": 20000,
+      "source_triangles": 20000,
+      "normalized_error": 0,
+      "animations": [
+        "idle",
+        "graze",
+        "trot",
+        "walk"
+      ],
+      "joints": [
+        29
+      ],
+      "sha256": "194bf367efb5321f322ded2d3d4b20abda2e25c1550ff7b012c710d6e5cbcae9",
+      "bytes": 2715440,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers; baked uniform skin quantization into native metre vertices, adjusted inverse bind matrices, unchanged source joint transforms and clips",
+      "bind_rest_identity_error": 6.673350850805448e-07,
+      "disposition": "Generic woolly sheep, not Dorper; comparison only."
+    },
+    {
+      "asset": "tevy-sheep-lod1",
+      "file": "tevy-sheep-lod1.glb",
+      "source_url": "https://tevy.dev/models/sheep/v1/lod1.glb",
+      "page": "https://tevy.dev/models/sheep",
+      "license": "CC0 per Tevy listing",
+      "source_sha256": "66176a23355581ed0e18366d6ccf53f33d1aa30c2362bb841cbac0ff295305a4",
+      "source_bytes": 674252,
+      "triangles": 6000,
+      "source_triangles": 6000,
+      "normalized_error": 0,
+      "animations": [
+        "idle",
+        "graze",
+        "trot",
+        "walk"
+      ],
+      "joints": [
+        29
+      ],
+      "sha256": "825c94b372161c1a29e40d3b09eeda5698aefee7195edb11da0fc121553b9f7d",
+      "bytes": 900076,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers; baked uniform skin quantization into native metre vertices, adjusted inverse bind matrices, unchanged source joint transforms and clips",
+      "bind_rest_identity_error": 6.531126024444944e-07,
+      "disposition": "Generic woolly sheep, not Dorper; comparison only."
+    },
+    {
+      "asset": "tevy-sheep-lod2",
+      "file": "tevy-sheep-lod2.glb",
+      "source_url": "https://tevy.dev/models/sheep/v1/lod2.glb",
+      "page": "https://tevy.dev/models/sheep",
+      "license": "CC0 per Tevy listing",
+      "source_sha256": "c61ec4a8173e996267ba3aeaee6aa38ce95b2a9e22122baceb3fe7a06692199f",
+      "source_bytes": 227724,
+      "triangles": 899,
+      "source_triangles": 899,
+      "normalized_error": 0,
+      "animations": [
+        "idle",
+        "graze",
+        "trot",
+        "walk"
+      ],
+      "joints": [
+        29
+      ],
+      "sha256": "2d39718755e7cb5f9de8f64235a89013fbe6d37663020060bac3138c5d7c7378",
+      "bytes": 226496,
+      "derivative": "Meshopt decompressed; native candidate; ratios as reported; no new animation on static source.; native image conversion verified; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers; baked uniform skin quantization into native metre vertices, adjusted inverse bind matrices, unchanged source joint transforms and clips",
+      "bind_rest_identity_error": 6.876144590384214e-07,
+      "disposition": "Generic woolly sheep, not Dorper; comparison only."
+    },
+    {
+      "file": "rigged-grab3d-cow-lod0.glb",
+      "sha256": "65fb2f4ee4f43fcf6e36927a468f7af48500acbf6faa9497fafce0d0f53f6336",
+      "disposition": "Rejected retarget: visibly distorted front legs in walk/trot, nearest-source p95 ~0.19m; source-only reproducible using retarget script."
+    },
+    {
+      "file": "rigged-grab3d-cow-lod1.glb",
+      "sha256": "9c374673ad46b3b8bcb21a9c0b106f3d91550c69c35055d41edc34b77573e08e",
+      "disposition": "Rejected retarget: visibly distorted front legs in walk/trot, nearest-source p95 ~0.19m; source-only reproducible using retarget script."
+    }
+  ],
+  "candidate_note": "Gameplay qualification only, no visual approval; 18 rigged LODs retained, comparators preserved locally and verified screenshots retained in QA."
+}

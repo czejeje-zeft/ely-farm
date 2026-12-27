@@ -1,0 +1,61 @@
+{
+  "candidate_models_retained": 18,
+  "individual_models_reviewed": 42,
+  "actual_rendered_frames": 160,
+  "visual_gate": "FAIL",
+  "comparison": {
+    "grab3d": "High resolution static silhouette/coat; 385k original, 54k and 13.5k. Retargeted to authentic rig but leg deformation during walk/trot, explicitly rejected.",
+    "innerscene": "Source response GLB was a provider warning sign, not actual cow; no retries.",
+    "tevy": "29-joint dairy cow actual idle, walk, trot and graze. Baked quantization into proper metre-space vertices, retarget bind identity error under 7e-7; corrected floating due bind bounds. Generic sheep comparator not used for Dorper.",
+    "mint": "Breed-specific Dorper and separate chicken, duck, goose, turkey source mesh and texture (generated CC0; not scans). 18 or 14 anatomically landmarked joints, measured vertex topology, actual two-link walk and peck/graze poses, all three distinct LODs individually inspected. Dorper/duck remain flat bright surfaces, feather detail soft, turkey has persistent fan, crouching/head poses approximated; no visual claim."
+  },
+  "head_contact": [
+    {
+      "file": "rigged-dorper-sheep-lod0.glb",
+      "tip_y_m": 0.12674879753656215,
+      "head_min_y_m": 0.12259274298383462
+    },
+    {
+      "file": "rigged-rhode-island-red-chicken-lod0.glb",
+      "tip_y_m": 0.059514614814722186,
+      "head_min_y_m": 0.05834994877915306
+    },
+    {
+      "file": "rigged-farm-duck-lod0.glb",
+      "tip_y_m": 0.026488477389735615,
+      "head_min_y_m": 0.025123372326074908
+    },
+    {
+      "file": "rigged-farm-goose-lod0.glb",
+      "tip_y_m": 0.025887143308043325,
+      "head_min_y_m": 0.0234979367453374
+    },
+    {
+      "file": "rigged-turkey-lod0.glb",
+      "tip_y_m": 0.15721094179971676,
+      "head_min_y_m": 0.11701578172629966
+    }
+  ],
+  "gameplay": {
+    "herd_206": true,
+    "canonical_centres": 206,
+    "sim_unit_120_hours": true,
+    "actual_E_and_queue_deliveries": 6,
+    "cross_system_mass_conservation": true,
+    "consumed": {
+      "dry_straw": 3000,
+      "poultry_mix": 1080,
+      "wet_silage": 10000
+    },
+    "near_limit": 18,
+    "far_pose_meshes": 48,
+    "max_near": 18,
+    "far_pose_batch_changes": 6448,
+    "walk_distance_m": 329.864121849876,
+    "short_fps": [
+      29.5703325078282,
+      33.5652934865349
+    ]
+  },
+  "scene_review": "Actual grass PBR and 600 camera-bounded geometry instances improved neon lawn but sparse tufts, yellow repetitive distant ground and generic QA fences remain poor. Real herd state and simulated feed balance, not actual veterinary rations or animal navigation/season production. No Android device test, no world integration or visual acceptance."
+}

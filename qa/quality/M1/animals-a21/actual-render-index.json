@@ -1,0 +1,1762 @@
+[
+  {
+    "original_png": "herd/cow.png",
+    "png_sha256": "8bda9e555c43e94bd5fc88a8653f70819f272ae51d9982a80734b108aad8fc9b",
+    "render_jpeg": "herd/cow.jpg",
+    "jpeg_sha256": "a16ab9a66d9615742e1e6d75444d695989fad5fc4fdfaf225d709fab078ce0dd",
+    "resolution": [
+      1280,
+      720
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "herd/dorper.png",
+    "png_sha256": "db0d934dc9c2e1d72d961c814b4bcbd5a0f1d690031dadec2bae15021b1ac6e0",
+    "render_jpeg": "herd/dorper.jpg",
+    "jpeg_sha256": "1708e2b46d72db5284fcff654fc3daacd97767e0bdbb4eef1ecfb8ca73898660",
+    "resolution": [
+      1280,
+      720
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "herd/duck.png",
+    "png_sha256": "da26db43253f6ce7de8f7b13ed05ec504e2072247404df7c5e973c232f863bd8",
+    "render_jpeg": "herd/duck.jpg",
+    "jpeg_sha256": "0a927460d3863f5a7806ecb60593ff08a6951ffedf83b846ce7de52c15c086a0",
+    "resolution": [
+      1280,
+      720
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "herd/goose.png",
+    "png_sha256": "477b6df9e3dcefda9e4454b7211f12f1f245895114ef5bc7c1b39b9d9817b52f",
+    "render_jpeg": "herd/goose.jpg",
+    "jpeg_sha256": "1348ffc2d23c0574fddfb5c0da5fd9438b9221d00afaece0586ef70812f356ac",
+    "resolution": [
+      1280,
+      720
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "herd/hen.png",
+    "png_sha256": "c8d28abd5ce5968a23e45a299417a7b1dcf5b7af951864bf190538aeabb62aaa",
+    "render_jpeg": "herd/hen.jpg",
+    "jpeg_sha256": "4b5dc3af58e26bcc0d1fe16c3e7e088b19711088f04de56bcbda2d0d2d9ebbde",
+    "resolution": [
+      1280,
+      720
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "herd/overview.png",
+    "png_sha256": "4d2c0e1fdfe791b3a31179fa9f5118bc2655baad409f32953036f0fa6bd8cea9",
+    "render_jpeg": "herd/overview.jpg",
+    "jpeg_sha256": "d3060fa4eb64d392e16aeee22db7976d6720b98aafdd8a8ed29e488b42eb3b21",
+    "resolution": [
+      1280,
+      720
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "herd/turkey.png",
+    "png_sha256": "cb086cda1fbac322e70720ba9bbd54a57727a29063b74fba6cf74ed8790007ac",
+    "render_jpeg": "herd/turkey.jpg",
+    "jpeg_sha256": "a06302964723337c290430075322ee8e28df7a9e878d5b7f3c2186eec8ff40c6",
+    "resolution": [
+      1280,
+      720
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/grab3d-cow-full-rear.png",
+    "png_sha256": "2d9043817dbdcdf39799c39ff6c4c0f9eb9f23f752d8a069f893f613963363ef",
+    "render_jpeg": "specimens/grab3d-cow-full-rear.jpg",
+    "jpeg_sha256": "32a7860c2186318f2ce21c771c9bf3a263b0d0bc743679cb6b4135d23fceedb0",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/grab3d-cow-full-side.png",
+    "png_sha256": "9593c6a5760aaab70a512042411664cd041d2e9f33d56bf02d5953d28d8198e0",
+    "render_jpeg": "specimens/grab3d-cow-full-side.jpg",
+    "jpeg_sha256": "332551dd4d69b918d8bdfdc3634f7106f3a5b64b9bb95341f757031bddefe2e8",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/grab3d-cow-full-three-quarter.png",
+    "png_sha256": "c2cc8700dd3cc8e7897505e1cd320c31c5fe799723ea9c2d7b377b29fefdd817",
+    "render_jpeg": "specimens/grab3d-cow-full-three-quarter.jpg",
+    "jpeg_sha256": "b8102ed5e75d3460108e12d0c64d638cd347d465ae07f52865f03dcdd2c25b4d",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/grab3d-cow-lod0-rear.png",
+    "png_sha256": "6e27fa0cea370fa0ec1c49f6cf0c99547713e023ea8387f344790f18bd1ce016",
+    "render_jpeg": "specimens/grab3d-cow-lod0-rear.jpg",
+    "jpeg_sha256": "8aede92c84cce9eb2d3317c423a4322ad5349c1b8ddd182230e075cef1574e63",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/grab3d-cow-lod0-side.png",
+    "png_sha256": "52139703583045233de1f1f19e4c6fd59b6fcda14e5992346ff3353afa1d7439",
+    "render_jpeg": "specimens/grab3d-cow-lod0-side.jpg",
+    "jpeg_sha256": "01689c419b403781193638d67f6759cdb7cf06147dcd4395959b5a0754a5cb25",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/grab3d-cow-lod0-three-quarter.png",
+    "png_sha256": "8f20e171a23186a02eb968cd7966d2eb77462c6d44035fa6bbd1374ea10564cd",
+    "render_jpeg": "specimens/grab3d-cow-lod0-three-quarter.jpg",
+    "jpeg_sha256": "d577aba4681b5fd23731d2a416f36d44b3a2ed664dc75b37a9f4f00e64a00b0a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/grab3d-cow-lod1-rear.png",
+    "png_sha256": "4a87a3cd7c9058cb96f3e304c2dddd046b9bb1e1cae6bc4e9eedf67462863654",
+    "render_jpeg": "specimens/grab3d-cow-lod1-rear.jpg",
+    "jpeg_sha256": "869548782ce7bb6d9dc7983a8199817cecb35472369d3a6bde588989a3d9a854",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/grab3d-cow-lod1-side.png",
+    "png_sha256": "2648165164fc643d63cd9070268236a14a5dbe43f77c745dea6a85f6f9ebc2e1",
+    "render_jpeg": "specimens/grab3d-cow-lod1-side.jpg",
+    "jpeg_sha256": "b740479a6b6167efea22b4b86fd55a44ac2c4a94e7bd25b02a7d28075ac99f65",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/grab3d-cow-lod1-three-quarter.png",
+    "png_sha256": "cf39f8bbdacd2053d03e345d284c038671481ac3aff208f0c8ac1ade9b54355d",
+    "render_jpeg": "specimens/grab3d-cow-lod1-three-quarter.jpg",
+    "jpeg_sha256": "d833925ebe9b56ba026f90f8318b8551cbdf87f2d1fe0a96cb41ec68062fb1f8",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/innerscene-cow-rear.png",
+    "png_sha256": "f2c37b0cfb454c32cf4542221df7127cf5fc3ecef22c545a44cd218f34e7aee9",
+    "render_jpeg": "specimens/innerscene-cow-rear.jpg",
+    "jpeg_sha256": "4a7f980244814cc5e0836d936997d5458e2344fa2f358ae31b2052a4853fcb77",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/innerscene-cow-side.png",
+    "png_sha256": "43a70aec1c6d5d33728bbba5b02185ba9ba9f0035df40667e2873ef18d4e6cad",
+    "render_jpeg": "specimens/innerscene-cow-side.jpg",
+    "jpeg_sha256": "92c57929bae33de9cbd19ae7a9c6ad6bf9b8223114f915d2a076119c3a760fb6",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/innerscene-cow-three-quarter.png",
+    "png_sha256": "aa0741719c61f70a9c0631d449ca9ec9ac0e647b4caee28932b8df547eca67a0",
+    "render_jpeg": "specimens/innerscene-cow-three-quarter.jpg",
+    "jpeg_sha256": "14a1091d039a4e3386fbf6864444dc86c45f6c62cdb4aebaf67baf29eea0120b",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-dorper-sheep-lod0-rear.png",
+    "png_sha256": "e9c225e25b24815f20c30313808ef57496d81dc90cce29d3c070fd4f2ce12b16",
+    "render_jpeg": "specimens/mint-dorper-sheep-lod0-rear.jpg",
+    "jpeg_sha256": "00538010bb9860826b8aa7f264d77a1a6e1805922a5cac702daaa1c1ced444b8",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-dorper-sheep-lod0-side.png",
+    "png_sha256": "db66424b45d5914da10989e66e526d6616b7872271b3a2b169a50f200f7b8667",
+    "render_jpeg": "specimens/mint-dorper-sheep-lod0-side.jpg",
+    "jpeg_sha256": "afe601523a68953ec9284333b13426e153a5bfdc5343f3340c2054343446fc44",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-dorper-sheep-lod0-three-quarter.png",
+    "png_sha256": "e240f139ca9e892f463f3c7e8e09f4b7d29548ccff177e3f9dcef70b5b006fe5",
+    "render_jpeg": "specimens/mint-dorper-sheep-lod0-three-quarter.jpg",
+    "jpeg_sha256": "bac555771a6c98ee43dcccf08f16f165c178bd81e93ee5ef87c0f77afc5e9580",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-dorper-sheep-lod1-rear.png",
+    "png_sha256": "d536b109d2c4064446822e78ab1f3645ffbec6c2ce231973bea2f4c63edc891e",
+    "render_jpeg": "specimens/mint-dorper-sheep-lod1-rear.jpg",
+    "jpeg_sha256": "489dec81c1ebd9b03de95ef3ead3f3bb3aff00faa8b50dc12aca36b858ea7ce0",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-dorper-sheep-lod1-side.png",
+    "png_sha256": "93de85dac364547c7f6ef07cfc4a8571c8428ba078e40ce4beaf172f4ab35498",
+    "render_jpeg": "specimens/mint-dorper-sheep-lod1-side.jpg",
+    "jpeg_sha256": "d7cf1a333dd253c4a74544e33abaa607ec058be6b2352d1d4fafba42dbfdb37b",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-dorper-sheep-lod1-three-quarter.png",
+    "png_sha256": "97f211265f9e0000051a0ff04306c33596ec0b543189248d9cc137196cdbd8f5",
+    "render_jpeg": "specimens/mint-dorper-sheep-lod1-three-quarter.jpg",
+    "jpeg_sha256": "afe2fc049a9a792978b653d7a3a68c5e74fcb13bce32e6511c4d1482faa4344f",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-dorper-sheep-lod2-rear.png",
+    "png_sha256": "39b424081777e42d7599e3abca65419d87f4495543ae674a96e4f5010ca9994b",
+    "render_jpeg": "specimens/mint-dorper-sheep-lod2-rear.jpg",
+    "jpeg_sha256": "d9d17b726bf17883586a73e77d1de10d087f2d39950a2ded3f246ab1e0332b66",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-dorper-sheep-lod2-side.png",
+    "png_sha256": "6987d6b4b63240581ee40cf5310abbff128be92b94a4eddfac105909b1b62aa4",
+    "render_jpeg": "specimens/mint-dorper-sheep-lod2-side.jpg",
+    "jpeg_sha256": "af5e7b3844ae370e862c0c9010ed888f3b09879f914c5ea0c5daf3366c94555c",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-dorper-sheep-lod2-three-quarter.png",
+    "png_sha256": "d7167e9ff1ce8636c81aca1d69ec829aa716a2479f9bb39841a7c9d97aefd7a9",
+    "render_jpeg": "specimens/mint-dorper-sheep-lod2-three-quarter.jpg",
+    "jpeg_sha256": "440bd31ebfeda643bba3aed1fbe4fd3c24d96dfe40d6258ef9bd085c5bbfd713",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-duck-lod0-rear.png",
+    "png_sha256": "2ac8eb4fbc1d451eba356af16fb4046c78b39086b84ecc2932bf39fad701240e",
+    "render_jpeg": "specimens/mint-farm-duck-lod0-rear.jpg",
+    "jpeg_sha256": "ebbb40163ebc362d7a9cbb08702d962455033d7222336ee3e0d09e57a3d7cfa2",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-duck-lod0-side.png",
+    "png_sha256": "a0d95d57c7a0cb20027fe6420bb63675a27e4cb0f82b3296cbfa9c40c86a4088",
+    "render_jpeg": "specimens/mint-farm-duck-lod0-side.jpg",
+    "jpeg_sha256": "e5fb01c9ff623c9982e1971d2e8859b1cc00b1b3e76007e35c0bde1453e3ab4f",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-duck-lod0-three-quarter.png",
+    "png_sha256": "c4fe7e6ffbc83334ad30fa2b720e47bb19f2c53d21946986052ec4811a569c4e",
+    "render_jpeg": "specimens/mint-farm-duck-lod0-three-quarter.jpg",
+    "jpeg_sha256": "275753d1579470f206aea453d252c85d2b011167cb82a8a69cc801ff007172ae",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-duck-lod1-rear.png",
+    "png_sha256": "3fd8bc740818a278b4255c44e57cd578b7356c5b35d7e707b22133b78efe1eb7",
+    "render_jpeg": "specimens/mint-farm-duck-lod1-rear.jpg",
+    "jpeg_sha256": "95921c1997fb765ec9e038127c9614ab578db0da954149038258658edc97267a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-duck-lod1-side.png",
+    "png_sha256": "f5a578849505352f08e37bf2e8a587149ca4eb758b8e6e51b5ebca0f375511a1",
+    "render_jpeg": "specimens/mint-farm-duck-lod1-side.jpg",
+    "jpeg_sha256": "c1c6a29f23508a6d00ea6178e8b90fef3c45fefa61c88832d66cd1b26cb0b278",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-duck-lod1-three-quarter.png",
+    "png_sha256": "1d7f1eca0f9780bc8308a465a1b4af8f09cf56f0fde0d9c81fbd8c682d894fc4",
+    "render_jpeg": "specimens/mint-farm-duck-lod1-three-quarter.jpg",
+    "jpeg_sha256": "75c88eff077498462e4441271fa058c1654ec19d1da73d802dbf9e30aea29700",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-duck-lod2-rear.png",
+    "png_sha256": "5a130c27ddfcd6e15232c4fcfd670de920da3f2b06ee3e4f77414a7e19177037",
+    "render_jpeg": "specimens/mint-farm-duck-lod2-rear.jpg",
+    "jpeg_sha256": "f7102366867f49fc55b32a6f8363b893bcaa2cdcb46ca6a478af6cabad158c19",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-duck-lod2-side.png",
+    "png_sha256": "69e936e1b21c450b2cd6c47a8107de106a2ec176de82a092c2bfbfffcffeac2a",
+    "render_jpeg": "specimens/mint-farm-duck-lod2-side.jpg",
+    "jpeg_sha256": "bca0c088f3dc0c8d80f6f39d0f0c96e258ec56411ece021022ea36fb3000e6c5",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-duck-lod2-three-quarter.png",
+    "png_sha256": "a2c6020b884bdf834ec40097f8560a41a6ea77828aaab965af8fccb08d33a413",
+    "render_jpeg": "specimens/mint-farm-duck-lod2-three-quarter.jpg",
+    "jpeg_sha256": "d1310deca9a69e1bb98135710bb1dd9803e83a2f74179f598a5b0f67c38df349",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-goose-lod0-rear.png",
+    "png_sha256": "6d1188efd0e0e39ec217d242e404c78640c662255a74dc65d96f056b8ad821ed",
+    "render_jpeg": "specimens/mint-farm-goose-lod0-rear.jpg",
+    "jpeg_sha256": "833f4f3e5cade1196440de9b96b73e00726e22df2fd4524e8f564415bf75b8a8",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-goose-lod0-side.png",
+    "png_sha256": "17923d992232ac930b2355af09c6ac850bca0cfd3446a5c6d400a9b022e16546",
+    "render_jpeg": "specimens/mint-farm-goose-lod0-side.jpg",
+    "jpeg_sha256": "2b197340d5bd7578f43c8593c8c94f40f324c53ae02928c872bafb016ac8a854",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-goose-lod0-three-quarter.png",
+    "png_sha256": "2197ca1266e6602f798d1931724c8ce9584bcd1a8f514fb04b173ca2580646cc",
+    "render_jpeg": "specimens/mint-farm-goose-lod0-three-quarter.jpg",
+    "jpeg_sha256": "0bb4b54067a62425a52f21335684f5e98dd374058e86bc37eb0564131e2dbfeb",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-goose-lod1-rear.png",
+    "png_sha256": "895ed4e0440339509f60f996730048643b41304ab68f4d5afd2da2e91e4ac6cb",
+    "render_jpeg": "specimens/mint-farm-goose-lod1-rear.jpg",
+    "jpeg_sha256": "be8aada6a78cefde415682bc5b9fce0edde45f3a9fd2b039277d40645a0dbf0a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-goose-lod1-side.png",
+    "png_sha256": "698c286c87549644262a5a16a7f451274dc36c961c8cd0fcb01d832a66dcc96f",
+    "render_jpeg": "specimens/mint-farm-goose-lod1-side.jpg",
+    "jpeg_sha256": "5867332ff2fd09787b0ae94bd0981497826645d55c3ef2d1c1875a4431fef4ab",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-goose-lod1-three-quarter.png",
+    "png_sha256": "c8240ad08e2f9b56f34b41b000cc5e097712fbd1717eee7d795ccc0dd310fbe9",
+    "render_jpeg": "specimens/mint-farm-goose-lod1-three-quarter.jpg",
+    "jpeg_sha256": "055d23899de9dd73515dc09cf1327d8d39a54cab669619f8e0260b3d62fdf3ab",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-goose-lod2-rear.png",
+    "png_sha256": "94ef2cfb61f20f4733c292d7da97e5248530b2c57bac67af7e4b8fd468421dda",
+    "render_jpeg": "specimens/mint-farm-goose-lod2-rear.jpg",
+    "jpeg_sha256": "94fd63ac49187f072c9885b471c63532a05a7c798993e7e4af441f03b2916c17",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-goose-lod2-side.png",
+    "png_sha256": "87e8a9f9e283eb307c068cc2e000eac572e8362edda24eea9bc70bc1c0d1f8e1",
+    "render_jpeg": "specimens/mint-farm-goose-lod2-side.jpg",
+    "jpeg_sha256": "61f821568f38aa02b01c12dee099a61c241e6f721ed4c009c37e01caf532e894",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-farm-goose-lod2-three-quarter.png",
+    "png_sha256": "c81d4807e5f8c80b74118195f634c4025dba125e752bff86e1db49d1bd3c7f14",
+    "render_jpeg": "specimens/mint-farm-goose-lod2-three-quarter.jpg",
+    "jpeg_sha256": "3fe0b24f92b3580db05ce574fc58d4265217adcfa64310eff767368f2d213d95",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-rhode-island-red-chicken-lod0-rear.png",
+    "png_sha256": "43d57a224fd7401dfde8ca668f959ce5543845777d5ce8154e6a2fa0415953a6",
+    "render_jpeg": "specimens/mint-rhode-island-red-chicken-lod0-rear.jpg",
+    "jpeg_sha256": "8a8478ddd221d7d0db0b0ec3512548a4fca71cf23654170a15eb84cd232cb3f0",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-rhode-island-red-chicken-lod0-side.png",
+    "png_sha256": "cca69b7f0fcf3e59aa5726e67e794c61cd151a121329aa2183bf390db385d999",
+    "render_jpeg": "specimens/mint-rhode-island-red-chicken-lod0-side.jpg",
+    "jpeg_sha256": "a66e4ebb3c0e2b7156fb27e25c7d0be7b46b13751738b28fc6e7ca1521c737ca",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-rhode-island-red-chicken-lod0-three-quarter.png",
+    "png_sha256": "d3ba37d730364ff4bc8f7a988f467e4c85365b20012e0d66f4cbaf0c519d95f7",
+    "render_jpeg": "specimens/mint-rhode-island-red-chicken-lod0-three-quarter.jpg",
+    "jpeg_sha256": "863618a24e8767494488fc8b972b3003efed5f540ad784a2926683269a8b016a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-rhode-island-red-chicken-lod1-rear.png",
+    "png_sha256": "d767c50fe1737335fb2a846fbf671f76500e5e73a88e348510679ec7c4d0a9b9",
+    "render_jpeg": "specimens/mint-rhode-island-red-chicken-lod1-rear.jpg",
+    "jpeg_sha256": "ff3c1a9b128cd25f1f145d12013eb535127a94d6739efe957d85e5704f42ed24",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-rhode-island-red-chicken-lod1-side.png",
+    "png_sha256": "29e422e73693fdc7b8372832ffcf7ce07f929e6e1e7b77ad2fc0478baf6513ca",
+    "render_jpeg": "specimens/mint-rhode-island-red-chicken-lod1-side.jpg",
+    "jpeg_sha256": "1b13a36cfea57ad7557f8a8e6c495c5db37e2ad71e361c5286c4e2899ac57591",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-rhode-island-red-chicken-lod1-three-quarter.png",
+    "png_sha256": "e95d417a39e3d47bfe63f0bda1c5591944f1be8438a054553baa376691ff3dd5",
+    "render_jpeg": "specimens/mint-rhode-island-red-chicken-lod1-three-quarter.jpg",
+    "jpeg_sha256": "28146d9adbfe17866a4b4b5faeea0b91a4f8bd9d543c6740c852afa44d25c073",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-rhode-island-red-chicken-lod2-rear.png",
+    "png_sha256": "91a8d1f0c38cf84a1028f8d379350fc9d1386b4b7159edef178045b351fffbe3",
+    "render_jpeg": "specimens/mint-rhode-island-red-chicken-lod2-rear.jpg",
+    "jpeg_sha256": "5c535556bd636122abfaf234662515a726348c447c155874c379291f7ceb2f61",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-rhode-island-red-chicken-lod2-side.png",
+    "png_sha256": "65c4eeb7e6ea4f411038a5d454aa252ccf075fec6fca9be329841497393c0bea",
+    "render_jpeg": "specimens/mint-rhode-island-red-chicken-lod2-side.jpg",
+    "jpeg_sha256": "4ca20436621be8d62819bb58071e2d9684a3e96001daab0e8e5bcd3c26ffcd1c",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-rhode-island-red-chicken-lod2-three-quarter.png",
+    "png_sha256": "897203e7b17d43fee33a56124db4d1558259c235e1a819a1a87146987e772fb8",
+    "render_jpeg": "specimens/mint-rhode-island-red-chicken-lod2-three-quarter.jpg",
+    "jpeg_sha256": "e5a41fcd828c8f2fa22aeabc7b8d11c6ee01d0e2ec484ea8558b6a85cddacb1c",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-turkey-lod0-rear.png",
+    "png_sha256": "8a47d33916742e44217247b748eaac1f8205ce296d807ab0bf2112f24702c211",
+    "render_jpeg": "specimens/mint-turkey-lod0-rear.jpg",
+    "jpeg_sha256": "8a65d550d7c82dcc8de975383cd4e038892b1616119ed440b55fa7eaa3b93289",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-turkey-lod0-side.png",
+    "png_sha256": "5ca10f240ab7190b338aaf69268d64d78c9e424cc9dcd12537b4417357a1af77",
+    "render_jpeg": "specimens/mint-turkey-lod0-side.jpg",
+    "jpeg_sha256": "467ab0bde4b284a63c26a020df46578cc08549fa5ec3beaaa0c77ddf516f8a18",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-turkey-lod0-three-quarter.png",
+    "png_sha256": "593b23ff1b09d5b81ac72080e7e71c633eb1b4048ab00704ecaeed191ea689f7",
+    "render_jpeg": "specimens/mint-turkey-lod0-three-quarter.jpg",
+    "jpeg_sha256": "42fa42dedd4f03fcc47e6cdbde70e1644c1aec622b35d584ee6c6e8dcdbbaf57",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-turkey-lod1-rear.png",
+    "png_sha256": "db28baeb16ce57f01f3321c6b3f60dd9409bdc2a73c0c79de687e4fa763cacc2",
+    "render_jpeg": "specimens/mint-turkey-lod1-rear.jpg",
+    "jpeg_sha256": "dd4ca3bb65b7df9bd2adf19417a04cccd0cc5b956d0c01ff6cea292e7798e07c",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-turkey-lod1-side.png",
+    "png_sha256": "6c460d949a09da4a042ae652bac29699dc428759ead1dd1e2d1d6272fa225859",
+    "render_jpeg": "specimens/mint-turkey-lod1-side.jpg",
+    "jpeg_sha256": "17f30a816ccdabb2dbf0110a30bfb2ae1b3b0c2659a4ed93438cbf0fd717bf47",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-turkey-lod1-three-quarter.png",
+    "png_sha256": "12d92e251c95779d20e94024eb7a55b3e4be0f237595239eece245b37f7e7e58",
+    "render_jpeg": "specimens/mint-turkey-lod1-three-quarter.jpg",
+    "jpeg_sha256": "7d6c7aaf3e81bd2e02f33dc9efe6d70bef74dbeed7d28dc0aaec2a9764b6cc2b",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-turkey-lod2-rear.png",
+    "png_sha256": "232b176d707089b18ff6886f69b079b0eeb2d32a28ab3e979b70c6972d8aa29f",
+    "render_jpeg": "specimens/mint-turkey-lod2-rear.jpg",
+    "jpeg_sha256": "1c0299922447937e01ac294584a21a0972c884528fed2ec541c885f3c8bad198",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-turkey-lod2-side.png",
+    "png_sha256": "8828c39c8f34de6c845653abdbe0fe7c353dc6885257f5c0c6363f4985057332",
+    "render_jpeg": "specimens/mint-turkey-lod2-side.jpg",
+    "jpeg_sha256": "685f7024f5efe1923651cccbef8b98d4e6dbc87341ea5bab9332b235289d7a14",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/mint-turkey-lod2-three-quarter.png",
+    "png_sha256": "6f96ac8f44684ef1b72e1dd1eefe44477622db9a2380b8c51750b1d75591707a",
+    "render_jpeg": "specimens/mint-turkey-lod2-three-quarter.jpg",
+    "jpeg_sha256": "364cdcc1a69f1290068c7b0bb18e28680240bf8ccf9a9ca23ce223a35479a149",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod0-motion-graze.png",
+    "png_sha256": "30700b8bdf357c00f4c7334a15cc000b1171666f1a7ee2fcc4541920d976d7d8",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod0-motion-graze.jpg",
+    "jpeg_sha256": "105afaa91b5b6438a7eb6a8edac977b988d4e41f3fe832967012b94d18f4c8ec",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod0-motion-idle.png",
+    "png_sha256": "79684621f967a8abb53f9741ff4b9257a3a352f0884e35ce3fe2cb34294c6cca",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod0-motion-idle.jpg",
+    "jpeg_sha256": "b5e23a93804ee47584faf80a267fbf795d00c628e019ce97de0eb77582f9ae23",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod0-motion-walk.png",
+    "png_sha256": "5d6605f68e17c98cd865d031fd99585a0afd9bb057940fb7d4f5f8eaa2dc3c01",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod0-motion-walk.jpg",
+    "jpeg_sha256": "1b7aaf47228ee2f8eeb9c1c52d5f3754366bebdeec7aa38a8dd5ad1b1d54b829",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod0-rear.png",
+    "png_sha256": "779f2ba540fcd5c8a01633af5f21ea29226b7f749ddc90d8da346d8ffb7a797d",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod0-rear.jpg",
+    "jpeg_sha256": "9b2d475ddd53f961e4d01449773516a3894634b4d9ba22a32d27064f9b9c75a6",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod0-side.png",
+    "png_sha256": "cefcad1553144650ca7134ed03c910de45811c288281956ff823fa2f21f82dda",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod0-side.jpg",
+    "jpeg_sha256": "aa944c3566d982548b6c53a50ac214e4d2b32cf06030383f91d3409c14b276a3",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod0-three-quarter.png",
+    "png_sha256": "5287ce3d7d0dc2298b9c2cbb71f42f7a8fbb2cd21299fa5a7673ff87b3d2e2fd",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod0-three-quarter.jpg",
+    "jpeg_sha256": "89ac037b4bd980d3d08771d1e3b27dfde30c05cca937b7ff8dcc36b3f2686b18",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod1-rear.png",
+    "png_sha256": "ab39777c7ff40119110fa1dae68d1029fa70d2424183e9bb7afddd7fad9cf6e0",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod1-rear.jpg",
+    "jpeg_sha256": "0a1c72e88dea668c20e8bcf8e8a839fa98159b5170a48bc780b10b38d773fb4d",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod1-side.png",
+    "png_sha256": "3f5f405662c77e1ecfd68397dcc8ed78ffcac92d35b4f8d1bda22168764e721b",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod1-side.jpg",
+    "jpeg_sha256": "5acc982a2fc9454f569cd1d2586c681f5edac7b944e10291904ffd6b4dabf4f3",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod1-three-quarter.png",
+    "png_sha256": "2bf2a9abe20d9c83a97b815b669b0838730b7c0934aadc1a3ba5819b2da8187d",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod1-three-quarter.jpg",
+    "jpeg_sha256": "1794ba942cd4911b1bf5dd46a17bb4866250065af2e4fcdf8aec57e67e067091",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod2-rear.png",
+    "png_sha256": "1ef1479c5c03e7b1e5b2954ae22b0c2ccbcf1f0731b3be30159b33ff268da61c",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod2-rear.jpg",
+    "jpeg_sha256": "251fca875a54c79dd22e3db415109f5c8d574c11d14e32eeacf265d19f60d426",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod2-side.png",
+    "png_sha256": "806e877301175c5cf180f1f8087a877fae0e0f2c727995467a3c2e5b6fb29a99",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod2-side.jpg",
+    "jpeg_sha256": "89160f5aa1f3414fa551439165722be2c4f530a86bb75cf73a16b75f446519ac",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-dorper-sheep-lod2-three-quarter.png",
+    "png_sha256": "c1c149591e99c3766cb937ac52aad588a3d6baec3d082ef6a8cd2274646d8c78",
+    "render_jpeg": "specimens/rigged-dorper-sheep-lod2-three-quarter.jpg",
+    "jpeg_sha256": "2bff396cca58114bdc653c6bb35980018eddd711fcba1e31d9ccb924ba4a7a54",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod0-motion-idle.png",
+    "png_sha256": "37c0da606e18a661db58c2bf96bed85822b47bd9cffa75166dc91f4bc46ffb34",
+    "render_jpeg": "specimens/rigged-farm-duck-lod0-motion-idle.jpg",
+    "jpeg_sha256": "64fe3c4a91a32dbd4678df1f560c4713536b7efaf0396a07b515ecab8d49f078",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod0-motion-peck.png",
+    "png_sha256": "49705a764a3f364d2e418a9fa904e92ba23cd2b1a0803021731eddd84741fdb6",
+    "render_jpeg": "specimens/rigged-farm-duck-lod0-motion-peck.jpg",
+    "jpeg_sha256": "05490043cd1207f981dc2ef0f86b5edfd00f39ca368d8efaaeb51cfd762e1821",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod0-motion-walk.png",
+    "png_sha256": "c88df6c281ae6979b5cf9e7be06ad258c6fa10091fae20d3a538718b7b80465a",
+    "render_jpeg": "specimens/rigged-farm-duck-lod0-motion-walk.jpg",
+    "jpeg_sha256": "bc9e3e76064c5303e2727c8c5bdf8aa3aaeb29af780d6e9028f92667000397cd",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod0-rear.png",
+    "png_sha256": "cd15e243ffbdee14b04ed6e08f76ba947c520c6e60b8a827df1513074ccb064b",
+    "render_jpeg": "specimens/rigged-farm-duck-lod0-rear.jpg",
+    "jpeg_sha256": "2682f27ee983e169756cfdce7fd4d91f3f9b3d2529134ec4840789ef340d29ed",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod0-side.png",
+    "png_sha256": "4f66a804a1516a9f11aaafe5b68e99ca6e76765d96c2d145d6b845a1f2521e66",
+    "render_jpeg": "specimens/rigged-farm-duck-lod0-side.jpg",
+    "jpeg_sha256": "d038f81891611f0d49de597b7000c7bd58f5ed1e108504a533fcbff5da34faa6",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod0-three-quarter.png",
+    "png_sha256": "e6028ed6ea380ff292176a0e377c250c7a940259917af8be2718298bfb64f98e",
+    "render_jpeg": "specimens/rigged-farm-duck-lod0-three-quarter.jpg",
+    "jpeg_sha256": "f36244d86692cf0e0e9e4e75111ae26205fd2568d3a79e49cbc81738212443b2",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod1-rear.png",
+    "png_sha256": "596ff12f28a6964ed3073785feb84aa07dc5988545c9f5a39d77cb6875307971",
+    "render_jpeg": "specimens/rigged-farm-duck-lod1-rear.jpg",
+    "jpeg_sha256": "1bb94893d3dbaa3ac096b9ddf359218d68886cf6292696f47d29ed9973cb987a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod1-side.png",
+    "png_sha256": "0746946900ae5338b2df879b652e7bf9ea2701df02d071d748807b53e734ba23",
+    "render_jpeg": "specimens/rigged-farm-duck-lod1-side.jpg",
+    "jpeg_sha256": "ee1eaee97aaeb173add89080b542a1dfe2219c2a398c4836dcf2d370a52ba16b",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod1-three-quarter.png",
+    "png_sha256": "244896c8415373d6531eca003a9da4487d2668db3b0e4ad4fe8e4d5009d74e05",
+    "render_jpeg": "specimens/rigged-farm-duck-lod1-three-quarter.jpg",
+    "jpeg_sha256": "d8d9be817a08c93eca09a43c1000b284e2028a7e84a43f0133f76c80a9b37c0b",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod2-rear.png",
+    "png_sha256": "bbf88afd9e7324cbaf5d623cfa4acf6a757d530935aac1ad0b5a677ca6eae374",
+    "render_jpeg": "specimens/rigged-farm-duck-lod2-rear.jpg",
+    "jpeg_sha256": "375534372f41e97a46305d02c22c7a28ffce46c904bace28626dc97153a7472d",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod2-side.png",
+    "png_sha256": "bd52b204a25c60ac8bb078174dfbea4c6d957c6b2bdf839ae3fde01fa1f071ec",
+    "render_jpeg": "specimens/rigged-farm-duck-lod2-side.jpg",
+    "jpeg_sha256": "9ccb83f44837592a64e030df1b22fc7d21d61c5da9a1a39b3c2bca689f1233cd",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-duck-lod2-three-quarter.png",
+    "png_sha256": "77ebe91acdc94e3ba94e84c4b33e5429555aabca0e393d32439152edad1db887",
+    "render_jpeg": "specimens/rigged-farm-duck-lod2-three-quarter.jpg",
+    "jpeg_sha256": "48ee78917b1e534305604602090b2608bd79f9fb3bd238fb9e1fb7640401c3ac",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod0-motion-idle.png",
+    "png_sha256": "707a4a58571dfb236f57b2cf1bbb14e436f1885a5febfd72a7037884bdb691d3",
+    "render_jpeg": "specimens/rigged-farm-goose-lod0-motion-idle.jpg",
+    "jpeg_sha256": "88ba9f6e7d121c954cf22571c16032c1320d0f38c87ea9512c93023593f5f11a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod0-motion-peck.png",
+    "png_sha256": "a3b667dd8bc3838c4d20f27ffd20b31e2af754ee2ee5c1b1304f180cb46a9691",
+    "render_jpeg": "specimens/rigged-farm-goose-lod0-motion-peck.jpg",
+    "jpeg_sha256": "30c348f7986e79e526b1f8cbe65a707b1deca84e0c663d79812e22e8c0380145",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod0-motion-walk.png",
+    "png_sha256": "9b4b9b710615b471559801cea7e5a3a2545b8f099d863286c694553036e9118c",
+    "render_jpeg": "specimens/rigged-farm-goose-lod0-motion-walk.jpg",
+    "jpeg_sha256": "e143b3c11a184236cebaf7bf3071dfb3f39a5c04ba14a5b0e7d1e00b18722742",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod0-rear.png",
+    "png_sha256": "38b708bb67edb410d481eb752609105daee97f6f4275b9fdec0fc3b9c97d4454",
+    "render_jpeg": "specimens/rigged-farm-goose-lod0-rear.jpg",
+    "jpeg_sha256": "f49c9326de532995ae95a77d49a1121e34a13a922c41093f5f2b4da486c51f89",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod0-side.png",
+    "png_sha256": "27d76f47abf6ee033f15a346e70d220a73125f4791323e0ce6897c16ce5d2dd9",
+    "render_jpeg": "specimens/rigged-farm-goose-lod0-side.jpg",
+    "jpeg_sha256": "db781fe6ea8cec0b898eedfc3212610eed3034e353d2cb55354ce699340010c5",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod0-three-quarter.png",
+    "png_sha256": "9f497801eadf42d60196cecd01c2a33fdca6236df5a1d792967e0d2e7dea254e",
+    "render_jpeg": "specimens/rigged-farm-goose-lod0-three-quarter.jpg",
+    "jpeg_sha256": "a0795e7cb414c64f37369ce057379ec59e77ebd6591fccfa8fdbead8aef0c3a2",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod1-rear.png",
+    "png_sha256": "3e96e2fff66c5b98ad9456e65066276014ce84fe6a2036e441e3013086351d23",
+    "render_jpeg": "specimens/rigged-farm-goose-lod1-rear.jpg",
+    "jpeg_sha256": "46ef8fb72252dbd1bdd284a789a07b51ad1602fabdf6da45ef217516bac8c80e",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod1-side.png",
+    "png_sha256": "59b4fc4222e609358f1bdf6b74f8db3ddcdc187ce22d4a792601fd31cac93103",
+    "render_jpeg": "specimens/rigged-farm-goose-lod1-side.jpg",
+    "jpeg_sha256": "01a88fc35566e45d4d9291701993f216e4103cc640d52d64f933a5fd9ed3da9c",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod1-three-quarter.png",
+    "png_sha256": "8c35aa5d4d1247b7b68fca83aa3847a559599d9a604320e395fa6821df0a4b06",
+    "render_jpeg": "specimens/rigged-farm-goose-lod1-three-quarter.jpg",
+    "jpeg_sha256": "999e42a0e1a434a296e70019e5985ea0adb12b8b0013bf3eb7557d5cde42c1a1",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod2-rear.png",
+    "png_sha256": "868343ae1a5015d6ef04095195bec941ccad191aa8f79d314eb8ed9f2b26ce1e",
+    "render_jpeg": "specimens/rigged-farm-goose-lod2-rear.jpg",
+    "jpeg_sha256": "3fb25523280f6a92b55b9821e11db4d21425f2bf3d8ea1ec08b16e2c64025620",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod2-side.png",
+    "png_sha256": "98531fdbf348a9b5cd4aab8164b20ad3a1effdd7c1219f959b09ebb2b957dfd2",
+    "render_jpeg": "specimens/rigged-farm-goose-lod2-side.jpg",
+    "jpeg_sha256": "f34d6c91f1a2fe4d4a1e023f1b692eb7b63f601b7b17330fd058e2f8ae40b279",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-farm-goose-lod2-three-quarter.png",
+    "png_sha256": "1c75f0f490a05f9ee2c3b0c75fdf77186ef2a41d50c758da6f8a82b6d97686e4",
+    "render_jpeg": "specimens/rigged-farm-goose-lod2-three-quarter.jpg",
+    "jpeg_sha256": "f195702cc3c2edec9aaf642ecf6eb758600b8253dd34d7b74fa9289040d8515a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-grab3d-cow-lod0-motion-graze.png",
+    "png_sha256": "52a2b2929f8b00413a0d63d8b512e14789d13de0a10212c93024df6edbac4a1f",
+    "render_jpeg": "specimens/rigged-grab3d-cow-lod0-motion-graze.jpg",
+    "jpeg_sha256": "80559fd8365fcdebf713f72613902c4171420aa863c09d726e04f7067d0d0e50",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-grab3d-cow-lod0-motion-idle.png",
+    "png_sha256": "fc8ae376c1cf13b8690a19c40f0f75c2fb5a69d158bd9a2ae38ea40fcb3be224",
+    "render_jpeg": "specimens/rigged-grab3d-cow-lod0-motion-idle.jpg",
+    "jpeg_sha256": "9980c918ada56f07158994f2e76503ab0db4ba90f671469ffce9d6314aba3494",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-grab3d-cow-lod0-motion-trot.png",
+    "png_sha256": "36dd92015527e0600cd7d3a3825ccf66a6bf7c97be2367db4ce6c124ae4c601d",
+    "render_jpeg": "specimens/rigged-grab3d-cow-lod0-motion-trot.jpg",
+    "jpeg_sha256": "027e8f93568faa2ad380bbfefab85f595b48a280ec3929045b8994810c4d9b4e",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-grab3d-cow-lod0-motion-walk.png",
+    "png_sha256": "2482f992227fe01ac37c1c5df3820f45bc1a9cb3fb15312bec446d4813d87bc5",
+    "render_jpeg": "specimens/rigged-grab3d-cow-lod0-motion-walk.jpg",
+    "jpeg_sha256": "f5d9027c366571ded483710c2f2df6cdb6dc39bbcff4343d6ee5e81f3250173a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-grab3d-cow-lod0-rear.png",
+    "png_sha256": "561283f3fcd4ebdb0c2dd3075bf9d313e7113490e9f895265ecdd1924e111ce4",
+    "render_jpeg": "specimens/rigged-grab3d-cow-lod0-rear.jpg",
+    "jpeg_sha256": "1dc0f93ae36fcb1355cc33ee9bfd9a2a80fff3d300049a84089b0ead8e651979",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-grab3d-cow-lod0-side.png",
+    "png_sha256": "362f331bf760a0ba38994c6bcaad379036b6003a2ce1ffbb32c7af19272e8cd1",
+    "render_jpeg": "specimens/rigged-grab3d-cow-lod0-side.jpg",
+    "jpeg_sha256": "78642d3f9838620bc5ae7a7a9193fde0acf3738de7933c04b1a75ae60cfbdd39",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-grab3d-cow-lod0-three-quarter.png",
+    "png_sha256": "6f80dd409dda88f8069e18ed1c9029b3f8d20ca71e9db5e3ae6e48eeabf15109",
+    "render_jpeg": "specimens/rigged-grab3d-cow-lod0-three-quarter.jpg",
+    "jpeg_sha256": "bed883b535bd50dc6e1e81fffe018092f6b32ccd6dc24d454c606cbe99c49741",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-grab3d-cow-lod1-rear.png",
+    "png_sha256": "13274113bc7f985bc356f97b3831f69a9f5d2d0b7f5a6e6a524fcde9b4dfe1b5",
+    "render_jpeg": "specimens/rigged-grab3d-cow-lod1-rear.jpg",
+    "jpeg_sha256": "b00fd02ac5211dae09dea3b08cd90a7b2074fcde64b6d35b5cfebd809b17560a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-grab3d-cow-lod1-side.png",
+    "png_sha256": "d3d0228568acfd8642b99848593f1f3470c0600ff506e31063d4232a5a830170",
+    "render_jpeg": "specimens/rigged-grab3d-cow-lod1-side.jpg",
+    "jpeg_sha256": "74c3b22814633bd3684df450116f37d0d576f210dbcb3626f14459fffb4ff36f",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-grab3d-cow-lod1-three-quarter.png",
+    "png_sha256": "bc3794d489080ade1b515a88f6888b2fd072619c9d5bf3fa671a41fc4d4949a0",
+    "render_jpeg": "specimens/rigged-grab3d-cow-lod1-three-quarter.jpg",
+    "jpeg_sha256": "178e9a1652c53ee6fdee9cd874f8e7b447158e09567cd975addb1aedb32b9b7c",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod0-motion-idle.png",
+    "png_sha256": "d8367d15d18580c933a881ce8a977449587cd26f7a2b7cfe03db3e29a9389e5d",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod0-motion-idle.jpg",
+    "jpeg_sha256": "9682a77a85dd55271ab9d52a8a237d2a4b854c019d62d5e545919eafd95a190d",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod0-motion-peck.png",
+    "png_sha256": "7eb914b176c5f1cbefd083bd351c2e8c08b608267347b50b9631e8d33d16412c",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod0-motion-peck.jpg",
+    "jpeg_sha256": "351adce07aaeb2a35ccdec478b0b69df3a3a9eb875f80d9fb53b3ec35a32b9f3",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod0-motion-walk.png",
+    "png_sha256": "fced453284568721d4a6549a60fc061507fdc64803403d634085e5570e598fca",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod0-motion-walk.jpg",
+    "jpeg_sha256": "598502c7097352d2b6b2cd3325efc995f0e6cf4559eb75b9cf2c794b2880a81f",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod0-rear.png",
+    "png_sha256": "4ded2b3e33805ff5c4620e2a05ad2d464644a46e90e1ee15bf47f08ce40ffad6",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod0-rear.jpg",
+    "jpeg_sha256": "4a23af9043e3c265573ca37a7055bb27018f9a120bb96e8e42bc51cdef1c41b5",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod0-side.png",
+    "png_sha256": "4a6443391553e12b3024d2996118044dba37dae7824c1172f0fcc2c19100293d",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod0-side.jpg",
+    "jpeg_sha256": "b75f8b2dfb7c0f86db735d1b3d5448e0c664c6b676a99792bc18292ec5a61e6f",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod0-three-quarter.png",
+    "png_sha256": "d7d39cd2f429d080909d70f8f0e2386a4698c1845b116521a5f8ef19b3c4c833",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod0-three-quarter.jpg",
+    "jpeg_sha256": "5f0fc57445529d8b91836f123b032195e67fc11373bbf3e1557bffb2e1d55346",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod1-rear.png",
+    "png_sha256": "dedefea96e0bce32217209bc2dca38aafe32a8dd0d0024fe129dde4a3a734682",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod1-rear.jpg",
+    "jpeg_sha256": "2dba5ab317106eed68bf2558a01c6da40fbe565c3eb1f5de14b58ff2d3056aaf",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod1-side.png",
+    "png_sha256": "12e9750f2ed2a399fb4f6837821da4ce6597ed6c63afbe4673ba7037019b5cab",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod1-side.jpg",
+    "jpeg_sha256": "e0da352d58c237421f96c926e73efb50eb1ac984f55906f428827a958ec5acfe",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod1-three-quarter.png",
+    "png_sha256": "aeb94c70907b79a0582ac021e6a97faec2198129da5f4261bf961013e459455f",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod1-three-quarter.jpg",
+    "jpeg_sha256": "bfd83cc7ed446b0dcb6df2def91aeb00467086451b8ad9ecdbc3670b84f0f3f3",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod2-rear.png",
+    "png_sha256": "c62e60c23765856efdc10ea8b028fff4467808ab87b2276cfa3d562b89a5c8de",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod2-rear.jpg",
+    "jpeg_sha256": "e7fee4a5f4dff889020a7bfb6a27ff76d7f626141d873e537c9ba029e58da920",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod2-side.png",
+    "png_sha256": "b138ea088b4202a6cbbfbba64f758f7886363917e772cdc857af26218a022c77",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod2-side.jpg",
+    "jpeg_sha256": "c7ca779d88a131d76c9ac9a9efc449bf142c006c0aedf8587f3cb61e253fea35",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-rhode-island-red-chicken-lod2-three-quarter.png",
+    "png_sha256": "29d7ab091b02150c22e13f10a81a6a4875c74e02f8a8bb1bf12e60a1e6d77990",
+    "render_jpeg": "specimens/rigged-rhode-island-red-chicken-lod2-three-quarter.jpg",
+    "jpeg_sha256": "ccaafc5e02880319b4f2b507f8f0efcebda6da36af2ca1cd16acae1ce81842af",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod0-motion-idle.png",
+    "png_sha256": "b45d9bdf3b8749d02be78a5186712612fbb0629bc3fbd601b3d33f1b3c2d0330",
+    "render_jpeg": "specimens/rigged-turkey-lod0-motion-idle.jpg",
+    "jpeg_sha256": "43609985502f48836832a2d50ba87276b6d83824f2d959154ab4b1e3e21b3742",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod0-motion-peck.png",
+    "png_sha256": "9c12a54fa93b1ea294638c5bc4af2d3d9036a2da12995bcfb2d3d6f89afa8618",
+    "render_jpeg": "specimens/rigged-turkey-lod0-motion-peck.jpg",
+    "jpeg_sha256": "10777d7dfd86c30a9c17f70582af2c458d51a1abc8201fb092921559945b02f0",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod0-motion-walk.png",
+    "png_sha256": "bba3f4ee82fc367ff13ceddda51431465d9e189a1906c86920a7b8f7b3293105",
+    "render_jpeg": "specimens/rigged-turkey-lod0-motion-walk.jpg",
+    "jpeg_sha256": "5e53a70231cd57972ae528603307e3856dfbed74a39a7adf5340d979151e3bca",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod0-rear.png",
+    "png_sha256": "78064ff07310eae268588932a2f6469264025e45408473a06d74826dd2d03e76",
+    "render_jpeg": "specimens/rigged-turkey-lod0-rear.jpg",
+    "jpeg_sha256": "5383be1fec222121eb772dee3db004e011afda833086b9d445eaea70873bb46a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod0-side.png",
+    "png_sha256": "a3f5f2f7ab4caf3025593ed0b6e4876868d5667eef3244040fe9b41100b803ca",
+    "render_jpeg": "specimens/rigged-turkey-lod0-side.jpg",
+    "jpeg_sha256": "1cb549b353a4512616207194e74f9d8c9b58626ff5834ea41004c56e48741230",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod0-three-quarter.png",
+    "png_sha256": "c08bfd9f46b6dc432fab2c93e4b650fb890fc5f69d678bc10903da5571cce358",
+    "render_jpeg": "specimens/rigged-turkey-lod0-three-quarter.jpg",
+    "jpeg_sha256": "b2e2f18c2b83f8b9dbb5c38c7a4cba18f6593acc075441aaa305658c8217cc86",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod1-rear.png",
+    "png_sha256": "d81f72a2251b2aab3e6b0c8ed0e95d8a0a99f1d33c847b040edebd619672256a",
+    "render_jpeg": "specimens/rigged-turkey-lod1-rear.jpg",
+    "jpeg_sha256": "5e19143fa189a1758a72c34653ca75c2a3923602e18aa133606d0129ffce8cb2",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod1-side.png",
+    "png_sha256": "aae623936540c7afe95cc5a0a6dba16cb2345f4a6325b0e277198ed9bf4079a4",
+    "render_jpeg": "specimens/rigged-turkey-lod1-side.jpg",
+    "jpeg_sha256": "654bf2ebb8026524353894a5a9cde2334a67ec0805bf184c681b5cb78e55f1cf",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod1-three-quarter.png",
+    "png_sha256": "62fdf6289ac2780093a1e2d6aa213bba9c7e30b42af841642e5a71963fbf2f00",
+    "render_jpeg": "specimens/rigged-turkey-lod1-three-quarter.jpg",
+    "jpeg_sha256": "b28bf52a1190a58f69c97c58e7f9734d16b4900640fca8d6fc65571dbea277dd",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod2-rear.png",
+    "png_sha256": "a4e8ed255d52af9608625cdf57b68b4af5a2f49173eaee07efcc94a7b532aa2a",
+    "render_jpeg": "specimens/rigged-turkey-lod2-rear.jpg",
+    "jpeg_sha256": "2165d1e10f55fc0bb5dca704708464152db40e1139a019ad3a96f6297c8a9500",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod2-side.png",
+    "png_sha256": "3825b027b748075b0b02dc13962d44d87ae5984f59477b3abeeb926b50930962",
+    "render_jpeg": "specimens/rigged-turkey-lod2-side.jpg",
+    "jpeg_sha256": "bb088e5539da31c7a120f3dcf1c512d2b4f6391ae1a2982ba71045c5247ee34c",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/rigged-turkey-lod2-three-quarter.png",
+    "png_sha256": "537102f8f26697198c65321eb638d08f9164621027a789325fca24f170cf129f",
+    "render_jpeg": "specimens/rigged-turkey-lod2-three-quarter.jpg",
+    "jpeg_sha256": "17495c2ad04dd8aefa439a9462410523a69e3d86e3a4669974109864c3256fcc",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod0-motion-graze.png",
+    "png_sha256": "b685513bc49fc519b28096f6e5c89f71b1123457e5eff4f9bd777138493e89c4",
+    "render_jpeg": "specimens/tevy-cow-lod0-motion-graze.jpg",
+    "jpeg_sha256": "e4a5b38644398c45f96f09f54ca4b57a75baec5740bd48975c0c2dbbeaf4f58a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod0-motion-idle.png",
+    "png_sha256": "676d41106a89830f1ffd0e5ecbd4fac509f1a179b1dc044349209ffda44c4af4",
+    "render_jpeg": "specimens/tevy-cow-lod0-motion-idle.jpg",
+    "jpeg_sha256": "e171ec542d8fcbae49b5d6f5bb5602a62070c0d2dbdb4e0d1fb2943170da4278",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod0-motion-trot.png",
+    "png_sha256": "6324df767ae02dfd406f723f9284fa611e52cdb5e9a0a13d070440edb50d5645",
+    "render_jpeg": "specimens/tevy-cow-lod0-motion-trot.jpg",
+    "jpeg_sha256": "b66e8b3b70804f4307deba906537dae417b85a13e413adbf655f27c48bcb187f",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod0-motion-walk.png",
+    "png_sha256": "404944d7078010636b608650bcfd5e720be18ec81731ec055309b4cb9e9d3013",
+    "render_jpeg": "specimens/tevy-cow-lod0-motion-walk.jpg",
+    "jpeg_sha256": "49f4456b4cc48fa2fb13cf197fef09262fef5a84a9e01af1bdb50a09bafe34aa",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod0-rear.png",
+    "png_sha256": "4af9b82edbdc5388f20bc9e700e04e6213e00fc015303647281cb84deb11dba9",
+    "render_jpeg": "specimens/tevy-cow-lod0-rear.jpg",
+    "jpeg_sha256": "d300bf2c6d725cd8213ab1c0749b6e8f58dd27fb64b21a7df0c7278a88b45ac9",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod0-side.png",
+    "png_sha256": "fd55a40b45364ab1abb21b33d4057c79bf7d7bea730b6443e0e22d4f9d1d5f51",
+    "render_jpeg": "specimens/tevy-cow-lod0-side.jpg",
+    "jpeg_sha256": "ecf017ae9b86f8e7be3d110cacb1e95150a94dfb83755a676ae418a80d9b6b5e",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod0-three-quarter.png",
+    "png_sha256": "3b381083b1fabdfaede4952fd564be0f3c402a0ff95ee6f9b79fb1c1a7370ea6",
+    "render_jpeg": "specimens/tevy-cow-lod0-three-quarter.jpg",
+    "jpeg_sha256": "aa8a5415cca06bbd73ce7efdf1ec46837e403e19dc536af3ee3b393756dee9a1",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod1-rear.png",
+    "png_sha256": "dd2ba96f19798519ac6dd67db6e59fa1d63365b1b0f383c7519bbda42ec0a850",
+    "render_jpeg": "specimens/tevy-cow-lod1-rear.jpg",
+    "jpeg_sha256": "5d80966edc9bf436159a55ca4143990d2e760c944ca1dad940f29856a16c576b",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod1-side.png",
+    "png_sha256": "a06a3440aeec5bede626793f0c4e433c38922b7efacab0bbebe955f999f060a9",
+    "render_jpeg": "specimens/tevy-cow-lod1-side.jpg",
+    "jpeg_sha256": "cd75431734798db6a5da44139ca602b30c914e492d6eeb788c556fc8e93f7d3c",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod1-three-quarter.png",
+    "png_sha256": "6140d5c321380fa67772430ad37bbd90c0d4ab6470b60f8c2b571793a406d1f9",
+    "render_jpeg": "specimens/tevy-cow-lod1-three-quarter.jpg",
+    "jpeg_sha256": "c705433fe7952bfdf8c516f209952d94ff03ce2070acf9e0c4876244e28874aa",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod2-rear.png",
+    "png_sha256": "c702f9377d4907c0770ccab62233959cb08a63b3daa6e43fc6e24daf6e93340d",
+    "render_jpeg": "specimens/tevy-cow-lod2-rear.jpg",
+    "jpeg_sha256": "a11b50ff5b146092765dff59fe3f1ef2b7078cf485da5a52a90020e9db0c2c0a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod2-side.png",
+    "png_sha256": "9263f7d7bc4aa1ff8a53232244560cd705187dad8afc4ca56c62cdcc674329b7",
+    "render_jpeg": "specimens/tevy-cow-lod2-side.jpg",
+    "jpeg_sha256": "62ef8c673a3e2fb4274628cb52ad2907d972d4d5a85dd605e8c0cecd08ccf84d",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-cow-lod2-three-quarter.png",
+    "png_sha256": "814bfae0c45cd76fa15bc98098c9b91895d32c2fefd8e5d16fbed52c46598ce2",
+    "render_jpeg": "specimens/tevy-cow-lod2-three-quarter.jpg",
+    "jpeg_sha256": "0be115c596b29bfc72ef32b07a26b2d9ddece143c97788a5c433850252560a2e",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod0-motion-graze.png",
+    "png_sha256": "372071cd92be58476b6cafdc2fef0fb53462bbef2ded159d77860e324c922e96",
+    "render_jpeg": "specimens/tevy-sheep-lod0-motion-graze.jpg",
+    "jpeg_sha256": "dfe832c70a416a30f252a64c1f68ee25dff8d7bec47bd2df7588eaff6c6c3e6b",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod0-motion-idle.png",
+    "png_sha256": "d81fde2f9ef7c8617916cba5d7fbf8fc79a71deb61431b7ea8db2b19f802453a",
+    "render_jpeg": "specimens/tevy-sheep-lod0-motion-idle.jpg",
+    "jpeg_sha256": "8ac80ef274c24e2ea9968cab1e333b82343048d5adb0271ba1104af908afbd86",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod0-motion-trot.png",
+    "png_sha256": "efd1d8a9b7b433db5abe9088e11c62a1f879316045d1d6b1340e059d046f23f4",
+    "render_jpeg": "specimens/tevy-sheep-lod0-motion-trot.jpg",
+    "jpeg_sha256": "71e2b0c38d7969c65ad19321b1516928c45de89681b3b28dae95dba051602d02",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod0-motion-walk.png",
+    "png_sha256": "0d46fab0ccc764a9f5638fe116ca9f60351e3289c7b041722eddf73426329c16",
+    "render_jpeg": "specimens/tevy-sheep-lod0-motion-walk.jpg",
+    "jpeg_sha256": "e284bc1af384d8059c4dfa653050476861ac64e524535de1b11b3f73c589df2c",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod0-rear.png",
+    "png_sha256": "560c6f8d360278bb2696a453244a1269467cbc4389c28af48d5b135d80c41ce6",
+    "render_jpeg": "specimens/tevy-sheep-lod0-rear.jpg",
+    "jpeg_sha256": "cc20e8fb54eef9f32ec640126d9b3703f9724206404c162985e15926be07029a",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod0-side.png",
+    "png_sha256": "9b8ea5d55f7b0b819c91df55c5b22d94e337d33386ba83ba8401c734df079159",
+    "render_jpeg": "specimens/tevy-sheep-lod0-side.jpg",
+    "jpeg_sha256": "9674331205e813d2f51a015a77eff21c6900d6d16be66cc0684d4a87868b22f8",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod0-three-quarter.png",
+    "png_sha256": "88ccdc99624a8b7fc3dc63b3feb0050613a135191acfbb9469ddcff719bd0878",
+    "render_jpeg": "specimens/tevy-sheep-lod0-three-quarter.jpg",
+    "jpeg_sha256": "18b5c4a37ea13f0a4390df2f67d7c34a976945f136f928dd6a9f10949c04d406",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod1-rear.png",
+    "png_sha256": "eb7fb5f648e9dea5c1a7e99b268de0442d68700b0c3c82e556b54ba37d7d907a",
+    "render_jpeg": "specimens/tevy-sheep-lod1-rear.jpg",
+    "jpeg_sha256": "954162960eb91723da9ad5daaa43f76245d2000562e8e44c4f28dbbbde630fe1",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod1-side.png",
+    "png_sha256": "8d66ee6f412f2606e21376d120228fb5d9610ef80fb4842d41b081dd4a2871ba",
+    "render_jpeg": "specimens/tevy-sheep-lod1-side.jpg",
+    "jpeg_sha256": "271d4d8c4f631a02b26a2e7d2c2c99c111a511177ba45eef0d3cb69606731637",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod1-three-quarter.png",
+    "png_sha256": "b9235e0e212296d596d2c33498667b9ba262107503c6642f7ae00bd1dc7918c8",
+    "render_jpeg": "specimens/tevy-sheep-lod1-three-quarter.jpg",
+    "jpeg_sha256": "9b0da3ed329dc0e082ba5b927c06391616d051250fec6e215fff1db7fcd9085c",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod2-rear.png",
+    "png_sha256": "9cbe9801172e0c1c5d8a77b7819c07daeeeea67b06e26b260da587f4b96f40ca",
+    "render_jpeg": "specimens/tevy-sheep-lod2-rear.jpg",
+    "jpeg_sha256": "677420478bdddd995f69fd2420c1743a96fa5f8888669b0b3ce109d0e55c96a8",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod2-side.png",
+    "png_sha256": "1af4ea297b9bd79031868a34dd3e7220b43aac6e6bb5067209ce06a699296f8a",
+    "render_jpeg": "specimens/tevy-sheep-lod2-side.jpg",
+    "jpeg_sha256": "90d0c6e879994699d6504dd7d860f8924e1158f83d8cb1b469f2648148132587",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  },
+  {
+    "original_png": "specimens/tevy-sheep-lod2-three-quarter.png",
+    "png_sha256": "ab78c3d7f7c348a2958d4e041d0463fc0188e8b77f850527104bf1a01d044053",
+    "render_jpeg": "specimens/tevy-sheep-lod2-three-quarter.jpg",
+    "jpeg_sha256": "34b9ab83f61fe0a09d0038f0b48b49bebcb3de1bdf6b81bf843247c362f2a735",
+    "resolution": [
+      1024,
+      768
+    ],
+    "original_retained_on_local_computer": true
+  }
+]

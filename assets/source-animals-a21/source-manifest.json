@@ -1,0 +1,106 @@
+[
+  {
+    "asset": "grab3d-cow",
+    "url": "https://grab3d.com/dl/cow/cow.glb",
+    "page": "https://grab3d.com/models/animals/cow/",
+    "license": "CC0 per source listing, verified 2026-12-27",
+    "sha256": "52484c114937aee259478c0a00b7c1d754b17948fcc1fda5cebce8c26a8cd1b2",
+    "bytes": 14143308
+  },
+  {
+    "asset": "innerscene-cow",
+    "url": "https://www.innerscene.com/api/library/dairy-cow-black-and-white-0d7bff75/download",
+    "page": "https://www.innerscene.com/tools/library/3d-parts/dairy-cow-black-and-white-0d7bff75",
+    "license": "CC0 per source listing, verified 2026-12-27",
+    "sha256": "5433bbe75bdcc131f815278534e529c3e546712f277e6758f8fbdea7804aa381",
+    "bytes": 248032
+  },
+  {
+    "asset": "mint-dorper-sheep",
+    "url": "https://cdn.mint.gg/owned-artifacts/2f5f158e92fd94b36d9d1197d6dd72eafb7d7c9637c8025b1beae9eae65f1c42",
+    "page": "https://mint.gg/free-3d-models/dorper-sheep",
+    "license": "CC0 per Mint listing (generated model; no claim of scan)",
+    "sha256": "6c2d09196e496d438bc7e0c1893b75999371960096ca823c1f2c86aff003a28c",
+    "bytes": 1280868
+  },
+  {
+    "asset": "mint-rhode-island-red-chicken",
+    "url": "https://cdn.mint.gg/owned-artifacts/68d83fc6e0f439bca33951b73184c507ee81d9e28a37982e0879ff79a424592a",
+    "page": "https://mint.gg/free-3d-models/rhode-island-red-chicken",
+    "license": "CC0 per Mint listing (generated model; no claim of scan)",
+    "sha256": "2f35de2f0f7a8023b1e6e025cb05fbb0785e05e14491e9812c382e68cd3ef211",
+    "bytes": 1509908
+  },
+  {
+    "asset": "mint-farm-duck",
+    "url": "https://cdn.mint.gg/owned-artifacts/a0f9fa81f5fe8ad149866fb52851221883ce840621e2870cce6a5bf97d4e8113",
+    "page": "https://mint.gg/free-3d-models/farm-duck",
+    "license": "CC0 per Mint listing (generated model; no claim of scan)",
+    "sha256": "63745cf9ebe437e81891e9f153e5bd801698d66d3f29645c4866ce059bcb15df",
+    "bytes": 1326612
+  },
+  {
+    "asset": "mint-farm-goose",
+    "url": "https://cdn.mint.gg/owned-artifacts/cd02d7160aa451a986252f633f2d0bb8390026c57b98bcf63aff9352db65bda7",
+    "page": "https://mint.gg/free-3d-models/farm-goose",
+    "license": "CC0 per Mint listing (generated model; no claim of scan)",
+    "sha256": "c429436f8eaaf84c9820933e9449da72f0779e28c401c7769df4ee3350d1e404",
+    "bytes": 1964172
+  },
+  {
+    "asset": "mint-turkey",
+    "url": "https://cdn.mint.gg/owned-artifacts/5597c5f7f0047d5bf830ca227659f0e00c2e57deb94a1e4207a28bc77c9ed507",
+    "page": "https://mint.gg/free-3d-models/turkey",
+    "license": "CC0 per Mint listing (generated model; no claim of scan)",
+    "sha256": "ad11da2e26c1de49ae6c1f301f9a82483b5ad579774f108cefbec96fa332f1de",
+    "bytes": 2594932
+  },
+  {
+    "asset": "tevy-cow-lod0",
+    "url": "https://tevy.dev/models/dairy-cow/v2/lod0.glb",
+    "page": "https://tevy.dev/models/dairy-cow",
+    "license": "CC0 per Tevy listing",
+    "sha256": "d2788dd56c326be88149bc1b08f15365e94c6a91f2f719c4c1bd981c4601f4bf",
+    "bytes": 2066640
+  },
+  {
+    "asset": "tevy-cow-lod1",
+    "url": "https://tevy.dev/models/dairy-cow/v2/lod1.glb",
+    "page": "https://tevy.dev/models/dairy-cow",
+    "license": "CC0 per Tevy listing",
+    "sha256": "4dd5e3d6770f7c262fbe775a8c0a9e83112d9978d2349f82938fba1de58dc8db",
+    "bytes": 712912
+  },
+  {
+    "asset": "tevy-cow-lod2",
+    "url": "https://tevy.dev/models/dairy-cow/v2/lod2.glb",
+    "page": "https://tevy.dev/models/dairy-cow",
+    "license": "CC0 per Tevy listing",
+    "sha256": "8f18d6d4b7c9c49ba5292f4c7096589d8a50832e71bab4d9ab863f0b9d9920c0",
+    "bytes": 222088
+  },
+  {
+    "asset": "tevy-sheep-lod0",
+    "url": "https://tevy.dev/models/sheep/v1/lod0.glb",
+    "page": "https://tevy.dev/models/sheep",
+    "license": "CC0 per Tevy listing",
+    "sha256": "876dae14723dffdbd28e35479604d90724f54f730d8e9872823b52a98851228c",
+    "bytes": 1916740
+  },
+  {
+    "asset": "tevy-sheep-lod1",
+    "url": "https://tevy.dev/models/sheep/v1/lod1.glb",
+    "page": "https://tevy.dev/models/sheep",
+    "license": "CC0 per Tevy listing",
+    "sha256": "66176a23355581ed0e18366d6ccf53f33d1aa30c2362bb841cbac0ff295305a4",
+    "bytes": 674252
+  },
+  {
+    "asset": "tevy-sheep-lod2",
+    "url": "https://tevy.dev/models/sheep/v1/lod2.glb",
+    "page": "https://tevy.dev/models/sheep",
+    "license": "CC0 per Tevy listing",
+    "sha256": "c61ec4a8173e996267ba3aeaee6aa38ce95b2a9e22122baceb3fe7a06692199f",
+    "bytes": 227724
+  }
+]

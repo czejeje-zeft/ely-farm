@@ -79,6 +79,13 @@ jobs:
           grep -q 'FORAGE_A20_CONSERVATION_OK' "$RUNNER_TEMP/forage-ledger.txt"
           timeout 180 "$godot" --headless --path native res://forage_a20_lab.tscn | tee "$RUNNER_TEMP/forage-route.txt"
           grep -q 'FORAGE_A20_ROUTE_OK' "$RUNNER_TEMP/forage-route.txt"
+          timeout 180 "$godot" --headless --path native --script res://test_animals_a21_herd.gd | tee "$RUNNER_TEMP/animal-herd-unit.txt"
+          grep -q 'ANIMAL_A21_HERD_OK' "$RUNNER_TEMP/animal-herd-unit.txt"
+          timeout 180 "$godot" --headless --path native --script res://test_animals_a21_bake.gd | tee "$RUNNER_TEMP/animal-bake.txt"
+          grep -q 'ANIMAL_A21_FAR_BAKE' "$RUNNER_TEMP/animal-bake.txt"
+          timeout 180 "$godot" --headless --path native res://animal_a21_herd_lab.tscn | tee "$RUNNER_TEMP/animal-herd-route.txt"
+          grep -q 'ANIMAL_A21_HERD_ROUTE_OK' "$RUNNER_TEMP/animal-herd-route.txt"
+          ! grep -E 'SCRIPT ERROR|Parse Error' "$RUNNER_TEMP/animal-herd-route.txt"
           python tools/check-quality-gate.py
       - name: Export native Windows application
         shell: bash

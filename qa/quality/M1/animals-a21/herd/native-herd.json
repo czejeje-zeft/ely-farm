@@ -1,0 +1,372 @@
+{
+	"actual_interactions": [
+		{
+			"actual_m": 36,
+			"pos": [
+				-90.5696258544922,
+				13.3680362701416
+			],
+			"walk": "cow station approach"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "cow_feed_station",
+			"state": {
+				"available_g": 25000,
+				"commodity": "wet_silage",
+				"conserved": true,
+				"delivered_g": 25000,
+				"kind": "cow"
+			}
+		},
+		{
+			"local_probe": "dorper",
+			"setup_only": true
+		},
+		{
+			"actual_m": 36,
+			"pos": [
+				-44.0269355773926,
+				10.4633255004883
+			],
+			"walk": "dorper station approach"
+		},
+		{
+			"actual_E": false,
+			"actual_button_queue": true,
+			"interaction": "dorper_feed_station",
+			"state": {
+				"available_g": 15000,
+				"commodity": "dry_straw",
+				"conserved": true,
+				"delivered_g": 15000,
+				"kind": "dorper"
+			}
+		},
+		{
+			"local_probe": "hen",
+			"setup_only": true
+		},
+		{
+			"actual_m": 36,
+			"pos": [
+				35.930965423584,
+				-41.6099624633789
+			],
+			"walk": "hen station approach"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "hen_feed_station",
+			"state": {
+				"available_g": 5000,
+				"commodity": "poultry_mix",
+				"conserved": true,
+				"delivered_g": 5000,
+				"kind": "hen"
+			}
+		},
+		{
+			"local_probe": "duck",
+			"setup_only": true
+		},
+		{
+			"actual_m": 36,
+			"pos": [
+				56.4094352722168,
+				26.5390224456787
+			],
+			"walk": "duck station approach"
+		},
+		{
+			"actual_E": false,
+			"actual_button_queue": true,
+			"interaction": "duck_feed_station",
+			"state": {
+				"available_g": 10000,
+				"commodity": "poultry_mix",
+				"conserved": true,
+				"delivered_g": 10000,
+				"kind": "duck"
+			}
+		},
+		{
+			"local_probe": "goose",
+			"setup_only": true
+		},
+		{
+			"actual_m": 36,
+			"pos": [
+				93.9802627563477,
+				25.624605178833
+			],
+			"walk": "goose station approach"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "goose_feed_station",
+			"state": {
+				"available_g": 15000,
+				"commodity": "poultry_mix",
+				"conserved": true,
+				"delivered_g": 15000,
+				"kind": "goose"
+			}
+		},
+		{
+			"local_probe": "turkey",
+			"setup_only": true
+		},
+		{
+			"actual_m": 36,
+			"pos": [
+				3.93118596076965,
+				12.000524520874
+			],
+			"walk": "turkey station approach"
+		},
+		{
+			"actual_E": false,
+			"actual_button_queue": true,
+			"interaction": "turkey_feed_station",
+			"state": {
+				"available_g": 20000,
+				"commodity": "poultry_mix",
+				"conserved": true,
+				"delivered_g": 20000,
+				"kind": "turkey"
+			}
+		}
+	],
+	"canonical_centers": 206,
+	"consumed_g": {
+		"dry_straw": 3000,
+		"poultry_mix": 1080,
+		"wet_silage": 10000
+	},
+	"limitations": "Far phase meshes are baked native skin poses, 10 Hz updates; local wander cells, no pathfinding/water swimming/real animal nutrition. Isolated pens are QA bounds, not production map.",
+	"regions_test_only": true,
+	"rendered": true,
+	"simulation": {
+		"all_walk_distance_m": 329.864121849876,
+		"far": 206,
+		"far_pose_batch_changes": 6448,
+		"far_pose_meshes": 48,
+		"individuals": 206,
+		"max_near": 18,
+		"max_wander_m": 2.02508234977722,
+		"moving_now": 69,
+		"near": 0,
+		"near_high": 0,
+		"walk_distance_by_species": {
+			"cow": 43.9203253499419,
+			"dorper": 60.17388685,
+			"duck": 58.3680532999999,
+			"goose": 37.6532632,
+			"hen": 125.78320755,
+			"turkey": 3.96538559999999
+		}
+	},
+	"stock_reconciliation": true,
+	"views": {
+		"cow": {
+			"animals": {
+				"all_walk_distance_m": 233.455794922675,
+				"far": 197,
+				"far_pose_batch_changes": 4397,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 18,
+				"max_wander_m": 2.11831331253052,
+				"moving_now": 63,
+				"near": 9,
+				"near_high": 2,
+				"walk_distance_by_species": {
+					"cow": 33.1530221726746,
+					"dorper": 44.6370936,
+					"duck": 41.3791610999999,
+					"goose": 23.5917573,
+					"hen": 88.4504626499999,
+					"turkey": 2.2442981
+				}
+			},
+			"fps_short_sample": 31.5976089637903,
+			"primitives": 126252,
+			"size": [
+				1280,
+				720
+			]
+		},
+		"dorper": {
+			"animals": {
+				"all_walk_distance_m": 247.923505804525,
+				"far": 188,
+				"far_pose_batch_changes": 4676,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 18,
+				"max_wander_m": 2.11831331253052,
+				"moving_now": 60,
+				"near": 18,
+				"near_high": 4,
+				"walk_distance_by_species": {
+					"cow": 35.155666904524,
+					"dorper": 47.2681418,
+					"duck": 43.0836082999999,
+					"goose": 24.7026455,
+					"hen": 95.3865329999999,
+					"turkey": 2.3269103
+				}
+			},
+			"fps_short_sample": 30.4844523849185,
+			"primitives": 60438,
+			"size": [
+				1280,
+				720
+			]
+		},
+		"duck": {
+			"animals": {
+				"all_walk_distance_m": 278.159316686841,
+				"far": 188,
+				"far_pose_batch_changes": 5382,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 18,
+				"max_wander_m": 2.15308356285095,
+				"moving_now": 66,
+				"near": 18,
+				"near_high": 4,
+				"walk_distance_by_species": {
+					"cow": 37.2032244868577,
+					"dorper": 53.6189478,
+					"duck": 47.7893646999999,
+					"goose": 30.110917,
+					"hen": 106.2700617,
+					"turkey": 3.166801
+				}
+			},
+			"fps_short_sample": 33.5652934865349,
+			"primitives": 357040,
+			"size": [
+				1280,
+				720
+			]
+		},
+		"goose": {
+			"animals": {
+				"all_walk_distance_m": 295.065861838467,
+				"far": 188,
+				"far_pose_batch_changes": 5752,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 18,
+				"max_wander_m": 2.15308356285095,
+				"moving_now": 81,
+				"near": 18,
+				"near_high": 4,
+				"walk_distance_by_species": {
+					"cow": 38.7847119385004,
+					"dorper": 55.50150815,
+					"duck": 50.6887775999999,
+					"goose": 32.9758392,
+					"hen": 113.48008815,
+					"turkey": 3.63493679999999
+				}
+			},
+			"fps_short_sample": 33.337302059769,
+			"primitives": 306132,
+			"size": [
+				1280,
+				720
+			]
+		},
+		"hen": {
+			"animals": {
+				"all_walk_distance_m": 263.234749139675,
+				"far": 188,
+				"far_pose_batch_changes": 5052,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 18,
+				"max_wander_m": 2.15308356285095,
+				"moving_now": 61,
+				"near": 18,
+				"near_high": 4,
+				"walk_distance_by_species": {
+					"cow": 36.07456198968,
+					"dorper": 50.82912945,
+					"duck": 44.9825847999999,
+					"goose": 27.34831345,
+					"hen": 101.30149425,
+					"turkey": 2.6986652
+				}
+			},
+			"fps_short_sample": 31.3841180670522,
+			"primitives": 152256,
+			"size": [
+				1280,
+				720
+			]
+		},
+		"overview": {
+			"animals": {
+				"all_walk_distance_m": 329.864121849876,
+				"far": 206,
+				"far_pose_batch_changes": 6448,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 18,
+				"max_wander_m": 2.02508234977722,
+				"moving_now": 69,
+				"near": 0,
+				"near_high": 0,
+				"walk_distance_by_species": {
+					"cow": 43.9203253499419,
+					"dorper": 60.17388685,
+					"duck": 58.3680532999999,
+					"goose": 37.6532632,
+					"hen": 125.78320755,
+					"turkey": 3.96538559999999
+				}
+			},
+			"fps_short_sample": 29.5703325078282,
+			"primitives": 377793,
+			"size": [
+				1280,
+				720
+			]
+		},
+		"turkey": {
+			"animals": {
+				"all_walk_distance_m": 313.15322663845,
+				"far": 204,
+				"far_pose_batch_changes": 6086,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 18,
+				"max_wander_m": 2.15308356285095,
+				"moving_now": 73,
+				"near": 2,
+				"near_high": 2,
+				"walk_distance_by_species": {
+					"cow": 40.6547119385004,
+					"dorper": 58.064512,
+					"duck": 54.7368396999999,
+					"goose": 35.4899546,
+					"hen": 120.2418228,
+					"turkey": 3.96538559999999
+				}
+			},
+			"fps_short_sample": 32.938231405192,
+			"primitives": 63040,
+			"size": [
+				1280,
+				720
+			]
+		}
+	}
+}

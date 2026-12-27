@@ -1,0 +1,872 @@
+{
+	"grab3d-cow-full": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.799560546875,
+			1.41395354270935,
+			2.40000009536743
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 385450.0
+	},
+	"grab3d-cow-lod0": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.799560546875,
+			1.41366052627563,
+			2.39970707893372
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 53958.0
+	},
+	"grab3d-cow-lod1": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.799267530441284,
+			1.41366052627563,
+			2.39868140220642
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 13490.0
+	},
+	"innerscene-cow": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.189999997615814,
+			0.0379999987781048,
+			0.0026000002399087
+		],
+		"materials": 2.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 3420.0
+	},
+	"mint-dorper-sheep-lod0": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.731998443603516,
+			1.81534171104431,
+			1.90459823608398
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 19558.0
+	},
+	"mint-dorper-sheep-lod1": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.731199264526367,
+			1.81470227241516,
+			1.90315246582031
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 5476.0
+	},
+	"mint-dorper-sheep-lod2": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.730247497558594,
+			1.80957281589508,
+			1.90001368522644
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 1172.0
+	},
+	"mint-farm-duck-lod0": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.900935113430023,
+			1.77996253967285,
+			1.90416705608368
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 19130.0
+	},
+	"mint-farm-duck-lod1": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.899816513061523,
+			1.77898192405701,
+			1.90416705608368
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 5356.0
+	},
+	"mint-farm-duck-lod2": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.899191796779633,
+			1.77783417701721,
+			1.90416705608368
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 1148.0
+	},
+	"mint-farm-goose-lod0": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.817483067512512,
+			1.89768040180206,
+			1.8648294210434
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 19146.0
+	},
+	"mint-farm-goose-lod1": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.817483067512512,
+			1.89652216434479,
+			1.8648294210434
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 5360.0
+	},
+	"mint-farm-goose-lod2": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.811489105224609,
+			1.86826074123383,
+			1.8648294210434
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 1788.0
+	},
+	"mint-rhode-island-red-chicken-lod0": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.724982678890228,
+			1.89620590209961,
+			1.63813710212708
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 19888.0
+	},
+	"mint-rhode-island-red-chicken-lod1": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.722754776477814,
+			1.89513540267944,
+			1.63809370994568
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 5568.0
+	},
+	"mint-rhode-island-red-chicken-lod2": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			0.719210386276245,
+			1.89513540267944,
+			1.63809370994568
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 1992.0
+	},
+	"mint-turkey-lod0": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			1.68896102905273,
+			1.8718843460083,
+			1.57028269767761
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 19682.0
+	},
+	"mint-turkey-lod1": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			1.68896102905273,
+			1.87131309509277,
+			1.56647658348084
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 5612.0
+	},
+	"mint-turkey-lod2": {
+		"animation_pose_checks": {},
+		"bounds_m": [
+			1.68896102905273,
+			1.87131309509277,
+			1.56252789497375
+		],
+		"materials": 1.0,
+		"skeleton_joints": 0.0,
+		"source_triangles": 5364.0
+	},
+	"rigged-dorper-sheep-lod0": {
+		"animation_pose_checks": {
+			"graze": {
+				"actual_joint_rotation_delta_rad": 2.06588411331177,
+				"actual_joint_translation_delta_m": 0.531454622745514,
+				"duration": 2.5
+			},
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.0097035551443696,
+				"duration": 4.0
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 0.964826107025146,
+				"actual_joint_translation_delta_m": 0.187482491135597,
+				"duration": 0.959999978542328
+			}
+		},
+		"bounds_m": [
+			0.387099862098694,
+			0.959999978542328,
+			1.00720119476318
+		],
+		"materials": 1,
+		"skeleton_joints": 18,
+		"source_triangles": 19558.0
+	},
+	"rigged-dorper-sheep-lod1": {
+		"animation_pose_checks": {
+			"graze": {
+				"actual_joint_rotation_delta_rad": 2.06588411331177,
+				"actual_joint_translation_delta_m": 0.531641900539398,
+				"duration": 2.5
+			},
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00970691908150911,
+				"duration": 4.0
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 0.964576661586761,
+				"actual_joint_translation_delta_m": 0.187503844499588,
+				"duration": 0.959999978542328
+			}
+		},
+		"bounds_m": [
+			0.386813461780548,
+			0.959999978542328,
+			1.00679123401642
+		],
+		"materials": 1,
+		"skeleton_joints": 18,
+		"source_triangles": 5476.0
+	},
+	"rigged-dorper-sheep-lod2": {
+		"animation_pose_checks": {
+			"graze": {
+				"actual_joint_rotation_delta_rad": 2.06588411331177,
+				"actual_joint_translation_delta_m": 0.533148884773254,
+				"duration": 2.5
+			},
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00973442848771811,
+				"duration": 4.0
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 0.962572991847992,
+				"actual_joint_translation_delta_m": 0.187675476074219,
+				"duration": 0.959999978542328
+			}
+		},
+		"bounds_m": [
+			0.387404978275299,
+			0.959999918937683,
+			1.00797986984253
+		],
+		"materials": 1,
+		"skeleton_joints": 18,
+		"source_triangles": 1172.0
+	},
+	"rigged-farm-duck-lod0": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.0050450200214982,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 1.90021777153015,
+				"actual_joint_translation_delta_m": 0.257511883974075,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.27630949020386,
+				"actual_joint_translation_delta_m": 0.0491516813635826,
+				"duration": 0.740000009536743
+			}
+		},
+		"bounds_m": [
+			0.237892374396324,
+			0.470000028610229,
+			0.502796292304993
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 19130.0
+	},
+	"rigged-farm-duck-lod1": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00504780281335115,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 1.90021777153015,
+				"actual_joint_translation_delta_m": 0.257653802633286,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.27581894397736,
+				"actual_joint_translation_delta_m": 0.0491542518138886,
+				"duration": 0.740000009536743
+			}
+		},
+		"bounds_m": [
+			0.23772794008255,
+			0.469999969005585,
+			0.503073394298553
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 5356.0
+	},
+	"rigged-farm-duck-lod2": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.0050510629080236,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 1.90021777153015,
+				"actual_joint_translation_delta_m": 0.257820159196854,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.27524423599243,
+				"actual_joint_translation_delta_m": 0.0491572357714176,
+				"duration": 0.740000009536743
+			}
+		},
+		"bounds_m": [
+			0.237716302275658,
+			0.470000028610229,
+			0.503398239612579
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 1148.0
+	},
+	"rigged-farm-goose-lod0": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00883040297776461,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 1.90379297733307,
+				"actual_joint_translation_delta_m": 0.434313744306564,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.28139507770538,
+				"actual_joint_translation_delta_m": 0.0840015187859535,
+				"duration": 0.800000011920929
+			}
+		},
+		"bounds_m": [
+			0.30585390329361,
+			0.709999978542328,
+			0.697709083557129
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 19146.0
+	},
+	"rigged-farm-goose-lod1": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00883578788489103,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 1.90379297733307,
+				"actual_joint_translation_delta_m": 0.434578984975815,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.28082919120789,
+				"actual_joint_translation_delta_m": 0.0840049013495445,
+				"duration": 0.800000011920929
+			}
+		},
+		"bounds_m": [
+			0.306040704250336,
+			0.709999978542328,
+			0.698135197162628
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 5360.0
+	},
+	"rigged-farm-goose-lod2": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00896947830915451,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 1.90379297733307,
+				"actual_joint_translation_delta_m": 0.441152811050415,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.26700747013092,
+				"actual_joint_translation_delta_m": 0.0840872824192047,
+				"duration": 0.800000011920929
+			}
+		},
+		"bounds_m": [
+			0.308392286300659,
+			0.709999978542328,
+			0.708695948123932
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 1788.0
+	},
+	"rigged-grab3d-cow-lod0": {
+		"animation_pose_checks": {
+			"graze": {
+				"actual_joint_rotation_delta_rad": 0.051703654229641,
+				"actual_joint_translation_delta_m": 0.0115375779569149,
+				"duration": 5.03333330154419
+			},
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.477186977863312,
+				"actual_joint_translation_delta_m": 0.147755369544029,
+				"duration": 6.03333330154419
+			},
+			"trot": {
+				"actual_joint_rotation_delta_rad": 1.45637464523315,
+				"actual_joint_translation_delta_m": 0.708947062492371,
+				"duration": 0.866666674613953
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.2258368730545,
+				"actual_joint_translation_delta_m": 0.590872764587402,
+				"duration": 1.29999995231628
+			}
+		},
+		"bounds_m": [
+			0.751360416412354,
+			1.49778831005096,
+			2.5253689289093
+		],
+		"materials": 1.0,
+		"skeleton_joints": 29.0,
+		"source_triangles": 53958.0
+	},
+	"rigged-grab3d-cow-lod1": {
+		"animation_pose_checks": {
+			"graze": {
+				"actual_joint_rotation_delta_rad": 0.051703654229641,
+				"actual_joint_translation_delta_m": 0.0115375779569149,
+				"duration": 5.03333330154419
+			},
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.477186977863312,
+				"actual_joint_translation_delta_m": 0.147755369544029,
+				"duration": 6.03333330154419
+			},
+			"trot": {
+				"actual_joint_rotation_delta_rad": 1.45637464523315,
+				"actual_joint_translation_delta_m": 0.708947062492371,
+				"duration": 0.866666674613953
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.2258368730545,
+				"actual_joint_translation_delta_m": 0.590872764587402,
+				"duration": 1.29999995231628
+			}
+		},
+		"bounds_m": [
+			0.751360416412354,
+			1.49778831005096,
+			2.52536916732788
+		],
+		"materials": 1.0,
+		"skeleton_joints": 29.0,
+		"source_triangles": 13490.0
+	},
+	"rigged-rhode-island-red-chicken-lod0": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00434637162834406,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 2.27943253517151,
+				"actual_joint_translation_delta_m": 0.253956913948059,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.28833770751953,
+				"actual_joint_translation_delta_m": 0.0622081980109215,
+				"duration": 0.680000007152557
+			}
+		},
+		"bounds_m": [
+			0.175873324275017,
+			0.46000000834465,
+			0.397395193576813
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 19888.0
+	},
+	"rigged-rhode-island-red-chicken-lod1": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00434882380068302,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 2.27943253517151,
+				"actual_joint_translation_delta_m": 0.254100412130356,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.28740978240967,
+				"actual_joint_translation_delta_m": 0.0622081384062767,
+				"duration": 0.680000007152557
+			}
+		},
+		"bounds_m": [
+			0.175431907176971,
+			0.46000000834465,
+			0.397609114646912
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 5568.0
+	},
+	"rigged-rhode-island-red-chicken-lod2": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00434882380068302,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 2.27943253517151,
+				"actual_joint_translation_delta_m": 0.254100412130356,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.28740978240967,
+				"actual_joint_translation_delta_m": 0.0622081384062767,
+				"duration": 0.680000007152557
+			}
+		},
+		"bounds_m": [
+			0.174571573734283,
+			0.46000000834465,
+			0.397609114646912
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 1992.0
+	},
+	"rigged-turkey-lod0": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00639865081757307,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 2.06706380844116,
+				"actual_joint_translation_delta_m": 0.377354949712753,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.07278192043304,
+				"actual_joint_translation_delta_m": 0.0811865776777267,
+				"duration": 0.819999992847443
+			}
+		},
+		"bounds_m": [
+			0.775959551334381,
+			0.860000014305115,
+			0.721435129642487
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 19682.0
+	},
+	"rigged-turkey-lod1": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00640060380101204,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 2.06706380844116,
+				"actual_joint_translation_delta_m": 0.377470135688782,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.0725576877594,
+				"actual_joint_translation_delta_m": 0.0811881422996521,
+				"duration": 0.819999992847443
+			}
+		},
+		"bounds_m": [
+			0.776196360588074,
+			0.860000014305115,
+			0.719906210899353
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 5612.0
+	},
+	"rigged-turkey-lod2": {
+		"animation_pose_checks": {
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.0802914947271347,
+				"actual_joint_translation_delta_m": 0.00640063174068928,
+				"duration": 4.0
+			},
+			"peck": {
+				"actual_joint_rotation_delta_rad": 2.06706380844116,
+				"actual_joint_translation_delta_m": 0.377470135688782,
+				"duration": 2.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.0725576877594,
+				"actual_joint_translation_delta_m": 0.0811881422996521,
+				"duration": 0.819999992847443
+			}
+		},
+		"bounds_m": [
+			0.776196360588074,
+			0.860000014305115,
+			0.718091487884521
+		],
+		"materials": 1,
+		"skeleton_joints": 14,
+		"source_triangles": 5364.0
+	},
+	"tevy-cow-lod0": {
+		"animation_pose_checks": {
+			"graze": {
+				"actual_joint_rotation_delta_rad": 0.05158356949687,
+				"actual_joint_translation_delta_m": 0.0115375267341733,
+				"duration": 5.03333330154419
+			},
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.477187514305115,
+				"actual_joint_translation_delta_m": 0.14775550365448,
+				"duration": 6.03333330154419
+			},
+			"trot": {
+				"actual_joint_rotation_delta_rad": 1.45637464523315,
+				"actual_joint_translation_delta_m": 0.708946943283081,
+				"duration": 0.866666674613953
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.22583663463593,
+				"actual_joint_translation_delta_m": 0.590872943401337,
+				"duration": 1.29999995231628
+			}
+		},
+		"bounds_m": [
+			0.751360416412354,
+			1.49778831005096,
+			2.52536916732788
+		],
+		"materials": 1.0,
+		"skeleton_joints": 29.0,
+		"source_triangles": 24480.0
+	},
+	"tevy-cow-lod1": {
+		"animation_pose_checks": {
+			"graze": {
+				"actual_joint_rotation_delta_rad": 0.05158356949687,
+				"actual_joint_translation_delta_m": 0.0115375267341733,
+				"duration": 5.03333330154419
+			},
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.477187514305115,
+				"actual_joint_translation_delta_m": 0.14775550365448,
+				"duration": 6.03333330154419
+			},
+			"trot": {
+				"actual_joint_rotation_delta_rad": 1.45637464523315,
+				"actual_joint_translation_delta_m": 0.708946943283081,
+				"duration": 0.866666674613953
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.22583663463593,
+				"actual_joint_translation_delta_m": 0.590872943401337,
+				"duration": 1.29999995231628
+			}
+		},
+		"bounds_m": [
+			0.753160715103149,
+			1.49861168861389,
+			2.52623772621155
+		],
+		"materials": 1.0,
+		"skeleton_joints": 29.0,
+		"source_triangles": 7000.0
+	},
+	"tevy-cow-lod2": {
+		"animation_pose_checks": {
+			"graze": {
+				"actual_joint_rotation_delta_rad": 0.05158356949687,
+				"actual_joint_translation_delta_m": 0.0115375267341733,
+				"duration": 5.03333330154419
+			},
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.477187514305115,
+				"actual_joint_translation_delta_m": 0.14775550365448,
+				"duration": 6.03333330154419
+			},
+			"trot": {
+				"actual_joint_rotation_delta_rad": 1.45637464523315,
+				"actual_joint_translation_delta_m": 0.708946943283081,
+				"duration": 0.866666674613953
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.22583663463593,
+				"actual_joint_translation_delta_m": 0.590872943401337,
+				"duration": 1.29999995231628
+			}
+		},
+		"bounds_m": [
+			0.763437867164612,
+			1.50336837768555,
+			2.5337347984314
+		],
+		"materials": 1.0,
+		"skeleton_joints": 29.0,
+		"source_triangles": 900.0
+	},
+	"tevy-sheep-lod0": {
+		"animation_pose_checks": {
+			"graze": {
+				"actual_joint_rotation_delta_rad": 0.051952175796032,
+				"actual_joint_translation_delta_m": 0.00688329292461276,
+				"duration": 5.03333330154419
+			},
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.477213203907013,
+				"actual_joint_translation_delta_m": 0.0713325515389442,
+				"duration": 6.03333330154419
+			},
+			"trot": {
+				"actual_joint_rotation_delta_rad": 1.35054445266724,
+				"actual_joint_translation_delta_m": 0.375202685594559,
+				"duration": 0.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.31476092338562,
+				"actual_joint_translation_delta_m": 0.324624717235565,
+				"duration": 0.833333313465118
+			}
+		},
+		"bounds_m": [
+			0.502969086170197,
+			0.853146851062775,
+			1.20464777946472
+		],
+		"materials": 1.0,
+		"skeleton_joints": 29.0,
+		"source_triangles": 20000.0
+	},
+	"tevy-sheep-lod1": {
+		"animation_pose_checks": {
+			"graze": {
+				"actual_joint_rotation_delta_rad": 0.051952175796032,
+				"actual_joint_translation_delta_m": 0.00688329292461276,
+				"duration": 5.03333330154419
+			},
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.477213203907013,
+				"actual_joint_translation_delta_m": 0.0713325515389442,
+				"duration": 6.03333330154419
+			},
+			"trot": {
+				"actual_joint_rotation_delta_rad": 1.35054445266724,
+				"actual_joint_translation_delta_m": 0.375202685594559,
+				"duration": 0.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.31476092338562,
+				"actual_joint_translation_delta_m": 0.324624717235565,
+				"duration": 0.833333313465118
+			}
+		},
+		"bounds_m": [
+			0.502241790294647,
+			0.853263199329376,
+			1.2050199508667
+		],
+		"materials": 1.0,
+		"skeleton_joints": 29.0,
+		"source_triangles": 6000.0
+	},
+	"tevy-sheep-lod2": {
+		"animation_pose_checks": {
+			"graze": {
+				"actual_joint_rotation_delta_rad": 0.051952175796032,
+				"actual_joint_translation_delta_m": 0.00688329292461276,
+				"duration": 5.03333330154419
+			},
+			"idle": {
+				"actual_joint_rotation_delta_rad": 0.477213203907013,
+				"actual_joint_translation_delta_m": 0.0713325515389442,
+				"duration": 6.03333330154419
+			},
+			"trot": {
+				"actual_joint_rotation_delta_rad": 1.35054445266724,
+				"actual_joint_translation_delta_m": 0.375202685594559,
+				"duration": 0.5
+			},
+			"walk": {
+				"actual_joint_rotation_delta_rad": 1.31476092338562,
+				"actual_joint_translation_delta_m": 0.324624717235565,
+				"duration": 0.833333313465118
+			}
+		},
+		"bounds_m": [
+			0.50299209356308,
+			0.849709153175354,
+			1.18974530696869
+		],
+		"materials": 1.0,
+		"skeleton_joints": 29.0,
+		"source_triangles": 899.0
+	}
+}

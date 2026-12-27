@@ -1,0 +1,4 @@
+import fs from 'node:fs/promises';import {NodeIO} from '@gltf-transform/core';import {ALL_EXTENSIONS} from '@gltf-transform/extensions';import {prune} from '@gltf-transform/functions';import {createHash} from 'node:crypto';
+const dir='assets/source-animals-a21',io=new NodeIO().registerExtensions(ALL_EXTENSIONS),m=JSON.parse(await fs.readFile(dir+'/manifest.json'));
+for(const r of m.files){const p=dir+'/'+r.file,d=await io.read(p);await d.transform(prune());const raw=await io.writeBinary(d);await fs.writeFile(p,raw);r.sha256=createHash('sha256').update(raw).digest('hex');r.bytes=raw.length;r.derivative+='; image-size tiers, opaque albedo JPEG, normal/packed maps lossless, repacked unused buffers';console.log(r.file,r.bytes);}
+await fs.writeFile(dir+'/manifest.json',JSON.stringify(m,null,2)+'\n');
