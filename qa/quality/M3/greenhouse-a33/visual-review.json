@@ -1,0 +1,22 @@
+{
+  "status": "FAIL",
+  "type": "actual native screenshots, subjective visual self-review",
+  "verified": [
+    "all four canonical 10x25m bays have physical structure, irrigation valves, sliding doors, source models and independent harvest state",
+    "972 placed source crop models, 36 alpha-masked leaf material corrections; lower backlight/brightness than A32",
+    "all 8624 old GPU proxy transforms and 16940 old triangle faces removed; 68 retained terrain triangles",
+    "56.440m actual input route across all four structures, four separate harvests and moisture transfers, full Continue state restored"
+  ],
+  "remaining": [
+    "close-up leaf geometry and color are still synthetic despite less luminous tint",
+    "roof film is too uniform; steel and connectors need further PBR and realistic lighting",
+    "the wider field crops are still visually incomplete",
+    "no real growth cycle or physical Android qualification"
+  ],
+  "scores": {
+    "greenhouse": 5,
+    "leaf_material": 4,
+    "structure": 4
+  },
+  "physical_android": false
+}

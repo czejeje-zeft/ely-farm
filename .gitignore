@@ -71,3 +71,6 @@ qa/quality/M2/landscape-a31/**/*.png
 
 # A32 actual greenhouse PNG originals local.
 qa/quality/M3/greenhouse-a32/**/*.png
+
+# A33 source render PNGs retained locally.
+qa/quality/M3/greenhouse-a33/**/*.png

@@ -1,0 +1,479 @@
+{
+	"actual_input_travel_m": 56.4402912547812,
+	"bays": [
+		{
+			"after": 0.277739999999997,
+			"bay": 1,
+			"center_plan": [
+				75,
+				87.5
+			],
+			"harvest": {
+				"basket_lettuce": 1,
+				"harvested": true,
+				"version": 1
+			},
+			"leaf_materials_tuned": 9,
+			"moisture_before": 0.259259999999999,
+			"plants": 243
+		},
+		{
+			"after": 0.275371999999995,
+			"bay": 2,
+			"center_plan": [
+				85,
+				87.5
+			],
+			"harvest": {
+				"basket_lettuce": 1,
+				"harvested": true,
+				"version": 1
+			},
+			"leaf_materials_tuned": 9,
+			"moisture_before": 0.256891999999997,
+			"plants": 243
+		},
+		{
+			"after": 0.273213999999993,
+			"bay": 3,
+			"center_plan": [
+				95,
+				87.5
+			],
+			"harvest": {
+				"basket_lettuce": 1,
+				"harvested": true,
+				"version": 1
+			},
+			"leaf_materials_tuned": 9,
+			"moisture_before": 0.254733999999995,
+			"plants": 243
+		},
+		{
+			"after": 0.27083199999999,
+			"bay": 4,
+			"center_plan": [
+				105,
+				87.5
+			],
+			"harvest": {
+				"basket_lettuce": 1,
+				"harvested": true,
+				"version": 1
+			},
+			"leaf_materials_tuned": 9,
+			"moisture_before": 0.252351999999992,
+			"plants": 243
+		}
+	],
+	"independent_harvest": true,
+	"physical_android": false,
+	"rendered": true,
+	"renders": [
+		{
+			"file": "01-aisle.png",
+			"median_fps": 28.1214848143982,
+			"native_primitives": 1051762,
+			"p95_frame_ms": 41.64,
+			"position_plan": [
+				75.013298034668,
+				99.2315406799316
+			]
+		},
+		{
+			"file": "01-leaves-after-harvest.png",
+			"median_fps": 29.9329501915709,
+			"native_primitives": 465464,
+			"p95_frame_ms": 37.223,
+			"position_plan": [
+				75.1205673217773,
+				97.7288913726807
+			]
+		},
+		{
+			"file": "04-aisle.png",
+			"median_fps": 28.7538098798091,
+			"native_primitives": 1111741,
+			"p95_frame_ms": 39.424,
+			"position_plan": [
+				105.012550354004,
+				99.2316246032715
+			]
+		},
+		{
+			"file": "04-leaves-after-harvest.png",
+			"median_fps": 29.9222022740874,
+			"native_primitives": 400480,
+			"p95_frame_ms": 37.685,
+			"position_plan": [
+				105.120414733887,
+				97.7051048278809
+			]
+		}
+	],
+	"replacement": {
+		"affected_nodes": 24,
+		"rect": [
+			69.6500015258789,
+			74.6500015258789,
+			40.7000007629395,
+			25.7000007629395
+		],
+		"removed_instances": 8624,
+		"removed_triangles": 16940,
+		"retained_instances": 0,
+		"retained_triangles": 68
+	},
+	"route": [
+		{
+			"actual_input_frames": 22,
+			"actual_plan": [
+				75.25,
+				101.118341445923
+			],
+			"actual_travel_m": 0.496121874079108,
+			"error_m": 0.0683422088623047,
+			"label": "bay 1 apron",
+			"target_plan": [
+				75.25,
+				101.049999237061
+			]
+		},
+		{
+			"actual_input_frames": 80,
+			"actual_plan": [
+				75.013298034668,
+				99.2315406799316
+			],
+			"actual_travel_m": 1.87711431458592,
+			"error_m": 0.0727662593126297,
+			"label": "bay 1 entrance",
+			"target_plan": [
+				75.0,
+				99.1599998474121
+			]
+		},
+		{
+			"actual_input_frames": 8,
+			"actual_plan": [
+				75.1270980834961,
+				99.1063613891602
+			],
+			"actual_travel_m": 0.146771275438368,
+			"error_m": 0.0773003026843071,
+			"label": "bay 1 valve",
+			"target_plan": [
+				75.1800003051758,
+				99.0499992370605
+			]
+		},
+		{
+			"actual_input_frames": 57,
+			"actual_plan": [
+				75.1205673217773,
+				97.7288913726807
+			],
+			"actual_travel_m": 1.34165324410424,
+			"error_m": 0.078893780708313,
+			"label": "bay 1 harvest approach",
+			"target_plan": [
+				75.120002746582,
+				97.6499996185303
+			]
+		},
+		{
+			"actual_input_frames": 58,
+			"actual_plan": [
+				75.0077438354492,
+				99.1017475128174
+			],
+			"actual_travel_m": 1.34224685281515,
+			"error_m": 0.0587647967040539,
+			"label": "bay 1 exit aisle",
+			"target_plan": [
+				75.0,
+				99.1599998474121
+			]
+		},
+		{
+			"actual_input_frames": 101,
+			"actual_plan": [
+				75.2401504516602,
+				101.532787322998
+			],
+			"actual_travel_m": 2.41756029892713,
+			"error_m": 0.0679309144616127,
+			"label": "bay 1 exit apron",
+			"target_plan": [
+				75.25,
+				101.60000038147
+			]
+		},
+		{
+			"actual_input_frames": 411,
+			"actual_plan": [
+				85.1722640991211,
+				101.599241256714
+			],
+			"actual_travel_m": 9.915140775498,
+			"error_m": 0.0777396112680435,
+			"label": "walk to next canonical greenhouse",
+			"target_plan": [
+				85.25,
+				101.60000038147
+			]
+		},
+		{
+			"actual_input_frames": 20,
+			"actual_plan": [
+				85.2360610961914,
+				101.120094299316
+			],
+			"actual_travel_m": 0.449832587968558,
+			"error_m": 0.0714675486087799,
+			"label": "bay 2 apron",
+			"target_plan": [
+				85.25,
+				101.049999237061
+			]
+		},
+		{
+			"actual_input_frames": 80,
+			"actual_plan": [
+				85.0125732421875,
+				99.2318344116211
+			],
+			"actual_travel_m": 1.87722843931988,
+			"error_m": 0.0729266107082367,
+			"label": "bay 2 entrance",
+			"target_plan": [
+				85.0,
+				99.1599998474121
+			]
+		},
+		{
+			"actual_input_frames": 7,
+			"actual_plan": [
+				85.1265487670898,
+				99.1068458557129
+			],
+			"actual_travel_m": 0.146745364181697,
+			"error_m": 0.0780295133590698,
+			"label": "bay 2 valve",
+			"target_plan": [
+				85.1800003051758,
+				99.0499992370605
+			]
+		},
+		{
+			"actual_input_frames": 58,
+			"actual_plan": [
+				85.1203918457031,
+				97.7052116394043
+			],
+			"actual_travel_m": 1.36581731867045,
+			"error_m": 0.0552133917808533,
+			"label": "bay 2 harvest approach",
+			"target_plan": [
+				85.120002746582,
+				97.6499996185303
+			]
+		},
+		{
+			"actual_input_frames": 58,
+			"actual_plan": [
+				85.0075225830078,
+				99.1023082733154
+			],
+			"actual_travel_m": 1.36638375977054,
+			"error_m": 0.0581799522042274,
+			"label": "bay 2 exit aisle",
+			"target_plan": [
+				85.0,
+				99.1599998474121
+			]
+		},
+		{
+			"actual_input_frames": 101,
+			"actual_plan": [
+				85.2402191162109,
+				101.533285140991
+			],
+			"actual_travel_m": 2.41782679129392,
+			"error_m": 0.0674284026026726,
+			"label": "bay 2 exit apron",
+			"target_plan": [
+				85.25,
+				101.60000038147
+			]
+		},
+		{
+			"actual_input_frames": 411,
+			"actual_plan": [
+				95.1721420288086,
+				101.599243164063
+			],
+			"actual_travel_m": 9.91518131410703,
+			"error_m": 0.0778616517782211,
+			"label": "walk to next canonical greenhouse",
+			"target_plan": [
+				95.25,
+				101.60000038147
+			]
+		},
+		{
+			"actual_input_frames": 20,
+			"actual_plan": [
+				95.2360305786133,
+				101.120115280151
+			],
+			"actual_travel_m": 0.450044974684715,
+			"error_m": 0.0714940875768662,
+			"label": "bay 3 apron",
+			"target_plan": [
+				95.25,
+				101.049999237061
+			]
+		},
+		{
+			"actual_input_frames": 80,
+			"actual_plan": [
+				95.012565612793,
+				99.2318019866943
+			],
+			"actual_travel_m": 1.87677536020055,
+			"error_m": 0.0728933587670326,
+			"label": "bay 3 entrance",
+			"target_plan": [
+				95.0,
+				99.1599998474121
+			]
+		},
+		{
+			"actual_input_frames": 7,
+			"actual_plan": [
+				95.1265487670898,
+				99.1068248748779
+			],
+			"actual_travel_m": 0.146742544136941,
+			"error_m": 0.0780142322182655,
+			"label": "bay 3 valve",
+			"target_plan": [
+				95.1800003051758,
+				99.0499992370605
+			]
+		},
+		{
+			"actual_input_frames": 58,
+			"actual_plan": [
+				95.1203918457031,
+				97.705192565918
+			],
+			"actual_travel_m": 1.36581541132182,
+			"error_m": 0.0551943182945251,
+			"label": "bay 3 harvest approach",
+			"target_plan": [
+				95.120002746582,
+				97.6499996185303
+			]
+		},
+		{
+			"actual_input_frames": 58,
+			"actual_plan": [
+				95.0075225830078,
+				99.1022853851318
+			],
+			"actual_travel_m": 1.36638375977054,
+			"error_m": 0.058202650398016,
+			"label": "bay 3 exit aisle",
+			"target_plan": [
+				95.0,
+				99.1599998474121
+			]
+		},
+		{
+			"actual_input_frames": 101,
+			"actual_plan": [
+				95.2401809692383,
+				101.533107757568
+			],
+			"actual_travel_m": 2.41766632068902,
+			"error_m": 0.0676094368100166,
+			"label": "bay 3 exit apron",
+			"target_plan": [
+				95.25,
+				101.60000038147
+			]
+		},
+		{
+			"actual_input_frames": 411,
+			"actual_plan": [
+				105.172630310059,
+				101.599248886108
+			],
+			"actual_travel_m": 9.90335522964597,
+			"error_m": 0.0773733407258987,
+			"label": "walk to next canonical greenhouse",
+			"target_plan": [
+				105.25,
+				101.60000038147
+			]
+		},
+		{
+			"actual_input_frames": 20,
+			"actual_plan": [
+				105.236137390137,
+				101.12006187439
+			],
+			"actual_travel_m": 0.449069440830499,
+			"error_m": 0.0714209005236626,
+			"label": "bay 4 apron",
+			"target_plan": [
+				105.25,
+				101.049999237061
+			]
+		},
+		{
+			"actual_input_frames": 80,
+			"actual_plan": [
+				105.012550354004,
+				99.2316246032715
+			],
+			"actual_travel_m": 1.87625409848988,
+			"error_m": 0.0727160051465034,
+			"label": "bay 4 entrance",
+			"target_plan": [
+				105.0,
+				99.1599998474121
+			]
+		},
+		{
+			"actual_input_frames": 8,
+			"actual_plan": [
+				105.126640319824,
+				99.1067008972168
+			],
+			"actual_travel_m": 0.14677841309458,
+			"error_m": 0.0778611972928047,
+			"label": "bay 4 valve",
+			"target_plan": [
+				105.180000305176,
+				99.0499992370605
+			]
+		},
+		{
+			"actual_input_frames": 58,
+			"actual_plan": [
+				105.120414733887,
+				97.7051048278809
+			],
+			"actual_travel_m": 1.36578149115667,
+			"error_m": 0.0551067478954792,
+			"label": "bay 4 harvest approach",
+			"target_plan": [
+				105.120002746582,
+				97.6499996185303
+			]
+		}
+	]
+}

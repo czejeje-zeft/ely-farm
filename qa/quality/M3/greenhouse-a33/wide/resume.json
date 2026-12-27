@@ -1,0 +1,90 @@
+{
+	"rendered": true,
+	"saved_position_restored": true,
+	"snapshot": [
+		{
+			"front": {
+				"open": true,
+				"version": 1
+			},
+			"harvest": {
+				"basket_lettuce": 1,
+				"harvested": true,
+				"version": 1
+			},
+			"rear": {
+				"open": false,
+				"version": 1
+			},
+			"valve": {
+				"active": false,
+				"moisture": 0.27118199999999,
+				"version": 1
+			},
+			"version": 1
+		},
+		{
+			"front": {
+				"open": true,
+				"version": 1
+			},
+			"harvest": {
+				"basket_lettuce": 1,
+				"harvested": true,
+				"version": 1
+			},
+			"rear": {
+				"open": false,
+				"version": 1
+			},
+			"valve": {
+				"active": false,
+				"moisture": 0.27119799999999,
+				"version": 1
+			},
+			"version": 1
+		},
+		{
+			"front": {
+				"open": true,
+				"version": 1
+			},
+			"harvest": {
+				"basket_lettuce": 1,
+				"harvested": true,
+				"version": 1
+			},
+			"rear": {
+				"open": false,
+				"version": 1
+			},
+			"valve": {
+				"active": false,
+				"moisture": 0.27121399999999,
+				"version": 1
+			},
+			"version": 1
+		},
+		{
+			"front": {
+				"open": true,
+				"version": 1
+			},
+			"harvest": {
+				"basket_lettuce": 1,
+				"harvested": true,
+				"version": 1
+			},
+			"rear": {
+				"open": false,
+				"version": 1
+			},
+			"valve": {
+				"active": false,
+				"moisture": 0.27122999999999,
+				"version": 1
+			},
+			"version": 1
+		}
+	]
+}
