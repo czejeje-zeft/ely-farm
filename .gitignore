@@ -38,3 +38,6 @@ qa/quality/M1/pasture-a22/**/*.png
 
 # A23 full-size real PNG evidence stays local; JPEGs and hashes tracked.
 qa/quality/M1/courtyard-a23/**/*.png
+
+# A24 full-sized real PNG evidence retained locally.
+qa/quality/M1/grass-a24/**/*.png

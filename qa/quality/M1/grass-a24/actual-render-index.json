@@ -1,0 +1,596 @@
+[
+  {
+    "original": "courtyard-detail/garden-approach.png",
+    "sha256": "9edc07187dbc0afaeae5f962de1e64163c4d93f2b39628d571e71197b0e129e3",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail/garden-approach.jpg"
+  },
+  {
+    "original": "courtyard-detail/garden-overview.png",
+    "sha256": "a6ca362c9a3f04b062dc8cc86272d9f93f940bf41d6d53fb4146eafd37498cbd",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail/garden-overview.jpg"
+  },
+  {
+    "original": "courtyard-detail/ground-contact.png",
+    "sha256": "3cef0ac998be7e6034c415fbb25df6ee4c48096905e919a175c8cb719540f5a1",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail/ground-contact.jpg"
+  },
+  {
+    "original": "courtyard-detail/inside-entry.png",
+    "sha256": "eaa56b37817f0738eef7b1083bb79a889dfa8a5b65a9196c3215fc26470217fa",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail/inside-entry.jpg"
+  },
+  {
+    "original": "courtyard-detail/reference-angle.png",
+    "sha256": "636914f26546fbae40810c2985a53b7112819c080abbe414801061622f7aa26b",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail/reference-angle.jpg"
+  },
+  {
+    "original": "courtyard-detail/roof-terrace.png",
+    "sha256": "94a11fb44c6b7970c23467d6e42cc6ca55bba012d224fed53130fcde5b3e7ba8",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail/roof-terrace.jpg"
+  },
+  {
+    "original": "courtyard-detail/shaded-deck.png",
+    "sha256": "d07b89e70146a4aa9807d9dd45baa3cd6a24878665ae2db58bd290296a683af3",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-detail/shaded-deck.jpg"
+  },
+  {
+    "original": "courtyard-eco/garden-approach.png",
+    "sha256": "ecd9c01d2f41c182dc1dc3921a2de8e5762223e49ac25fc51447fb9223d1273a",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/garden-approach.jpg"
+  },
+  {
+    "original": "courtyard-eco/garden-overview.png",
+    "sha256": "20d8877d2a274cd261f605b0e44504a354d074bd44847e94bde190bbc7cba091",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/garden-overview.jpg"
+  },
+  {
+    "original": "courtyard-eco/ground-contact.png",
+    "sha256": "040a19e885f2813389c9253554165e95dea7b1a3405d24b14003df6ddfe2c6c5",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/ground-contact.jpg"
+  },
+  {
+    "original": "courtyard-eco/inside-entry.png",
+    "sha256": "f2f0db7fb097f27f048c0733d64e9e6464f1ec20256e3f06d6225986ad41eea5",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/inside-entry.jpg"
+  },
+  {
+    "original": "courtyard-eco/reference-angle.png",
+    "sha256": "677da597c18f54db7a402745bd1820115996b52ded9d08bd1c2425dea7ac6c15",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/reference-angle.jpg"
+  },
+  {
+    "original": "courtyard-eco/roof-terrace.png",
+    "sha256": "666d391078f9a31657a8d4742e00358437c95e91c0ed261ce8816c062274a31d",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/roof-terrace.jpg"
+  },
+  {
+    "original": "courtyard-eco/shaded-deck.png",
+    "sha256": "ae0ed68cb7b89b26e6d7f5d369b7ac477dc0b3ecbbf5a7a46d921b674f4c3cdc",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "courtyard-eco/shaded-deck.jpg"
+  },
+  {
+    "original": "detail/alpha_shaded-eye.png",
+    "sha256": "b71bc94a8ed10903049f6f5253908e5a9a30bcfe698febe0f2cbc2576b8ded29",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/alpha_shaded-eye.jpg"
+  },
+  {
+    "original": "detail/alpha_shaded-grazing.png",
+    "sha256": "1311b0765b21f050b81a880192d215048cd7283c4d8418460fb4cff5cf46e227",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/alpha_shaded-grazing.jpg"
+  },
+  {
+    "original": "detail/alpha_shaded-macro.png",
+    "sha256": "2815fffece157f1e04d6f038bbb8ebe9f92747cd06ee3ba951ecf867d2470f76",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/alpha_shaded-macro.jpg"
+  },
+  {
+    "original": "detail/alpha_shaded-overhead.png",
+    "sha256": "27ac16140d3cdf15089ebcd88d107723457069ea7ac0104ae84e4ca3c500fbcc",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/alpha_shaded-overhead.jpg"
+  },
+  {
+    "original": "detail/alpha_unshaded-eye.png",
+    "sha256": "ffbe5e0decc0b1013631265d4dbf6438e725c0f5266c8d95a0cf07b6cf3bfe31",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/alpha_unshaded-eye.jpg"
+  },
+  {
+    "original": "detail/alpha_unshaded-grazing.png",
+    "sha256": "1be3fad8561f8813d467eb2a457be3aa7561a02b619bd4a3c4657b619fa9d438",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/alpha_unshaded-grazing.jpg"
+  },
+  {
+    "original": "detail/alpha_unshaded-macro.png",
+    "sha256": "a8a3b2389a0c4c290ea4d46474b2c5396d32c2b18d560d04a82f38f3a7bb77a6",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/alpha_unshaded-macro.jpg"
+  },
+  {
+    "original": "detail/alpha_unshaded-overhead.png",
+    "sha256": "8dbf2529a20c82542bcffcda8e4fa9123a9386c6b3416bc3f5ced6f14b53acaa",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/alpha_unshaded-overhead.jpg"
+  },
+  {
+    "original": "detail/solid-eye.png",
+    "sha256": "6496a446525a8585975159b1167989060429b508f82114d9a010280351da8fb6",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/solid-eye.jpg"
+  },
+  {
+    "original": "detail/solid-grazing.png",
+    "sha256": "2b5a212b7ca2113deb794c345f9c26f1c9ffb380aaee0ae6fece3bf62561d69b",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/solid-grazing.jpg"
+  },
+  {
+    "original": "detail/solid-macro.png",
+    "sha256": "734d75e36b497977d2e07c3d2d3a9a605af4350c9df0b638142eca93d59881a0",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/solid-macro.jpg"
+  },
+  {
+    "original": "detail/solid-overhead.png",
+    "sha256": "f61b1c622ed53f131560bcec6fa2fba76bbd2530909286109dbff1cb61e3e86e",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/solid-overhead.jpg"
+  },
+  {
+    "original": "detail/wind-0.png",
+    "sha256": "913bbb24a794f0cf6b43621a6fec0b418078503d4412c8590f54080de14575ea",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/wind-0.jpg"
+  },
+  {
+    "original": "detail/wind-1.png",
+    "sha256": "a6d3aea9409210954b4829b8fbcd3f90c8a9afa6c1716941b77e85d59d633ee1",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/wind-1.jpg"
+  },
+  {
+    "original": "eco/alpha_shaded-eye.png",
+    "sha256": "290dc22299744f89d965273a1720d30dee77806b863891c2a8a480daf296ada3",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/alpha_shaded-eye.jpg"
+  },
+  {
+    "original": "eco/alpha_shaded-grazing.png",
+    "sha256": "3fda899837f2da291346e36ad63cda7bc1e18a195a410e669558f0d784a49c67",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/alpha_shaded-grazing.jpg"
+  },
+  {
+    "original": "eco/alpha_shaded-macro.png",
+    "sha256": "ec9afdcc051888b6be05cd86f17808ae87bbfe56317a03d808013cace9c58adc",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/alpha_shaded-macro.jpg"
+  },
+  {
+    "original": "eco/alpha_shaded-overhead.png",
+    "sha256": "b1f2b6bfde5740e2c50327b8763f30de1a82b833962fc0e01118bf91ee21fd23",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/alpha_shaded-overhead.jpg"
+  },
+  {
+    "original": "eco/alpha_unshaded-eye.png",
+    "sha256": "df11b8323aa52402c60b25c8c31de1e745a305be103eb09da33795326d85a4d8",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/alpha_unshaded-eye.jpg"
+  },
+  {
+    "original": "eco/alpha_unshaded-grazing.png",
+    "sha256": "225911e93c871b40696c0773c509e0578b39d21fa73df8df8bad7412ab968b45",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/alpha_unshaded-grazing.jpg"
+  },
+  {
+    "original": "eco/alpha_unshaded-macro.png",
+    "sha256": "ec197f71a763cf993254f7589ff1835789a7ab1f949acf6aa48e0a5aa2260a1e",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/alpha_unshaded-macro.jpg"
+  },
+  {
+    "original": "eco/alpha_unshaded-overhead.png",
+    "sha256": "aeabacb9016cb1e733ea5587d6b1040833be4b4e5501e7036958193e6cb1f638",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/alpha_unshaded-overhead.jpg"
+  },
+  {
+    "original": "eco/solid-eye.png",
+    "sha256": "f4ae985eb36ed04b48de6d8bb0f4930a74e296f0e3080a096385041adfaa5911",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/solid-eye.jpg"
+  },
+  {
+    "original": "eco/solid-grazing.png",
+    "sha256": "486c8174ddadccd1e5e641e6dc2811b3dbd5146081334507baea9d3708bc543a",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/solid-grazing.jpg"
+  },
+  {
+    "original": "eco/solid-macro.png",
+    "sha256": "8568916350553c0dceae68601f2ddda7efb186ab6294d1c1a0ef9bb2eae64fd1",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/solid-macro.jpg"
+  },
+  {
+    "original": "eco/solid-overhead.png",
+    "sha256": "6198344eef9ec3cea6da4d17f499b16bee51e25708d5cc0cb5c145adccf6ce74",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/solid-overhead.jpg"
+  },
+  {
+    "original": "eco/wind-0.png",
+    "sha256": "3852668ec03919c1ce93cc31cc0df01a893b91537b2efd0e0b0e3496ccdc2830",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/wind-0.jpg"
+  },
+  {
+    "original": "eco/wind-1.png",
+    "sha256": "c13ad61c22f1153a8fc166d3f52a520d9d78d0f599d86a9435de14b561bd0f08",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/wind-1.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod0-detail-grazing.png",
+    "sha256": "5f62cf0146ee774d84ad76b237b7d12977f369b6b3c389e71dd191f7fd7abda8",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod0-detail-grazing.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod0-detail-macro.png",
+    "sha256": "33e2460fb6481c779d760eec358cbfe43b2f9632d0ac5f8b4e21f358d6d0f59c",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod0-detail-macro.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod0-detail-quarter.png",
+    "sha256": "24e18c64c108bc47f14cbf878467a7d40b72fd6c6fc26008b72e5ebbb545842b",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod0-detail-quarter.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod0-eco-grazing.png",
+    "sha256": "aec95fcb1fb01acec87bef08ef562a0d22b5b7edadc19a1cdf257a469bcd6aa9",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod0-eco-grazing.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod0-eco-macro.png",
+    "sha256": "37094a85732ee6dec2d8593f1d718a22dd4f0c540a1f05073c4b21c895d15969",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod0-eco-macro.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod0-eco-quarter.png",
+    "sha256": "43caf9290535d5782e62e183c9074c8edfa99c487a27683d2ee385ef23050f55",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod0-eco-quarter.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod1-eco-grazing.png",
+    "sha256": "f55e5d229e53ef23d38545c9da9362b068a491ee0e1a6be25db1dd16aa5d11bf",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod1-eco-grazing.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod1-eco-macro.png",
+    "sha256": "a754e0d9bb55d6c77c3d62019d2f2cc8334660a562f848653ddb8f0d5aa55164",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod1-eco-macro.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod1-eco-quarter.png",
+    "sha256": "66c961bac1e7ca30459a95ba0064968a139f26ff3af8370b38d3cf3b586d0705",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod1-eco-quarter.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod2-eco-grazing.png",
+    "sha256": "164078ed1758f76c872f6f7a0517fe6529c2b09ca22a17fcb881b6e555923ee3",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod2-eco-grazing.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod2-eco-macro.png",
+    "sha256": "9b48ffb2cc9e579c67088ee4b91ef2f1f59b164daf3f8f4be74cc49f74bf6be9",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod2-eco-macro.jpg"
+  },
+  {
+    "original": "specimens/tile-0-lod2-eco-quarter.png",
+    "sha256": "2758eb858b2e72229aeda8a5554201bb3994e57720b84dc7f4b71d72e230e77c",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-0-lod2-eco-quarter.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod0-detail-grazing.png",
+    "sha256": "54fbac682fc6107a1bf45e01e6631e6d124d8bdf6b55c1915c095a8e6e4c0bae",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod0-detail-grazing.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod0-detail-macro.png",
+    "sha256": "3ba0df5c3596a197ac79e71621c8cfbaa4419b10da015bb1004f0329bac8ee91",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod0-detail-macro.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod0-detail-quarter.png",
+    "sha256": "2408cf0ae5a82f688abb32ad74d87857d49d284c8761d13c02497e36b19aad92",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod0-detail-quarter.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod0-eco-grazing.png",
+    "sha256": "33baec21e49b7c0ffe544b76274892cb02392893a1ddd870caabcae3b538331b",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod0-eco-grazing.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod0-eco-macro.png",
+    "sha256": "e5f86eb0a12c3d878022a9b738e9d9e9328b4e00491b44615506742b50008cf6",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod0-eco-macro.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod0-eco-quarter.png",
+    "sha256": "28da3c5d097850b3449e4bc6ea497835add6cf2373fa480b61012832c6fce381",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod0-eco-quarter.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod1-eco-grazing.png",
+    "sha256": "ca3ab964e8a3c13aeb20c115b20d3def2a4d11811ac654147c57c5ad32eb0516",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod1-eco-grazing.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod1-eco-macro.png",
+    "sha256": "2c9d0e7fb388eeedc530391a653f35927abfee23573dfb5e208e6207839cbda8",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod1-eco-macro.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod1-eco-quarter.png",
+    "sha256": "3d45b4188b22520890505b925509cb98ac9798a48c98468764fabdb790b2c57e",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod1-eco-quarter.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod2-eco-grazing.png",
+    "sha256": "a9a422619e1d8aeaad3d81814a0330336b014b3d528823be235396d9dee4bed5",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod2-eco-grazing.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod2-eco-macro.png",
+    "sha256": "a5aed37a5b7ca09e70648d8250a61078157b2c5cddf512d25f0faf94bb8bc445",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod2-eco-macro.jpg"
+  },
+  {
+    "original": "specimens/tile-1-lod2-eco-quarter.png",
+    "sha256": "9792c37960a0fd2c517f8eac3d316881a53f158f6fde3b085c32da1c6f47098c",
+    "dimensions": [
+      768,
+      576
+    ],
+    "jpeg": "specimens/tile-1-lod2-eco-quarter.jpg"
+  }
+]

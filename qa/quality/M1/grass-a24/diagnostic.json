@@ -1,0 +1,24 @@
+{
+  "eye_same_roi_pixels": 347200,
+  "old_shaded_vs_unshaded_mean_absolute_RGB_0to255": 0.22340245775729647,
+  "old_shaded_eye_luminance_percentiles": [
+    62.849199999999996,
+    77.7794,
+    88.4734,
+    98.9182
+  ],
+  "old_unshaded_eye_luminance_percentiles": [
+    58.208971999999996,
+    77.5576,
+    88.4144,
+    98.8408
+  ],
+  "solid_eye_luminance_percentiles": [
+    73.89776,
+    83.80148000000001,
+    98.14699999999999,
+    124.8064
+  ],
+  "fixed_camera_wind_two_actual_frames_mean_RGB_delta": 10.656741551459293,
+  "interpretation": "Black stippling persists in unshaded alpha test, so light is not its sole cause. Solid blades replace alpha fringe geometry with dense continuous leaf ribbons. Luminance distributions are not perceptual realism scores."
+}

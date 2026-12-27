@@ -1,0 +1,141 @@
+{
+  "status": "FAIL",
+  "scope": "A24 source textured solid physical lawn candidate; no 10 hectare production or mobile promotion",
+  "actual_specimens": 8,
+  "actual_specimen_views": 24,
+  "actual_frame_index_count": 66,
+  "diagnostic": {
+    "eye_same_roi_pixels": 347200,
+    "old_shaded_vs_unshaded_mean_absolute_RGB_0to255": 0.22340245775729647,
+    "old_shaded_eye_luminance_percentiles": [
+      62.849199999999996,
+      77.7794,
+      88.4734,
+      98.9182
+    ],
+    "old_unshaded_eye_luminance_percentiles": [
+      58.208971999999996,
+      77.5576,
+      88.4144,
+      98.8408
+    ],
+    "solid_eye_luminance_percentiles": [
+      73.89776,
+      83.80148000000001,
+      98.14699999999999,
+      124.8064
+    ],
+    "fixed_camera_wind_two_actual_frames_mean_RGB_delta": 10.656741551459293,
+    "interpretation": "Black stippling persists in unshaded alpha test, so light is not its sole cause. Solid blades replace alpha fringe geometry with dense continuous leaf ribbons. Luminance distributions are not perceptual realism scores."
+  },
+  "geometry": {
+    "near_density_blades_per_m2": 4400,
+    "tile_area_m2": 0.25,
+    "near_blades": 1100,
+    "mid_blades": 460,
+    "far_blades": 142,
+    "near_detail_folded_triangles": 17600,
+    "source": "Official Poly Haven CC0 grass_bermuda_01 4K color and normal maps, extracted actual opaque core strips to 32x512; source alpha used for extraction only",
+    "wind": "actual vertex deformation, actual two fixed-camera frames compared",
+    "lod": "stable tile seeds, 3 distance tiers, conservative camera frustum center/corners with near guard and direction-change refresh; verified by real geometry test"
+  },
+  "visual_result": "Obvious scattered black specks in old courtyard replaced by much denser opaque leaf shapes; still looks stylized, grass density transition and flat distant turf visible, macro repetitive. Both Eco and Detail actual individually reviewed. No assertion of hyperreal.",
+  "perf_short_desktop": {
+    "eco": {
+      "fps_min": 29.8363773068492,
+      "fps_max": 60.0749735670116,
+      "fps_mean_of_short_views": 46.50951718196265,
+      "p95_max_ms": 34.466
+    },
+    "detail": {
+      "fps_min": 5.40019462301421,
+      "fps_max": 9.53100871324817,
+      "fps_mean_of_short_views": 7.889386442684231,
+      "p95_max_ms": 188.136
+    },
+    "courtyard-initial": {
+      "fps_min": 14.9201232551382,
+      "fps_max": 27.4427099127185,
+      "fps_mean_of_short_views": 19.070713949457257,
+      "p95_max_ms": 74.713
+    },
+    "courtyard-eco": {
+      "fps_min": 16.3064038509203,
+      "fps_max": 27.6819099410583,
+      "fps_mean_of_short_views": 20.726220861803373,
+      "p95_max_ms": 69.016
+    },
+    "courtyard-detail": {
+      "fps_min": 5.13860817457496,
+      "fps_max": 7.4954989528788,
+      "fps_mean_of_short_views": 6.044622540911237,
+      "p95_max_ms": 198.123
+    }
+  },
+  "detail_standalone_note": "Final calibrated visual material and folded geometry; recorded before final camera culling optimization. Integrated Detail is final optimized source.",
+  "actual_courtyard": {
+    "rooms": 17,
+    "doors": 15,
+    "windows": 16,
+    "furniture": 44,
+    "grass_swards": 2654,
+    "stone_slabs": 19,
+    "actual_input_route": [
+      {
+        "event": "stone approach",
+        "input_frames": 80,
+        "position": [
+          -3.62523293495178,
+          0.00083987892139703,
+          6.15175485610962
+        ]
+      },
+      {
+        "event": "near deck",
+        "input_frames": 86,
+        "position": [
+          -4.12571954727173,
+          0.0344216637313366,
+          2.86604952812195
+        ]
+      },
+      {
+        "event": "entry",
+        "input_frames": 43,
+        "position": [
+          -4.14813089370728,
+          0.120836794376373,
+          1.28193199634552
+        ]
+      },
+      {
+        "event": "actual E front door opened"
+      },
+      {
+        "event": "living arrival",
+        "input_frames": 53,
+        "position": [
+          -4.1498589515686,
+          0.120826475322247,
+          -0.726372480392456
+        ]
+      }
+    ]
+  },
+  "courtyard_grass_swards_field": "2654 stable half-meter tile origins, not 2654 individual blades; only visible LOD rendered. 36 small solid leaf clumps placed at slate joints.",
+  "limitations": [
+    "Eco native isolated grass eye/grazing improved, full courtyard still below 30FPS target",
+    "Detail very slow, no full device test, 600s qualification or Android test",
+    "distant trees still card-like, architecture and lighting need further correction",
+    "ground flat at distance and stylized repeated blade geometry at close; visual FAIL"
+  ],
+  "visual_scores": {
+    "geometry_silhouette": 6,
+    "material_detail": 7,
+    "lighting_integration": 5,
+    "composition_density": 6,
+    "motion_temporal_stability": 6,
+    "platform_fidelity_performance": 4
+  },
+  "next": "A25: preserve the improved A24 lawn; profile actual courtyard bottlenecks with conservative wall occlusion and source-tree distance LOD/shadow-only proxies, real view comparisons and correct Forward+ exposure. Do not trade away visible quality or promote unqualified assets."
+}

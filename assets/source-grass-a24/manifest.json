@@ -1,0 +1,89 @@
+{
+  "files": [
+    {
+      "file": "bermuda-leaf-9-color.png",
+      "sha256": "f4bf4b190c12c36b3937122cff79e65cc2421ed09674314bd14891253476eb53",
+      "source_asset": "grass_bermuda_01 4K CC0 original",
+      "source_rectangle_px": [
+        3777,
+        2392,
+        3831,
+        4044
+      ],
+      "source_component": 9,
+      "normal_map": false,
+      "license": "CC0"
+    },
+    {
+      "file": "bermuda-leaf-9-normal.png",
+      "sha256": "b700bec0df928525a0faac34c434ee57b89e34684598d5a08f4c3beb5992a195",
+      "source_asset": "grass_bermuda_01 4K CC0 original",
+      "source_rectangle_px": [
+        3777,
+        2392,
+        3831,
+        4044
+      ],
+      "source_component": 9,
+      "normal_map": true,
+      "license": "CC0"
+    },
+    {
+      "file": "bermuda-leaf-10-color.png",
+      "sha256": "0d927b1b8d8c6accf5d594e43fc2b2bc9c68c7e5f8f97941e140adf6cd1ec13f",
+      "source_asset": "grass_bermuda_01 4K CC0 original",
+      "source_rectangle_px": [
+        3881,
+        2392,
+        3935,
+        4044
+      ],
+      "source_component": 10,
+      "normal_map": false,
+      "license": "CC0"
+    },
+    {
+      "file": "bermuda-leaf-10-normal.png",
+      "sha256": "1da41d4941dc59896cb6659318d22fd8b8d7a9965c61349909f359795dfaeea3",
+      "source_asset": "grass_bermuda_01 4K CC0 original",
+      "source_rectangle_px": [
+        3881,
+        2392,
+        3935,
+        4044
+      ],
+      "source_component": 10,
+      "normal_map": true,
+      "license": "CC0"
+    }
+  ],
+  "source": "https://polyhaven.com/a/grass_bermuda_01",
+  "sources": [
+    {
+      "file": "Diffuse.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_bermuda_01/grass_bermuda_01_diff_4k.jpg",
+      "sha256": "be27e3ea1960e0d281a2837b708794bfa50eed8e816c9d634c158976e13229fa",
+      "md5": "b77edb8d9e05f368cdea1b11320ad742",
+      "bytes": 1430657
+    },
+    {
+      "file": "Alpha.png",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/4k/grass_bermuda_01/grass_bermuda_01_alpha_4k.png",
+      "sha256": "d123f50273ca3b3a17391f962c7e4c598f0068b8268433940df9940a68781530",
+      "md5": "2555a514be548719314d3491d3b7cfdd",
+      "bytes": 203961
+    },
+    {
+      "file": "nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_bermuda_01/grass_bermuda_01_nor_gl_4k.jpg",
+      "sha256": "56d447add0ab649bea01dc7f4a4c65c45dc7693877507f0bd4355366044faa50",
+      "md5": "39a8d0ad25332468db3e4f7f2eec490a",
+      "bytes": 9201751
+    }
+  ],
+  "source_resolution": [
+    4096,
+    4096
+  ],
+  "derivative": "4K official source strips core opaque pixels per row, source albedo and normal resampled to 32x512; separate actual physical curved blade geometry with no alpha."
+}
