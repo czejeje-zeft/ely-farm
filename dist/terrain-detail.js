@@ -17,12 +17,12 @@ export function makeTerrain(base, lawn, earth, normal) {
       vec3 blade2 = texture2D(estateLawn,m*vec2(.19,.23)+vec2(.31,.72)).rgb;
       vec3 soil = texture2D(estateEarth,m*.44).rgb;
       vec3 soil2 = texture2D(estateEarth,m*.082+vec2(.21,.63)).rgb;
-      vec3 liveGrass=mix(blade,blade2,.19)*vec3(.78,.87,.78);
+      vec3 liveGrass=mix(blade,blade2,.19)*vec3(.64,.76,.65);
       vec3 bareSoil=mix(soil,soil2,.23)*vec3(.82,.74,.63);
       float baseLum=dot(macro,vec3(.2126,.7152,.0722));
       float shade = clamp(baseLum/mix(.16,.30,vegetation),.65,1.22);
       vec3 restored=mix(bareSoil,liveGrass,vegetation)*shade;
-      diffuseColor.rgb=mix(macro,restored,.84);
+      diffuseColor.rgb=mix(macro,restored,.92);
     `);
   };
   mat.customProgramCacheKey=()=> 'estate-terrain-photo-v2';
@@ -31,15 +31,15 @@ export function makeTerrain(base, lawn, earth, normal) {
 
 // 3D tapered, curved Bermuda-like blades. Color varies by leaf and along the
 // blade. Tiles are instanced only on established residential grass rectangles.
-export function createLawnDetail(scene,rects,mobile) {
+export function createLawnDetail(scene,rects,mobile,baseTexture) {
  const pos=[],col=[];let seed=82121;
  const rnd=()=>{seed=(1664525*seed+1013904223)>>>0;return seed/4294967296};
- const tile=.8,grid=13;
+ const tile=.8,grid=mobile?22:26;
  const colors=[0x416429,0x557630,0x6a823c,0x799044,0x8d9853].map(c=>new THREE.Color(c));
  function emit(p,c){pos.push(...p);col.push(c.r,c.g,c.b);}
  for(let a=0;a<grid;a++)for(let b=0;b<grid;b++){
   let x=((a+rnd())/grid-.5)*tile,z=((b+rnd())/grid-.5)*tile;
-  let theta=rnd()*Math.PI*2,h=.035+rnd()*.07,w=.003+rnd()*.004,l=.015+rnd()*.035;
+  let theta=rnd()*Math.PI*2,h=.045+rnd()*.09,w=.0024+rnd()*.0038,l=.018+rnd()*.042;
   const dir=[Math.cos(theta),Math.sin(theta)],side=[-dir[1],dir[0]],c=colors[Math.floor(rnd()*colors.length)];
   const p=(t,k)=>[x+dir[0]*l*t*t+side[0]*w*(1-t)*k,h*t,z+dir[1]*l*t*t+side[1]*w*(1-t)*k];
   const dark=c.clone().multiplyScalar(.66),mid=c.clone().multiplyScalar(.91),tip=c.clone().lerp(new THREE.Color(0xb6b16b),.12);
@@ -50,10 +50,31 @@ export function createLawnDetail(scene,rects,mobile) {
  const geo=new THREE.BufferGeometry();
  geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(col,3));geo.computeVertexNormals();geo.computeBoundingSphere();
  const mat=new THREE.MeshStandardMaterial({vertexColors:true,side:THREE.DoubleSide,roughness:.88});
- const cap=mobile?200:400, mesh=new THREE.InstancedMesh(geo,mat,cap);mesh.count=0;mesh.name='Phototerrain lawn: individual curved blades';mesh.castShadow=false;mesh.receiveShadow=true;mesh.frustumCulled=false;scene.add(mesh);
- const candidates=[];for(const [x,z,w,d] of rects)for(let a=x+.4;a<=x+w-.4;a+=tile)for(let b=z+.4;b<=z+d-.4;b+=tile)candidates.push(new THREE.Vector3(a-200,.08,b-125));
+ const cap=mobile?420:700, mesh=new THREE.InstancedMesh(geo,mat,cap);mesh.count=0;mesh.name='Phototerrain lawn: individual curved blades';mesh.castShadow=false;mesh.receiveShadow=true;mesh.frustumCulled=false;scene.add(mesh);
+ const candidates=[],known=new Set();
+ function add(a,b){const k=Math.round(a*100)+','+Math.round(b*100);if(!known.has(k)){known.add(k);candidates.push(new THREE.Vector3(a-200,.08,b-125));}}
+ // Existing explicitly defined lawns.
+ for(const [x,z,w,d] of rects)for(let a=x+.4;a<=x+w-.4;a+=tile)for(let b=z+.4;b<=z+d-.4;b+=tile)add(a,b);
+ let maskReady=false;
+ function expandFromGround(){
+   if(maskReady||!baseTexture?.image)return;
+   const im=baseTexture.image;if(!im.width||!im.height)return;
+   // Read the actual, existing zoning raster. Do not advance blades onto dirt,
+   // crop rows, the house foundation, deck, access path or vehicle areas.
+   try{
+     const canvas=document.createElement('canvas');canvas.width=800;canvas.height=500;
+     const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(im,0,0,800,500);
+     const rgba=ctx.getImageData(0,0,800,500).data;
+     const grass=(x,z)=>{const i=(Math.max(0,Math.min(499,Math.floor(z*2)))*800+Math.max(0,Math.min(799,Math.floor(x*2))))*4;return rgba[i+1]>70&&rgba[i+1]>rgba[i]*1.19&&rgba[i+1]>rgba[i+2]*1.22;};
+     for(let a=105.4;a<143.6;a+=tile)for(let b=18.4;b<64.6;b+=tile){
+       if((a>=121.5&&a<=137.5&&b>=25.5&&b<=44.5)||(a>=113.5&&a<=126.5&&b>=34.5&&b<=47.5&&!(a>114.5&&a<118.2&&b>41.1&&b<45.8))||(a>=129.5&&b>=49.5)||(a>117.5&&a<122.5&&b>46&&b<54))continue;
+       if(grass(a,b)&&grass(a-.3,b-.3)&&grass(a+.3,b+.3))add(a,b);
+     }
+     maskReady=true;
+   }catch(e){maskReady=true;}
+ }
  let last='',t0=0,transform=new THREE.Object3D();
- return {update(now,camera){if(now-t0<350)return;t0=now;
+ return {update(now,camera){if(now-t0<350)return;t0=now;expandFromGround();
   const near=candidates.map((p,i)=>({p,i,d:p.distanceToSquared(camera)})).filter(o=>o.d<(mobile?28:42)**2).sort((a,b)=>a.d-b.d).slice(0,cap);
   const key=near.map(o=>o.i).join(',');if(key===last)return;last=key;
   mesh.count=near.length;near.forEach(({p,i},j)=>{transform.position.copy(p);transform.rotation.set(0,(i%4)*Math.PI/2,0);transform.scale.setScalar(1);transform.updateMatrix();mesh.setMatrixAt(j,transform.matrix)});mesh.instanceMatrix.needsUpdate=true;
