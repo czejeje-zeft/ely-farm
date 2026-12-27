@@ -1,0 +1,48 @@
+{
+  "view": "house",
+  "upgrade": "house",
+  "errors": [],
+  "failedRequests": [],
+  "notes": "Actual WebGL2 software-rendered browser screenshot on GitHub runner, not physical Android or a realism certification",
+  "initial": {
+    "software": false,
+    "revision": "180",
+    "points": 171,
+    "groups": [
+      "sedan",
+      "family",
+      "offroad",
+      "vario",
+      "trail",
+      "sport",
+      "touring",
+      "garage",
+      "tractor",
+      "solar",
+      "straw",
+      "Pisang kepok",
+      "Pisang raja",
+      "Bambu petung",
+      "Bambu apus",
+      "Sagu",
+      "Pepaya California",
+      "Buah naga",
+      "Mangga kompak",
+      "greenhouse",
+      "lawn",
+      "house"
+    ]
+  },
+  "asset": {
+    "status": "loaded",
+    "count": 1,
+    "source": "house_L_207_furnished_assembly_v9_768px",
+    "removed": 0
+  },
+  "frame": {
+    "title": "Rumah privat",
+    "glError": 0,
+    "calls": 1864,
+    "triangles": 28188700
+  }
+}
