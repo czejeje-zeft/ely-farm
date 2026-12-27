@@ -1,0 +1,9 @@
+{
+  "source_files_before": 908,
+  "source_files_after": 908,
+  "different_content": [],
+  "mtime_changed": [],
+  "stage_seconds": 3.456486099981703,
+  "stage_output": "NATIVE_STAGE_CHANGED {'copied_or_written': 0, 'unchanged': 387}",
+  "note": "Identical generated content and source mtimes verified; import metadata excluded from inventory."
+}

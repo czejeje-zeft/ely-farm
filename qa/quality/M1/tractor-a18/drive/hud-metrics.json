@@ -1,0 +1,22 @@
+{
+	"actual_gui_click": true,
+	"camera_drag": true,
+	"desktop_wide_proxy_not_android": true,
+	"ignition_and_exit": true,
+	"touch_release": true,
+	"two_simultaneous_screen_touch_events": true,
+	"views": {
+		"wide-hud-first-person": {
+			"fps_mean": 60.0475576656712,
+			"height": 576,
+			"primitives": 74930,
+			"width": 1280
+		},
+		"wide-pause": {
+			"fps_mean": 60.1177104771142,
+			"height": 576,
+			"primitives": 75208,
+			"width": 1280
+		}
+	}
+}

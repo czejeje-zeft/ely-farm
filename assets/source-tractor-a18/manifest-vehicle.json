@@ -1,0 +1,40 @@
+{
+  "artifact": "farm-tractor-steering.glb",
+  "sha256": "68cfe07a9ac7a4ce1471033623c1e2f1901bcd38de5430f8628274462641227e",
+  "source_sha256": "d51a46fefd5131f6307e6d70d2e6ece89669ac394556b6692e7cab578eabc69b",
+  "source": "https://tevy.dev/models/farm-tractor/v1/lod0.glb",
+  "license": "CC0 1.0",
+  "derivative": "Welded connectivity analysis isolated the original 448 triangle steering wheel, reparented with pivot; UVs, normals, texture and original body triangle total preserved.",
+  "wheel": {
+    "center_m": [
+      0,
+      2.0398634508116062,
+      -0.10996883492222698
+    ],
+    "axis": [
+      0,
+      0.91187674,
+      0.41046414
+    ],
+    "triangles": 448
+  },
+  "seat": {
+    "center": [
+      0,
+      1.4800138958051265,
+      -0.7850171977190961
+    ],
+    "bounds_min": [
+      -0.2500891235546945,
+      1.4000543283315494,
+      -1.020022745702235
+    ],
+    "bounds_max": [
+      0.2500891235546945,
+      1.5599734632787037,
+      -0.5500116497359571
+    ]
+  },
+  "source_body_triangles": 9528,
+  "retained_body_triangles": 9080
+}

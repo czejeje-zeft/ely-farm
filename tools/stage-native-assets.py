@@ -2,6 +2,28 @@
 from pathlib import Path
 import json, shutil, hashlib, struct
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
+
+# Preserve mtime and cached native imports when source bytes genuinely did not
+# change. Large GLBs are compared in streaming blocks, not copied repeatedly.
+import filecmp, io
+staging_stats={'copied_or_written':0,'unchanged':0}
+def copy_changed(source,target):
+    source,target=Path(source),Path(target)
+    if target.exists() and filecmp.cmp(source,target,shallow=False):
+        staging_stats['unchanged']+=1;return target
+    shutil.copyfile(source,target);staging_stats['copied_or_written']+=1;return target
+def bytes_changed(target,content):
+    target=Path(target)
+    if target.exists() and target.stat().st_size==len(content) and target.read_bytes()==content:
+        staging_stats['unchanged']+=1;return
+    target.write_bytes(content);staging_stats['copied_or_written']+=1
+def text_changed(target,content):
+    target=Path(target)
+    if target.exists() and target.read_text(encoding='utf-8')==content:
+        staging_stats['unchanged']+=1;return
+    target.write_text(content,encoding='utf-8');staging_stats['copied_or_written']+=1
+def image_changed(im,target):
+    data=io.BytesIO();im.save(data,format=Image.registered_extensions()[Path(target).suffix.lower()]);bytes_changed(target,data.getvalue())
 root=Path(__file__).resolve().parents[1]
 out=root/'native/assets/generated'
 terrain=out/'terrain'
@@ -11,7 +33,7 @@ manifest={}
 for name in names:
     source=root/'dist/textures'/name
     target=terrain/name
-    shutil.copyfile(source,target)
+    copy_changed(source,target)
     manifest[name]={'source':str(source.relative_to(root)).replace('\\','/'),'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'size':target.stat().st_size}
     # Godot creates .import files on the first import. Re-run this staging
     # command afterward to enable mipmaps and correct normal-map detection.
@@ -19,7 +41,7 @@ for name in names:
     if imp.exists():
         t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
         if 'normal' in name or 'nor_gl' in name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
-        imp.write_text(t,encoding='utf-8')
+        text_changed(imp,t)
 
 # Real scanned/photo-textured Bermuda grass model (Poly Haven, Rico Cilliers, CC0).
 scan=out/'grass-scan';scan.mkdir(exist_ok=True)
@@ -38,16 +60,16 @@ for name in ['turf.bin','turf.json','grass_bermuda_01_diff_1k.png','grass_bermud
                 fill=ImageChops.multiply(ImageChops.invert(mask),neighbor)
                 rgb.paste(ImageChops.offset(old_rgb,dx,dy),(0,0),fill)
                 mask=ImageChops.lighter(mask,fill)
-        rgb.putalpha(alpha);rgb.save(target)
+        rgb.putalpha(alpha);image_changed(rgb,target)
         assert Image.open(target).getchannel('A').tobytes()==alpha.tobytes()
-    else:shutil.copyfile(source,target)
+    else:copy_changed(source,target)
     manifest[name]={'source':str(source.relative_to(root)).replace('\\','/'),'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'size':target.stat().st_size,'credit':'Poly Haven grass_bermuda_01, Rico Cilliers, CC0'}
     imp=target.with_suffix(target.suffix+'.import')
     if imp.exists():
         t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
         if 'nor_gl' in name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
         if name.endswith('.png'):t=t.replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
-        imp.write_text(t,encoding='utf-8')
+        text_changed(imp,t)
 # Material library: 1K physically scaled photographic scans, kept apart from
 # the browser runtime. All source bytes are verified against Poly Haven metadata.
 source_materials=root/'assets/source-materials'
@@ -58,17 +80,17 @@ if (source_materials/'manifest.json').exists():
         for key,data in info['maps'].items():
             source=source_materials/data['path']
             assert hashlib.md5(source.read_bytes()).hexdigest()==data['md5']
-            target=dst/(key.lower()+'.jpg');shutil.copyfile(source,target)
+            target=dst/(key.lower()+'.jpg');copy_changed(source,target)
             imp=target.with_suffix(target.suffix+'.import')
             if imp.exists():
                 t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
                 if key=='nor_gl':t=t.replace('compress/normal_map=0','compress/normal_map=1')
-                imp.write_text(t,encoding='utf-8')
+                text_changed(imp,t)
 raw=(root/'dist/data.js').read_text(encoding='utf-8').strip()
 plan=json.loads(raw.removeprefix('export default ').rstrip(';'))
 assert len(plan['points'])==171
-(out/'world-plan.json').write_text(json.dumps(plan,ensure_ascii=False),encoding='utf-8')
-(out/'asset-manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
+text_changed(out/'world-plan.json',json.dumps(plan,ensure_ascii=False))
+text_changed(out/'asset-manifest.json',json.dumps(manifest,indent=2))
 # Native free-roam world uses the verified lightweight source GLBs. Original
 # full-detail assets stay in dist/models/v5 and dist/models/upgrade.
 world=out/'world';world.mkdir(exist_ok=True)
@@ -81,7 +103,7 @@ for name in ['home','greenhouse','farm','cow','sheep','duck','hen','goose','turk
     doc=json.loads(raw_glb[20:20+js_len])
     bin_chunk=raw_glb[20+js_len:]
     if 'EXT_mesh_gpu_instancing' not in doc.get('extensionsUsed',[]):
-        shutil.copyfile(source,models/(name+'.glb'))
+        copy_changed(source,models/(name+'.glb'))
         continue
     binary=bin_chunk[8:]
     def read_accessor(idx):
@@ -110,14 +132,14 @@ for name in ['home','greenhouse','farm','cow','sheep','duck','hen','goose','turk
     js=json.dumps(doc,separators=(',',':')).encode()
     js+=b' '*((-len(js))%4)
     result=struct.pack('<4sII',b'glTF',2,20+len(js)+len(bin_chunk))+struct.pack('<I4s',len(js),b'JSON')+js+bin_chunk
-    (models/(name+'.glb')).write_bytes(result)
-    (models/(name+'-instances.json')).write_text(json.dumps(groups,separators=(',',':')),encoding='utf-8')
+    bytes_changed(models/(name+'.glb'),result)
+    text_changed(models/(name+'-instances.json'),json.dumps(groups,separators=(',',':')))
     print('Preserved GPU instance transforms:',name,sum(map(len,groups.values())))
 # Archive source garage is an individual M1 candidate; canonical base stays 12×8 m.
 garage_source=root/'dist/models/upgrade/garage_private_13x9_v2_1024px.glb'
 garage_target=models/'garage-lookdev.glb'
 if not garage_target.exists() or hashlib.sha256(garage_source.read_bytes()).digest()!=hashlib.sha256(garage_target.read_bytes()).digest():
-    shutil.copyfile(garage_source,garage_target)
+    copy_changed(garage_source,garage_target)
 for name,source in {
     'ground-real.jpg':root/'dist/ground-real.jpg','denah.png':root/'dist/denah.png','sky.hdr':root/'dist/textures/sky.hdr',
     'surround.jpg':root/'dist/textures/surround_diff.jpg',
@@ -125,16 +147,16 @@ for name,source in {
     'water-normal.png':root/'dist/textures/water-normal.png',
     'animal-sites.json':root/'animal-sites.json','special-sites.json':root/'special-sites.json'
 }.items():
-    target=world/name;shutil.copyfile(source,target)
+    target=world/name;copy_changed(source,target)
     imp=target.with_suffix(target.suffix+'.import')
     if imp.exists():
         t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
         if name.startswith('tree-photo'):t=t.replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
-        imp.write_text(t,encoding='utf-8')
+        text_changed(imp,t)
 crop_raw=(root/'dist/crops-v4.js').read_text(encoding='utf-8').strip()
 crop_sites=json.loads(crop_raw.removeprefix('export default ').rstrip(';'))
 assert len(crop_sites)==14805
-(world/'crop-sites.json').write_text(json.dumps(crop_sites,separators=(',',':')),encoding='utf-8')
+text_changed(world/'crop-sites.json',json.dumps(crop_sites,separators=(',',':')))
 assert len(json.loads((world/'animal-sites.json').read_text(encoding='utf-8')))==206
 print('Native asset staging:',len(names),'source textures; canonical plant sites:',len(plan['points']),'; animals:',206,'; world GLBs:',14)
 
@@ -165,13 +187,13 @@ for x,z,w,h in [(114,35,15,5.5),(122.7,40.5,6.3,5.2),(121.75,45.7,4.5,1.2)]:
 for i in range(8):
     x,z=122.85,47.2+.85*i
     draw.ellipse(((x-1.08)*4,(z-.48)*4,(x+1.08)*4,(z+.48)*4),fill=0)
-bedmask.filter(ImageFilter.GaussianBlur(.75)).save(world/'bed-material-mask.png')
+image_changed(bedmask.filter(ImageFilter.GaussianBlur(.75)),world/'bed-material-mask.png')
 for x,z,kind,spacing,_ in crop_sites:
     if kind not in ('grass','solarforage','sela_feed'):
         r=1.15*4
         draw.ellipse((x*4-r,z*4-r,x*4+r,z*4+r),fill=0)
 mask=mask.filter(ImageFilter.MinFilter(3))
-mask.save(world/'vegetation-mask.png')
+image_changed(mask,world/'vegetation-mask.png')
 # Baked soft canopy/contact shade for the Eco renderer. No expensive screen-space
 # AO or shadow map is required; strong shadows remain reserved for Detail.
 shade=Image.new('L',mask.size,0);sd=ImageDraw.Draw(shade)
@@ -185,7 +207,7 @@ for item in plan['points']:
     sd.ellipse((x-r*2,z-r*2,x+r*2,z+r*2),fill=155)
 for x,z,w,h in [(122,26,15,9),(129,35,8,9),(130,50,12,8),(175,132,50,30),(320,25,40,30),(275,25,45,30),(147,82,16,20),(137,177,14,20),(187,182,10,12),(267,137,10,6),(287,192,8,6),(327,192,6,5)]:
     sd.rectangle((int((x+1.5)*4),int((z-2)*4),int((x+w+2)*4),int((z+h)*4)),fill=130)
-shade=shade.filter(ImageFilter.GaussianBlur(4.5));shade.save(world/'canopy-shade.png')
+shade=shade.filter(ImageFilter.GaussianBlur(4.5));image_changed(shade,world/'canopy-shade.png')
 # Tight omnidirectional contact occlusion separately from time-dependent canopy
 # cast shade. This is an inexpensive baked ground AO proxy, NOT screen-space AO.
 contact=Image.new('L',mask.size,0);cd=ImageDraw.Draw(contact)
@@ -197,7 +219,7 @@ for point in plan['points']:
         cd.ellipse(((x-r)*4,(z-r)*4,(x+r)*4,(z+r)*4),fill=210)
 for x,z,w,h in [(112.1,40.5,3.5,7.5),(112.3,23.3,3.5,8.8),(116.9,45.0,4.9,2.2),(126.4,47.5,3.4,1.8),(138.0,30,2.7,12),(117.0,51.8,3.5,2.8),(124.8,52.2,4.1,3.8)]:
     cd.ellipse((x*4,z*4,(x+w)*4,(z+h)*4),fill=145)
-contact.filter(ImageFilter.GaussianBlur(1.6)).save(world/'ground-contact.png')
+image_changed(contact.filter(ImageFilter.GaussianBlur(1.6)),world/'ground-contact.png')
 
 # Reuse the existing, credited Poly Haven packed geometry as near-tree LODs.
 # No copied web asset blobs in Git: these are derived during staging.
@@ -207,24 +229,24 @@ for key in ['flower2','fern']:
     for name in [key+'.json',key+'.bin']+list({t for d in spec for t in d['textures']}):
         source=root/'dist/models'/name
         target=foliage/name
-        shutil.copyfile(source,target)
+        copy_changed(source,target)
         imp=target.with_suffix(target.suffix+'.import')
         if imp.exists():
             t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
             if 'nor_gl' in name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
             if name.endswith('.png'):t=t.replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
-            imp.write_text(t,encoding='utf-8')
+            text_changed(imp,t)
 for name in ['tree-near.glb','grass-near.glb','grass-mid.glb','grass-far.png','sources.json','lod-report.json']:
     source=root/'assets/source-foliage'/name
     target=foliage/name
     assert source.exists(),source
-    if not target.exists() or hashlib.sha256(target.read_bytes()).digest()!=hashlib.sha256(source.read_bytes()).digest():shutil.copyfile(source,target)
+    if not target.exists() or hashlib.sha256(target.read_bytes()).digest()!=hashlib.sha256(source.read_bytes()).digest():copy_changed(source,target)
     if name.endswith('.png'):
         imp=target.with_suffix(target.suffix+'.import')
         if imp.exists():
             old=imp.read_text(encoding='utf-8')
             t=old.replace('mipmaps/generate=false','mipmaps/generate=true').replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
-            if t!=old:imp.write_text(t,encoding='utf-8')
+            if t!=old:text_changed(imp,t)
 print('Vegetation mask plus three native photo-textured foliage LODs, fern and flower source meshes staged.')
 
 # Verified original alpha atlases for actual home garden instances.
@@ -233,12 +255,12 @@ plant_manifest=json.loads((plant_source/'manifest.json').read_text(encoding='utf
 for asset,meta in plant_manifest.items():
     source=plant_source/(asset+'.png');target=plant_target/source.name
     assert hashlib.sha256(source.read_bytes()).hexdigest()==meta['derived_sha256']
-    if not target.exists() or hashlib.sha256(target.read_bytes()).hexdigest()!=meta['derived_sha256']:shutil.copyfile(source,target)
+    if not target.exists() or hashlib.sha256(target.read_bytes()).hexdigest()!=meta['derived_sha256']:copy_changed(source,target)
     imp=target.with_suffix(target.suffix+'.import')
     if imp.exists():
         old=imp.read_text(encoding='utf-8')
         t=old.replace('mipmaps/generate=false','mipmaps/generate=true').replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
-        if t!=old:imp.write_text(t,encoding='utf-8')
+        if t!=old:text_changed(imp,t)
 
 # Material comparison: Grass005 is already the existing lawn diffuse/normal/
 # roughness (confirmed exact hash). Stage its matching height, plus new Ground037.
@@ -252,19 +274,19 @@ for asset,meta in ground_manifest.items():
         # Existing grass diffuse/normal/rough already staged in terrain/; no duplicate runtime.
         if asset=='Grass005' and key!='displacement':continue
         target=target_dir/(key+source.suffix.lower())
-        if not target.exists() or hashlib.sha256(target.read_bytes()).hexdigest()!=m['sha256']:shutil.copyfile(source,target)
+        if not target.exists() or hashlib.sha256(target.read_bytes()).hexdigest()!=m['sha256']:copy_changed(source,target)
         imp=target.with_suffix(target.suffix+'.import')
         if imp.exists():
             old=imp.read_text(encoding='utf-8');t=old.replace('mipmaps/generate=false','mipmaps/generate=true')
             if key=='nor_gl':t=t.replace('compress/normal_map=0','compress/normal_map=1')
-            if t!=old:imp.write_text(t,encoding='utf-8')
+            if t!=old:text_changed(imp,t)
 
 # V9 exterior candidate is inspected in actual canonical location via
 # --lookdev-v9; no default runtime replacement until visually reviewed.
 candidate=root/'assets/source-architecture/home-v9-exterior-lookdev.glb'
 if candidate.exists():
     target=models/'home-v9-exterior-lookdev.glb'
-    if not target.exists() or hashlib.sha256(candidate.read_bytes()).digest()!=hashlib.sha256(target.read_bytes()).digest():shutil.copyfile(candidate,target)
+    if not target.exists() or hashlib.sha256(candidate.read_bytes()).digest()!=hashlib.sha256(target.read_bytes()).digest():copy_changed(candidate,target)
 
 # Original botanical specimen candidates, independent of the released world.
 botany=root/'assets/source-botany'
@@ -274,13 +296,13 @@ if (botany/'manifest.json').exists():
     for sp in bm['specimens']:
         src=botany/sp['file']
         assert hashlib.sha256(src.read_bytes()).hexdigest()==sp['sha256']
-        shutil.copyfile(src,bd/sp['file'])
+        copy_changed(src,bd/sp['file'])
     pm=botany/'photo-material-manifest.json'
     if pm.exists():
         for sp in json.loads(pm.read_text(encoding='utf-8'))['derivatives']:
             src=botany/sp['file']
             assert hashlib.sha256(src.read_bytes()).hexdigest()==sp['sha256']
-            shutil.copyfile(src,bd/sp['file'])
+            copy_changed(src,bd/sp['file'])
 
 # Independent HDRI weather candidates with official verified source metadata.
 lighting=root/'assets/source-lighting'
@@ -289,7 +311,7 @@ if (lighting/'manifest.json').exists():
     for record in json.loads((lighting/'manifest.json').read_text(encoding='utf-8')).values():
         m=record['map'];source=lighting/m['file']
         assert hashlib.sha256(source.read_bytes()).hexdigest()==m['sha256']
-        if not (target/m['file']).exists():shutil.copyfile(source,target/m['file'])
+        if not (target/m['file']).exists():copy_changed(source,target/m['file'])
 
 # Independently inspected broadleaf tree candidate; not a fruit species proxy
 # in the default world until its lookdev review passes.
@@ -299,7 +321,7 @@ if (tree_candidate/'manifest.json').exists():
     for r in json.loads((tree_candidate/'manifest.json').read_text(encoding='utf-8'))['lods']:
         source=tree_candidate/r['file']
         assert hashlib.sha256(source.read_bytes()).hexdigest()==r['sha256']
-        if not (target/r['file']).exists():shutil.copyfile(source,target/r['file'])
+        if not (target/r['file']).exists():copy_changed(source,target/r['file'])
 
 
     impostors=tree_candidate/'impostor-manifest.json'
@@ -308,11 +330,11 @@ if (tree_candidate/'manifest.json').exists():
         for r in json.loads(impostors.read_text(encoding='utf-8'))['cards']:
             src=tree_candidate/r['file']
             assert hashlib.sha256(src.read_bytes()).hexdigest()==r['sha256']
-            dst=target/r['file'];shutil.copyfile(src,dst)
+            dst=target/r['file'];copy_changed(src,dst)
             imp=dst.with_suffix(dst.suffix+'.import')
             if imp.exists():
                 t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true').replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
-                imp.write_text(t,encoding='utf-8')
+                text_changed(imp,t)
 
 # Verified photo PBR test maps for individual stone faces, timber and facade.
 materials=root/'assets/source-house-materials'
@@ -322,12 +344,12 @@ if (materials/'manifest.json').exists():
         for name,m in record['maps'].items():
             source=materials/key/m['file']
             assert hashlib.sha256(source.read_bytes()).hexdigest()==m['sha256']
-            dst=target/m['file'];shutil.copyfile(source,dst)
+            dst=target/m['file'];copy_changed(source,dst)
             imp=dst.with_suffix(dst.suffix+'.import')
             if imp.exists():
                 t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
                 if name=='nor_gl':t=t.replace('compress/normal_map=0','compress/normal_map=1')
-                imp.write_text(t,encoding='utf-8')
+                text_changed(imp,t)
 
 # CC0 non-musical field rain loop for climate lookdev only.
 audio_source=root/'assets/source-audio'
@@ -335,17 +357,17 @@ if (audio_source/'manifest.json').exists():
     target=out/'audio-candidate';target.mkdir(exist_ok=True)
     m=json.loads((audio_source/'manifest.json').read_text(encoding='utf-8'))
     src=audio_source/m['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==m['sha256']
-    shutil.copyfile(src,target/m['file'])
+    copy_changed(src,target/m['file'])
 
 # Isolated interior door lookdev uses existing credited oak photo PBR.
 doorlab=out/'door-lab';doorlab.mkdir(exist_ok=True)
 for name in ['oak_diff.jpg','oak_nor_gl.jpg']:
-    dst=doorlab/name;shutil.copyfile(root/'dist/textures'/name,dst)
+    dst=doorlab/name;copy_changed(root/'dist/textures'/name,dst)
     imp=dst.with_suffix(dst.suffix+'.import')
     if imp.exists():
         t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
         if 'nor_gl' in name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
-        imp.write_text(t,encoding='utf-8')
+        text_changed(imp,t)
 
 # Independent clothed MakeHuman CC0 character source; no candidate avatar
 # replaces current gameplay avatar until visual, animation and device gates pass.
@@ -356,7 +378,7 @@ if (human/'manifest.json').exists():
         hm=json.loads((human/mfile).read_text(encoding='utf-8'))
         src=human/hm.get('file',hm.get('artifact'));assert hashlib.sha256(src.read_bytes()).hexdigest()==hm['sha256']
         target=out/'human-candidates';target.mkdir(exist_ok=True)
-        shutil.copyfile(src,target/src.name)
+        copy_changed(src,target/src.name)
 
 
 # A12 individual CC0 botanical candidates, never shipped until visual gate passes.
@@ -367,8 +389,8 @@ if (plant/'manifest.json').exists():
     for item in pm['files']:
         src=plant/item['file']
         assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
-        shutil.copyfile(src,target/src.name)
-    shutil.copyfile(plant/'manifest.json',target/'manifest.json')
+        copy_changed(src,target/src.name)
+    copy_changed(plant/'manifest.json',target/'manifest.json')
 
 
 # Individually reviewed CC0 farm tools/workshop props, candidates only.
@@ -379,8 +401,8 @@ if (tools13/'manifest.json').exists():
     for item in tm['files']:
         src=tools13/item['file']
         assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
-        shutil.copyfile(src,target/src.name)
-    shutil.copyfile(tools13/'manifest.json',target/'manifest.json')
+        copy_changed(src,target/src.name)
+    copy_changed(tools13/'manifest.json',target/'manifest.json')
 
 
 # A14 nonmusical CC0 positional sound effects, separate candidate bus.
@@ -391,23 +413,23 @@ if (sfx14/'manifest.json').exists():
     for item in info['files']:
         src=sfx14/item['file']
         assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
-        shutil.copyfile(src,target/src.name)
-    shutil.copyfile(sfx14/'manifest.json',target/'manifest.json')
+        copy_changed(src,target/src.name)
+    copy_changed(sfx14/'manifest.json',target/'manifest.json')
 
 
 # Measured house A15 proposal with separately verified materials/furniture.
 house15=root/'assets/source-house-a15'
 if (house15/'house-plan.json').exists():
     target=out/'house-a15';target.mkdir(exist_ok=True)
-    shutil.copyfile(house15/'house-plan.json',target/'house-plan.json')
+    copy_changed(house15/'house-plan.json',target/'house-plan.json')
     if (house15/'furniture/manifest.json').exists():
         fm=json.loads((house15/'furniture/manifest.json').read_text(encoding='utf-8'))
         dst=target/'furniture';dst.mkdir(exist_ok=True)
         for item in fm['files']:
             src=house15/'furniture'/item['file']
             assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
-            shutil.copyfile(src,dst/src.name)
-        shutil.copyfile(house15/'furniture/manifest.json',dst/'manifest.json')
+            copy_changed(src,dst/src.name)
+        copy_changed(house15/'furniture/manifest.json',dst/'manifest.json')
     if (house15/'materials/manifest.json').exists():
         mm=json.loads((house15/'materials/manifest.json').read_text(encoding='utf-8'))
         for name,item in mm.items():
@@ -415,7 +437,7 @@ if (house15/'house-plan.json').exists():
             for data in item['maps'].values():
                 src=house15/'materials'/name/data['file']
                 assert hashlib.sha256(src.read_bytes()).hexdigest()==data['sha256']
-                shutil.copyfile(src,dst/src.name)
+                copy_changed(src,dst/src.name)
 
 # A16 crop candidates only. Hash verify before native import.
 crop16=root/'assets/source-crop-a16'
@@ -424,8 +446,8 @@ if (crop16/'manifest.json').exists():
     target=out/'crop-a16';target.mkdir(exist_ok=True)
     for item in cm['files']:
         src=crop16/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
-        shutil.copyfile(src,target/src.name)
-    shutil.copyfile(crop16/'manifest.json',target/'manifest.json')
+        copy_changed(src,target/src.name)
+    copy_changed(crop16/'manifest.json',target/'manifest.json')
 
 # A17 isolated workshop and vehicle specimens with verified source hashes.
 work17=root/'assets/source-workshop-a17'
@@ -435,8 +457,8 @@ for sub in ['models','vehicles','materials','audio']:
     target=out/'workshop-a17'/sub;target.mkdir(parents=True,exist_ok=True)
     for item in info['files']:
         src=work17/sub/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
-        shutil.copyfile(src,target/src.name)
-    shutil.copyfile(work17/sub/'manifest.json',target/'manifest.json')
+        copy_changed(src,target/src.name)
+    copy_changed(work17/sub/'manifest.json',target/'manifest.json')
 
 # Mipmaps are required for photographed workshop surfaces to avoid moire at distance.
 for sub in ['workshop-a17/materials','crop-a16']:
@@ -447,4 +469,26 @@ for sub in ['workshop-a17/materials','crop-a16']:
         if imp.exists():
             t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
             if 'nor_gl' in p.name or '-normal' in p.name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
-            imp.write_text(t,encoding='utf-8')
+            text_changed(imp,t)
+
+# A18 separately retargeted seated human, never replacing standing avatar.
+seat18=root/'assets/source-tractor-a18'
+if (seat18/'manifest-seated.json').exists():
+    info=json.loads((seat18/'manifest-seated.json').read_text(encoding='utf-8'))
+    src=seat18/info['artifact'];assert hashlib.sha256(src.read_bytes()).hexdigest()==info['sha256']
+    target=out/'tractor-a18';target.mkdir(exist_ok=True);copy_changed(src,target/src.name)
+    copy_changed(seat18/'manifest-seated.json',target/'manifest-seated.json')
+
+if (seat18/'manifest-vehicle.json').exists():
+    info=json.loads((seat18/'manifest-vehicle.json').read_text(encoding='utf-8'))
+    src=seat18/info['artifact'];assert hashlib.sha256(src.read_bytes()).hexdigest()==info['sha256']
+    target=out/'tractor-a18';target.mkdir(exist_ok=True);copy_changed(src,target/src.name)
+    copy_changed(seat18/'manifest-vehicle.json',target/'manifest-vehicle.json')
+
+if (seat18/'manifest-visibility.json').exists():
+    info=json.loads((seat18/'manifest-visibility.json').read_text(encoding='utf-8'))
+    src=seat18/info['artifact'];assert hashlib.sha256(src.read_bytes()).hexdigest()==info['sha256']
+    target=out/'tractor-a18';target.mkdir(exist_ok=True);copy_changed(src,target/src.name)
+    copy_changed(seat18/'manifest-visibility.json',target/'manifest-visibility.json')
+
+print("NATIVE_STAGE_CHANGED",staging_stats)

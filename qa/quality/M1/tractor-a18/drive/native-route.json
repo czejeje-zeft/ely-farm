@@ -1,0 +1,936 @@
+{
+	"actual_route": [
+		{
+			"collisions": 0,
+			"state": {
+				"driver_contact": {
+					"L": {
+						"actual_ankle_error_m": 0.0,
+						"actual_wrist_error_m": 0.0,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							0.252326637506485,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							0.164015159010887,
+							2.06673288345337,
+							-0.5531245470047
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							0.176807373762131,
+							2.04379487037659,
+							-0.174812763929367
+						]
+					},
+					"R": {
+						"actual_ankle_error_m": 0.0,
+						"actual_wrist_error_m": 0.0000000298023223876953,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							-0.309939503669739,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							-0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							-0.147914588451386,
+							2.0773594379425,
+							-0.578706085681915
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							-0.174712464213371,
+							2.04503512382507,
+							-0.174620747566223
+						]
+					}
+				},
+				"engine_running": false,
+				"mounted": true,
+				"odometer": 0.0,
+				"position": [
+					0.0,
+					-0.0248214844614267,
+					0.0
+				],
+				"speed": 0.0,
+				"steering_wheel_angle": 0.0,
+				"version": 1,
+				"yaw": 0.0
+			},
+			"step": "actual-E-mount",
+			"wheel_total_rad": {
+				"wheel_FL": 0.0,
+				"wheel_FR": 0.0,
+				"wheel_RL": 0.0,
+				"wheel_RR": 0.0
+			}
+		},
+		{
+			"collisions": 0,
+			"state": {
+				"driver_contact": {
+					"L": {
+						"actual_ankle_error_m": 0.0,
+						"actual_wrist_error_m": 0.0,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							0.252326637506485,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							0.16401594877243,
+							2.0671694278717,
+							-0.559147655963898
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							0.176836878061295,
+							2.04380536079407,
+							-0.174813121557236
+						]
+					},
+					"R": {
+						"actual_ankle_error_m": 0.0,
+						"actual_wrist_error_m": 0.0000000298023223876953,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							-0.309939503669739,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							-0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							-0.14792300760746,
+							2.07698535919189,
+							-0.585035502910614
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							-0.17476986348629,
+							2.04491639137268,
+							-0.174633920192719
+						]
+					}
+				},
+				"engine_running": false,
+				"mounted": true,
+				"odometer": 0.0,
+				"position": [
+					0.0,
+					-0.0248214844614267,
+					0.0
+				],
+				"speed": 0.0,
+				"steering_wheel_angle": 0.0,
+				"version": 1,
+				"yaw": 0.0
+			},
+			"step": "throttle-engine-off-no-motion",
+			"wheel_total_rad": {
+				"wheel_FL": 0.0,
+				"wheel_FR": 0.0,
+				"wheel_RL": 0.0,
+				"wheel_RR": 0.0
+			}
+		},
+		{
+			"collisions": 0,
+			"state": {
+				"driver_contact": {
+					"L": {
+						"actual_ankle_error_m": 0.0,
+						"actual_wrist_error_m": 0.0,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							0.252326637506485,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							0.16401581466198,
+							2.06709218025208,
+							-0.557927966117859
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							0.176830977201462,
+							2.04380488395691,
+							-0.174812942743301
+						]
+					},
+					"R": {
+						"actual_ankle_error_m": 0.0,
+						"actual_wrist_error_m": 0.0000000298023223876953,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							-0.309939503669739,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							-0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							-0.147950485348701,
+							2.07704710960388,
+							-0.583716869354248
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							-0.17476199567318,
+							2.04493856430054,
+							-0.174631655216217
+						]
+					}
+				},
+				"engine_running": true,
+				"mounted": true,
+				"odometer": 0.0,
+				"position": [
+					0.0,
+					-0.0248214844614267,
+					0.0
+				],
+				"speed": 0.0,
+				"steering_wheel_angle": 0.0,
+				"version": 1,
+				"yaw": 0.0
+			},
+			"step": "actual-F-ignition",
+			"wheel_total_rad": {
+				"wheel_FL": 0.0,
+				"wheel_FR": 0.0,
+				"wheel_RL": 0.0,
+				"wheel_RR": 0.0
+			}
+		},
+		{
+			"collisions": 0,
+			"state": {
+				"driver_contact": {
+					"L": {
+						"actual_ankle_error_m": 0.000000238418579101563,
+						"actual_wrist_error_m": 0.000000462176274140802,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							0.252326637506485,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							0.164015576243401,
+							2.06696343421936,
+							-0.556060791015625
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							0.176821872591972,
+							2.04380249977112,
+							-0.174812778830528
+						]
+					},
+					"R": {
+						"actual_ankle_error_m": 0.000000238418579101563,
+						"actual_wrist_error_m": 0.0000000906402277678353,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							-0.309939503669739,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							-0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							-0.147987112402916,
+							2.07713484764099,
+							-0.581703186035156
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							-0.174749150872231,
+							2.04497194290161,
+							-0.174628168344498
+						]
+					}
+				},
+				"engine_running": true,
+				"mounted": true,
+				"odometer": 0.0,
+				"position": [
+					0.0,
+					-0.0248906277120113,
+					-10.0
+				],
+				"speed": 0.0,
+				"steering_wheel_angle": 0.0,
+				"version": 1,
+				"yaw": 0.0
+			},
+			"step": "free-drive-setup-only",
+			"wheel_total_rad": {
+				"wheel_FL": 0.0,
+				"wheel_FR": 0.0,
+				"wheel_RL": 0.0,
+				"wheel_RR": 0.0
+			}
+		},
+		{
+			"collisions": 0,
+			"state": {
+				"driver_contact": {
+					"L": {
+						"actual_ankle_error_m": 0.000000238418579101563,
+						"actual_wrist_error_m": 0.0,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							0.252326637506485,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							0.16401506960392,
+							2.06667828559875,
+							-0.552489280700684
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							0.176804214715958,
+							2.04379272460938,
+							-0.174812793731689
+						]
+					},
+					"R": {
+						"actual_ankle_error_m": 0.000000238418579101563,
+						"actual_wrist_error_m": 0.000000119209289550781,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							-0.309939503669739,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							-0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							-0.148019060492516,
+							2.07729244232178,
+							-0.577898502349854
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							-0.174719467759132,
+							2.04503488540649,
+							-0.174621224403381
+						]
+					}
+				},
+				"engine_running": true,
+				"mounted": true,
+				"odometer": 3.14972448348999,
+				"position": [
+					0.0,
+					-0.0247169528156519,
+					-6.85027551651001
+				],
+				"speed": 3.25833320617676,
+				"steering_wheel_angle": 0.0,
+				"version": 1,
+				"yaw": 0.0
+			},
+			"step": "actual-throttle",
+			"wheel_total_rad": {
+				"wheel_FL": 5.60449196350532,
+				"wheel_FR": 5.60449196350532,
+				"wheel_RL": 3.88854874504937,
+				"wheel_RR": 3.88854874504937
+			}
+		},
+		{
+			"collisions": 0,
+			"state": {
+				"driver_contact": {
+					"L": {
+						"actual_ankle_error_m": 0.000000119209289550781,
+						"actual_wrist_error_m": 0.000000149011611938477,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							0.252326488494873,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							0.120405949652195,
+							2.09422993659973,
+							-0.230748295783997
+						],
+						"shoulder": [
+							0.164016008377075,
+							2.0671808719635,
+							-0.55934202671051
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							0.128929257392883,
+							2.08894348144531,
+							-0.294969826936722
+						]
+					},
+					"R": {
+						"actual_ankle_error_m": 0.0,
+						"actual_wrist_error_m": 0.0283741764724255,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							-0.309939384460449,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							-0.120405949652195,
+							1.98549675941467,
+							0.0108106359839439
+						],
+						"shoulder": [
+							-0.147918224334717,
+							2.07697486877441,
+							-0.585245847702026
+						],
+						"wrist_reach_error_m": 0.0283740777522326,
+						"wrist_target": [
+							-0.123368360102177,
+							1.99534678459167,
+							-0.0533703714609146
+						]
+					}
+				},
+				"engine_running": true,
+				"mounted": true,
+				"odometer": 8.12458446994424,
+				"position": [
+					2.07105851173401,
+					-0.0240586195141077,
+					-2.58578586578369
+				],
+				"speed": 5.24167343974113,
+				"steering_wheel_angle": 0.833,
+				"version": 1,
+				"yaw": 0.989746510982513
+			},
+			"step": "actual-steering",
+			"wheel_total_rad": {
+				"wheel_FL": 14.4565559963421,
+				"wheel_FR": 14.4565559963421,
+				"wheel_RL": 10.030351197462,
+				"wheel_RR": 10.030351197462
+			}
+		},
+		{
+			"collisions": 0,
+			"state": {
+				"driver_contact": {
+					"L": {
+						"actual_ankle_error_m": 0.000000753945755604946,
+						"actual_wrist_error_m": 0.000000419620505454077,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							0.252326726913452,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							0.16401481628418,
+							2.06655383110046,
+							-0.551021575927734
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							0.176796868443489,
+							2.04378747940063,
+							-0.174812853336334
+						]
+					},
+					"R": {
+						"actual_ankle_error_m": 0.000000238418579101563,
+						"actual_wrist_error_m": 0.000000127315573195119,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							-0.309939384460449,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							-0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							-0.147966861724854,
+							2.07741904258728,
+							-0.576414108276367
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							-0.174698874354362,
+							2.04506850242615,
+							-0.174617171287537
+						]
+					}
+				},
+				"engine_running": true,
+				"mounted": true,
+				"odometer": 12.7820839323103,
+				"position": [
+					6.2974681854248,
+					-0.0250715631991625,
+					-0.636108815670013
+				],
+				"speed": 5.50002247095108,
+				"steering_wheel_angle": 0.0,
+				"version": 1,
+				"yaw": 1.15591514110565
+			},
+			"step": "exit-rejected-while-moving",
+			"wheel_total_rad": {
+				"wheel_FL": 22.7439215877408,
+				"wheel_FR": 22.7439215877408,
+				"wheel_RL": 15.7803505337165,
+				"wheel_RR": 15.7803505337165
+			}
+		},
+		{
+			"collisions": 0,
+			"state": {
+				"driver_contact": {
+					"L": {
+						"actual_ankle_error_m": 0.000000337174782316652,
+						"actual_wrist_error_m": 0.00000158127932081698,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							0.252326488494873,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							0.164015769958496,
+							2.06708860397339,
+							-0.557870864868164
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							0.176830694079399,
+							2.04380488395691,
+							-0.174812942743301
+						]
+					},
+					"R": {
+						"actual_ankle_error_m": 0.000000337174782316652,
+						"actual_wrist_error_m": 0.000000672040698646015,
+						"ankle_reach_error_m": 0.0000000298023223876953,
+						"ankle_target": [
+							-0.309939384460449,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							-0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							-0.14786958694458,
+							2.0771222114563,
+							-0.583765029907227
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							-0.174751475453377,
+							2.04494833946228,
+							-0.174630209803581
+						]
+					}
+				},
+				"engine_running": true,
+				"mounted": true,
+				"odometer": 17.3902130019851,
+				"position": [
+					10.5146636962891,
+					-0.0240561366081238,
+					1.2213397026062
+				],
+				"speed": 0.0,
+				"steering_wheel_angle": 0.0,
+				"version": 1,
+				"yaw": 1.15591514110565
+			},
+			"step": "brake-to-stop",
+			"wheel_total_rad": {
+				"wheel_FL": 30.9434395053115,
+				"wheel_FR": 30.9434395053115,
+				"wheel_RL": 21.4693987678828,
+				"wheel_RR": 21.4693987678828
+			}
+		},
+		{
+			"collisions": 0,
+			"state": {
+				"driver_contact": {
+					"L": {
+						"actual_ankle_error_m": 0.000000238418579101563,
+						"actual_wrist_error_m": 0.000000238883785641519,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							0.252326726913452,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							0.164016008377075,
+							2.06713008880615,
+							-0.558517456054688
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							0.176833853125572,
+							2.04380512237549,
+							-0.174813032150269
+						]
+					},
+					"R": {
+						"actual_ankle_error_m": 0.000000337174782316652,
+						"actual_wrist_error_m": 0.000000741622898203786,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							-0.30993914604187,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							-0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							-0.147937774658203,
+							2.07701778411865,
+							-0.584353446960449
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							-0.17476586997509,
+							2.04492783546448,
+							-0.174632757902145
+						]
+					}
+				},
+				"engine_running": true,
+				"mounted": true,
+				"odometer": 18.9095868472941,
+				"position": [
+					9.12418746948242,
+					-0.0240585375577211,
+					0.60890793800354
+				],
+				"speed": 0.0,
+				"steering_wheel_angle": 0.0,
+				"version": 1,
+				"yaw": 1.15591514110565
+			},
+			"step": "reverse-and-stop",
+			"wheel_total_rad": {
+				"wheel_FL": 28.2399273250464,
+				"wheel_FR": 28.2399273250464,
+				"wheel_RL": 19.593628588489,
+				"wheel_RR": 19.593628588489
+			}
+		},
+		{
+			"collisions": 0,
+			"state": {
+				"driver_contact": {
+					"L": {
+						"actual_ankle_error_m": 0.0000000842936955791629,
+						"actual_wrist_error_m": 0.0000000942432194506182,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							0.252326607704163,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							0.164015308022499,
+							2.06682872772217,
+							-0.554293811321259
+						],
+						"wrist_reach_error_m": 0.0000000298023223876953,
+						"wrist_target": [
+							0.176813170313835,
+							2.04379868507385,
+							-0.174812734127045
+						]
+					},
+					"R": {
+						"actual_ankle_error_m": 0.0000000842936955791629,
+						"actual_wrist_error_m": 0.0000000421468477895814,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							-0.309939473867416,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							-0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							-0.148020297288895,
+							2.07720375061035,
+							-0.579799175262451
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							-0.174736708402634,
+							2.04500198364258,
+							-0.174624979496002
+						]
+					}
+				},
+				"engine_running": true,
+				"mounted": true,
+				"odometer": 18.9095868472941,
+				"position": [
+					0.0,
+					-0.0246562510728836,
+					0.0
+				],
+				"speed": 0.0,
+				"steering_wheel_angle": 0.0,
+				"version": 1,
+				"yaw": 0.0
+			},
+			"step": "barrier-setup-only",
+			"wheel_total_rad": {
+				"wheel_FL": 28.2399273250464,
+				"wheel_FR": 28.2399273250464,
+				"wheel_RL": 19.593628588489,
+				"wheel_RR": 19.593628588489
+			}
+		},
+		{
+			"collisions": 38,
+			"state": {
+				"driver_contact": {
+					"L": {
+						"actual_ankle_error_m": 0.0000000596046447753906,
+						"actual_wrist_error_m": 0.00000020914775689107,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							0.252326607704163,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							0.164015620946884,
+							2.0669994354248,
+							-0.556570291519165
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							0.176824361085892,
+							2.04380345344543,
+							-0.174812823534012
+						]
+					},
+					"R": {
+						"actual_ankle_error_m": 0.000000245756240246919,
+						"actual_wrist_error_m": 0.000000257233921274747,
+						"ankle_reach_error_m": 0.0,
+						"ankle_target": [
+							-0.309939473867416,
+							1.30999994277954,
+							-0.259999990463257
+						],
+						"rim": [
+							-0.179000005125999,
+							2.0398633480072,
+							-0.109968833625317
+						],
+						"shoulder": [
+							-0.147879987955093,
+							2.07719755172729,
+							-0.582382917404175
+						],
+						"wrist_reach_error_m": 0.0,
+						"wrist_target": [
+							-0.174740642309189,
+							2.04497313499451,
+							-0.174627527594566
+						]
+					}
+				},
+				"engine_running": true,
+				"mounted": true,
+				"odometer": 22.528630674351,
+				"position": [
+					0.0,
+					-0.0249575525522232,
+					3.61904382705688
+				],
+				"speed": 0.0,
+				"steering_wheel_angle": 0.0,
+				"version": 1,
+				"yaw": 0.0
+			},
+			"step": "physical-barrier-no-false-wheel-spin",
+			"wheel_total_rad": {
+				"wheel_FL": 34.6795070884928,
+				"wheel_FR": 34.6795070884928,
+				"wheel_RL": 24.0615839305346,
+				"wheel_RR": 24.0615839305346
+			}
+		},
+		{
+			"collisions": 38,
+			"state": {
+				"driver_contact": {},
+				"engine_running": false,
+				"mounted": false,
+				"odometer": 22.528630674351,
+				"position": [
+					0.0,
+					-0.0249575525522232,
+					3.61904382705688
+				],
+				"speed": 0.0,
+				"steering_wheel_angle": 0.0,
+				"version": 1,
+				"yaw": 0.0
+			},
+			"step": "actual-E-safe-exit",
+			"wheel_total_rad": {
+				"wheel_FL": 34.6795070884928,
+				"wheel_FR": 34.6795070884928,
+				"wheel_RL": 24.0615839305346,
+				"wheel_RR": 24.0615839305346
+			}
+		}
+	],
+	"barrier_z": 3.61904382705688,
+	"blocked_wheel_spin_rad": 0.0,
+	"engine_audio_off": {
+		"frames": 33792,
+		"peak_dbfs": -120.0,
+		"rms_dbfs": -120.0
+	},
+	"engine_audio_on": {
+		"frames": 148480,
+		"peak_dbfs": -36.173454734881,
+		"rms_dbfs": -48.3619496871478
+	},
+	"limitations": "Kinematic bicycle controller, not a suspension/differential/terrain traction simulator. Separate nonproduction candidate; Android unqualified.",
+	"rendered": true,
+	"source_front_radius_m": 0.562,
+	"source_rear_radius_m": 0.81,
+	"views": {
+		"barrier-third-person": {
+			"fps_mean": 59.9645010153989,
+			"height": 720,
+			"primitives": 111120,
+			"width": 1280
+		},
+		"driver-first-person": {
+			"fps_mean": 60.1142170123234,
+			"height": 720,
+			"primitives": 96384,
+			"width": 1280
+		},
+		"exited-first-person": {
+			"fps_mean": 59.9545544477286,
+			"height": 720,
+			"primitives": 56132,
+			"width": 1280
+		},
+		"mounted-third-person": {
+			"fps_mean": 60.1853709425029,
+			"height": 720,
+			"primitives": 90408,
+			"width": 1280
+		},
+		"seated-side-cab": {
+			"fps_mean": 60.0092414231792,
+			"height": 720,
+			"primitives": 127616,
+			"width": 1280
+		}
+	},
+	"wheelbase_m": 2.4
+}

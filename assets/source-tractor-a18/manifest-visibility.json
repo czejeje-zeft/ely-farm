@@ -1,0 +1,11 @@
+{
+  "artifact": "farmer-seated-visibility-split.glb",
+  "sha256": "87d185e005100bc4a4d9077b3ada62c9621678fbc570434c64facc9125a8db05",
+  "source_sha256": "4035b99e8b0b18b91c98e2dcbb08ec72cf27e5ba61227c3fc4e8b15efe1fa995",
+  "source": "verified CC0 MakeHuman and Quaternius seated derivative",
+  "before_triangles": 28600,
+  "arms_triangles": 7868,
+  "body_triangles": 20732,
+  "skin_joint_count": 163,
+  "method": "Split actual existing skin/workwear triangles by arm joint influence; same skin, texture, normals and animation; no removed or duplicated triangles."
+}

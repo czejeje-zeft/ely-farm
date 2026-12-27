@@ -195,13 +195,15 @@ func update_interaction()->void:
 	set_focus_interactable(hit_interactable())
 	if pending_interact or Input.is_action_just_pressed("interact"):
 		pending_interact=false
-		if is_instance_valid(focused_interactable):
-			if not focused_interactable.toggle(global_position):
-				interaction_result.emit(focused_interactable.last_message)
+		var target:=focused_interactable
+		if is_instance_valid(target):
+			if not target.toggle(global_position):
+				interaction_result.emit(target.last_message)
 			else:
-				if human_candidate:play_human_action(focused_interactable.interaction_animation())
-				if is_instance_valid(sfx):sfx.play_at(focused_interactable.interaction_audio(),focused_interactable.global_position+Vector3.UP*.30,-12)
-			set_focus_interactable(focused_interactable)
+				# Mounting can disable control and clear focus inside toggle().
+				if control_enabled and human_candidate:play_human_action(target.interaction_animation())
+				if is_instance_valid(sfx):sfx.play_at(target.interaction_audio(),target.global_position+Vector3.UP*.30,-12)
+			if control_enabled:set_focus_interactable(target)
 
 
 func setup_human_candidate(body:MeshInstance3D,face:MeshInstance3D)->void:
