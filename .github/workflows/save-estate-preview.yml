@@ -1,0 +1,45 @@
+name: Save estate preview gallery
+on:
+  push:
+    paths:
+      - '.github/workflows/save-estate-preview.yml'
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: '52095436034'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: qa/live-preview
+          merge-multiple: true
+      - name: Verify captures and create mobile-friendly gallery
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('qa/live-preview')
+          views=['estate','house','feed','energy','garden']
+          for v in views:
+              assert (p/(v+'.png')).stat().st_size>1000
+              d=json.loads((p/(v+'.json')).read_text())
+              assert not d.get('error') and not d['errors'] and not d['failedRequests']
+              assert d['frame']['glError']==0
+          labels={'estate':'Seluruh estate (overview)','house':'Rumah V9','feed':'Feed bank dan jerami','energy':'Solar rack','garden':'Greenhouse'}
+          lines=['# Screenshot WebGL aktual','', 'Diambil dari program asli dalam [GitHub Actions run 52095436034](https://github.com/czejeje-zeft/ely-farm/actions/runs/52095436034). Chromium SwiftShader 640 × 480, satu frame per pandangan; bukan foto lokasi, bukan uji Android atau sertifikasi hyperrealism.','']
+          for v in views:
+              lines.extend(['## '+labels[v], '!['+labels[v]+']('+v+'.png)', '[Laporan pemeriksaan]('+v+'.json)', ''])
+          (p/'README.md').write_text('\n'.join(lines))
+          PY
+      - name: Commit verified screenshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add qa/live-preview
+          git diff --cached --quiet || git commit -m "Save five actual estate WebGL screenshots"
+          git push origin main
