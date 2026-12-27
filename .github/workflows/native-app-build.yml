@@ -71,6 +71,10 @@ jobs:
           grep -q 'WORKSHOP_A17_ROUTE_OK' "$RUNNER_TEMP/workshop-route.txt"
           timeout 180 "$godot" --headless --path native res://tractor_a18_lab.tscn -- --tractor-smoke | tee "$RUNNER_TEMP/tractor-route.txt"
           grep -q 'TRACTOR_A18_DRIVE_OK' "$RUNNER_TEMP/tractor-route.txt"
+          timeout 180 "$godot" --headless --path native --script res://test_feedbank_a19_ledger.gd | tee "$RUNNER_TEMP/feedbank-ledger.txt"
+          grep -q 'FEEDBANK_A19_CONSERVATION_OK' "$RUNNER_TEMP/feedbank-ledger.txt"
+          timeout 180 "$godot" --headless --path native res://feedbank_a19_lab.tscn | tee "$RUNNER_TEMP/feedbank-route.txt"
+          grep -q 'FEEDBANK_A19_ROUTE_OK' "$RUNNER_TEMP/feedbank-route.txt"
           python tools/check-quality-gate.py
       - name: Export native Windows application
         shell: bash

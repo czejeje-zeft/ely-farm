@@ -1,0 +1,28 @@
+{
+  "source_models": 9,
+  "renders": 18,
+  "reviewed": true,
+  "visual_gate": "FAIL",
+  "per_asset": {
+    "sack": {
+      "review": "Woven photo material convincing at macro, original folded ends and seams improve silhouette; repeated shape and compressed uniform stack still artificial.",
+      "decision": "isolated candidate only"
+    },
+    "straw-bale": {
+      "review": "Actual thin fibers, ties, compressed edges; reed roof PBR proxy has bands, visible tie clearance and LOD2 lacks fine fibres. Not a scanned bale.",
+      "decision": "do not promote; revise for hay shed"
+    },
+    "pallet": {
+      "review": "PBR wood, distinct boards, spacers, nail geometry; grain repetition and uniform fresh wood obvious.",
+      "decision": "isolated candidate only"
+    }
+  },
+  "scene_review": "Six enclosed material cells, hopper base/legs, separate rice/maize, paired pallet layout and real control labels improved after first pass. Still synthetic clean industrial panels, flat ceiling illumination, simplistic outdoor ground and stock sack repetition. Roof/side panel shading and world context must improve.",
+  "fps_short_ranges": [
+    28.8050927403965,
+    48.9313594966594
+  ],
+  "device": "Intel UHD, actual Godot Compatibility render 1280x720, not Android",
+  "conservation": "600 randomized transfers 140 accepted, 460 rejected, conserved all 4 commodity sums; actual GUI/E 16 events and disk restore; sample stocks not harvest prediction",
+  "open": "Dry-straw barn and nine silage compartments not yet physically represented (ledger only), real mill/farm transfer not yet connected."
+}

@@ -1,0 +1,337 @@
+{
+	"canonical": [
+		175,
+		132,
+		10,
+		20
+	],
+	"closed_shutter_collision": true,
+	"disk_restore": true,
+	"events": [
+		{
+			"physics_frames": 15,
+			"pos": [
+				-0.000000996721155388514,
+				0.000836316321510822,
+				10.8832416534424
+			],
+			"walk": "shutter approach"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "@Node3D@62",
+			"state": {
+				"open": true,
+				"version": 1
+			}
+		},
+		{
+			"physics_frames": 57,
+			"pos": [
+				-0.00000000000546957834926531,
+				0.140830710530281,
+				8.74861717224121
+			],
+			"walk": "entry"
+		},
+		{
+			"physics_frames": 142,
+			"pos": [
+				-0.000000000000140935169350848,
+				0.140835240483284,
+				3.18028163909912
+			],
+			"walk": "central aisle"
+		},
+		{
+			"physics_frames": 22,
+			"pos": [
+				-0.757229328155518,
+				0.14083394408226,
+				3.01694703102112
+			],
+			"walk": "rice three deposit"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "rice-3_Deposit",
+			"state": {
+				"bin": "rice-3",
+				"deposit": true,
+				"kg": 8025,
+				"total": {
+					"dry_straw": 18000,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 42000
+				}
+			}
+		},
+		{
+			"physics_frames": 24,
+			"pos": [
+				-0.881391942501068,
+				0.140808910131454,
+				2.17451000213623
+			],
+			"walk": "rice three withdrawal"
+		},
+		{
+			"actual_E": false,
+			"actual_button_queue": true,
+			"interaction": "rice-3_Withdraw",
+			"state": {
+				"bin": "rice-3",
+				"deposit": false,
+				"kg": 8000,
+				"total": {
+					"dry_straw": 18000,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 42000
+				}
+			}
+		},
+		{
+			"physics_frames": 21,
+			"pos": [
+				-0.159209251403809,
+				0.140835627913475,
+				2.05297207832336
+			],
+			"walk": "return aisle"
+		},
+		{
+			"physics_frames": 81,
+			"pos": [
+				0.851596474647522,
+				0.140835225582123,
+				-0.923638582229614
+			],
+			"walk": "maize two deposit"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "maize-2_Deposit",
+			"state": {
+				"bin": "maize-2",
+				"deposit": true,
+				"kg": 10025,
+				"total": {
+					"dry_straw": 18000,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 42000
+				}
+			}
+		},
+		{
+			"physics_frames": 27,
+			"pos": [
+				0.894538402557373,
+				0.14082895219326,
+				-1.89131951332092
+			],
+			"walk": "maize two withdrawal"
+		},
+		{
+			"actual_E": false,
+			"actual_button_queue": true,
+			"interaction": "maize-2_Withdraw",
+			"state": {
+				"bin": "maize-2",
+				"deposit": false,
+				"kg": 10000,
+				"total": {
+					"dry_straw": 18000,
+					"maize": 34000,
+					"rice": 39500,
+					"wet_silage": 42000
+				}
+			}
+		},
+		{
+			"physics_frames": 22,
+			"pos": [
+				0.132072180509567,
+				0.140835657715797,
+				-2.01199579238892
+			],
+			"walk": "rear aisle"
+		},
+		{
+			"physics_frames": 267,
+			"pos": [
+				0.00176369189284742,
+				0.140830725431442,
+				8.55544662475586
+			],
+			"walk": "exit aisle"
+		},
+		{
+			"physics_frames": 63,
+			"pos": [
+				0.0000891947638592683,
+				0.00083484553033486,
+				10.9654331207275
+			],
+			"walk": "exit exterior"
+		}
+	],
+	"limitations": "Nominal capacity and finite mass-accounting game mechanics only; no real storage engineering or ration calculation, no actual delivery truck or mill integration.",
+	"placements": [
+		{
+			"center": [
+				-3.37,
+				-5.65
+			],
+			"dimensions_m": [
+				2.38,
+				3.15,
+				3.85
+			],
+			"nominal_capacity_kg": 20000,
+			"store": "rice-1"
+		},
+		{
+			"center": [
+				3.37,
+				-5.65
+			],
+			"dimensions_m": [
+				2.38,
+				3.15,
+				3.85
+			],
+			"nominal_capacity_kg": 20000,
+			"store": "maize-1"
+		},
+		{
+			"center": [
+				-3.37,
+				-1.55
+			],
+			"dimensions_m": [
+				2.38,
+				3.15,
+				3.85
+			],
+			"nominal_capacity_kg": 20000,
+			"store": "rice-2"
+		},
+		{
+			"center": [
+				3.37,
+				-1.55
+			],
+			"dimensions_m": [
+				2.38,
+				3.15,
+				3.85
+			],
+			"nominal_capacity_kg": 20000,
+			"store": "maize-2"
+		},
+		{
+			"center": [
+				-3.37,
+				2.55
+			],
+			"dimensions_m": [
+				2.38,
+				3.15,
+				3.85
+			],
+			"nominal_capacity_kg": 20000,
+			"store": "rice-3"
+		},
+		{
+			"center": [
+				3.37,
+				2.55
+			],
+			"dimensions_m": [
+				2.38,
+				3.15,
+				3.85
+			],
+			"nominal_capacity_kg": 20000,
+			"store": "maize-3"
+		},
+		{
+			"capacity_kg": 2000,
+			"center": [
+				-3.40000009536743,
+				7.15000009536743
+			],
+			"pallets": 2,
+			"staging": "receive-rice",
+			"visual_bags_max": 80
+		},
+		{
+			"capacity_kg": 1000,
+			"center": [
+				-3.40000009536743,
+				8.81999969482422
+			],
+			"pallets": 1,
+			"staging": "out-rice",
+			"visual_bags_max": 40
+		},
+		{
+			"capacity_kg": 2000,
+			"center": [
+				3.40000009536743,
+				7.15000009536743
+			],
+			"pallets": 2,
+			"staging": "receive-maize",
+			"visual_bags_max": 80
+		},
+		{
+			"capacity_kg": 1000,
+			"center": [
+				3.40000009536743,
+				8.81999969482422
+			],
+			"pallets": 1,
+			"staging": "out-maize",
+			"visual_bags_max": 40
+		}
+	],
+	"rendered": false,
+	"sample_stocks": {
+		"masses": {
+			"hay-bank": 18000,
+			"maize-1": 16000,
+			"maize-2": 10000,
+			"maize-3": 7000,
+			"out-maize": 25,
+			"out-rice": 25,
+			"receive-maize": 975,
+			"receive-rice": 975,
+			"rice-1": 12500,
+			"rice-2": 18000,
+			"rice-3": 8000,
+			"silage-1": 7000,
+			"silage-2": 7000,
+			"silage-3": 7000,
+			"silage-4": 7000,
+			"silage-5": 7000,
+			"silage-6": 7000,
+			"silage-7": 0,
+			"silage-8": 0,
+			"silage-9": 0
+		},
+		"totals": {
+			"dry_straw": 18000,
+			"maize": 34000,
+			"rice": 39500,
+			"wet_silage": 42000
+		},
+		"version": 1
+	}
+}

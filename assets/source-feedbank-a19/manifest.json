@@ -1,0 +1,133 @@
+{
+  "files": [
+    {
+      "asset": "feed-material",
+      "file": "hessian_230-ao.jpg",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/hessian_230",
+      "sha256": "f448f2a4996d4b81c242c2b541d5d1502aff25084109fb51883e0042012a3eec",
+      "note": "Previously verified against official Poly Haven download MD5/length; photograph reed thatch is a straw surface approximation, not harvested straw scan."
+    },
+    {
+      "asset": "feed-material",
+      "file": "hessian_230-diffuse.jpg",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/hessian_230",
+      "sha256": "ef9ac1a0129b6d0f44b6d5beb68db7be7a0adf11e09fe52fd2cdc9370b27d4ba",
+      "note": "Previously verified against official Poly Haven download MD5/length; photograph reed thatch is a straw surface approximation, not harvested straw scan."
+    },
+    {
+      "asset": "feed-material",
+      "file": "hessian_230-nor_gl.jpg",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/hessian_230",
+      "sha256": "6d5a6d23c880dbaae98477ed33dbd5d7c0eeda910a39319aec2d0014892974aa",
+      "note": "Previously verified against official Poly Haven download MD5/length; photograph reed thatch is a straw surface approximation, not harvested straw scan."
+    },
+    {
+      "asset": "feed-material",
+      "file": "hessian_230-rough.jpg",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/hessian_230",
+      "sha256": "469ea3c219147ba83d7a650d7769cc43f25b5e3d8ea8ae4e5e89e7226a32658a",
+      "note": "Previously verified against official Poly Haven download MD5/length; photograph reed thatch is a straw surface approximation, not harvested straw scan."
+    },
+    {
+      "asset": "feed-material",
+      "file": "reed_roof_03-ao.jpg",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/reed_roof_03",
+      "sha256": "5facf135d6b488e13b63e4cc075d6f5551c1419dcb953aa5c7bf65ae309f59c4",
+      "note": "Previously verified against official Poly Haven download MD5/length; photograph reed thatch is a straw surface approximation, not harvested straw scan."
+    },
+    {
+      "asset": "feed-material",
+      "file": "reed_roof_03-diffuse.jpg",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/reed_roof_03",
+      "sha256": "be5e3d941b4c46215a2198f8b641df820b198afc6790149394299ec3c5e8d98d",
+      "note": "Previously verified against official Poly Haven download MD5/length; photograph reed thatch is a straw surface approximation, not harvested straw scan."
+    },
+    {
+      "asset": "feed-material",
+      "file": "reed_roof_03-nor_gl.jpg",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/reed_roof_03",
+      "sha256": "802cf73fbff64f2f974dff7aee850430fc4a3fc547fdb111052e4a69748dadaf",
+      "note": "Previously verified against official Poly Haven download MD5/length; photograph reed thatch is a straw surface approximation, not harvested straw scan."
+    },
+    {
+      "asset": "feed-material",
+      "file": "reed_roof_03-rough.jpg",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/reed_roof_03",
+      "sha256": "a0b7d4ab71d5c2c881dd0821a392ec3c52cc15ad68112a9bbe107f952628dac6",
+      "note": "Previously verified against official Poly Haven download MD5/length; photograph reed thatch is a straw surface approximation, not harvested straw scan."
+    },
+    {
+      "asset": "sack",
+      "file": "sack-lod0.glb",
+      "triangles": 9792,
+      "sha256": "280cb8ee54306e02c54329d7a6d50caf67fd85d66d999b04d0dce8688db67399",
+      "source": "Original geometry and verified CC0 photographed materials; reed roof is a straw approximation, not a bale scan."
+    },
+    {
+      "asset": "sack",
+      "file": "sack-lod1.glb",
+      "triangles": 3216,
+      "sha256": "e944e6d68b7c99ceaa22d0aabd57c6e74b42be48bc174a3bfec08b695d682f74",
+      "source": "Original geometry and verified CC0 photographed materials; reed roof is a straw approximation, not a bale scan."
+    },
+    {
+      "asset": "sack",
+      "file": "sack-lod2.glb",
+      "triangles": 804,
+      "sha256": "b3e2f3f4bbeab3c705e5a69c0d21adde23e21d555dda9cd37893b539e5cf9db9",
+      "source": "Original geometry and verified CC0 photographed materials; reed roof is a straw approximation, not a bale scan."
+    },
+    {
+      "asset": "straw-bale",
+      "file": "straw-bale-lod0.glb",
+      "triangles": 40320,
+      "sha256": "cefcc59a5e459e0f7b26f77e40a437073cb2038840eb3f0c2bf8756700255017",
+      "source": "Original geometry and verified CC0 photographed materials; reed roof is a straw approximation, not a bale scan."
+    },
+    {
+      "asset": "straw-bale",
+      "file": "straw-bale-lod1.glb",
+      "triangles": 8072,
+      "sha256": "547ed5843e62c8d716d910bf61928b390bab9b5278b806cc87bd22adecc6a4e1",
+      "source": "Original geometry and verified CC0 photographed materials; reed roof is a straw approximation, not a bale scan."
+    },
+    {
+      "asset": "straw-bale",
+      "file": "straw-bale-lod2.glb",
+      "triangles": 1580,
+      "sha256": "4ac9b8e08c5e336011ad0583472f87ab2dc4a5ba4536adf86308424648aa484f",
+      "source": "Original geometry and verified CC0 photographed materials; reed roof is a straw approximation, not a bale scan."
+    },
+    {
+      "asset": "pallet",
+      "file": "pallet-lod0.glb",
+      "triangles": 9000,
+      "sha256": "039c47a408c3a402178e8ef678af3163377a40e9bd2d63555fd1f958bd810472",
+      "source": "Original geometry and verified CC0 photographed materials; reed roof is a straw approximation, not a bale scan."
+    },
+    {
+      "asset": "pallet",
+      "file": "pallet-lod1.glb",
+      "triangles": 2520,
+      "sha256": "ff0b8e398d65be1f37ed5616fe074ed6da289cac9a4002fb5fd57e6725ed394c",
+      "source": "Original geometry and verified CC0 photographed materials; reed roof is a straw approximation, not a bale scan."
+    },
+    {
+      "asset": "pallet",
+      "file": "pallet-lod2.glb",
+      "triangles": 960,
+      "sha256": "865946619250d7a55f9ae5fcb119622f53f91492f0b3017b8e54bee36b50a626",
+      "source": "Original geometry and verified CC0 photographed materials; reed roof is a straw approximation, not a bale scan."
+    }
+  ],
+  "photos": [],
+  "deferred": "Wikimedia source returned 429; source photo not acquired, do not claim it."
+}

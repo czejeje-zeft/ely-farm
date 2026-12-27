@@ -491,4 +491,13 @@ if (seat18/'manifest-visibility.json').exists():
     target=out/'tractor-a18';target.mkdir(exist_ok=True);copy_changed(src,target/src.name)
     copy_changed(seat18/'manifest-visibility.json',target/'manifest-visibility.json')
 
+# A19 feed-bank specimen gate; separately hash-verified models.
+feed19=root/'assets/source-feedbank-a19'
+if (feed19/'manifest.json').exists():
+    info=json.loads((feed19/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'feedbank-a19';target.mkdir(exist_ok=True)
+    for item in info['files']:
+        src=feed19/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        copy_changed(src,target/src.name)
+    copy_changed(feed19/'manifest.json',target/'manifest.json')
 print("NATIVE_STAGE_CHANGED",staging_stats)

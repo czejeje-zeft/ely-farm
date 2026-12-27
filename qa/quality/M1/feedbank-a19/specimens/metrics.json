@@ -1,0 +1,218 @@
+{
+	"pallet-lod0-macro.png": {
+		"bounds_m": [
+			1.20000004768372,
+			0.177000001072884,
+			0.800000011920929
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 36010,
+		"triangle_source": 9000.0,
+		"width": 1024
+	},
+	"pallet-lod0-three-quarter.png": {
+		"bounds_m": [
+			1.20000004768372,
+			0.177000001072884,
+			0.800000011920929
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 27010,
+		"triangle_source": 9000.0,
+		"width": 1024
+	},
+	"pallet-lod1-macro.png": {
+		"bounds_m": [
+			1.20000004768372,
+			0.177000001072884,
+			0.800000011920929
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 10090,
+		"triangle_source": 2520.0,
+		"width": 1024
+	},
+	"pallet-lod1-three-quarter.png": {
+		"bounds_m": [
+			1.20000004768372,
+			0.177000001072884,
+			0.800000011920929
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 7570,
+		"triangle_source": 2520.0,
+		"width": 1024
+	},
+	"pallet-lod2-macro.png": {
+		"bounds_m": [
+			1.20000004768372,
+			0.174999997019768,
+			0.800000011920929
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 3850,
+		"triangle_source": 960.0,
+		"width": 1024
+	},
+	"pallet-lod2-three-quarter.png": {
+		"bounds_m": [
+			1.20000004768372,
+			0.174999997019768,
+			0.800000011920929
+		],
+		"height": 768,
+		"materials": 1,
+		"native_rendered_primitives": 2890,
+		"triangle_source": 960.0,
+		"width": 1024
+	},
+	"sack-lod0-macro.png": {
+		"bounds_m": [
+			0.665308654308319,
+			0.232331246137619,
+			0.401120364665985
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 39178,
+		"triangle_source": 9792.0,
+		"width": 1024
+	},
+	"sack-lod0-three-quarter.png": {
+		"bounds_m": [
+			0.665308654308319,
+			0.232331246137619,
+			0.401120364665985
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 29386,
+		"triangle_source": 9792.0,
+		"width": 1024
+	},
+	"sack-lod1-macro.png": {
+		"bounds_m": [
+			0.665130019187927,
+			0.227821722626686,
+			0.401243358850479
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 12874,
+		"triangle_source": 3216.0,
+		"width": 1024
+	},
+	"sack-lod1-three-quarter.png": {
+		"bounds_m": [
+			0.665130019187927,
+			0.227821722626686,
+			0.401243358850479
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 9658,
+		"triangle_source": 3216.0,
+		"width": 1024
+	},
+	"sack-lod2-macro.png": {
+		"bounds_m": [
+			0.664526104927063,
+			0.226133033633232,
+			0.399616479873657
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 3226,
+		"triangle_source": 804.0,
+		"width": 1024
+	},
+	"sack-lod2-three-quarter.png": {
+		"bounds_m": [
+			0.664526104927063,
+			0.226133033633232,
+			0.399616479873657
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 2422,
+		"triangle_source": 804.0,
+		"width": 1024
+	},
+	"straw-bale-lod0-macro.png": {
+		"bounds_m": [
+			1.63211584091187,
+			0.72839230298996,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 3,
+		"native_rendered_primitives": 161290,
+		"triangle_source": 40320.0,
+		"width": 1024
+	},
+	"straw-bale-lod0-three-quarter.png": {
+		"bounds_m": [
+			1.63211584091187,
+			0.72839230298996,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 3,
+		"native_rendered_primitives": 80648,
+		"triangle_source": 40320.0,
+		"width": 1024
+	},
+	"straw-bale-lod1-macro.png": {
+		"bounds_m": [
+			1.62968993186951,
+			0.730000019073486,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 3,
+		"native_rendered_primitives": 32298,
+		"triangle_source": 8072.0,
+		"width": 1024
+	},
+	"straw-bale-lod1-three-quarter.png": {
+		"bounds_m": [
+			1.62968993186951,
+			0.730000019073486,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 3,
+		"native_rendered_primitives": 16152,
+		"triangle_source": 8072.0,
+		"width": 1024
+	},
+	"straw-bale-lod2-macro.png": {
+		"bounds_m": [
+			1.61360263824463,
+			0.730000019073486,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 6330,
+		"triangle_source": 1580.0,
+		"width": 1024
+	},
+	"straw-bale-lod2-three-quarter.png": {
+		"bounds_m": [
+			1.61360263824463,
+			0.730000019073486,
+			1.21800005435944
+		],
+		"height": 768,
+		"materials": 2,
+		"native_rendered_primitives": 3168,
+		"triangle_source": 1580.0,
+		"width": 1024
+	}
+}
