@@ -207,7 +207,24 @@
     "target_s": 20.0,
     "tree_lod_transitions": 37
   },
-  "sustained_600s": "pending actual 600-second native desktop-proxy test; rehearsal was only 20s; do not treat as 600s qualification.",
+  "sustained_600s": {
+    "status": "PASS_DESKTOP_PROXY_ROUTE_ONLY",
+    "actual_sustained_s": 600.905771,
+    "median_fps": 40.0641025641026,
+    "p95_frame_ms": 32.453,
+    "mean_fps": 38.8946171765269,
+    "frame_count": 23372,
+    "distance_m": 1370.46570682386,
+    "loops": 69,
+    "actual_door_E": true,
+    "tree_lod_transitions": 707,
+    "profile": "Native Godot Compatibility on connected Windows Intel UHD computer, 1280x576 output, 0.80 internal scale and two shadow cascades, no physical Android qualification",
+    "engine_static_memory_start_sample": 88431516,
+    "engine_static_memory_final": 90053556,
+    "engine_static_memory_note": "Godot engine-reported static memory only; does not represent total system or GPU memory. Logging overhead included.",
+    "gate_scope": "Desktop proxy performance sub-check passes median >=30 and p95 <=40 over >=600 real seconds. Does not certify high detail, Android, 10 ha or visual acceptance.",
+    "visual_issue_observed": "Actual first-person return view shows one tree trunk encroaching on the far end of the slate path, fix A26 true root anchor and measured clearance. Dense grass visually improved; remaining far trees look artificial."
+  },
   "limitations": [
     "still not hyperreal (sparse canopy, low-detail distant cards, stylized house/ground)",
     "Eco unscaled below target, optional mobile scale reaches around 30 FPS in short wide views but not all and softens image",
@@ -222,5 +239,5 @@
     "motion_temporal_stability": 6,
     "platform_fidelity_performance": 5
   },
-  "next": "Complete 600-second actual input-driven native desktop-proxy sustained test before next candidate; A26 use genuinely dense coastal source tree models, canopy/forest placement and real near/far composition. Preserve visual and physical route, avoid anatomical/species claims on generic assets."
+  "next": "A26 dense real coastal canopy and root-based path clearance; sustained desktop proxy performance sub-check passed. Full visual/device gate not passed."
 }

@@ -1,0 +1,92 @@
+[
+  {
+    "original": "capture-060.png",
+    "sha256": "1cee29a2b79da70fe891ef5df388004ce659c7dae1cfd12201c28a0835237d7c",
+    "jpeg": "capture-060.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "capture-120.png",
+    "sha256": "dc0dff183026a306ce9d7e8b26bad3147c11938bf19b300c1d2cde5eaa53d1d1",
+    "jpeg": "capture-120.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "capture-180.png",
+    "sha256": "efd305d6e4a090481d7700eca8085165a154b5023ed1ef864fa40790399fbec0",
+    "jpeg": "capture-180.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "capture-240.png",
+    "sha256": "a2dc155eb92e9363270cce118636f0d52643a463df15d7d90649d521109b043d",
+    "jpeg": "capture-240.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "capture-300.png",
+    "sha256": "b04f2cc20ab19b8d73813d7233240ceee5b8af0b754faaeea476d3ba4104cba6",
+    "jpeg": "capture-300.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "capture-360.png",
+    "sha256": "b4870b3b484cd359bd9a6e48f4da0b99f4176a8b9b5bb2ddae839d29d6498da5",
+    "jpeg": "capture-360.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "capture-420.png",
+    "sha256": "ca8aefccca9b842040912347a11c33b7e1420e14cb0695bfe7f01cf38af6c1ba",
+    "jpeg": "capture-420.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "capture-480.png",
+    "sha256": "b4d830d2a072ac84ac5e6acefbc11bd8a780220ae9570464ce850eb623fce81e",
+    "jpeg": "capture-480.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "capture-540.png",
+    "sha256": "585d3044b1d57135aba017f91cf69e82a31bea4516e665aa7d8d02383eac7cb3",
+    "jpeg": "capture-540.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  },
+  {
+    "original": "capture-600.png",
+    "sha256": "2a62a602186914ca7d513c05b6f8434f75e2b69184a91fc48b5a4ee975cc429d",
+    "jpeg": "capture-600.jpg",
+    "dimensions": [
+      1280,
+      576
+    ]
+  }
+]
