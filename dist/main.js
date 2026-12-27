@@ -12,15 +12,18 @@ const $=id=>document.getElementById(id), vp=$('viewport');
 const baseLoads=[];
 function trackedLoad(loader,url,onLoad){
  let finish;const done=new Promise(r=>finish=r);baseLoads.push(done);
- return loader.load(url,t=>{try{onLoad?.(t)}finally{finish(true)}},undefined,e=>{console.warn('Texture loading fallback',url);finish(false)});
+ return loader.load(url,t=>{try{onLoad?.(t)}finally{fastDirty=true;finish(true)}},undefined,e=>{console.warn('Texture loading fallback',url);finish(false)});
 }
 const mobile=innerWidth<700;
+const query=typeof location!=='undefined'?new URLSearchParams(location.search):new URLSearchParams();
+const fast=typeof location!=='undefined'&&!query.has('manual')&&query.get('quality')!=='high';
+let fastDirty=true;
 const X=x=>x-200,Z=y=>y-125;
 const scene=new THREE.Scene(); scene.background=new THREE.Color(0xcbe0e7);scene.fog=new THREE.FogExp2(0xcadce0,.0008);
 const fovFor=()=>Math.min(100,2*Math.atan(Math.tan(44*Math.PI/360)/Math.min(1,innerWidth/innerHeight))*180/Math.PI);
 const camera=new THREE.PerspectiveCamera(fovFor(),innerWidth/innerHeight,.5,2200);
 let renderer,software=false;
-try{renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});}catch(err){renderer=new SoftRenderer();software=true;$('shadowToggle').classList.add('hide');}
+try{renderer=new THREE.WebGLRenderer({antialias:!fast,powerPreference:'high-performance'});}catch(err){renderer=new SoftRenderer();software=true;$('shadowToggle').classList.add('hide');}
 // Detailed architectural GLB assets share the exact same site coordinate system.
 // The compatibility painter is explicitly schematic. Never silently mislabel it.
 let detailModels=null;
@@ -28,16 +31,17 @@ if(!software){
  try{
   const L=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   const names=['home','greenhouse','farm','cow','sheep','duck','hen','goose','turkey','tractor','banana','bamboo','palm','corn'];
-  const loaded=await Promise.all(names.map(n=>L.loadAsync('models/v5/'+n+'.glb?v=5')));
+  const loaded=await Promise.all(names.map(n=>L.loadAsync((fast?'models/preview-candidate/':'models/v5/')+n+'.glb?v=8')));
+  if(fast){for(const item of loaded)item.scene.traverse(o=>{if(!o.isMesh)return;for(const m of (Array.isArray(o.material)?o.material:[o.material]))if(m?.isMeshPhysicalMaterial){m.transmission=0;m.clearcoat=0;m.sheen=0;m.ior=1.45;m.needsUpdate=true;}});}
   detailModels=Object.fromEntries(names.map((n,i)=>[n,loaded[i].scene]));
  }catch(error){console.warn('V5 detailed models could not be loaded:',error);}
 }
 const useV5=!!detailModels;
-renderer.setPixelRatio(Math.min(devicePixelRatio,mobile?1.25:1.7)); renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05; renderer.shadowMap.enabled=!software; renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;vp.appendChild(renderer.domElement);
+renderer.setPixelRatio(fast?Math.min(devicePixelRatio,.75):Math.min(devicePixelRatio,mobile?1.25:1.7)); renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05; renderer.shadowMap.enabled=!software&&!fast; renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;vp.appendChild(renderer.domElement);
 const ambient=new THREE.HemisphereLight(0xe7f2ff,0x767047,.72);scene.add(ambient);
-const sun=new THREE.DirectionalLight(0xffefd5,3.6);sun.position.set(-220,272,-195);sun.castShadow=true;sun.shadow.camera.left=-380;sun.shadow.camera.right=380;sun.shadow.camera.top=300;sun.shadow.camera.bottom=-300;sun.shadow.camera.near=5;sun.shadow.camera.far=950;sun.shadow.mapSize.set(mobile?1536:3072,mobile?1536:3072);sun.shadow.radius=4;sun.shadow.bias=-.0005;sun.shadow.normalBias=.05;scene.add(sun,sun.target);
-if(!software){trackedLoad(new HDRLoader(),'textures/sky.hdr',t=>{t.mapping=THREE.EquirectangularReflectionMapping;scene.environment=t;scene.environmentIntensity=.95;scene.background=t;scene.backgroundBlurriness=.09;scene.backgroundIntensity=.65;renderer.shadowMap.needsUpdate=true;});}
-if(!software){for(const [x,z,y,power] of [[124.8,30.7,3.4,27],[133.2,39.1,3.4,35],[127.4,32.6,3.4,22]]){const l=new THREE.PointLight(0xffd6a0,power,8,2);l.position.set(X(x),y,Z(z));scene.add(l);}}
+const sun=new THREE.DirectionalLight(0xffefd5,3.6);sun.position.set(-220,272,-195);sun.castShadow=true;sun.shadow.camera.left=-380;sun.shadow.camera.right=380;sun.shadow.camera.top=300;sun.shadow.camera.bottom=-300;sun.shadow.camera.near=5;sun.shadow.camera.far=950;sun.shadow.mapSize.set(fast?768:mobile?1536:3072,fast?768:mobile?1536:3072);sun.shadow.radius=4;sun.shadow.bias=-.0005;sun.shadow.normalBias=.05;scene.add(sun,sun.target);
+if(!software&&!fast){trackedLoad(new HDRLoader(),'textures/sky.hdr',t=>{t.mapping=THREE.EquirectangularReflectionMapping;scene.environment=t;scene.environmentIntensity=.95;scene.background=t;scene.backgroundBlurriness=.09;scene.backgroundIntensity=.65;renderer.shadowMap.needsUpdate=true;});}
+if(!software&&!fast){for(const [x,z,y,power] of [[124.8,30.7,3.4,27],[133.2,39.1,3.4,35],[127.4,32.6,3.4,22]]){const l=new THREE.PointLight(0xffd6a0,power,8,2);l.position.set(X(x),y,Z(z));scene.add(l);}}
 const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=.09;controls.minDistance=3.8;controls.maxDistance=1050;controls.maxPolarAngle=Math.PI/2-.015;controls.target.set(12,0,0);controls.zoomSpeed=.85;controls.rotateSpeed=.65;
 const mats=new Map(), buckets=new Map(), tmp=new THREE.Object3D();
 let batchGroup='';
@@ -137,7 +141,7 @@ function building(x,z,w,d,h,wall,roof,detail=true){
 const turfMat=new THREE.MeshStandardMaterial({map:texture('lawn_v5',8),normalMap:texture('lawn_v5',8,'normal'),roughnessMap:texture('lawn_v5',8,'rough'),normalScale:new THREE.Vector2(.35,.35),roughness:.96,color:0x899b80});turfMat.userData.residentialTurf=true;
 const lawnRects=[[112,20,30,5.8],[112,26,9.8,8.8],[112,35,1.9,12],[112,47.1,5.8,12.9],[122.5,47.1,6.2,12.9],[138,20,4,29]];
 for(const [x,z,w,d] of lawnRects){const t=texture('lawn_v5').clone();t.repeat.set(w/1.5,d/1.5);t.needsUpdate=true;const m=turfMat.clone();m.map=t;for(const key of ['normalMap','roughnessMap'])if(m[key]){m[key]=m[key].clone();m[key].repeat.copy(t.repeat);m[key].needsUpdate=true;}plane(x,z,w,d,m,.075)}
-const lawnDetail=software?null:createLawnDetail(scene,lawnRects,mobile,tex);
+const lawnDetail=software?null:createLawnDetail(scene,lawnRects,mobile,tex,fast);
 let furnitureSites=[];
 if(!useV5){
 // Residence: exact L footprint, actual window openings and an open covered terrace.
@@ -282,8 +286,8 @@ function cropGeometry(type,count=1,span=1,segments=null){
  }
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(idx);g.computeVertexNormals();return g;
 }
-const cropCount=4;const cropGrass=cropGeometry('grass',cropCount,1.65),cropMaize=cropGeometry('maize',cropCount,1.65),cropBroad=cropGeometry('broad',cropCount,1.65),veg=cropGeometry('broad',2,.27);
-const nativeLOD=typeof window!=='undefined'&&!software,lowCrop=nativeLOD?[cropGeometry('grass',2,1.65,2),cropGeometry('maize',2,1.65,2),cropGeometry('broad',2,1.65,2)]:[cropGrass,cropMaize,cropBroad];
+const cropCount=fast?2:4;const cropGrass=cropGeometry('grass',cropCount,1.65),cropMaize=cropGeometry('maize',cropCount,1.65),cropBroad=cropGeometry('broad',cropCount,1.65),veg=cropGeometry('broad',2,.27);
+const nativeLOD=typeof window!=='undefined'&&!software,lowCrop=nativeLOD?(fast?[cropGeometry('grass',1,1.65,1),cropGeometry('maize',1,1.65,1),cropGeometry('broad',1,1.65,1)]:[cropGeometry('grass',2,1.65,2),cropGeometry('maize',2,1.65,2),cropGeometry('broad',2,1.65,2)]):[cropGrass,cropMaize,cropBroad];
 if(!useV5){
 const film={greenhouseFilm:true},smith=0x6c7977,ghMat=0xd0e9df;
 for(let x=70;x<110;x+=10){
@@ -414,7 +418,7 @@ if(!software){for(let i=0;i<3800;i++){let x=108+rand()*35,z=17+rand()*45;
  if((x>=121.5&&x<=137.5&&z>=25.5&&z<=44.5)||(x>=113.5&&x<=126.5&&z>=34.5&&z<=47.5&&!(x>114.5&&x<119.7&&z>41.1&&z<45.8&&!(x>118.2&&x<119.7)))||(x>=129.5&&z>=49.5)||(x>117.5&&x<122.5&&z>46&&z<54))continue;
  rand();rand(); /* preserve seeded downstream placements; replaced by dense curved lawn blades */}}
 // GPU instance tufts are synchronized to the Rev07 cultivable-cell raster.
-{for(const [x,z,kind,spacing,rot] of plantRows){const grass=kind==='grass'||kind==='solarforage'||kind==='sela_feed',maize=kind==='feedcrop';const col=maize?0xc1de9c:grass?0xa5d891:0xb8dda1,geo=maize?lowCrop[1]:grass?lowCrop[0]:lowCrop[2];batch(geo,col,x,.08,z,spacing,maize?1.30:grass?.56:.75,spacing,[0,maize?0:rot,0],{kind:'cropLeaf'});}
+{let rowIndex=0;for(const [x,z,kind,spacing,rot] of plantRows){if(fast&&(rowIndex++%4)!==0)continue;const grass=kind==='grass'||kind==='solarforage'||kind==='sela_feed',maize=kind==='feedcrop';const col=maize?0xc1de9c:grass?0xa5d891:0xb8dda1,geo=maize?lowCrop[1]:grass?lowCrop[0]:lowCrop[2];batch(geo,col,x,.08,z,spacing,maize?1.30:grass?.56:.75,spacing,[0,maize?0:rot,0],{kind:'cropLeaf'});}
 }
 for(let j=0;j<32;j++){let x=5+j*12+rand()*6,z=-26-rand()*27;shadeTree(x,z,10+rand()*8,3.4+rand()*2.1,[0x5d824f,0x51794b,0x638b59][j%3]);}
 for(let j=0;j<95;j++){
@@ -446,20 +450,33 @@ if(useV5){
  instanceAsset(detailModels.tractor,[{x:337,z:46.5,rot:1.1}],'tractor');
  renderer.shadowMap.needsUpdate=true;
 }
-const upgradeState=useV5?installUpgrades({scene,detailModels,renderer,plan,specialSites,upgradeSites,mobile}):null;
+// Lightweight material pass: preserve albedo, alpha and color, avoid extra
+// physical transmission, reflection and double-sided transparent render passes.
+if(fast&&!software){
+ const cheap=new Map();
+ const convert=m=>{if(!m||m===groundMat)return m;
+   if(cheap.has(m))return cheap.get(m);
+   const props={color:m.color?.clone()??0xffffff,map:m.map??null,alphaMap:m.alphaMap??null,
+     alphaTest:m.alphaTest??0,side:m.side,transparent:m.transparent,opacity:m.opacity,depthWrite:m.depthWrite,vertexColors:m.vertexColors};
+   const q=m.userData.treeProxy?new THREE.MeshBasicMaterial(props):new THREE.MeshLambertMaterial({...props,emissive:m.emissive?.clone()??0x000000,emissiveIntensity:m.emissiveIntensity??0});
+   q.userData={...m.userData};q.name=m.name;q.forceSinglePass=true;cheap.set(m,q);return q;
+ };
+ scene.traverse(o=>{if(o.isMesh)o.material=Array.isArray(o.material)?o.material.map(convert):convert(o.material)});
+}
+const upgradeState=useV5&&!fast?installUpgrades({scene,detailModels,renderer,plan,specialSites,upgradeSites,mobile}):null;
 // Near crop geometry is streamed independently of the thousands of distant visual cells.
 // All plant placements remain in the Rev07 cultivable-cell raster; mobile experiences the same model with less distant geometry.
 let cropLOD=null;
 if(nativeLOD){
  let groups=[];scene.traverse(o=>{if(o.isInstancedMesh){const id=lowCrop.indexOf(o.geometry);if(id>=0)groups.push({id,o})}});
- const nil=new THREE.Matrix4().makeScale(0,0,0),limit=mobile?300:650;
+ const nil=new THREE.Matrix4().makeScale(0,0,0),limit=fast?30:mobile?300:650;
  for(const g of groups){g.original=[];g.coords=[];g.key='';for(let i=0;i<g.o.count;i++){let m=new THREE.Matrix4();g.o.getMatrixAt(i,m);g.original.push(m);g.coords.push(new THREE.Vector3().setFromMatrixPosition(m));}
   g.high=new THREE.InstancedMesh([cropGrass,cropMaize,cropBroad][g.id],g.o.material,limit);g.high.count=0;g.high.frustumCulled=false;g.high.castShadow=!mobile;g.high.receiveShadow=true;scene.add(g.high);
-  if(useV5&&g.id===1){g.real=[];let root=detailModels.corn;root.updateMatrixWorld(true);root.traverse(o=>{if(o.isMesh&&!o.isInstancedMesh){let m=new THREE.InstancedMesh(o.geometry,o.material,limit*2);m.count=0;m.frustumCulled=false;m.castShadow=!mobile;m.receiveShadow=true;scene.add(m);g.real.push({m,base:o.matrixWorld.clone()})}});if(g.real.length)g.high.visible=false;else g.real=null;}
+  if(useV5&&!fast&&g.id===1){g.real=[];let root=detailModels.corn;root.updateMatrixWorld(true);root.traverse(o=>{if(o.isMesh&&!o.isInstancedMesh){let m=new THREE.InstancedMesh(o.geometry,o.material,limit*2);m.count=0;m.frustumCulled=false;m.castShadow=!mobile;m.receiveShadow=true;scene.add(m);g.real.push({m,base:o.matrixWorld.clone()})}});if(g.real.length)g.high.visible=false;else g.real=null;}
 
  }
  let last=0;
- cropLOD={update(now){if(now-last<650)return;last=now;for(const g of groups){let near=[];for(let i=0;i<g.coords.length;i++){let d=g.coords[i].distanceToSquared(camera.position);if(d<(mobile?30:48)**2)near.push({i,d})}near.sort((a,b)=>a.d-b.d);near=near.slice(0,limit);let key=near.map(t=>t.i).join(',');if(key===g.key)continue;g.key=key;let selected=new Set(near.map(t=>t.i));for(let i=0;i<g.original.length;i++)g.o.setMatrixAt(i,selected.has(i)?nil:g.original[i]);g.o.instanceMatrix.needsUpdate=true;g.high.count=near.length;near.forEach((t,i)=>g.high.setMatrixAt(i,g.original[t.i]));g.high.instanceMatrix.needsUpdate=true;
+ cropLOD={update(now){if(now-last<650)return;last=now;for(const g of groups){let near=[];for(let i=0;i<g.coords.length;i++){let d=g.coords[i].distanceToSquared(camera.position);if(d<(fast?18:mobile?30:48)**2)near.push({i,d})}near.sort((a,b)=>a.d-b.d);near=near.slice(0,limit);let key=near.map(t=>t.i).join(',');if(key===g.key)continue;g.key=key;let selected=new Set(near.map(t=>t.i));for(let i=0;i<g.original.length;i++)g.o.setMatrixAt(i,selected.has(i)?nil:g.original[i]);g.o.instanceMatrix.needsUpdate=true;g.high.count=near.length;near.forEach((t,i)=>g.high.setMatrixAt(i,g.original[t.i]));g.high.instanceMatrix.needsUpdate=true;
  if(g.real){for(const {m,base} of g.real){let a=0;for(const t of near){const v=g.coords[t.i];for(let r=0;r<2;r++){const M=new THREE.Matrix4().makeTranslation(v.x+(r-.5)*.58,.06,v.z+(r-.5)*.30).multiply(new THREE.Matrix4().makeRotationY((t.i%7)*.12)).multiply(base);m.setMatrixAt(a++,M)}}m.count=a;m.instanceMatrix.needsUpdate=true;}}
  renderer.shadowMap.needsUpdate=true;}}};
 }
@@ -473,7 +490,7 @@ async function packed(name,capacity){
  const nm=d.textures[1]?trackedLoad(loader,'models/'+d.textures[1]+'?v=5',()=>renderer.shadowMap.needsUpdate=true):null;if(nm){nm.flipY=false;nm.wrapS=nm.wrapT=THREE.RepeatWrapping;}
  const m=new THREE.MeshStandardMaterial({map:tm,normalMap:nm,normalScale:new THREE.Vector2(.38,.38),side:THREE.DoubleSide,roughness:.83,color:d.textures[0].includes('_leaves_')?0xc3eab8:0xffffff,alphaTest:d.textures[0].endsWith('.png')?.40:0});if(d.textures[0].includes('_leaves_')){m.color.setHex(0xd5e6d0);m.emissive.setHex(0x345326);m.emissiveMap=tm;m.emissiveIntensity=.18;}const o=new THREE.InstancedMesh(g,m,capacity);o.count=0;o.castShadow=true;o.receiveShadow=true;o.frustumCulled=false;scene.add(o);return o});
 }
-if(!software){botanyPromise=Promise.all([packed('tree',mobile?6:12),packed('tree2',mobile?6:12),packed('turf',mobile?380:900),packed('fern',90),packed('flower',mobile?80:150),packed('flower2',mobile?80:150),packed('flower3',mobile?80:150),packed('shrub',170)]).then(async ([a,b,turf,fern,flowers,flowers2,flowers3,shrubs])=>{
+if(!software&&!fast){botanyPromise=Promise.all([packed('tree',mobile?6:12),packed('tree2',mobile?6:12),packed('turf',mobile?380:900),packed('fern',90),packed('flower',mobile?80:150),packed('flower2',mobile?80:150),packed('flower3',mobile?80:150),packed('shrub',170)]).then(async ([a,b,turf,fern,flowers,flowers2,flowers3,shrubs])=>{
  const proxies=[null,null];scene.traverse(o=>{if(o.isInstancedMesh&&o.material.userData.treeProxy&&!o.userData.upgradeGroup){proxies[o.material.userData.variant]=o;o.frustumCulled=false}});
  const pastureRects=[[137,200,15,27],[153,200,15,27],[187,197,12,30],[200,197,13,30],[267,146,12,17],[280,146,13,17],[242,196,11,12],[285,199,30,26],[325,198,25,27]];const pastureSites=[];for(const [x,z,w,d] of pastureRects)for(let xx=x+.4;xx<x+w-.3;xx+=.72)for(let zz=z+.4;zz<z+d-.3;zz+=.72){let a=Math.sin(xx*31.27+zz*21.3)*.24,b=Math.cos(xx*26.71+zz*18.3)*.24;pastureSites.push([xx+a,zz+b,(xx*2.13+zz*1.23)%6.28]);} const pastureTurf=turf.map(o=>{const m=new THREE.InstancedMesh(o.geometry,o.material,mobile?650:1500);m.count=0;m.frustumCulled=false;m.castShadow=false;m.receiveShadow=true;scene.add(m);return m;});
  const sites=[treeSites.filter(t=>!t.variant),treeSites.filter(t=>t.variant)];const original=proxies.map(p=>{const arr=[];if(p)for(let i=0;i<p.count;i++){let m=new THREE.Matrix4();p.getMatrixAt(i,m);arr.push(m)}return arr;});
@@ -516,32 +533,66 @@ const labels=[
  [128,20,10,'Rumah','house'],[200,141,9,'Feed bank','feed'],[152,190,9,'Sapi','livestock'],[200,194,7,'Domba','livestock'],[280,146,5,'Ayam','livestock'],[248,199,5,'Kalkun','livestock'],[299,215,5,'Itik','livestock'],[338,215,5,'Angsa','livestock'],[340,32,9,'Workshop','energy'],[285,35,6,'Unit protein','energy'],[310,27,7,'Feed mill','energy'],[360,92,7,'Solar + rumput','energy'],[90,87,6,'Greenhouse','garden'],[62,36,5,'Apiari','garden'],[55,216,10,'Sagu','garden'],[437,110,2,'Sungai 20 m','river']
 ].map(([x,z,y,n,view],i)=>{const el=document.createElement('button');el.className='label'+([4,5,6,7,10,14,15].includes(i)?' minor':'');el.textContent=n;el.addEventListener('click',()=>select(view));$('labels').appendChild(el);return {el,pos:new THREE.Vector3(X(x),y,Z(z)),view,n}});
 let current='estate',motion=null,showLabels=true;
-function setView(key,animate=true){const a=views[key];if(!a)return;current=key;const to=new THREE.Vector3(X(a.t[0]),a.t[1],Z(a.t[2]));const cp=new THREE.Vector3(X(a.p[0]),a.p[1],Z(a.p[2]));if(animate)motion={s:performance.now(),from:camera.position.clone(),tf:controls.target.clone(),to:cp,tt:to};else{camera.position.copy(cp);controls.target.copy(to);controls.update()}
+function setView(key,animate=true){fastDirty=true;const a=views[key];if(!a)return;current=key;const to=new THREE.Vector3(X(a.t[0]),a.t[1],Z(a.t[2]));const cp=new THREE.Vector3(X(a.p[0]),a.p[1],Z(a.p[2]));if(animate)motion={s:performance.now(),from:camera.position.clone(),tf:controls.target.clone(),to:cp,tt:to};else{camera.position.copy(cp);controls.target.copy(to);controls.update()}
  $('infoTitle').textContent=a.title;$('infoText').textContent=a.text;document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===key));
 }
 function select(k){setView(k,true)}
 $('dock').addEventListener('click',e=>{if(e.target.dataset.view)select(e.target.dataset.view)});
 $('labelToggle').onclick=()=>{showLabels=!showLabels;$('labelToggle').setAttribute('aria-pressed',showLabels);$('labels').classList.toggle('hide',!showLabels)};
-$('shadowToggle').onclick=()=>{renderer.shadowMap.enabled=!renderer.shadowMap.enabled;renderer.shadowMap.needsUpdate=true;$('shadowToggle').setAttribute('aria-pressed',renderer.shadowMap.enabled);scene.traverse(o=>{if(o.material)o.material.needsUpdate=true})};
+$('shadowToggle').onclick=()=>{fastDirty=true;renderer.shadowMap.enabled=!renderer.shadowMap.enabled;renderer.shadowMap.needsUpdate=true;$('shadowToggle').setAttribute('aria-pressed',renderer.shadowMap.enabled);scene.traverse(o=>{if(o.material)o.material.needsUpdate=true})};
 $('mapBtn').onclick=()=>$('mapmodal').classList.remove('hide');$('closeMap').onclick=()=>$('mapmodal').classList.add('hide');$('mapmodal').addEventListener('click',e=>{if(e.target===$('mapmodal'))$('mapmodal').classList.add('hide')});
 $('photoBtn').onclick=()=>{let k=current==='top'?'estate':current;$('photoImage').src='render-'+k+'.jpg?v=5';$('photoImage').alt='Render arsip V5 '+k+' (sebelum upgrade)';document.querySelectorAll('[data-photo]').forEach(b=>b.classList.toggle('active',b.dataset.photo===k));$('photomodal').classList.remove('hide');};$('closePhoto').onclick=()=>$('photomodal').classList.add('hide');function photoZoom(){const f=$('photoFrame'),active=f.classList.toggle('zoomed');$('zoomPhoto').textContent=active?'Kecilkan':'Perbesar detail';if(!active){f.scrollLeft=0;f.scrollTop=0;}}$('zoomPhoto').onclick=photoZoom;$('photoImage').onclick=photoZoom;$('photomodal').addEventListener('click',e=>{const k=e.target.dataset.photo;if(k){$('photoFrame').classList.remove('zoomed');$('zoomPhoto').textContent='Perbesar detail';$('photoImage').src='render-'+k+'.jpg?v=5';$('photoImage').alt='Render arsip V5 '+k+' (sebelum upgrade)';document.querySelectorAll('[data-photo]').forEach(b=>b.classList.toggle('active',b.dataset.photo===k))}});
 controls.addEventListener('start',()=>motion=null);
-function resize(){camera.aspect=innerWidth/innerHeight;camera.fov=fovFor();camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)}window.addEventListener('resize',resize);
+function resize(){fastDirty=true;camera.aspect=innerWidth/innerHeight;camera.fov=fovFor();camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)}window.addEventListener('resize',resize);
 setView('estate',false);if(mobile){camera.position.multiplyScalar(1.12);controls.update()}
-if(!software){await Promise.race([Promise.allSettled(baseLoads),new Promise(r=>setTimeout(r,16000))]);if(botanyPromise)await Promise.race([botanyPromise,new Promise(r=>setTimeout(r,10000))]);}
-$('loading').classList.add('hide');if(software){$('infoText').textContent+=' Mode 3D kompatibilitas (tanpa GPU) hanya peta skematis. Render foto diambil dari model arsitektur detail.';document.querySelector('.small').textContent='ESTATE VISUAL · REV07 · 3D SEDERHANA';$('photoBtn').onclick();$('photoImage').src='render-house.jpg?v=5';$('photoImage').alt='Render Cycles rumah dari model 3D Rev07';document.querySelectorAll('[data-photo]').forEach(b=>b.classList.toggle('active',b.dataset.photo==='house'));}else{$('shadowToggle').setAttribute('aria-pressed','true');if(!useV5){$('infoText').textContent+=' Model detail belum termuat; sedang memakai model skematis.';$('photoBtn').onclick();}}
+if(!software){await Promise.race([Promise.allSettled(baseLoads),new Promise(r=>setTimeout(r,fast?2200:16000))]);if(botanyPromise)await Promise.race([botanyPromise,new Promise(r=>setTimeout(r,10000))]);}
+$('loading').classList.add('hide');if(software){$('infoText').textContent+=' Mode 3D kompatibilitas (tanpa GPU) hanya peta skematis. Render foto diambil dari model arsitektur detail.';document.querySelector('.small').textContent='ESTATE VISUAL · REV07 · 3D SEDERHANA';$('photoBtn').onclick();$('photoImage').src='render-house.jpg?v=5';$('photoImage').alt='Render Cycles rumah dari model 3D Rev07';document.querySelectorAll('[data-photo]').forEach(b=>b.classList.toggle('active',b.dataset.photo==='house'));}else{$('shadowToggle').setAttribute('aria-pressed',String(renderer.shadowMap.enabled));if(fast){document.querySelector('.small').textContent='ESTATE VISUAL · PREVIEW RINGAN';}if(!useV5){$('infoText').textContent+=' Model detail belum termuat; sedang memakai model skematis.';$('photoBtn').onclick();}}
+// Aerial navigation needs the land-use map and architecture silhouettes, not
+// subpixel geometry. Keep exact animal positions as point impostors and restore
+// the same detailed instances automatically when descending into a zone.
+const previewCullers=[];
+let overviewPoints=null,lastOverview=null;
+if(fast&&!software){
+ scene.updateMatrixWorld(true);
+ const unit=new THREE.Matrix4();
+ scene.traverse(o=>{
+  if(!o.isInstancedMesh||o.count<12||!o.geometry?.attributes?.position)return;
+  o.geometry.computeBoundingSphere();
+  o.getMatrixAt(0,unit);
+  const r=o.geometry.boundingSphere.radius*o.matrixWorld.getMaxScaleOnAxis()*unit.getMaxScaleOnAxis();
+  if(Number.isFinite(r)&&r<1.8)previewCullers.push({o,visible:o.visible});
+ });
+ const pos=[],colors=[],color=new THREE.Color();
+ for(const a of animalSites){pos.push(X(a.x),.35,Z(a.z));color.set(a.type==='cow'?0xd7d5c5:a.type==='sheep'?0xf0e9d2:a.type==='hen'?0xb99666:0xe5dfcc);colors.push(color.r,color.g,color.b)}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+ overviewPoints=new THREE.Points(g,new THREE.PointsMaterial({vertexColors:true,size:1.15,sizeAttenuation:true,transparent:true,opacity:.88,depthWrite:false}));
+ overviewPoints.visible=false;scene.add(overviewPoints);
+}
+function updatePreviewLOD(){
+ if(!fast||!overviewPoints)return;
+ const wide=camera.position.y>135&&camera.position.distanceTo(controls.target)>160;
+ if(wide===lastOverview)return;
+ lastOverview=wide;overviewPoints.visible=wide;
+ for(const c of previewCullers)c.o.visible=wide?false:c.visible;
+}
 const proj=new THREE.Vector3(),dir=new THREE.Vector3();let lastShadowAt=0,shadowKey='';
 function refineSun(now){if(software||!renderer.shadowMap.enabled||now-lastShadowAt<380)return;lastShadowAt=now;
  const distance=camera.position.distanceTo(controls.target),radius=Math.max(35,Math.min(395,Math.ceil(distance*.83/15)*15));const cx=Math.round(controls.target.x/8)*8,cz=Math.round(controls.target.z/8)*8,key=cx+','+cz+','+radius;
  if(key===shadowKey)return;shadowKey=key;sun.target.position.set(cx,0,cz);sun.position.set(cx-220,272,cz-195);
  sun.shadow.camera.left=-radius;sun.shadow.camera.right=radius;sun.shadow.camera.top=radius;sun.shadow.camera.bottom=-radius;sun.shadow.camera.updateProjectionMatrix();sun.shadow.normalBias=radius<100?.015:.055;renderer.shadowMap.needsUpdate=true;
 }
-const manualQA=typeof location!=='undefined'&&new URLSearchParams(location.search).has('manual');
+const manualQA=query.has('manual');
+if(typeof document!=='undefined' && typeof location!=='undefined'){
+ const qualityButton=$('qualityBtn');if(qualityButton){qualityButton.textContent=fast?'Detail penuh':'Preview ringan';qualityButton.onclick=()=>{const q=new URL(location.href);if(fast)q.searchParams.set('quality','high');else{q.searchParams.delete('quality');q.searchParams.delete('manual');}location.href=q.href;};}
+}
+let lastDrawAt=-10000, lastTick=-10000;controls.addEventListener('change',()=>{fastDirty=true;});
 function render(now){
  if(!manualQA)requestAnimationFrame(render);
+ if(fast&&now-lastTick<40)return;lastTick=now;
  if(motion){const a=Math.min(1,(now-motion.s)/850),t=1-Math.pow(1-a,3);camera.position.lerpVectors(motion.from,motion.to,t);controls.target.lerpVectors(motion.tf,motion.tt,t);if(a>=1)motion=null}
- controls.update();if(lawnDetail)lawnDetail.update(now,camera.position);if(upgradeState)upgradeState.update(now,camera.position,controls.target);refineSun(now);if(botanyState)botanyState.update(now);if(cropLOD)cropLOD.update(now);if(!software&&waterMat.normalMap){waterMat.normalMap.offset.set(now*.000016,now*.000009);riverMat.normalMap.offset.set(now*.000012,now*.000007);}renderer.render(scene,camera);
+ controls.update();if(fast&&!motion&&!fastDirty&&now-lastDrawAt<1000)return;
+ fastDirty=false;lastDrawAt=now;updatePreviewLOD();if(lawnDetail)lawnDetail.update(now,camera.position);if(upgradeState)upgradeState.update(now,camera.position,controls.target);refineSun(now);if(botanyState)botanyState.update(now);if(cropLOD)cropLOD.update(now);if(!fast&&!software&&waterMat.normalMap){waterMat.normalMap.offset.set(now*.000016,now*.000009);riverMat.normalMap.offset.set(now*.000012,now*.000007);}renderer.render(scene,camera);
  if(showLabels){for(const l of labels){proj.copy(l.pos).project(camera);const near=controls.target.distanceTo(l.pos)<(current==='estate'||current==='top'?600:145);const visible=near&&proj.z<1&&proj.z>-1&&Math.abs(proj.x)<1.0&&Math.abs(proj.y)<.95;l.el.style.display=visible?'block':'none';if(visible){l.el.style.left=(proj.x*.5+.5)*innerWidth+'px';l.el.style.top=(-proj.y*.5+.5)*innerHeight+'px'}}}
  camera.getWorldDirection(dir);const az=Math.atan2(dir.x,-dir.z);$('north').style.transform='rotate('+(-az*180/Math.PI)+'deg)';
 }
-if(!manualQA)requestAnimationFrame(render);window.estate={scene,camera,controls,select,plan,renderer,software,revision:THREE.REVISION,upgradeState,lawnDetail,renderFrame:()=>render(performance.now()),setView:(key)=>setView(key,false)};
+if(!manualQA)requestAnimationFrame(render);window.estate={scene,camera,controls,select,plan,renderer,software,quality:fast?'preview':'high',revision:THREE.REVISION,upgradeState,lawnDetail,renderFrame:()=>render(performance.now()),setView:(key)=>setView(key,false)};

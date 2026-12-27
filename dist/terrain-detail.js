@@ -31,10 +31,10 @@ export function makeTerrain(base, lawn, earth, normal) {
 
 // 3D tapered, curved Bermuda-like blades. Color varies by leaf and along the
 // blade. Tiles are instanced only on established residential grass rectangles.
-export function createLawnDetail(scene,rects,mobile,baseTexture) {
+export function createLawnDetail(scene,rects,mobile,baseTexture,fast=false) {
  const pos=[],col=[];let seed=82121;
  const rnd=()=>{seed=(1664525*seed+1013904223)>>>0;return seed/4294967296};
- const tile=.8,grid=mobile?22:26;
+ const tile=.8,grid=fast?9:mobile?22:26;
  const colors=[0x416429,0x557630,0x6a823c,0x799044,0x8d9853].map(c=>new THREE.Color(c));
  function emit(p,c){pos.push(...p);col.push(c.r,c.g,c.b);}
  for(let a=0;a<grid;a++)for(let b=0;b<grid;b++){
@@ -50,7 +50,7 @@ export function createLawnDetail(scene,rects,mobile,baseTexture) {
  const geo=new THREE.BufferGeometry();
  geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(col,3));geo.computeVertexNormals();geo.computeBoundingSphere();
  const mat=new THREE.MeshStandardMaterial({vertexColors:true,side:THREE.DoubleSide,roughness:.88});
- const cap=mobile?420:700, mesh=new THREE.InstancedMesh(geo,mat,cap);mesh.count=0;mesh.name='Phototerrain lawn: individual curved blades';mesh.castShadow=false;mesh.receiveShadow=true;mesh.frustumCulled=false;scene.add(mesh);
+ const cap=fast?45:mobile?420:700, mesh=new THREE.InstancedMesh(geo,mat,cap);mesh.count=0;mesh.name='Phototerrain lawn: individual curved blades';mesh.castShadow=false;mesh.receiveShadow=true;mesh.frustumCulled=false;scene.add(mesh);
  const candidates=[],known=new Set();
  function add(a,b){const k=Math.round(a*100)+','+Math.round(b*100);if(!known.has(k)){known.add(k);candidates.push(new THREE.Vector3(a-200,.08,b-125));}}
  // Existing explicitly defined lawns.
@@ -75,7 +75,7 @@ export function createLawnDetail(scene,rects,mobile,baseTexture) {
  }
  let last='',t0=0,transform=new THREE.Object3D();
  return {update(now,camera){if(now-t0<350)return;t0=now;expandFromGround();
-  const near=candidates.map((p,i)=>({p,i,d:p.distanceToSquared(camera)})).filter(o=>o.d<(mobile?28:42)**2).sort((a,b)=>a.d-b.d).slice(0,cap);
+  const near=candidates.map((p,i)=>({p,i,d:p.distanceToSquared(camera)})).filter(o=>o.d<(fast?12:mobile?28:42)**2).sort((a,b)=>a.d-b.d).slice(0,cap);
   const key=near.map(o=>o.i).join(',');if(key===last)return;last=key;
   mesh.count=near.length;near.forEach(({p,i},j)=>{transform.position.copy(p);transform.rotation.set(0,(i%4)*Math.PI/2,0);transform.scale.setScalar(1);transform.updateMatrix();mesh.setMatrixAt(j,transform.matrix)});mesh.instanceMatrix.needsUpdate=true;
  },mesh};

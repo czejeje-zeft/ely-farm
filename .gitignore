@@ -12,3 +12,7 @@ __pycache__/
 flower-sites.json
 
 .runtime/
+
+node_modules/
+preview-performance-*.png
+

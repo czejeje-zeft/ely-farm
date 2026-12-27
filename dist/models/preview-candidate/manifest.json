@@ -1,0 +1,117 @@
+{
+  "purpose": "Preview-only low-poly derivatives; original geometry and files retained",
+  "assets": [
+    {
+      "name": "home",
+      "before": 234749,
+      "after": 43340,
+      "bytes": 3535284,
+      "boundsError": 0,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "greenhouse",
+      "before": 132304,
+      "after": 20236,
+      "bytes": 1114732,
+      "boundsError": 0,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "farm",
+      "before": 540266,
+      "after": 30777,
+      "bytes": 1785560,
+      "boundsError": 6.517114830544921e-06,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "cow",
+      "before": 4898,
+      "after": 362,
+      "bytes": 172868,
+      "boundsError": 0.0049760084533454685,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "sheep",
+      "before": 18352,
+      "after": 4388,
+      "bytes": 512832,
+      "boundsError": 0.0019211395789139809,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "duck",
+      "before": 17221,
+      "after": 1422,
+      "bytes": 570788,
+      "boundsError": 0.0015095733403359612,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "hen",
+      "before": 17796,
+      "after": 1767,
+      "bytes": 657860,
+      "boundsError": 0.005271415148197595,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "goose",
+      "before": 17221,
+      "after": 1471,
+      "bytes": 571248,
+      "boundsError": 0.0007190428108255765,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "turkey",
+      "before": 18330,
+      "after": 2186,
+      "bytes": 668460,
+      "boundsError": 0.0002240049801176084,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "tractor",
+      "before": 41427,
+      "after": 6012,
+      "bytes": 947256,
+      "boundsError": 0.0023280967724466756,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "banana",
+      "before": 4702,
+      "after": 2671,
+      "bytes": 443592,
+      "boundsError": 0.002926893489806028,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "bamboo",
+      "before": 55066,
+      "after": 5178,
+      "bytes": 651636,
+      "boundsError": 0.007067497233377295,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "palm",
+      "before": 3532,
+      "after": 968,
+      "bytes": 386460,
+      "boundsError": 0,
+      "previewTextureMax": 512
+    },
+    {
+      "name": "corn",
+      "before": 3108,
+      "after": 432,
+      "bytes": 665968,
+      "boundsError": 0.000532818835594977,
+      "previewTextureMax": 512
+    }
+  ]
+}

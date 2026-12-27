@@ -1,0 +1,33 @@
+{
+  "readyMs": 17454,
+  "navMs": 805,
+  "initial": {
+    "quality": "preview",
+    "points": 171,
+    "frame": {
+      "frame": 2,
+      "calls": 175,
+      "triangles": 225944,
+      "points": 206,
+      "lines": 0
+    },
+    "glError": 0,
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009B41) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "house": {
+    "quality": "preview",
+    "points": 171,
+    "frame": {
+      "frame": 19,
+      "calls": 104,
+      "triangles": 614123,
+      "points": 0,
+      "lines": 0
+    },
+    "glError": 0,
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009B41) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "errors": [],
+  "failed": [],
+  "scope": "Local Intel UHD/Chrome preview, 1100x700. Does not certify hyperrealism or full-quality performance."
+}

@@ -29,3 +29,15 @@ Original V5 credits: [dist/credits-v5.html](dist/credits-v5.html), [dist/models/
 ## Deploy ke VPS
 
 Lihat [panduan instalasi VPS](deploy/README.md). Installer `./deploy-vps.sh` menjalankan Nginx melalui Docker Compose dengan healthcheck dan endpoint versi.
+
+## Lightweight laptop preview (V7–V9)
+The default route uses the dedicated 14-file low-poly GLB set under `dist/models/preview-candidate/`. All original V5 and upgrade GLBs remain unchanged. Aerial detail is culled only at render time; all placement data and exact counts remain intact. Use **Detail penuh** or `?quality=high` for the original detailed rendering candidate (GPU-intensive). The light route is intentionally not a visual-quality final.
+
+To rebuild only the preview derivatives:
+```sh
+npm install --no-save --no-package-lock @gltf-transform/core@4.5.1 @gltf-transform/extensions@4.5.1 @gltf-transform/functions@4.5.1 meshoptimizer@1.3.0 playwright@1.66.1
+node tools/build-preview-lod.mjs
+python tools/compress_preview_textures.py
+```
+The Python compressor needs Pillow. Start the local preview with `python -m http.server 8765 --bind 127.0.0.1 --directory dist`. To test actual WebGL, run `node tests/preview-performance.mjs`; report and screenshots are written to `qa/local-preview/`. The full-source GLBs are preserved for future high-fidelity asset work.
+
