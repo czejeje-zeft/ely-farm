@@ -93,3 +93,6 @@ qa/quality/M4/vehicles-a38/**/*.png
 
 # A39 true native Forward+ original PNGs retained locally.
 qa/quality/M2/cinematic-a39/**/*.png
+
+# A40 actual full resolution native renders kept local.
+qa/quality/M3/workshop-a40/**/*.png

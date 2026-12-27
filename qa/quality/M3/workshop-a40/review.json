@@ -1,0 +1,46 @@
+{
+  "technical": "PASS",
+  "visual": "FAIL",
+  "actual_travel_m": 25.4648078023456,
+  "native_actual_route": [
+    {
+      "file": "01-closed-workshop.png",
+      "median_fps": 29.6287517406892,
+      "native_primitives": 324595,
+      "p95_frame_ms": 41.663,
+      "position_plan": [
+        341.0,
+        40.0333709716797
+      ]
+    },
+    {
+      "file": "02-open-service-bay.png",
+      "median_fps": 29.9329501915709,
+      "native_primitives": 469342,
+      "p95_frame_ms": 35.801,
+      "position_plan": [
+        342.638473510742,
+        38.0054168701172
+      ]
+    },
+    {
+      "file": "03-drill-operating.png",
+      "median_fps": 30.000300003,
+      "native_primitives": 178502,
+      "p95_frame_ms": 35.377,
+      "position_plan": [
+        343.565963745117,
+        29.5076141357422
+      ]
+    }
+  ],
+  "continue": true,
+  "physical_android": false,
+  "observations": [
+    "Workshop geometry exact canonical footprint, 37 props, actual benches, rack, drill, tool wall, shutter and roof.",
+    "First route camera shot faced away from shutter; corrected inspection in Continue 05-front-inspect.jpg.",
+    "Exterior shutter/metal roof show repetitive aliasing/shadow artifacts; yard soil flat and surrounding old shed and tractor proxy remain very poor.",
+    "Interior furnishing organized but sparse; bench and floor textures repetitive, light/shadow quality and drill definition below goal."
+  ],
+  "known_exit_warning": "One ObjectDB instance leaked in headless test; rendered route and Continue completed normally."
+}

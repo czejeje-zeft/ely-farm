@@ -1,0 +1,131 @@
+{
+	"actual_travel_m": 25.4643992171623,
+	"route": [
+		{
+			"actual_input_frames": 26,
+			"actual_plan": [
+				341.0,
+				40.0339050292969
+			],
+			"actual_travel_m": 0.600157632958144,
+			"error_m": 0.0660934448242188,
+			"label": "approach shutter",
+			"target_plan": [
+				341.0,
+				40.0999984741211
+			]
+		},
+		{
+			"actual_input_frames": 58,
+			"actual_plan": [
+				342.395660400391,
+				39.9111633300781
+			],
+			"actual_travel_m": 1.36680367588997,
+			"error_m": 0.0653072223067284,
+			"label": "entry side",
+			"target_plan": [
+				342.460006713867,
+				39.9000015258789
+			]
+		},
+		{
+			"actual_input_frames": 81,
+			"actual_plan": [
+				342.638488769531,
+				38.0052871704102
+			],
+			"actual_travel_m": 1.89721236983314,
+			"error_m": 0.0564745664596558,
+			"label": "inside service bay",
+			"target_plan": [
+				342.649993896484,
+				37.9499969482422
+			]
+		},
+		{
+			"actual_input_frames": 349,
+			"actual_plan": [
+				342.649887084961,
+				29.5710296630859
+			],
+			"actual_travel_m": 8.39965910511091,
+			"error_m": 0.0710297375917435,
+			"label": "central aisle",
+			"target_plan": [
+				342.649993896484,
+				29.5
+			]
+		},
+		{
+			"actual_input_frames": 38,
+			"actual_plan": [
+				343.565948486328,
+				29.5075836181641
+			],
+			"actual_travel_m": 0.882834474556148,
+			"error_m": 0.0744382068514824,
+			"label": "drill approach",
+			"target_plan": [
+				343.639999389648,
+				29.5
+			]
+		},
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				342.720077514648,
+				29.500862121582
+			],
+			"actual_travel_m": 0.810073615517467,
+			"error_m": 0.0700889155268669,
+			"label": "return aisle",
+			"target_plan": [
+				342.649993896484,
+				29.5
+			]
+		},
+		{
+			"actual_input_frames": 345,
+			"actual_plan": [
+				342.650863647461,
+				37.8379898071289
+			],
+			"actual_travel_m": 8.30284632742405,
+			"error_m": 0.0620178170502186,
+			"label": "return bay",
+			"target_plan": [
+				342.649993896484,
+				37.9000015258789
+			]
+		},
+		{
+			"actual_input_frames": 103,
+			"actual_plan": [
+				342.697998046875,
+				40.3279113769531
+			],
+			"actual_travel_m": 2.46562874596566,
+			"error_m": 0.0721178576350212,
+			"label": "exit shutter",
+			"target_plan": [
+				342.699996948242,
+				40.4000015258789
+			]
+		},
+		{
+			"actual_input_frames": 32,
+			"actual_plan": [
+				343.471038818359,
+				40.3471603393555
+			],
+			"actual_travel_m": 0.739183269906789,
+			"error_m": 0.0790152177214623,
+			"label": "control station",
+			"target_plan": [
+				343.550003051758,
+				40.3499984741211
+			]
+		}
+	]
+}

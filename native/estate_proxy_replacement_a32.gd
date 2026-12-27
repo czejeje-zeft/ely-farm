@@ -22,7 +22,8 @@ func apply(root:Node3D,source_groups:Dictionary)->void:
   var retained:Array[Transform3D]=[]
   var source_key:String=str(n.name).trim_suffix("_instances")
   assert(source_groups.has(source_key))
-  var records:Array=source_groups[source_key];assert(records.size()==multi.instance_count)
+  var records:Array=n.get_meta("retained_source_records",source_groups[source_key]);assert(records.size()==multi.instance_count)
+  var retained_records:Array=[]
   # Headless dummy rendering returns identity for get_instance_transform().
   # Reconstruct from the exact source JSON contract used by EstateGeometry.
   for record in records:
@@ -31,13 +32,13 @@ func apply(root:Node3D,source_groups:Dictionary)->void:
    var t:=Transform3D(basis,Vector3(record[0][0],record[0][1],record[0][2]))
    var b:AABB=n.global_transform*t*bound
    if b.end.y>min_height and b.end.y<=max_height and in_footprint(b):cleared_instances+=1
-   else:retained.append(t);retained_instances+=1
+   else:retained.append(t);retained_records.append(record);retained_instances+=1
   if retained.size()==multi.instance_count:continue
   affected_nodes+=1
   if retained.is_empty():n.hide();continue
   var repl:=MultiMesh.new();repl.transform_format=MultiMesh.TRANSFORM_3D;repl.mesh=old_mesh;repl.instance_count=retained.size()
   for i in range(retained.size()):repl.set_instance_transform(i,retained[i])
-  n.multimesh=repl
+  n.multimesh=repl;n.set_meta("retained_source_records",retained_records)
  for n in root.find_children("*","MeshInstance3D",true,false):
   # The hidden GPU prototype source is not actual world geometry.
   if not n.visible or not n.mesh is ArrayMesh:continue

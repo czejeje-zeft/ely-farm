@@ -1,0 +1,20 @@
+{
+	"position_restored": true,
+	"rendered": true,
+	"restored": {
+		"door": {
+			"direction": 1.0,
+			"open": false,
+			"version": 1
+		},
+		"drill": {
+			"guard_closed": true,
+			"motor_active": false,
+			"version": 1
+		},
+		"shutter": {
+			"open": false,
+			"version": 1
+		}
+	}
+}

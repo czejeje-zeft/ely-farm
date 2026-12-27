@@ -14,6 +14,7 @@ var batching:Dictionary={}
 var corrugation_panels:int=0
 var prop_count:int=0
 var vehicle_candidate:Node3D
+var estate_mode:bool=false
 func plain(c:Color,r:float=.8,m:float=0)->StandardMaterial3D:
  var a:=StandardMaterial3D.new();a.albedo_color=c;a.roughness=r;a.metallic=m;return a
 func photo(c:Color,d:String,n:String,scale:float)->StandardMaterial3D:
@@ -27,7 +28,7 @@ func build(with_props:bool,with_vehicle:bool=false)->void:
  var rib:=plain(Color("#c4c6bb"),.65,.65);var p:=ROOT+"workshop-a17/materials/corrugated_iron-";rib.albedo_texture=load(p+"diffuse.jpg");rib.normal_enabled=true;rib.normal_texture=load(p+"nor_gl.jpg");rib.normal_scale=.17;rib.roughness_texture=load(p+"rough.jpg");rib.metallic_texture=load(p+"metal.jpg");rib.ao_enabled=true;rib.ao_texture=load(p+"ao.jpg");rib.cull_mode=BaseMaterial3D.CULL_DISABLED;rib.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC;mats["rib"]=rib
  var glass:=plain(Color(.65,.77,.73,.35),.27);glass.transparency=BaseMaterial3D.TRANSPARENCY_ALPHA;glass.cull_mode=BaseMaterial3D.CULL_DISABLED;mats["glass"]=glass
  shell=Node3D.new();shell.name="WorkshopShell";add_child(shell);roof=Node3D.new();roof.name="Roof";add_child(roof);interior=Node3D.new();interior.name="WorkshopInterior";add_child(interior)
- body_box(shell,Vector3(30,.12,34),Vector3(0,-.06,0),mats.gravel)
+ if not estate_mode:body_box(shell,Vector3(30,.12,34),Vector3(0,-.06,0),mats.gravel)
  body_box(shell,Vector3(10,.14,12),Vector3(0,.07,0),mats.concrete)
  # Actual shallow vehicle approach ramp, 4.4m clear entrance.
  ramp(shell,Vector3(-2.2,.14,6.0),Vector3(2.2,.14,6.0),Vector3(2.2,.001,6.9),Vector3(-2.2,.001,6.9))

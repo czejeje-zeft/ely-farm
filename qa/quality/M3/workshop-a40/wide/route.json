@@ -1,0 +1,197 @@
+{
+	"actual_drill_revolutions": 44.0000000000001,
+	"actual_travel_m": 25.4648078023456,
+	"blocked_closed_shutter_z": 6.40399932861328,
+	"pause_freeze": true,
+	"physical_android": false,
+	"removed_proxy": {
+		"affected_nodes": 1,
+		"rect": [
+			335.200012207031,
+			26.2000007629395,
+			11.6000003814697,
+			13.6000003814697
+		],
+		"removed_instances": 0,
+		"removed_triangles": 536,
+		"retained_instances": 48,
+		"retained_triangles": 15928
+	},
+	"rendered": true,
+	"renders": [
+		{
+			"file": "01-closed-workshop.png",
+			"median_fps": 29.6287517406892,
+			"native_primitives": 324595,
+			"p95_frame_ms": 41.663,
+			"position_plan": [
+				341.0,
+				40.0333709716797
+			]
+		},
+		{
+			"file": "02-open-service-bay.png",
+			"median_fps": 29.9329501915709,
+			"native_primitives": 469342,
+			"p95_frame_ms": 35.801,
+			"position_plan": [
+				342.638473510742,
+				38.0054168701172
+			]
+		},
+		{
+			"file": "03-drill-operating.png",
+			"median_fps": 30.000300003,
+			"native_primitives": 178502,
+			"p95_frame_ms": 35.377,
+			"position_plan": [
+				343.565963745117,
+				29.5076141357422
+			]
+		}
+	],
+	"route": [
+		{
+			"actual_input_frames": 26,
+			"actual_plan": [
+				341.0,
+				40.0333709716797
+			],
+			"actual_travel_m": 0.60001794109121,
+			"error_m": 0.0666275024414063,
+			"label": "approach shutter",
+			"target_plan": [
+				341.0,
+				40.0999984741211
+			]
+		},
+		{
+			"actual_input_frames": 58,
+			"actual_plan": [
+				342.395721435547,
+				39.9111785888672
+			],
+			"actual_travel_m": 1.3677319670096,
+			"error_m": 0.0652497038245201,
+			"label": "entry side",
+			"target_plan": [
+				342.460006713867,
+				39.9000015258789
+			]
+		},
+		{
+			"actual_input_frames": 81,
+			"actual_plan": [
+				342.638473510742,
+				38.0054168701172
+			],
+			"actual_travel_m": 1.8970981137827,
+			"error_m": 0.0566046573221684,
+			"label": "inside service bay",
+			"target_plan": [
+				342.649993896484,
+				37.9499969482422
+			]
+		},
+		{
+			"actual_input_frames": 350,
+			"actual_plan": [
+				342.649887084961,
+				29.5711898803711
+			],
+			"actual_travel_m": 8.39990095840767,
+			"error_m": 0.0711899623274803,
+			"label": "central aisle",
+			"target_plan": [
+				342.649993896484,
+				29.5
+			]
+		},
+		{
+			"actual_input_frames": 38,
+			"actual_plan": [
+				343.565963745117,
+				29.5076141357422
+			],
+			"actual_travel_m": 0.882860197219998,
+			"error_m": 0.074426144361496,
+			"label": "drill approach",
+			"target_plan": [
+				343.639999389648,
+				29.5
+			]
+		},
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				342.720062255859,
+				29.5008697509766
+			],
+			"actual_travel_m": 0.810104119125754,
+			"error_m": 0.0700737535953522,
+			"label": "return aisle",
+			"target_plan": [
+				342.649993896484,
+				29.5
+			]
+		},
+		{
+			"actual_input_frames": 345,
+			"actual_plan": [
+				342.650863647461,
+				37.8380737304688
+			],
+			"actual_travel_m": 8.30288101918995,
+			"error_m": 0.0619339011609554,
+			"label": "return bay",
+			"target_plan": [
+				342.649993896484,
+				37.9000015258789
+			]
+		},
+		{
+			"actual_input_frames": 103,
+			"actual_plan": [
+				342.697998046875,
+				40.3280181884766
+			],
+			"actual_travel_m": 2.46553752664477,
+			"error_m": 0.0720110833644867,
+			"label": "exit shutter",
+			"target_plan": [
+				342.699996948242,
+				40.4000015258789
+			]
+		},
+		{
+			"actual_input_frames": 32,
+			"actual_plan": [
+				343.471099853516,
+				40.3471755981445
+			],
+			"actual_travel_m": 0.738675959873945,
+			"error_m": 0.0789536759257317,
+			"label": "control station",
+			"target_plan": [
+				343.550003051758,
+				40.3499984741211
+			]
+		}
+	],
+	"save": {
+		"door": {
+			"direction": 1.0,
+			"open": false,
+			"version": 1
+		},
+		"drill": {
+			"guard_closed": true,
+			"motor_active": false,
+			"version": 1
+		},
+		"shutter": {
+			"open": false,
+			"version": 1
+		}
+	}
+}
