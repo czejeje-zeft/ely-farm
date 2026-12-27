@@ -66,7 +66,16 @@ jobs:
           set -euo pipefail
           sdk="$ANDROID_HOME"
           test -d "$sdk"
-          sdkmanager --install "platform-tools" "build-tools;36.1.0" "platforms;android-36" </dev/null
+          sdkmanager_bin="$(command -v sdkmanager || true)"
+          if [ -z "$sdkmanager_bin" ]; then
+            sdkmanager_bin="$(find "$sdk/cmdline-tools" -type f -name sdkmanager -print 2>/dev/null | sort -V | tail -1 || true)"
+          fi
+          if [ -x "$sdk/build-tools/36.1.0/apksigner" ] && [ -d "$sdk/platforms/android-36" ]; then
+            echo "Required Android SDK already installed."
+          else
+            test -n "$sdkmanager_bin" && test -x "$sdkmanager_bin"
+            "$sdkmanager_bin" --install "platform-tools" "build-tools;36.1.0" "platforms;android-36" </dev/null
+          fi
           mkdir -p "$HOME/.config/godot"
           cat > "$HOME/.config/godot/editor_settings-4.8.tres" <<EOF
           [gd_resource type="EditorSettings" format=3]
