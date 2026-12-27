@@ -96,3 +96,7 @@ qa/quality/M2/cinematic-a39/**/*.png
 
 # A40 actual full resolution native renders kept local.
 qa/quality/M3/workshop-a40/**/*.png
+
+# A41 actual native test originals and raw trace local.
+qa/quality/M4/tractor-a41/**/*.png
+qa/quality/M4/tractor-a41/*-local.txt

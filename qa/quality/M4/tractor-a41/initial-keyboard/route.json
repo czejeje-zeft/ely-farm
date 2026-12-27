@@ -1,0 +1,68 @@
+{
+	"actual_controls": true,
+	"actual_odo_m": 22.4920178984758,
+	"collision_count": 0,
+	"parked": {
+		"odometer": 22.4920178984758,
+		"position": [
+			156.153121948242,
+			0.0159414410591125,
+			-80.1064758300781
+		],
+		"version": 1,
+		"yaw": 1.8191385269165
+	},
+	"pause": true,
+	"physical_android": false,
+	"rendered": true,
+	"renders": [
+		{
+			"file": "01-mounted.png",
+			"median_fps": 30.2571860816944,
+			"native_primitives": 207581,
+			"p95_frame_ms": 38.889,
+			"position_plan": [
+				336.625686645508,
+				46.3094863891602
+			]
+		},
+		{
+			"file": "02-driven-first-person.png",
+			"median_fps": 57.1037003197807,
+			"native_primitives": 191981,
+			"p95_frame_ms": 102.013,
+			"position_plan": [
+				351.959594726563,
+				45.9568481445313
+			]
+		},
+		{
+			"file": "03-parked-third-person.png",
+			"median_fps": 30.1141325624115,
+			"native_primitives": 143293,
+			"p95_frame_ms": 35.824,
+			"position_plan": [
+				355.746002197266,
+				44.9967575073242
+			]
+		},
+		{
+			"file": "04-exit.png",
+			"median_fps": 29.915936219224,
+			"native_primitives": 162993,
+			"p95_frame_ms": 35.897,
+			"position_plan": [
+				356.220809936523,
+				46.9912414550781
+			]
+		}
+	],
+	"safe_exit": true,
+	"start": "(137.0, 0.015138, -78.5)",
+	"wheels": {
+		"wheel_FL": 35.5664515371512,
+		"wheel_FR": 35.5664515371512,
+		"wheel_RL": 24.6769700788628,
+		"wheel_RR": 24.6769700788628
+	}
+}

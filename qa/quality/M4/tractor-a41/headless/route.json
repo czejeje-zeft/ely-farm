@@ -1,0 +1,29 @@
+{
+	"actual_controls": true,
+	"actual_odo_m": 13.5460334552336,
+	"collision_count": 0,
+	"native_gui_ignition_exit": true,
+	"parked": {
+		"odometer": 13.5460334552336,
+		"position": [
+			147.528930664063,
+			0.0151067683473229,
+			-77.4877700805664
+		],
+		"version": 1,
+		"yaw": 1.47135281562805
+	},
+	"pause": true,
+	"physical_android": false,
+	"rendered": false,
+	"renders": [],
+	"safe_exit": true,
+	"simultaneous_native_touch": true,
+	"start": "(137.0, 0.015138, -78.5)",
+	"wheels": {
+		"wheel_FL": 19.6482081831478,
+		"wheel_FR": 19.6482081831478,
+		"wheel_RL": 13.632460492505,
+		"wheel_RR": 13.632460492505
+	}
+}
