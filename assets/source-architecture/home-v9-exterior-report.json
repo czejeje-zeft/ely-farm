@@ -1,0 +1,26 @@
+{
+  "source": "dist/models/upgrade/house_L_207_furnished_assembly_v9_768px.glb",
+  "mode": "M1 comparison only, no furniture or interior design approval",
+  "canonicalAnchor": [
+    126.04,
+    35.17
+  ],
+  "sourceEnvelopeSize": [
+    15,
+    18
+  ],
+  "triangles": 134404,
+  "nodes": 35,
+  "groups": [
+    "Arrival focal wall and stone relief",
+    "Ceilings removable",
+    "Deck and entry",
+    "Exterior walls and glazing",
+    "Main envelope",
+    "Roof",
+    "Rooftop lounge",
+    "Soft drapery",
+    "Interior partitions and doors",
+    "Wet area finishes"
+  ]
+}

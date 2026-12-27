@@ -149,8 +149,23 @@ def clear_rect(x,z,w,h):
     draw.rectangle((int(x*4),int(z*4),int((x+w)*4),int((z+h)*4)),fill=0)
 for x,z,w,h in [(0,0,400,5),(0,245,400,5),(0,0,5,250),(395,0,5,250),(122,26,15,9),(129,35,8,9),(130,50,12,8),(175,132,50,30),(320,25,40,30),(275,25,45,30),(147,82,16,20),(95,220,30,20),(137,177,14,20),(151,177,8,8),(151,187,6,6),(187,182,10,12),(198,182,6,6),(267,137,10,6),(242,190,5,3),(287,192,8,6),(327,192,6,5),(352,173,7,7),(362,173,6,7),(288,201,24,12),(329,201,17,12),(341,226,24,9),(243,132,15,14)]:
     clear_rect(x,z,w,h)
+bedmask=Image.new('L',mask.size,0);bd=ImageDraw.Draw(bedmask)
 for bed in plan['beds']:
-    clear_rect(bed['x'],bed['y'],bed['w'],bed['h'])
+    x,z,w,h=bed['x'],bed['y'],bed['w'],bed['h']
+    clear_rect(x,z,w,h);bd.rectangle((int(x*4),int(z*4),int((x+w)*4),int((z+h)*4)),fill=255)
+# Exact visible mulched bed outlines from original arch_v5.py garden patch
+# design. Ground-cover exclusion is visual only, no canonical points moved.
+for x,z,w,h in [(112.1,40.5,3.5,7.5),(112.3,23.3,3.5,8.8),(116.9,45.0,4.9,2.2),(126.4,47.5,3.4,1.8),(138.0,30,2.7,12),(117.0,51.8,3.5,2.8),(124.8,52.2,4.1,3.8)]:
+    bounds=(int(x*4),int(z*4),int((x+w)*4),int((z+h)*4))
+    draw.ellipse(bounds,fill=0);bd.ellipse(bounds,fill=255)
+# Structural deck/return stairs and conservative clearance around original
+# irregular stepping stone centerline (arch_v5.py, no relocation).
+for x,z,w,h in [(114,35,15,5.5),(122.7,40.5,6.3,5.2),(121.75,45.7,4.5,1.2)]:
+    clear_rect(x,z,w,h);bd.rectangle((int(x*4),int(z*4),int((x+w)*4),int((z+h)*4)),fill=0)
+for i in range(8):
+    x,z=122.85,47.2+.85*i
+    draw.ellipse(((x-1.08)*4,(z-.48)*4,(x+1.08)*4,(z+.48)*4),fill=0)
+bedmask.filter(ImageFilter.GaussianBlur(.75)).save(world/'bed-material-mask.png')
 for x,z,kind,spacing,_ in crop_sites:
     if kind not in ('grass','solarforage','sela_feed'):
         r=1.15*4
@@ -211,3 +226,29 @@ for asset,meta in plant_manifest.items():
         old=imp.read_text(encoding='utf-8')
         t=old.replace('mipmaps/generate=false','mipmaps/generate=true').replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true')
         if t!=old:imp.write_text(t,encoding='utf-8')
+
+# Material comparison: Grass005 is already the existing lawn diffuse/normal/
+# roughness (confirmed exact hash). Stage its matching height, plus new Ground037.
+ground_source=root/'assets/source-courtyard-ground'
+ground_manifest=json.loads((ground_source/'manifest.json').read_text(encoding='utf-8'))
+for asset,meta in ground_manifest.items():
+    target_dir=out/'courtyard-ground'/asset;target_dir.mkdir(parents=True,exist_ok=True)
+    for key,m in meta['maps'].items():
+        source=root/m['repo_path'] if 'repo_path' in m else ground_source/m['path']
+        assert hashlib.sha256(source.read_bytes()).hexdigest()==m['sha256']
+        # Existing grass diffuse/normal/rough already staged in terrain/; no duplicate runtime.
+        if asset=='Grass005' and key!='displacement':continue
+        target=target_dir/(key+source.suffix.lower())
+        if not target.exists() or hashlib.sha256(target.read_bytes()).hexdigest()!=m['sha256']:shutil.copyfile(source,target)
+        imp=target.with_suffix(target.suffix+'.import')
+        if imp.exists():
+            old=imp.read_text(encoding='utf-8');t=old.replace('mipmaps/generate=false','mipmaps/generate=true')
+            if key=='nor_gl':t=t.replace('compress/normal_map=0','compress/normal_map=1')
+            if t!=old:imp.write_text(t,encoding='utf-8')
+
+# V9 exterior candidate is inspected in actual canonical location via
+# --lookdev-v9; no default runtime replacement until visually reviewed.
+candidate=root/'assets/source-architecture/home-v9-exterior-lookdev.glb'
+if candidate.exists():
+    target=models/'home-v9-exterior-lookdev.glb'
+    if not target.exists() or hashlib.sha256(candidate.read_bytes()).digest()!=hashlib.sha256(target.read_bytes()).digest():shutil.copyfile(candidate,target)

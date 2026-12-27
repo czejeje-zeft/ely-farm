@@ -19,6 +19,12 @@ for r in rows:
             assert min(r['visual_scores'].values())>=criteria['visual_minimum_per_category'],f"{r['id']}: weak category"
             assert sum(r['visual_scores'].values())/len(r['visual_scores'])>=criteria['mean_minimum'],f"{r['id']}: mean"
             assert r.get('review'),f"{r['id']}: review absent"
+        for task in r.get('required_gameplay_tasks', []):
+            assert task.get('status') == 'PASS', f"{r['id']}/{task['id']}: gameplay incomplete"
+            assert task.get('evidence'), f"{r['id']}/{task['id']}: gameplay evidence absent"
+            for f in task['evidence']: assert (root/f).is_file(), f"{r['id']}/{task['id']}: missing {f}"
+        if r['id'] == 'M7' and criteria.get('user_acceptance_required_for_release'):
+            assert r.get('user_release_acceptance') is True, 'M7 requires explicit user release acceptance'
     else:seen_not_pass=True
     print(r['id'],r['status'],r['name'])
 assert ledger['current'] in [r['id'] for r in rows], 'unknown current milestone'

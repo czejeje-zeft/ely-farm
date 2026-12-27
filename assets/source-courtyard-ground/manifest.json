@@ -1,0 +1,64 @@
+{
+  "Grass005": {
+    "source": "https://ambientcg.com/view?id=Grass005",
+    "license": "CC0",
+    "archive_url": "https://ambientcg.com/get?file=Grass005_1K-JPG.zip",
+    "archive_sha256": "58a7fb7f32c44a86879483325b62781d04e0ab8f70b0f70ede36c8f1726f8a22",
+    "archive_bytes": 10442657,
+    "width_m": 1.4,
+    "method": "procedural with bitmap elements; existing three maps confirmed byte-identical; new matching displacement retained; 1.4m visual comparison scale assumed",
+    "maps": {
+      "diffuse": {
+        "sha256": "5fd8edc1a04e2b9b093229dd0ec41f29668dda9fc698f6610b12cdd83b7690cb",
+        "source_file": "Grass005_1K-JPG_Color.jpg",
+        "repo_path": "dist/textures/lawn_v5_diff.jpg"
+      },
+      "nor_gl": {
+        "sha256": "f89e3a1701511d379a9772774ec6b9d7b7ccf3e944fdcc2b98c09dee4cfd804f",
+        "source_file": "Grass005_1K-JPG_NormalGL.jpg",
+        "repo_path": "dist/textures/lawn_v5_normal.jpg"
+      },
+      "rough": {
+        "sha256": "04ca3a66eee6105cac9754ac773ffd4ee63ca2222984554c4c04b0cdca80da26",
+        "source_file": "Grass005_1K-JPG_Roughness.jpg",
+        "repo_path": "dist/textures/lawn_v5_rough.jpg"
+      },
+      "displacement": {
+        "path": "Grass005/displacement.jpg",
+        "sha256": "5561732fa24d512132bbf84eb6c517fba82eb83d55bdfeac51cda60a7a2c2aac",
+        "source_file": "Grass005_1K-JPG_Displacement.jpg"
+      }
+    }
+  },
+  "Ground037": {
+    "source": "https://ambientcg.com/view?id=Ground037",
+    "license": "CC0",
+    "archive_url": "https://ambientcg.com/get?file=Ground037_1K-JPG.zip",
+    "archive_sha256": "4e69db2b7251b1736fa70fe6fe4ab80d64bd220117dd5dd4c7caaead51c2574e",
+    "archive_bytes": 10574958,
+    "width_m": 2.1,
+    "method": "photogrammetry; API dimensionX 210cm",
+    "maps": {
+      "diffuse": {
+        "path": "Ground037/diffuse.jpg",
+        "sha256": "d92bec8a35b9cb16ec79b421ca0f572a7400286eae109beafa266629ef49a6cf",
+        "source_file": "Ground037_1K-JPG_Color.jpg"
+      },
+      "nor_gl": {
+        "path": "Ground037/nor_gl.jpg",
+        "sha256": "ea59dbdcfa5bf2f28bdd4aa896d4e5f96c4cce5939100dcc6db4bbbcdebfe38d",
+        "source_file": "Ground037_1K-JPG_NormalGL.jpg"
+      },
+      "rough": {
+        "path": "Ground037/rough.jpg",
+        "sha256": "3786b088e981aae562f06b6477972d379cffd09a5cc542ab42f9ffd94f9bcb0e",
+        "source_file": "Ground037_1K-JPG_Roughness.jpg"
+      },
+      "displacement": {
+        "path": "Ground037/displacement.jpg",
+        "sha256": "bc102168f5d014ce208ed5c1d9140c39513d29303e1b3436cb06c92c7780e419",
+        "source_file": "Ground037_1K-JPG_Displacement.jpg"
+      }
+    }
+  }
+}

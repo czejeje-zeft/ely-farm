@@ -1,0 +1,115 @@
+{
+	"fixed_viewpoints": [
+		[
+			"approach",
+			116.0,
+			55.0,
+			1.68,
+			129.0,
+			35.0,
+			2.15
+		],
+		[
+			"courtyard",
+			119.0,
+			47.5,
+			1.68,
+			131.0,
+			35.0,
+			2.15
+		],
+		[
+			"glazing",
+			125.0,
+			45.3,
+			1.6,
+			131.0,
+			35.0,
+			1.6
+		],
+		[
+			"garden-macro",
+			116.0,
+			50.6,
+			0.34,
+			121.0,
+			46.0,
+			0.21
+		],
+		[
+			"roofline",
+			113.0,
+			43.0,
+			5.2,
+			128.0,
+			31.0,
+			2.4
+		]
+	],
+	"frames": {
+		"approach": {
+			"draw_calls": 551.0,
+			"far_grass_tufts": 789,
+			"fine_grass_tufts": 1100,
+			"fps_mean": 32.0097651123436,
+			"mid_grass_tufts": 590,
+			"near_grass_tufts": 767,
+			"near_trees": 4,
+			"primitives": 2847038.0,
+			"render_scale": 1.0
+		},
+		"courtyard": {
+			"draw_calls": 504.0,
+			"far_grass_tufts": 1086,
+			"fine_grass_tufts": 720,
+			"fps_mean": 39.9467022221907,
+			"mid_grass_tufts": 376,
+			"near_grass_tufts": 325,
+			"near_trees": 4,
+			"primitives": 1644660.0,
+			"render_scale": 1.0
+		},
+		"garden-macro": {
+			"draw_calls": 510.0,
+			"far_grass_tufts": 987,
+			"fine_grass_tufts": 1063,
+			"fps_mean": 39.4017932193892,
+			"mid_grass_tufts": 579,
+			"near_grass_tufts": 478,
+			"near_trees": 4,
+			"primitives": 2166193.0,
+			"render_scale": 1.0
+		},
+		"glazing": {
+			"draw_calls": 508.0,
+			"far_grass_tufts": 821,
+			"fine_grass_tufts": 517,
+			"fps_mean": 39.8846359064537,
+			"mid_grass_tufts": 234,
+			"near_grass_tufts": 232,
+			"near_trees": 4,
+			"primitives": 1638339.0,
+			"render_scale": 1.0
+		},
+		"roofline": {
+			"draw_calls": 514.0,
+			"far_grass_tufts": 928,
+			"fine_grass_tufts": 1100,
+			"fps_mean": 34.4149045598219,
+			"mid_grass_tufts": 543,
+			"near_grass_tufts": 584,
+			"near_trees": 4,
+			"primitives": 2043924.0,
+			"render_scale": 1.0
+		}
+	},
+	"material_surface_counts": {
+		"glass": 3,
+		"plant_alpha": 5,
+		"planter_soil": 1,
+		"stone": 2,
+		"wood": 5
+	},
+	"quality": "v9-exterior-candidate",
+	"renderer": "gl_compatibility"
+}

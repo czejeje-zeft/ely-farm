@@ -10,6 +10,10 @@ uniform sampler2D sparse_detail : source_color, repeat_enable, filter_linear_mip
 uniform sampler2D sparse_normal : hint_normal, repeat_enable, filter_linear_mipmap;
 uniform sampler2D leafy_detail : source_color, repeat_enable, filter_linear_mipmap;
 uniform sampler2D shade_map : filter_linear_mipmap;
+uniform sampler2D bed_mask : filter_linear_mipmap;
+uniform sampler2D moss_detail : source_color, repeat_enable, filter_linear_mipmap;
+uniform sampler2D moss_normal : hint_normal, repeat_enable, filter_linear_mipmap;
+uniform sampler2D moss_rough : repeat_enable, filter_linear_mipmap;
 uniform sampler2D grass_height : repeat_enable, filter_linear_mipmap;
 uniform sampler2D earth_height : repeat_enable, filter_linear_mipmap;
 uniform vec2 relief_center=vec2(0.0);
@@ -22,8 +26,8 @@ void vertex(){
         vec2 p=world_pos.xz;
         vec2 uv=clamp((p+vec2(200.0,125.0))/vec2(400.0,250.0),vec2(0.0),vec2(1.0));
         vec3 macro=textureLod(ground_macro,uv,0.0).rgb;
-        float vegetation=smoothstep(-.015,.043,macro.g-macro.r);
-        float h=mix(textureLod(earth_height,p/2.3,0.0).r,textureLod(grass_height,p*.5,0.0).r,vegetation);
+        float vegetation=smoothstep(-.015,.043,macro.g-macro.r)*(1.0-textureLod(bed_mask,uv,0.0).r);
+        float h=mix(textureLod(earth_height,p/2.3,0.0).r,textureLod(grass_height,p*.7142857,0.0).r,vegetation);
         vec2 edge=relief_half_size-abs(p-relief_center);
         float taper=smoothstep(0.0,1.3,min(edge.x,edge.y));
         VERTEX.y += h*relief_strength*taper;
@@ -36,26 +40,33 @@ void fragment(){
     vec3 macro=texture(ground_macro,uv).rgb;
     // Preserve the brown road/plot boundaries but replace the colored raster
     // as the close surface with physically scaled photographic scans.
-    float green=smoothstep(-.015,.043,macro.g-macro.r);
+    float planted_bed=texture(bed_mask,uv).r;
+    float green=smoothstep(-.015,.043,macro.g-macro.r)*(1.0-planted_bed);
     float blend=1.0-smoothstep(30.0,105.0,distance(world_pos,CAMERA_POSITION_WORLD));
     float patch=sin(p.x*.21+sin(p.y*.145))*sin(p.y*.18+p.x*.071)*.5+.5;
     vec3 grass=texture(leafy_detail,p*.5).rgb;
     vec3 sparse=texture(sparse_detail,p*.5).rgb;
-    vec3 lawn=texture(grass_detail,p*.8).rgb;
+    vec3 lawn=texture(grass_detail,p*.7142857).rgb;
     vec3 turf=mix(lawn,grass,.20+patch*.12);
     turf=mix(turf,sparse,smoothstep(.78,.99,patch)*.15);
     turf*=vec3(.75,.76,.69);
     float neutral=dot(turf,vec3(.2126,.7152,.0722));
     turf=mix(turf,vec3(neutral),.10);
+    float shade=texture(shade_map,uv).r;
+    float moss_mix=(smoothstep(.08,.45,shade)*.66 + smoothstep(.76,.97,patch)*.17)*(1.0-planted_bed);
+    vec3 moss=texture(moss_detail,p/2.1).rgb;
+    turf=mix(turf,moss,clamp(moss_mix,0.0,.76));
     vec3 earth=texture(earth_detail,p/2.3).rgb;
     vec3 micro=mix(earth,turf,green);
     float broad=clamp(dot(macro,vec3(.2126,.7152,.0722))/.15,.78,1.12);
     vec3 base=mix(macro,macro*vec3(.60,.66,.54),green*.7);
+    base=mix(base,earth,planted_bed*.88);
     float canopy=texture(shade_map,uv).r;
     ALBEDO=mix(base,micro*broad,blend*.94)*(1.0-canopy*.53);
-    vec3 gn=mix(texture(grass_normal,p*.8).rgb,texture(sparse_normal,p*.5).rgb,patch*.5);
+    vec3 gn=mix(texture(grass_normal,p*.7142857).rgb,texture(sparse_normal,p*.5).rgb,patch*.5);
+    gn=mix(gn,texture(moss_normal,p/2.1).rgb,clamp(moss_mix,0.0,.76));
     NORMAL_MAP=mix(vec3(.5,.5,1.0),mix(texture(earth_normal,p/2.3).rgb,gn,green),blend*.72);
     NORMAL_MAP_DEPTH=.75;
-    ROUGHNESS=mix(.91,texture(earth_rough,p/2.3).r,blend*(1.0-green));
+    ROUGHNESS=mix(mix(.91,texture(moss_rough,p/2.1).r,moss_mix*green),texture(earth_rough,p/2.3).r,blend*(1.0-green));
     SPECULAR=.12;
 }

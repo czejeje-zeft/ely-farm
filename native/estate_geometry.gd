@@ -56,6 +56,7 @@ func build(progress:Callable)->void:
 			roots[name]=model
 			add_child(model)
 		await get_tree().process_frame
+	if "--lookdev-v9" in OS.get_cmdline_user_args():show_v9_exterior_candidate()
 	build_architecture_collisions()
 	build_fences()
 	progress.call("Placing livestock and farm machines…",0.55)
@@ -106,7 +107,7 @@ func setup_environment()->void:
 func build_terrain()->void:
 	var ground:=ShaderMaterial.new()
 	ground.shader=preload("res://estate_terrain.gdshader")
-	var texs:Dictionary={"ground_macro":WM+"ground-real.jpg","grass_detail":BASE+"terrain/lawn_v5_diff.jpg","grass_normal":BASE+"terrain/lawn_v5_normal.jpg","earth_detail":BASE+"terrain-scans/mud_forest/diffuse.jpg","earth_normal":BASE+"terrain-scans/mud_forest/nor_gl.jpg","earth_rough":BASE+"terrain-scans/mud_forest/rough.jpg","sparse_detail":BASE+"terrain-scans/sparse_grass/diffuse.jpg","sparse_normal":BASE+"terrain-scans/sparse_grass/nor_gl.jpg","leafy_detail":BASE+"terrain-scans/leafy_grass/diffuse.jpg","shade_map":WM+"canopy-shade.png"}
+	var texs:Dictionary={"ground_macro":WM+"ground-real.jpg","grass_detail":BASE+"terrain/lawn_v5_diff.jpg","grass_normal":BASE+"terrain/lawn_v5_normal.jpg","earth_detail":BASE+"terrain-scans/mud_forest/diffuse.jpg","earth_normal":BASE+"terrain-scans/mud_forest/nor_gl.jpg","earth_rough":BASE+"terrain-scans/mud_forest/rough.jpg","sparse_detail":BASE+"terrain-scans/sparse_grass/diffuse.jpg","sparse_normal":BASE+"terrain-scans/sparse_grass/nor_gl.jpg","leafy_detail":BASE+"terrain-scans/leafy_grass/diffuse.jpg","shade_map":WM+"canopy-shade.png","bed_mask":WM+"bed-material-mask.png","moss_detail":BASE+"courtyard-ground/Ground037/diffuse.jpg","moss_normal":BASE+"courtyard-ground/Ground037/nor_gl.jpg","moss_rough":BASE+"courtyard-ground/Ground037/rough.jpg"}
 	for k in texs:ground.set_shader_parameter(k,load(texs[k]))
 	# Split the 400x250 canonical surface without any overlaps or gaps.
 	# A denser M1 courtyard patch samples real height maps at vertices;
@@ -114,7 +115,7 @@ func build_terrain()->void:
 	for region in [[0,0,400,16],[0,16,108,50],[146,16,254,50],[0,66,400,184]]:
 		plane_rect(region[0],region[1],region[2],region[3],.04,ground)
 	courtyard_relief=ground.duplicate() as ShaderMaterial
-	courtyard_relief.set_shader_parameter("grass_height",load(BASE+"terrain-scans/leafy_grass/displacement.jpg"))
+	courtyard_relief.set_shader_parameter("grass_height",load(BASE+"courtyard-ground/Grass005/displacement.jpg"))
 	courtyard_relief.set_shader_parameter("earth_height",load(BASE+"terrain-scans/mud_forest/displacement.jpg"))
 	courtyard_relief.set_shader_parameter("relief_center",Vector2(127.0-200.0,41.0-125.0))
 	courtyard_relief.set_shader_parameter("relief_half_size",Vector2(19.0,25.0))
@@ -154,7 +155,7 @@ func load_scene_model(n:String)->Node3D:
 	var packed:PackedScene=load(path)
 	if packed==null:return null
 	var model:=packed.instantiate() as Node3D
-	if n in ["home","garage-lookdev"]:adapt_house_materials(model)
+	if n in ["home","garage-lookdev","home-v9-exterior-lookdev"]:adapt_house_materials(model)
 	var instance_path:=WM+"models/"+n+"-instances.json"
 	if FileAccess.file_exists(instance_path):
 		var groups:Dictionary=read_data(instance_path)
@@ -238,6 +239,20 @@ func adapt_house_materials(model:Node3D)->void:
 				soil.uv1_world_triplanar=true;soil.uv1_triplanar=true;soil.uv1_scale=Vector3(.44,.44,.44);soil.uv1_offset=Vector3.ZERO
 				mesh.surface_set_material(i,soil);material_audit["planter_soil"]+=1
 	print("M1_HOUSE_MATERIAL_AUDIT ",JSON.stringify(material_audit))
+
+func show_v9_exterior_candidate()->void:
+	# Preview only. Source envelope spans x[-4.04,10.96], z[-9.17,8.83];
+	# align it exactly to approved [122,137] × [26,44] envelope. No
+	# unreviewed interior furniture or altered layout is promoted to game.
+	var candidate:=load_scene_model("home-v9-exterior-lookdev")
+	if candidate==null:return
+	var base:Node3D=roots["home"]
+	for child in base.find_children("*","MeshInstance3D",true,false):child.hide()
+	for child in base.find_children("*","MultiMeshInstance3D",true,false):
+		var label:=String(child.name)
+		if not label.begins_with("batch_") or int(label.substr(6,3))<7:child.hide()
+	candidate.position=v(126.04,35.17,0.0);candidate.name="M1_V9ExteriorCandidate"
+	add_child(candidate)
 
 func build_architecture_collisions()->void:
 	# Exact footprints follow existing Rev07 visual geometry. Outdoor free roam:

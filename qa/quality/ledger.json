@@ -63,12 +63,20 @@
         "qa/quality/M1/garage-candidate/garage-door-and-detail.png",
         "qa/quality/M1/garage-candidate/metrics.json",
         "assets/source-courtyard-plants/manifest.json",
-        "assets/source-architecture/home-courtyard-report.json"
+        "assets/source-architecture/home-courtyard-report.json",
+        "qa/quality/M1/detail/approach.png",
+        "qa/quality/M1/detail/roofline.png",
+        "qa/quality/M1/v9-exterior-candidate/approach.png",
+        "qa/quality/M1/v9-exterior-candidate/courtyard.png",
+        "qa/quality/M1/v9-exterior-candidate/glazing.png",
+        "qa/quality/M1/v9-exterior-candidate/metrics.json",
+        "assets/source-courtyard-ground/manifest.json",
+        "assets/source-architecture/home-v9-exterior-report.json"
       ],
-      "next": "M1 A4: physically correct close ground material zones (canonical flower beds and exact V5 garden ellipses, deck, stairs, stepping stone masks). Compare a real lush lawn PBR and photogrammetric woodland soil material from CC0 source, no artificial green/missing grass foreground. Inspect full scene at fixed view and near leaf/stone/wood, reduce repeated texture motif and actual soft shadow/ground contact. Keep garage candidate separate until its own gate passes; no mass scale into M2.",
-      "candidate": "M1 A3 — photo leaf alpha, ground micro-relief and optional real Forward+ probe",
-      "review": "Actual GPU Eco five and Compatibility Detail five views, one actual Intel UHD Vulkan Forward+ view with SSAO + SSIL. Genuine verified Poly Haven alpha masks restored all five garden plant material groups (four downloaded, original periwinkle); fern/refined leaf silhouettes no longer flat billboard-shaped leaves. Planter soil uses photo PBR. Added actual centimeter-scale vertex height displacement in 38x50m courtyard, intact total 400x250 plan surface, near/mid/far grass with cropped authentic tuft. Color management corrected grass constants across render backends. Garage candidate from existing source visually preferable to grey placeholder but white concrete, empty bays, striped door artifacts and no furnishings: NOT accepted; preview flag only. Forward+ sky and AO more plausible but not high-end photoreal; screenshot still overtly game-like. Flat/green lawn and sparse patches, hard shadows, simplistic stones, repeated wood, trees and empty architecture fail gate. Do not call M1 passed.",
-      "technical": "Canonical native smoke passed, material audit glass=1, stone=2, wood=2, plant alpha=5, planter soil=1. Five 45-frame Eco samples ≈30 FPS (cap) at 1100x500, Compatibility Detail ≈29.6–34.3 FPS at 1280x720. Actual optional Vulkan Forward+ Intel UHD: 15.94 FPS in single 45-frame approach sample; load 25.8 sec, >3.1M visible primitives, FAIL for local interactive 30 FPS; keep Compatibility default. Not 10-minute or physical Android qualification. Garage candidate separate review frames only.",
+      "next": "M1 A5: species-correct jasmine and portulaca candidates for F5, individual close-up asset views and geometry/LOD audit before placement. Improve lawn blade density and color, reduce artificial high-contrast noise and refine photo-based masonry and lighting. Preserve V9 rooftop design as alternative only; no mass integration into M2. Gate still FAIL.",
+      "candidate": "M1 A4 - grounded material zones and alternative V9 exterior",
+      "review": "Actual Eco and Compatibility Detail native GPU frames viewed. Corrected canonical flowerbed and garden ellipse ground material masks and grass exclusions for original deck, stairs and entry path. Grass005 maps match existing source byte-for-byte; verified matching height map and Ground037 woodland photo PBR added. F5 bed is now visibly bare soil, NOT populated with the required jasmine and portulaca; lawn remains patchy, lime-green and too flat, ground contact and shadows need work. Existing V5 roofline and courtyard deck retained; separately reviewed V9 exterior has a usable rooftop stair and railing and better masonry silhouette, but empty interior and bare surroundings, unnatural lighting, and higher render cost. Do not replace default with this unaccepted candidate. Neither is photorealistic; all categories below threshold.",
+      "technical": "Native world smoke passed: exact plan and 9189 architecture instance transforms remain, grass exclusions road, pond, beds, deck. At 1100x500, 45-frame samples: Eco ~30 capped, Detail 43.12-52.76 FPS, V9 candidate ~32-40 FPS. Detail now distance-culls distant detail while preserving transforms and base geometry. Resolution differs from A3 Detail (1280x720), not a controlled FPS comparison. No sustained 10-minute or physical Android qualification. Optional Forward+ remains non-default.",
       "history": [
         {
           "candidate": "A2",
@@ -91,6 +99,36 @@
             "qa/quality/M1/detail/glazing.png",
             "qa/quality/M1/detail/garden-macro.png",
             "qa/quality/M1/detail/metrics.json",
+            "assets/source-architecture/home-courtyard-report.json"
+          ]
+        },
+        {
+          "candidate": "A3",
+          "commit": "af421fb9cfe6355263b01ba11ed649c2810046b5",
+          "visual_scores": {
+            "geometry_silhouette": 5,
+            "material_detail": 5,
+            "lighting_integration": 4,
+            "composition_density": 4,
+            "motion_temporal_stability": 3,
+            "platform_fidelity_performance": 5
+          },
+          "review": "Actual GPU Eco five and Compatibility Detail five views, one actual Intel UHD Vulkan Forward+ view with SSAO + SSIL. Genuine verified Poly Haven alpha masks restored all five garden plant material groups (four downloaded, original periwinkle); fern/refined leaf silhouettes no longer flat billboard-shaped leaves. Planter soil uses photo PBR. Added actual centimeter-scale vertex height displacement in 38x50m courtyard, intact total 400x250 plan surface, near/mid/far grass with cropped authentic tuft. Color management corrected grass constants across render backends. Garage candidate from existing source visually preferable to grey placeholder but white concrete, empty bays, striped door artifacts and no furnishings: NOT accepted; preview flag only. Forward+ sky and AO more plausible but not high-end photoreal; screenshot still overtly game-like. Flat/green lawn and sparse patches, hard shadows, simplistic stones, repeated wood, trees and empty architecture fail gate. Do not call M1 passed.",
+          "evidence": [
+            "qa/quality/M1/eco/approach.png",
+            "qa/quality/M1/eco/courtyard.png",
+            "qa/quality/M1/eco/garden-macro.png",
+            "qa/quality/M1/eco/metrics.json",
+            "qa/quality/M1/detail/courtyard.png",
+            "qa/quality/M1/detail/glazing.png",
+            "qa/quality/M1/detail/garden-macro.png",
+            "qa/quality/M1/detail/metrics.json",
+            "qa/quality/M1/forward-probe/approach.png",
+            "qa/quality/M1/forward-probe/metrics.json",
+            "qa/quality/M1/garage-candidate/garage-approach.png",
+            "qa/quality/M1/garage-candidate/garage-door-and-detail.png",
+            "qa/quality/M1/garage-candidate/metrics.json",
+            "assets/source-courtyard-plants/manifest.json",
             "assets/source-architecture/home-courtyard-report.json"
           ]
         }
@@ -234,5 +272,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "M1 A3 real asset alpha, relief and real Vulkan probe; visual gate FAIL. Next A4 focused terrain and grounding; don't advance M2. User-added professional gameplay contract P01–P09 included in M3–M7; current M1 unchanged."
+  "last_checkpoint": "M1 A4 actual native views and ground masks + V9 exterior comparison; failed visual gate. A5 individual botanical asset work next; gameplay contract P01-P09 enforceable in M3-M7."
 }

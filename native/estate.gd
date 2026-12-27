@@ -24,8 +24,8 @@ var lookdev_mode:bool=false
 func _ready()->void:
 	var started:=Time.get_ticks_msec()
 	var args:=OS.get_cmdline_user_args()
-	lookdev_mode="--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args
-	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args) else 0
+	lookdev_mode="--lookdev" in args or "--lookdev-eco" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args
+	if lookdev_mode:GameState.quality=2 if ("--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args) else 0
 	make_loading()
 	geometry=EstateGeometry.new()
 	geometry.quality=GameState.quality
@@ -63,6 +63,8 @@ func _ready()->void:
 		assert(grass.near_count>0 and grass.fill_count>0)
 		assert(not grass.vegetated(0,-1)) # road crossing in canonical map
 		assert(not grass.vegetated(99,80)) # duck pond
+		assert(not grass.vegetated(-84,-75)) # canonical F5 bed
+		assert(not grass.vegetated(-79,-87)) # raised timber deck
 		assert(geometry.foliage.active.size()>0)
 		assert(geometry.animal_sites.size()==206 and geometry.plan["points"].size()==171 and geometry.crop_sites.size()==14805)
 		var old:=player.position
@@ -178,11 +180,15 @@ func apply_quality()->void:
 	Engine.max_fps=30 if GameState.quality==0 else 60
 	geometry.quality=GameState.quality
 	geometry.sun.shadow_enabled=GameState.quality>=2
+	geometry.sun.directional_shadow_max_distance=42.0 if GameState.quality>=2 else 28.0
+	geometry.sun.directional_shadow_mode=DirectionalLight3D.SHADOW_PARALLEL_2_SPLITS
+	geometry.sun.directional_shadow_blend_splits=true
+	geometry.sun.light_angular_distance=.5 if (GameState.quality>=2 and RenderingServer.get_current_rendering_method()=="forward_plus") else 0.0
 	if geometry.courtyard_relief:geometry.courtyard_relief.set_shader_parameter("relief_strength",.025 if GameState.quality>=2 else .012)
 	for batch in geometry.static_parts:
 		var group:String=batch.get_meta("group","")
-		var distance:float=85.0 if group=="greenhouse" else (100.0 if group=="home" else 90.0)
-		batch.visibility_range_end=distance if GameState.quality==0 else (distance*1.5 if GameState.quality==1 else 0.0)
+		var distance:float=70.0 if group=="greenhouse" else (100.0 if group=="home" else (76.0 if group=="actor" else 90.0))
+		batch.visibility_range_end=distance if GameState.quality==0 else (distance*1.4 if GameState.quality==1 else distance*1.8)
 		batch.visibility_range_end_margin=8.0
 		if group=="home":batch.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_ON if GameState.quality>=2 else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	for b in geometry.crop_batches:b.visibility_range_end=42.0 if GameState.quality==0 else 65.0
@@ -258,6 +264,7 @@ func courtyard_lookdev()->void:
 	var renderer:=RenderingServer.get_current_rendering_method()
 	if "--lookdev-probe" in OS.get_cmdline_user_args():tier="forward-probe"
 	if "--lookdev-garage" in OS.get_cmdline_user_args():tier="garage-candidate"
+	if "--lookdev-v9" in OS.get_cmdline_user_args():tier="v9-exterior-candidate"
 	var dir:=ProjectSettings.globalize_path("res://../qa/quality/M1/"+tier)
 	DirAccess.make_dir_recursive_absolute(dir)
 	hud.hide();player.set_control(false)
