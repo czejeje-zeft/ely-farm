@@ -65,7 +65,7 @@ func build(progress:Callable)->void:
 	if "--lookdev-bermuda" in OS.get_cmdline_user_args() or "--lookdev-bermuda-eco" in OS.get_cmdline_user_args():adapt_courtyard_shrubs()
 	build_architecture_collisions()
 	build_fences()
-	if "--gate-smoke" in OS.get_cmdline_user_args() or "--gate-qa" in OS.get_cmdline_user_args() or "--gate-play" in OS.get_cmdline_user_args() or "--water-qa" in OS.get_cmdline_user_args() or "--water-eco-qa" in OS.get_cmdline_user_args() or "--water-play" in OS.get_cmdline_user_args():
+	if wants_gate():
 		main_gate=EstateGate.new();main_gate.position=v(400,123,.04);add_child(main_gate)
 	progress.call("Placing livestock and farm machines…",0.55)
 	for typ in ["cow","sheep","hen","duck","goose","turkey"]:
@@ -89,6 +89,10 @@ func build(progress:Callable)->void:
 	progress.call("Estate ready",1.0)
 	await get_tree().process_frame
 
+func wants_hydrography()->bool:
+	return "--water-qa" in OS.get_cmdline_user_args() or "--water-eco-qa" in OS.get_cmdline_user_args() or "--water-play" in OS.get_cmdline_user_args()
+func wants_gate()->bool:
+	return wants_hydrography() or "--gate-smoke" in OS.get_cmdline_user_args() or "--gate-qa" in OS.get_cmdline_user_args() or "--gate-play" in OS.get_cmdline_user_args()
 func soft_lookdev()->bool:
 	return "--lookdev-climate" in OS.get_cmdline_user_args() or "--lookdev-soft" in OS.get_cmdline_user_args() or "--lookdev-soft-eco" in OS.get_cmdline_user_args()
 
@@ -124,7 +128,7 @@ func setup_environment()->void:
 	sun.shadow_enabled=quality>=2;sun.directional_shadow_max_distance=65.0;add_child(sun)
 
 func build_terrain()->void:
-	var hydro_trial:bool="--water-qa" in OS.get_cmdline_user_args() or "--water-eco-qa" in OS.get_cmdline_user_args() or "--water-play" in OS.get_cmdline_user_args()
+	var hydro_trial:bool=wants_hydrography()
 	var ground:=ShaderMaterial.new()
 	ground.shader=preload("res://estate_terrain.gdshader")
 	var texs:Dictionary={"ground_macro":WM+"ground-real.jpg","grass_detail":BASE+"terrain/lawn_v5_diff.jpg","grass_normal":BASE+"terrain/lawn_v5_normal.jpg","earth_detail":BASE+"terrain-scans/mud_forest/diffuse.jpg","earth_normal":BASE+"terrain-scans/mud_forest/nor_gl.jpg","earth_rough":BASE+"terrain-scans/mud_forest/rough.jpg","sparse_detail":BASE+"terrain-scans/sparse_grass/diffuse.jpg","sparse_normal":BASE+"terrain-scans/sparse_grass/nor_gl.jpg","leafy_detail":BASE+"terrain-scans/leafy_grass/diffuse.jpg","shade_map":WM+"canopy-shade.png","bed_mask":WM+"bed-material-mask.png","moss_detail":BASE+"courtyard-ground/Ground037/diffuse.jpg","moss_normal":BASE+"courtyard-ground/Ground037/nor_gl.jpg","moss_rough":BASE+"courtyard-ground/Ground037/rough.jpg"}

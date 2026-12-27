@@ -1,0 +1,13 @@
+{
+  "native_resume": "PASS",
+  "position": [
+    217.9945,
+    0.039657,
+    -2.999999
+  ],
+  "equipped": "watering-can",
+  "gate_open": true,
+  "house_front_door_open": true,
+  "baseline_regression": "WORLD_SMOKE_OK exact data, 3 architecture groups, 9189 instance transforms, movement, POV, map, live clock and pause",
+  "physical_android": false
+}

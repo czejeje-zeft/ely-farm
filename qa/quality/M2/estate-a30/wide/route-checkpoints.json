@@ -1,0 +1,369 @@
+{
+	"actual_travel_m": 494.76931697689,
+	"route": [
+		{
+			"actual_input_frames": 133,
+			"actual_plan": [
+				125.884750366211,
+				41.0550003051758
+			],
+			"actual_travel_m": 3.16186557151377,
+			"error_m": 0.0570756644010544,
+			"label": "source lawn",
+			"target_plan": [
+				125.900001525879,
+				41.0
+			]
+		},
+		{
+			"actual_input_frames": 138,
+			"actual_plan": [
+				125.366882324219,
+				37.7764892578125
+			],
+			"actual_travel_m": 3.29574307333678,
+			"error_m": 0.0783335044980049,
+			"label": "source ramp",
+			"target_plan": [
+				125.349998474121,
+				37.6999969482422
+			]
+		},
+		{
+			"actual_input_frames": 66,
+			"actual_plan": [
+				125.350997924805,
+				36.203971862793
+			],
+			"actual_travel_m": 1.54368521180004,
+			"error_m": 0.0639802813529968,
+			"label": "deck",
+			"target_plan": [
+				125.349998474121,
+				36.1399993896484
+			]
+		},
+		{
+			"actual_input_frames": 119,
+			"actual_plan": [
+				123.126014709473,
+				37.0322113037109
+			],
+			"actual_travel_m": 2.44607703201473,
+			"error_m": 0.0780661180615425,
+			"label": "bench",
+			"target_plan": [
+				123.050003051758,
+				37.0500030517578
+			]
+		},
+		{
+			"actual_input_frames": 102,
+			"actual_plan": [
+				125.292999267578,
+				36.1833572387695
+			],
+			"actual_travel_m": 2.3641439024359,
+			"error_m": 0.0716157257556915,
+			"label": "entry approach",
+			"target_plan": [
+				125.349998474121,
+				36.1399993896484
+			]
+		},
+		{
+			"actual_input_frames": 83,
+			"actual_plan": [
+				125.346939086914,
+				34.1781539916992
+			],
+			"actual_travel_m": 1.97015438321978,
+			"error_m": 0.0782153755426407,
+			"label": "actual furnished interior",
+			"target_plan": [
+				125.349998474121,
+				34.0999984741211
+			]
+		},
+		{
+			"actual_input_frames": 79,
+			"actual_plan": [
+				125.349838256836,
+				36.0631408691406
+			],
+			"actual_travel_m": 1.84915430471301,
+			"error_m": 0.0768586844205856,
+			"label": "exit",
+			"target_plan": [
+				125.349998474121,
+				36.1399993896484
+			]
+		},
+		{
+			"actual_input_frames": 65,
+			"actual_plan": [
+				125.349952697754,
+				37.6345825195313
+			],
+			"actual_travel_m": 1.5391979268752,
+			"error_m": 0.0654144436120987,
+			"label": "ramp down",
+			"target_plan": [
+				125.349998474121,
+				37.6999969482422
+			]
+		},
+		{
+			"actual_input_frames": 138,
+			"actual_plan": [
+				125.882675170898,
+				40.9278030395508
+			],
+			"actual_travel_m": 3.31223658332601,
+			"error_m": 0.0742469057440758,
+			"label": "garden",
+			"target_plan": [
+				125.900001525879,
+				41.0
+			]
+		},
+		{
+			"actual_input_frames": 373,
+			"actual_plan": [
+				125.356384277344,
+				49.926383972168
+			],
+			"actual_travel_m": 8.99599129427224,
+			"error_m": 0.0738924741744995,
+			"label": "full courtyard path",
+			"target_plan": [
+				125.349998474121,
+				50.0
+			]
+		},
+		{
+			"actual_input_frames": 46,
+			"actual_plan": [
+				125.033828735352,
+				52.4341125488281
+			],
+			"actual_travel_m": 2.32571494858712,
+			"error_m": 0.0740644261240959,
+			"label": "private yard exit",
+			"target_plan": [
+				125.0,
+				52.5
+			]
+		},
+		{
+			"actual_input_frames": 148,
+			"actual_plan": [
+				125.001052856445,
+				60.937744140625
+			],
+			"actual_travel_m": 8.29259941726923,
+			"error_m": 0.0622647628188133,
+			"label": "garage west clearance",
+			"target_plan": [
+				125.0,
+				61.0
+			]
+		},
+		{
+			"actual_input_frames": 136,
+			"actual_plan": [
+				125.000045776367,
+				68.7643775939941
+			],
+			"actual_travel_m": 7.61592415347695,
+			"error_m": 0.0356216728687286,
+			"label": "orchard edge",
+			"target_plan": [
+				125.0,
+				68.7999992370605
+			]
+		},
+		{
+			"actual_input_frames": 598,
+			"actual_plan": [
+				125.000045776367,
+				102.770265579224
+			],
+			"actual_travel_m": 33.8010395094752,
+			"error_m": 0.0297336932271719,
+			"label": "east of greenhouse rows",
+			"target_plan": [
+				125.0,
+				102.799999237061
+			]
+		},
+		{
+			"actual_input_frames": 882,
+			"actual_plan": [
+				75.0422897338867,
+				102.799959182739
+			],
+			"actual_travel_m": 49.7654880899936,
+			"error_m": 0.0422897525131702,
+			"label": "canonical greenhouse first bay south apron",
+			"target_plan": [
+				75.0,
+				102.799999237061
+			]
+		},
+		{
+			"actual_input_frames": 883,
+			"actual_plan": [
+				124.960807800293,
+				103.994003295898
+			],
+			"actual_travel_m": 49.7514125099406,
+			"error_m": 0.0396483168005943,
+			"label": "return from greenhouse apron",
+			"target_plan": [
+				125.0,
+				104.0
+			]
+		},
+		{
+			"actual_input_frames": 360,
+			"actual_plan": [
+				145.456127166748,
+				104.987558364868
+			],
+			"actual_travel_m": 20.3085175622255,
+			"error_m": 0.0456028468906879,
+			"label": "farm service path",
+			"target_plan": [
+				145.5,
+				105.0
+			]
+		},
+		{
+			"actual_input_frames": 505,
+			"actual_plan": [
+				169.96654510498,
+				119.937812805176
+			],
+			"actual_travel_m": 28.5445805639029,
+			"error_m": 0.0706149935722351,
+			"label": "feedbank road",
+			"target_plan": [
+				170.0,
+				120.0
+			]
+		},
+		{
+			"actual_input_frames": 198,
+			"actual_plan": [
+				171.959466934204,
+				130.959310054779
+			],
+			"actual_travel_m": 11.0062808422372,
+			"error_m": 0.0574334487318993,
+			"label": "feedbank exterior",
+			"target_plan": [
+				172.0,
+				131.0
+			]
+		},
+		{
+			"actual_input_frames": 142,
+			"actual_plan": [
+				171.998886108398,
+				123.01359796524
+			],
+			"actual_travel_m": 7.75535592064261,
+			"error_m": 0.0136435115709901,
+			"label": "main road south",
+			"target_plan": [
+				172.0,
+				123.0
+			]
+		},
+		{
+			"actual_input_frames": 1376,
+			"actual_plan": [
+				249.94649887085,
+				122.999967336655
+			],
+			"actual_travel_m": 77.7684459676966,
+			"error_m": 0.0535011403262615,
+			"label": "main farm road 250m",
+			"target_plan": [
+				250.0,
+				123.0
+			]
+		},
+		{
+			"actual_input_frames": 1410,
+			"actual_plan": [
+				329.966415405273,
+				122.99999833107
+			],
+			"actual_travel_m": 79.8259409330785,
+			"error_m": 0.0335845947265625,
+			"label": "main farm road 330m",
+			"target_plan": [
+				330.0,
+				123.0
+			]
+		},
+		{
+			"actual_input_frames": 1171,
+			"actual_plan": [
+				396.433807373047,
+				122.004168748856
+			],
+			"actual_travel_m": 66.2746436521411,
+			"error_m": 0.0663237720727921,
+			"label": "entry gate approach",
+			"target_plan": [
+				396.5,
+				122.0
+			]
+		},
+		{
+			"actual_input_frames": 30,
+			"actual_plan": [
+				397.19450378418,
+				122.000465631485
+			],
+			"actual_travel_m": 0.724893607199192,
+			"error_m": 0.0554981678724289,
+			"label": "gate interaction distance",
+			"target_plan": [
+				397.25,
+				122.0
+			]
+		},
+		{
+			"actual_input_frames": 237,
+			"actual_plan": [
+				402.922149658203,
+				122.000008821487
+			],
+			"actual_travel_m": 5.69201124832034,
+			"error_m": 0.077850341796875,
+			"label": "actual open gate crossing",
+			"target_plan": [
+				403.0,
+				122.0
+			]
+		},
+		{
+			"actual_input_frames": 267,
+			"actual_plan": [
+				417.971176147461,
+				122.000001430511
+			],
+			"actual_travel_m": 14.8382187671959,
+			"error_m": 0.0288238525390625,
+			"label": "external access road",
+			"target_plan": [
+				418.0,
+				122.0
+			]
+		}
+	]
+}

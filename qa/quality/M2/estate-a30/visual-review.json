@@ -1,0 +1,55 @@
+{
+  "status": "FAIL",
+  "type": "actual native screenshots / subjective self-audit, not acceptance",
+  "rendered": true,
+  "screens": {
+    "01-native-estate-spawn": {
+      "score": 4,
+      "defects": "Grass still has uniform stippled pattern; sparse canopy and low-detail architectural texture. Courtyard scale/clearance improved.",
+      "actual_image": "qa/quality/M2/estate-a30/wide/01-native-estate-spawn.jpg",
+      "sha256": "8036435cef899beddcbd01795be8366a94c524e659af38e452772ba7ee9acd17"
+    },
+    "02-actual-furnished-interior": {
+      "score": 3,
+      "defects": "Overly noisy wall, flat furnishing, no realistic material variation, hand/tool pose simplistic.",
+      "actual_image": "qa/quality/M2/estate-a30/wide/02-actual-furnished-interior.jpg",
+      "sha256": "7676ce1e91204781abde51a31cb122f1a2e93ff4475f7a79c8233f82e3133e0e"
+    },
+    "03-courtyard-to-estate": {
+      "score": 3,
+      "defects": "Garage remains blank placeholder, lawn seam, thin distant vegetation and stiff human silhouette.",
+      "actual_image": "qa/quality/M2/estate-a30/wide/03-courtyard-to-estate.jpg",
+      "sha256": "a31c2c696a0df405431536b7011256625552fdc841004881e7028fcd89c8d63b"
+    },
+    "04-canonical-greenhouse-exterior": {
+      "score": 3,
+      "defects": "Old model still overly uniform, foliage simplistic, glazing/mullions noisy and too bright.",
+      "actual_image": "qa/quality/M2/estate-a30/wide/04-canonical-greenhouse-exterior.jpg",
+      "sha256": "bf479822e2e47d09ea3599e84de8082f12942fa1a556b09f035c9c31e9c141d1"
+    },
+    "05-feedbank-exterior": {
+      "score": 2,
+      "defects": "Featureless warehouse wall and triangular crop sprites. Replace old proxy with measured A19/A20 source.",
+      "actual_image": "qa/quality/M2/estate-a30/wide/05-feedbank-exterior.jpg",
+      "sha256": "c3b03e95628367236825e9bb51cacb27bfbeb1233d67f60c3425f6e1d2df7eee"
+    },
+    "06-actual-main-gate-open": {
+      "score": 2,
+      "defects": "Distant forest white-grey silhouettes, repetitive strips and flat road shoulders.",
+      "actual_image": "qa/quality/M2/estate-a30/wide/06-actual-main-gate-open.jpg",
+      "sha256": "6557791e370e870a8d12c2e36fdf41ef3872f3ed363e5e73d7cc34ea2d238f37"
+    },
+    "07-road-and-river": {
+      "score": 2,
+      "defects": "Flat untextured roadway, white-grey forest, uniform river bank and no wet-road detail.",
+      "actual_image": "qa/quality/M2/estate-a30/wide/07-road-and-river.jpg",
+      "sha256": "5670b22d8ec53249ef88b670d8923bea7927b24f0daf71f62e48ffd8a3c68fb6"
+    }
+  },
+  "next": [
+    "replace canonical farm proxies with independently reviewed source assets",
+    "fix distant forest fog blending, asphalt/shoulders and vegetation density",
+    "improve interior material lighting and hand pose",
+    "package native candidate only after verifying dependencies and rerunning actual route"
+  ]
+}

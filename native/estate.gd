@@ -36,7 +36,7 @@ func _ready()->void:
 	if "--inventory-play" in args:GameState.quality=0
 	if lookdev_mode:GameState.quality=2 if ("--lookdev-bermuda" in args or "--lookdev" in args or "--lookdev-probe" in args or "--lookdev-garage" in args or "--lookdev-v9" in args or "--lookdev-soft" in args or "--lookdev-climate" in args or "--lookdev-lawn" in args or "--gate-qa" in args) else 0
 	make_loading()
-	geometry=EstateGeometry.new()
+	geometry=create_geometry()
 	geometry.quality=GameState.quality
 	add_child(geometry)
 	await geometry.build(update_loading)
@@ -46,7 +46,8 @@ func _ready()->void:
 	player.surface_resolver=ground_sound_surface
 	if "--inventory-qa" in args or "--inventory-smoke" in args or "--inventory-play" in args:
 		setup_inventory_candidate()
-	var saved:=GameState.get_saved_player()
+	configure_candidate_player()
+	var saved:=candidate_saved_state()
 	if candidate_inventory!=null and "--inventory-play" in args:
 		saved=GameState.read_json(INVENTORY_CANDIDATE_SAVE)
 		if saved.has("inventory"):candidate_inventory.restore(saved["inventory"])
@@ -60,9 +61,9 @@ func _ready()->void:
 		geometry.main_gate.restore(saved.get("interactables",{}).get("main_gate",{}))
 	climate=WorldClimate.new()
 	climate.restore(saved.get("climate",{}))
-	climate_director=ClimateDirector.new();add_child(climate_director)
-	climate_director.setup(geometry,player,climate,GameState.quality,"--lookdev-climate" in args)
-	grass=EstateGrass.new();grass.player=player;grass.quality=GameState.quality;add_child(grass)
+	climate_director=create_climate_director();add_child(climate_director)
+	climate_director.setup(geometry,player,climate,GameState.quality,enable_candidate_climate(args))
+	grass=create_grass();grass.player=player;grass.quality=GameState.quality;add_child(grass)
 	climate_director.grass_layer=grass
 	geometry.foliage.player=player;geometry.foliage.update_near(true)
 	make_hud()
@@ -125,6 +126,19 @@ func _ready()->void:
 	elif lookdev_mode:
 		await courtyard_lookdev()
 
+# Extension hooks: production baseline behavior remains default.
+func create_geometry()->EstateGeometry:
+	return EstateGeometry.new()
+func create_grass()->EstateGrass:
+	return EstateGrass.new()
+func create_climate_director()->ClimateDirector:
+	return ClimateDirector.new()
+func configure_candidate_player()->void:
+	pass
+func candidate_saved_state()->Dictionary:
+	return GameState.get_saved_player()
+func enable_candidate_climate(args:PackedStringArray)->bool:
+	return "--lookdev-climate" in args
 func make_loading()->void:
 	loading_layer=CanvasLayer.new();loading_layer.layer=100;add_child(loading_layer)
 	var root:=Control.new();root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);loading_layer.add_child(root)
