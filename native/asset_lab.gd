@@ -2,6 +2,10 @@ extends Node3D
 ## Native A01 landscape specimen. All dimensions are meters.
 const TEX := "res://assets/generated/terrain/"
 const PLANE_SIZE := Vector2(16.0, 14.0)
+var ground_material: ShaderMaterial
+var specimen_mesh: PlaneMesh
+var natural_surface: bool = false
+var surface_button: Button
 var player: CharacterBody3D
 var camera: Camera3D
 var sun: DirectionalLight3D
@@ -95,12 +99,11 @@ func setup_ground() -> void:
 	mesh.subdivide_width = 40
 	mesh.subdivide_depth = 36
 	surface.mesh = mesh
-	var mat := ShaderMaterial.new()
-	mat.shader = preload("res://terrain_material.gdshader")
-	var maps := {"lawn_albedo":"lawn_v5_diff.jpg","lawn_normal":"lawn_v5_normal.jpg","lawn_rough":"lawn_v5_rough.jpg","soil_albedo":"field_diff.jpg","soil_normal":"field_nor_gl.jpg","soil_rough":"field_rough.jpg","dry_albedo":"grass_diff.jpg"}
-	for k in maps:
-		mat.set_shader_parameter(k, load(TEX + maps[k]))
-	surface.material_override = mat
+	specimen_mesh=mesh
+	ground_material = ShaderMaterial.new()
+	ground_material.shader = preload("res://terrain_material.gdshader")
+	apply_ground_maps()
+	surface.material_override = ground_material
 	add_child(surface)
 	var body := StaticBody3D.new()
 	body.name = "GroundCollider"
@@ -125,6 +128,23 @@ func setup_ground() -> void:
 	apron.material_override = apron_mat
 	apron.position.y = -0.035
 	add_child(apron)
+
+func apply_ground_maps() -> void:
+	var scans := "res://assets/generated/terrain-scans/"
+	var maps := {"lawn_albedo":TEX+"lawn_v5_diff.jpg","lawn_normal":TEX+"lawn_v5_normal.jpg","lawn_rough":TEX+"lawn_v5_rough.jpg","soil_albedo":TEX+"field_diff.jpg","soil_normal":TEX+"field_nor_gl.jpg","soil_rough":TEX+"field_rough.jpg","dry_albedo":TEX+"grass_diff.jpg"}
+	if natural_surface:
+		maps["lawn_albedo"]=scans+"leafy_grass/diffuse.jpg"
+		maps["lawn_normal"]=scans+"leafy_grass/nor_gl.jpg"
+		maps["lawn_rough"]=scans+"leafy_grass/rough.jpg"
+		maps["soil_albedo"]=scans+"mud_forest/diffuse.jpg"
+		maps["soil_normal"]=scans+"mud_forest/nor_gl.jpg"
+		maps["soil_rough"]=scans+"mud_forest/rough.jpg"
+	for k in maps:
+		ground_material.set_shader_parameter(k,load(maps[k]))
+	var extra := {"sparse_albedo":"sparse_grass/diffuse.jpg","sparse_normal":"sparse_grass/nor_gl.jpg","sparse_rough":"sparse_grass/rough.jpg","lawn_height":"leafy_grass/displacement.jpg","soil_height":"mud_forest/displacement.jpg","sparse_height":"sparse_grass/displacement.jpg"}
+	for k in extra:
+		ground_material.set_shader_parameter(k,load(scans+extra[k]))
+	ground_material.set_shader_parameter("natural_surface",natural_surface)
 
 func setup_player() -> void:
 	player = CharacterBody3D.new()
@@ -337,6 +357,8 @@ func build_grass() -> void:
 			var z:float=-6.45+j*0.55+rng.randf_range(-0.075,0.075)
 			if x>0.20 or z>6.6:
 				continue
+			if natural_surface and sin(x*1.7+cos(z*1.3)*2.0)*sin(z*1.9)>0.25:
+				continue
 			# Lawn-grade blades 4-10 cm; slight overlap gives natural coverage.
 			var sc:=Vector3(rng.randf_range(0.76,0.97),rng.randf_range(0.40,0.68),rng.randf_range(0.76,0.97))
 			var t:=Transform3D(Basis(Vector3.UP,rng.randf_range(0.0,TAU)).scaled(sc),Vector3(x,0.008,z))
@@ -363,6 +385,8 @@ func build_grass() -> void:
 	triangle_estimate=near.size()*1690+distant.size()*56
 	sun.shadow_enabled=not low_quality
 	get_viewport().scaling_3d_scale=0.70 if low_quality else 1.0
+	specimen_mesh.subdivide_width=40 if low_quality else 112
+	specimen_mesh.subdivide_depth=36 if low_quality else 98
 	if OS.has_feature("mobile"):
 		Engine.max_fps=30
 	if is_instance_valid(grass_label):
@@ -400,7 +424,7 @@ func setup_ui() -> void:
 	title.add_theme_font_size_override("font_size",20)
 	box.add_child(title)
 	info_label = Label.new()
-	info_label.text = "A01 · Grass / soil PBR specimen · 16 × 14 m"
+	info_label.text = "A01 · Grass / soil PBR specimen · 16 × 14 m · Poly Haven CC0"
 	box.add_child(info_label)
 	grass_label = Label.new()
 	grass_label.text = "Mobile · %d scan/LOD patches · %d grass triangles" % [cluster_count,triangle_estimate]
@@ -411,6 +435,7 @@ func setup_ui() -> void:
 	make_button(row,"Macro",func():set_pose("macro"))
 	make_button(row,"Overview",func():set_pose("overview"))
 	quality_button = make_button(row,"Detail",func():low_quality=not low_quality;build_grass())
+	surface_button=make_button(row,"Natural",func():natural_surface=not natural_surface;apply_ground_maps();build_grass();surface_button.text="Lawn" if natural_surface else "Natural")
 	var controls := Label.new()
 	controls.text = "WASD + mouse · click ground to look · Esc releases mouse\nMobile: drag left to walk, drag right to look"
 	controls.add_theme_font_size_override("font_size",12)
@@ -425,6 +450,16 @@ func set_pose(key: String) -> void:
 		camera.position.y = 0.33
 		pitch = -0.36
 		is_frozen = true
+	elif key=="soil":
+		player.position=Vector3(4.4,0.02,3.8)
+		camera.position.y=0.55
+		pitch=-0.53
+		is_frozen=true
+	elif key=="transition":
+		player.position=Vector3(0.45,0.02,3.8)
+		camera.position.y=0.55
+		pitch=-0.53
+		is_frozen=true
 	elif key=="overview":
 		player.position = Vector3(9.0,8.5,10.0)
 		camera.position.y = 0.8
@@ -505,5 +540,15 @@ func run_qa() -> void:
 			var prefix := "mobile" if quality else "detail"
 			img.save_png(out+"/"+prefix+"-"+preset+".png")
 			print("NATIVE_FRAME ",prefix," ",preset," clusters=",cluster_count," triangles=",triangle_estimate," fps=",Engine.get_frames_per_second())
+	natural_surface=true
+	apply_ground_maps()
+	low_quality=false
+	for preset in ["macro","transition","soil"]:
+		set_pose(preset)
+		for i in range(25):
+			await get_tree().process_frame
+		await RenderingServer.frame_post_draw
+		get_viewport().get_texture().get_image().save_png(out+"/natural-"+preset+".png")
+		print("NATIVE_FRAME natural ",preset," - scanned soil/grass transition")
 	get_tree().quit(0)
 

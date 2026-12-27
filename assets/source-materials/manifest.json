@@ -1,0 +1,98 @@
+{
+  "leafy_grass": {
+    "author": "Charlotte Baglioni",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/leafy_grass",
+    "physical_width_m": 2.0,
+    "maps": {
+      "Diffuse": {
+        "path": "leafy_grass/diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_diff_1k.jpg",
+        "md5": "0dbc071e91d6905edfcfbe8eb785a1ab",
+        "bytes": 1195394
+      },
+      "nor_gl": {
+        "path": "leafy_grass/nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_nor_gl_1k.jpg",
+        "md5": "8279e096e204ea326d57a318869f99df",
+        "bytes": 1466049
+      },
+      "Rough": {
+        "path": "leafy_grass/rough.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_rough_1k.jpg",
+        "md5": "05f6bb1383e12b327727d313c5899cf2",
+        "bytes": 511385
+      },
+      "Displacement": {
+        "path": "leafy_grass/displacement.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_disp_1k.jpg",
+        "md5": "df6cb89fb7072d00f2de804bf9e4584d",
+        "bytes": 742755
+      }
+    }
+  },
+  "sparse_grass": {
+    "author": "Amal Kumar",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/sparse_grass",
+    "physical_width_m": 2.0,
+    "maps": {
+      "Diffuse": {
+        "path": "sparse_grass/diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_diff_1k.jpg",
+        "md5": "5d0aba796e1b5882555161c16b10ee9d",
+        "bytes": 955945
+      },
+      "nor_gl": {
+        "path": "sparse_grass/nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_nor_gl_1k.jpg",
+        "md5": "3307e6ce47413c6b4e85885d4b8ae932",
+        "bytes": 1440314
+      },
+      "Rough": {
+        "path": "sparse_grass/rough.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_rough_1k.jpg",
+        "md5": "acf2fd7e352e7635f67f24ecda01e485",
+        "bytes": 463340
+      },
+      "Displacement": {
+        "path": "sparse_grass/displacement.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_disp_1k.jpg",
+        "md5": "6efc347cdcc87ae206bf691ff082a009",
+        "bytes": 694376
+      }
+    }
+  },
+  "mud_forest": {
+    "author": "eye-candy.xyz",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/mud_forest",
+    "physical_width_m": 2.3,
+    "maps": {
+      "Diffuse": {
+        "path": "mud_forest/diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mud_forest/mud_forest_diff_1k.jpg",
+        "md5": "d3ea8fc962bbf54d66fc5723cd0096c1",
+        "bytes": 952076
+      },
+      "nor_gl": {
+        "path": "mud_forest/nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mud_forest/mud_forest_nor_gl_1k.jpg",
+        "md5": "6e2f0d15fdf402ca5221f63d0bfbeb60",
+        "bytes": 1480930
+      },
+      "Rough": {
+        "path": "mud_forest/rough.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mud_forest/mud_forest_rough_1k.jpg",
+        "md5": "7e8295bca2f2e7fe13c09b9ab0d6f67d",
+        "bytes": 251645
+      },
+      "Displacement": {
+        "path": "mud_forest/displacement.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mud_forest/mud_forest_disp_1k.jpg",
+        "md5": "8d668134dbed8d382643e5080ae0fedf",
+        "bytes": 521145
+      }
+    }
+  }
+}

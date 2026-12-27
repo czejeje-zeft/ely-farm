@@ -1,21 +1,26 @@
-# Ely Farm Native (A01 asset lab)
-Godot 4.8 stable, GDScript, GL Compatibility renderer. This is the first runnable **native asset inspection application**, not the integrated estate game. The masterplan web viewer stays intact.
+# Ely Farm Native 0.2 — outdoor world prototype
 
-- Windows: use `ElyFarm-AssetLab.cmd` on the connected development machine, or the exported EXE artifact once CI completes.
-- Android: debug arm64 APK is the target; real-device validation remains separate from the desktop GPU tests.
-- WASD + mouse (click the scene to capture, Esc releases); left touch drag for movement and right touch drag for camera. Ground/Macro/Overview presets; Mobile/Detail quality button.
-- Terrain: source photographic PBR lawn/soil albedo, normal and roughness maps; blended edge and subtle procedural geometry relief.
-- Grass: Poly Haven **grass_bermuda_01**, Rico Cilliers, CC0 (existing source; packed positions, normals, UVs and alpha atlas). Nearby full mesh, distant atlas cards, aerial subpixel culling, alpha padding preserving source silhouette. Procedural blade sample retained as fallback. The visible scan still needs denser coherent lawn coverage, better shading/material balance and real mobile tests before acceptance. Do NOT integrate as finalized hyperrealistic asset.
+Godot 4.8, GL Compatibility, native Windows x64 and Android arm64. The previous standalone A01 asset lab is still accessible from the main menu. The 400 × 250 m masterplan and original Three.js viewer remain intact.
+
+## What's playable
+- Main menu: New Game, Continue, Settings, Asset Lab, Quit.
+- Free roam at real-world scale, first/third person, walking/running/jumping, map, pause, save position.
+- WASD + mouse, V switches view, M opens plan, Esc pauses. Touch: left drag movement, right drag look; on-screen POV, map, run, pause.
+- Responsive expanded landscape screen, Eco / Balanced / Detail quality; Eco is default. Adaptive render resolution.
+- Three original architecture groups retain 9,189 GPU instance transforms (home 409, greenhouse 8,624, farm 156) converted to native MultiMesh. Canonical 171 plant/hive sites, 206 livestock positions and 14,805 crop positions. Near-camera grass; distance-limited crop batches.
+- Actual CC0 photographic surface maps from Poly Haven (leafy grass, sparse grass, forest mud), physical texture scale. Independent source manifests retain credit and checksums.
+
+## Current limits
+Outdoor exploration prototype, not a finished simulation or accepted hyperrealistic result. Animals are static. Some vegetation, garage and crops are proxies. Buildings have outdoor footprint collision, not functional room interiors. Real mobile performance/fullscreen must be re-tested after APK installation. Farm interaction, animated player, realistic trees, denser grass, assets/furnishings, water, gameplay and additional rendering features remain open. Desktop tests are not a phone benchmark.
 
 ## Rebuild
-```sh
-python -m pip install Pillow
-python tools/stage-native-assets.py
-godot --headless --path native --editor --import --quit
-python tools/stage-native-assets.py    # enable texture mipmaps and alpha coverage
-godot --headless --path native --editor --import --quit
-godot --headless --path native -- --smoke
-godot --path native -- --qa
-```
-The QA argument captures real native GPU screenshots in `qa/native-lab`; normal app run does not write screenshots. Source data and original GLBs/textures remain in the existing repo. Generated native assets and editor cache are excluded from Git. Debug export presets cover Windows x64 and Android arm64, and do not require internet permission in the Android app.
+    python -m pip install Pillow
+    python tools/stage-native-assets.py
+    godot --headless --path native --editor --import --quit
+    python tools/stage-native-assets.py
+    godot --headless --path native --editor --import --quit
+    godot --headless --path native -- --smoke
+    godot --headless --path native -- --world-smoke
+    godot --path native --resolution 1100x500 -- --world-qa
 
+Run native project via ElyFarm.cmd. QA arguments save actual GPU screenshots to qa/native-world or qa/native-lab. Android package com.elyfarm.game is distinct from the older lab APK.

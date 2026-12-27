@@ -39,3 +39,14 @@ A02: close/mid/far grass model, wet/dry soil, contact transitions and photograph
 A03: tree specimen variants with credible trunks/branching/canopy, textures and LOD; avoid repeated identical crowns.
 A04: integrate only validated terrain/vegetation into the estate, then move to architecture and other assets.
 
+
+
+## 0.2 Native estate prototype
+- [x] Menu and native first/third person free roam shell.
+- [x] Canonical 10ha plan, outdoor collision, mobile touch and expanded landscape.
+- [x] Preserve Three.js architecture transforms as native MultiMesh.
+- [ ] Real Android fullscreen and sustained frame-rate test.
+- [ ] Landscape upgrade: realistic tropical trees (near 3D/far impostors), coherent grass coverage, soil, water.
+- [ ] Furnished interactable buildings, vehicles, wildlife/livestock animation and player rig.
+- [ ] Farm mechanics, inventory, progression and save-game state beyond player position.
+- [ ] Quality tier effects and test 12 requested rendering features against target-device budgets.

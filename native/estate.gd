@@ -1,0 +1,222 @@
+extends Node3D
+const W := "res://assets/generated/world/"
+var geometry:EstateGeometry
+var player:EstatePlayer
+var grass:EstateGrass
+var loading_layer:CanvasLayer
+var loading_text:Label
+var loading_bar:ProgressBar
+var hud:CanvasLayer
+var zone_label:Label
+var fps_label:Label
+var pov_button:Button
+var run_button:Button
+var pause_ui:Control
+var map_ui:Control
+var overlay_root:Control
+var quality_button:Button
+var last_hud:float=0.0
+var last_adapt:float=0.0
+var slow_samples:int=0
+var initial_scale:float=.65
+
+func _ready()->void:
+	var started:=Time.get_ticks_msec()
+	make_loading()
+	geometry=EstateGeometry.new()
+	geometry.quality=GameState.quality
+	add_child(geometry)
+	await geometry.build(update_loading)
+	player=EstatePlayer.new();add_child(player)
+	player.position=Vector3(-81.5,.08,-76.5)
+	player.set_orientation(-.78,-.06)
+	var saved:=GameState.get_saved_player()
+	if not saved.is_empty():
+		var xyz:Array=saved["position"]
+		player.position=Vector3(clampf(float(xyz[0]),-200,222),clampf(float(xyz[1]),.08,5),clampf(float(xyz[2]),-125,125))
+		player.set_orientation(float(saved.get("yaw",0)),float(saved.get("pitch",0)))
+		player.set_pov(bool(saved.get("third_person",false)))
+	grass=EstateGrass.new();grass.player=player;grass.quality=GameState.quality;add_child(grass)
+	make_hud()
+	player.pause_requested.connect(toggle_pause)
+	player.map_requested.connect(toggle_map)
+	player.pov_changed.connect(func(third:bool):pov_button.text="First person" if third else "Third person")
+	apply_quality()
+	loading_layer.queue_free()
+	print("ESTATE_READY_MS=",Time.get_ticks_msec()-started," roots=",geometry.roots.size()," plants=",geometry.source_counts["plants"]," animals=",geometry.source_counts["animals"]," crop_positions=",geometry.source_counts["crop_positions"])
+	var args:=OS.get_cmdline_user_args()
+	if "--world-smoke" in args:
+		assert(geometry.roots.size()==3)
+		var instances:=0
+		for b in geometry.static_parts:
+			if b.get_meta("group","") in ["home","greenhouse","farm"]:instances+=b.multimesh.instance_count
+		assert(instances==9189)
+		assert(geometry.animal_sites.size()==206 and geometry.plan["points"].size()==171 and geometry.crop_sites.size()==14805)
+		var old:=player.position
+		Input.action_press("forward")
+		for i in range(35):await get_tree().physics_frame
+		Input.action_release("forward")
+		assert(player.position.distance_to(old)>.1)
+		player.set_pov(true);assert(player.third_camera.current)
+		player.set_pov(false);assert(player.first_camera.current)
+		toggle_map();assert(map_ui.visible and not player.control_enabled);toggle_map()
+		print("WORLD_SMOKE_OK exact data, 3 architecture groups, 9189 instance transforms, movement, POV, map")
+		get_tree().quit(0)
+	elif "--world-qa" in args:
+		await world_qa()
+
+func make_loading()->void:
+	loading_layer=CanvasLayer.new();loading_layer.layer=100;add_child(loading_layer)
+	var root:=Control.new();root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);loading_layer.add_child(root)
+	var bg:=ColorRect.new();bg.color=Color("#172c21");bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);root.add_child(bg)
+	var mid:=CenterContainer.new();mid.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);root.add_child(mid)
+	var box:=VBoxContainer.new();box.custom_minimum_size=Vector2(320,0);box.add_theme_constant_override("separation",16);mid.add_child(box)
+	var title:=Label.new();title.text="ELY FARM";title.add_theme_font_size_override("font_size",38);title.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER;box.add_child(title)
+	loading_text=Label.new();loading_text.text="Preparing native world…";loading_text.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER;box.add_child(loading_text)
+	loading_bar=ProgressBar.new();loading_bar.max_value=1;loading_bar.custom_minimum_size.y=18;loading_bar.show_percentage=false;box.add_child(loading_bar)
+
+func update_loading(msg:String,value:float)->void:
+	if is_instance_valid(loading_text):loading_text.text=msg
+	if is_instance_valid(loading_bar):loading_bar.value=value
+
+func ui_button(parent:Container,title:String,cb:Callable)->Button:
+	var b:=Button.new();b.text=title;b.custom_minimum_size=Vector2(94,48)
+	b.add_theme_font_size_override("font_size",15);b.pressed.connect(cb);parent.add_child(b)
+	return b
+func panel_style(panel:PanelContainer)->void:
+	var s:=StyleBoxFlat.new();s.bg_color=Color(0.07,0.12,0.09,.86);s.set_corner_radius_all(11);s.content_margin_left=12;s.content_margin_right=12;s.content_margin_top=9;s.content_margin_bottom=9;panel.add_theme_stylebox_override("panel",s)
+
+func make_hud()->void:
+	hud=CanvasLayer.new();hud.layer=3;add_child(hud)
+	overlay_root=Control.new();overlay_root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);overlay_root.mouse_filter=Control.MOUSE_FILTER_IGNORE;hud.add_child(overlay_root)
+	var full:=MarginContainer.new();full.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);full.mouse_filter=Control.MOUSE_FILTER_IGNORE
+	for side in ["left","right","top","bottom"]:full.add_theme_constant_override("margin_"+side,16)
+	overlay_root.add_child(full)
+	var rows:=VBoxContainer.new();rows.mouse_filter=Control.MOUSE_FILTER_IGNORE;full.add_child(rows)
+	var top:=HBoxContainer.new();top.mouse_filter=Control.MOUSE_FILTER_IGNORE;rows.add_child(top)
+	var info:=PanelContainer.new();panel_style(info);top.add_child(info)
+	var ib:=VBoxContainer.new();info.add_child(ib)
+	var title:=Label.new();title.text="ELY FARM  /  OUTDOOR WORLD";title.add_theme_font_size_override("font_size",18);ib.add_child(title)
+	zone_label=Label.new();zone_label.text="Estate · outdoor prototype";ib.add_child(zone_label)
+	fps_label=Label.new();fps_label.text="";ib.add_child(fps_label)
+	var spacer:=Control.new();spacer.size_flags_horizontal=Control.SIZE_EXPAND_FILL;spacer.mouse_filter=Control.MOUSE_FILTER_IGNORE;top.add_child(spacer)
+	var menu:=PanelContainer.new();panel_style(menu);top.add_child(menu)
+	var buttons:=HBoxContainer.new();menu.add_child(buttons)
+	ui_button(buttons,"Map",toggle_map)
+	pov_button=ui_button(buttons,"Third person",func():player.set_pov(not player.third_person))
+	ui_button(buttons,"Pause",toggle_pause)
+	var middle:=Control.new();middle.size_flags_vertical=Control.SIZE_EXPAND_FILL;middle.mouse_filter=Control.MOUSE_FILTER_IGNORE;rows.add_child(middle)
+	var bottom:=HBoxContainer.new();bottom.mouse_filter=Control.MOUSE_FILTER_IGNORE;rows.add_child(bottom)
+	var hint:=Label.new()
+	hint.text="Left drag: move  •  Right drag: look" if OS.has_feature("mobile") else "WASD · Shift run · Space jump · V POV · M map · Esc pause"
+	hint.add_theme_color_override("font_color",Color("#f4eee0"));hint.add_theme_color_override("font_shadow_color",Color("#15271e"));bottom.add_child(hint)
+	var bspace:=Control.new();bspace.size_flags_horizontal=Control.SIZE_EXPAND_FILL;bspace.mouse_filter=Control.MOUSE_FILTER_IGNORE;bottom.add_child(bspace)
+	if OS.has_feature("mobile"):
+		run_button=ui_button(bottom,"Run",func():player.mobile_run=not player.mobile_run;run_button.text="Walk" if player.mobile_run else "Run")
+	var joystick:=JoystickOverlay.new();joystick.player=player;overlay_root.add_child(joystick)
+	make_pause()
+	make_map()
+
+func make_pause()->void:
+	pause_ui=Control.new();pause_ui.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);overlay_root.add_child(pause_ui)
+	var shade:=ColorRect.new();shade.color=Color(0.04,0.08,0.06,.78);shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);pause_ui.add_child(shade)
+	var center:=CenterContainer.new();center.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);pause_ui.add_child(center)
+	var panel:=PanelContainer.new();panel_style(panel);panel.custom_minimum_size=Vector2(360,0);center.add_child(panel)
+	var box:=VBoxContainer.new();box.add_theme_constant_override("separation",9);panel.add_child(box)
+	var title:=Label.new();title.text="PAUSED";title.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER;title.add_theme_font_size_override("font_size",26);box.add_child(title)
+	ui_button(box,"Resume",toggle_pause)
+	quality_button=ui_button(box,"Graphics: "+quality_name(),func():GameState.quality=(GameState.quality+1)%3;GameState.save_settings();apply_quality();quality_button.text="Graphics: "+quality_name())
+	ui_button(box,"Save",func():save_player();zone_label.text="Position saved")
+	ui_button(box,"Save & Main Menu",func():save_player();Input.mouse_mode=Input.MOUSE_MODE_VISIBLE;get_tree().change_scene_to_file("res://menu.tscn"))
+	ui_button(box,"Save & Quit",func():save_player();get_tree().quit())
+	pause_ui.hide()
+
+func make_map()->void:
+	map_ui=Control.new();map_ui.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);overlay_root.add_child(map_ui)
+	var bg:=ColorRect.new();bg.color=Color(0.03,0.07,0.05,.92);bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);map_ui.add_child(bg)
+	var margin:=MarginContainer.new();margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	for side in ["left","right","top","bottom"]:margin.add_theme_constant_override("margin_"+side,18)
+	map_ui.add_child(margin)
+	var box:=VBoxContainer.new();margin.add_child(box)
+	var row:=HBoxContainer.new();box.add_child(row)
+	var title:=Label.new();title.text="Rev07 · 10 ha · canonical estate plan";title.size_flags_horizontal=Control.SIZE_EXPAND_FILL;row.add_child(title)
+	ui_button(row,"Close",toggle_map)
+	var image:=TextureRect.new();image.texture=load(W+"denah.png");image.expand_mode=TextureRect.EXPAND_IGNORE_SIZE
+	image.stretch_mode=TextureRect.STRETCH_KEEP_ASPECT_CENTERED;image.size_flags_vertical=Control.SIZE_EXPAND_FILL
+	box.add_child(image);map_ui.hide()
+
+func toggle_pause()->void:
+	if map_ui.visible:map_ui.hide()
+	pause_ui.visible=not pause_ui.visible
+	player.set_control(not pause_ui.visible)
+func toggle_map()->void:
+	if pause_ui.visible:pause_ui.hide()
+	map_ui.visible=not map_ui.visible
+	player.set_control(not map_ui.visible)
+func save_player()->void:
+	GameState.save_player(player.position,player.yaw,player.pitch,player.third_person)
+func quality_name()->String:
+	return ["Eco","Balanced","Detail"][GameState.quality]
+func apply_quality()->void:
+	initial_scale=[.65,.82,1.0][GameState.quality]
+	get_viewport().scaling_3d_scale=initial_scale
+	Engine.max_fps=30 if GameState.quality==0 else 60
+	geometry.quality=GameState.quality
+	geometry.sun.shadow_enabled=GameState.quality>=2
+	for batch in geometry.static_parts:
+		var group:String=batch.get_meta("group","")
+		var distance:float=85.0 if group=="greenhouse" else (100.0 if group=="home" else 90.0)
+		batch.visibility_range_end=distance if GameState.quality==0 else (distance*1.5 if GameState.quality==1 else 0.0)
+		batch.visibility_range_end_margin=8.0
+	for b in geometry.crop_batches:b.visibility_range_end=42.0 if GameState.quality==0 else 65.0
+	grass.quality=GameState.quality;grass.rebuild()
+	slow_samples=0
+
+func _process(delta:float)->void:
+	if not is_instance_valid(player) or not is_instance_valid(zone_label):return
+	last_hud+=delta;last_adapt+=delta
+	if last_hud>.5:
+		last_hud=0
+		var x:=player.position.x+200;var z:=player.position.z+125
+		var zone:="Fields / estate"
+		if Rect2(112,18,31,50).has_point(Vector2(x,z)):zone="Private residence"
+		for key in geometry.plan["zones"]:
+			var r:Array=geometry.plan["zones"][key]
+			if Rect2(r[0],r[1],r[2],r[3]).has_point(Vector2(x,z)):zone=str(key).capitalize()
+		zone_label.text="%s  ·  x %.0f  z %.0f" % [zone,x,z]
+		fps_label.text="%d FPS  ·  %s" % [Engine.get_frames_per_second(),quality_name()]
+	if last_adapt>2.0:
+		last_adapt=0
+		if Engine.get_frames_per_second()<24:slow_samples+=1
+		else:slow_samples=0
+		if slow_samples>=2 and get_viewport().scaling_3d_scale>.55:
+			get_viewport().scaling_3d_scale=maxf(.55,get_viewport().scaling_3d_scale-.1)
+			slow_samples=0
+
+func world_qa()->void:
+	var dir:=ProjectSettings.globalize_path("res://../qa/native-world")
+	DirAccess.make_dir_recursive_absolute(dir)
+	for i in range(25):await get_tree().process_frame
+	await RenderingServer.frame_post_draw
+	get_viewport().get_texture().get_image().save_png(dir+"/spawn.png")
+	print("WORLD_FRAME spawn fps=",Engine.get_frames_per_second())
+	player.set_pov(true)
+	Input.action_press("forward")
+	for i in range(28):await get_tree().physics_frame
+	Input.action_release("forward")
+	for i in range(18):await get_tree().process_frame
+	await RenderingServer.frame_post_draw
+	get_viewport().get_texture().get_image().save_png(dir+"/third-person.png")
+	player.set_pov(false)
+	player.position=Vector3(-90,.08,22);player.set_orientation(-.3,-.10)
+	grass.rebuild()
+	for i in range(25):await get_tree().process_frame
+	await RenderingServer.frame_post_draw
+	get_viewport().get_texture().get_image().save_png(dir+"/field.png")
+	var overview:=Camera3D.new();overview.fov=50;overview.far=2200;add_child(overview);overview.position=Vector3(360,395,335);overview.look_at(Vector3.ZERO);overview.make_current()
+	for i in range(25):await get_tree().process_frame
+	await RenderingServer.frame_post_draw
+	get_viewport().get_texture().get_image().save_png(dir+"/overview.png")
+	print("WORLD_QA_OK native outdoor world; no Android FPS claim")
+	get_tree().quit(0)
+
