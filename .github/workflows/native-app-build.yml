@@ -122,6 +122,11 @@ jobs:
           timeout 180 "$godot" --headless --path native res://play_a28.tscn --quit-after 6000 -- --courtyard-play --a27-qa | tee "$RUNNER_TEMP/a28-gameflow.txt"
           grep -q 'PLAY_A28_FLOW_OK' "$RUNNER_TEMP/a28-gameflow.txt"
           ! grep -E 'SCRIPT ERROR|Parse Error' "$RUNNER_TEMP/human-a28.txt" "$RUNNER_TEMP/a28-contact.txt" "$RUNNER_TEMP/a28-gameflow.txt"
+          timeout 180 "$godot" --headless --path native res://wet_a29_lab.tscn --quit-after 1200 | tee "$RUNNER_TEMP/wet-a29-specimen.txt"
+          grep -q 'WET_A29_SPECIMEN_OK' "$RUNNER_TEMP/wet-a29-specimen.txt"
+          timeout 180 "$godot" --headless --path native res://play_a29.tscn --quit-after 6000 -- --courtyard-play --a27-qa | tee "$RUNNER_TEMP/a29-gameflow.txt"
+          grep -q 'PLAY_A29_FLOW_OK' "$RUNNER_TEMP/a29-gameflow.txt"
+          ! grep -E 'SCRIPT ERROR|Parse Error' "$RUNNER_TEMP/wet-a29-specimen.txt" "$RUNNER_TEMP/a29-gameflow.txt"
           python tools/check-quality-gate.py
       - name: Export native Windows application
         shell: bash

@@ -267,7 +267,7 @@ func qa_flow()->void:
  for i in range(28):await get_tree().physics_frame
  touch=InputEventScreenTouch.new();touch.index=1;touch.position=Vector2(120,278);touch.pressed=false;get_viewport().push_input(touch,true);for i in range(4):await get_tree().physics_frame
  var touch_m:float=before.distance_to(player.position);assert(touch_m>.12,"native touch movement")
- if candidate_id()=="a28":
+ if candidate_id() in ["a28","a29"]:
   weather.clock.absolute_minute=620.;weather.apply_sample();player.set_pov(true);player.set_orientation(0.,-.11);await capture("08-character-actual");player.set_pov(false)
  var audio:Dictionary=player.sfx.evidence() if is_instance_valid(player.sfx) else {}
  assert(inv.items.size()==2 and inv.slots().size()==1 and inv.equipped=="watering-can")

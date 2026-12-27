@@ -5,6 +5,7 @@ uniform sampler2D leaf_normal:hint_normal,filter_linear_mipmap_anisotropic,repea
 uniform float lod=0.;
 uniform float wind_strength=.75;
 uniform float color_gain=1.17;
+uniform float surface_wetness:hint_range(0.,1.)=0.;
 varying float blade_t;
 void vertex(){
  blade_t=1.-UV.y;
@@ -20,6 +21,6 @@ void fragment(){
  // Real ribbon surface normal plus foliage's diffuse sky-facing energy, no alpha mask.
  NORMAL=normalize(mix(FRONT_FACING?NORMAL:-NORMAL,up,.65));
  NORMAL_MAP=texture(leaf_normal,UV).rgb;NORMAL_MAP_DEPTH=.10;
- ALBEDO=base;ROUGHNESS=.88;SPECULAR=.18;BACKLIGHT=base*.29;
+ ALBEDO=base*mix(1.,.76,surface_wetness);ROUGHNESS=mix(.88,.76,surface_wetness);SPECULAR=mix(.18,.25,surface_wetness);BACKLIGHT=base*.29;
  AO=mix(.90,1.0,smoothstep(0.,.45,blade_t));AO_LIGHT_AFFECT=.18;
 }

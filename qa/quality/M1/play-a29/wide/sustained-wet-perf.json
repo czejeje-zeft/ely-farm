@@ -1,0 +1,102 @@
+{
+	"checkpoints": [
+		{
+			"loops": 15,
+			"median_fps": 46.0850730448408,
+			"p95_frame_ms": 37.948,
+			"reflection_updates": 243,
+			"seconds": 63.283,
+			"walk_m": 90.658065605443
+		},
+		{
+			"loops": 30,
+			"median_fps": 46.4576074332172,
+			"p95_frame_ms": 38.107,
+			"reflection_updates": 483,
+			"seconds": 126.332,
+			"walk_m": 180.997928928118
+		},
+		{
+			"loops": 45,
+			"median_fps": 46.4640832636372,
+			"p95_frame_ms": 37.813,
+			"reflection_updates": 724,
+			"seconds": 189.39,
+			"walk_m": 271.356152474415
+		},
+		{
+			"loops": 60,
+			"median_fps": 46.3220307578284,
+			"p95_frame_ms": 37.783,
+			"reflection_updates": 965,
+			"seconds": 252.416,
+			"walk_m": 361.637008946389
+		},
+		{
+			"loops": 75,
+			"median_fps": 46.1488762748627,
+			"p95_frame_ms": 37.833,
+			"reflection_updates": 1206,
+			"seconds": 315.422,
+			"walk_m": 451.896780658979
+		},
+		{
+			"loops": 90,
+			"median_fps": 46.1339730577597,
+			"p95_frame_ms": 37.655,
+			"reflection_updates": 1448,
+			"seconds": 378.503,
+			"walk_m": 542.237690176815
+		},
+		{
+			"loops": 105,
+			"median_fps": 46.1979118543842,
+			"p95_frame_ms": 37.573,
+			"reflection_updates": 1689,
+			"seconds": 441.591,
+			"walk_m": 632.591630627867
+		},
+		{
+			"loops": 120,
+			"median_fps": 46.3220307578284,
+			"p95_frame_ms": 37.519,
+			"reflection_updates": 1930,
+			"seconds": 504.611,
+			"walk_m": 722.974162586033
+		},
+		{
+			"loops": 135,
+			"median_fps": 46.2877244954638,
+			"p95_frame_ms": 37.575,
+			"reflection_updates": 2171,
+			"seconds": 567.723,
+			"walk_m": 813.39120576065
+		}
+	],
+	"median_target_fps": 30.0,
+	"p95_target_ms": 40.0,
+	"passes_desktop_proxy": true,
+	"physical_android": false,
+	"target_seconds": 600.0,
+	"wet": {
+		"actual_seconds": 601.309,
+		"actual_walk_m": 861.566035517957,
+		"dry_or_wet_surface": {
+			"ponding": 0.892179988733132,
+			"saturation": 0.995172050006169,
+			"version": 1
+		},
+		"frames": 25587,
+		"label": "sustained-wet",
+		"loops": 143,
+		"mean_fps": 42.5544999124296,
+		"median_fps": 46.1446172304001,
+		"p95_frame_ms": 37.659,
+		"physical_android": false,
+		"reflection_updates": 2299,
+		"viewport_size": [
+			1600.0,
+			720.0
+		]
+	}
+}

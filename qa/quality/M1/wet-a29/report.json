@@ -1,0 +1,561 @@
+{
+  "candidate": "A29",
+  "visual_acceptance": "FAIL",
+  "measured_reflection": {
+    "actual_reflection_updates": 7,
+    "drying_after_120_game_min": {
+      "ponding": 0.0379311682913114,
+      "saturation": 0.157081030593637,
+      "version": 1
+    },
+    "projection_1": {
+      "actual_red_centroid_uv": [
+        0.571251213550568,
+        0.414459526538849
+      ],
+      "mirrored_camera_position": [
+        4.19999980926514,
+        -2.62600016593933,
+        6.59999990463257
+      ],
+      "name": "camera-1",
+      "pixel_error": 0.00193311634939164,
+      "projected_virtual_uv": [
+        0.571960985660553,
+        0.583742380142212
+      ],
+      "red_pixels": 129,
+      "reflected_camera_uv": [
+        0.571960926055908,
+        0.41625764966011
+      ],
+      "uv_error": 5.96046447753906e-08
+    },
+    "projection_2": {
+      "actual_red_centroid_uv": [
+        0.459923088550568,
+        0.418550819158554
+      ],
+      "mirrored_camera_position": [
+        -3.79999995231628,
+        -2.12600016593933,
+        6.40000009536743
+      ],
+      "name": "camera-2",
+      "pixel_error": 0.00238935160450637,
+      "projected_virtual_uv": [
+        0.460804373025894,
+        0.579228281974792
+      ],
+      "red_pixels": 129,
+      "reflected_camera_uv": [
+        0.460804343223572,
+        0.420771718025208
+      ],
+      "uv_error": 2.98023223876953e-08
+    },
+    "renderer": "gl_compatibility",
+    "sheltered": {
+      "ponding": 0.0,
+      "saturation": 0.0,
+      "version": 1
+    },
+    "wet_state": {
+      "ponding": 0.892179988733132,
+      "saturation": 0.995172050006169,
+      "version": 1
+    }
+  },
+  "same_view_actual_luminance": {
+    "soil": {
+      "dry_rgb_luma": 133.32226109745127,
+      "wet_rgb_luma": 123.20990453373312,
+      "wet_over_dry": 0.9241510271392219
+    },
+    "stone": {
+      "dry_rgb_luma": 152.57971986486487,
+      "wet_rgb_luma": 139.56983280405407,
+      "wet_over_dry": 0.914733838334916
+    },
+    "wood": {
+      "dry_rgb_luma": 124.37760309482756,
+      "wet_rgb_luma": 137.09429900862068,
+      "wet_over_dry": 1.1022426513887529
+    }
+  },
+  "native_gameplay_flow_pass": true,
+  "actual_source_human": "res://assets/generated/human-a28/farmer-a28-eco.glb",
+  "actual_route_points": 14,
+  "moisture_save_restore": {
+    "after_restore": {
+      "ponding": 0.910181378649577,
+      "saturation": 0.991308276403213,
+      "version": 1
+    },
+    "disk": {
+      "ponding": 0.919053684117118,
+      "saturation": 0.996946098883595,
+      "version": 1.0
+    },
+    "physical_android": false,
+    "rain_elapsed_minutes": 24.0,
+    "rain_saturation": {
+      "ponding": 0.870270576268478,
+      "saturation": 0.996907336487076,
+      "version": 1
+    },
+    "reflection_updates": 52,
+    "restored": {
+      "ponding": 0.919053684117118,
+      "saturation": 0.996946098883595,
+      "version": 1
+    }
+  },
+  "actual_short_dry_wet": {
+    "dry": {
+      "actual_seconds": 25.441,
+      "dry_or_wet_surface": {
+        "ponding": 0.0,
+        "saturation": 0.0,
+        "version": 1
+      },
+      "frames": 1100,
+      "label": "dry",
+      "loops": 6,
+      "mean_fps": 43.2762582434387,
+      "median_fps": 45.7268279299465,
+      "p95_frame_ms": 33.11,
+      "physical_android": false,
+      "reflection_updates": 0,
+      "viewport_size": [
+        1600.0,
+        720.0
+      ]
+    },
+    "note": "short same actual desktop-proxy route, not sustained 10 minute or Android performance",
+    "renderer": "gl_compatibility",
+    "wet": {
+      "actual_seconds": 25.237,
+      "dry_or_wet_surface": {
+        "ponding": 0.892179988733132,
+        "saturation": 0.995172050006169,
+        "version": 1
+      },
+      "frames": 1051,
+      "label": "wet",
+      "loops": 6,
+      "mean_fps": 41.6813189127339,
+      "median_fps": 44.9397806938702,
+      "p95_frame_ms": 38.488,
+      "physical_android": false,
+      "reflection_updates": 97,
+      "viewport_size": [
+        1600.0,
+        720.0
+      ]
+    }
+  },
+  "actual_sustained_wet": {
+    "checkpoints": [
+      {
+        "loops": 15,
+        "median_fps": 46.0850730448408,
+        "p95_frame_ms": 37.948,
+        "reflection_updates": 243,
+        "seconds": 63.283,
+        "walk_m": 90.658065605443
+      },
+      {
+        "loops": 30,
+        "median_fps": 46.4576074332172,
+        "p95_frame_ms": 38.107,
+        "reflection_updates": 483,
+        "seconds": 126.332,
+        "walk_m": 180.997928928118
+      },
+      {
+        "loops": 45,
+        "median_fps": 46.4640832636372,
+        "p95_frame_ms": 37.813,
+        "reflection_updates": 724,
+        "seconds": 189.39,
+        "walk_m": 271.356152474415
+      },
+      {
+        "loops": 60,
+        "median_fps": 46.3220307578284,
+        "p95_frame_ms": 37.783,
+        "reflection_updates": 965,
+        "seconds": 252.416,
+        "walk_m": 361.637008946389
+      },
+      {
+        "loops": 75,
+        "median_fps": 46.1488762748627,
+        "p95_frame_ms": 37.833,
+        "reflection_updates": 1206,
+        "seconds": 315.422,
+        "walk_m": 451.896780658979
+      },
+      {
+        "loops": 90,
+        "median_fps": 46.1339730577597,
+        "p95_frame_ms": 37.655,
+        "reflection_updates": 1448,
+        "seconds": 378.503,
+        "walk_m": 542.237690176815
+      },
+      {
+        "loops": 105,
+        "median_fps": 46.1979118543842,
+        "p95_frame_ms": 37.573,
+        "reflection_updates": 1689,
+        "seconds": 441.591,
+        "walk_m": 632.591630627867
+      },
+      {
+        "loops": 120,
+        "median_fps": 46.3220307578284,
+        "p95_frame_ms": 37.519,
+        "reflection_updates": 1930,
+        "seconds": 504.611,
+        "walk_m": 722.974162586033
+      },
+      {
+        "loops": 135,
+        "median_fps": 46.2877244954638,
+        "p95_frame_ms": 37.575,
+        "reflection_updates": 2171,
+        "seconds": 567.723,
+        "walk_m": 813.39120576065
+      }
+    ],
+    "median_target_fps": 30.0,
+    "p95_target_ms": 40.0,
+    "passes_desktop_proxy": true,
+    "physical_android": false,
+    "target_seconds": 600.0,
+    "wet": {
+      "actual_seconds": 601.309,
+      "actual_walk_m": 861.566035517957,
+      "dry_or_wet_surface": {
+        "ponding": 0.892179988733132,
+        "saturation": 0.995172050006169,
+        "version": 1
+      },
+      "frames": 25587,
+      "label": "sustained-wet",
+      "loops": 143,
+      "mean_fps": 42.5544999124296,
+      "median_fps": 46.1446172304001,
+      "p95_frame_ms": 37.659,
+      "physical_android": false,
+      "reflection_updates": 2299,
+      "viewport_size": [
+        1600.0,
+        720.0
+      ]
+    }
+  },
+  "frames": {
+    "qa/quality/M1/wet-a29/original-local": [
+      {
+        "file": "qa/quality/M1/wet-a29/original-local/01-dry-materials.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "a66ed6187053868c281460b1ac8a7d403a50273b802703b719eb887713840574",
+        "original_png_sha256": "38119778e58d41741aeb6c9b9ce4a1ac22cf87ee3522ef1af3ec6ee5af0b6d1e"
+      },
+      {
+        "file": "qa/quality/M1/wet-a29/original-local/02-wet-materials-reflection.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "a0cb63016fbf7a7a2e937f10efd3290a07e48e5f29978e86638c48213d000086",
+        "original_png_sha256": "474b3737dd5319b00022994344ddd901ccea913773abddeb1d8d6bb122f5ba3f"
+      },
+      {
+        "file": "qa/quality/M1/wet-a29/original-local/03-grazing-angle.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "9fecc0ef9c500a81bad2d6971e82463ecd8e7984a3667cbebc5c4fae162b8eeb",
+        "original_png_sha256": "807300945e4602cbfc44d9e22c78ebff18c13a113018b98588d8b17c58029f4f"
+      },
+      {
+        "file": "qa/quality/M1/wet-a29/original-local/04-after-drying.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "dc0568dce00d807d6fa2b7063bae3b61635315d3f062335c6f72c7b59c2e2028",
+        "original_png_sha256": "a1a2a16ebde0ab1509aec61f81de533dfa83ee1424c4c528e8a9fb68260207e0"
+      },
+      {
+        "file": "qa/quality/M1/wet-a29/original-local/camera-1-reflection-buffer.jpg",
+        "width": 512,
+        "height": 288,
+        "sha256": "f820ca27d6330c56dede64c5e174b67baf1d6742efb4a0eb3a08b3d67e2c7983",
+        "original_png_sha256": "3b35becf2a38269f1b7da23f725373df73022d65803dbfa9980e5912cbc62fbf"
+      },
+      {
+        "file": "qa/quality/M1/wet-a29/original-local/camera-2-reflection-buffer.jpg",
+        "width": 512,
+        "height": 288,
+        "sha256": "98c06a0f622e6bd7232146de180e10f7022d9cd1512bf91189ad65a63f1f9334",
+        "original_png_sha256": "1d519f03b5330c0f883a13fce11bfeb77b00210b338ec5fda7193e97ebdbfe09"
+      }
+    ],
+    "qa/quality/M1/wet-a29/specimen": [
+      {
+        "file": "qa/quality/M1/wet-a29/specimen/01-dry-materials.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "55dded6756bbe7199577d61691e7eec48b71f6a237ed0a7ea1d69c32523c1ac4",
+        "original_png_sha256": "18745ddfcaed4be1cf354cd821b3674dfc66ed5f114a717e7c5a46774e7e76e6"
+      },
+      {
+        "file": "qa/quality/M1/wet-a29/specimen/02-wet-materials-reflection.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "1474a03cce3fdb9fe3ca5a5ba95458bf7afc797f3ad5d1395e510173f5e31eb6",
+        "original_png_sha256": "3e2279408d83c77509b82f19dd10735e6b773702b9592307acc638e07aadbc84"
+      },
+      {
+        "file": "qa/quality/M1/wet-a29/specimen/03-grazing-angle.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "886b727baf38185218515cf943d0c7272bb2b6d029151b343808bbede1d9b85b",
+        "original_png_sha256": "b80acd1124242146ffa9ed22895b2bcbf57da078f04ea10dfacfbcbadb9de195"
+      },
+      {
+        "file": "qa/quality/M1/wet-a29/specimen/04-after-drying.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "57c354fd4ad5767aa3c337043fe2691dfb57a2667b3de40ff795ae783bc207f1",
+        "original_png_sha256": "72cbb6e5139937056244b7bdf6745c5e954b2eef820168ddb7a56df8defb5cd0"
+      },
+      {
+        "file": "qa/quality/M1/wet-a29/specimen/camera-1-reflection-buffer.jpg",
+        "width": 512,
+        "height": 288,
+        "sha256": "b785b3a5f1140f8315fdac2c22fc146ee1e558d1df0035d0760e50105c1bbe58",
+        "original_png_sha256": "7b47d3cdd2fa88f2a3d7ab0306cdd0c5067f6c5e93dfae3f40d70275e7d0af28"
+      },
+      {
+        "file": "qa/quality/M1/wet-a29/specimen/camera-2-reflection-buffer.jpg",
+        "width": 512,
+        "height": 288,
+        "sha256": "81c6d7191de39b2c8113d090d720ec263dfef9dae290b8e88e44a8099a8fae07",
+        "original_png_sha256": "0a4e71cd2fbcf7a26883fa24704b58bcae81f7a9b348b2fd0fc688f1b82eb1bc"
+      }
+    ],
+    "qa/quality/M1/play-a29/wide": [
+      {
+        "file": "qa/quality/M1/play-a29/wide/01-native-menu.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "0c7f994e31f3e96b8fa7b43d6005c78ae488d240c637e17fbbaad96d1bfb3d0d",
+        "original_png_sha256": "aaf9d4ae27012e1fd72b69387bfe905d3383d60dd50b238ba63843aaef1c0883"
+      },
+      {
+        "file": "qa/quality/M1/play-a29/wide/02-equipped-first.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "7807db5d3a6670520dd707aeebaf9a7f5685ada1b8180c5be505e5b90431be36",
+        "original_png_sha256": "dc472207b4d59a6c3d6afa10978495e4f64533fa52a1ca38ee33a001f2ce4174"
+      },
+      {
+        "file": "qa/quality/M1/play-a29/wide/03-equipped-third.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "61965b200e1e4ea58d2ead535f9af7968b9cbbd5dca3522ef78018e6b12567b2",
+        "original_png_sha256": "d378ffd996859680d8e17ac233b09570e38e54ff549ea3cb9381a4e039db4d64"
+      },
+      {
+        "file": "qa/quality/M1/play-a29/wide/04-rain-through-window.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "de6332d291d96735d85c8cd12d80eb71ceaa3f4620afc60febc4fd7e4182c59c",
+        "original_png_sha256": "4357912d29690a2e9766fabf3a5cd4ae9e6fbbe23060921141704758ac8635ee"
+      },
+      {
+        "file": "qa/quality/M1/play-a29/wide/05-rain-outdoors.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "bf40fd447a96b4a288e442b869330ee7633d0bbd3f5af505546c2289564515fe",
+        "original_png_sha256": "4395b4877f53807927936e435c5f621b7b7deae10c01b2e99cccff2a150a55ea"
+      },
+      {
+        "file": "qa/quality/M1/play-a29/wide/06-night-lights.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "cb8ad41a9513b45853bb8b2c1dc8902e9edece523a2c3159a2e4b1791a8211ec",
+        "original_png_sha256": "60d343aa94253e534e40d30f833ae4e36eefc7fda72f1431bf1e0ff11f5e0754"
+      },
+      {
+        "file": "qa/quality/M1/play-a29/wide/07-resumed-save.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "025fb71eea0ca4f540b35813027ae08825fb19d7923e05e41d2f8bee4bb76b9b",
+        "original_png_sha256": "eb3b0e2a607fb314e743814332ec0bbcf22f48fb70ae089ec0f69b43d7e224f3"
+      },
+      {
+        "file": "qa/quality/M1/play-a29/wide/08-character-actual.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "7455486bfcd92fcb2963138d913a6d326e50c8c9d1fd7b05ce932e315afa7f29",
+        "original_png_sha256": "1c186ee8148f0ccaab662f51780adc4cc3a2775f82fff080dfbf6f3b1a8676bf"
+      },
+      {
+        "file": "qa/quality/M1/play-a29/wide/09-puddle-real-player.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "ae7a084a57eef7397bb530e628665833de136c72f5f44d973e0cd54a51535bdc",
+        "original_png_sha256": "dc4bca096c17cbe4da01f156e6cd5a0221cf6e67800ef4587030847c975eb657"
+      }
+    ],
+    "qa/quality/M1/play-a29/round1-visual-rejected": [
+      {
+        "file": "qa/quality/M1/play-a29/round1-visual-rejected/05-rain-outdoors.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "abb74396e8ee45f401791f0098778ad025c42e9aec51d1c3807ea9bb102bc432",
+        "original_png_sha256": "3ba1dc380173f4ef1ce07cdad98cfe9060e3f0e7e8d6ab2b189fee8328402833"
+      },
+      {
+        "file": "qa/quality/M1/play-a29/round1-visual-rejected/08-character-actual.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "01394c9c57472bfd74260f81959c3bbf7d9f869ed3e141986bd1c37c12b778fa",
+        "original_png_sha256": "9710fab1e2e9fd02637b7c79bded6cf9c49f4d2e373c2f080685022078bac5ec"
+      },
+      {
+        "file": "qa/quality/M1/play-a29/round1-visual-rejected/09-puddle-real-player.jpg",
+        "width": 1280,
+        "height": 576,
+        "sha256": "62c76975e15891950955a269d5f727f5274aa6d8cf148df26bfb7b751614530f",
+        "original_png_sha256": "06717ec3fc71e85913882925e3274909dafc637464a718f51391586f8999293b"
+      }
+    ]
+  },
+  "native_hardware": "Windows Intel UHD desktop wide proxy; actual Android remains unverified.",
+  "review": [
+    "Actual source reflective puddle buffer matches two viewpoint projections and actual visible red geometry centroid within .0024 normalized image coordinates; source marker removed in visual renders.",
+    "Wet PBR uses actual source texture material response. Independent first render overexposure corrected. Integrated initial wet grass washed out, slate too glossy and puddle overlapped by grass; revised diffuse/roughness/specular, rain size, puddle alpha and root mask, observed in actual final game camera.",
+    "Rainfall moisture 24 simulated minutes applied through same deterministic model, covered surface dry, drying 120 minutes measured, actual game save and Continue restored exact saturation/ponding.",
+    "Wet sustained desktop proxy passed 601.309 sec, 143 real input loops, 861.57 m, 46.14 FPS median, p95 37.659 ms, 2299 reflection updates. Still not photoreal; grass density, tree canopies, wall and glass, hand pose, scene composition remaining.",
+    "A30 canonical estate integration is independent source work in progress; no M2 or final release promotion."
+  ],
+  "lean_actual_native": {
+    "loaded_assets": 234,
+    "exact_manifest_match": true,
+    "native_rendered_flow": "PASS",
+    "moisture": {
+      "after_restore": {
+        "ponding": 0.911897498206227,
+        "saturation": 0.992179732036951,
+        "version": 1
+      },
+      "disk": {
+        "ponding": 0.919707209123842,
+        "saturation": 0.997138564742141,
+        "version": 1.0
+      },
+      "physical_android": false,
+      "rain_elapsed_minutes": 24.0,
+      "rain_saturation": {
+        "ponding": 0.870203402792406,
+        "saturation": 0.996902701893008,
+        "version": 1
+      },
+      "reflection_updates": 52,
+      "restored": {
+        "ponding": 0.919707209123842,
+        "saturation": 0.997138564742141,
+        "version": 1
+      }
+    },
+    "frames": [
+      {
+        "file": "qa/quality/M1/play-a29/lean/01-native-menu.jpg",
+        "sha256": "ab198ff27ce73f90ce6d554bc02f0fdb144eba8cc9f4a35c7c438b70e9f14472",
+        "source_png_sha256": "496c593417fe59068cf80084faa9b22602debaeb52fa7e491381f887e50a8460",
+        "size": [
+          1280,
+          576
+        ]
+      },
+      {
+        "file": "qa/quality/M1/play-a29/lean/02-equipped-first.jpg",
+        "sha256": "3080b7cbda7f4cd4f28f83df49f2c3c4366fb977e07844e5bc2444c2eecf547e",
+        "source_png_sha256": "47e2d1ef74dd104c907a42f0f11524ed90a285e8f22635caab97729c65e749bd",
+        "size": [
+          1280,
+          576
+        ]
+      },
+      {
+        "file": "qa/quality/M1/play-a29/lean/03-equipped-third.jpg",
+        "sha256": "52101bcca13577bbbc45bac24f110b820ee1ad2c3b92ce98e5526624eabeedb7",
+        "source_png_sha256": "05f451fd5d1446f9add99c51122dc74f27f94a68d2ae2b4a18adc689c8c45f13",
+        "size": [
+          1280,
+          576
+        ]
+      },
+      {
+        "file": "qa/quality/M1/play-a29/lean/04-rain-through-window.jpg",
+        "sha256": "64cd1a722b876770227af540bab54071414b06f05405f6a605231050058f1f8b",
+        "source_png_sha256": "9865ba673dc749efe4ebe5b3b0390848180d2ec0138f6da481061e63cb8ac315",
+        "size": [
+          1280,
+          576
+        ]
+      },
+      {
+        "file": "qa/quality/M1/play-a29/lean/05-rain-outdoors.jpg",
+        "sha256": "bb3e34d5a929769704e93fec38e081a4f39308c8a6e76720d323a403bfe9b8fb",
+        "source_png_sha256": "c2b9442ca6c5797df4f8beba5f8c4fd0596844836c63b76ef41f7d69afec5130",
+        "size": [
+          1280,
+          576
+        ]
+      },
+      {
+        "file": "qa/quality/M1/play-a29/lean/06-night-lights.jpg",
+        "sha256": "cc99056cfb207c1fcee56374eb7948b3edf58ed1bc22b06d289f46345c464b0c",
+        "source_png_sha256": "21346d8892e242f107e958234a2ce156220e300e4e3d21181c1be41d66df54e6",
+        "size": [
+          1280,
+          576
+        ]
+      },
+      {
+        "file": "qa/quality/M1/play-a29/lean/07-resumed-save.jpg",
+        "sha256": "edb119e3069508b3bb32fbae9326ea89d8b0b78748ffaff3a8f2a66aa86b691d",
+        "source_png_sha256": "00a9cfb1bc9abacf341587bfbe9294db43462a94c61269490f0db2cd44080351",
+        "size": [
+          1280,
+          576
+        ]
+      },
+      {
+        "file": "qa/quality/M1/play-a29/lean/08-character-actual.jpg",
+        "sha256": "859f59b60f9ae98f24387c40520c7ded8afc7775dd48f961d81fe95597f7dab3",
+        "source_png_sha256": "bac9e729563da71b8c6ac1ea52c92419f333aaf3047fbbc5d7692ddec6b234d7",
+        "size": [
+          1280,
+          576
+        ]
+      },
+      {
+        "file": "qa/quality/M1/play-a29/lean/09-puddle-real-player.jpg",
+        "sha256": "b86e5d3bdfbf1d8a3cf0d5b4398693c44c2dbac1f8b51f427facb6748abcc98f",
+        "source_png_sha256": "da88c69222636cf6f4d61e908d469a0f5126eda6bf9e3345bfb0e6b891be8a42",
+        "size": [
+          1280,
+          576
+        ]
+      }
+    ],
+    "same_source_textures_as_a28": true,
+    "package_ci_pending": true
+  }
+}

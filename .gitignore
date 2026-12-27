@@ -57,3 +57,7 @@ qa/quality/M1/avatar-a28/**/*.png
 # A28 actual native render PNGs and local resource traces stay local.
 qa/quality/M1/play-a28/**/*.png
 qa/quality/M1/play-a28/*-local.txt
+
+# A29 rendered native PNG evidence may be distributed as CI artifacts; full images stay local.
+qa/quality/M1/wet-a29/**/*.png
+qa/quality/M1/play-a29/**/*.png

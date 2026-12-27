@@ -1,14 +1,6 @@
 name: A28 lean native courtyard candidate
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/native-playable-a28.yml'
-      - 'native/play_a28.*'
-      - 'native/play_a27.gd'
-      - 'tools/prepare-playable-a28-lean.py'
-      - 'tools/a28-lean-resource-manifest.json'
-      - 'assets/source-human-a28/**'
 permissions:
   contents: read
 jobs:

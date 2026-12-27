@@ -1,0 +1,74 @@
+[
+	{
+		"loops": 15,
+		"median_fps": 46.0850730448408,
+		"p95_frame_ms": 37.948,
+		"reflection_updates": 243,
+		"seconds": 63.283,
+		"walk_m": 90.658065605443
+	},
+	{
+		"loops": 30,
+		"median_fps": 46.4576074332172,
+		"p95_frame_ms": 38.107,
+		"reflection_updates": 483,
+		"seconds": 126.332,
+		"walk_m": 180.997928928118
+	},
+	{
+		"loops": 45,
+		"median_fps": 46.4640832636372,
+		"p95_frame_ms": 37.813,
+		"reflection_updates": 724,
+		"seconds": 189.39,
+		"walk_m": 271.356152474415
+	},
+	{
+		"loops": 60,
+		"median_fps": 46.3220307578284,
+		"p95_frame_ms": 37.783,
+		"reflection_updates": 965,
+		"seconds": 252.416,
+		"walk_m": 361.637008946389
+	},
+	{
+		"loops": 75,
+		"median_fps": 46.1488762748627,
+		"p95_frame_ms": 37.833,
+		"reflection_updates": 1206,
+		"seconds": 315.422,
+		"walk_m": 451.896780658979
+	},
+	{
+		"loops": 90,
+		"median_fps": 46.1339730577597,
+		"p95_frame_ms": 37.655,
+		"reflection_updates": 1448,
+		"seconds": 378.503,
+		"walk_m": 542.237690176815
+	},
+	{
+		"loops": 105,
+		"median_fps": 46.1979118543842,
+		"p95_frame_ms": 37.573,
+		"reflection_updates": 1689,
+		"seconds": 441.591,
+		"walk_m": 632.591630627867
+	},
+	{
+		"loops": 120,
+		"median_fps": 46.3220307578284,
+		"p95_frame_ms": 37.519,
+		"reflection_updates": 1930,
+		"seconds": 504.611,
+		"walk_m": 722.974162586033
+	},
+	{
+		"loops": 135,
+		"median_fps": 46.2877244954638,
+		"p95_frame_ms": 37.575,
+		"reflection_updates": 2171,
+		"seconds": 567.723,
+		"walk_m": 813.39120576065
+	}
+]

@@ -1,0 +1,65 @@
+{
+	"actual_reflection_updates": 7,
+	"drying_after_120_game_min": {
+		"ponding": 0.0379311682913114,
+		"saturation": 0.157081030593637,
+		"version": 1
+	},
+	"projection_1": {
+		"actual_red_centroid_uv": [
+			0.571251213550568,
+			0.414459526538849
+		],
+		"mirrored_camera_position": [
+			4.19999980926514,
+			-2.62600016593933,
+			6.59999990463257
+		],
+		"name": "camera-1",
+		"pixel_error": 0.00193311634939164,
+		"projected_virtual_uv": [
+			0.571960985660553,
+			0.583742380142212
+		],
+		"red_pixels": 129,
+		"reflected_camera_uv": [
+			0.571960926055908,
+			0.41625764966011
+		],
+		"uv_error": 0.0000000596046447753906
+	},
+	"projection_2": {
+		"actual_red_centroid_uv": [
+			0.459923088550568,
+			0.418550819158554
+		],
+		"mirrored_camera_position": [
+			-3.79999995231628,
+			-2.12600016593933,
+			6.40000009536743
+		],
+		"name": "camera-2",
+		"pixel_error": 0.00238935160450637,
+		"projected_virtual_uv": [
+			0.460804373025894,
+			0.579228281974792
+		],
+		"red_pixels": 129,
+		"reflected_camera_uv": [
+			0.460804343223572,
+			0.420771718025208
+		],
+		"uv_error": 0.0000000298023223876953
+	},
+	"renderer": "gl_compatibility",
+	"sheltered": {
+		"ponding": 0.0,
+		"saturation": 0.0,
+		"version": 1
+	},
+	"wet_state": {
+		"ponding": 0.892179988733132,
+		"saturation": 0.995172050006169,
+		"version": 1
+	}
+}

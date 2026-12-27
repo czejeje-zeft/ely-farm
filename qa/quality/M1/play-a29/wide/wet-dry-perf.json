@@ -1,0 +1,44 @@
+{
+	"dry": {
+		"actual_seconds": 25.441,
+		"dry_or_wet_surface": {
+			"ponding": 0.0,
+			"saturation": 0.0,
+			"version": 1
+		},
+		"frames": 1100,
+		"label": "dry",
+		"loops": 6,
+		"mean_fps": 43.2762582434387,
+		"median_fps": 45.7268279299465,
+		"p95_frame_ms": 33.11,
+		"physical_android": false,
+		"reflection_updates": 0,
+		"viewport_size": [
+			1600.0,
+			720.0
+		]
+	},
+	"note": "short same actual desktop-proxy route, not sustained 10 minute or Android performance",
+	"renderer": "gl_compatibility",
+	"wet": {
+		"actual_seconds": 25.237,
+		"dry_or_wet_surface": {
+			"ponding": 0.892179988733132,
+			"saturation": 0.995172050006169,
+			"version": 1
+		},
+		"frames": 1051,
+		"label": "wet",
+		"loops": 6,
+		"mean_fps": 41.6813189127339,
+		"median_fps": 44.9397806938702,
+		"p95_frame_ms": 38.488,
+		"physical_android": false,
+		"reflection_updates": 97,
+		"viewport_size": [
+			1600.0,
+			720.0
+		]
+	}
+}

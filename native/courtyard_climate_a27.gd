@@ -19,6 +19,7 @@ var tick:float=0.
 var indoor:bool=false
 var capture_weather:bool=false
 var target_volume:float=-80.
+var rain_alpha_scale:float=1.
 func setup(world:Node3D,who:EstatePlayer,building:HouseA23Builder,grass:GrassA24Field,qa:bool)->void:
  scene=world;subject=who;house=building;field=grass;capture_weather=qa
  for node in world.get_children():
@@ -55,7 +56,7 @@ func apply_sample()->void:
  environment.fog_enabled=true;environment.fog_density=lerpf(.00045,.00115,rain_amount);environment.fog_light_color=Color("#243b52").lerp(Color("#b8c9c3"),day)
  for a in [["cloud_mix",cloud],["daylight",day],["twilight",twilight],["rain_amount",rain_amount]]:sky_shader.set_shader_parameter(a[0],a[1])
  for p in rain_regions:
-  p.emitting=rain_amount>.08;p.visible=rain_amount>.08;var q:StandardMaterial3D=p.mesh.material;q.albedo_color=Color(.70,.82,.89,.12+.20*day)
+  p.emitting=rain_amount>.08;p.visible=rain_amount>.08;var q:StandardMaterial3D=p.mesh.material;q.albedo_color=Color(.70,.82,.89,(.12+.20*day)*rain_alpha_scale)
  target_volume=-80. if rain_amount<.02 else -10.+linear_to_db(maxf(.0001,rain_amount))-(14. if indoor else 0.)
  for i in range(practical.size()):practical[i].light_energy=practical_base[i]*(.30+.70*(1.-smoothstep(.1,.65,day)))
  if field!=null:

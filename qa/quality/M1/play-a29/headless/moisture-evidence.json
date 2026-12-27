@@ -1,0 +1,25 @@
+{
+	"after_restore": {
+		"ponding": 0.917737301310795,
+		"saturation": 0.997563175016853,
+		"version": 1
+	},
+	"disk": {
+		"ponding": 0.920755833389811,
+		"saturation": 0.999480040967597,
+		"version": 1.0
+	},
+	"physical_android": false,
+	"rain_elapsed_minutes": 24.0,
+	"rain_saturation": {
+		"ponding": 0.87025409730258,
+		"saturation": 0.996906200092314,
+		"version": 1
+	},
+	"reflection_updates": 0,
+	"restored": {
+		"ponding": 0.920755833389811,
+		"saturation": 0.999480040967597,
+		"version": 1
+	}
+}
