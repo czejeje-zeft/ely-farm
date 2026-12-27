@@ -54,3 +54,6 @@ func sync_world()->void:
 	mesh_model.visible=available
 	collider_shape.set_deferred("disabled",not available)
 	if available:global_position=inventory.world_position(item_id)
+
+func interaction_audio()->String:
+	return "metal"

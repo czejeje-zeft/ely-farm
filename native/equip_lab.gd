@@ -27,7 +27,7 @@ func _ready()->void:
 	bucket_item=spawn("02-bucket","wooden_bucket_01",Vector3(.42,.835,-1.10))
 	player=EstatePlayer.new();player.position=Vector3(-.35,.08,1.10);player.interaction_enabled=true;add_child(player)
 	assert(player.human_candidate,"Run lab with --equip-smoke / --equip-qa / --equip-play")
-	player.configure_inventory(inventory)
+	player.configure_inventory(inventory);player.surface_override="wood"
 	player.set_orientation(0,-.32)
 	camera=Camera3D.new();camera.fov=53;camera.near=.025;add_child(camera)
 	var hud:=CanvasLayer.new();add_child(hud)
@@ -86,7 +86,7 @@ func run_flow()->void:
 	assert(player.equip_attachment.bone_name=="wrist.R")
 	await picture("equipped-third",Vector3(1.35,1.18,-1.5),Vector3(player.global_position.x,1.0,player.global_position.z))
 	await picture("grip-detail",Vector3(1.1,.95,.30),player.equipped_model.global_position+Vector3.UP*.08)
-	player.set_pov(false);assert(player.first_equipped_model.visible and not player.avatar.visible)
+	player.set_pov(false);assert(player.first_view_root.visible and not player.avatar.visible and is_instance_valid(player.first_arm_model))
 	if rendered:
 		for i in range(8):await RenderingServer.frame_post_draw
 		assert(get_viewport().get_texture().get_image().save_png(output_dir.path_join("equipped-first.png"))==OK)
@@ -125,7 +125,28 @@ func run_flow()->void:
 	assert(inventory.world_position("02-bucket").y<.10)
 	await picture("dropped-bucket",Vector3(2.5,1.36,2.45),inventory.world_position("02-bucket")+Vector3.UP*.18)
 	assert(inventory.restore(saved) and inventory.equipped=="02-bucket" and not bucket_item.mesh_model.visible)
-	var result:Dictionary={"E_raycast_pickup":true,"duplicate_rejected":true,"Q_equip":true,"bone":"wrist.R","held_motion_delta_m":after.distance_to(before),"POV_visibility":true,"touch_button_queue":true,"next_item":true,"G_drop_ground_ray":true,"invalid_save_rejected":true,"roundtrip":true,"known_items":inventory.items.size(),"owned_items":inventory.slots(),"rendered":rendered,"limitations":"Isolated candidate; wrist attachment and first person tool view, no finger IK or true first person hands, pickup animation not grip synchronized, no farm water use yet."}
+	assert(is_instance_valid(player.sfx) and player.sfx.available)
+	assert(int(player.sfx.event_counts.get("wood",0))>=1,"actual movement footsteps absent")
+	assert(int(player.sfx.event_counts.get("metal",0))>=3,"actual tool event audio absent")
+	var route_audio:=player.sfx.evidence()
+	var spatial_audio:Dictionary={}
+	if rendered:
+		# Let route sound finish, compare the same positioned sound class near
+		# listener vs beyond the actual emitter max distance.
+		await get_tree().create_timer(.5).timeout
+		player.sfx.reset_capture()
+		var listener:=get_viewport().get_camera_3d()
+		player.sfx.play_at("gate",listener.global_position-listener.global_transform.basis.z*1.25,-8)
+		await get_tree().create_timer(.55).timeout
+		var near:=player.sfx.evidence()
+		player.sfx.reset_capture()
+		player.sfx.play_at("gate",listener.global_position+Vector3.RIGHT*40,-8)
+		await get_tree().create_timer(.55).timeout
+		var far:=player.sfx.evidence()
+		assert(near["captured_frames"]>0 and near["peak_dbfs"]>-55,"native audio bus silent")
+		assert(near["rms_dbfs"]>far["rms_dbfs"]+12,"positional attenuation not proven")
+		spatial_audio={"near":near,"far":far}
+	var result:Dictionary={"E_raycast_pickup":true,"duplicate_rejected":true,"Q_equip":true,"bone":"wrist.R","held_motion_delta_m":after.distance_to(before),"POV_visibility":true,"real_source_viewmodel_arm":true,"touch_button_queue":true,"next_item":true,"G_drop_ground_ray":true,"invalid_save_rejected":true,"roundtrip":true,"known_items":inventory.items.size(),"owned_items":inventory.slots(),"rendered":rendered,"route_audio":route_audio,"spatial_audio":spatial_audio,"limitations":"Isolated candidate; wrist attachment and actual source posed first-person right arm, no live finger IK or full first-person hand animation, pickup animation not grip synchronized, no farm water use yet."}
 	var f:=FileAccess.open(output_dir.path_join("native-flow.json" if rendered else "headless-flow.json"),FileAccess.WRITE)
 	f.store_string(JSON.stringify(result,"\t"));f.close()
 	print("EQUIP_FLOW_OK ",JSON.stringify(result));get_tree().quit()

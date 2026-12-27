@@ -1,0 +1,61 @@
+{
+	"E_raycast_pickup": true,
+	"G_drop_ground_ray": true,
+	"POV_visibility": true,
+	"Q_equip": true,
+	"bone": "wrist.R",
+	"duplicate_rejected": true,
+	"held_motion_delta_m": 1.2945898771286,
+	"invalid_save_rejected": true,
+	"known_items": 2,
+	"limitations": "Isolated candidate; wrist attachment and actual source posed first-person right arm, no live finger IK or full first-person hand animation, pickup animation not grip synchronized, no farm water use yet.",
+	"next_item": true,
+	"owned_items": [
+		"01-can",
+		"02-bucket"
+	],
+	"real_source_viewmodel_arm": true,
+	"rendered": true,
+	"roundtrip": true,
+	"route_audio": {
+		"capture_active": true,
+		"captured_frames": 350208,
+		"events": {
+			"metal": 7,
+			"wood": 1
+		},
+		"max_distance_m": 24.0,
+		"peak_dbfs": -20.566611106164,
+		"positional_emitters": 8,
+		"rms_dbfs": -48.8131334214697
+	},
+	"spatial_audio": {
+		"far": {
+			"capture_active": true,
+			"captured_frames": 26624,
+			"events": {
+				"gate": 2,
+				"metal": 7,
+				"wood": 1
+			},
+			"max_distance_m": 24.0,
+			"peak_dbfs": -120.0,
+			"positional_emitters": 8,
+			"rms_dbfs": -120.0
+		},
+		"near": {
+			"capture_active": true,
+			"captured_frames": 26624,
+			"events": {
+				"gate": 1,
+				"metal": 7,
+				"wood": 1
+			},
+			"max_distance_m": 24.0,
+			"peak_dbfs": -15.0462870118994,
+			"positional_emitters": 8,
+			"rms_dbfs": -39.0726846349176
+		}
+	},
+	"touch_button_queue": true
+}

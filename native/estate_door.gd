@@ -118,3 +118,6 @@ func beveled_box(size:Vector3,radius:float,mat:Material)->ArrayMesh:
 						var normal:Vector3=(p-q).normalized()
 						st.set_normal(normal);st.set_uv(Vector2(us[index.x]/size[u]+.5,vs[index.y]/size[v]+.5));st.add_vertex(q+normal*radius)
 	st.set_material(mat);return st.commit()
+
+func interaction_audio()->String:
+	return "wood"

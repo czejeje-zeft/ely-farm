@@ -32,9 +32,18 @@ var inventory:EstateInventory
 var equip_attachment:BoneAttachment3D
 var equipped_model:Node3D
 var first_equipped_model:Node3D
+var first_arm_model:Node3D
+var first_view_root:Node3D
+var arm_motion_phase:float=0.0
 var pending_inventory_action:String=""
 var last_equipped_id:String=""
 signal inventory_updated
+var sfx:EstateSFX
+var surface_resolver:Callable
+var surface_override:String="dirt"
+var step_distance:float=0.0
+var left_step:bool=false
+
 
 
 
@@ -73,6 +82,9 @@ func _ready()->void:
 	if "--avatar-qa" in OS.get_cmdline_user_args() or "--avatar-play" in OS.get_cmdline_user_args() or "--avatar-smoke" in OS.get_cmdline_user_args() or "--equip-smoke" in OS.get_cmdline_user_args() or "--equip-qa" in OS.get_cmdline_user_args() or "--equip-play" in OS.get_cmdline_user_args() or "--inventory-qa" in OS.get_cmdline_user_args() or "--inventory-smoke" in OS.get_cmdline_user_args() or "--inventory-play" in OS.get_cmdline_user_args():
 		setup_human_candidate(body,face)
 	_setup_input()
+	for flag in OS.get_cmdline_user_args():
+		if flag in ["--inventory-play","--inventory-qa","--inventory-smoke","--equip-qa","--equip-smoke","--equip-play","--audio-qa","--audio-smoke"]:
+			sfx=EstateSFX.new();add_child(sfx);break
 	set_pov(false)
 
 func _setup_input()->void:
@@ -89,7 +101,8 @@ func set_pov(enabled:bool)->void:
 	avatar.visible=enabled
 	if enabled:third_camera.make_current()
 	else:first_camera.make_current()
-	if is_instance_valid(first_equipped_model):first_equipped_model.visible=not enabled
+	if is_instance_valid(first_view_root):first_view_root.visible=not enabled
+	elif is_instance_valid(first_equipped_model):first_equipped_model.visible=not enabled
 	pov_changed.emit(enabled)
 
 func set_orientation(y:float,p:float)->void:
@@ -151,6 +164,8 @@ func _physics_process(delta:float)->void:
 	if interaction_enabled:update_interaction()
 	if human_candidate:update_human_motion(delta)
 	if inventory!=null:update_inventory_actions()
+	if is_instance_valid(first_view_root):update_first_person_view(delta)
+	if is_instance_valid(sfx):update_step_audio(delta)
 	if position.y < -5:
 		position=Vector3(202,0.35,-2);velocity=Vector3.ZERO
 
@@ -183,7 +198,9 @@ func update_interaction()->void:
 		if is_instance_valid(focused_interactable):
 			if not focused_interactable.toggle(global_position):
 				interaction_result.emit(focused_interactable.last_message)
-			elif human_candidate:play_human_action(focused_interactable.interaction_animation())
+			else:
+				if human_candidate:play_human_action(focused_interactable.interaction_animation())
+				if is_instance_valid(sfx):sfx.play_at(focused_interactable.interaction_audio(),focused_interactable.global_position+Vector3.UP*.30,-12)
 			set_focus_interactable(focused_interactable)
 
 
@@ -284,7 +301,8 @@ func update_inventory_actions()->void:
 				var query:=PhysicsRayQueryParameters3D.create(ahead+Vector3.UP*.8,ahead+Vector3.DOWN*1.6,1,[get_rid()])
 				var hit:=get_world_3d().direct_space_state.intersect_ray(query)
 				if not hit.is_empty() and (hit["normal"] as Vector3).dot(Vector3.UP)>.6:
-					inventory.drop(inventory.equipped,hit["position"]+Vector3.UP*.015)
+					if inventory.drop(inventory.equipped,hit["position"]+Vector3.UP*.015):
+						if is_instance_valid(sfx):sfx.play_at("metal",hit["position"]+Vector3.UP*.12,-12)
 
 func sync_equipped_visual()->void:
 	if inventory==null:return
@@ -293,7 +311,9 @@ func sync_equipped_visual()->void:
 		inventory_updated.emit();return
 	last_equipped_id=id
 	if is_instance_valid(equipped_model):equipped_model.queue_free();equipped_model=null
-	if is_instance_valid(first_equipped_model):first_equipped_model.queue_free();first_equipped_model=null
+	if is_instance_valid(first_view_root):
+		first_view_root.queue_free();first_view_root=null;first_equipped_model=null;first_arm_model=null
+	elif is_instance_valid(first_equipped_model):first_equipped_model.queue_free();first_equipped_model=null
 	if id!="":
 		var kind:String=inventory.items[id]["kind"]
 		var scene:=load("res://assets/generated/tools-a13/"+kind+"-mid.glb") as PackedScene
@@ -310,8 +330,51 @@ func sync_equipped_visual()->void:
 		var desired_basis:=global_transform.basis.orthonormalized()*Basis(Vector3.UP,PI if kind=="watering_can_metal_01" else 0)
 		var rot:=equip_attachment.global_transform.basis.orthonormalized().inverse()*desired_basis
 		equipped_model.transform=Transform3D(rot,Vector3(0,.065,0)-rot*grip)
-		first_equipped_model=scene.instantiate() as Node3D;first_camera.add_child(first_equipped_model)
+		first_view_root=Node3D.new();first_camera.add_child(first_view_root)
+		first_view_root.position=Vector3(.32,-.23,-.88)
+		var arm_path:String="res://assets/generated/human-candidates/farmer-first-person-right-arm.glb"
+		if ResourceLoader.exists(arm_path):
+			var arm_scene:=load(arm_path) as PackedScene
+			first_arm_model=arm_scene.instantiate() as Node3D;first_view_root.add_child(first_arm_model)
+			for n in first_arm_model.find_children("*","MeshInstance3D",true,false):
+				var mi:=n as MeshInstance3D;mi.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+				for i in range(mi.mesh.get_surface_count()):
+					var mat:=mi.mesh.surface_get_material(i).duplicate() as StandardMaterial3D
+					if mat and "Human skin" in mat.resource_name:
+						mat.albedo_color=Color(.72,.63,.53);mat.roughness=.59;mat.metallic_specular=.18
+						mi.set_surface_override_material(i,mat)
+		first_equipped_model=scene.instantiate() as Node3D;first_view_root.add_child(first_equipped_model)
+		for n in first_equipped_model.find_children("*","MeshInstance3D",true,false):
+			(n as MeshInstance3D).cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		var first_rot:=Basis(Vector3.UP,PI*.85 if kind=="watering_can_metal_01" else 0.0)
-		first_equipped_model.transform=Transform3D(first_rot,Vector3(.32,-.23,-.88)-first_rot*grip)
-		first_equipped_model.visible=not third_person
+		first_equipped_model.transform=Transform3D(first_rot,-(first_rot*grip))
+		first_view_root.visible=not third_person
+		if is_instance_valid(sfx):sfx.play_at("metal",equip_attachment.global_position,-17)
 	inventory_updated.emit()
+
+
+func update_first_person_view(delta:float)->void:
+	# Camera-local real source hand and tool move together; amplitude is driven
+	# by actual horizontal locomotion. No separate duplicate ownership.
+	var v:=get_real_velocity()
+	var speed:=Vector2(v.x,v.z).length()
+	arm_motion_phase+=delta*(4.0+speed*2.4)
+	var amount:=clampf(speed/3.4,0.0,1.0)
+	first_view_root.position=Vector3(.32,-.23,-.88)+Vector3(sin(arm_motion_phase)*.016,cos(arm_motion_phase*2.0)*.013,sin(arm_motion_phase)*.009)*amount
+	first_view_root.rotation.z=sin(arm_motion_phase)*.035*amount
+
+
+func update_step_audio(delta:float)->void:
+	var real:=get_real_velocity()
+	var speed:=Vector2(real.x,real.z).length()
+	if not is_on_floor() or speed<.12:
+		step_distance=0.0;return
+	step_distance+=speed*delta
+	# Distance-based cadence follows actual collision-resolved translation.
+	# Exact animation contact IK is still unqualified.
+	var stride:float=.67 if speed<1.93 else 1.04
+	if step_distance>=stride:
+		step_distance=fmod(step_distance,stride);left_step=not left_step
+		var group:String=str(surface_resolver.call(global_position)) if surface_resolver.is_valid() else surface_override
+		var pos:=global_position+global_transform.basis.x*(.13 if left_step else -.13)+Vector3.UP*.07
+		sfx.play_at(group,pos,-13 if speed<1.93 else -10)

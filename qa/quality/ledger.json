@@ -168,12 +168,20 @@
         "qa/quality/M1/inventory-world/headless-flow.json",
         "qa/quality/M1/inventory-world/equipped-first-person.png",
         "qa/quality/M1/inventory-world/equipped-third-person.png",
-        "qa/quality/M1/inventory-world/dropped.png"
+        "qa/quality/M1/inventory-world/dropped.png",
+        "assets/source-human-candidate/manifest-first-person.json",
+        "assets/source-sfx-a14/manifest.json",
+        "qa/quality/M1/a14-first-person-sfx/first-person-arm-lab.png",
+        "qa/quality/M1/a14-first-person-sfx/first-person-arm-world.png",
+        "qa/quality/M1/a14-first-person-sfx/equip-native-flow.json",
+        "qa/quality/M1/a14-first-person-sfx/inventory-world-native-flow.json",
+        "qa/quality/M1/a14-first-person-sfx/gate-audio-native-flow.json",
+        "qa/quality/M1/a14-first-person-sfx/combined-headless-flow.json"
       ],
-      "next": "A14: improve first-person real hand/held animation, positional footsteps and tool sounds with original/CC0 assets, continue professional UX and real farm use. Return to courtyard architecture/ground realism; milestone M1 still FAIL.",
-      "candidate": "M1 A13 - actual licensed tools, inventory/equip world interaction candidate",
-      "review": "Five verified Poly Haven CC0 tool/workshop source props (watering can, spade, wood bucket, toolbox, red chest) exported original and mid and 15 native views individually reviewed. Better photo material and shape than previous generic gear; chest and toolbox source lids open and not yet animated. Unique ownership inventory (capacity eight, no duplicate pickup, reject invalid save/equip), E raycast pickup action, Q/R equip/unequip/cycle, G ground ray drop; actual tool model follows wrist.R (held motion delta ~1.29m isolated and 1.44m in estate machinery zone x350 z45), same button queue, state JSON written/read and visual sync. Native individual lab and real world runs passed. Watering can and bucket orientation corrected visibly upright after QA. First-person model still floats without visible hand, finger IK and synchronized pickup absent, workshop not furnished; visual quality FAIL, no default export promotion.",
-      "technical": "Actual source files checksummed, original+mid 10 GLBs, 15 native prop renders. Inventory conservation unit test (10 IDs capacity 8, forged/overflow saves rejected) passed. Isolated input-flow and actual estate inventory-flow passed headless & rendered. Combined hydro/gate/avatar/inventory preview headless passed; separate candidate save path, production save not modified. Three short Eco native estate 45-frame captures ~30fps capped at .75 scale; not Android. A12 CI run 52133422020 succeeded; default world and baseline avatar/gate regression passed. Native CI now also tests inventory unit and both candidate flows.",
+      "next": "A15: improve actual workshop/greenhouse architecture and furnishing or livestock ambience with verified models; prioritize physical structures and interior design quality, user demands genuine coherent realistic environment. Continue P05/P06/P07 farm simulation/audio without passing M1.",
+      "candidate": "M1 A14 - real source first-person hand and positional Foley",
+      "review": "Baked actual CC0 human right arm from real Idle pose and skin matrices, 3996 skin + 284 workwear triangles, 3.04MB pruned prop, actual right hand aligned to tool grip and camera-local speed bob; corrected extreme skin overexposure and removed false projected viewmodel shadow. Actual native lab and estate first-person tool no longer floats unsupported, but fixed hand pose and grip intersection remain, not live finger IK or realistic full-body movement. 23 CC0 nonmusical Foley one-shots from public verified source previews, grass/dirt/gravel/wood/metal/gate. Actual player displacement triggers footstep cadence, not wished motion; blocked avatar emits no footsteps. AudioStreamPlayer3D pool (8, max distance 24m), actual route dirt/metal, wood and gravel/gate, real engine PCM and near/far attenuation measured. Source preview segments not original lossless files and no claim of listening through physical speakers. M1 visual FAIL: environment, avatar and shadows still game-like.",
+      "technical": "Isolated native route actual audio event counts metal 7 wood 1, captured 350208 frames, peak -20.57dBFS; same gate clip at 1.25m peak -15.05 and far 40m silent at -120, clear real positional attenuation. World inventory 1 dirt/4 metal events, peak -25.65; gateway 19 gravel/2 gate events, peak -21.04, no audio events while blocked. World GPU short 30FPS cap Eco, not Android, camera-local arm bobs by actual velocity. Combined world headless and default world regression pass. A13 Native Ely Farm builds run 52134833792 success. A14 sources/QA remain opt-in; no production approval.",
       "history": [
         {
           "candidate": "A2",
@@ -565,6 +573,36 @@
             "qa/quality/M1/bermuda-detail-candidate/courtyard.png",
             "qa/quality/M1/bermuda-detail-candidate/metrics.json"
           ]
+        },
+        {
+          "candidate": "A13",
+          "commit": "66032491af5d566019ccbf4b48c677e6a2c29fd6",
+          "visual_scores": {
+            "geometry_silhouette": 5,
+            "material_detail": 6,
+            "lighting_integration": 5,
+            "composition_density": 5,
+            "motion_temporal_stability": 4,
+            "platform_fidelity_performance": 5
+          },
+          "review": "Five verified Poly Haven CC0 tool/workshop source props (watering can, spade, wood bucket, toolbox, red chest) exported original and mid and 15 native views individually reviewed. Better photo material and shape than previous generic gear; chest and toolbox source lids open and not yet animated. Unique ownership inventory (capacity eight, no duplicate pickup, reject invalid save/equip), E raycast pickup action, Q/R equip/unequip/cycle, G ground ray drop; actual tool model follows wrist.R (held motion delta ~1.29m isolated and 1.44m in estate machinery zone x350 z45), same button queue, state JSON written/read and visual sync. Native individual lab and real world runs passed. Watering can and bucket orientation corrected visibly upright after QA. First-person model still floats without visible hand, finger IK and synchronized pickup absent, workshop not furnished; visual quality FAIL, no default export promotion.",
+          "evidence": [
+            "assets/source-tools-a13/source-manifest.json",
+            "assets/source-tools-a13/manifest.json",
+            "qa/quality/M1/tools-a13/individual-review.json",
+            "qa/quality/M1/tools-a13/contact-sheet.jpg",
+            "qa/quality/M1/tools-a13/metrics.json",
+            "qa/quality/M1/tools-a13/inventory-unit.txt",
+            "qa/quality/M1/equip-candidate/headless-flow.json",
+            "qa/quality/M1/equip-candidate/native-flow.json",
+            "qa/quality/M1/equip-candidate/grip-detail.png",
+            "qa/quality/M1/equip-candidate/bucket-equipped.png",
+            "qa/quality/M1/inventory-world/native-flow.json",
+            "qa/quality/M1/inventory-world/headless-flow.json",
+            "qa/quality/M1/inventory-world/equipped-first-person.png",
+            "qa/quality/M1/inventory-world/equipped-third-person.png",
+            "qa/quality/M1/inventory-world/dropped.png"
+          ]
         }
       ]
     },
@@ -659,9 +697,14 @@
             "qa/quality/M1/equip-candidate/bucket-equipped.png",
             "qa/quality/M1/inventory-world/native-flow.json",
             "qa/quality/M1/inventory-world/headless-flow.json",
-            "qa/quality/M1/inventory-world/equipped-first-person.png"
+            "qa/quality/M1/inventory-world/equipped-first-person.png",
+            "assets/source-human-candidate/manifest-first-person.json",
+            "qa/quality/M1/a14-first-person-sfx/first-person-arm-lab.png",
+            "qa/quality/M1/a14-first-person-sfx/first-person-arm-world.png",
+            "qa/quality/M1/a14-first-person-sfx/equip-native-flow.json",
+            "qa/quality/M1/a14-first-person-sfx/inventory-world-native-flow.json"
           ],
-          "review": "Verified unique ownership capacity and JSON state; E ray pickup, Q/R equip, G drop, real wrist-bound tool and button queues in isolated and actual estate. No proper first-person hands, finger grip/IK, synchronized pickup, farm tool usage or mobile device acceptance."
+          "review": "Unique item state and input equip/drop proven; actual source first-person right arm and wrist model attached. Fixed baked arm and actual speed bob, no live finger grip, synchronous pickup or tool use. Not mobile verified."
         }
       ]
     },
@@ -684,9 +727,14 @@
             "qa/quality/M1/equip-candidate/bucket-equipped.png",
             "qa/quality/M1/inventory-world/native-flow.json",
             "qa/quality/M1/inventory-world/headless-flow.json",
-            "qa/quality/M1/inventory-world/equipped-first-person.png"
+            "qa/quality/M1/inventory-world/equipped-first-person.png",
+            "assets/source-human-candidate/manifest-first-person.json",
+            "qa/quality/M1/a14-first-person-sfx/first-person-arm-lab.png",
+            "qa/quality/M1/a14-first-person-sfx/first-person-arm-world.png",
+            "qa/quality/M1/a14-first-person-sfx/equip-native-flow.json",
+            "qa/quality/M1/a14-first-person-sfx/inventory-world-native-flow.json"
           ],
-          "review": "Verified unique ownership capacity and JSON state; E ray pickup, Q/R equip, G drop, real wrist-bound tool and button queues in isolated and actual estate. No proper first-person hands, finger grip/IK, synchronized pickup, farm tool usage or mobile device acceptance."
+          "review": "Unique item state and input equip/drop proven; actual source first-person right arm and wrist model attached. Fixed baked arm and actual speed bob, no live finger grip, synchronous pickup or tool use. Not mobile verified."
         },
         {
           "id": "P05",
@@ -714,9 +762,13 @@
           "status": "PARTIAL",
           "evidence": [
             "qa/quality/M1/climate-candidate/metrics.json",
-            "assets/source-audio/manifest.json"
+            "assets/source-audio/manifest.json",
+            "assets/source-sfx-a14/manifest.json",
+            "qa/quality/M1/a14-first-person-sfx/equip-native-flow.json",
+            "qa/quality/M1/a14-first-person-sfx/inventory-world-native-flow.json",
+            "qa/quality/M1/a14-first-person-sfx/gate-audio-native-flow.json"
           ],
-          "review": "Single verified rain ambience bus PCM; no environment-wide sound, positional effects or device qualification."
+          "review": "Rain candidate and real source nonmusic step/interact/metal/gate effects on positional bus. Actual route PCM and near/far attenuation, no false footsteps at collision. Animals/vehicles/room attenuation/device test incomplete."
         },
         {
           "id": "P08",
@@ -774,5 +826,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "M1 A13 actual props, inventory, equip/drop and world state verified; P04 partial, full visual FAIL. A14 first-person hands/positional audio and further visual work."
+  "last_checkpoint": "M1 A14: real source hand viewmodel and actual positional Foley with native PCM/blocked movement tests. P04/P07 partial, visual FAIL. Continue A15 structure/environment/animals."
 }

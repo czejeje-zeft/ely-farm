@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+import {NodeIO} from '@gltf-transform/core';
+import {ALL_EXTENSIONS} from '@gltf-transform/extensions';
+import {prune} from '@gltf-transform/functions';
+import {createHash} from 'node:crypto';
+const dir='assets/source-human-candidate',path=dir+'/farmer-first-person-right-arm.glb';
+const io=new NodeIO().registerExtensions(ALL_EXTENSIONS);
+const d=await io.read(path);await d.transform(prune());await io.write(path,d);
+const b=await fs.readFile(path),m=JSON.parse(await fs.readFile(dir+'/manifest-first-person.json'));
+m.bytes=b.length;m.sha256=createHash('sha256').update(b).digest('hex');
+await fs.writeFile(dir+'/manifest-first-person.json',JSON.stringify(m,null,2));
+console.log('FIRST_ARM_PRUNED',b.length,m.sha256);

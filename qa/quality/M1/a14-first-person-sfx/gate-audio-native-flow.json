@@ -1,0 +1,85 @@
+{
+	"actual_input_walk_run": true,
+	"audio": {
+		"capture_active": true,
+		"captured_frames": 1212416,
+		"events": {
+			"gate": 2,
+			"gravel": 19
+		},
+		"max_distance_m": 24.0,
+		"peak_dbfs": -21.0371186769036,
+		"positional_emitters": 8,
+		"rms_dbfs": -47.9058898638532
+	},
+	"button_queue": true,
+	"closed_blocked_x": 399.649215698242,
+	"interaction_E": true,
+	"limitations": "No foot IK, jump clip, door grip IK or real Android qualification. Candidate only.",
+	"motion_states": [
+		"Idle",
+		"Walk",
+		"Jog",
+		"Idle",
+		"Walk",
+		"Idle",
+		"Interact",
+		"Idle",
+		"Walk",
+		"Idle",
+		"Interact"
+	],
+	"open_passed_x": 402.773086547852,
+	"pause_animator": true,
+	"pov_toggle": true,
+	"rendered_frames": {
+		"idle": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 117.0,
+			"far_grass_tufts": 921,
+			"fine_grass_tufts": 173,
+			"fps_mean": 29.99982000108,
+			"mid_grass_tufts": 184,
+			"near_grass_tufts": 61,
+			"near_trees": 0,
+			"primitives": 123396.0,
+			"render_scale": 0.75
+		},
+		"interaction": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 109.0,
+			"far_grass_tufts": 738,
+			"fine_grass_tufts": 11,
+			"fps_mean": 30.0007200172804,
+			"mid_grass_tufts": 49,
+			"near_grass_tufts": 1,
+			"near_trees": 0,
+			"primitives": 39492.0,
+			"render_scale": 0.75
+		},
+		"jogging": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 106.0,
+			"far_grass_tufts": 629,
+			"fine_grass_tufts": 0,
+			"fps_mean": 29.9950208265428,
+			"mid_grass_tufts": 20,
+			"near_grass_tufts": 0,
+			"near_trees": 0,
+			"primitives": 39444.0,
+			"render_scale": 0.75
+		},
+		"walking": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 113.0,
+			"far_grass_tufts": 852,
+			"fine_grass_tufts": 95,
+			"fps_mean": 29.9995400070532,
+			"mid_grass_tufts": 108,
+			"near_grass_tufts": 32,
+			"near_trees": 0,
+			"primitives": 87654.0,
+			"render_scale": 0.75
+		}
+	}
+}

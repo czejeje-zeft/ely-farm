@@ -1,0 +1,66 @@
+{
+	"actual_estate_zone": "machinery",
+	"audio": {
+		"capture_active": true,
+		"captured_frames": 657920,
+		"events": {
+			"dirt": 1,
+			"metal": 4
+		},
+		"max_distance_m": 24.0,
+		"peak_dbfs": -25.6499024401509,
+		"positional_emitters": 8,
+		"rms_dbfs": -57.9311145623498
+	},
+	"candidate_save_separate": true,
+	"canonical_station": [
+		350,
+		45
+	],
+	"drop_ground": true,
+	"equip_button": true,
+	"file_state_roundtrip": true,
+	"first_arm": true,
+	"first_third_pov": true,
+	"held_movement_m": 1.43494880199432,
+	"pickup_E": true,
+	"rendered_frames": {
+		"dropped": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 287.0,
+			"far_grass_tufts": 316,
+			"fine_grass_tufts": 0,
+			"fps_mean": 30.0011600448551,
+			"mid_grass_tufts": 0,
+			"near_grass_tufts": 0,
+			"near_trees": 0,
+			"primitives": 150897.0,
+			"render_scale": 0.75
+		},
+		"equipped-first-person": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 153.0,
+			"far_grass_tufts": 343,
+			"fine_grass_tufts": 0,
+			"fps_mean": 30.0089426649141,
+			"mid_grass_tufts": 0,
+			"near_grass_tufts": 0,
+			"near_trees": 0,
+			"primitives": 62975.0,
+			"render_scale": 0.75
+		},
+		"equipped-third-person": {
+			"coarse_grass_tufts": 0,
+			"draw_calls": 160.0,
+			"far_grass_tufts": 343,
+			"fine_grass_tufts": 0,
+			"fps_mean": 29.9970802841857,
+			"mid_grass_tufts": 0,
+			"near_grass_tufts": 0,
+			"near_trees": 0,
+			"primitives": 74184.0,
+			"render_scale": 0.75
+		}
+	},
+	"rig_wrist": true
+}

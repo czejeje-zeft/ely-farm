@@ -43,6 +43,7 @@ func _ready()->void:
 	player=EstatePlayer.new();add_child(player)
 	player.position=Vector3(-81.5,.08,-76.5)
 	player.set_orientation(-.78,-.06)
+	player.surface_resolver=ground_sound_surface
 	if "--inventory-qa" in args or "--inventory-smoke" in args or "--inventory-play" in args:
 		setup_inventory_candidate()
 	var saved:=GameState.get_saved_player()
@@ -479,6 +480,10 @@ func avatar_lookdev(rendered:bool)->void:
 	var blocked:=player.position.x+200.0
 	assert(blocked>398.5 and blocked<399.82)
 	assert(player.motion_state=="Idle","blocked movement must not play walking")
+	if is_instance_valid(player.sfx):
+		var blocked_counts:Dictionary=player.sfx.event_counts.duplicate()
+		for i in range(35):await get_tree().physics_frame
+		assert(blocked_counts==player.sfx.event_counts,"blocked avatar produced fake footsteps")
 	Input.action_release("forward")
 	player.position=geometry.v(397.25,122,.10);player.velocity=Vector3.ZERO;player.set_orientation(-PI*.5,-.16)
 	for i in range(8):await get_tree().physics_frame
@@ -518,7 +523,12 @@ func avatar_lookdev(rendered:bool)->void:
 	assert(is_equal_approx(paused,player.human_animator.current_animation_position))
 	player.set_control(true)
 	assert(player.human_animator.active)
-	var result:Dictionary={"actual_input_walk_run":true,"closed_blocked_x":blocked,"open_passed_x":passed,"interaction_E":true,"button_queue":true,"pov_toggle":true,"pause_animator":true,"motion_states":player.motion_transitions,"rendered_frames":metrics,"limitations":"No foot IK, jump clip, door grip IK or real Android qualification. Candidate only."}
+	var route_audio:Dictionary={}
+	if is_instance_valid(player.sfx):
+		assert(int(player.sfx.event_counts.get("gate",0))>=2,"gate effects missing")
+		assert(int(player.sfx.event_counts.get("gravel",0))>=1,"actual gravel movement effects missing")
+		route_audio=player.sfx.evidence()
+	var result:Dictionary={"audio":route_audio,"actual_input_walk_run":true,"closed_blocked_x":blocked,"open_passed_x":passed,"interaction_E":true,"button_queue":true,"pov_toggle":true,"pause_animator":true,"motion_states":player.motion_transitions,"rendered_frames":metrics,"limitations":"No foot IK, jump clip, door grip IK or real Android qualification. Candidate only."}
 	var f:=FileAccess.open(dir+("/native-flow.json" if rendered else "/headless-flow.json"),FileAccess.WRITE)
 	f.store_string(JSON.stringify(result,"	"));f.close()
 	print("AVATAR_CONTROLLER_FLOW_OK ",JSON.stringify(result))
@@ -622,7 +632,18 @@ func inventory_world_lookdev(rendered:bool)->void:
 	if rendered:await capture_world_frame(dir,"dropped",metrics)
 	var recovered:Dictionary=JSON.parse_string(FileAccess.get_file_as_string(dir+"/state-roundtrip.json"))
 	assert(candidate_inventory.restore(recovered) and candidate_inventory.equipped=="01-can")
-	var result:Dictionary={"actual_estate_zone":"machinery","canonical_station":[350,45],"pickup_E":true,"equip_button":true,"rig_wrist":true,"first_third_pov":true,"held_movement_m":moved,"drop_ground":true,"file_state_roundtrip":true,"rendered_frames":metrics,"candidate_save_separate":true}
+	assert(is_instance_valid(player.sfx) and player.sfx.available)
+	assert(int(player.sfx.event_counts.get("metal",0))>=3,"inventory effects absent")
+	assert(int(player.sfx.event_counts.get("dirt",0))>=1,"actual farm soil footsteps absent")
+	var result:Dictionary={"audio":player.sfx.evidence(),"first_arm":is_instance_valid(player.first_arm_model),"actual_estate_zone":"machinery","canonical_station":[350,45],"pickup_E":true,"equip_button":true,"rig_wrist":true,"first_third_pov":true,"held_movement_m":moved,"drop_ground":true,"file_state_roundtrip":true,"rendered_frames":metrics,"candidate_save_separate":true}
 	f=FileAccess.open(dir+("/native-flow.json" if rendered else "/headless-flow.json"),FileAccess.WRITE)
 	f.store_string(JSON.stringify(result,"	"));f.close()
 	print("INVENTORY_WORLD_FLOW_OK ",JSON.stringify(result));get_tree().quit()
+
+
+func ground_sound_surface(pos:Vector3)->String:
+	var x:float=pos.x+200.0;var z:float=pos.z+125.0
+	if x>390 and x<416 and z>119 and z<127:return "gravel"
+	if x>416 and x<422:return "gravel" # access-road Foley stand-in pending asphalt
+	if is_instance_valid(grass) and grass.vegetated(pos.x,pos.z):return "grass"
+	return "dirt"

@@ -351,7 +351,7 @@ for name in ['oak_diff.jpg','oak_nor_gl.jpg']:
 # replaces current gameplay avatar until visual, animation and device gates pass.
 human=root/'assets/source-human-candidate'
 if (human/'manifest.json').exists():
-    for mfile in ['manifest.json','manifest-detail.json','manifest-motion.json']:
+    for mfile in ['manifest.json','manifest-detail.json','manifest-motion.json','manifest-first-person.json']:
         if not (human/mfile).exists():continue
         hm=json.loads((human/mfile).read_text(encoding='utf-8'))
         src=human/hm.get('file',hm.get('artifact'));assert hashlib.sha256(src.read_bytes()).hexdigest()==hm['sha256']
@@ -381,3 +381,15 @@ if (tools13/'manifest.json').exists():
         assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
         shutil.copyfile(src,target/src.name)
     shutil.copyfile(tools13/'manifest.json',target/'manifest.json')
+
+
+# A14 nonmusical CC0 positional sound effects, separate candidate bus.
+sfx14=root/'assets/source-sfx-a14'
+if (sfx14/'manifest.json').exists():
+    info=json.loads((sfx14/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'sfx-a14';target.mkdir(exist_ok=True)
+    for item in info['files']:
+        src=sfx14/item['file']
+        assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        shutil.copyfile(src,target/src.name)
+    shutil.copyfile(sfx14/'manifest.json',target/'manifest.json')

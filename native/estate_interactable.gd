@@ -13,3 +13,6 @@ func restore(_data:Dictionary)->bool:
 
 func interaction_animation()->String:
 	return "Interact"
+
+func interaction_audio()->String:
+	return "gate"

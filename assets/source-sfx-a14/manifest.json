@@ -1,0 +1,349 @@
+{
+  "license": "CC0",
+  "no_music": true,
+  "sources": [
+    {
+      "group": "grass",
+      "page": "https://freesound.org/people/Fission9/sounds/521587/",
+      "source_url": "https://cdn.freesound.org/previews/521/521587_9395330-hq.mp3",
+      "source_sha256": "13657d6ebcce7616163ff2aae46c8f55bf337ea92e7ce8f1d710a5b2c4a96f36",
+      "source_duration_s": 4.352416666666667,
+      "source_license": "CC0 1.0",
+      "author": "Fission9",
+      "description": "Six layered recorded boot steps on grass",
+      "source_type": "official public high quality preview MP3, not authenticated original WAV"
+    },
+    {
+      "group": "grass-extra",
+      "page": "https://freesound.org/people/OwlStorm/sounds/151230/",
+      "source_url": "https://cdn.freesound.org/previews/151/151230_140737-hq.mp3",
+      "source_sha256": "9263399b9406b9ff09769c43dad025407d228eff2151172ba443e89f40414345",
+      "source_duration_s": 0.5700416666666667,
+      "source_license": "CC0 1.0",
+      "author": "OwlStorm",
+      "description": "Single grass footstep",
+      "source_type": "official public high quality preview MP3, not authenticated original WAV"
+    },
+    {
+      "group": "gravel",
+      "page": "https://freesound.org/people/ohmypro/sounds/400704/",
+      "source_url": "https://cdn.freesound.org/previews/400/400704_1639399-hq.mp3",
+      "source_sha256": "9ac0b2f9673bf43e180ae7889ba6125c9cbd4bf3fea39cb629f48b96369a1e68",
+      "source_duration_s": 9.153791666666667,
+      "source_license": "CC0 1.0",
+      "author": "ohmypro",
+      "description": "Farm gravel footsteps",
+      "source_type": "official public high quality preview MP3, not authenticated original WAV"
+    },
+    {
+      "group": "dirt",
+      "page": "https://freesound.org/people/simonjeffery13/sounds/750796/",
+      "source_url": "https://cdn.freesound.org/previews/750/750796_1326393-hq.mp3",
+      "source_sha256": "c4705b0a6f21391bdb0fdc21c86ca7f775d40766e8d8110d8a3401281167fcec",
+      "source_duration_s": 11.08,
+      "source_license": "CC0 1.0",
+      "author": "simonjeffery13",
+      "description": "Outdoor dirt and gravel footstep recording",
+      "source_type": "official public high quality preview MP3, not authenticated original WAV"
+    },
+    {
+      "group": "wood",
+      "page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/502505/",
+      "source_url": "https://cdn.freesound.org/previews/502/502505_4921277-hq.mp3",
+      "source_sha256": "6eeb667fa6141151f9c37bd04bd9cbe229944f5e24efea7a9163e8150e9a8bb5",
+      "source_duration_s": 0.9865,
+      "source_license": "CC0 1.0",
+      "author": "Rudmer_Rotteveel",
+      "description": "Single wooden floor creak-footstep",
+      "source_type": "official public high quality preview MP3, not authenticated original WAV"
+    },
+    {
+      "group": "wood-extra",
+      "page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/502511/",
+      "source_url": "https://cdn.freesound.org/previews/502/502511_4921277-hq.mp3",
+      "source_sha256": "88dfbeb46402c1de10b9425cd1794b6ae916deb96610434e29b6be6e80d572f0",
+      "source_duration_s": 1.1817916666666666,
+      "source_license": "CC0 1.0",
+      "author": "Rudmer_Rotteveel",
+      "description": "Single wooden floor creak-footstep variation",
+      "source_type": "official public high quality preview MP3, not authenticated original WAV"
+    },
+    {
+      "group": "gate",
+      "page": "https://freesound.org/people/BenParamoreAudio/sounds/839782/",
+      "source_url": "https://cdn.freesound.org/previews/839/839782_6676462-hq.mp3",
+      "source_sha256": "8c44920f6b7de2a5e8e7490c70f87cdc4c2eba38dc5683a4a8b99f4b79ae4dab",
+      "source_duration_s": 0.36033333333333334,
+      "source_license": "CC0 1.0",
+      "author": "BenParamoreAudio",
+      "description": "Farm gate latch",
+      "source_type": "official public high quality preview MP3, not authenticated original WAV"
+    },
+    {
+      "group": "metal",
+      "page": "https://freesound.org/people/ValentinPetiteau/sounds/624489/",
+      "source_url": "https://cdn.freesound.org/previews/624/624489_10443988-hq.mp3",
+      "source_sha256": "55d165a2857ba2eaf1089bb8b863e846f70cd8bfbb37f2762f7e71306aa1770e",
+      "source_duration_s": 10.5,
+      "source_license": "CC0 1.0",
+      "author": "ValentinPetiteau",
+      "description": "Metal tin handling pickup put down",
+      "source_type": "official public high quality preview MP3, not authenticated original WAV"
+    }
+  ],
+  "files": [
+    {
+      "file": "grass-01.wav",
+      "group": "grass",
+      "source_id": 521587,
+      "start_s": 0.075,
+      "end_s": 0.26,
+      "duration_s": 0.185,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -18.71975152158482,
+      "sha256": "089aedf7b81c44b14ea09d8e840cebecd33fcf628a7049cee9f8935610f5d49b"
+    },
+    {
+      "file": "grass-02.wav",
+      "group": "grass",
+      "source_id": 521587,
+      "start_s": 1.465,
+      "end_s": 1.63,
+      "duration_s": 0.165,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -21.76084586683632,
+      "sha256": "7dfbd6a3ab8a6d75c1bc4c6a5c08a565d80684a5dc36a7666c495a2daf92593e"
+    },
+    {
+      "file": "grass-03.wav",
+      "group": "grass",
+      "source_id": 521587,
+      "start_s": 2.25,
+      "end_s": 2.38,
+      "duration_s": 0.13,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -21.025129342935273,
+      "sha256": "45e35aa8bf7997e557ca1e5bd26eacb8590d9debe405dcbe1f213898cca5e1fd"
+    },
+    {
+      "file": "grass-04.wav",
+      "group": "grass",
+      "source_id": 521587,
+      "start_s": 3.03,
+      "end_s": 3.185,
+      "duration_s": 0.155,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -18.950241467770446,
+      "sha256": "e3256ef41c42aad5062262aab7981febead3d57de75e80748dcd849e44f9af08"
+    },
+    {
+      "file": "grass-05.wav",
+      "group": "grass",
+      "source_id": 521587,
+      "start_s": 3.77,
+      "end_s": 3.92,
+      "duration_s": 0.15,
+      "peak_dbfs": -3.7417328671428867,
+      "rms_dbfs": -19.73958316498775,
+      "sha256": "9c393e45688b45c1227744e336765df3b76611935d7dfd382dae158959979a28"
+    },
+    {
+      "file": "grass-extra-01.wav",
+      "group": "grass-extra",
+      "source_id": 151230,
+      "start_s": 0.0,
+      "end_s": 0.45,
+      "duration_s": 0.45,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -20.032569039531122,
+      "sha256": "807b73b35bb15e34dcd319fe4c1d617c8a08685f47f650f4ab3a02566f8dcd6d"
+    },
+    {
+      "file": "gravel-01.wav",
+      "group": "gravel",
+      "source_id": 400704,
+      "start_s": 0.0,
+      "end_s": 0.69,
+      "duration_s": 0.69,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -22.290860713873222,
+      "sha256": "fa34818a9c5518fe23f5e444ca86f706afdaa19230d12d4020e9bc7b237d7643"
+    },
+    {
+      "file": "gravel-02.wav",
+      "group": "gravel",
+      "source_id": 400704,
+      "start_s": 3.89,
+      "end_s": 4.585,
+      "duration_s": 0.695,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -26.870740131279316,
+      "sha256": "84e7f6acea4b07cd2edc8d4b24e5e5cf608772e9f3aa2fc08a53213732aa92c6"
+    },
+    {
+      "file": "gravel-03.wav",
+      "group": "gravel",
+      "source_id": 400704,
+      "start_s": 6.275,
+      "end_s": 6.675,
+      "duration_s": 0.4,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -27.131846596064477,
+      "sha256": "b61efa4904c05ba411f9b531a1945865da9c181d9cd19e86580b9782ba3b3b6b"
+    },
+    {
+      "file": "gravel-04.wav",
+      "group": "gravel",
+      "source_id": 400704,
+      "start_s": 6.705,
+      "end_s": 7.4,
+      "duration_s": 0.695,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -21.62013232145226,
+      "sha256": "92c1cdde503065b7611798888967bcf624935bc65e79fe151dd92f790772afa7"
+    },
+    {
+      "file": "gravel-05.wav",
+      "group": "gravel",
+      "source_id": 400704,
+      "start_s": 8.305,
+      "end_s": 9.0,
+      "duration_s": 0.695,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -24.915372957911135,
+      "sha256": "8a77502271749845278ab3b5e44643e44e9963843c1a4260707850f2e31d87f8"
+    },
+    {
+      "file": "dirt-01.wav",
+      "group": "dirt",
+      "source_id": 750796,
+      "start_s": 0.595,
+      "end_s": 0.805,
+      "duration_s": 0.21,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -24.232661134183736,
+      "sha256": "15035da7d919a890b4e02ae60a5098d74188a9dfb6cb9ba949e7916a10dba369"
+    },
+    {
+      "file": "dirt-02.wav",
+      "group": "dirt",
+      "source_id": 750796,
+      "start_s": 2.7,
+      "end_s": 2.845,
+      "duration_s": 0.145,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -28.317898109141638,
+      "sha256": "d52982a1d44fe5f685ed65bd49611895a53c1ac4a41f81294da704da8d6a7440"
+    },
+    {
+      "file": "dirt-03.wav",
+      "group": "dirt",
+      "source_id": 750796,
+      "start_s": 4.555,
+      "end_s": 4.685,
+      "duration_s": 0.13,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -24.186444841135962,
+      "sha256": "027455db09773b3b938cffbfe40cc01b0a9b3fc1c6b15e97c69d83d0cb0e2534"
+    },
+    {
+      "file": "dirt-04.wav",
+      "group": "dirt",
+      "source_id": 750796,
+      "start_s": 8.83,
+      "end_s": 8.95,
+      "duration_s": 0.12,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -27.31819399701574,
+      "sha256": "70fc15c03972ed97f6a7c1bcda98def23361d1474d2b9d8a2d638adda0029667"
+    },
+    {
+      "file": "dirt-05.wav",
+      "group": "dirt",
+      "source_id": 750796,
+      "start_s": 9.73,
+      "end_s": 9.945,
+      "duration_s": 0.215,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -30.645842165168386,
+      "sha256": "34fc2c768f0be02ab24c57c7d28453afce8a89aca22a042c31579f2a07dd7859"
+    },
+    {
+      "file": "wood-01.wav",
+      "group": "wood",
+      "source_id": 502505,
+      "start_s": 0.0,
+      "end_s": 0.805,
+      "duration_s": 0.805,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -29.965783173449864,
+      "sha256": "9f31ce8c8dd41fd92b02f7db6598b5117f07908dfa5a54f0fb6b99020c3809ab"
+    },
+    {
+      "file": "wood-extra-01.wav",
+      "group": "wood-extra",
+      "source_id": 502511,
+      "start_s": 0.0,
+      "end_s": 0.91,
+      "duration_s": 0.91,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -30.602115422646996,
+      "sha256": "b6698d27afc62bf9d5080313e77fa6608e42a08cbf282fa02a3cfc4e5f574bb0"
+    },
+    {
+      "file": "gate-01.wav",
+      "group": "gate",
+      "source_id": 839782,
+      "start_s": 0.0,
+      "end_s": 0.19,
+      "duration_s": 0.19,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -26.002102967246024,
+      "sha256": "2d81f36f25ce32c893cd190ea27c45e0b8bbf8fa3c97f88b629e423b9bc41091"
+    },
+    {
+      "file": "metal-01.wav",
+      "group": "metal",
+      "source_id": 624489,
+      "start_s": 1.81,
+      "end_s": 1.97,
+      "duration_s": 0.16,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -19.683739666676704,
+      "sha256": "d92fb3a51048f31a46b7eb1e6a7f66df66cf43b5ca2c414b844de6e80bd88e51"
+    },
+    {
+      "file": "metal-02.wav",
+      "group": "metal",
+      "source_id": 624489,
+      "start_s": 4.73,
+      "end_s": 4.875,
+      "duration_s": 0.145,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -19.664559314559735,
+      "sha256": "b6d13e80cb7c2a8e597163c84bb304098f03628337b50d6ed12ef62cdd8ee444"
+    },
+    {
+      "file": "metal-03.wav",
+      "group": "metal",
+      "source_id": 624489,
+      "start_s": 7.31,
+      "end_s": 7.55,
+      "duration_s": 0.24,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -18.076344862824023,
+      "sha256": "ac634a85c2edb17125154d523abb294445231c13bd79ec02bbe56302dfb4c07f"
+    },
+    {
+      "file": "metal-04.wav",
+      "group": "metal",
+      "source_id": 624489,
+      "start_s": 8.615,
+      "end_s": 8.765,
+      "duration_s": 0.15,
+      "peak_dbfs": -3.7417328671428884,
+      "rms_dbfs": -19.214586213264777,
+      "sha256": "dfd0d7f18d3624a1ed47caf31e2c8b61f771d5d4e3ac5bc2a6b21d0bbe57eb5a"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "source": "farmer-adult-asian-animated.glb",
+  "pose": "Idle first frame",
+  "grip_bone": "wrist.R",
+  "grip_offset_m": [
+    0,
+    0.065,
+    0
+  ],
+  "elbow_distance_m": 0.3248968621918362,
+  "output_parts": [
+    {
+      "part": "Human skin - genuine MakeHuman CC0 texture",
+      "triangles": 3996,
+      "bounds_m": [
+        [
+          -0.0694009198150571,
+          -0.29652072658496526,
+          -0.04003316023325912
+        ],
+        [
+          0.2566566214132297,
+          0.05734694752109765,
+          0.33977213698985026
+        ]
+      ]
+    },
+    {
+      "part": "Farm workwear - CC0 original PBR",
+      "triangles": 284,
+      "bounds_m": [
+        [
+          0.13649137750426935,
+          -0.30907330113402276,
+          0.23952227138702015
+        ],
+        [
+          0.3221676424811141,
+          -0.10761376554460263,
+          0.5009971295718552
+        ]
+      ]
+    }
+  ],
+  "file": "farmer-first-person-right-arm.glb",
+  "bytes": 3042100,
+  "sha256": "5367e29b7ba6970407c880a3fd03d1fac35f1ddc04789b3d7395c1983d98c668",
+  "notes": "Pose baked from actual Idle; right arm material and grip point retained. Fixed baked arm only, not live finger IK."
+}
