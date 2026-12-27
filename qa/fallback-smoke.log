@@ -1,0 +1,2 @@
+THREE.WebGLRenderer: Error creating WebGL context.
+Runtime smoke test passed: fallback scene 306 children; all 8 camera presets and photo/label/map handlers executed (DOM stubs, not browser QA)

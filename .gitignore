@@ -10,3 +10,5 @@ furniture-sites.json
 __pycache__/
 
 flower-sites.json
+
+.runtime/

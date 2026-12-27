@@ -1,0 +1,17 @@
+{
+  "solar": {
+    "name": "solar",
+    "status": "loaded",
+    "count": 18,
+    "removed": 70200,
+    "meshCount": 8
+  },
+  "straw": {
+    "name": "straw",
+    "status": "loaded",
+    "count": 72,
+    "removed": 21383,
+    "meshCount": 7
+  },
+  "method": "Three.js GLTFLoader decoded actual farm and upgrade geometry; textures are stubbed; no browser render."
+}

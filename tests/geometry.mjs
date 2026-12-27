@@ -1,0 +1,40 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+import * as THREE from '../dist/vendor/three.module.js';
+import {GLTFLoader} from '../dist/vendor/loaders/GLTFLoader.js';
+import {MeshoptDecoder} from '../dist/vendor/meshopt_decoder.module.js';
+import {installUpgrades} from '../dist/upgrades.js';
+const realFetch=globalThis.fetch, RealRequest=globalThis.Request;
+globalThis.Request=class extends RealRequest{constructor(input,opts){super(typeof input==='string'&&!/^[a-z]+:/i.test(input)?'http://estate.local/'+input:input,opts)}};
+globalThis.self=globalThis;globalThis.window=globalThis;
+globalThis.createImageBitmap=async()=>({width:1,height:1});
+globalThis.ProgressEvent=class{constructor(type,details){Object.assign(this,details);this.type=type}};
+globalThis.fetch=async(input,opts)=>{
+ const url=typeof input==='string'?input:input.url;
+ if(!url.startsWith('http://estate.local/'))return realFetch(input,opts);
+ const name=decodeURIComponent(new URL(url).pathname.slice(1));
+ const data=await fs.readFile(path.resolve('dist',name));
+ return new Response(data,{headers:{'Content-Length':String(data.length)}});
+};
+const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const scene=new THREE.Scene();
+globalThis.location={search:'?upgrade=solar'};
+const base=await loader.loadAsync('models/v5/farm.glb');
+base.scene.position.set(-71,0,-90);scene.add(base.scene);
+const detailModels={farm:base.scene,greenhouse:new THREE.Group(),home:new THREE.Group()};
+const renderer={shadowMap:{needsUpdate:false}};
+const create=()=>installUpgrades({scene,detailModels,renderer,plan:{points:[]},specialSites:[],upgradeSites:[],mobile:true});
+const state=create();
+async function run(name,s){
+ s.update(2000,new THREE.Vector3(160,70,-30),new THREE.Vector3(162,0,-32));
+ const e=s.groups[name];
+ const stop=Date.now()+90000;while(e.status==='loading'&&Date.now()<stop)await new Promise(r=>setTimeout(r,100));
+ if(e.status!=='loaded')throw Error(name+': '+e.status+' '+e.error);
+ return {name,status:e.status,count:e.count,removed:e.replacedTriangles,meshCount:e.group.children.length};
+}
+const solar=await run('solar',state);
+globalThis.location={search:'?upgrade=straw'};
+const straw=await run('straw',create());
+if(solar.count!==18||straw.count!==72||solar.removed<=0||straw.removed<=0)throw Error('Wrong replacement count');
+console.log(JSON.stringify({solar,straw,method:'Three.js GLTFLoader decoded actual farm and upgrade geometry; textures are stubbed; no browser render.'},null,2));

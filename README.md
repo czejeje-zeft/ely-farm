@@ -25,3 +25,7 @@ Smoke test runs original navigation and compatibility renderer through DOM stubs
 
 ## Credits
 Original V5 credits: [dist/credits-v5.html](dist/credits-v5.html), [dist/models/v5/CREDITS.json](dist/models/v5/CREDITS.json). Upgrade licenses and attribution: [credits/SOURCES-BOTANICAL.md](credits/SOURCES-BOTANICAL.md) and the source records in [credits](credits/). Third-party assets retain their respective license; redistribution of ShareAlike derivatives follows the matching CC BY-SA license. Three.js is MIT.
+
+## Deploy ke VPS
+
+Lihat [panduan instalasi VPS](deploy/README.md). Installer `./deploy-vps.sh` menjalankan Nginx melalui Docker Compose dengan healthcheck dan endpoint versi.

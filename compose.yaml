@@ -1,0 +1,15 @@
+services:
+  ely-farm:
+    image: nginx:stable-alpine
+    restart: unless-stopped
+    ports:
+      - "${ELY_BIND:-127.0.0.1}:${ELY_PORT:-8080}:80"
+    volumes:
+      - ./dist:/usr/share/nginx/html:ro
+      - ./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./.runtime/version.json:/usr/share/nginx/html/version.json:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/healthz || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

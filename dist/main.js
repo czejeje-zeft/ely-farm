@@ -525,11 +525,12 @@ function refineSun(now){if(software||!renderer.shadowMap.enabled||now-lastShadow
  if(key===shadowKey)return;shadowKey=key;sun.target.position.set(cx,0,cz);sun.position.set(cx-220,272,cz-195);
  sun.shadow.camera.left=-radius;sun.shadow.camera.right=radius;sun.shadow.camera.top=radius;sun.shadow.camera.bottom=-radius;sun.shadow.camera.updateProjectionMatrix();sun.shadow.normalBias=radius<100?.015:.055;renderer.shadowMap.needsUpdate=true;
 }
+const manualQA=typeof location!=='undefined'&&new URLSearchParams(location.search).has('manual');
 function render(now){
- requestAnimationFrame(render);
+ if(!manualQA)requestAnimationFrame(render);
  if(motion){const a=Math.min(1,(now-motion.s)/850),t=1-Math.pow(1-a,3);camera.position.lerpVectors(motion.from,motion.to,t);controls.target.lerpVectors(motion.tf,motion.tt,t);if(a>=1)motion=null}
  controls.update();if(upgradeState)upgradeState.update(now,camera.position,controls.target);refineSun(now);if(botanyState)botanyState.update(now);if(cropLOD)cropLOD.update(now);if(!software&&waterMat.normalMap){waterMat.normalMap.offset.set(now*.000016,now*.000009);riverMat.normalMap.offset.set(now*.000012,now*.000007);}renderer.render(scene,camera);
  if(showLabels){for(const l of labels){proj.copy(l.pos).project(camera);const near=controls.target.distanceTo(l.pos)<(current==='estate'||current==='top'?600:145);const visible=near&&proj.z<1&&proj.z>-1&&Math.abs(proj.x)<1.0&&Math.abs(proj.y)<.95;l.el.style.display=visible?'block':'none';if(visible){l.el.style.left=(proj.x*.5+.5)*innerWidth+'px';l.el.style.top=(-proj.y*.5+.5)*innerHeight+'px'}}}
  camera.getWorldDirection(dir);const az=Math.atan2(dir.x,-dir.z);$('north').style.transform='rotate('+(-az*180/Math.PI)+'deg)';
 }
-requestAnimationFrame(render);window.estate={scene,camera,controls,select,plan,renderer,software,revision:THREE.REVISION,upgradeState};
+if(!manualQA)requestAnimationFrame(render);window.estate={scene,camera,controls,select,plan,renderer,software,revision:THREE.REVISION,upgradeState,renderFrame:()=>render(performance.now()),setView:(key)=>setView(key,false)};
