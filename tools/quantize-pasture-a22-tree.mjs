@@ -1,0 +1,4 @@
+import fs from 'node:fs/promises';import {NodeIO} from '@gltf-transform/core';import {ALL_EXTENSIONS} from '@gltf-transform/extensions';import {quantize,prune} from '@gltf-transform/functions';import {createHash} from 'node:crypto';
+const dir='assets/source-pasture-a22',io=new NodeIO().registerExtensions(ALL_EXTENSIONS),m=JSON.parse(await fs.readFile(dir+'/manifest.json'));
+for(const r of m.files){if(!r.file.startsWith('jacaranda-a22-')||!r.file.endsWith('.glb'))continue;const f=dir+'/'+r.file;const d=await io.read(f);const old=(await fs.stat(f)).size;await d.transform(quantize({quantizePosition:16,quantizeNormal:8,quantizeTexcoord:14}),prune());await io.write(f,d);const b=await fs.readFile(f);r.sha256=createHash('sha256').update(b).digest('hex');r.derivative+='; 16-bit position, 8-bit normal and 14-bit UV quantization for native size reduction';console.log(r.file,old,b.length)}
+await fs.writeFile(dir+'/manifest.json',JSON.stringify(m,null,2)+'\n');

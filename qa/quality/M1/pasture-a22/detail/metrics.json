@@ -1,0 +1,196 @@
+{
+	"displacement_collision_route": [
+		{
+			"actual_movement_position": [
+				0.00287889502942562,
+				0.0380529314279556,
+				2.11935353279114
+			],
+			"physics_frames": 100,
+			"walk_goal_z": 2.0
+		},
+		{
+			"actual_movement_position": [
+				0.00265213800594211,
+				-0.00606026221066713,
+				-1.88575315475464
+			],
+			"physics_frames": 103,
+			"walk_goal_z": -2.0
+		},
+		{
+			"actual_movement_position": [
+				0.00530625972896814,
+				0.0333376824855804,
+				-4.88502407073975
+			],
+			"physics_frames": 78,
+			"walk_goal_z": -5.0
+		}
+	],
+	"field": {
+		"accent_sites": 160,
+		"displaced_ground_vertices": 25921,
+		"far": 1151,
+		"fill_sites": 869,
+		"grass_triangles": 1609346,
+		"last_lod_update_ms": 22.689,
+		"max_height": 0.0822126235095181,
+		"mid": 527,
+		"min_height": -0.0466352126461005,
+		"near": 167,
+		"stable_sward_sites": 1845,
+		"visible_accent": 160,
+		"visible_fill": 869
+	},
+	"quality": "detail",
+	"rendered": true,
+	"renderer": "forward_plus",
+	"source": "Actual CC0 Grass001/004 PBR, grass path 2, previously verified Bermuda native sward, new source tuft accents, actual transparent far cards. Source turf material procedurally authored, not a photograph.",
+	"views": {
+		"field-overview": {
+			"field": {
+				"accent_sites": 160,
+				"displaced_ground_vertices": 25921,
+				"far": 1812,
+				"fill_sites": 869,
+				"grass_triangles": 528964,
+				"last_lod_update_ms": 16.281,
+				"max_height": 0.0822126235095181,
+				"mid": 33,
+				"min_height": -0.0466352126461005,
+				"near": 0,
+				"stable_sward_sites": 1845,
+				"visible_accent": 160,
+				"visible_fill": 869
+			},
+			"fps_short_sample": 8.58716565655837,
+			"p95_ms_short_sample": 120.642,
+			"primitives": 1640138,
+			"size": [
+				1280,
+				720
+			]
+		},
+		"forest-edge": {
+			"field": {
+				"accent_sites": 160,
+				"displaced_ground_vertices": 25921,
+				"far": 1193,
+				"fill_sites": 869,
+				"grass_triangles": 1446789,
+				"last_lod_update_ms": 16.345,
+				"max_height": 0.0822126235095181,
+				"mid": 539,
+				"min_height": -0.0466352126461005,
+				"near": 113,
+				"stable_sward_sites": 1845,
+				"visible_accent": 160,
+				"visible_fill": 869
+			},
+			"fps_short_sample": 6.33449343246055,
+			"p95_ms_short_sample": 164.466,
+			"primitives": 2094306,
+			"size": [
+				1280,
+				720
+			]
+		},
+		"grass-macro": {
+			"field": {
+				"accent_sites": 160,
+				"displaced_ground_vertices": 25921,
+				"far": 1095,
+				"fill_sites": 869,
+				"grass_triangles": 1764850,
+				"last_lod_update_ms": 16.318,
+				"max_height": 0.0822126235095181,
+				"mid": 570,
+				"min_height": -0.0466352126461005,
+				"near": 180,
+				"stable_sward_sites": 1845,
+				"visible_accent": 160,
+				"visible_fill": 869
+			},
+			"fps_short_sample": 6.2551550296388,
+			"p95_ms_short_sample": 165.305,
+			"primitives": 2570119,
+			"size": [
+				1280,
+				720
+			]
+		},
+		"path-eye": {
+			"field": {
+				"accent_sites": 160,
+				"displaced_ground_vertices": 25921,
+				"far": 1193,
+				"fill_sites": 869,
+				"grass_triangles": 1446789,
+				"last_lod_update_ms": 18.198,
+				"max_height": 0.0822126235095181,
+				"mid": 539,
+				"min_height": -0.0466352126461005,
+				"near": 113,
+				"stable_sward_sites": 1845,
+				"visible_accent": 160,
+				"visible_fill": 869
+			},
+			"fps_short_sample": 6.35660180135925,
+			"p95_ms_short_sample": 163.931,
+			"primitives": 2095970,
+			"size": [
+				1280,
+				720
+			]
+		},
+		"side-grazing": {
+			"field": {
+				"accent_sites": 160,
+				"displaced_ground_vertices": 25921,
+				"far": 1095,
+				"fill_sites": 869,
+				"grass_triangles": 1785224,
+				"last_lod_update_ms": 16.636,
+				"max_height": 0.0822126235095181,
+				"mid": 570,
+				"min_height": -0.0466352126461005,
+				"near": 180,
+				"stable_sward_sites": 1845,
+				"visible_accent": 160,
+				"visible_fill": 869
+			},
+			"fps_short_sample": 7.45522800100139,
+			"p95_ms_short_sample": 140.2,
+			"primitives": 2568601,
+			"size": [
+				1280,
+				720
+			]
+		},
+		"tree-shade": {
+			"field": {
+				"accent_sites": 160,
+				"displaced_ground_vertices": 25921,
+				"far": 1095,
+				"fill_sites": 869,
+				"grass_triangles": 1771613,
+				"last_lod_update_ms": 21.211,
+				"max_height": 0.0822126235095181,
+				"mid": 570,
+				"min_height": -0.0466352126461005,
+				"near": 180,
+				"stable_sward_sites": 1845,
+				"visible_accent": 160,
+				"visible_fill": 869
+			},
+			"fps_short_sample": 7.01481275921487,
+			"p95_ms_short_sample": 147.998,
+			"primitives": 2569522,
+			"size": [
+				1280,
+				720
+			]
+		}
+	}
+}

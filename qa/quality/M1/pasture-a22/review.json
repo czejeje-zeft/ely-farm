@@ -1,0 +1,120 @@
+{
+  "status": "FAIL",
+  "scope": "Independent visual specimen before production integration",
+  "models_reviewed": 35,
+  "groups": {
+    "grass_medium_02": 15,
+    "grass_medium_01": 12,
+    "jacaranda": 2,
+    "fern": 4,
+    "shrub": 2
+  },
+  "physical_displacement_collision": {
+    "eco": [
+      {
+        "actual_movement_position": [
+          0.000779308786150068,
+          0.0377327129244804,
+          2.11867570877075
+        ],
+        "physics_frames": 100,
+        "walk_goal_z": 2.0
+      },
+      {
+        "actual_movement_position": [
+          -0.00012461346341297,
+          -0.00549600133672357,
+          -1.88900339603424
+        ],
+        "physics_frames": 103,
+        "walk_goal_z": -2.0
+      },
+      {
+        "actual_movement_position": [
+          0.000814015162177384,
+          0.0336987972259521,
+          -4.89076328277588
+        ],
+        "physics_frames": 78,
+        "walk_goal_z": -5.0
+      }
+    ],
+    "detail": [
+      {
+        "actual_movement_position": [
+          0.00287889502942562,
+          0.0380529314279556,
+          2.11935353279114
+        ],
+        "physics_frames": 100,
+        "walk_goal_z": 2.0
+      },
+      {
+        "actual_movement_position": [
+          0.00265213800594211,
+          -0.00606026221066713,
+          -1.88575315475464
+        ],
+        "physics_frames": 103,
+        "walk_goal_z": -2.0
+      },
+      {
+        "actual_movement_position": [
+          0.00530625972896814,
+          0.0333376824855804,
+          -4.88502407073975
+        ],
+        "physics_frames": 78,
+        "walk_goal_z": -5.0
+      }
+    ]
+  },
+  "actual_render_count": 98,
+  "canopy": {
+    "source_leaf_components": 116084,
+    "high_leaf_triangles": 232168,
+    "mid_leaf_cards": 75454,
+    "rejected": [
+      "sparse whole-leaf selection",
+      "UV-distorted trunk and branches"
+    ],
+    "final": "source UV affine leaf quads preserve every high-tier leaf, actual source bark and branch simplification; not photorealistic"
+  },
+  "grass": {
+    "base": "A12 Bermuda sward; alpha edge RGB and normal nearest-opaque padding with unchanged masks; actual source GrassMedium01 for fill, thin GrassMedium02 only accents",
+    "far": "real orthographic baked alpha cards; directional Jacaranda cards",
+    "ground": "actual source PBR, physical displacement mesh and collision; transition skirt has no visual drop-off",
+    "backlight": "thin foliage transmission approximation, not physical SSS",
+    "ambient_occlusion": "texture maps Eco; genuine Forward+ SSAO Detail"
+  },
+  "fps_short_desktop": {
+    "eco": {
+      "min": 23.6514980149298,
+      "max": 29.6645062995546,
+      "p95_max_ms": 45.075
+    },
+    "detail": {
+      "min": 6.2551550296388,
+      "max": 8.58716565655837,
+      "p95_max_ms": 165.305
+    }
+  },
+  "limitations": [
+    "dark grass stippling from alpha/LOD still visible",
+    "hard visual density boundary with flatter outer backdrop",
+    "distant card trees look staged and artificial",
+    "ground color still overly uniform/saturated",
+    "light and context do not match photo reference",
+    "Detail is too slow on Intel UHD, Eco fails 30 FPS target in several views",
+    "no physical Android test, no full 10 ha integration, no sustained 600 second qualification"
+  ],
+  "visual_scores": {
+    "geometry_silhouette": 6,
+    "material_detail": 6,
+    "lighting_integration": 5,
+    "composition_density": 5,
+    "motion_temporal_stability": 5,
+    "platform_fidelity_performance": 4
+  },
+  "next": "A23 photographed-reference courtyard composition: correct material scale and exposure, dark clear glass, matching roof silhouette and shaded overhang, layered native plants and tree canopy, real sloped stone path; preserve measured rooms and physical route."
+}

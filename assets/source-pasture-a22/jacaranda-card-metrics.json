@@ -1,0 +1,42 @@
+{
+	"jacaranda-card-0.png": {
+		"actual_native_render": true,
+		"coverage": 0.1915283203125,
+		"ortho_size_m": 28.1130108833313,
+		"source_bounds_m": [
+			24.4460964202881,
+			19.4945068359375,
+			19.2020511627197
+		]
+	},
+	"jacaranda-card-1.png": {
+		"actual_native_render": true,
+		"coverage": 0.17083740234375,
+		"ortho_size_m": 28.1130108833313,
+		"source_bounds_m": [
+			24.4460964202881,
+			19.4945068359375,
+			19.2020511627197
+		]
+	},
+	"jacaranda-card-2.png": {
+		"actual_native_render": true,
+		"coverage": 0.19256591796875,
+		"ortho_size_m": 28.1130108833313,
+		"source_bounds_m": [
+			24.4460964202881,
+			19.4945068359375,
+			19.2020511627197
+		]
+	},
+	"jacaranda-card-3.png": {
+		"actual_native_render": true,
+		"coverage": 0.16949462890625,
+		"ortho_size_m": 28.1130108833313,
+		"source_bounds_m": [
+			24.4460964202881,
+			19.4945068359375,
+			19.2020511627197
+		]
+	}
+}

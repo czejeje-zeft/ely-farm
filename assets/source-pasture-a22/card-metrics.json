@@ -1,0 +1,102 @@
+{
+	"grass02-v0-card0.png": {
+		"actual_render": true,
+		"opaque_sample_fraction": 0.047119140625,
+		"ortho_size_m": 0.180469927936792,
+		"source_bounds_m": [
+			0.119121864438057,
+			0.15693037211895,
+			0.119762413203716
+		]
+	},
+	"grass02-v0-card1.png": {
+		"actual_render": true,
+		"opaque_sample_fraction": 0.04400634765625,
+		"ortho_size_m": 0.180469927936792,
+		"source_bounds_m": [
+			0.119121864438057,
+			0.15693037211895,
+			0.119762413203716
+		]
+	},
+	"grass02-v1-card0.png": {
+		"actual_render": true,
+		"opaque_sample_fraction": 0.0614013671875,
+		"ortho_size_m": 0.229158626496792,
+		"source_bounds_m": [
+			0.179127007722855,
+			0.179564014077187,
+			0.199268370866776
+		]
+	},
+	"grass02-v1-card1.png": {
+		"actual_render": true,
+		"opaque_sample_fraction": 0.04827880859375,
+		"ortho_size_m": 0.229158626496792,
+		"source_bounds_m": [
+			0.179127007722855,
+			0.179564014077187,
+			0.199268370866776
+		]
+	},
+	"grass02-v2-card0.png": {
+		"actual_render": true,
+		"opaque_sample_fraction": 0.05145263671875,
+		"ortho_size_m": 0.300928717851639,
+		"source_bounds_m": [
+			0.261677145957947,
+			0.2316614985466,
+			0.24951034784317
+		]
+	},
+	"grass02-v2-card1.png": {
+		"actual_render": true,
+		"opaque_sample_fraction": 0.04022216796875,
+		"ortho_size_m": 0.300928717851639,
+		"source_bounds_m": [
+			0.261677145957947,
+			0.2316614985466,
+			0.24951034784317
+		]
+	},
+	"grass02-v3-card0.png": {
+		"actual_render": true,
+		"opaque_sample_fraction": 0.04791259765625,
+		"ortho_size_m": 0.416214579343796,
+		"source_bounds_m": [
+			0.31737607717514,
+			0.260376513004303,
+			0.361925721168518
+		]
+	},
+	"grass02-v3-card1.png": {
+		"actual_render": true,
+		"opaque_sample_fraction": 0.0469970703125,
+		"ortho_size_m": 0.416214579343796,
+		"source_bounds_m": [
+			0.31737607717514,
+			0.260376513004303,
+			0.361925721168518
+		]
+	},
+	"grass02-v4-card0.png": {
+		"actual_render": true,
+		"opaque_sample_fraction": 0.05419921875,
+		"ortho_size_m": 0.498233535885811,
+		"source_bounds_m": [
+			0.355569332838058,
+			0.403236120939255,
+			0.433246552944183
+		]
+	},
+	"grass02-v4-card1.png": {
+		"actual_render": true,
+		"opaque_sample_fraction": 0.056396484375,
+		"ortho_size_m": 0.498233535885811,
+		"source_bounds_m": [
+			0.355569332838058,
+			0.403236120939255,
+			0.433246552944183
+		]
+	}
+}

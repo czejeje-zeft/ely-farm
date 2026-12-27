@@ -32,3 +32,6 @@ native-grass-atlas-reference.png
 
 # A21 full-resolution native PNG evidence retained locally; compressed actual frames tracked.
 qa/quality/M1/animals-a21/**/*.png
+
+# A22 native PNG originals local; real frame JPEGs tracked.
+qa/quality/M1/pasture-a22/**/*.png

@@ -1,0 +1,884 @@
+[
+  {
+    "actual_png": "canopy/fern-a22-v0-lod0-detail.png",
+    "sha256": "f8de0457f5a7aff87a647d85cad83b7f5696b919e16c0009f8e7f50826e0f511",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v0-lod0-detail.jpg"
+  },
+  {
+    "actual_png": "canopy/fern-a22-v0-lod0-quarter.png",
+    "sha256": "57eecc5e87dd177975b7ccc615177c344d2e36a9de4c6949d70af3943f4125ea",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v0-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "canopy/fern-a22-v0-lod0-side.png",
+    "sha256": "cd9082f95dcca1a8f792acba05b23adb6b6f475e8e6577ffbd294dc32c2fafdf",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v0-lod0-side.jpg"
+  },
+  {
+    "actual_png": "canopy/fern-a22-v0-lod1-detail.png",
+    "sha256": "537182070d826c6c1f5fa4c73832ddb13485a793f2777c17de35d495d5736421",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v0-lod1-detail.jpg"
+  },
+  {
+    "actual_png": "canopy/fern-a22-v0-lod1-quarter.png",
+    "sha256": "835918c414690881118b7d5909c0655d8e097ba2d9e9dfd182da214600e95bb1",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v0-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "canopy/fern-a22-v0-lod1-side.png",
+    "sha256": "779c447c77109999dbab1c434a392a17a74273b2a6147b9b2fb92ef2a82325ab",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v0-lod1-side.jpg"
+  },
+  {
+    "actual_png": "canopy/fern-a22-v1-lod0-detail.png",
+    "sha256": "76120717c4218332d92ae61c202538973a22e880d88af1ccf30ad9dd6dead89e",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v1-lod0-detail.jpg"
+  },
+  {
+    "actual_png": "canopy/fern-a22-v1-lod0-quarter.png",
+    "sha256": "7c258e550919c3a5e3d0be9b6cb65703de52f6655ccb85fe5a81f3ad103201f6",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v1-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "canopy/fern-a22-v1-lod0-side.png",
+    "sha256": "341df3059b53b2bf714add23c60ce17e9935a22103a018d6e925cee0b05d831b",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v1-lod0-side.jpg"
+  },
+  {
+    "actual_png": "canopy/fern-a22-v1-lod1-detail.png",
+    "sha256": "eedf2aeb534c600106c6f8d57e04b27ea7a9f2957b11cfd2b127e37eb4e489e0",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v1-lod1-detail.jpg"
+  },
+  {
+    "actual_png": "canopy/fern-a22-v1-lod1-quarter.png",
+    "sha256": "5aa5b4703851d3c9920c023531bbfcc5e6fc41e1d8e6b620f81556f1edf086c5",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v1-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "canopy/fern-a22-v1-lod1-side.png",
+    "sha256": "e9e056448fcaf82d9ab3b20e6fd47904ed2ffbb48ee93f8028f4426b92dcb21b",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/fern-a22-v1-lod1-side.jpg"
+  },
+  {
+    "actual_png": "canopy/jacaranda-a22-lod0-detail.png",
+    "sha256": "d9132ae0dd10e095fe95c76df2470f2c2edcc819fdf703e3e90a16220b396b2c",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/jacaranda-a22-lod0-detail.jpg"
+  },
+  {
+    "actual_png": "canopy/jacaranda-a22-lod0-quarter.png",
+    "sha256": "7eceb6fd6e6d66da22dc716cf0918aab3afc20830970e619f56c5390b71038d6",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/jacaranda-a22-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "canopy/jacaranda-a22-lod0-side.png",
+    "sha256": "f2ea6697e8f2a47e5e6aaa07f9ae15d447ae7746639f9661a25c9b8c72c00a6b",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/jacaranda-a22-lod0-side.jpg"
+  },
+  {
+    "actual_png": "canopy/jacaranda-a22-lod1-detail.png",
+    "sha256": "a268f424a07c97a9bc1aa9e54d2ce65473154b215ff129fd8112748e37bb7996",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/jacaranda-a22-lod1-detail.jpg"
+  },
+  {
+    "actual_png": "canopy/jacaranda-a22-lod1-quarter.png",
+    "sha256": "be8bc7f191059b876458058856bde1df72950e6912c3940bc1e681d6ed3b636d",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/jacaranda-a22-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "canopy/jacaranda-a22-lod1-side.png",
+    "sha256": "cbf8bf32020aaf8eceb63f0e253df52762d582506c00c14f1d14b05380c2967e",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/jacaranda-a22-lod1-side.jpg"
+  },
+  {
+    "actual_png": "canopy/shrub-a22-v0-lod0-detail.png",
+    "sha256": "30211be237764cd32ef756ee75dc26b5979f95e97e71f02962b5db61c4ab0050",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/shrub-a22-v0-lod0-detail.jpg"
+  },
+  {
+    "actual_png": "canopy/shrub-a22-v0-lod0-quarter.png",
+    "sha256": "57217d2703560bafb8e316f72ccc8a8c2ba6fa423b2215e39c6b4b16482cf8dd",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/shrub-a22-v0-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "canopy/shrub-a22-v0-lod0-side.png",
+    "sha256": "132513abf69989208f24b0a3cc93edcb1fdd743384e24c2bdfd600af92541c64",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/shrub-a22-v0-lod0-side.jpg"
+  },
+  {
+    "actual_png": "canopy/shrub-a22-v0-lod1-detail.png",
+    "sha256": "62eac9b6ba28d3865a51c0bc860b0c03d49be6128bfee9eb3635355ad80dccf1",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/shrub-a22-v0-lod1-detail.jpg"
+  },
+  {
+    "actual_png": "canopy/shrub-a22-v0-lod1-quarter.png",
+    "sha256": "24d1f14a1c8a90a6791fef13d43a510f0532ee7c4398b511b6f09767355b5f6d",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/shrub-a22-v0-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "canopy/shrub-a22-v0-lod1-side.png",
+    "sha256": "19261bdb4e55eab1a54ac8ff565ef82ec72824c4ff4c22aa2b473dab36b4cdac",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "canopy/shrub-a22-v0-lod1-side.jpg"
+  },
+  {
+    "actual_png": "detail/field-overview.png",
+    "sha256": "6d17050f5d60cb23edecacd5005b3a71ac433571ba9809f2ed4b22a533bbbbff",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/field-overview.jpg"
+  },
+  {
+    "actual_png": "detail/forest-edge.png",
+    "sha256": "7de1e0c3dcdc1929869f87f9fbce98d16ebf8d452f42fbe74a5375b797ba94e2",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/forest-edge.jpg"
+  },
+  {
+    "actual_png": "detail/grass-macro.png",
+    "sha256": "b59d837d73ebfe9caadd00a8c0f731288ca86c53947b9ec90895051a74279540",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/grass-macro.jpg"
+  },
+  {
+    "actual_png": "detail/path-eye.png",
+    "sha256": "def53a90d8b8021b2205ad770b6fcb069d59f12f7890e63cc42a9d3ae7e7b7e7",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/path-eye.jpg"
+  },
+  {
+    "actual_png": "detail/side-grazing.png",
+    "sha256": "9517d3ca8ed727bcfc88376d440f6664eae61fb47c47e850e21752ea0b9e5afd",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/side-grazing.jpg"
+  },
+  {
+    "actual_png": "detail/tree-shade.png",
+    "sha256": "e6a5e2c44fd42751b92d0c193ea381c79ba56edd9854e7b4398d870fef975123",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "detail/tree-shade.jpg"
+  },
+  {
+    "actual_png": "eco/field-overview.png",
+    "sha256": "962a5eb9824028faed87780fe438aca9120d8ff9a9d716592cd090d0387d5787",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/field-overview.jpg"
+  },
+  {
+    "actual_png": "eco/forest-edge.png",
+    "sha256": "c1ba1e32730285b453cdddcba746850a50d6a83326ee38fa438dbfac0f68fec7",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/forest-edge.jpg"
+  },
+  {
+    "actual_png": "eco/grass-macro.png",
+    "sha256": "148a64d2161b9109f58e466d93b7e765ee2c462c4a7658fdaa36e91a994386a2",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/grass-macro.jpg"
+  },
+  {
+    "actual_png": "eco/path-eye.png",
+    "sha256": "9ef2a87ee681eab52f2bd88da782b77e7a15765a982905803684ad109ccc1c1d",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/path-eye.jpg"
+  },
+  {
+    "actual_png": "eco/side-grazing.png",
+    "sha256": "9c1049a850bf7e5c350519529ebd7db8472cf997e15630b92a6fd674ea725b29",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/side-grazing.jpg"
+  },
+  {
+    "actual_png": "eco/tree-shade.png",
+    "sha256": "99515ff2d97e033b6ffed1c07a257f07a2f904079c13de16cc1911e8306969ca",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "jpeg": "eco/tree-shade.jpg"
+  },
+  {
+    "actual_png": "specimens/Grass001-grazing.png",
+    "sha256": "8492d9ce8ea0b10d54ddf3e25c2d29c3414e81f1bf427f219781732c012e3e33",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/Grass001-grazing.jpg"
+  },
+  {
+    "actual_png": "specimens/Grass001-surface.png",
+    "sha256": "e1ff2b246c65bfd7602e4576dda4d36b8d435ab1a627de450a120eac8bc34ffd",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/Grass001-surface.jpg"
+  },
+  {
+    "actual_png": "specimens/Grass004-grazing.png",
+    "sha256": "00e5571171c1a664081d3acbb2df80c68ee574674b11fa695dd60e7d43a333c0",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/Grass004-grazing.jpg"
+  },
+  {
+    "actual_png": "specimens/Grass004-surface.png",
+    "sha256": "da5e9990ce5e3d247f46d5c199ba00531b9fe67202180be8efd5cdef89f1484d",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/Grass004-surface.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v0-lod0-macro.png",
+    "sha256": "e84974609d3b9c952a597f29af8656c6294b2e9e3c7aa758f4c57efadf67d12b",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v0-lod0-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v0-lod0-quarter.png",
+    "sha256": "e8d99888c9db271372485e43115f369a3bd19b8178e144d9478f5aa530cd3946",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v0-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v0-lod1-macro.png",
+    "sha256": "f69a3db8a0e907b77cd5b5e2e046092b15520471c30c29fcc3f88a5b30ea244d",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v0-lod1-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v0-lod1-quarter.png",
+    "sha256": "268ce31726e72e81dfd59166202ca27172bf6fb7f9b591569248472d72c99c01",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v0-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v0-lod2-macro.png",
+    "sha256": "14b2d0be4697b5f0ab40e770619c96c9c5185e1ffd5556b467d69b3472f0a1be",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v0-lod2-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v0-lod2-quarter.png",
+    "sha256": "e036b76855f661de4dc16e9b3aafb2986e4b7ac8e09a99144c1a17de7bf68599",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v0-lod2-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v1-lod0-macro.png",
+    "sha256": "85b6fd52a94203b8a1ae7f38afcd0cc07c9de176a883ae35ad5de9d6570cb98a",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v1-lod0-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v1-lod0-quarter.png",
+    "sha256": "5c8925e7fdf13b3e40a37bec1f095ba5a3ba7ac413524a2ef450704e7ee85b9c",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v1-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v1-lod1-macro.png",
+    "sha256": "c76b82419dd7b6079485dee60a1081a8d51770bb6a2b9b852909f665d5433aed",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v1-lod1-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v1-lod1-quarter.png",
+    "sha256": "ed7c64b2bb4b3ae2b4a61cf93002707ee801ee6c280fbbdff0676412353461ca",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v1-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v1-lod2-macro.png",
+    "sha256": "a2506cbcebc15dbf73dc3ae2dacb64a7adc5ac8125273ad8a321a02227d947e3",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v1-lod2-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v1-lod2-quarter.png",
+    "sha256": "bfcc9e61f52192469ba719441f4806b59fe742d73f882d739062a3bf7d38dfc0",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v1-lod2-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v2-lod0-macro.png",
+    "sha256": "c834cc86108deb4f47cef079ffef7000928c3f073e403bd2202b3732cb9f3f2e",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v2-lod0-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v2-lod0-quarter.png",
+    "sha256": "5c5647b3962926631e4dccb1224b496bc17c4012cbe330688ca8248f37daf2d6",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v2-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v2-lod1-macro.png",
+    "sha256": "57827396b63f32b01ac2738087983c759b7636eae13d2178b3f5c558d06aa0ba",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v2-lod1-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v2-lod1-quarter.png",
+    "sha256": "6a1e856d95f0c83cef6133db33be55a8cb912343ff7775c73ee5a6eea0ee6537",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v2-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v2-lod2-macro.png",
+    "sha256": "1f80b6a15aa14e0d8b05d92a06a1740dc93e80374120c95041c134b0af0c7786",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v2-lod2-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v2-lod2-quarter.png",
+    "sha256": "3f0d7581f4f6cf42a519dd3633cfa314dc6b910c7a27d3ad9506f01985b65a0a",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v2-lod2-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v3-lod0-macro.png",
+    "sha256": "6552c68493083845500211658f36757c3a247c1ad569b2ed2fde9271c14a0e7a",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v3-lod0-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v3-lod0-quarter.png",
+    "sha256": "339d504aa578f7da8bb30a81793707c71519c85aef645a89754393323131b1fa",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v3-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v3-lod1-macro.png",
+    "sha256": "abb7fc79c9c5492939bc6ce29f83c7c336fe4e02aaec334d33a4168090ab6c08",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v3-lod1-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v3-lod1-quarter.png",
+    "sha256": "ea83c7277bbd343d038fb36dc568e6daff280cc38c3351a257b0914ebe3ef3be",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v3-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v3-lod2-macro.png",
+    "sha256": "6e58c6f50bba73d2fdf32176d08352c6f9535854b0079dff9af20407c483223a",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v3-lod2-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass01-v3-lod2-quarter.png",
+    "sha256": "3e0b61754ec1c66e7ca52a9a86a90209880f79a1ff952c93f655f014b3b83928",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass01-v3-lod2-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v0-lod0-macro.png",
+    "sha256": "e7397297a34bcdfdf6dd5ed5a7f544d7d099908acab1bd97ea37788910933c46",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v0-lod0-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v0-lod0-quarter.png",
+    "sha256": "688b6fa3c9534974021342cb2d51b26069c85a9f56b6f97351cc8df82e28f16a",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v0-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v0-lod1-macro.png",
+    "sha256": "a764fac65024c8a824e134f72b9d06cf74fcc98635c48fad919506d5dade7930",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v0-lod1-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v0-lod1-quarter.png",
+    "sha256": "f25a50a828560be1792236e509c494d9b9cb6b81d9e8fedcb9c8a068fb10ffa2",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v0-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v0-lod2-macro.png",
+    "sha256": "d0ab0a582372e1ddb2ce3d52d2d833594cb9e08ea98c9ad7a92856a1697974a2",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v0-lod2-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v0-lod2-quarter.png",
+    "sha256": "3818ed458f89a49d79575f4f05c1d58e8f474021721ebf1fdbb7237e5b27551b",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v0-lod2-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v1-lod0-macro.png",
+    "sha256": "a78f79cce22343d736ec85a38a5d15baf5f9e082d0af4d3e31d33ee05e38c8de",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v1-lod0-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v1-lod0-quarter.png",
+    "sha256": "39740579d58e26fafb0e3b6ef9db6e328390dd84578a82a9cc1dd9d4e473a0c0",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v1-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v1-lod1-macro.png",
+    "sha256": "2b5d7194dd95eb3f93362af3effd5c5034ef2e2845593ba95c9abcfb127b01dd",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v1-lod1-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v1-lod1-quarter.png",
+    "sha256": "fc138f4801a1dfae4e6cd65832dc2748ad81bb6b24ebcb8542402bfa8e7b2dbf",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v1-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v1-lod2-macro.png",
+    "sha256": "731d25d7c2ab27d4a9fa447c8aed4ce5472dc9344881057f8c7c0b42e9af47aa",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v1-lod2-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v1-lod2-quarter.png",
+    "sha256": "89a21ad041a877468e25b1f53e288898680148c8e044a43db5722c8b11c75a7a",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v1-lod2-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v2-lod0-macro.png",
+    "sha256": "7177e7c115db985bb65d71316090f24d17f5e8282e7da71aa3f49559f94124b3",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v2-lod0-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v2-lod0-quarter.png",
+    "sha256": "704e96a5593109b3145cebf10c6d9ffa9d27246dc1235e8a7c1285555e0d0390",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v2-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v2-lod1-macro.png",
+    "sha256": "6f4b4eb3312d74f051e6b5c62434824b057da30332c8b70319ebce8ba70f8d2a",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v2-lod1-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v2-lod1-quarter.png",
+    "sha256": "4454c6b248f07c261037089b3d535b7d688fab56d5330dbe4c8b7ca158943422",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v2-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v2-lod2-macro.png",
+    "sha256": "ad4335229f109d6e61809614a977bf271eb52c6cae696721869ec2447f22c49f",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v2-lod2-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v2-lod2-quarter.png",
+    "sha256": "5901692592a46427287650211cac203a42ba5dd1f633c929462f03f364de7a17",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v2-lod2-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v3-lod0-macro.png",
+    "sha256": "22dc52e7f38f94fa7851be31257c5d5112db17f4b370add37446a9ab667e9fa6",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v3-lod0-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v3-lod0-quarter.png",
+    "sha256": "45a51113e62fd033b7e450b4e529b9c527c7e70e1f539cba2af043df08274d54",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v3-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v3-lod1-macro.png",
+    "sha256": "62db76d50d305f1e5efef7b02734c9b4b45abfc029363ce3745f05301268bb1c",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v3-lod1-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v3-lod1-quarter.png",
+    "sha256": "2ac07a82a53e41f95e0e84b9dde1dad9ef751c2da6e0acc1dbc981506be7a54e",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v3-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v3-lod2-macro.png",
+    "sha256": "ca811cb1174bc2eab3c524b03b107301ce35f6c3f48f826ec03f221e5c607a0a",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v3-lod2-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v3-lod2-quarter.png",
+    "sha256": "190cc381b671f617b91743a6a7cc1a2d8e034fbfc349b0184cecd9b184dcffd0",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v3-lod2-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v4-lod0-macro.png",
+    "sha256": "35d83b090ce21e8ec2c854f735c7dfadba276ddcb45769e2875e1ab591032789",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v4-lod0-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v4-lod0-quarter.png",
+    "sha256": "38414d658f9629dfbf14fba572b5e5edf809faf7df5b031062afa5f1d6682b43",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v4-lod0-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v4-lod1-macro.png",
+    "sha256": "c9232eebe845aaa2b1e58d83b3c7db75d1428596571acfde09c737d7b2051b62",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v4-lod1-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v4-lod1-quarter.png",
+    "sha256": "3ec31ec194a58e7c7b6616e198fe52b7ad364c7dd503620818a6ab0d749d884f",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v4-lod1-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v4-lod2-macro.png",
+    "sha256": "9cd29ccfd5504a1989caa6b266cd211aaf79a712b06764de947817b35abc60f2",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v4-lod2-macro.jpg"
+  },
+  {
+    "actual_png": "specimens/grass02-v4-lod2-quarter.png",
+    "sha256": "936ecdbd3c3d09f79d7612349a49d7f0d0632d0ec5180a79172d3506b725d585",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass02-v4-lod2-quarter.jpg"
+  },
+  {
+    "actual_png": "specimens/grass_ground-grazing.png",
+    "sha256": "3edab48444527e7657f088f32b42059dba052bcddecce733cb775d2b2227b81b",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass_ground-grazing.jpg"
+  },
+  {
+    "actual_png": "specimens/grass_ground-surface.png",
+    "sha256": "fec00eb4c3dd8e021f938180c435387d450385eec37f8402a8a3e8d2ae102fd5",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass_ground-surface.jpg"
+  },
+  {
+    "actual_png": "specimens/grass_path_2-grazing.png",
+    "sha256": "6ec001aac612b1125c4fd73ea41b596987b8cc1c28fb40478a20116f1aee2493",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass_path_2-grazing.jpg"
+  },
+  {
+    "actual_png": "specimens/grass_path_2-surface.png",
+    "sha256": "06d559914e7dd968eacb22c7e7f3b2264b0f56ab211a1ef735d929e52b99a4a8",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "jpeg": "specimens/grass_path_2-surface.jpg"
+  }
+]

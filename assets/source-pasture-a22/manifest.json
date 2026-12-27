@@ -1,0 +1,1293 @@
+{
+  "files": [
+    {
+      "file": "grass_ground-diffuse.jpg",
+      "source": "https://polyhaven.com/a/grass_ground",
+      "license": "CC0",
+      "sha256": "a79cc5ed65af0f80261b39a383b64a8c5272c5144d724deb43dbc29f0e4cd19b",
+      "source_md5": "299047258586c762735b7284d3c662c3",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_diff_1k.jpg",
+      "source_bytes": 876584
+    },
+    {
+      "file": "grass_ground-nor_gl.jpg",
+      "source": "https://polyhaven.com/a/grass_ground",
+      "license": "CC0",
+      "sha256": "7000e2ccd479bb7b66dcdf4faef7b47554324566886314ca620cbf03e274e826",
+      "source_md5": "d518c5b2af6f2c0297bc807b351f511f",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_nor_gl_1k.jpg",
+      "source_bytes": 1310516
+    },
+    {
+      "file": "grass_ground-rough.jpg",
+      "source": "https://polyhaven.com/a/grass_ground",
+      "license": "CC0",
+      "sha256": "111341f948b7e073edf7ac6add8777e1bf10df8959400df3863243e89bbc8c08",
+      "source_md5": "2e6afca246cf6b80bdb53f46fe7e5ce5",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_rough_1k.jpg",
+      "source_bytes": 328190
+    },
+    {
+      "file": "grass_ground-ao.jpg",
+      "source": "https://polyhaven.com/a/grass_ground",
+      "license": "CC0",
+      "sha256": "5f6c3623404f9c3f0ef4d27fb96cc3bf107554352e1193e8480ab3e2c9fb187d",
+      "source_md5": "de85b335b1dafb6a9296b93563607f4d",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_ao_1k.jpg",
+      "source_bytes": 968681
+    },
+    {
+      "file": "grass_ground-displacement.jpg",
+      "source": "https://polyhaven.com/a/grass_ground",
+      "license": "CC0",
+      "sha256": "7363f35a24809de03f965ca6afaf1786722473c5155b16548cd3f04ea25b3a95",
+      "source_md5": "589346708685113d6b3be91ed444c3dc",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_disp_1k.jpg",
+      "source_bytes": 732755
+    },
+    {
+      "file": "grass_path_2-diffuse.jpg",
+      "source": "https://polyhaven.com/a/grass_path_2",
+      "license": "CC0",
+      "sha256": "7f30b163739435c11f500f3818c7bb4922bab5f2734cc9ba6dd36817f0c9a8ab",
+      "source_md5": "48cebe95af233211c9469a9bfe2f42f2",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_2/grass_path_2_diff_1k.jpg",
+      "source_bytes": 716010
+    },
+    {
+      "file": "grass_path_2-nor_gl.jpg",
+      "source": "https://polyhaven.com/a/grass_path_2",
+      "license": "CC0",
+      "sha256": "4f6e911619d4c79a6bc340a64eac1e5fcbae8e54ea2674ed1892f6a9a1dfb5fa",
+      "source_md5": "aa04d930b6af2bd7e3252e31776822bd",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_2/grass_path_2_nor_gl_1k.jpg",
+      "source_bytes": 831959
+    },
+    {
+      "file": "grass_path_2-rough.jpg",
+      "source": "https://polyhaven.com/a/grass_path_2",
+      "license": "CC0",
+      "sha256": "2aaf4400e7892d643a4f64d7347f2a0ca65051b5cb0c1b5d0ef383a65a5fa172",
+      "source_md5": "a3f245c716d0f2bbdece65a38b1bcd4a",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_2/grass_path_2_rough_1k.jpg",
+      "source_bytes": 335245
+    },
+    {
+      "file": "grass_path_2-ao.jpg",
+      "source": "https://polyhaven.com/a/grass_path_2",
+      "license": "CC0",
+      "sha256": "68999a139ebefce85208a03fa4363f2da529f9c029bc95b2729d728ec99935bb",
+      "source_md5": "217af3461351d2e55b3c9dc565153a0b",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_2/grass_path_2_ao_1k.jpg",
+      "source_bytes": 386167
+    },
+    {
+      "file": "grass_path_2-displacement.jpg",
+      "source": "https://polyhaven.com/a/grass_path_2",
+      "license": "CC0",
+      "sha256": "259e38a84e4f715c81eed5ed7d675001a8580e3a4dbe03499e6892269ba38ebb",
+      "source_md5": "e4aaef38ba619cd0432cc5f0d00308e2",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_2/grass_path_2_disp_1k.jpg",
+      "source_bytes": 186594
+    },
+    {
+      "file": "Grass001-color.jpg",
+      "source": "https://ambientcg.com/view?id=Grass001",
+      "license": "CC0",
+      "sha256": "b9b6d61bc3b6137b868a3447eef18737896acd26d58fe2f4b83ce8c0e9d3f8ad",
+      "archive_sha256": "902f447a64171c8099589642d5bf2d1d6e52c40e94d957eb78eae722084b0cfb",
+      "source_url": "https://ambientcg.com/get?file=Grass001_1K-JPG.zip",
+      "source_file": "Grass001_1K-JPG_Color.jpg"
+    },
+    {
+      "file": "Grass001-normalgl.jpg",
+      "source": "https://ambientcg.com/view?id=Grass001",
+      "license": "CC0",
+      "sha256": "eef0b56db5f00a6fcb3d0e0f8463e4e141e88aa85b26527a04d617b75a4ab5d2",
+      "archive_sha256": "902f447a64171c8099589642d5bf2d1d6e52c40e94d957eb78eae722084b0cfb",
+      "source_url": "https://ambientcg.com/get?file=Grass001_1K-JPG.zip",
+      "source_file": "Grass001_1K-JPG_NormalGL.jpg"
+    },
+    {
+      "file": "Grass001-roughness.jpg",
+      "source": "https://ambientcg.com/view?id=Grass001",
+      "license": "CC0",
+      "sha256": "8810effd44756341170d551501b7d0c645dc2395dbce46a8c7f1e61045258a06",
+      "archive_sha256": "902f447a64171c8099589642d5bf2d1d6e52c40e94d957eb78eae722084b0cfb",
+      "source_url": "https://ambientcg.com/get?file=Grass001_1K-JPG.zip",
+      "source_file": "Grass001_1K-JPG_Roughness.jpg"
+    },
+    {
+      "file": "Grass001-displacement.jpg",
+      "source": "https://ambientcg.com/view?id=Grass001",
+      "license": "CC0",
+      "sha256": "1879e4fb292a6c091b73366b4b92b2cccff4dcf150b3f34c8943aea26d52ae53",
+      "archive_sha256": "902f447a64171c8099589642d5bf2d1d6e52c40e94d957eb78eae722084b0cfb",
+      "source_url": "https://ambientcg.com/get?file=Grass001_1K-JPG.zip",
+      "source_file": "Grass001_1K-JPG_Displacement.jpg"
+    },
+    {
+      "file": "Grass001-ambientocclusion.jpg",
+      "source": "https://ambientcg.com/view?id=Grass001",
+      "license": "CC0",
+      "sha256": "a5e6e6a1c4329562e99f009313f09e44dd179dedbfb5dd679feeaf17ca122ab9",
+      "archive_sha256": "902f447a64171c8099589642d5bf2d1d6e52c40e94d957eb78eae722084b0cfb",
+      "source_url": "https://ambientcg.com/get?file=Grass001_1K-JPG.zip",
+      "source_file": "Grass001_1K-JPG_AmbientOcclusion.jpg"
+    },
+    {
+      "file": "Grass004-color.jpg",
+      "source": "https://ambientcg.com/view?id=Grass004",
+      "license": "CC0",
+      "sha256": "9e1c60da44b34a9738b1256ba827541f097dc583521b1d281e61b5f4b4217bc5",
+      "archive_sha256": "4b63495f459db8481f4d5144e4e9069345c81cf898cc71f2216f5dd3bb344469",
+      "source_url": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+      "source_file": "Grass004_1K-JPG_Color.jpg"
+    },
+    {
+      "file": "Grass004-normalgl.jpg",
+      "source": "https://ambientcg.com/view?id=Grass004",
+      "license": "CC0",
+      "sha256": "8014a81d896a5c589b60612a769bc39eb1213e48d96f6146f485ea36e9e9610f",
+      "archive_sha256": "4b63495f459db8481f4d5144e4e9069345c81cf898cc71f2216f5dd3bb344469",
+      "source_url": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+      "source_file": "Grass004_1K-JPG_NormalGL.jpg"
+    },
+    {
+      "file": "Grass004-roughness.jpg",
+      "source": "https://ambientcg.com/view?id=Grass004",
+      "license": "CC0",
+      "sha256": "706580983860f942e141acdd68c4128dd683be50fcc5d85b7c67a9a3a8c7bac0",
+      "archive_sha256": "4b63495f459db8481f4d5144e4e9069345c81cf898cc71f2216f5dd3bb344469",
+      "source_url": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+      "source_file": "Grass004_1K-JPG_Roughness.jpg"
+    },
+    {
+      "file": "Grass004-displacement.jpg",
+      "source": "https://ambientcg.com/view?id=Grass004",
+      "license": "CC0",
+      "sha256": "8268bbb7075ea22714913ab3f38a9ff35a2c759cb7d4961a2e87d0ef29b1b849",
+      "archive_sha256": "4b63495f459db8481f4d5144e4e9069345c81cf898cc71f2216f5dd3bb344469",
+      "source_url": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+      "source_file": "Grass004_1K-JPG_Displacement.jpg"
+    },
+    {
+      "file": "Grass004-ambientocclusion.jpg",
+      "source": "https://ambientcg.com/view?id=Grass004",
+      "license": "CC0",
+      "sha256": "04dde15209751196f5d0fc84507e6e2fbd7876a766ba3ab158e061dd9b756b95",
+      "archive_sha256": "4b63495f459db8481f4d5144e4e9069345c81cf898cc71f2216f5dd3bb344469",
+      "source_url": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+      "source_file": "Grass004_1K-JPG_AmbientOcclusion.jpg"
+    },
+    {
+      "file": "grass02-v0-lod0.glb",
+      "asset": "grass_medium_02",
+      "variant": 0,
+      "lod": 0,
+      "triangles": 714,
+      "components": 18,
+      "kept_components": 18,
+      "sha256": "90a4df2c256487633dc93beb78fcbd271c13c9642a644f5250a0b9319a4c77c6",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "5e45663891abc31661232143ac929c7ded002a32b62bf1883286afa121998aa5"
+    },
+    {
+      "file": "grass02-v0-lod1.glb",
+      "asset": "grass_medium_02",
+      "variant": 0,
+      "lod": 1,
+      "triangles": 318,
+      "components": 18,
+      "kept_components": 8,
+      "sha256": "70d1c20d72bc27cfae3fa76a648b1f702c92761d5885047bd4b0ee16804f1879",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "24f0ccbe56b05f6c03db6be683a4b56bb25264d1a6d851066fd61b5e84272d92"
+    },
+    {
+      "file": "grass02-v0-lod2.glb",
+      "asset": "grass_medium_02",
+      "variant": 0,
+      "lod": 2,
+      "triangles": 95,
+      "components": 18,
+      "kept_components": 3,
+      "sha256": "103d6ee9af116401c717416d8080241c210aa7ce20212cec7364317f3f478fa1",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "33b6a247def88713224616d0a257096e9421216de7e743400c9b1a47de593d07"
+    },
+    {
+      "file": "grass02-v1-lod0.glb",
+      "asset": "grass_medium_02",
+      "variant": 1,
+      "lod": 0,
+      "triangles": 1760,
+      "components": 46,
+      "kept_components": 46,
+      "sha256": "8ead1efc003aaa8454300432b158e4064a3fcc06be977692bcb298f2472529ba",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "eb529e444ddf5bbe8349b3cbca508e4f5126e294d9b23744eec493aee9446978"
+    },
+    {
+      "file": "grass02-v1-lod1.glb",
+      "asset": "grass_medium_02",
+      "variant": 1,
+      "lod": 1,
+      "triangles": 823,
+      "components": 46,
+      "kept_components": 21,
+      "sha256": "56c830aa507e4167cf5be0e851694cb1568bf296f2f0912987347a95c58d4d06",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "2ca4b3c387ab5e2d50b38c492dedc331b71c1b4287f1a86e5a3cb6afe8c3638f"
+    },
+    {
+      "file": "grass02-v1-lod2.glb",
+      "asset": "grass_medium_02",
+      "variant": 1,
+      "lod": 2,
+      "triangles": 241,
+      "components": 46,
+      "kept_components": 7,
+      "sha256": "c9977dc76b53427b46168bda8fcd570d2b414a9ac5835e6cfc489e7d7edafbb1",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "49d6b363289d592718ca26952995f160f3429868eae67230828bb52929e29692"
+    },
+    {
+      "file": "grass02-v2-lod0.glb",
+      "asset": "grass_medium_02",
+      "variant": 2,
+      "lod": 0,
+      "triangles": 1215,
+      "components": 27,
+      "kept_components": 27,
+      "sha256": "a40a91820602f73a4746e7582fdbd64257035af1427f8731f4aa4a073dcb6ba7",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "b5776e68278a4500f911d9fa2b8d9dea95487b55c19a1bc453bfc97b2792e51a"
+    },
+    {
+      "file": "grass02-v2-lod1.glb",
+      "asset": "grass_medium_02",
+      "variant": 2,
+      "lod": 1,
+      "triangles": 548,
+      "components": 27,
+      "kept_components": 12,
+      "sha256": "82cc6374faafe4a03df86a760912b7b2d893ef2e105e9be99421b61ca5ad5f36",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "cd9918d9cc94adf932089290d8645ccaf117b3e328bd8d065cab85089e03e827"
+    },
+    {
+      "file": "grass02-v2-lod2.glb",
+      "asset": "grass_medium_02",
+      "variant": 2,
+      "lod": 2,
+      "triangles": 210,
+      "components": 27,
+      "kept_components": 4,
+      "sha256": "ba8122cee63f298d85b276d0e4ebe675054b94ba23408fe74a9196875cf94bae",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "9fc96b4551b12e1c7ff3202efd575141b1898d2a700373e9491449e991ee9884"
+    },
+    {
+      "file": "grass02-v3-lod0.glb",
+      "asset": "grass_medium_02",
+      "variant": 3,
+      "lod": 0,
+      "triangles": 2489,
+      "components": 55,
+      "kept_components": 55,
+      "sha256": "57f647f4de01a4e65df68b8b1194842e297c500bfcb0af7c3cdaba51d4d4677e",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "12cc522fb425940630c2aedea18b1e42a6aa78224b6ee6a912397708ef4ac95a"
+    },
+    {
+      "file": "grass02-v3-lod1.glb",
+      "asset": "grass_medium_02",
+      "variant": 3,
+      "lod": 1,
+      "triangles": 1124,
+      "components": 55,
+      "kept_components": 25,
+      "sha256": "ff4fd10deaef34380f294016a997163fdba4e4d429eaa807a06a5217add2c667",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "a22ef302f876be643a5ff7b232f2d349af3c89a2506556767f31683b88430873"
+    },
+    {
+      "file": "grass02-v3-lod2.glb",
+      "asset": "grass_medium_02",
+      "variant": 3,
+      "lod": 2,
+      "triangles": 391,
+      "components": 55,
+      "kept_components": 9,
+      "sha256": "b3250ce88aed27ab0cadd09bd9df4172ac5dc7dd93f46a6f22cb6751773253b8",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "95eef563fc8aceb7c8773064a36719e601925104a6a0a79ffec59f5e997d65f5"
+    },
+    {
+      "file": "grass02-v4-lod0.glb",
+      "asset": "grass_medium_02",
+      "variant": 4,
+      "lod": 0,
+      "triangles": 1664,
+      "components": 45,
+      "kept_components": 45,
+      "sha256": "e14bcfb134fc1d484b8190bb73fb4272c0dae0ad4c1dad714398a89fe768fd36",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "299d5638373e2367dfe995f93ef2322a7a789b3cc94c9f69430f15d53660ca46"
+    },
+    {
+      "file": "grass02-v4-lod1.glb",
+      "asset": "grass_medium_02",
+      "variant": 4,
+      "lod": 1,
+      "triangles": 786,
+      "components": 45,
+      "kept_components": 20,
+      "sha256": "dacc28af798c1d111dbac90cb7e86ced1f70e604c9b7c4cfb7c73808c5e5b48b",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "14720a30f18bf079e423101b147967831f84fa84b38987408d00451a4d1f2198"
+    },
+    {
+      "file": "grass02-v4-lod2.glb",
+      "asset": "grass_medium_02",
+      "variant": 4,
+      "lod": 2,
+      "triangles": 274,
+      "components": 45,
+      "kept_components": 7,
+      "sha256": "76100669cc7bd55e3fadc0cc7b8ef6d043e39368238246a8086404412ca79ade",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "d2111af4a3716f50d78b542e3295e08a63840e6dcdf1fa12256257835c7314c9"
+    },
+    {
+      "file": "grass02-v0-card0.png",
+      "sha256": "48cfc2124edeb8a93827b0b65d62e1bdcce2dd4a62a14e9c405807587cc9b2d6",
+      "asset": "grass_medium_02",
+      "derivative": "Actual transparent orthographic Godot render from source LOD0 variant, only used far; no independent AI illustration."
+    },
+    {
+      "file": "grass02-v0-card1.png",
+      "sha256": "286c1e45a84ee5aee95287a8c6678cf8ab2bd1e65146df6e8b94918ee97d3433",
+      "asset": "grass_medium_02",
+      "derivative": "Actual transparent orthographic Godot render from source LOD0 variant, only used far; no independent AI illustration."
+    },
+    {
+      "file": "grass02-v1-card0.png",
+      "sha256": "6af3ae3db574694da208ffa129f1edf26ef86b3152c6e750fe996933152ab22f",
+      "asset": "grass_medium_02",
+      "derivative": "Actual transparent orthographic Godot render from source LOD0 variant, only used far; no independent AI illustration."
+    },
+    {
+      "file": "grass02-v1-card1.png",
+      "sha256": "2d2127d8a3bb1fa9e143c4e4e129de2beb56b4d57b62a336dbaf7eed4e92d9e0",
+      "asset": "grass_medium_02",
+      "derivative": "Actual transparent orthographic Godot render from source LOD0 variant, only used far; no independent AI illustration."
+    },
+    {
+      "file": "grass02-v2-card0.png",
+      "sha256": "e3c394b037f4ae6619ad9de1f090315489dfd2b90717bdeb07ce88d4c9ae0d8f",
+      "asset": "grass_medium_02",
+      "derivative": "Actual transparent orthographic Godot render from source LOD0 variant, only used far; no independent AI illustration."
+    },
+    {
+      "file": "grass02-v2-card1.png",
+      "sha256": "1b6437476e620dd91a46e97a7624eaabe1d3c58b940f5058dfb05726c414878c",
+      "asset": "grass_medium_02",
+      "derivative": "Actual transparent orthographic Godot render from source LOD0 variant, only used far; no independent AI illustration."
+    },
+    {
+      "file": "grass02-v3-card0.png",
+      "sha256": "bdcb5fab82e287dffe543f6a05c67e19cfcc7750b6e9bb461fbf78b9bd9218b1",
+      "asset": "grass_medium_02",
+      "derivative": "Actual transparent orthographic Godot render from source LOD0 variant, only used far; no independent AI illustration."
+    },
+    {
+      "file": "grass02-v3-card1.png",
+      "sha256": "d1ec75834e4ea5da69d185a3b03e99a6d877fcbc1867980158d342fb31a1e3ad",
+      "asset": "grass_medium_02",
+      "derivative": "Actual transparent orthographic Godot render from source LOD0 variant, only used far; no independent AI illustration."
+    },
+    {
+      "file": "grass02-v4-card0.png",
+      "sha256": "7942b4220634915e95f27a050f629b3003cbb84eebd3a0bfd4cf087273c9a4dc",
+      "asset": "grass_medium_02",
+      "derivative": "Actual transparent orthographic Godot render from source LOD0 variant, only used far; no independent AI illustration."
+    },
+    {
+      "file": "grass02-v4-card1.png",
+      "sha256": "395320afac88cf7e5e975ccd8168126c401f486f4cf3bbed2aa897389d50afa3",
+      "asset": "grass_medium_02",
+      "derivative": "Actual transparent orthographic Godot render from source LOD0 variant, only used far; no independent AI illustration."
+    },
+    {
+      "file": "card-metrics.json",
+      "sha256": "498817cbee227c7ee0ee3a67f251b0345ad14ec630c787852900a467f8652013",
+      "asset": "grass_medium_02",
+      "derivative": "Actual card alpha coverage and metre projection dimensions"
+    },
+    {
+      "file": "bermuda-dilated-alpha.png",
+      "sha256": "bf72a81cff29dd4c2ba16476ab4b5bef0ce3adcba88f6b501baaca9ba2460923",
+      "source": "https://polyhaven.com/a/grass_bermuda_01",
+      "license": "CC0",
+      "derivative": "Nearest-opaque RGB/normal padding; original alpha values unchanged. Prevents black mip fringes."
+    },
+    {
+      "file": "bermuda-dilated-normal.jpg",
+      "sha256": "d8919c3da29761e2c96066ef02215c20433dbc2b951482e15202e21ed1223224",
+      "source": "https://polyhaven.com/a/grass_bermuda_01",
+      "license": "CC0",
+      "derivative": "Nearest-opaque RGB/normal padding; original alpha values unchanged. Prevents black mip fringes."
+    },
+    {
+      "file": "grass01-v0-lod0.glb",
+      "asset": "grass_medium_01",
+      "variant": 0,
+      "lod": 0,
+      "triangles": 833,
+      "components": 30,
+      "kept_components": 30,
+      "sha256": "b7c352b9abfcde856dc6612dc5cf5fd85ae007cb4cb0f65fdf8391e3a92a70d9",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "baeb354967cfe00301930b8d4341ea944ee7ae168ddf3d0ac8304417abd6cdc3"
+    },
+    {
+      "file": "grass01-v0-lod1.glb",
+      "asset": "grass_medium_01",
+      "variant": 0,
+      "lod": 1,
+      "triangles": 382,
+      "components": 30,
+      "kept_components": 14,
+      "sha256": "adbef4f8c49ff7330b94482e179307007a23d50f00e83bfadded6329437ff01f",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "1458a61f501010c2458b9ef5f6d1de63aac1ff6364539d908e0419b85cf6654a"
+    },
+    {
+      "file": "grass01-v0-lod2.glb",
+      "asset": "grass_medium_01",
+      "variant": 0,
+      "lod": 2,
+      "triangles": 104,
+      "components": 30,
+      "kept_components": 5,
+      "sha256": "49b3a9b533cbfe8011a245ccaca2302fde93fca38777868a27911331ae96075b",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "e8955eaff771fe5eb743a11120b9a28a05fc8a7e625681c385dd38a846bc5fb8"
+    },
+    {
+      "file": "grass01-v1-lod0.glb",
+      "asset": "grass_medium_01",
+      "variant": 1,
+      "lod": 0,
+      "triangles": 653,
+      "components": 26,
+      "kept_components": 26,
+      "sha256": "1d6b7057cdbdad6a6fd91c43a1addf85cd1cd23069930e7c867ca46f515f403b",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "34a896c3d5a0096d9ebbe6997ad09113a5064c6e8aeaac4d95bbe11426192dad"
+    },
+    {
+      "file": "grass01-v1-lod1.glb",
+      "asset": "grass_medium_01",
+      "variant": 1,
+      "lod": 1,
+      "triangles": 270,
+      "components": 26,
+      "kept_components": 12,
+      "sha256": "5316ae8bddd4be99d6b4b95c7d7a259d9b8c3a5726237c55167cb6c3ec1242b5",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "600a951c83029bfea0dfdbad9389074e8a4de191e67747fc2b22930109c5db41"
+    },
+    {
+      "file": "grass01-v1-lod2.glb",
+      "asset": "grass_medium_01",
+      "variant": 1,
+      "lod": 2,
+      "triangles": 71,
+      "components": 26,
+      "kept_components": 4,
+      "sha256": "8ead2ee442df76a78529839ca93f7e5280742bc48accb27948934568b1543dbc",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "a9b2d79ac363b412e209235269ea111d2a816ec2b2c7b26c28b6df30abcc34fc"
+    },
+    {
+      "file": "grass01-v2-lod0.glb",
+      "asset": "grass_medium_01",
+      "variant": 2,
+      "lod": 0,
+      "triangles": 1257,
+      "components": 65,
+      "kept_components": 65,
+      "sha256": "b05a2b955866cb870c38653d8a41a26ec53f07adb3c8c2025105412b332fdb45",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "5224fdd324670ea4ac0845a0dfc44a35d3a3d846e3685a90eb3186e30107b903"
+    },
+    {
+      "file": "grass01-v2-lod1.glb",
+      "asset": "grass_medium_01",
+      "variant": 2,
+      "lod": 1,
+      "triangles": 563,
+      "components": 65,
+      "kept_components": 29,
+      "sha256": "23853e6f2faf6357b1efc82ef559abe1051f508d1198c8820571cac82759acef",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "0c6d317339b696ecbe8dcfe2981e8206e48274e28252d6c6e0f1bcf4b267b4ec"
+    },
+    {
+      "file": "grass01-v2-lod2.glb",
+      "asset": "grass_medium_01",
+      "variant": 2,
+      "lod": 2,
+      "triangles": 193,
+      "components": 65,
+      "kept_components": 10,
+      "sha256": "389698f4aa87a0a6b804ff9a6926a8f24a2d67cc6ff93eec919df1d27b7e372a",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "0b59d1fb31c3d73ee70151dadfbf7be1f0a01eef69c07b48be4f66abe7b30c76"
+    },
+    {
+      "file": "grass01-v3-lod0.glb",
+      "asset": "grass_medium_01",
+      "variant": 3,
+      "lod": 0,
+      "triangles": 1466,
+      "components": 61,
+      "kept_components": 61,
+      "sha256": "b896454557d71941ce18257fe88aaf973e42ec85f121e7ba1b6c99c53bd0d3e0",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "879789da8291e30d6da156afdcc1311c45e7ee2f56e56b118de2e9b1b130e932"
+    },
+    {
+      "file": "grass01-v3-lod1.glb",
+      "asset": "grass_medium_01",
+      "variant": 3,
+      "lod": 1,
+      "triangles": 615,
+      "components": 61,
+      "kept_components": 27,
+      "sha256": "8c5662ae8c327e9b51d0624da8afe9f13902a98d553cba56e6488714bbaf00fc",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "4a36a601bdd787cbd5c5016474dc59feccdbc3ad15caccae1a652d124ed375a6"
+    },
+    {
+      "file": "grass01-v3-lod2.glb",
+      "asset": "grass_medium_01",
+      "variant": 3,
+      "lod": 2,
+      "triangles": 225,
+      "components": 61,
+      "kept_components": 10,
+      "sha256": "92d975ddd45df655aa517eb43084c9ad63fcd12296eca106bd6f08d868357880",
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "derivative": "Variant separated, whole connected blade components stratified for medium/far; source PBR alpha retained.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "ee0f189373bf100cfbaa6fd6c9ff3d692e737b8b333281f90630b45407aaf8c0"
+    },
+    {
+      "file": "grass01-dilated-alpha.png",
+      "sha256": "37fa5e24c539fafe302ab371d865993cf5d748ecf7dfbe34ed7d2bb897bcced1",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "license": "CC0",
+      "derivative": "Source atlas RGB/normal padding, original alpha mask unchanged"
+    },
+    {
+      "file": "grass01-dilated-normal.jpg",
+      "sha256": "2da82b217ededb21c3af1c81812ec679d55f2d3fb9a7d09a4113cd6dc7eb19e2",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "license": "CC0",
+      "derivative": "Source atlas RGB/normal padding, original alpha mask unchanged"
+    },
+    {
+      "file": "jacaranda-a22-lod0.glb",
+      "asset": "jacaranda_tree",
+      "lod": 0,
+      "triangles": 325287,
+      "stats": [
+        {
+          "part": "jacaranda_tree_branches",
+          "old": 1231286,
+          "now": 63767,
+          "error": 0.00043141923379153013
+        },
+        {
+          "part": "jacaranda_tree_trunk",
+          "old": 230112,
+          "now": 29352,
+          "error": 0.0007093703025020659
+        },
+        {
+          "part": "jacaranda_tree_leaves",
+          "old": 232168,
+          "now": 232168
+        }
+      ],
+      "sha256": "09776fb82c652c26d2b6318ab948377c2631e723a190514126f5b6bda34fe4fd",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0",
+      "derivative": "Original source trunk/branches decimated; all actual source leaf components represented by UV-affine cards in high; 65% whole cards in mid; original alpha restored.; 16-bit position, 8-bit normal and 14-bit UV quantization for native size reduction; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched; Godot importer rejected static KHR_mesh_quantization, restored float native accessors and removed extension. Shared images retained separately.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "4121b6f3b342831d5a2db2fecfef9130d4766fa077dfd9e7df2fe546323aac31"
+    },
+    {
+      "file": "jacaranda-a22-lod1.glb",
+      "asset": "jacaranda_tree",
+      "lod": 1,
+      "triangles": 187819,
+      "stats": [
+        {
+          "part": "jacaranda_tree_branches",
+          "old": 1231286,
+          "now": 24183,
+          "error": 0.0007324024918489158
+        },
+        {
+          "part": "jacaranda_tree_trunk",
+          "old": 230112,
+          "now": 12728,
+          "error": 0.0013802576577290893
+        },
+        {
+          "part": "jacaranda_tree_leaves",
+          "old": 232168,
+          "now": 150908,
+          "components": 116084,
+          "kept": 75454
+        }
+      ],
+      "sha256": "01d79f8328fcd77fc15df6f072f080349f2fa40d5fc71b3246d38884f5bb75b9",
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0",
+      "derivative": "Original source trunk/branches decimated; all actual source leaf components represented by UV-affine cards in high; 65% whole cards in mid; original alpha restored.; 16-bit position, 8-bit normal and 14-bit UV quantization for native size reduction; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched; Godot importer rejected static KHR_mesh_quantization, restored float native accessors and removed extension. Shared images retained separately.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "29998bb80fa5b90feae001ea69f19f282aaf91adeac7bbcac935a20dce54df15"
+    },
+    {
+      "file": "fern-a22-v0-lod0.glb",
+      "asset": "fern_02",
+      "variant": 0,
+      "lod": 0,
+      "triangles": 784,
+      "sha256": "448ff2a1a73d68ce3bc398414d0c6703817c92d2d2c21f686f4477bc514856cd",
+      "source": "https://polyhaven.com/a/fern_02",
+      "license": "CC0",
+      "derivative": "Original geometry and official alpha restored, separate variants, medium decimation.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "804270828965968a5ad4858e82f8293590f51b2578c8355a4eb6b7b2dc55c605"
+    },
+    {
+      "file": "fern-a22-v0-lod1.glb",
+      "asset": "fern_02",
+      "variant": 0,
+      "lod": 1,
+      "triangles": 351,
+      "sha256": "5e86ccc225fd0f81b336830650694c342bfa258ba51b6a5ac7779fce3cdde775",
+      "source": "https://polyhaven.com/a/fern_02",
+      "license": "CC0",
+      "derivative": "Original geometry and official alpha restored, separate variants, medium decimation.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "1d8379697f007126985267634d1d03699e6d5065a2b6cc7dc3025a8bbf26c985"
+    },
+    {
+      "file": "fern-a22-v1-lod0.glb",
+      "asset": "fern_02",
+      "variant": 1,
+      "lod": 0,
+      "triangles": 2384,
+      "sha256": "71af851ccb1676c8ab6f141321dde3501d219f33198f598d907c62a9b3311fc6",
+      "source": "https://polyhaven.com/a/fern_02",
+      "license": "CC0",
+      "derivative": "Original geometry and official alpha restored, separate variants, medium decimation.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "7d2ecf71486d3e39f42ac3b88731e704cfdd6e88785ac39ebf917c2c0d49d6b9"
+    },
+    {
+      "file": "fern-a22-v1-lod1.glb",
+      "asset": "fern_02",
+      "variant": 1,
+      "lod": 1,
+      "triangles": 1001,
+      "sha256": "0a287f8ffef29828b8616456bfe3f341bfe13a3688f536d594793e78c14db123",
+      "source": "https://polyhaven.com/a/fern_02",
+      "license": "CC0",
+      "derivative": "Original geometry and official alpha restored, separate variants, medium decimation.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "c33046610bea83302c2cdfee913cb05d22a1c9bc159e3860ab4e643de946c456"
+    },
+    {
+      "file": "shrub-a22-v0-lod0.glb",
+      "asset": "shrub_04",
+      "variant": 0,
+      "lod": 0,
+      "triangles": 27327,
+      "sha256": "30264c4bd5d6496f421390cfd452a9375f3b33367baab252e26e4db066c5af16",
+      "source": "https://polyhaven.com/a/shrub_04",
+      "license": "CC0",
+      "derivative": "Original geometry and official alpha restored, separate variants, medium decimation.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "1152e0ea66ca2b9fca726b0a4c4d2863e84b0c2b839b181c922a62e206c04755"
+    },
+    {
+      "file": "shrub-a22-v0-lod1.glb",
+      "asset": "shrub_04",
+      "variant": 0,
+      "lod": 1,
+      "triangles": 11445,
+      "sha256": "b4f32d86613c43bcf881a5e97931c0027d5be3cac3ffac91bad274cf7877806c",
+      "source": "https://polyhaven.com/a/shrub_04",
+      "license": "CC0",
+      "derivative": "Original geometry and official alpha restored, separate variants, medium decimation.; duplicate embedded texture bytes replaced with byte-identical shared relative image files; geometry untouched",
+      "pre_texture_sharing_sha256": "ae2bffee961a39bb60e78805fd64a1a4fcd40d2e298e67a4cf780727a03972e0"
+    },
+    {
+      "file": "a22-shared-cae298d3d1d7ff7c7e21-normal.jpg",
+      "sha256": "cae298d3d1d7ff7c7e210ad8ac772b96706e356f9315a6b04fde373ce01ccf1e",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a22-shared-922e50557a07331a3d73-alpha.png",
+      "sha256": "922e50557a07331a3d73664e368fc92d3a867d25ac0c0734db8511da21030255",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": true,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-9a3a30f72bc02f439896-material.jpg",
+      "sha256": "9a3a30f72bc02f4398967c5b08f2d20cce30bd423a2613b42a727034296fa3ae",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-0b464550366ed72a6cad-normal.jpg",
+      "sha256": "0b464550366ed72a6cad9c357e19ac4c83fc9adc87272771479138129853b300",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a22-shared-91ae99005b449011aceb-material.jpg",
+      "sha256": "91ae99005b449011aceb207a68a937258fd9bfd66ff367d344c50398b1df389c",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-f0d57bfd95bff7710526-material.jpg",
+      "sha256": "f0d57bfd95bff7710526b49d47cf2326ee3796e425639d53b983d1472480b57d",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-2d67393ba76a0f49cf96-normal.jpg",
+      "sha256": "2d67393ba76a0f49cf965fa0c99d8c16268e71e87b1203d35539bfdb971a514e",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a22-shared-5a4fe735f0c346cec83b-material.jpg",
+      "sha256": "5a4fe735f0c346cec83b6b444a0169fc14d2b31bbb7b26e26b1b6c726b6e06f6",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-9e3f82263247ce4f6196-material.jpg",
+      "sha256": "9e3f82263247ce4f619692cea4c4f6fe9936ff465a86623481849062642c7d05",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-b2ad4e5daf8ec3fb87ba-normal.jpg",
+      "sha256": "b2ad4e5daf8ec3fb87ba6c5f38e6a6924c9a6adebec20389f503e42da5d04587",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a22-shared-e5582fba664a9255252d-material.jpg",
+      "sha256": "e5582fba664a9255252d1ee8088f75ad557f07360aa7f4513f2b2f1577e90be9",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-4a12e238cf3b8ba86062-material.jpg",
+      "sha256": "4a12e238cf3b8ba860626e99bf128e56ab41642fa4c2502a77df41a338689b78",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-61520be2529ffe8e3d93-normal.jpg",
+      "sha256": "61520be2529ffe8e3d93d4361892134833bb4657117e121749089769067914c1",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a22-shared-5e05deb2bdd627af22ce-alpha.png",
+      "sha256": "5e05deb2bdd627af22cecf9499cbc4eccd60d3621d97ad57e29f95448dc8325c",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": true,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-577eab0a07279fb4afd2-material.jpg",
+      "sha256": "577eab0a07279fb4afd24522e85e0f188058c88db4b35eb0b330005b0d745b7a",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-45bce132c6e96a0864bc-normal.jpg",
+      "sha256": "45bce132c6e96a0864bc89ab5da51361ab3f4afa83a6669ae499ab5ca811f621",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a22-shared-a418456be7818e0dfad0-alpha.png",
+      "sha256": "a418456be7818e0dfad029d3d19d6fa974e1340524612ecb5e36002d5a5774f1",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": true,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-ebfb5d76ce9cbdaec20b-material.jpg",
+      "sha256": "ebfb5d76ce9cbdaec20bcd22dce9b755f0b1b8650ef29ca13555e3e6961025d7",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-200d791e0474495bfc87-normal.jpg",
+      "sha256": "200d791e0474495bfc876ba1c289dade669c6a5b124647c55bc840a875f6b51c",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": true
+    },
+    {
+      "file": "a22-shared-1cb57ce46fe67c3a1880-alpha.png",
+      "sha256": "1cb57ce46fe67c3a188073a530c189d0f2dc1bdace9a8dbb55eba9151bcab64e",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": true,
+      "normal_map": false
+    },
+    {
+      "file": "a22-shared-d1085df021928b29b0f3-material.jpg",
+      "sha256": "d1085df021928b29b0f38dde7e58e9a2e304c4e8d838e390b37cf57f8aa492e8",
+      "source": "Byte-identical shared image extracted from verified source-model GLB",
+      "license": "CC0",
+      "alpha_mask": false,
+      "normal_map": false
+    },
+    {
+      "file": "jacaranda-card-0.png",
+      "asset": "jacaranda_tree",
+      "sha256": "07bbde5080b05809d13c812f1ed7e378f317057fc6efffd463110709e7ffbf73",
+      "alpha_mask": true,
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0",
+      "derivative": "Actual native rendered orthographic source tree silhouette, alpha mask retained, far-only approximation."
+    },
+    {
+      "file": "jacaranda-card-1.png",
+      "asset": "jacaranda_tree",
+      "sha256": "0650596881e1f6da5030b21c993c856fa872a213ae02a3685300ceeeaa90ce38",
+      "alpha_mask": true,
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0",
+      "derivative": "Actual native rendered orthographic source tree silhouette, alpha mask retained, far-only approximation."
+    },
+    {
+      "file": "jacaranda-card-2.png",
+      "asset": "jacaranda_tree",
+      "sha256": "65dbac9e6ce056b989d05f050779ffe7164e42c338e2c53913a3b89b4a0c2215",
+      "alpha_mask": true,
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0",
+      "derivative": "Actual native rendered orthographic source tree silhouette, alpha mask retained, far-only approximation."
+    },
+    {
+      "file": "jacaranda-card-3.png",
+      "asset": "jacaranda_tree",
+      "sha256": "020475216609e76b3455382e137af19e5855978086c207d5f86226ab32c9d581",
+      "alpha_mask": true,
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0",
+      "derivative": "Actual native rendered orthographic source tree silhouette, alpha mask retained, far-only approximation."
+    },
+    {
+      "file": "jacaranda-card-metrics.json",
+      "asset": "jacaranda_tree",
+      "sha256": "161718e51c8cdd4a24a63658d4f89bfcf1f697adf55c29a26d9ed743a953c2cd",
+      "derivative": "Real camera projection bounds and alpha coverage"
+    }
+  ],
+  "sources": [
+    {
+      "model": "grass_medium_02",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/grass_medium_02",
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_02/grass_medium_02_1k.gltf",
+          "md5": "dd8f166a6399238553bc3b2931677b68",
+          "size": 8864,
+          "include": {
+            "textures/grass_medium_02_nor_gl_1k.jpg": {
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_nor_gl_1k.jpg",
+              "md5": "90b4c27b0c0ff058bd37b88bb70784c1",
+              "size": 118146
+            },
+            "textures/grass_medium_02_diff_1k.jpg": {
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_diff_1k.jpg",
+              "md5": "4bb5230e09358d60dd767331685b2d36",
+              "size": 161235
+            },
+            "textures/grass_medium_02_arm_1k.jpg": {
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_arm_1k.jpg",
+              "md5": "2b7a7e6f8b71fd2da62cf172d4784bbb",
+              "size": 241181
+            },
+            "grass_medium_02.bin": {
+              "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/grass_medium_02/grass_medium_02.bin",
+              "md5": "145041ae03fe02783a0adbd1cdcb4988",
+              "size": 272048
+            }
+          },
+          "file": "grass_medium_02_1k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_nor_gl_1k.jpg",
+          "md5": "90b4c27b0c0ff058bd37b88bb70784c1",
+          "size": 118146,
+          "file": "textures/grass_medium_02_nor_gl_1k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_diff_1k.jpg",
+          "md5": "4bb5230e09358d60dd767331685b2d36",
+          "size": 161235,
+          "file": "textures/grass_medium_02_diff_1k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_arm_1k.jpg",
+          "md5": "2b7a7e6f8b71fd2da62cf172d4784bbb",
+          "size": 241181,
+          "file": "textures/grass_medium_02_arm_1k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/grass_medium_02/grass_medium_02.bin",
+          "md5": "145041ae03fe02783a0adbd1cdcb4988",
+          "size": 272048,
+          "file": "grass_medium_02.bin"
+        }
+      ]
+    },
+    {
+      "model": "jacaranda_tree",
+      "page": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0",
+      "files": [
+        {
+          "file": "jacaranda_tree_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/jacaranda_tree/jacaranda_tree_1k.gltf",
+          "md5": "8fed93ff7cbdaac0f5c199ef1fd0f694",
+          "sha256": "ba4aa8ab4c3e3741ce3699604d6ec1607cd6b126ae2d32abbcc0d98e8edb3be4",
+          "bytes": 9526
+        },
+        {
+          "file": "textures/jacaranda_tree_branches_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_branches_nor_gl_1k.jpg",
+          "md5": "789084affb01f4a22290a848558f5e12",
+          "sha256": "2d67393ba76a0f49cf965fa0c99d8c16268e71e87b1203d35539bfdb971a514e",
+          "bytes": 819101
+        },
+        {
+          "file": "textures/jacaranda_tree_branches_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_branches_diff_1k.jpg",
+          "md5": "e5bacbfd3e7ce397bdd34b0bac6669ca",
+          "sha256": "5a4fe735f0c346cec83b6b444a0169fc14d2b31bbb7b26e26b1b6c726b6e06f6",
+          "bytes": 531544
+        },
+        {
+          "file": "textures/jacaranda_tree_branches_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_branches_arm_1k.jpg",
+          "md5": "5b6f5b3838f4a8f60fea14fa3a3fef9f",
+          "sha256": "9e3f82263247ce4f619692cea4c4f6fe9936ff465a86623481849062642c7d05",
+          "bytes": 484806
+        },
+        {
+          "file": "textures/jacaranda_tree_trunk_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_trunk_nor_gl_1k.jpg",
+          "md5": "af34d3a054b498f153e4793f7520a630",
+          "sha256": "b2ad4e5daf8ec3fb87ba6c5f38e6a6924c9a6adebec20389f503e42da5d04587",
+          "bytes": 1096100
+        },
+        {
+          "file": "textures/jacaranda_tree_trunk_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_trunk_diff_1k.jpg",
+          "md5": "c3edc2e76157023e7a5c35cd13867498",
+          "sha256": "e5582fba664a9255252d1ee8088f75ad557f07360aa7f4513f2b2f1577e90be9",
+          "bytes": 896938
+        },
+        {
+          "file": "textures/jacaranda_tree_trunk_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_trunk_arm_1k.jpg",
+          "md5": "7232b4514e9412725a6a8e65a69f4ed4",
+          "sha256": "4a12e238cf3b8ba860626e99bf128e56ab41642fa4c2502a77df41a338689b78",
+          "bytes": 895975
+        },
+        {
+          "file": "textures/jacaranda_tree_leaves_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_leaves_nor_gl_1k.jpg",
+          "md5": "7cbd82c0dd4b8c8a4ab314338f50404d",
+          "sha256": "61520be2529ffe8e3d93d4361892134833bb4657117e121749089769067914c1",
+          "bytes": 700843
+        },
+        {
+          "file": "textures/jacaranda_tree_leaves_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_leaves_diff_1k.jpg",
+          "md5": "8ae91737f39567629768a255817d80be",
+          "sha256": "6fe80c1f514ef690cccefb90b7e559fbd1aa9c8935fdc02523cc8ab83c22f7c2",
+          "bytes": 533896
+        },
+        {
+          "file": "textures/jacaranda_tree_leaves_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/jacaranda_tree/jacaranda_tree_leaves_arm_1k.jpg",
+          "md5": "fabee050680fd173032acf003ef61191",
+          "sha256": "577eab0a07279fb4afd24522e85e0f188058c88db4b35eb0b330005b0d745b7a",
+          "bytes": 332762
+        },
+        {
+          "file": "jacaranda_tree.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/jacaranda_tree/jacaranda_tree.bin",
+          "md5": "ae25eacd5e67ea2e9bbbaa2854b6ed99",
+          "sha256": "4310d1e25db8ac63d6d345afc8154a1df7e85b301dfad228be66d85d6c52bbfc",
+          "bytes": 208307808
+        },
+        {
+          "file": "leaves_alpha-source.png",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_leaves_alpha_1k.png",
+          "md5": "740214de7b900e30737009ff4ee2c01a",
+          "sha256": "c708a7e928a2e4d26981b021a22deeefc0ebb0e467f60b53cfa636a7e24d68f7",
+          "bytes": 506043
+        }
+      ]
+    },
+    {
+      "model": "fern_02",
+      "page": "https://polyhaven.com/a/fern_02",
+      "license": "CC0",
+      "files": [
+        {
+          "file": "fern_02_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fern_02/fern_02_1k.gltf",
+          "md5": "cf276874d37bfb73c299504a6b355b77",
+          "sha256": "33974295ee19670af4877705fc7d91f33f42d6302f0d44a625e072271223031f",
+          "bytes": 6899
+        },
+        {
+          "file": "textures/fern_02_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_arm_1k.jpg",
+          "md5": "1bbb2b22951f450720d28e17d93a2987",
+          "sha256": "ebfb5d76ce9cbdaec20bcd22dce9b755f0b1b8650ef29ca13555e3e6961025d7",
+          "bytes": 280359
+        },
+        {
+          "file": "textures/fern_02_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_diff_1k.jpg",
+          "md5": "82c18a6cfd5ae91c37c0e078f591181c",
+          "sha256": "a828a6e7b4c01c826911e2eac4b3afc7457dab7b3b392a31c681ed88b7d50029",
+          "bytes": 315705
+        },
+        {
+          "file": "textures/fern_02_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_nor_gl_1k.jpg",
+          "md5": "43aed63dff79554f6064627515afd9d7",
+          "sha256": "45bce132c6e96a0864bc89ab5da51361ab3f4afa83a6669ae499ab5ca811f621",
+          "bytes": 367222
+        },
+        {
+          "file": "fern_02.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fern_02/fern_02.bin",
+          "md5": "c061e9255f7d36ae9ce0e92ef3e100b2",
+          "sha256": "fe1abb762bcbbc7ad9e86925c8080437a62add257d9280e9142fdc85c226e64c",
+          "bytes": 176176
+        },
+        {
+          "file": "Alpha-source.png",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/fern_02/fern_02_alpha_1k.png",
+          "md5": "1421e5e36946c23a7ddcc907de89025c",
+          "sha256": "ea3c64284c7ebdeedf484d2d816eae92825ec526140c3bb83859ddc7a64001f9",
+          "bytes": 114589
+        }
+      ]
+    },
+    {
+      "model": "shrub_04",
+      "page": "https://polyhaven.com/a/shrub_04",
+      "license": "CC0",
+      "files": [
+        {
+          "file": "shrub_04_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_04/shrub_04_1k.gltf",
+          "md5": "eba22f7e018dd3d9ed951150c2092f17",
+          "sha256": "782832cbc57e96686b78c6ef9df6234c25f564f78421c8ed4bd42c3631f5aeae",
+          "bytes": 2882
+        },
+        {
+          "file": "textures/shrub_04_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_04/shrub_04_nor_gl_1k.jpg",
+          "md5": "b08f500d19ee9b29d7da06fc0e874bb2",
+          "sha256": "200d791e0474495bfc876ba1c289dade669c6a5b124647c55bc840a875f6b51c",
+          "bytes": 449241
+        },
+        {
+          "file": "textures/shrub_04_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_04/shrub_04_diff_1k.jpg",
+          "md5": "b2b4682a82f44be10b8d4b4d481a4fe8",
+          "sha256": "0b0fa0a474753d13f3093858cea79d0de05da1e6a0c5d6e181cd351080980b6c",
+          "bytes": 373350
+        },
+        {
+          "file": "textures/shrub_04_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_04/shrub_04_arm_1k.jpg",
+          "md5": "65e414abd3533b7157f05aed63f5f329",
+          "sha256": "d1085df021928b29b0f38dde7e58e9a2e304c4e8d838e390b37cf57f8aa492e8",
+          "bytes": 332957
+        },
+        {
+          "file": "shrub_04.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/shrub_04/shrub_04.bin",
+          "md5": "987a672e598f9dc04b6d23cb8f36d697",
+          "sha256": "cb442c39682e54cc63f912aa78ab17a03566f947a61adbbbaaa6473166744f01",
+          "bytes": 749084
+        },
+        {
+          "file": "Alpha-source.png",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/shrub_04/shrub_04_alpha_1k.png",
+          "md5": "c899653f9884941bdb2ada187809f4c8",
+          "sha256": "6ddd60dcdbdcf55d7258ae747866f68f5acc9d88a7735c9eb05b02d6dec527e3",
+          "bytes": 42906
+        }
+      ]
+    },
+    {
+      "model": "grass_medium_01",
+      "page": "https://polyhaven.com/a/grass_medium_01",
+      "license": "CC0",
+      "files": [
+        {
+          "file": "grass_medium_01_1k.gltf",
+          "sha256": "3e5e2a314c94e16de54fd7c28e41709731fbd2b1613ab539f1544f622ddb6a85"
+        },
+        {
+          "file": "grass_medium_01.bin",
+          "sha256": "f4587cabdb96a2e96d8be644923dc954a248edfaaa717a0ff224cacb898bee1f"
+        },
+        {
+          "file": "masked.gltf",
+          "sha256": "cedb599cb50f3703659ba20564b78a9081d5c267342c11965f5d2e61da31cebd"
+        },
+        {
+          "file": "textures/grass_medium_01_diff_1k.png",
+          "sha256": "922e50557a07331a3d73664e368fc92d3a867d25ac0c0734db8511da21030255"
+        },
+        {
+          "file": "textures/grass_medium_01_nor_gl_1k.jpg",
+          "sha256": "cae298d3d1d7ff7c7e210ad8ac772b96706e356f9315a6b04fde373ce01ccf1e"
+        }
+      ]
+    }
+  ],
+  "leaf_precompact": {
+    "leaf_components_total": 116084,
+    "leaf_components_retained": 12108,
+    "original_leaf_triangles": 2402434,
+    "retained_leaf_triangles": 254673,
+    "seed": 202722
+  },
+  "full_leaf_cards": {
+    "source_leaf_components": 116084,
+    "retained_leaf_cards": 116084,
+    "source_leaf_triangles": 2402434,
+    "card_triangles": 232168,
+    "UV_affine_card_extent_ratio_p95": 1.2611178045249438,
+    "original_alpha_preserved": true
+  },
+  "shared_texture_bytes": 12277233
+}
