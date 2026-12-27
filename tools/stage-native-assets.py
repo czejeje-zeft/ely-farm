@@ -426,3 +426,25 @@ if (crop16/'manifest.json').exists():
         src=crop16/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
         shutil.copyfile(src,target/src.name)
     shutil.copyfile(crop16/'manifest.json',target/'manifest.json')
+
+# A17 isolated workshop and vehicle specimens with verified source hashes.
+work17=root/'assets/source-workshop-a17'
+for sub in ['models','vehicles','materials','audio']:
+    if not (work17/sub/'manifest.json').exists():continue
+    info=json.loads((work17/sub/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'workshop-a17'/sub;target.mkdir(parents=True,exist_ok=True)
+    for item in info['files']:
+        src=work17/sub/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        shutil.copyfile(src,target/src.name)
+    shutil.copyfile(work17/sub/'manifest.json',target/'manifest.json')
+
+# Mipmaps are required for photographed workshop surfaces to avoid moire at distance.
+for sub in ['workshop-a17/materials','crop-a16']:
+    folder=out/sub
+    if not folder.exists():continue
+    for p in folder.glob('*.jpg'):
+        imp=p.with_suffix(p.suffix+'.import')
+        if imp.exists():
+            t=imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true')
+            if 'nor_gl' in p.name or '-normal' in p.name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
+            imp.write_text(t,encoding='utf-8')

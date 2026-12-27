@@ -1,0 +1,3664 @@
+{
+  "files": [
+    {
+      "asset": "farm-tractor",
+      "file": "farm-tractor-lod0.glb",
+      "source_url": "https://tevy.dev/models/farm-tractor/v1/lod0.glb",
+      "page": "https://tevy.dev/models/farm-tractor",
+      "license": "CC0 1.0",
+      "source_sha256": "6ed4708c1dc5ace1af6fdbe13f2643b9c1f62ff1baa6d85a6bf8e92133c6e7f4",
+      "triangles": 35780,
+      "nodes": [
+        {
+          "name": "body",
+          "translation": [
+            0,
+            1.6883330941200256,
+            0.10749995708465576
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "cab_glass",
+          "translation": [
+            0,
+            1.8700000047683716,
+            -0.4675000011920929
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lamps",
+          "translation": [
+            0,
+            1.8024999499320984,
+            0.09249997138977051
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FL",
+          "translation": [
+            0.800000011920929,
+            0.5619999766349792,
+            1.4500000476837158
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FR",
+          "translation": [
+            -0.800000011920929,
+            0.5619999766349792,
+            1.4500000476837158
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FR_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RL",
+          "translation": [
+            0.9200000166893005,
+            0.8100000023841858,
+            -0.949999988079071
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RR",
+          "translation": [
+            -0.9200000166893005,
+            0.8100000023841858,
+            -0.949999988079071
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RR_mesh"
+          ]
+        },
+        {
+          "name": "farm-tractor",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "body",
+            "cab_glass",
+            "lamps",
+            "wheel_FL",
+            "wheel_FR",
+            "wheel_RL",
+            "wheel_RR"
+          ]
+        },
+        {
+          "name": "wheel_FL_mesh",
+          "translation": [
+            0.027296431362628937,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FR_mesh",
+          "translation": [
+            -0.027296431362628937,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RL_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RR_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        }
+      ],
+      "sha256": "d51a46fefd5131f6307e6d70d2e6ece89669ac394556b6692e7cab578eabc69b",
+      "derivative": "Native meshopt decompression and dequantization, source part transforms retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    },
+    {
+      "asset": "farm-tractor",
+      "file": "farm-tractor-lod1.glb",
+      "source_url": "https://tevy.dev/models/farm-tractor/v1/lod1.glb",
+      "page": "https://tevy.dev/models/farm-tractor",
+      "license": "CC0 1.0",
+      "source_sha256": "62ddf9320b49282a270386a899725a21d3cb56d1cf511ee2cc36d9992ffd30ba",
+      "triangles": 20314,
+      "nodes": [
+        {
+          "name": "body",
+          "translation": [
+            0,
+            1.688224971294403,
+            0.10574018955230713
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "cab_glass",
+          "translation": [
+            0,
+            1.8700000047683716,
+            -0.4675000011920929
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lamps",
+          "translation": [
+            0,
+            1.8024999499320984,
+            0.09249997138977051
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FL",
+          "translation": [
+            0.800000011920929,
+            0.5619999766349792,
+            1.4500000476837158
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FR",
+          "translation": [
+            -0.800000011920929,
+            0.5619999766349792,
+            1.4500000476837158
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FR_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RL",
+          "translation": [
+            0.9200000166893005,
+            0.8100000023841858,
+            -0.949999988079071
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RR",
+          "translation": [
+            -0.9200000166893005,
+            0.8100000023841858,
+            -0.949999988079071
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RR_mesh"
+          ]
+        },
+        {
+          "name": "farm-tractor",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "body",
+            "cab_glass",
+            "lamps",
+            "wheel_FL",
+            "wheel_FR",
+            "wheel_RL",
+            "wheel_RR"
+          ]
+        },
+        {
+          "name": "wheel_FL_mesh",
+          "translation": [
+            0.027296431362628937,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FR_mesh",
+          "translation": [
+            -0.027296431362628937,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RL_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RR_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        }
+      ],
+      "sha256": "f18bdd90f54d07824736837a5476caa02753aa11fc252b074329b2126ca8b044",
+      "derivative": "Native meshopt decompression and dequantization, source part transforms retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    },
+    {
+      "asset": "farm-tractor",
+      "file": "farm-tractor-lod2.glb",
+      "source_url": "https://tevy.dev/models/farm-tractor/v1/lod2.glb",
+      "page": "https://tevy.dev/models/farm-tractor",
+      "license": "CC0 1.0",
+      "source_sha256": "0e7ec8e858c78a85ef678c31da20a6d3d72077695ae128baadb58df3dbe7918e",
+      "triangles": 7368,
+      "nodes": [
+        {
+          "name": "body",
+          "translation": [
+            0,
+            1.6883330941200256,
+            0.09051454067230225
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "cab_glass",
+          "translation": [
+            0,
+            1.8700000047683716,
+            -0.4675000011920929
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lamps",
+          "translation": [
+            0,
+            1.8024999499320984,
+            0.09249997138977051
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FL",
+          "translation": [
+            0.800000011920929,
+            0.5619999766349792,
+            1.4500000476837158
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FR",
+          "translation": [
+            -0.800000011920929,
+            0.5619999766349792,
+            1.4500000476837158
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FR_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RL",
+          "translation": [
+            0.9200000166893005,
+            0.8100000023841858,
+            -0.949999988079071
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RR",
+          "translation": [
+            -0.9200000166893005,
+            0.8100000023841858,
+            -0.949999988079071
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RR_mesh"
+          ]
+        },
+        {
+          "name": "farm-tractor",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "body",
+            "cab_glass",
+            "lamps",
+            "wheel_FL",
+            "wheel_FR",
+            "wheel_RL",
+            "wheel_RR"
+          ]
+        },
+        {
+          "name": "wheel_FL_mesh",
+          "translation": [
+            0.027296431362628937,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FR_mesh",
+          "translation": [
+            -0.027296431362628937,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RL_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RR_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        }
+      ],
+      "sha256": "51e05dae2aedaa862ce6d7a8b92b511ca9231156254d79fe785d276eebc08f7d",
+      "derivative": "Native meshopt decompression and dequantization, source part transforms retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    },
+    {
+      "asset": "forklift",
+      "file": "forklift-lod0.glb",
+      "source_url": "https://tevy.dev/models/forklift/v1/lod0.glb",
+      "page": "https://tevy.dev/models/forklift",
+      "license": "CC0 1.0",
+      "source_sha256": "065b8ee36b15927fe25f38647d517b5ae53f36ac71fded7c999df588d60e465e",
+      "triangles": 35888,
+      "nodes": [
+        {
+          "name": "body",
+          "translation": [
+            0,
+            1.2800000086426735,
+            -0.2674109935760498
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fittings",
+          "translation": [
+            0,
+            1.6549999713897705,
+            -0.30343520641326904
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_barrel_mesh",
+          "translation": [
+            -0.021103203296661377,
+            0.8292249441146851,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_barrel",
+          "translation": [
+            0.23999999463558197,
+            -0.20000001788139343,
+            -0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_L_barrel_mesh"
+          ]
+        },
+        {
+          "name": "lift_ram_R_barrel_mesh",
+          "translation": [
+            -0.021103203296661377,
+            0.8292249441146851,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_R_barrel",
+          "translation": [
+            -0.23999999463558197,
+            -0.20000001788139343,
+            -0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_R_barrel_mesh"
+          ]
+        },
+        {
+          "name": "carriage_mesh",
+          "translation": [
+            0,
+            0.6325000040233135,
+            -0.04249989986419678
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fork_L_mesh",
+          "translation": [
+            0,
+            -0.19499993324279785,
+            0.5124999284744263
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fork_L",
+          "translation": [
+            0.28999999165534973,
+            0.429999977350235,
+            0.05000007152557373
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "fork_L_mesh"
+          ]
+        },
+        {
+          "name": "fork_R_mesh",
+          "translation": [
+            0,
+            -0.19499993324279785,
+            0.5124999284744263
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fork_R",
+          "translation": [
+            -0.28999999165534973,
+            0.429999977350235,
+            0.05000007152557373
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "fork_R_mesh"
+          ]
+        },
+        {
+          "name": "carriage",
+          "translation": [
+            0,
+            0,
+            0.09999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "carriage_mesh",
+            "fork_L",
+            "fork_R"
+          ]
+        },
+        {
+          "name": "lift_ram_L_rod_fittings",
+          "translation": [
+            0,
+            -0.2818000316619873,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_rod_mesh",
+          "translation": [
+            7.450580596923828e-09,
+            -0.006999850273132324,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_rod",
+          "translation": [
+            0.23999999463558197,
+            1.9799998998641968,
+            -0.20000004768371582
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_L_rod_fittings",
+            "lift_ram_L_rod_mesh"
+          ]
+        },
+        {
+          "name": "lift_ram_R_rod_fittings",
+          "translation": [
+            0,
+            -0.2818000316619873,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_R_rod_mesh",
+          "translation": [
+            -7.450580596923828e-09,
+            -0.006999850273132324,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_R_rod",
+          "translation": [
+            -0.23999999463558197,
+            1.9799998998641968,
+            -0.20000004768371582
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_R_rod_fittings",
+            "lift_ram_R_rod_mesh"
+          ]
+        },
+        {
+          "name": "mast_inner_mesh",
+          "translation": [
+            0,
+            1.054999928921461,
+            -0.08100008964538574
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "mast_inner",
+          "translation": [
+            0,
+            -0.2600000202655792,
+            0.19000005722045898
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "carriage",
+            "lift_ram_L_rod",
+            "lift_ram_R_rod",
+            "mast_inner_mesh"
+          ]
+        },
+        {
+          "name": "mast_mesh",
+          "translation": [
+            0,
+            0.7199999392032623,
+            0.050000011920928955
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_rod_fittings",
+          "translation": [
+            0,
+            -0.1268829107284546,
+            -0.2673604488372803
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_rod_mesh",
+          "translation": [
+            -1.4901161193847656e-08,
+            -0.0021999776363372803,
+            -0.011383533477783203
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_rod",
+          "translation": [
+            0.5,
+            0.6200000047683716,
+            0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_L_rod_fittings",
+            "tilt_ram_L_rod_mesh"
+          ]
+        },
+        {
+          "name": "tilt_ram_R_rod_fittings",
+          "translation": [
+            0,
+            -0.1268829107284546,
+            -0.2673604488372803
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_R_rod_mesh",
+          "translation": [
+            1.4901161193847656e-08,
+            -0.0021999776363372803,
+            -0.011383533477783203
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_R_rod",
+          "translation": [
+            -0.5,
+            0.6200000047683716,
+            0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_R_rod_fittings",
+            "tilt_ram_R_rod_mesh"
+          ]
+        },
+        {
+          "name": "mast",
+          "translation": [
+            0,
+            0.36000001430511475,
+            1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_L_barrel",
+            "lift_ram_R_barrel",
+            "mast_inner",
+            "mast_mesh",
+            "tilt_ram_L_rod",
+            "tilt_ram_R_rod"
+          ]
+        },
+        {
+          "name": "tilt_ram_L_barrel_mesh",
+          "translation": [
+            0,
+            0.08542495965957642,
+            0.17186379432678223
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_barrel",
+          "translation": [
+            0.5,
+            0.699999988079071,
+            0.41999998688697815
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_L_barrel_mesh"
+          ]
+        },
+        {
+          "name": "tilt_ram_R_barrel_mesh",
+          "translation": [
+            0,
+            0.08542495965957642,
+            0.17186379432678223
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_R_barrel",
+          "translation": [
+            -0.5,
+            0.699999988079071,
+            0.41999998688697815
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_R_barrel_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FL_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FL",
+          "translation": [
+            0.49000000953674316,
+            0.33500000834465027,
+            0.7200000286102295
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FR_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FR",
+          "translation": [
+            -0.49000000953674316,
+            0.33500000834465027,
+            0.7200000286102295
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FR_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RL_mesh",
+          "translation": [
+            0.006000000983476639,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RL",
+          "translation": [
+            0.4399999976158142,
+            0.27000001072883606,
+            -0.8600000143051147
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RR_mesh",
+          "translation": [
+            -0.006000000983476639,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RR",
+          "translation": [
+            -0.4399999976158142,
+            0.27000001072883606,
+            -0.8600000143051147
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RR_mesh"
+          ]
+        },
+        {
+          "name": "forklift",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "body",
+            "fittings",
+            "mast",
+            "tilt_ram_L_barrel",
+            "tilt_ram_R_barrel",
+            "wheel_FL",
+            "wheel_FR",
+            "wheel_RL",
+            "wheel_RR"
+          ]
+        }
+      ],
+      "sha256": "1915bd610bda3a64aaed370b4b926b305768ddc4db4056eca35592fb33c5489d",
+      "derivative": "Native meshopt decompression and dequantization, source part transforms retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    },
+    {
+      "asset": "forklift",
+      "file": "forklift-lod1.glb",
+      "source_url": "https://tevy.dev/models/forklift/v1/lod1.glb",
+      "page": "https://tevy.dev/models/forklift",
+      "license": "CC0 1.0",
+      "source_sha256": "a6b052adcf5129b4a3216bc1e48f37a311b7929ce8c18d977de6123b0b0901d2",
+      "triangles": 21348,
+      "nodes": [
+        {
+          "name": "body",
+          "translation": [
+            0,
+            1.2800000086426735,
+            -0.26676177978515625
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fittings",
+          "translation": [
+            0,
+            1.6549999713897705,
+            -0.30343520641326904
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_barrel_mesh",
+          "translation": [
+            -0.020999319851398468,
+            0.8291479274630547,
+            -0.00033846497535705566
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_barrel",
+          "translation": [
+            0.23999999463558197,
+            -0.20000001788139343,
+            -0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_L_barrel_mesh"
+          ]
+        },
+        {
+          "name": "lift_ram_R_barrel_mesh",
+          "translation": [
+            -0.02133840322494507,
+            0.8295040875673294,
+            -4.437565803527832e-05
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_R_barrel",
+          "translation": [
+            -0.23999999463558197,
+            -0.20000001788139343,
+            -0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_R_barrel_mesh"
+          ]
+        },
+        {
+          "name": "carriage_mesh",
+          "translation": [
+            0,
+            0.6324933655560017,
+            -0.04249989986419678
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fork_L_mesh",
+          "translation": [
+            -5.587935447692871e-06,
+            -0.19500499963760376,
+            0.5125994086265564
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fork_L",
+          "translation": [
+            0.28999999165534973,
+            0.429999977350235,
+            0.05000007152557373
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "fork_L_mesh"
+          ]
+        },
+        {
+          "name": "fork_R_mesh",
+          "translation": [
+            -5.62518835067749e-06,
+            -0.19500499963760376,
+            0.5125994086265564
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fork_R",
+          "translation": [
+            -0.28999999165534973,
+            0.429999977350235,
+            0.05000007152557373
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "fork_R_mesh"
+          ]
+        },
+        {
+          "name": "carriage",
+          "translation": [
+            0,
+            0,
+            0.09999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "carriage_mesh",
+            "fork_L",
+            "fork_R"
+          ]
+        },
+        {
+          "name": "lift_ram_L_rod_fittings",
+          "translation": [
+            0,
+            -0.2818000316619873,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_rod_mesh",
+          "translation": [
+            7.450580596923828e-09,
+            -0.006907939910888672,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_rod",
+          "translation": [
+            0.23999999463558197,
+            1.9799998998641968,
+            -0.20000004768371582
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_L_rod_fittings",
+            "lift_ram_L_rod_mesh"
+          ]
+        },
+        {
+          "name": "lift_ram_R_rod_fittings",
+          "translation": [
+            0,
+            -0.2818000316619873,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_R_rod_mesh",
+          "translation": [
+            -7.450580596923828e-09,
+            -0.006907939910888672,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_R_rod",
+          "translation": [
+            -0.23999999463558197,
+            1.9799998998641968,
+            -0.20000004768371582
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_R_rod_fittings",
+            "lift_ram_R_rod_mesh"
+          ]
+        },
+        {
+          "name": "mast_inner_mesh",
+          "translation": [
+            0,
+            1.054999928921461,
+            -0.08100008964538574
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "mast_inner",
+          "translation": [
+            0,
+            -0.2600000202655792,
+            0.19000005722045898
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "carriage",
+            "lift_ram_L_rod",
+            "lift_ram_R_rod",
+            "mast_inner_mesh"
+          ]
+        },
+        {
+          "name": "mast_mesh",
+          "translation": [
+            0,
+            0.7199999392032623,
+            0.050000011920928955
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_rod_fittings",
+          "translation": [
+            0,
+            -0.1268829107284546,
+            -0.2673604488372803
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_rod_mesh",
+          "translation": [
+            0,
+            -0.0021999776363372803,
+            -0.010424017906188965
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_rod",
+          "translation": [
+            0.5,
+            0.6200000047683716,
+            0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_L_rod_fittings",
+            "tilt_ram_L_rod_mesh"
+          ]
+        },
+        {
+          "name": "tilt_ram_R_rod_fittings",
+          "translation": [
+            0,
+            -0.1268829107284546,
+            -0.2673604488372803
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_R_rod_mesh",
+          "translation": [
+            0,
+            -0.0021999776363372803,
+            -0.011383533477783203
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_R_rod",
+          "translation": [
+            -0.5,
+            0.6200000047683716,
+            0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_R_rod_fittings",
+            "tilt_ram_R_rod_mesh"
+          ]
+        },
+        {
+          "name": "mast",
+          "translation": [
+            0,
+            0.36000001430511475,
+            1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_L_barrel",
+            "lift_ram_R_barrel",
+            "mast_inner",
+            "mast_mesh",
+            "tilt_ram_L_rod",
+            "tilt_ram_R_rod"
+          ]
+        },
+        {
+          "name": "tilt_ram_L_barrel_mesh",
+          "translation": [
+            0.0003543943166732788,
+            0.08542495965957642,
+            0.17191427946090698
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_barrel",
+          "translation": [
+            0.5,
+            0.699999988079071,
+            0.41999998688697815
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_L_barrel_mesh"
+          ]
+        },
+        {
+          "name": "tilt_ram_R_barrel_mesh",
+          "translation": [
+            2.1144747734069824e-05,
+            0.08522722125053406,
+            0.17070801556110382
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_R_barrel",
+          "translation": [
+            -0.5,
+            0.699999988079071,
+            0.41999998688697815
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_R_barrel_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FL_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FL",
+          "translation": [
+            0.49000000953674316,
+            0.33500000834465027,
+            0.7200000286102295
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FR_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FR",
+          "translation": [
+            -0.49000000953674316,
+            0.33500000834465027,
+            0.7200000286102295
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FR_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RL_mesh",
+          "translation": [
+            0.006000000983476639,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RL",
+          "translation": [
+            0.4399999976158142,
+            0.27000001072883606,
+            -0.8600000143051147
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RR_mesh",
+          "translation": [
+            -0.006000000983476639,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RR",
+          "translation": [
+            -0.4399999976158142,
+            0.27000001072883606,
+            -0.8600000143051147
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RR_mesh"
+          ]
+        },
+        {
+          "name": "forklift",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "body",
+            "fittings",
+            "mast",
+            "tilt_ram_L_barrel",
+            "tilt_ram_R_barrel",
+            "wheel_FL",
+            "wheel_FR",
+            "wheel_RL",
+            "wheel_RR"
+          ]
+        }
+      ],
+      "sha256": "7cedad2daea05802450f68046bf63bd172072d7f7997dd33d29e4752f35d603e",
+      "derivative": "Native meshopt decompression and dequantization, source part transforms retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    },
+    {
+      "asset": "forklift",
+      "file": "forklift-lod2.glb",
+      "source_url": "https://tevy.dev/models/forklift/v1/lod2.glb",
+      "page": "https://tevy.dev/models/forklift",
+      "license": "CC0 1.0",
+      "source_sha256": "d0a9f242db47ffe2401eaa7e09b4a23a7c314ad289daf1033a526ae0ad95040e",
+      "triangles": 6160,
+      "nodes": [
+        {
+          "name": "body",
+          "translation": [
+            0,
+            1.2800000086426735,
+            -0.2674109935760498
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fittings",
+          "translation": [
+            0,
+            1.6549999713897705,
+            -0.30343520641326904
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_barrel_mesh",
+          "translation": [
+            0,
+            0.8313417360186577,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_barrel",
+          "translation": [
+            0.23999999463558197,
+            -0.20000001788139343,
+            -0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_L_barrel_mesh"
+          ]
+        },
+        {
+          "name": "lift_ram_R_barrel_mesh",
+          "translation": [
+            0,
+            0.8313417360186577,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_R_barrel",
+          "translation": [
+            -0.23999999463558197,
+            -0.20000001788139343,
+            -0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_R_barrel_mesh"
+          ]
+        },
+        {
+          "name": "carriage_mesh",
+          "translation": [
+            0,
+            0.6325000040233135,
+            -0.03982043266296387
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fork_L_mesh",
+          "translation": [
+            0,
+            -0.19499993324279785,
+            0.5124999284744263
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fork_L",
+          "translation": [
+            0.28999999165534973,
+            0.429999977350235,
+            0.05000007152557373
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "fork_L_mesh"
+          ]
+        },
+        {
+          "name": "fork_R_mesh",
+          "translation": [
+            0,
+            -0.19499993324279785,
+            0.5124999284744263
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "fork_R",
+          "translation": [
+            -0.28999999165534973,
+            0.429999977350235,
+            0.05000007152557373
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "fork_R_mesh"
+          ]
+        },
+        {
+          "name": "carriage",
+          "translation": [
+            0,
+            0,
+            0.09999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "carriage_mesh",
+            "fork_L",
+            "fork_R"
+          ]
+        },
+        {
+          "name": "lift_ram_L_rod_fittings",
+          "translation": [
+            0,
+            -0.2818000316619873,
+            -0.001386404037475586
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_rod_mesh",
+          "translation": [
+            7.450580596923828e-09,
+            -0.006999850273132324,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_L_rod",
+          "translation": [
+            0.23999999463558197,
+            1.9799998998641968,
+            -0.20000004768371582
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_L_rod_fittings",
+            "lift_ram_L_rod_mesh"
+          ]
+        },
+        {
+          "name": "lift_ram_R_rod_fittings",
+          "translation": [
+            0,
+            -0.2818000316619873,
+            -0.001386404037475586
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_R_rod_mesh",
+          "translation": [
+            -7.450580596923828e-09,
+            -0.006999850273132324,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "lift_ram_R_rod",
+          "translation": [
+            -0.23999999463558197,
+            1.9799998998641968,
+            -0.20000004768371582
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_R_rod_fittings",
+            "lift_ram_R_rod_mesh"
+          ]
+        },
+        {
+          "name": "mast_inner_mesh",
+          "translation": [
+            0,
+            1.054999928921461,
+            -0.08100008964538574
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "mast_inner",
+          "translation": [
+            0,
+            -0.2600000202655792,
+            0.19000005722045898
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "carriage",
+            "lift_ram_L_rod",
+            "lift_ram_R_rod",
+            "mast_inner_mesh"
+          ]
+        },
+        {
+          "name": "mast_mesh",
+          "translation": [
+            0,
+            0.7199999392032623,
+            0.050000011920928955
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_rod_fittings",
+          "translation": [
+            0,
+            -0.12554091215133667,
+            -0.2679973244667053
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_rod_mesh",
+          "translation": [
+            -1.4901161193847656e-08,
+            -0.0021999776363372803,
+            -0.011383533477783203
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_rod",
+          "translation": [
+            0.5,
+            0.6200000047683716,
+            0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_L_rod_fittings",
+            "tilt_ram_L_rod_mesh"
+          ]
+        },
+        {
+          "name": "tilt_ram_R_rod_fittings",
+          "translation": [
+            0,
+            -0.12554091215133667,
+            -0.2679973244667053
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_R_rod_mesh",
+          "translation": [
+            1.4901161193847656e-08,
+            -0.0021999776363372803,
+            -0.011383533477783203
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_R_rod",
+          "translation": [
+            -0.5,
+            0.6200000047683716,
+            0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_R_rod_fittings",
+            "tilt_ram_R_rod_mesh"
+          ]
+        },
+        {
+          "name": "mast",
+          "translation": [
+            0,
+            0.36000001430511475,
+            1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "lift_ram_L_barrel",
+            "lift_ram_R_barrel",
+            "mast_inner",
+            "mast_mesh",
+            "tilt_ram_L_rod",
+            "tilt_ram_R_rod"
+          ]
+        },
+        {
+          "name": "tilt_ram_L_barrel_mesh",
+          "translation": [
+            0,
+            0.08777695894241333,
+            0.17186379432678223
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_L_barrel",
+          "translation": [
+            0.5,
+            0.699999988079071,
+            0.41999998688697815
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_L_barrel_mesh"
+          ]
+        },
+        {
+          "name": "tilt_ram_R_barrel_mesh",
+          "translation": [
+            0,
+            0.08777695894241333,
+            0.17186379432678223
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tilt_ram_R_barrel",
+          "translation": [
+            -0.5,
+            0.699999988079071,
+            0.41999998688697815
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tilt_ram_R_barrel_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FL_mesh",
+          "translation": [
+            0.007500000298023224,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FL",
+          "translation": [
+            0.49000000953674316,
+            0.33500000834465027,
+            0.7200000286102295
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FR_mesh",
+          "translation": [
+            -0.007500000298023224,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FR",
+          "translation": [
+            -0.49000000953674316,
+            0.33500000834465027,
+            0.7200000286102295
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FR_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RL_mesh",
+          "translation": [
+            0.01499999687075615,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RL",
+          "translation": [
+            0.4399999976158142,
+            0.27000001072883606,
+            -0.8600000143051147
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RR_mesh",
+          "translation": [
+            -0.01499999687075615,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RR",
+          "translation": [
+            -0.4399999976158142,
+            0.27000001072883606,
+            -0.8600000143051147
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RR_mesh"
+          ]
+        },
+        {
+          "name": "forklift",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "body",
+            "fittings",
+            "mast",
+            "tilt_ram_L_barrel",
+            "tilt_ram_R_barrel",
+            "wheel_FL",
+            "wheel_FR",
+            "wheel_RL",
+            "wheel_RR"
+          ]
+        }
+      ],
+      "sha256": "f9967c319636b61bf9ffcb0fad4ddfb3b3fe2bbbac6de242e3850b6a946e101f",
+      "derivative": "Native meshopt decompression and dequantization, source part transforms retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    },
+    {
+      "asset": "grain-trailer",
+      "file": "grain-trailer-lod0.glb",
+      "source_url": "https://tevy.dev/models/grain-trailer/v1/lod0.glb",
+      "page": "https://tevy.dev/models/grain-trailer",
+      "license": "CC0 1.0",
+      "source_sha256": "8c867117ea964660572316dffe4d2b235aaf66984b06555c8f0b747dbee530e3",
+      "triangles": 17304,
+      "nodes": [
+        {
+          "name": "bed_mesh",
+          "translation": [
+            0,
+            0.9950000047683716,
+            3.159999966621399
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tailgate_mesh",
+          "translation": [
+            0,
+            -0.7224998474121094,
+            -0.06500053405761719
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tailgate",
+          "translation": [
+            0,
+            1.5999999046325684,
+            -0.11999964714050293
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tailgate_mesh"
+          ]
+        },
+        {
+          "name": "tip_ram_rod_mesh",
+          "translation": [
+            0,
+            -0.1509997844696045,
+            0.0074999332427978516
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tip_ram_rod",
+          "translation": [
+            0,
+            0.5199999809265137,
+            6.279999732971191
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tip_ram_rod_mesh"
+          ]
+        },
+        {
+          "name": "bed",
+          "translation": [
+            0,
+            1.2200000286102295,
+            -3.944999933242798
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "bed_mesh",
+            "tailgate",
+            "tip_ram_rod"
+          ]
+        },
+        {
+          "name": "body",
+          "translation": [
+            0,
+            0.6499999761581421,
+            0.10749983787536621
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "glass_lamps",
+          "translation": [
+            0,
+            1.009999930858612,
+            -0.8650002479553223
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tip_ram_barrel_mesh",
+          "translation": [
+            0,
+            0.2149999737739563,
+            -0.009999990463256836
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tip_ram_barrel",
+          "translation": [
+            0,
+            0.9200000166893005,
+            2.3550000190734863
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tip_ram_barrel_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FL_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FL",
+          "translation": [
+            0.949999988079071,
+            0.6200000047683716,
+            -1.375
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FR_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FR",
+          "translation": [
+            -0.949999988079071,
+            0.6200000047683716,
+            -1.375
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FR_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RL_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RL",
+          "translation": [
+            0.949999988079071,
+            0.6200000047683716,
+            -2.674999952316284
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RR_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RR",
+          "translation": [
+            -0.949999988079071,
+            0.6200000047683716,
+            -2.674999952316284
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RR_mesh"
+          ]
+        },
+        {
+          "name": "grain-trailer",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "bed",
+            "body",
+            "glass_lamps",
+            "tip_ram_barrel",
+            "wheel_FL",
+            "wheel_FR",
+            "wheel_RL",
+            "wheel_RR"
+          ]
+        }
+      ],
+      "sha256": "8c33bd11a3f664a2f3fd8cdb34d4833cfa13c4ffa29bcd5d4f9620ee1139d8a3",
+      "derivative": "Native meshopt decompression and dequantization, source part transforms retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    },
+    {
+      "asset": "grain-trailer",
+      "file": "grain-trailer-lod1.glb",
+      "source_url": "https://tevy.dev/models/grain-trailer/v1/lod1.glb",
+      "page": "https://tevy.dev/models/grain-trailer",
+      "license": "CC0 1.0",
+      "source_sha256": "c5e8bf122f5489839a09089b9993ebb55ca2d2566d8f2b628d3b9041ecd8d695",
+      "triangles": 8258,
+      "nodes": [
+        {
+          "name": "bed_mesh",
+          "translation": [
+            0,
+            0.9966532588005066,
+            3.160430073738098
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tailgate_mesh",
+          "translation": [
+            0,
+            -0.7224853038787842,
+            -0.06083393096923828
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tailgate",
+          "translation": [
+            0,
+            1.5999999046325684,
+            -0.11999964714050293
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tailgate_mesh"
+          ]
+        },
+        {
+          "name": "tip_ram_rod_mesh",
+          "translation": [
+            -0.005254331976175308,
+            -0.1482219099998474,
+            0.008532404899597168
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tip_ram_rod",
+          "translation": [
+            0,
+            0.5199999809265137,
+            6.279999732971191
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tip_ram_rod_mesh"
+          ]
+        },
+        {
+          "name": "bed",
+          "translation": [
+            0,
+            1.2200000286102295,
+            -3.944999933242798
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "bed_mesh",
+            "tailgate",
+            "tip_ram_rod"
+          ]
+        },
+        {
+          "name": "body",
+          "translation": [
+            0,
+            0.6499999701045454,
+            0.1088721752166748
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "glass_lamps",
+          "translation": [
+            0,
+            1.009999930858612,
+            -0.8650002479553223
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tip_ram_barrel_mesh",
+          "translation": [
+            3.725290298461914e-09,
+            0.21488910913467407,
+            -0.010374665260314941
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tip_ram_barrel",
+          "translation": [
+            0,
+            0.9200000166893005,
+            2.3550000190734863
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tip_ram_barrel_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FL_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FL",
+          "translation": [
+            0.949999988079071,
+            0.6200000047683716,
+            -1.375
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FR_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FR",
+          "translation": [
+            -0.949999988079071,
+            0.6200000047683716,
+            -1.375
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FR_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RL_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RL",
+          "translation": [
+            0.949999988079071,
+            0.6200000047683716,
+            -2.674999952316284
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RR_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RR",
+          "translation": [
+            -0.949999988079071,
+            0.6200000047683716,
+            -2.674999952316284
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RR_mesh"
+          ]
+        },
+        {
+          "name": "grain-trailer",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "bed",
+            "body",
+            "glass_lamps",
+            "tip_ram_barrel",
+            "wheel_FL",
+            "wheel_FR",
+            "wheel_RL",
+            "wheel_RR"
+          ]
+        }
+      ],
+      "sha256": "c68884da8f6a04f47310764f8f98a49c370192b138efa5b47b98648d16e2f71d",
+      "derivative": "Native meshopt decompression and dequantization, source part transforms retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    },
+    {
+      "asset": "grain-trailer",
+      "file": "grain-trailer-lod2.glb",
+      "source_url": "https://tevy.dev/models/grain-trailer/v1/lod2.glb",
+      "page": "https://tevy.dev/models/grain-trailer",
+      "license": "CC0 1.0",
+      "source_sha256": "a7472052d6ab4ef119fb32c54ccaf96497beab31ffcfbd0fd4c09f8f4485f4d5",
+      "triangles": 3440,
+      "nodes": [
+        {
+          "name": "bed_mesh",
+          "translation": [
+            0,
+            0.9950000047683716,
+            3.159999966621399
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tailgate_mesh",
+          "translation": [
+            0,
+            -0.7224998474121094,
+            -0.06500053405761719
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tailgate",
+          "translation": [
+            0,
+            1.5999999046325684,
+            -0.11999964714050293
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tailgate_mesh"
+          ]
+        },
+        {
+          "name": "tip_ram_rod_mesh",
+          "translation": [
+            0,
+            -0.1509997844696045,
+            0.0074999332427978516
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tip_ram_rod",
+          "translation": [
+            0,
+            0.5199999809265137,
+            6.279999732971191
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tip_ram_rod_mesh"
+          ]
+        },
+        {
+          "name": "bed",
+          "translation": [
+            0,
+            1.2200000286102295,
+            -3.944999933242798
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "bed_mesh",
+            "tailgate",
+            "tip_ram_rod"
+          ]
+        },
+        {
+          "name": "body",
+          "translation": [
+            0,
+            0.6499999761581421,
+            0.10541963577270508
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "glass_lamps",
+          "translation": [
+            0,
+            1.009999930858612,
+            -0.8650002479553223
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tip_ram_barrel_mesh",
+          "translation": [
+            0,
+            0.2149999737739563,
+            -0.00653231143951416
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "tip_ram_barrel",
+          "translation": [
+            0,
+            0.9200000166893005,
+            2.3550000190734863
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "tip_ram_barrel_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FL_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FL",
+          "translation": [
+            0.949999988079071,
+            0.6200000047683716,
+            -1.375
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_FR_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_FR",
+          "translation": [
+            -0.949999988079071,
+            0.6200000047683716,
+            -1.375
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_FR_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RL_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RL",
+          "translation": [
+            0.949999988079071,
+            0.6200000047683716,
+            -2.674999952316284
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RL_mesh"
+          ]
+        },
+        {
+          "name": "wheel_RR_mesh",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": []
+        },
+        {
+          "name": "wheel_RR",
+          "translation": [
+            -0.949999988079071,
+            0.6200000047683716,
+            -2.674999952316284
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "wheel_RR_mesh"
+          ]
+        },
+        {
+          "name": "grain-trailer",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "children": [
+            "bed",
+            "body",
+            "glass_lamps",
+            "tip_ram_barrel",
+            "wheel_FL",
+            "wheel_FR",
+            "wheel_RL",
+            "wheel_RR"
+          ]
+        }
+      ],
+      "sha256": "411ce20b90d298eb2af01f6001d5dcfe2458c787628b7ada61d47f2b6a6e8c0b",
+      "derivative": "Native meshopt decompression and dequantization, source part transforms retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    }
+  ]
+}

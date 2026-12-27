@@ -1,0 +1,20 @@
+{
+	"actual_device": "wide desktop proxy, not Android",
+	"pause_freezes_machine": true,
+	"real_gui_click": true,
+	"resume": true,
+	"views": {
+		"wide-hud": {
+			"fps_mean": 59.7969296269868,
+			"height": 576,
+			"primitives": 135039,
+			"width": 1280
+		},
+		"wide-pause": {
+			"fps_mean": 59.7554805734933,
+			"height": 576,
+			"primitives": 135309,
+			"width": 1280
+		}
+	}
+}

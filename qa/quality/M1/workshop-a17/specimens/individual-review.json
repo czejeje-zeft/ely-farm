@@ -1,0 +1,446 @@
+{
+  "method": "21 individually rendered native models/LODs, 42 actual views; all kept as provenance or candidates and no visual gate accepted.",
+  "items": [
+    {
+      "asset": "adjustable_wrench",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Authentic worn steel and wood handle, correct 25cm hand-tool scale; place vertically on pegboard or flat on bench.",
+      "views": [
+        "adjustable_wrench-three-quarter.png",
+        "adjustable_wrench-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          0.0683441832661629,
+          0.254130303859711,
+          0.0305903442203999
+        ],
+        "height": 670,
+        "materials": 3,
+        "native_rendered_primitives": 5600,
+        "triangle_source": 2923.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "barrel_03",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Actual painted drum scan geometry and seams, .93m tall; retained utility storage prop.",
+      "views": [
+        "barrel_03-three-quarter.png",
+        "barrel_03-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          0.633943498134613,
+          0.930473625659943,
+          0.638599514961243
+        ],
+        "height": 670,
+        "materials": 1,
+        "native_rendered_primitives": 3367,
+        "triangle_source": 1119.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "bench_vice_01",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Authentic cast metal and movable handle; source origin is mounting base, not the hanging handle minimum. Mount at bench surface.",
+      "views": [
+        "bench_vice_01-three-quarter.png",
+        "bench_vice_01-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          0.200482368469238,
+          0.284501016139984,
+          0.395721673965454
+        ],
+        "height": 670,
+        "materials": 4,
+        "native_rendered_primitives": 4684,
+        "triangle_source": 1720.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "cross_pein_hammer",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Authentic used steel head and timber handle, 30cm; place as hand tool, not oversized decor.",
+      "views": [
+        "cross_pein_hammer-three-quarter.png",
+        "cross_pein_hammer-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          0.0990166887640953,
+          0.300094962120056,
+          0.0242757424712181
+        ],
+        "height": 670,
+        "materials": 1,
+        "native_rendered_primitives": 2218,
+        "triangle_source": 1104.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "drill_press_01",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Detailed real source housing, belt, guard, handles and separately named spindle. Source guard opens; actual runtime guard closes before motor starts.",
+      "views": [
+        "drill_press_01-three-quarter.png",
+        "drill_press_01-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          0.365859150886536,
+          0.901565074920654,
+          0.598785281181335
+        ],
+        "height": 670,
+        "materials": 13,
+        "native_rendered_primitives": 87428,
+        "triangle_source": 30818.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "farm-tractor-lod0",
+      "decision": "mechanical/gameplay candidate only",
+      "review": "Real-scale CC0 procedural machine, source named wheels and modeled cab; original glass opaque/dark, body and tires too simplified and glossy. Runtime isolated candidate optionally makes actual glass translucent; vehicle not visually accepted.",
+      "views": [
+        "farm-tractor-lod0-three-quarter.png",
+        "farm-tractor-lod0-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          2.4300811290741,
+          3.01699447631836,
+          4.34500026702881
+        ],
+        "height": 670,
+        "materials": 21,
+        "native_rendered_primitives": 30462,
+        "triangle_source": 35780.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "farm-tractor-lod1",
+      "decision": "mechanical/gameplay candidate only",
+      "review": "Real-scale CC0 procedural machine, source named wheels and modeled cab; original glass opaque/dark, body and tires too simplified and glossy. Runtime isolated candidate optionally makes actual glass translucent; vehicle not visually accepted.",
+      "views": [
+        "farm-tractor-lod1-three-quarter.png",
+        "farm-tractor-lod1-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          2.42991137504578,
+          3.01671981811523,
+          4.34185314178467
+        ],
+        "height": 670,
+        "materials": 21,
+        "native_rendered_primitives": 20316,
+        "triangle_source": 20314.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "farm-tractor-lod2",
+      "decision": "mechanical/gameplay candidate only",
+      "review": "Real-scale CC0 procedural machine, source named wheels and modeled cab; original glass opaque/dark, body and tires too simplified and glossy. Runtime isolated candidate optionally makes actual glass translucent; vehicle not visually accepted.",
+      "views": [
+        "farm-tractor-lod2-three-quarter.png",
+        "farm-tractor-lod2-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          2.43005275726318,
+          3.01709270477295,
+          4.29897117614746
+        ],
+        "height": 670,
+        "materials": 13,
+        "native_rendered_primitives": 7370,
+        "triangle_source": 7368.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "forklift-lod0",
+      "decision": "future separate gameplay candidate; not placed",
+      "review": "Readable mast, forks, seat, wheel hardware; source has named wheel/mast/fork nodes. Simplistic surfaces and heavy dark lighting; LOD silhouette remains recognizable.",
+      "views": [
+        "forklift-lod0-three-quarter.png",
+        "forklift-lod0-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          1.40999603271484,
+          2.39693784713745,
+          4.11999988555908
+        ],
+        "height": 670,
+        "materials": 36,
+        "native_rendered_primitives": 26594,
+        "triangle_source": 35888.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "forklift-lod1",
+      "decision": "future separate gameplay candidate; not placed",
+      "review": "Readable mast, forks, seat, wheel hardware; source has named wheel/mast/fork nodes. Simplistic surfaces and heavy dark lighting; LOD silhouette remains recognizable.",
+      "views": [
+        "forklift-lod1-three-quarter.png",
+        "forklift-lod1-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          1.40999901294708,
+          2.39709520339966,
+          4.11757755279541
+        ],
+        "height": 670,
+        "materials": 36,
+        "native_rendered_primitives": 18842,
+        "triangle_source": 21348.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "forklift-lod2",
+      "decision": "future separate gameplay candidate; not placed",
+      "review": "Readable mast, forks, seat, wheel hardware; source has named wheel/mast/fork nodes. Simplistic surfaces and heavy dark lighting; LOD silhouette remains recognizable.",
+      "views": [
+        "forklift-lod2-three-quarter.png",
+        "forklift-lod2-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          1.40999603271484,
+          2.37496256828308,
+          4.11999988555908
+        ],
+        "height": 670,
+        "materials": 32,
+        "native_rendered_primitives": 6162,
+        "triangle_source": 6160.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "grain-trailer-lod0",
+      "decision": "future separate candidate; not placed",
+      "review": "Readable metal grain bed and tandem wheels, source named bed/tip ram and wheels; dark material and simplistic shading. 8.55m long, not appropriate inside 10x12 workshop service bay.",
+      "views": [
+        "grain-trailer-lod0-three-quarter.png",
+        "grain-trailer-lod0-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          2.68007111549377,
+          3.22567248344421,
+          8.55004787445068
+        ],
+        "height": 670,
+        "materials": 20,
+        "native_rendered_primitives": 22698,
+        "triangle_source": 17304.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "grain-trailer-lod1",
+      "decision": "future separate candidate; not placed",
+      "review": "Readable metal grain bed and tandem wheels, source named bed/tip ram and wheels; dark material and simplistic shading. 8.55m long, not appropriate inside 10x12 workshop service bay.",
+      "views": [
+        "grain-trailer-lod1-three-quarter.png",
+        "grain-trailer-lod1-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          2.68335938453674,
+          3.22578740119934,
+          8.53941535949707
+        ],
+        "height": 670,
+        "materials": 20,
+        "native_rendered_primitives": 14124,
+        "triangle_source": 8258.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "grain-trailer-lod2",
+      "decision": "future separate candidate; not placed",
+      "review": "Readable metal grain bed and tandem wheels, source named bed/tip ram and wheels; dark material and simplistic shading. 8.55m long, not appropriate inside 10x12 workshop service bay.",
+      "views": [
+        "grain-trailer-lod2-three-quarter.png",
+        "grain-trailer-lod2-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          2.68007111549377,
+          3.21018552780151,
+          8.5458869934082
+        ],
+        "height": 670,
+        "materials": 16,
+        "native_rendered_primitives": 4562,
+        "triangle_source": 3440.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "ladder_sectioned_01",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Actual 2.13m ladder with metal sections, placed against service wall.",
+      "views": [
+        "ladder_sectioned_01-three-quarter.png",
+        "ladder_sectioned_01-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          0.661502659320831,
+          2.13421702384949,
+          0.177621334791183
+        ],
+        "height": 670,
+        "materials": 4,
+        "native_rendered_primitives": 30608,
+        "triangle_source": 15301.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "metal_jerrycan",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Weathered red-painted source, actual 45cm height, storage prop only.",
+      "views": [
+        "metal_jerrycan-three-quarter.png",
+        "metal_jerrycan-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          0.350329875946045,
+          0.455159962177277,
+          0.171743899583817
+        ],
+        "height": 670,
+        "materials": 1,
+        "native_rendered_primitives": 31243,
+        "triangle_source": 10411.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "plastic_crate_01",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Real lattice crate, worn texture, usable labeled storage; brand texture retained as source visual.",
+      "views": [
+        "plastic_crate_01-three-quarter.png",
+        "plastic_crate_01-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          0.298000633716583,
+          0.264167368412018,
+          0.408004134893417
+        ],
+        "height": 670,
+        "materials": 1,
+        "native_rendered_primitives": 31582,
+        "triangle_source": 10524.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "plastic_crate_02",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Real perforated plastic crate, alternate size and color for orderly shelves.",
+      "views": [
+        "plastic_crate_02-three-quarter.png",
+        "plastic_crate_02-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          0.505501389503479,
+          0.254089176654816,
+          0.405501395463943
+        ],
+        "height": 670,
+        "materials": 1,
+        "native_rendered_primitives": 9118,
+        "triangle_source": 3036.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "ratchet_wrench",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Readable real metal 24.6cm length; retained as hand tool.",
+      "views": [
+        "ratchet_wrench-three-quarter.png",
+        "ratchet_wrench-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          0.0440773218870163,
+          0.246168121695518,
+          0.0433881282806396
+        ],
+        "height": 670,
+        "materials": 1,
+        "native_rendered_primitives": 9154,
+        "triangle_source": 4572.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "small_oil_can_01",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Real worn red oil can with curved spout, useful small bench prop.",
+      "views": [
+        "small_oil_can_01-three-quarter.png",
+        "small_oil_can_01-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          0.266093492507935,
+          0.236793100833893,
+          0.103849232196808
+        ],
+        "height": 670,
+        "materials": 1,
+        "native_rendered_primitives": 26128,
+        "triangle_source": 8706.0,
+        "width": 900
+      }
+    },
+    {
+      "asset": "tool_cart",
+      "decision": "candidate in isolated workshop; not production accepted",
+      "review": "Authentic wheeled green cart with actual drawers and aged finish; correct source proportions.",
+      "views": [
+        "tool_cart-three-quarter.png",
+        "tool_cart-macro.png"
+      ],
+      "native_metrics": {
+        "bounds_m": [
+          1.27342534065247,
+          0.964644730091095,
+          0.753630638122559
+        ],
+        "height": 670,
+        "materials": 1,
+        "native_rendered_primitives": 45862,
+        "triangle_source": 15284.0,
+        "width": 900
+      }
+    }
+  ]
+}

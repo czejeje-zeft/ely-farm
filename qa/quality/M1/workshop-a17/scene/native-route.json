@@ -1,0 +1,855 @@
+{
+	"actual_drill_revolutions_before_stop": 22.2,
+	"actual_route": [
+		{
+			"physics_frames": 16,
+			"pos": [
+				0.000000238821201037354,
+				0.000225312542170286,
+				6.93381214141846
+			],
+			"step": "shutter-approach"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "@Node3D@63",
+			"state": {
+				"open": true,
+				"version": 1
+			}
+		},
+		{
+			"physics_frames": 36,
+			"pos": [
+				1.32782435417175,
+				0.00464595248922706,
+				6.9049072265625
+			],
+			"step": "entry-side"
+		},
+		{
+			"physics_frames": 49,
+			"pos": [
+				1.62555158138275,
+				0.140829563140869,
+				5.10738611221313
+			],
+			"step": "inside-bay"
+		},
+		{
+			"physics_frames": 214,
+			"pos": [
+				1.64955401420593,
+				0.140831470489502,
+				-3.3408887386322
+			],
+			"step": "clear-service-aisle"
+		},
+		{
+			"physics_frames": 24,
+			"pos": [
+				2.49059867858887,
+				0.140831172466278,
+				-3.47858190536499
+			],
+			"step": "drill-approach"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "@Node3D@220",
+			"state": {
+				"guard_closed": true,
+				"motor_active": false,
+				"version": 1
+			}
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "@Node3D@220",
+			"state": {
+				"guard_closed": true,
+				"motor_active": true,
+				"version": 1
+			}
+		},
+		{
+			"actual_E": false,
+			"actual_button_queue": true,
+			"interaction": "@Node3D@220",
+			"state": {
+				"guard_closed": true,
+				"motor_active": false,
+				"version": 1
+			}
+		},
+		{
+			"physics_frames": 20,
+			"pos": [
+				1.80240345001221,
+				0.140831589698792,
+				-3.49662613868713
+			],
+			"step": "drill-return"
+		},
+		{
+			"physics_frames": 209,
+			"pos": [
+				1.65267992019653,
+				0.140830382704735,
+				4.75037670135498
+			],
+			"step": "bay-return"
+		},
+		{
+			"physics_frames": 65,
+			"pos": [
+				1.69726192951202,
+				0.000838992826174945,
+				7.2400975227356
+			],
+			"step": "shutter-exit"
+		},
+		{
+			"physics_frames": 20,
+			"pos": [
+				2.38208532333374,
+				0.000832241028547287,
+				7.33111810684204
+			],
+			"step": "control-station"
+		},
+		{
+			"actual_E": false,
+			"actual_button_queue": true,
+			"interaction": "@Node3D@63",
+			"state": {
+				"open": false,
+				"version": 1
+			}
+		},
+		{
+			"local_probe_start": "rear-service-door",
+			"setup_only": true
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "@Node3D@128",
+			"state": {
+				"direction": -1.0,
+				"open": true,
+				"version": 1
+			}
+		},
+		{
+			"physics_frames": 46,
+			"pos": [
+				3.0,
+				0.000839039392303675,
+				-6.80979776382446
+			],
+			"step": "rear-service-exit"
+		}
+	],
+	"canonical": [
+		336,
+		27,
+		10,
+		12
+	],
+	"closed_shutter_z": 6.40422105789185,
+	"drill_audio_off": {
+		"frames": 35840,
+		"peak_dbfs": -120.0,
+		"rms_dbfs": -120.0
+	},
+	"drill_audio_on": {
+		"frames": 96256,
+		"peak_dbfs": -23.9397590226662,
+		"rms_dbfs": -38.5705783003816
+	},
+	"limitations": "Independent workshop only; machine preview conceptual, not production safety or engineering certification; no actual vehicle driving yet.",
+	"props": [
+		{
+			"asset": "drill_press_01",
+			"interaction": "guard then motor",
+			"position": [
+				3.95,
+				1.0,
+				-3.5
+			]
+		},
+		{
+			"asset": "models/bench_vice_01.glb",
+			"dimensions": [
+				0.395721673965454,
+				0.284501016139984,
+				0.200482383370399
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				3.69000005722046,
+				1.07000005245209,
+				2.1800000667572
+			],
+			"yaw": -1.5707963267949
+		},
+		{
+			"asset": "models/tool_cart.glb",
+			"dimensions": [
+				0.753630697727203,
+				0.964644730091095,
+				1.27342534065247
+			],
+			"physical": true,
+			"pitch": 0.0,
+			"position": [
+				3.17000007629395,
+				0.140000000596046,
+				3.61999988555908
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/adjustable_wrench.glb",
+			"dimensions": [
+				0.136672496795654,
+				0.0305903553962708,
+				0.259487867355347
+			],
+			"physical": false,
+			"pitch": 1.5707963267949,
+			"position": [
+				3.84999990463257,
+				1.07000005245209,
+				0.519999980926514
+			],
+			"yaw": 0.3
+		},
+		{
+			"asset": "models/cross_pein_hammer.glb",
+			"dimensions": [
+				0.296622216701508,
+				0.0242757555097342,
+				0.26410448551178
+			],
+			"physical": false,
+			"pitch": 1.5707963267949,
+			"position": [
+				4.01999998092651,
+				1.07000005245209,
+				0.0299999993294477
+			],
+			"yaw": 0.9
+		},
+		{
+			"asset": "models/ratchet_wrench.glb",
+			"dimensions": [
+				0.136460274457932,
+				0.0433881394565105,
+				0.243900373578072
+			],
+			"physical": false,
+			"pitch": 1.5707963267949,
+			"position": [
+				3.82999992370605,
+				1.07000005245209,
+				1.1599999666214
+			],
+			"yaw": -0.4
+		},
+		{
+			"asset": "models/small_oil_can_01.glb",
+			"dimensions": [
+				0.281421005725861,
+				0.236793100833893,
+				0.154643774032593
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				4.09999990463257,
+				1.07000005245209,
+				1.6599999666214
+			],
+			"yaw": -0.2
+		},
+		{
+			"asset": "models/adjustable_wrench.glb",
+			"dimensions": [
+				0.0305903479456902,
+				0.254130303859711,
+				0.0683441832661629
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				4.46000003814697,
+				1.6599999666214,
+				-0.0500000007450581
+			],
+			"yaw": -1.5707963267949
+		},
+		{
+			"asset": "models/cross_pein_hammer.glb",
+			"dimensions": [
+				0.0242757461965084,
+				0.300094962120056,
+				0.0990166887640953
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				4.46000003814697,
+				1.62000000476837,
+				0.720000028610229
+			],
+			"yaw": -1.5707963267949
+		},
+		{
+			"asset": "models/ratchet_wrench.glb",
+			"dimensions": [
+				0.0433881282806396,
+				0.246168121695518,
+				0.0440773256123066
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				4.46000003814697,
+				1.6599999666214,
+				1.4099999666214
+			],
+			"yaw": -1.5707963267949
+		},
+		{
+			"asset": "models/adjustable_wrench.glb",
+			"dimensions": [
+				0.0305903479456902,
+				0.254130303859711,
+				0.0683441832661629
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				4.46000003814697,
+				1.6599999666214,
+				2.11999988555908
+			],
+			"yaw": -1.5707963267949
+		},
+		{
+			"asset": "tools-a13/metal_tool_chest-mid.glb",
+			"dimensions": [
+				0.407153278589249,
+				0.651835560798645,
+				0.685388445854187
+			],
+			"physical": true,
+			"pitch": 0.0,
+			"position": [
+				3.84999990463257,
+				0.140000000596046,
+				4.71999979019165
+			],
+			"yaw": -1.5707963267949
+		},
+		{
+			"asset": "tools-a13/metal_toolbox-mid.glb",
+			"dimensions": [
+				0.292328774929047,
+				0.347105860710144,
+				0.400009900331497
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				4.05999994277954,
+				0.360000014305115,
+				0.740000009536743
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_02.glb",
+			"dimensions": [
+				0.405501425266266,
+				0.254089176654816,
+				0.505501389503479
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				0.324999988079071,
+				-1.89999997615814
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_02.glb",
+			"dimensions": [
+				0.405501425266266,
+				0.254089176654816,
+				0.505501389503479
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				0.324999988079071,
+				-0.899999976158142
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_02.glb",
+			"dimensions": [
+				0.405501425266266,
+				0.254089176654816,
+				0.505501389503479
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				0.324999988079071,
+				0.100000001490116
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.408004134893417,
+				0.264167368412018,
+				0.298000663518906
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				0.324999988079071,
+				0.980000019073486
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_02.glb",
+			"dimensions": [
+				0.405501425266266,
+				0.254089176654816,
+				0.505501389503479
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				0.925000011920929,
+				-1.89999997615814
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_02.glb",
+			"dimensions": [
+				0.405501425266266,
+				0.254089176654816,
+				0.505501389503479
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				0.925000011920929,
+				-0.899999976158142
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_02.glb",
+			"dimensions": [
+				0.405501425266266,
+				0.254089176654816,
+				0.505501389503479
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				0.925000011920929,
+				0.100000001490116
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.408004134893417,
+				0.264167368412018,
+				0.298000663518906
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				0.925000011920929,
+				0.980000019073486
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_02.glb",
+			"dimensions": [
+				0.405501425266266,
+				0.254089176654816,
+				0.505501389503479
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				1.52499997615814,
+				-1.89999997615814
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_02.glb",
+			"dimensions": [
+				0.405501425266266,
+				0.254089176654816,
+				0.505501389503479
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				1.52499997615814,
+				-0.899999976158142
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_02.glb",
+			"dimensions": [
+				0.405501425266266,
+				0.254089176654816,
+				0.505501389503479
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				1.52499997615814,
+				0.100000001490116
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.408004134893417,
+				0.264167368412018,
+				0.298000663518906
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-4.32999992370605,
+				1.52499997615814,
+				0.980000019073486
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.298000633716583,
+				0.264167368412018,
+				0.408004134893417
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-3.25,
+				0.324999988079071,
+				-5.32000017166138
+			],
+			"yaw": 0.0
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.298000633716583,
+				0.264167368412018,
+				0.408004134893417
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-2.48000001907349,
+				0.324999988079071,
+				-5.32000017166138
+			],
+			"yaw": 0.0
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.298000633716583,
+				0.264167368412018,
+				0.408004134893417
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-1.8400000333786,
+				0.324999988079071,
+				-5.32000017166138
+			],
+			"yaw": 0.0
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.298000633716583,
+				0.264167368412018,
+				0.408004134893417
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-3.25,
+				0.925000011920929,
+				-5.32000017166138
+			],
+			"yaw": 0.0
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.298000633716583,
+				0.264167368412018,
+				0.408004134893417
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-2.48000001907349,
+				0.925000011920929,
+				-5.32000017166138
+			],
+			"yaw": 0.0
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.298000633716583,
+				0.264167368412018,
+				0.408004134893417
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-1.8400000333786,
+				0.925000011920929,
+				-5.32000017166138
+			],
+			"yaw": 0.0
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.298000633716583,
+				0.264167368412018,
+				0.408004134893417
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-3.25,
+				1.52499997615814,
+				-5.32000017166138
+			],
+			"yaw": 0.0
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.298000633716583,
+				0.264167368412018,
+				0.408004134893417
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-2.48000001907349,
+				1.52499997615814,
+				-5.32000017166138
+			],
+			"yaw": 0.0
+		},
+		{
+			"asset": "models/plastic_crate_01.glb",
+			"dimensions": [
+				0.298000633716583,
+				0.264167368412018,
+				0.408004134893417
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-1.8400000333786,
+				1.52499997615814,
+				-5.32000017166138
+			],
+			"yaw": 0.0
+		},
+		{
+			"asset": "models/metal_jerrycan.glb",
+			"dimensions": [
+				0.384371340274811,
+				0.455159962177277,
+				0.344862461090088
+			],
+			"physical": true,
+			"pitch": 0.0,
+			"position": [
+				-3.26999998092651,
+				0.140000000596046,
+				-3.86999988555908
+			],
+			"yaw": 0.628318530717959
+		},
+		{
+			"asset": "models/barrel_03.glb",
+			"dimensions": [
+				0.633943498134613,
+				0.930473625659943,
+				0.638599514961243
+			],
+			"physical": true,
+			"pitch": 0.0,
+			"position": [
+				-4.32000017166138,
+				0.140000000596046,
+				4.78999996185303
+			],
+			"yaw": 0.0
+		},
+		{
+			"asset": "models/ladder_sectioned_01.glb",
+			"dimensions": [
+				0.388606518507004,
+				2.14128756523132,
+				0.661502659320831
+			],
+			"physical": false,
+			"pitch": -0.1,
+			"position": [
+				-4.61999988555908,
+				0.140000000596046,
+				2.66000008583069
+			],
+			"yaw": 1.5707963267949
+		},
+		{
+			"asset": "models/small_oil_can_01.glb",
+			"dimensions": [
+				0.261589020490646,
+				0.236793100833893,
+				0.261589020490646
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-3.8199999332428,
+				1.04999995231628,
+				-4.80000019073486
+			],
+			"yaw": 0.785398163397448
+		},
+		{
+			"asset": "vehicles/farm-tractor-lod1.glb",
+			"dimensions": [
+				2.42991137504578,
+				3.01671981811523,
+				4.34185314178467
+			],
+			"physical": false,
+			"pitch": 0.0,
+			"position": [
+				-1.04999995231628,
+				0.140000000596046,
+				-0.75
+			],
+			"yaw": 0.0
+		}
+	],
+	"real_shutter_height": 3.4,
+	"real_shutter_width": 4.4,
+	"rendered": true,
+	"roof_panels": 14,
+	"vehicle_parked_candidate": true,
+	"views": {
+		"drill-guard-closed": {
+			"fps_mean": 51.9431049856724,
+			"height": 720,
+			"primitives": 126733,
+			"width": 1280
+		},
+		"drill-open": {
+			"fps_mean": 51.5664158247017,
+			"height": 720,
+			"primitives": 126733,
+			"width": 1280
+		},
+		"exterior": {
+			"fps_mean": 51.1901714870745,
+			"height": 720,
+			"primitives": 521922,
+			"width": 1280
+		},
+		"rack": {
+			"fps_mean": 43.2603915065431,
+			"height": 720,
+			"primitives": 577687,
+			"width": 1280
+		},
+		"rear-work-area": {
+			"fps_mean": 44.1845086167156,
+			"height": 720,
+			"primitives": 393537,
+			"width": 1280
+		},
+		"service-bay": {
+			"fps_mean": 32.2103032170577,
+			"height": 720,
+			"primitives": 629200,
+			"width": 1280
+		},
+		"shutter-closed": {
+			"fps_mean": 53.2684641813969,
+			"height": 720,
+			"primitives": 525818,
+			"width": 1280
+		},
+		"shutter-open": {
+			"fps_mean": 35.6244611800247,
+			"height": 720,
+			"primitives": 678899,
+			"width": 1280
+		},
+		"workbench": {
+			"fps_mean": 48.7918328977307,
+			"height": 720,
+			"primitives": 251079,
+			"width": 1280
+		}
+	}
+}

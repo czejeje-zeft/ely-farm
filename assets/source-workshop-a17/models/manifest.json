@@ -1,0 +1,113 @@
+{
+  "license": "CC0",
+  "files": [
+    {
+      "asset": "bench_vice_01",
+      "file": "bench_vice_01.glb",
+      "source_triangles": 2864,
+      "triangles": 1720,
+      "normalized_error": 0.0039958287961781025,
+      "sha256": "292a10f5fa189043aeed685f86beda9f46cfab1eb5943fcd2c2c629871c53dd7",
+      "bytes": 2387816
+    },
+    {
+      "asset": "drill_press_01",
+      "file": "drill_press_01.glb",
+      "source_triangles": 58526,
+      "triangles": 30818,
+      "normalized_error": 0.0039728982374072075,
+      "sha256": "df75f4660a4567767e442f29c5183f0c4b7bd0b065cd2edff9311d90f80fd03a",
+      "bytes": 3199516
+    },
+    {
+      "asset": "tool_cart",
+      "file": "tool_cart.glb",
+      "source_triangles": 29394,
+      "triangles": 15284,
+      "normalized_error": 0.0005032268236391246,
+      "sha256": "e12053933e86a86c2247c60525aa1a88e1474ca49215440582479dea26e633fb",
+      "bytes": 2798124
+    },
+    {
+      "asset": "plastic_crate_01",
+      "file": "plastic_crate_01.glb",
+      "source_triangles": 18320,
+      "triangles": 10524,
+      "normalized_error": 0.003993495367467403,
+      "sha256": "c02caf0aacbbd88abd50d8f35910177b0ec6f600d9292c273288e3754341df1b",
+      "bytes": 2912268
+    },
+    {
+      "asset": "plastic_crate_02",
+      "file": "plastic_crate_02.glb",
+      "source_triangles": 5840,
+      "triangles": 3036,
+      "normalized_error": 0.0012206913670524955,
+      "sha256": "3fe928d52fac24941c93143950f67f975f34ff1f462a9fe7296ef0a8e20645fa",
+      "bytes": 1766868
+    },
+    {
+      "asset": "metal_jerrycan",
+      "file": "metal_jerrycan.glb",
+      "source_triangles": 20022,
+      "triangles": 10411,
+      "normalized_error": 0.0002322114451089874,
+      "sha256": "e0e850d8ae92f849668c842cdb4697964210ab896ee5cf317c69559df9a16556",
+      "bytes": 2813240
+    },
+    {
+      "asset": "small_oil_can_01",
+      "file": "small_oil_can_01.glb",
+      "source_triangles": 16746,
+      "triangles": 8706,
+      "normalized_error": 0.00028972802101634443,
+      "sha256": "f08bd72cc39994a77183bf2573f58bd251871a09fb5302a9127e5a1ce71ccb10",
+      "bytes": 734028
+    },
+    {
+      "asset": "adjustable_wrench",
+      "file": "adjustable_wrench.glb",
+      "source_triangles": 5390,
+      "triangles": 2923,
+      "normalized_error": 0.002908904803916812,
+      "sha256": "056c299b1e0b39b52d73cc7b0bcb4484caa1760696d56c8d8202c4617e73162e",
+      "bytes": 2563852
+    },
+    {
+      "asset": "cross_pein_hammer",
+      "file": "cross_pein_hammer.glb",
+      "source_triangles": 2124,
+      "triangles": 1104,
+      "normalized_error": 0.0007372437976300716,
+      "sha256": "ec8e4e8e0882bde36b0533933c96b164abdfeb5813284c2a8ba3bda91717c3ef",
+      "bytes": 1483360
+    },
+    {
+      "asset": "ratchet_wrench",
+      "file": "ratchet_wrench.glb",
+      "source_triangles": 8796,
+      "triangles": 4572,
+      "normalized_error": 0.0002308168914169073,
+      "sha256": "78a4de8803bc7bf208c0a49df707d411e16193de827a1ddeafd148417a74db11",
+      "bytes": 1423556
+    },
+    {
+      "asset": "ladder_sectioned_01",
+      "file": "ladder_sectioned_01.glb",
+      "source_triangles": 29140,
+      "triangles": 15301,
+      "normalized_error": 0.00016672669153194875,
+      "sha256": "5cc842a053181d6c6cfaee91e84f3fc07786ad3dc6f09fb46de4d3a58b752e39",
+      "bytes": 2189888
+    },
+    {
+      "asset": "barrel_03",
+      "file": "barrel_03.glb",
+      "source_triangles": 1473,
+      "triangles": 1119,
+      "normalized_error": 0.003928073216229677,
+      "sha256": "180c2f19f80eda65d2ba16c50f8292b7185b16c7c5767ac6ce62f6853eb94850",
+      "bytes": 564408
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "files": [
+    {
+      "asset": "corrugated_iron",
+      "file": "corrugated_iron-diffuse.jpg",
+      "page": "https://polyhaven.com/a/corrugated_iron",
+      "license": "CC0",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Dimitrios Savva": "Photography"
+      },
+      "dimensions_mm": [
+        1120.0000047683716,
+        1120.0000047683716
+      ],
+      "sha256": "7f3649dd0d056a55a910146f09b1d5298370696a90f511a255fb4c5715bb4b58",
+      "source_md5": "fabb629c5ad6f427e6862bb4043564bd"
+    },
+    {
+      "asset": "corrugated_iron",
+      "file": "corrugated_iron-nor_gl.jpg",
+      "page": "https://polyhaven.com/a/corrugated_iron",
+      "license": "CC0",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Dimitrios Savva": "Photography"
+      },
+      "dimensions_mm": [
+        1120.0000047683716,
+        1120.0000047683716
+      ],
+      "sha256": "e98b839ae681ba929eb80f07348c70d0731b48239abe69268effab18420cd271",
+      "source_md5": "02249d61a2b1839552938f35a20d075a"
+    },
+    {
+      "asset": "corrugated_iron",
+      "file": "corrugated_iron-rough.jpg",
+      "page": "https://polyhaven.com/a/corrugated_iron",
+      "license": "CC0",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Dimitrios Savva": "Photography"
+      },
+      "dimensions_mm": [
+        1120.0000047683716,
+        1120.0000047683716
+      ],
+      "sha256": "1addcfc0210fc101f9f12c8e4dbd7a7d2642a5ef76699a8a485f00b5476af357",
+      "source_md5": "7c14b728587586e74be45a67cfe44160"
+    },
+    {
+      "asset": "corrugated_iron",
+      "file": "corrugated_iron-ao.jpg",
+      "page": "https://polyhaven.com/a/corrugated_iron",
+      "license": "CC0",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Dimitrios Savva": "Photography"
+      },
+      "dimensions_mm": [
+        1120.0000047683716,
+        1120.0000047683716
+      ],
+      "sha256": "bbdbe1a1151a2868b9421845c42c171f0b377692dea0a5037884ba8315b0a780",
+      "source_md5": "b034a75196795149b42f9a709cc6dc4b"
+    },
+    {
+      "asset": "corrugated_iron",
+      "file": "corrugated_iron-metal.jpg",
+      "page": "https://polyhaven.com/a/corrugated_iron",
+      "license": "CC0",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Dimitrios Savva": "Photography"
+      },
+      "dimensions_mm": [
+        1120.0000047683716,
+        1120.0000047683716
+      ],
+      "sha256": "9891bffb56bc778aa71568e7d050f4cd0c4b7a90e31b8e57340dec50255f6f70",
+      "source_md5": "578870fd91dca17034b46d54e6389edd"
+    },
+    {
+      "asset": "corrugated_iron",
+      "file": "corrugated_iron-displacement.jpg",
+      "page": "https://polyhaven.com/a/corrugated_iron",
+      "license": "CC0",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Dimitrios Savva": "Photography"
+      },
+      "dimensions_mm": [
+        1120.0000047683716,
+        1120.0000047683716
+      ],
+      "sha256": "ed03ba6853058ba6fdae5f9c78bbc32e337e4d1fcf449db2c767e7855a7b35a3",
+      "source_md5": "2cfb965b43fdd3a726bbab662dbcf5ca"
+    }
+  ]
+}

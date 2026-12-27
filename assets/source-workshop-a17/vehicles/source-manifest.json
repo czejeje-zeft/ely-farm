@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "asset": "farm-tractor",
+      "file": "farm-tractor-lod0.glb",
+      "source_url": "https://tevy.dev/models/farm-tractor/v1/lod0.glb",
+      "page": "https://tevy.dev/models/farm-tractor",
+      "license": "CC0 1.0",
+      "source_sha256": "6ed4708c1dc5ace1af6fdbe13f2643b9c1f62ff1baa6d85a6bf8e92133c6e7f4"
+    },
+    {
+      "asset": "farm-tractor",
+      "file": "farm-tractor-lod1.glb",
+      "source_url": "https://tevy.dev/models/farm-tractor/v1/lod1.glb",
+      "page": "https://tevy.dev/models/farm-tractor",
+      "license": "CC0 1.0",
+      "source_sha256": "62ddf9320b49282a270386a899725a21d3cb56d1cf511ee2cc36d9992ffd30ba"
+    },
+    {
+      "asset": "farm-tractor",
+      "file": "farm-tractor-lod2.glb",
+      "source_url": "https://tevy.dev/models/farm-tractor/v1/lod2.glb",
+      "page": "https://tevy.dev/models/farm-tractor",
+      "license": "CC0 1.0",
+      "source_sha256": "0e7ec8e858c78a85ef678c31da20a6d3d72077695ae128baadb58df3dbe7918e"
+    },
+    {
+      "asset": "forklift",
+      "file": "forklift-lod0.glb",
+      "source_url": "https://tevy.dev/models/forklift/v1/lod0.glb",
+      "page": "https://tevy.dev/models/forklift",
+      "license": "CC0 1.0",
+      "source_sha256": "065b8ee36b15927fe25f38647d517b5ae53f36ac71fded7c999df588d60e465e"
+    },
+    {
+      "asset": "forklift",
+      "file": "forklift-lod1.glb",
+      "source_url": "https://tevy.dev/models/forklift/v1/lod1.glb",
+      "page": "https://tevy.dev/models/forklift",
+      "license": "CC0 1.0",
+      "source_sha256": "a6b052adcf5129b4a3216bc1e48f37a311b7929ce8c18d977de6123b0b0901d2"
+    },
+    {
+      "asset": "forklift",
+      "file": "forklift-lod2.glb",
+      "source_url": "https://tevy.dev/models/forklift/v1/lod2.glb",
+      "page": "https://tevy.dev/models/forklift",
+      "license": "CC0 1.0",
+      "source_sha256": "d0a9f242db47ffe2401eaa7e09b4a23a7c314ad289daf1033a526ae0ad95040e"
+    },
+    {
+      "asset": "grain-trailer",
+      "file": "grain-trailer-lod0.glb",
+      "source_url": "https://tevy.dev/models/grain-trailer/v1/lod0.glb",
+      "page": "https://tevy.dev/models/grain-trailer",
+      "license": "CC0 1.0",
+      "source_sha256": "8c867117ea964660572316dffe4d2b235aaf66984b06555c8f0b747dbee530e3"
+    },
+    {
+      "asset": "grain-trailer",
+      "file": "grain-trailer-lod1.glb",
+      "source_url": "https://tevy.dev/models/grain-trailer/v1/lod1.glb",
+      "page": "https://tevy.dev/models/grain-trailer",
+      "license": "CC0 1.0",
+      "source_sha256": "c5e8bf122f5489839a09089b9993ebb55ca2d2566d8f2b628d3b9041ecd8d695"
+    },
+    {
+      "asset": "grain-trailer",
+      "file": "grain-trailer-lod2.glb",
+      "source_url": "https://tevy.dev/models/grain-trailer/v1/lod2.glb",
+      "page": "https://tevy.dev/models/grain-trailer",
+      "license": "CC0 1.0",
+      "source_sha256": "a7472052d6ab4ef119fb32c54ccaf96497beab31ffcfbd0fd4c09f8f4485f4d5"
+    }
+  ]
+}

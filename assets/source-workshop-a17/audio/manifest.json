@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "asset": "rollup-open",
+      "file": "rollup-open.wav",
+      "license": "CC0 1.0",
+      "page": "https://freesound.org/people/FOSSarts/sounds/761943/",
+      "author": "FOSSarts",
+      "source_url": "https://cdn.freesound.org/previews/761/761943_14631530-hq.mp3",
+      "source_sha256": "38776bd7645ce107da5dca3e16e2c52c147fbfd4828f430f8c2cc949e1d45e26",
+      "sha256": "902718ef31015709cd8e51491f5ba389d99c527e111e857a2577b4765b8c97d9",
+      "loop": false,
+      "duration_s": 5.304,
+      "source_type": "official public high quality preview MP3, nonmusical machine sound",
+      "start_s": 0.0,
+      "end_s": 5.304
+    },
+    {
+      "asset": "rollup-close",
+      "file": "rollup-close.wav",
+      "license": "CC0 1.0",
+      "page": "https://freesound.org/people/FOSSarts/sounds/761942/",
+      "author": "FOSSarts",
+      "source_url": "https://cdn.freesound.org/previews/761/761942_14631530-hq.mp3",
+      "source_sha256": "4abdf5ce77c20ad7a20d276edec3149b4f1bde168513e516592100a9c0639cda",
+      "sha256": "017efaebd025d04338b41c06bfe99ce6efd55f651a72f382659f3f5159524af1",
+      "loop": false,
+      "duration_s": 4.025333333333333,
+      "source_type": "official public high quality preview MP3, nonmusical machine sound",
+      "start_s": 0.0,
+      "end_s": 4.025333333333333
+    },
+    {
+      "asset": "drillpress-idle",
+      "file": "drillpress-idle.wav",
+      "license": "CC0 1.0",
+      "page": "https://freesound.org/people/ldezem/sounds/386179/",
+      "author": "ldezem",
+      "source_url": "https://cdn.freesound.org/previews/386/386179_1655965-hq.mp3",
+      "source_sha256": "604fb7eb73fc8d02b7cc9ce01ad6ae7ab7fadf98e7fc05a7c6083dc62da4f6eb",
+      "sha256": "4b5aa505fe37a8e7d6177a667ee62f44e6156dbb12c419c5a18d75f71add4491",
+      "loop": true,
+      "duration_s": 3.44,
+      "source_type": "official public high quality preview MP3, nonmusical machine sound",
+      "start_s": 1.2,
+      "end_s": 4.8
+    },
+    {
+      "asset": "tractor-idle",
+      "file": "tractor-idle.wav",
+      "license": "CC0 1.0",
+      "page": "https://freesound.org/people/kyles/sounds/637883/",
+      "author": "kyles",
+      "source_url": "https://cdn.freesound.org/previews/637/637883_612689-hq.mp3",
+      "source_sha256": "ce625811bb7c1d6703ebb934f3399ec83af2df572f519e1cb9f9c2e6667dad2d",
+      "sha256": "df47f244987605de5e5609e7c0a7e38a29ab2687979b6f7abfc59a3c92f4e9d3",
+      "loop": true,
+      "duration_s": 39.65154166666667,
+      "source_type": "official public high quality preview MP3, nonmusical machine sound",
+      "start_s": 13.2705,
+      "end_s": 53.08204166666667
+    }
+  ],
+  "no_music": true
+}

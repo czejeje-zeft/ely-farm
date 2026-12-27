@@ -67,6 +67,8 @@ jobs:
           grep -q 'HOUSE_A15_ROUTE_OK' "$RUNNER_TEMP/house-route.txt"
           timeout 180 "$godot" --headless --path native res://greenhouse_a16_lab.tscn -- --greenhouse-smoke | tee "$RUNNER_TEMP/greenhouse-route.txt"
           grep -q 'GREENHOUSE_A16_ROUTE_OK' "$RUNNER_TEMP/greenhouse-route.txt"
+          timeout 180 "$godot" --headless --path native res://workshop_a17_lab.tscn -- --workshop-smoke --workshop-vehicle | tee "$RUNNER_TEMP/workshop-route.txt"
+          grep -q 'WORKSHOP_A17_ROUTE_OK' "$RUNNER_TEMP/workshop-route.txt"
           python tools/check-quality-gate.py
       - name: Export native Windows application
         shell: bash

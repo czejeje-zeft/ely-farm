@@ -1,0 +1,62 @@
+{
+	"closed-interior": {
+		"fps_mean": 46.0424234890028,
+		"height": 720,
+		"primitives": 629296,
+		"width": 1280
+	},
+	"drill-guard-closed": {
+		"fps_mean": 59.9745707819884,
+		"height": 720,
+		"primitives": 124381,
+		"width": 1280
+	},
+	"drill-open": {
+		"fps_mean": 59.9806862190375,
+		"height": 720,
+		"primitives": 124381,
+		"width": 1280
+	},
+	"exterior": {
+		"fps_mean": 60.0556114962455,
+		"height": 720,
+		"primitives": 521922,
+		"width": 1280
+	},
+	"rack": {
+		"fps_mean": 54.7058920069221,
+		"height": 720,
+		"primitives": 577687,
+		"width": 1280
+	},
+	"rear-work-area": {
+		"fps_mean": 57.8014635330567,
+		"height": 720,
+		"primitives": 393537,
+		"width": 1280
+	},
+	"service-bay": {
+		"fps_mean": 45.2475038460378,
+		"height": 720,
+		"primitives": 629200,
+		"width": 1280
+	},
+	"shutter-closed": {
+		"fps_mean": 59.8819128678246,
+		"height": 720,
+		"primitives": 525818,
+		"width": 1280
+	},
+	"shutter-open": {
+		"fps_mean": 50.8758273681426,
+		"height": 720,
+		"primitives": 678899,
+		"width": 1280
+	},
+	"workbench": {
+		"fps_mean": 59.9108526512549,
+		"height": 720,
+		"primitives": 249903,
+		"width": 1280
+	}
+}

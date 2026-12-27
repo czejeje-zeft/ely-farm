@@ -1,0 +1,183 @@
+{
+	"actual_drill_revolutions_before_stop": 22.2,
+	"actual_route": [
+		{
+			"physics_frames": 16,
+			"pos": [
+				0.000000238821201037354,
+				0.000225312542170286,
+				6.93381214141846
+			],
+			"step": "shutter-approach"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "@Node3D@63",
+			"state": {
+				"open": true,
+				"version": 1
+			}
+		},
+		{
+			"physics_frames": 36,
+			"pos": [
+				1.32782435417175,
+				0.00464595248922706,
+				6.9049072265625
+			],
+			"step": "entry-side"
+		},
+		{
+			"physics_frames": 49,
+			"pos": [
+				1.62555158138275,
+				0.140829563140869,
+				5.10738611221313
+			],
+			"step": "inside-bay"
+		},
+		{
+			"physics_frames": 214,
+			"pos": [
+				1.64955401420593,
+				0.140831470489502,
+				-3.3408887386322
+			],
+			"step": "clear-service-aisle"
+		},
+		{
+			"physics_frames": 24,
+			"pos": [
+				2.49059867858887,
+				0.140831172466278,
+				-3.47858190536499
+			],
+			"step": "drill-approach"
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "@Node3D@201",
+			"state": {
+				"guard_closed": true,
+				"motor_active": false,
+				"version": 1
+			}
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "@Node3D@201",
+			"state": {
+				"guard_closed": true,
+				"motor_active": true,
+				"version": 1
+			}
+		},
+		{
+			"actual_E": false,
+			"actual_button_queue": true,
+			"interaction": "@Node3D@201",
+			"state": {
+				"guard_closed": true,
+				"motor_active": false,
+				"version": 1
+			}
+		},
+		{
+			"physics_frames": 20,
+			"pos": [
+				1.80240345001221,
+				0.140831589698792,
+				-3.49662613868713
+			],
+			"step": "drill-return"
+		},
+		{
+			"physics_frames": 209,
+			"pos": [
+				1.65267992019653,
+				0.140830382704735,
+				4.75037670135498
+			],
+			"step": "bay-return"
+		},
+		{
+			"physics_frames": 65,
+			"pos": [
+				1.69726192951202,
+				0.000838992826174945,
+				7.2400975227356
+			],
+			"step": "shutter-exit"
+		},
+		{
+			"physics_frames": 20,
+			"pos": [
+				2.38208532333374,
+				0.000832241028547287,
+				7.33111810684204
+			],
+			"step": "control-station"
+		},
+		{
+			"actual_E": false,
+			"actual_button_queue": true,
+			"interaction": "@Node3D@63",
+			"state": {
+				"open": false,
+				"version": 1
+			}
+		},
+		{
+			"local_probe_start": "rear-service-door",
+			"setup_only": true
+		},
+		{
+			"actual_E": true,
+			"actual_button_queue": false,
+			"interaction": "@Node3D@128",
+			"state": {
+				"direction": -1.0,
+				"open": true,
+				"version": 1
+			}
+		},
+		{
+			"physics_frames": 46,
+			"pos": [
+				3.0,
+				0.000839039392303675,
+				-6.80979776382446
+			],
+			"step": "rear-service-exit"
+		}
+	],
+	"canonical": [
+		336,
+		27,
+		10,
+		12
+	],
+	"closed_shutter_z": 6.40422105789185,
+	"drill_audio_off": {},
+	"drill_audio_on": {},
+	"limitations": "Independent workshop only; machine preview conceptual, not production safety or engineering certification; no actual vehicle driving yet.",
+	"props": [
+		{
+			"asset": "drill_press_01",
+			"interaction": "guard then motor",
+			"position": [
+				3.95,
+				1.0,
+				-3.5
+			]
+		}
+	],
+	"real_shutter_height": 3.4,
+	"real_shutter_width": 4.4,
+	"rendered": false,
+	"roof_panels": 14,
+	"vehicle_parked_candidate": true
+}
