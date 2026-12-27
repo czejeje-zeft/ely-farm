@@ -1,0 +1,54 @@
+{
+  "status": "technical candidate PASS, visual FAIL",
+  "asset_count": 407,
+  "source_mb": 309.29,
+  "actual_rendered_route_m": 494.776860490907,
+  "native_load_ms": 5809,
+  "full_source_load_ms": 20896,
+  "screenshots": [
+    {
+      "file": "01-native-estate-spawn.png",
+      "mae_rgb_255": 2.0256867585358798,
+      "psnr_db": 35.1819147061542,
+      "note": "separate actual route runs, dynamic time/player/foliage may differ"
+    },
+    {
+      "file": "02-actual-furnished-interior.png",
+      "mae_rgb_255": 2.6636777524594906,
+      "psnr_db": 35.197224126586065,
+      "note": "separate actual route runs, dynamic time/player/foliage may differ"
+    },
+    {
+      "file": "03-courtyard-to-estate.png",
+      "mae_rgb_255": 6.375265842013889,
+      "psnr_db": 25.175207153049804,
+      "note": "separate actual route runs, dynamic time/player/foliage may differ"
+    },
+    {
+      "file": "04-canonical-greenhouse-exterior.png",
+      "mae_rgb_255": 3.569190357349537,
+      "psnr_db": 29.7890868754906,
+      "note": "separate actual route runs, dynamic time/player/foliage may differ"
+    },
+    {
+      "file": "05-feedbank-exterior.png",
+      "mae_rgb_255": 2.626238787615741,
+      "psnr_db": 26.79190633286799,
+      "note": "separate actual route runs, dynamic time/player/foliage may differ"
+    },
+    {
+      "file": "06-actual-main-gate-open.png",
+      "mae_rgb_255": 3.665952781394676,
+      "psnr_db": 23.290708539006037,
+      "note": "separate actual route runs, dynamic time/player/foliage may differ"
+    },
+    {
+      "file": "07-road-and-river.png",
+      "mae_rgb_255": 1.363085033275463,
+      "psnr_db": 32.6868405387642,
+      "note": "separate actual route runs, dynamic time/player/foliage may differ"
+    }
+  ],
+  "physical_android": false,
+  "packaged_profiles": "Eco only"
+}
