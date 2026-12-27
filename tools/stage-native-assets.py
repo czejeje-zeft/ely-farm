@@ -416,3 +416,13 @@ if (house15/'house-plan.json').exists():
                 src=house15/'materials'/name/data['file']
                 assert hashlib.sha256(src.read_bytes()).hexdigest()==data['sha256']
                 shutil.copyfile(src,dst/src.name)
+
+# A16 crop candidates only. Hash verify before native import.
+crop16=root/'assets/source-crop-a16'
+if (crop16/'manifest.json').exists():
+    cm=json.loads((crop16/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'crop-a16';target.mkdir(exist_ok=True)
+    for item in cm['files']:
+        src=crop16/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        shutil.copyfile(src,target/src.name)
+    shutil.copyfile(crop16/'manifest.json',target/'manifest.json')

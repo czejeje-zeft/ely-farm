@@ -1,0 +1,411 @@
+{
+  "sources": [
+    {
+      "file": "lettuce-live.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/A_lettuce_plant.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_lettuce_plant.jpg",
+      "author": "Ndiptambe",
+      "license": "CC0 1.0",
+      "sha256": "beb6e7666b012272cd94f0e9d806568b06d860c0a4ab86f4325d2625e49bcc17"
+    },
+    {
+      "file": "lettuce-leaves.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Fresh_Green_Lettuce_Leaves_on_a_Plate.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fresh_Green_Lettuce_Leaves_on_a_Plate.jpg",
+      "author": "Uthman salma",
+      "license": "CC0 1.0",
+      "sha256": "3a05658d314fdbe4087f2e3cd2f992ebe6876572bb82ea86f25267cbc2f0460d"
+    },
+    {
+      "file": "tomato-live.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Tomato_plant_leaves.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tomato_plant_leaves.jpg",
+      "author": "Jahra Tasfia Reza",
+      "license": "CC0 1.0",
+      "sha256": "b7edcd025e70786cc6f21231e00ba314c6920e4898598cc3727bfb93d6e89b75"
+    }
+  ],
+  "files": [
+    {
+      "asset": "lettuce-original",
+      "file": "lettuce-0-near.glb",
+      "variant": 0,
+      "triangles": 15840,
+      "bounds_m": [
+        0.4004049301147461,
+        0.18176494538784027,
+        0.39417997002601624
+      ],
+      "sha256": "7f11d97b6d4cbc35d0170539489731966051936a76685889af1ca7fffddf29a9",
+      "source": "original geometry with CC0 photograph color and luminance-derived normal; no photogrammetry claim"
+    },
+    {
+      "asset": "lettuce-original",
+      "file": "lettuce-0-mid.glb",
+      "variant": 0,
+      "triangles": 4032,
+      "bounds_m": [
+        0.3961753249168396,
+        0.18116998672485352,
+        0.36851072311401367
+      ],
+      "sha256": "b6eccb4a3d45e2579441dc2d8112c46268f4c8914c34098214d608136099bab3",
+      "source": "original geometry with CC0 photograph color and luminance-derived normal; no photogrammetry claim"
+    },
+    {
+      "asset": "lettuce-original",
+      "file": "lettuce-0-far.glb",
+      "variant": 0,
+      "triangles": 910,
+      "bounds_m": [
+        0.348899245262146,
+        0.18077023327350616,
+        0.35712313652038574
+      ],
+      "sha256": "bab5ae4686cca94e7071c2b9872b96853c922f07ba07d53d3b9f837c7a14f71e",
+      "source": "original geometry with CC0 photograph color and luminance-derived normal; no photogrammetry claim"
+    },
+    {
+      "asset": "lettuce-original",
+      "file": "lettuce-1-near.glb",
+      "variant": 1,
+      "triangles": 15840,
+      "bounds_m": [
+        0.39839738607406616,
+        0.18129144608974457,
+        0.37635505199432373
+      ],
+      "sha256": "8d1880c922d04594b17a5b5ea1684f7946f06737b568ce35ff0bc68f931c7ffc",
+      "source": "original geometry with CC0 photograph color and luminance-derived normal; no photogrammetry claim"
+    },
+    {
+      "asset": "lettuce-original",
+      "file": "lettuce-1-mid.glb",
+      "variant": 1,
+      "triangles": 4032,
+      "bounds_m": [
+        0.3978051543235779,
+        0.18117615580558777,
+        0.3600168228149414
+      ],
+      "sha256": "45b606dcd021268a495e166cff2b84739d798fbce22afac8718af5bd0d04a05f",
+      "source": "original geometry with CC0 photograph color and luminance-derived normal; no photogrammetry claim"
+    },
+    {
+      "asset": "lettuce-original",
+      "file": "lettuce-1-far.glb",
+      "variant": 1,
+      "triangles": 910,
+      "bounds_m": [
+        0.35207128524780273,
+        0.18117551505565643,
+        0.37082231044769287
+      ],
+      "sha256": "a04b3c8cca7b30852135ce4a3ff0c44bbccadea2d6518dea493c9215ede95b51",
+      "source": "original geometry with CC0 photograph color and luminance-derived normal; no photogrammetry claim"
+    },
+    {
+      "asset": "tomato-caged",
+      "file": "tomato-caged-lod0.glb",
+      "source_url": "https://tevy.dev/models/caged-tomato-plant/v1/lod0.glb",
+      "page": "https://tevy.dev/models/caged-tomato-plant",
+      "license": "CC0 1.0",
+      "triangles": 13340,
+      "sha256": "492a27c716c8f956d5f57d9cc5af495d669a6820baf49af00e0e55d44d4350db",
+      "source_sha256": "b21a360f3cffaad3373a2f97949b09be737ba05b96da5940cf8d9d6e6b5c7efb",
+      "native_triangles": 13340,
+      "derivative": "Meshopt decompression and dequantization for native Godot; source geometry and materials retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    },
+    {
+      "asset": "tomato-caged",
+      "file": "tomato-caged-lod1.glb",
+      "source_url": "https://tevy.dev/models/caged-tomato-plant/v1/lod1.glb",
+      "page": "https://tevy.dev/models/caged-tomato-plant",
+      "license": "CC0 1.0",
+      "triangles": 6456,
+      "sha256": "46b62f5777c46359d519bae8b3f78a96f3b092994898ca1c562a496e921a9130",
+      "source_sha256": "0f16faadc99fc540ca4ae3b9f91cd4d111daeecfb4d4249960c650d9f1146d84",
+      "native_triangles": 6456,
+      "derivative": "Meshopt decompression and dequantization for native Godot; source geometry and materials retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    },
+    {
+      "asset": "tomato-caged",
+      "file": "tomato-caged-lod2.glb",
+      "source_url": "https://tevy.dev/models/caged-tomato-plant/v1/lod2.glb",
+      "page": "https://tevy.dev/models/caged-tomato-plant",
+      "license": "CC0 1.0",
+      "triangles": 2512,
+      "sha256": "bc2507a2608330695f93dd9f8c618158241ef9a525d0834077bd001ca834f94a",
+      "source_sha256": "6fd59733181157fe69fd25a73622333792e0766882353caeaf3f027a8f31cc18",
+      "native_triangles": 2512,
+      "derivative": "Meshopt decompression and dequantization for native Godot; source geometry and materials retained; Basis KTX2 decoded by Godot into embedded PNG, alpha preserved"
+    },
+    {
+      "asset": "leaf-texture",
+      "file": "leaf-live-base.jpg",
+      "sha256": "4a06c7fb5e8778e3b6de40b45664848b55dcc1d6b0f03d17181cdaef7dd81682"
+    },
+    {
+      "asset": "leaf-texture",
+      "file": "leaf-live-normal.jpg",
+      "sha256": "854586b9867cfaa2fa08f064087a93780225f75106e2a543b4abb3fd876f9540"
+    },
+    {
+      "asset": "leaf-texture",
+      "file": "leaf-plate-base.jpg",
+      "sha256": "fb87aadecec519197b6e3fe0b24ec7f0129d85faee1268475d87290f7719dde7"
+    },
+    {
+      "asset": "leaf-texture",
+      "file": "leaf-plate-normal.jpg",
+      "sha256": "b138a012a50f4c2eb63f9460e714f9795a10b8c43177e500f8390059388fb473"
+    },
+    {
+      "asset": "lettuce-alpha-original",
+      "file": "lettuce-alpha-0-near.glb",
+      "variant": 0,
+      "triangles": 11040,
+      "bounds_m": [
+        0.46319282054901123,
+        0.20202086865901947,
+        0.4423600435256958
+      ],
+      "sha256": "3ac7ee543e10485ecb1fe7de0eb2947b7d27228f000802fdd980ec460e39516e",
+      "source": "original curved surfaces with hand-traced actual CC0 photographed leaf silhouette; no scan claim"
+    },
+    {
+      "asset": "lettuce-alpha-original",
+      "file": "lettuce-alpha-0-mid.glb",
+      "variant": 0,
+      "triangles": 2592,
+      "bounds_m": [
+        0.4587927758693695,
+        0.2022259533405304,
+        0.42059561610221863
+      ],
+      "sha256": "1c9a40c99cd0062f2ba9b83ea86e7e9820764bbd77e4a5d023265555afdb1015",
+      "source": "original curved surfaces with hand-traced actual CC0 photographed leaf silhouette; no scan claim"
+    },
+    {
+      "asset": "lettuce-alpha-original",
+      "file": "lettuce-alpha-0-far.glb",
+      "variant": 0,
+      "triangles": 624,
+      "bounds_m": [
+        0.4474191665649414,
+        0.19378727674484253,
+        0.45985186100006104
+      ],
+      "sha256": "44a346ed84c3ca50ae21297b236db54dd9ab235ec0a0c1ddb0a4931d4d6ebf40",
+      "source": "original curved surfaces with hand-traced actual CC0 photographed leaf silhouette; no scan claim"
+    },
+    {
+      "asset": "lettuce-alpha-original",
+      "file": "lettuce-alpha-1-near.glb",
+      "variant": 1,
+      "triangles": 11040,
+      "bounds_m": [
+        0.4593585729598999,
+        0.20066885650157928,
+        0.43502554297447205
+      ],
+      "sha256": "fe174486e80b5256ab487a4487e023bef2255a4a22f7c5e942d7025ee38e49d3",
+      "source": "original curved surfaces with hand-traced actual CC0 photographed leaf silhouette; no scan claim"
+    },
+    {
+      "asset": "lettuce-alpha-original",
+      "file": "lettuce-alpha-1-mid.glb",
+      "variant": 1,
+      "triangles": 2592,
+      "bounds_m": [
+        0.46879255771636963,
+        0.201822429895401,
+        0.4192849397659302
+      ],
+      "sha256": "d4c457eefeae31ed1af4927523089b4dcbaa160cde3609dd773d8d79cfb19632",
+      "source": "original curved surfaces with hand-traced actual CC0 photographed leaf silhouette; no scan claim"
+    },
+    {
+      "asset": "lettuce-alpha-original",
+      "file": "lettuce-alpha-1-far.glb",
+      "variant": 1,
+      "triangles": 624,
+      "bounds_m": [
+        0.43902862071990967,
+        0.20062966644763947,
+        0.4412030279636383
+      ],
+      "sha256": "62b225443aa7de0fc081e687fcf6566894f731be0662288622d1d44b36de1dfb",
+      "source": "original curved surfaces with hand-traced actual CC0 photographed leaf silhouette; no scan claim"
+    },
+    {
+      "asset": "lettuce-alpha-original",
+      "file": "lettuce-alpha-0.png",
+      "sha256": "33d313fdcb9057cfc02f93544f7d36b1f599104150aa169266334bc947f3c596"
+    },
+    {
+      "asset": "lettuce-alpha-original",
+      "file": "lettuce-alpha-1.png",
+      "sha256": "49b8686df5746bdef9f60c13833fe1c300fcdbfd1102a2e0b982f911e136b015"
+    },
+    {
+      "asset": "tomato-original",
+      "file": "tomato-original-lod0.glb",
+      "triangles": 43950,
+      "sha256": "ae14477127baa3e941ba67c5ea4d67537ec6219346d1ef3df148e917a19624b5",
+      "source": "original stems, compound foliage, fruits, support and photo-derived leaf alpha; not a photogrammetry scan"
+    },
+    {
+      "asset": "tomato-original",
+      "file": "tomato-original-lod1.glb",
+      "triangles": 15936,
+      "sha256": "9a2e09660ab04eec8304de10adf9cc6fe4c86ca78a56dbad4ad8cc8c0bf290bf",
+      "source": "original stems, compound foliage, fruits, support and photo-derived leaf alpha; not a photogrammetry scan"
+    },
+    {
+      "asset": "tomato-original",
+      "file": "tomato-original-lod2.glb",
+      "triangles": 6048,
+      "sha256": "42267827d9cc724fdb3b6aad34bc092e246dc54343b41a7023059e7d867288d1",
+      "source": "original stems, compound foliage, fruits, support and photo-derived leaf alpha; not a photogrammetry scan"
+    },
+    {
+      "asset": "tomato-original",
+      "file": "tomato-leaf-photo.png",
+      "sha256": "b0faee84e837beeef9c4880672ecc0af899f5436131aca0af1c35001670469de"
+    },
+    {
+      "asset": "tomato-original",
+      "file": "tomato-leaf-normal.jpg",
+      "sha256": "06e128e67964cb7b0042f5af1874a241ca516414085715b88ac480000f074ac8"
+    },
+    {
+      "asset": "greenhouse-surface",
+      "file": "concrete_floor-diffuse.jpg",
+      "page": "https://polyhaven.com/a/concrete_floor",
+      "license": "CC0",
+      "authors": {
+        "eye-candy.xyz": "All"
+      },
+      "dimensions_mm": [
+        2079.9996852874756,
+        2079.9996852874756
+      ],
+      "sha256": "5e06d0fb226f671470f59bf7798954b6965c9ed56dd45084dfd012e15737e444",
+      "md5": "99b94da291a4f038fa6af93c3993cbec"
+    },
+    {
+      "asset": "greenhouse-surface",
+      "file": "concrete_floor-nor_gl.jpg",
+      "page": "https://polyhaven.com/a/concrete_floor",
+      "license": "CC0",
+      "authors": {
+        "eye-candy.xyz": "All"
+      },
+      "dimensions_mm": [
+        2079.9996852874756,
+        2079.9996852874756
+      ],
+      "sha256": "5a403c176361193b785198ab363d3dc3755773ca5b023f19e05874e50caea302",
+      "md5": "d77c5c5de3f58adcb00f93caeb4c5a73"
+    },
+    {
+      "asset": "greenhouse-surface",
+      "file": "concrete_floor-rough.jpg",
+      "page": "https://polyhaven.com/a/concrete_floor",
+      "license": "CC0",
+      "authors": {
+        "eye-candy.xyz": "All"
+      },
+      "dimensions_mm": [
+        2079.9996852874756,
+        2079.9996852874756
+      ],
+      "sha256": "342110e685c07af2c56194662a796b2ab4f2a4d992a9745b8fc55943414faead",
+      "md5": "5d9bd1bfd18e5d32a3217e8275dd8271"
+    },
+    {
+      "asset": "greenhouse-surface",
+      "file": "concrete_floor-ao.jpg",
+      "page": "https://polyhaven.com/a/concrete_floor",
+      "license": "CC0",
+      "authors": {
+        "eye-candy.xyz": "All"
+      },
+      "dimensions_mm": [
+        2079.9996852874756,
+        2079.9996852874756
+      ],
+      "sha256": "32339d9afebaeaf559f71b4e27f939a9b8c0c664f2c83b3d6f6452b1f3b73085",
+      "md5": "54df2ef4c7ee59ee48c3b8892d189201"
+    },
+    {
+      "asset": "greenhouse-surface",
+      "file": "gravel_ground_01-diffuse.jpg",
+      "page": "https://polyhaven.com/a/gravel_ground_01",
+      "license": "CC0",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "dimensions_mm": [
+        3000,
+        3000
+      ],
+      "sha256": "c3a12b0e3a9399913158dd5cfa1d67ede066970acd1f99e5b89969ac13f89089",
+      "md5": "ee99ef89fb50cfeb198db369bb7151f0"
+    },
+    {
+      "asset": "greenhouse-surface",
+      "file": "gravel_ground_01-nor_gl.jpg",
+      "page": "https://polyhaven.com/a/gravel_ground_01",
+      "license": "CC0",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "dimensions_mm": [
+        3000,
+        3000
+      ],
+      "sha256": "3a832b27276d1457031b164147434558bd245469dc27fd1ff6ae075bde0b12b2",
+      "md5": "8a54072ce38665da29081d57dc10cb69"
+    },
+    {
+      "asset": "greenhouse-surface",
+      "file": "gravel_ground_01-rough.jpg",
+      "page": "https://polyhaven.com/a/gravel_ground_01",
+      "license": "CC0",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "dimensions_mm": [
+        3000,
+        3000
+      ],
+      "sha256": "49030879da62c9fe5def030e33be2262c8b68c7c50cd189c4bab0f16c229e410",
+      "md5": "65bfe11a3fa71c9ac3f07ca09a4dbd88"
+    },
+    {
+      "asset": "greenhouse-surface",
+      "file": "gravel_ground_01-ao.jpg",
+      "page": "https://polyhaven.com/a/gravel_ground_01",
+      "license": "CC0",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "dimensions_mm": [
+        3000,
+        3000
+      ],
+      "sha256": "2543dde6b705bfd45b897a4ba644587f6d91ae0e621a65ce009053aa053a76eb",
+      "md5": "4076ee7c1a7c55c5a4281b369a1b32b3"
+    },
+    {
+      "asset": "greenhouse-surface",
+      "file": "concrete-neutral.jpg",
+      "sha256": "afc7aa6cc00a4fd9f1dd6d7dce44718c9c68f5d94b14441abc9b119b09abc30e",
+      "source": "concrete_floor-diffuse.jpg",
+      "derivative": "desaturation to neutral grey; source CC0"
+    }
+  ],
+  "review": "candidate only; original leaf photo warp and tevy CC0 objects separately reviewed before integration"
+}

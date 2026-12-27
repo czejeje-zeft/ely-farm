@@ -1,0 +1,434 @@
+{
+	"lettuce-0-far-macro.png": {
+		"bounds_m": [
+			0.348899245262146,
+			0.180770233273506,
+			0.357123136520386
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 2740.0,
+		"triangle_source": 910.0,
+		"width": 900.0
+	},
+	"lettuce-0-far-three-quarter.png": {
+		"bounds_m": [
+			0.348899245262146,
+			0.180770233273506,
+			0.357123136520386
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 2740.0,
+		"triangle_source": 910.0,
+		"width": 900.0
+	},
+	"lettuce-0-mid-macro.png": {
+		"bounds_m": [
+			0.39617532491684,
+			0.181169986724854,
+			0.368510723114014
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 12106.0,
+		"triangle_source": 4032.0,
+		"width": 900.0
+	},
+	"lettuce-0-mid-three-quarter.png": {
+		"bounds_m": [
+			0.39617532491684,
+			0.181169986724854,
+			0.368510723114014
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 12106.0,
+		"triangle_source": 4032.0,
+		"width": 900.0
+	},
+	"lettuce-0-near-macro.png": {
+		"bounds_m": [
+			0.400404930114746,
+			0.18176494538784,
+			0.394179970026016
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 47530.0,
+		"triangle_source": 15840.0,
+		"width": 900.0
+	},
+	"lettuce-0-near-three-quarter.png": {
+		"bounds_m": [
+			0.400404930114746,
+			0.18176494538784,
+			0.394179970026016
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 47530.0,
+		"triangle_source": 15840.0,
+		"width": 900.0
+	},
+	"lettuce-1-far-macro.png": {
+		"bounds_m": [
+			0.352071285247803,
+			0.181175515055656,
+			0.370822310447693
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 2740.0,
+		"triangle_source": 910.0,
+		"width": 900.0
+	},
+	"lettuce-1-far-three-quarter.png": {
+		"bounds_m": [
+			0.352071285247803,
+			0.181175515055656,
+			0.370822310447693
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 2740.0,
+		"triangle_source": 910.0,
+		"width": 900.0
+	},
+	"lettuce-1-mid-macro.png": {
+		"bounds_m": [
+			0.397805154323578,
+			0.181176155805588,
+			0.360016822814941
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 12106.0,
+		"triangle_source": 4032.0,
+		"width": 900.0
+	},
+	"lettuce-1-mid-three-quarter.png": {
+		"bounds_m": [
+			0.397805154323578,
+			0.181176155805588,
+			0.360016822814941
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 12106.0,
+		"triangle_source": 4032.0,
+		"width": 900.0
+	},
+	"lettuce-1-near-macro.png": {
+		"bounds_m": [
+			0.398397386074066,
+			0.181291446089745,
+			0.376355051994324
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 47530.0,
+		"triangle_source": 15840.0,
+		"width": 900.0
+	},
+	"lettuce-1-near-three-quarter.png": {
+		"bounds_m": [
+			0.398397386074066,
+			0.181291446089745,
+			0.376355051994324
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 47530.0,
+		"triangle_source": 15840.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-0-far-macro.png": {
+		"bounds_m": [
+			0.447419166564941,
+			0.193787276744843,
+			0.459851861000061
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 2506.0,
+		"triangle_source": 624.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-0-far-three-quarter.png": {
+		"bounds_m": [
+			0.447419166564941,
+			0.193787276744843,
+			0.459851861000061
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 1882.0,
+		"triangle_source": 624.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-0-mid-macro.png": {
+		"bounds_m": [
+			0.45879277586937,
+			0.20222595334053,
+			0.420595616102219
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 10378.0,
+		"triangle_source": 2592.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-0-mid-three-quarter.png": {
+		"bounds_m": [
+			0.45879277586937,
+			0.20222595334053,
+			0.420595616102219
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 7786.0,
+		"triangle_source": 2592.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-0-near-macro.png": {
+		"bounds_m": [
+			0.463192820549011,
+			0.202020868659019,
+			0.442360043525696
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 44170.0,
+		"triangle_source": 11040.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-0-near-three-quarter.png": {
+		"bounds_m": [
+			0.463192820549011,
+			0.202020868659019,
+			0.442360043525696
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 33130.0,
+		"triangle_source": 11040.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-1-far-macro.png": {
+		"bounds_m": [
+			0.43902862071991,
+			0.200629666447639,
+			0.441203027963638
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 2506.0,
+		"triangle_source": 624.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-1-far-three-quarter.png": {
+		"bounds_m": [
+			0.43902862071991,
+			0.200629666447639,
+			0.441203027963638
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 1882.0,
+		"triangle_source": 624.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-1-mid-macro.png": {
+		"bounds_m": [
+			0.46879255771637,
+			0.201822429895401,
+			0.41928493976593
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 10378.0,
+		"triangle_source": 2592.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-1-mid-three-quarter.png": {
+		"bounds_m": [
+			0.46879255771637,
+			0.201822429895401,
+			0.41928493976593
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 7786.0,
+		"triangle_source": 2592.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-1-near-macro.png": {
+		"bounds_m": [
+			0.4593585729599,
+			0.200668856501579,
+			0.435025542974472
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 44170.0,
+		"triangle_source": 11040.0,
+		"width": 900.0
+	},
+	"lettuce-alpha-1-near-three-quarter.png": {
+		"bounds_m": [
+			0.4593585729599,
+			0.200668856501579,
+			0.435025542974472
+		],
+		"height": 670.0,
+		"materials": 1.0,
+		"native_rendered_primitives": 33130.0,
+		"triangle_source": 11040.0,
+		"width": 900.0
+	},
+	"tomato-caged-lod0-macro.png": {
+		"bounds_m": [
+			1.0264790058136,
+			1.21358966827393,
+			1.12203431129456
+		],
+		"height": 670.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 66710.0,
+		"triangle_source": 13340.0,
+		"width": 900.0
+	},
+	"tomato-caged-lod0-three-quarter.png": {
+		"bounds_m": [
+			1.0264790058136,
+			1.21358966827393,
+			1.12203431129456
+		],
+		"height": 670.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 40030.0,
+		"triangle_source": 13340.0,
+		"width": 900.0
+	},
+	"tomato-caged-lod1-macro.png": {
+		"bounds_m": [
+			1.0264790058136,
+			1.21358966827393,
+			1.12203431129456
+		],
+		"height": 670.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 32290.0,
+		"triangle_source": 6456.0,
+		"width": 900.0
+	},
+	"tomato-caged-lod1-three-quarter.png": {
+		"bounds_m": [
+			1.0264790058136,
+			1.21358966827393,
+			1.12203431129456
+		],
+		"height": 670.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 19378.0,
+		"triangle_source": 6456.0,
+		"width": 900.0
+	},
+	"tomato-caged-lod2-macro.png": {
+		"bounds_m": [
+			1.13959753513336,
+			1.17815899848938,
+			1.25850796699524
+		],
+		"height": 670.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 12570.0,
+		"triangle_source": 2512.0,
+		"width": 900.0
+	},
+	"tomato-caged-lod2-three-quarter.png": {
+		"bounds_m": [
+			1.13959753513336,
+			1.17815899848938,
+			1.25850796699524
+		],
+		"height": 670.0,
+		"materials": 2.0,
+		"native_rendered_primitives": 7546.0,
+		"triangle_source": 2512.0,
+		"width": 900.0
+	},
+	"tomato-original-lod0-macro.png": {
+		"bounds_m": [
+			1.05315375328064,
+			1.64116907119751,
+			1.08193159103394
+		],
+		"height": 670,
+		"materials": 4,
+		"native_rendered_primitives": 175810,
+		"triangle_source": 43950.0,
+		"width": 900
+	},
+	"tomato-original-lod0-three-quarter.png": {
+		"bounds_m": [
+			1.05315375328064,
+			1.64116907119751,
+			1.08193159103394
+		],
+		"height": 670,
+		"materials": 4,
+		"native_rendered_primitives": 70772,
+		"triangle_source": 43950.0,
+		"width": 900
+	},
+	"tomato-original-lod1-macro.png": {
+		"bounds_m": [
+			1.05315375328064,
+			1.64098262786865,
+			1.08193159103394
+		],
+		"height": 670,
+		"materials": 4,
+		"native_rendered_primitives": 63754,
+		"triangle_source": 15936.0,
+		"width": 900
+	},
+	"tomato-original-lod1-three-quarter.png": {
+		"bounds_m": [
+			1.05315375328064,
+			1.64098262786865,
+			1.08193159103394
+		],
+		"height": 670,
+		"materials": 4,
+		"native_rendered_primitives": 31880,
+		"triangle_source": 15936.0,
+		"width": 900
+	},
+	"tomato-original-lod2-macro.png": {
+		"bounds_m": [
+			1.09406614303589,
+			1.64116907119751,
+			1.05224967002869
+		],
+		"height": 670,
+		"materials": 4,
+		"native_rendered_primitives": 24202,
+		"triangle_source": 6048.0,
+		"width": 900
+	},
+	"tomato-original-lod2-three-quarter.png": {
+		"bounds_m": [
+			1.09406614303589,
+			1.64116907119751,
+			1.05224967002869
+		],
+		"height": 670,
+		"materials": 4,
+		"native_rendered_primitives": 12104,
+		"triangle_source": 6048.0,
+		"width": 900
+	}
+}

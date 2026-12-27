@@ -1,0 +1,25 @@
+{
+	"button_real_input": true,
+	"metrics": {
+		"wide-hud": {
+			"fps_mean": 40.2735018257321,
+			"height": 576,
+			"triangles_rendered": 375134,
+			"width": 1280
+		},
+		"wide-hud-before": {
+			"fps_mean": 40.7360091610758,
+			"height": 576,
+			"triangles_rendered": 375138,
+			"width": 1280
+		},
+		"wide-pause": {
+			"fps_mean": 40.4515744089856,
+			"height": 576,
+			"triangles_rendered": 375406,
+			"width": 1280
+		}
+	},
+	"pause_freezes_irrigation": true,
+	"viewport_aspect": "wide desktop proxy, not Android device"
+}
