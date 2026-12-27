@@ -1,0 +1,419 @@
+[
+	{
+		"asset_credit": "\"Flagship Luxury Saloon\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+		"file": "flagship-luxury-saloon.glb",
+		"images": [
+			"flagship-luxury-saloon-front-quarter.png",
+			"flagship-luxury-saloon-rear-quarter.png",
+			"flagship-luxury-saloon-profile.png",
+			"flagship-luxury-saloon-detail.png",
+			"flagship-luxury-saloon-open-hinges.png"
+		],
+		"imported_animations": [],
+		"lean_animation_pose": false,
+		"native_rendered": true,
+		"qualification": "individual visual review pending; animation specimen only, no real driving dynamics",
+		"source_dimensions_m": [
+			2.30399894714355,
+			5.46259784698486,
+			1.64051580429077
+		],
+		"source_scale_preserved": true,
+		"source_scenes": [
+			"Flagship Luxury Saloon",
+			"LOD1",
+			"LOD2",
+			"Collision"
+		],
+		"tested_hinges": {
+			"Bonnet": {
+				"axis": [
+					1.0,
+					0.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": -48.0
+			},
+			"Boot": {
+				"axis": [
+					1.0,
+					0.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": 62.0
+			},
+			"Door_FL": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": -62.0
+			},
+			"Door_FR": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": 62.0
+			},
+			"Door_RL": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": -62.0
+			},
+			"Door_RR": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": 62.0
+			}
+		}
+	},
+	{
+		"asset_credit": "\"Luxury Seven-Seat SUV\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+		"file": "luxury-suv.glb",
+		"images": [
+			"luxury-suv-front-quarter.png",
+			"luxury-suv-rear-quarter.png",
+			"luxury-suv-profile.png",
+			"luxury-suv-detail.png",
+			"luxury-suv-open-hinges.png"
+		],
+		"imported_animations": [],
+		"lean_animation_pose": false,
+		"native_rendered": true,
+		"qualification": "individual visual review pending; animation specimen only, no real driving dynamics",
+		"source_dimensions_m": [
+			2.35403728485107,
+			5.16465854644775,
+			1.84827327728271
+		],
+		"source_scale_preserved": true,
+		"source_scenes": [
+			"Luxury Seven-Seat SUV",
+			"LOD1",
+			"LOD2",
+			"Collision"
+		],
+		"tested_hinges": {
+			"Bonnet": {
+				"axis": [
+					1.0,
+					0.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": -48.0
+			},
+			"Door_FL": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": -62.0
+			},
+			"Door_FR": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": 62.0
+			},
+			"Door_RL": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": -62.0
+			},
+			"Door_RR": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": 62.0
+			},
+			"Tailgate": {
+				"axis": [
+					1.0,
+					0.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": 78.0
+			}
+		}
+	},
+	{
+		"asset_credit": "\"Desert Performance Pickup\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+		"file": "desert-performance-pickup.glb",
+		"images": [
+			"desert-performance-pickup-front-quarter.png",
+			"desert-performance-pickup-rear-quarter.png",
+			"desert-performance-pickup-profile.png",
+			"desert-performance-pickup-detail.png",
+			"desert-performance-pickup-open-hinges.png"
+		],
+		"imported_animations": [],
+		"lean_animation_pose": false,
+		"native_rendered": true,
+		"qualification": "individual visual review pending; animation specimen only, no real driving dynamics",
+		"source_dimensions_m": [
+			2.2945249080658,
+			5.7177152633667,
+			2.07637453079224
+		],
+		"source_scale_preserved": true,
+		"source_scenes": [
+			"Desert Performance Pickup",
+			"LOD1",
+			"LOD2",
+			"Collision"
+		],
+		"tested_hinges": {
+			"Bonnet": {
+				"axis": [
+					1.0,
+					0.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": -48.0
+			},
+			"Door_FL": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": -62.0
+			},
+			"Door_FR": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": 62.0
+			},
+			"Door_RL": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": -62.0
+			},
+			"Door_RR": {
+				"axis": [
+					0.0,
+					1.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": 62.0
+			},
+			"Tailgate": {
+				"axis": [
+					1.0,
+					0.0,
+					0.0
+				],
+				"changed": true,
+				"degrees": -88.0
+			}
+		}
+	},
+	{
+		"asset_credit": "\"Race Sport Bike\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+		"file": "race-sport-bike.glb",
+		"images": [
+			"race-sport-bike-front-quarter.png",
+			"race-sport-bike-rear-quarter.png",
+			"race-sport-bike-profile.png",
+			"race-sport-bike-detail.png",
+			"race-sport-bike-lean-animation.png"
+		],
+		"imported_animations": [
+			"Bounce Suspension",
+			"Brake Hard",
+			"Flash Turn Signals",
+			"Lean Left and Right",
+			"Lift Off Side Stand",
+			"Lights On and Off",
+			"Put On Side Stand",
+			"Ride Forward",
+			"Start Engine",
+			"Steer Left and Right",
+			"Wheelie"
+		],
+		"lean_animation_pose": true,
+		"native_rendered": true,
+		"qualification": "individual visual review pending; animation specimen only, no real driving dynamics",
+		"source_dimensions_m": [
+			0.810000002384186,
+			2.04576516151428,
+			1.16799998283386
+		],
+		"source_scale_preserved": true,
+		"source_scenes": [
+			"Race Sport Bike",
+			"LOD1",
+			"LOD2",
+			"Collision"
+		],
+		"tested_hinges": {}
+	},
+	{
+		"asset_credit": "\"Jump Dirt Bike\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+		"file": "jump-dirt-bike.glb",
+		"images": [
+			"jump-dirt-bike-front-quarter.png",
+			"jump-dirt-bike-rear-quarter.png",
+			"jump-dirt-bike-profile.png",
+			"jump-dirt-bike-detail.png",
+			"jump-dirt-bike-lean-animation.png"
+		],
+		"imported_animations": [
+			"Bounce Suspension",
+			"Brake Hard",
+			"Jump",
+			"Kick Start",
+			"Lean Left and Right",
+			"Lift Off Side Stand",
+			"Put On Side Stand",
+			"Ride Forward",
+			"Steer Left and Right",
+			"Wheelie"
+		],
+		"lean_animation_pose": true,
+		"native_rendered": true,
+		"qualification": "individual visual review pending; animation specimen only, no real driving dynamics",
+		"source_dimensions_m": [
+			0.915997624397278,
+			2.27206969261169,
+			1.61719441413879
+		],
+		"source_scale_preserved": true,
+		"source_scenes": [
+			"Jump Dirt Bike",
+			"LOD1",
+			"LOD2",
+			"Collision"
+		],
+		"tested_hinges": {}
+	},
+	{
+		"asset_credit": "\"Grand Touring Bike\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+		"file": "grand-touring-bike.glb",
+		"images": [
+			"grand-touring-bike-front-quarter.png",
+			"grand-touring-bike-rear-quarter.png",
+			"grand-touring-bike-profile.png",
+			"grand-touring-bike-detail.png",
+			"grand-touring-bike-lean-animation.png"
+		],
+		"imported_animations": [
+			"Bounce Suspension",
+			"Brake Hard",
+			"Close Cases",
+			"Flash Turn Signals",
+			"Lean Left and Right",
+			"Lift Off Side Stand",
+			"Lights On and Off",
+			"Lower Screen",
+			"Open Cases",
+			"Put On Side Stand",
+			"Raise Screen",
+			"Ride Forward",
+			"Start Engine",
+			"Steer Left and Right"
+		],
+		"lean_animation_pose": true,
+		"native_rendered": true,
+		"qualification": "individual visual review pending; animation specimen only, no real driving dynamics",
+		"source_dimensions_m": [
+			1.07000005245209,
+			2.44025039672852,
+			1.38800001144409
+		],
+		"source_scale_preserved": true,
+		"source_scenes": [
+			"Grand Touring Bike",
+			"LOD1",
+			"LOD2",
+			"Collision"
+		],
+		"tested_hinges": {}
+	},
+	{
+		"asset_credit": "\"City Scooter\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+		"file": "city-scooter.glb",
+		"images": [
+			"city-scooter-front-quarter.png",
+			"city-scooter-rear-quarter.png",
+			"city-scooter-profile.png",
+			"city-scooter-detail.png",
+			"city-scooter-lean-animation.png"
+		],
+		"imported_animations": [
+			"Bounce Suspension",
+			"Brake Hard",
+			"Close Glove Box",
+			"Close Rear Case",
+			"Close Seat",
+			"Flash Turn Signals",
+			"Lean Left and Right",
+			"Lift Off Side Stand",
+			"Lift Seat",
+			"Lights On and Off",
+			"Open Glove Box",
+			"Open Rear Case",
+			"Put On Side Stand",
+			"Ride Forward",
+			"Start Engine",
+			"Steer Left and Right",
+			"Wheelie"
+		],
+		"lean_animation_pose": true,
+		"native_rendered": true,
+		"qualification": "individual visual review pending; animation specimen only, no real driving dynamics",
+		"source_dimensions_m": [
+			0.761275053024292,
+			2.0869345664978,
+			1.24977445602417
+		],
+		"source_scale_preserved": true,
+		"source_scenes": [
+			"City Scooter",
+			"LOD1",
+			"LOD2",
+			"Collision"
+		],
+		"tested_hinges": {}
+	}
+]

@@ -1,0 +1,430 @@
+{
+  "status": "specimens pending actual native visual review; not integrated",
+  "license": "CC BY 4.0",
+  "creator": "vinish.dev",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "entries": [
+    {
+      "file": "flagship-luxury-saloon.glb",
+      "source_page": "https://vinish.dev/free-3d-models/premium-vehicles",
+      "source_url": "https://vinish-characters.pages.dev/premium-vehicles/flagship-luxury-saloon.glb",
+      "license": "CC BY 4.0",
+      "credit": "Flagship Luxury Saloon by vinish.dev (https://vinish.dev/free-3d-models/premium-vehicles), CC BY 4.0",
+      "asset_copyright": "\"Flagship Luxury Saloon\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+      "sha256": "b26332322d32b570dee152165ac3c25f293bd4a8d4c72fedd4c71b35bffef9ec",
+      "bytes": 10088444,
+      "triangles_all_scenes": 224136,
+      "scenes": [
+        "Flagship Luxury Saloon",
+        "LOD1",
+        "LOD2",
+        "Collision"
+      ],
+      "nodes": 42,
+      "wheel_nodes": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR",
+        "Steering_Wheel",
+        "COL_Wheel_FL",
+        "COL_Wheel_FR",
+        "COL_Wheel_RL",
+        "COL_Wheel_RR"
+      ],
+      "door_nodes": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR"
+      ],
+      "animations": [],
+      "hinges": {
+        "Door_FL": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": -62
+        },
+        "Door_FR": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": 62
+        },
+        "Door_RL": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": -62
+        },
+        "Door_RR": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": 62
+        },
+        "Bonnet": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "deg": -48
+        },
+        "Boot": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "deg": 62
+        }
+      }
+    },
+    {
+      "file": "luxury-suv.glb",
+      "source_page": "https://vinish.dev/free-3d-models/premium-vehicles",
+      "source_url": "https://vinish-characters.pages.dev/premium-vehicles/luxury-suv.glb",
+      "license": "CC BY 4.0",
+      "credit": "Luxury Seven-Seat SUV by vinish.dev (https://vinish.dev/free-3d-models/premium-vehicles), CC BY 4.0",
+      "asset_copyright": "\"Luxury Seven-Seat SUV\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+      "sha256": "63835a530d919ccc93b93c9f32143fc2f25506186eb8026f4fdf4dfaae8b51b4",
+      "bytes": 10526816,
+      "triangles_all_scenes": 233801,
+      "scenes": [
+        "Luxury Seven-Seat SUV",
+        "LOD1",
+        "LOD2",
+        "Collision"
+      ],
+      "nodes": 42,
+      "wheel_nodes": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR",
+        "Steering_Wheel",
+        "COL_Wheel_FL",
+        "COL_Wheel_FR",
+        "COL_Wheel_RL",
+        "COL_Wheel_RR"
+      ],
+      "door_nodes": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR"
+      ],
+      "animations": [],
+      "hinges": {
+        "Door_FL": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": -62
+        },
+        "Door_FR": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": 62
+        },
+        "Door_RL": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": -62
+        },
+        "Door_RR": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": 62
+        },
+        "Bonnet": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "deg": -48
+        },
+        "Tailgate": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "deg": 78
+        }
+      }
+    },
+    {
+      "file": "desert-performance-pickup.glb",
+      "source_page": "https://vinish.dev/free-3d-models/premium-vehicles",
+      "source_url": "https://vinish-characters.pages.dev/premium-vehicles/desert-performance-pickup.glb",
+      "license": "CC BY 4.0",
+      "credit": "Desert Performance Pickup by vinish.dev (https://vinish.dev/free-3d-models/premium-vehicles), CC BY 4.0",
+      "asset_copyright": "\"Desert Performance Pickup\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+      "sha256": "c4f51b49fe73b6f5c3ef39bdc8531cb344c9e8239831e03c9ce14e1af1054812",
+      "bytes": 10502300,
+      "triangles_all_scenes": 223688,
+      "scenes": [
+        "Desert Performance Pickup",
+        "LOD1",
+        "LOD2",
+        "Collision"
+      ],
+      "nodes": 42,
+      "wheel_nodes": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR",
+        "Steering_Wheel",
+        "COL_Wheel_FL",
+        "COL_Wheel_FR",
+        "COL_Wheel_RL",
+        "COL_Wheel_RR"
+      ],
+      "door_nodes": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR"
+      ],
+      "animations": [],
+      "hinges": {
+        "Door_FL": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": -62
+        },
+        "Door_FR": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": 62
+        },
+        "Door_RL": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": -62
+        },
+        "Door_RR": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "deg": 62
+        },
+        "Bonnet": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "deg": -48
+        },
+        "Tailgate": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "deg": -88
+        }
+      }
+    },
+    {
+      "file": "race-sport-bike.glb",
+      "source_page": "https://vinish.dev/free-3d-models/premium-motorcycles",
+      "source_url": "https://vinish-characters.pages.dev/premium-motorcycles/race-sport-bike.glb",
+      "license": "CC BY 4.0",
+      "credit": "Race Sport Bike by vinish.dev (https://vinish.dev/free-3d-models/premium-motorcycles), CC BY 4.0",
+      "asset_copyright": "\"Race Sport Bike\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+      "sha256": "78d806e0011f20ed80ecb47bd9dcfd298dd060a1d817ed9f62aaa9dc69ddcbde",
+      "bytes": 5993788,
+      "triangles_all_scenes": 135091,
+      "scenes": [
+        "Race Sport Bike",
+        "LOD1",
+        "LOD2",
+        "Collision"
+      ],
+      "nodes": 66,
+      "wheel_nodes": [
+        "Wheel_Rear",
+        "Wheel_Front",
+        "COL_Wheel_Rear",
+        "COL_Wheel_Front"
+      ],
+      "door_nodes": [],
+      "animations": [
+        "Ride Forward",
+        "Lean Left and Right",
+        "Steer Left and Right",
+        "Bounce Suspension",
+        "Wheelie",
+        "Brake Hard",
+        "Put On Side Stand",
+        "Lift Off Side Stand",
+        "Start Engine",
+        "Flash Turn Signals",
+        "Lights On and Off"
+      ],
+      "hinges": {}
+    },
+    {
+      "file": "jump-dirt-bike.glb",
+      "source_page": "https://vinish.dev/free-3d-models/premium-motorcycles",
+      "source_url": "https://vinish-characters.pages.dev/premium-motorcycles/jump-dirt-bike.glb",
+      "license": "CC BY 4.0",
+      "credit": "Jump Dirt Bike by vinish.dev (https://vinish.dev/free-3d-models/premium-motorcycles), CC BY 4.0",
+      "asset_copyright": "\"Jump Dirt Bike\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+      "sha256": "0e440c833d8ac4376e2974a9d4deb1a09b7064e4525dd7e41d9154650a46d359",
+      "bytes": 5037328,
+      "triangles_all_scenes": 116649,
+      "scenes": [
+        "Jump Dirt Bike",
+        "LOD1",
+        "LOD2",
+        "Collision"
+      ],
+      "nodes": 51,
+      "wheel_nodes": [
+        "Wheel_Rear",
+        "Wheel_Front",
+        "COL_Wheel_Rear",
+        "COL_Wheel_Front"
+      ],
+      "door_nodes": [],
+      "animations": [
+        "Ride Forward",
+        "Lean Left and Right",
+        "Steer Left and Right",
+        "Bounce Suspension",
+        "Wheelie",
+        "Brake Hard",
+        "Put On Side Stand",
+        "Lift Off Side Stand",
+        "Jump",
+        "Kick Start"
+      ],
+      "hinges": {}
+    },
+    {
+      "file": "grand-touring-bike.glb",
+      "source_page": "https://vinish.dev/free-3d-models/premium-motorcycles",
+      "source_url": "https://vinish-characters.pages.dev/premium-motorcycles/grand-touring-bike.glb",
+      "license": "CC BY 4.0",
+      "credit": "Grand Touring Bike by vinish.dev (https://vinish.dev/free-3d-models/premium-motorcycles), CC BY 4.0",
+      "asset_copyright": "\"Grand Touring Bike\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+      "sha256": "223b7b3278964cb9a401af0b854ef6703588ebdf4aecacaf1916e923b6c24393",
+      "bytes": 5614464,
+      "triangles_all_scenes": 136741,
+      "scenes": [
+        "Grand Touring Bike",
+        "LOD1",
+        "LOD2",
+        "Collision"
+      ],
+      "nodes": 84,
+      "wheel_nodes": [
+        "Wheel_Rear",
+        "Wheel_Front",
+        "COL_Wheel_Rear",
+        "COL_Wheel_Front"
+      ],
+      "door_nodes": [],
+      "animations": [
+        "Ride Forward",
+        "Lean Left and Right",
+        "Steer Left and Right",
+        "Bounce Suspension",
+        "Brake Hard",
+        "Put On Side Stand",
+        "Lift Off Side Stand",
+        "Start Engine",
+        "Flash Turn Signals",
+        "Lights On and Off",
+        "Open Cases",
+        "Close Cases",
+        "Raise Screen",
+        "Lower Screen"
+      ],
+      "hinges": {}
+    },
+    {
+      "file": "city-scooter.glb",
+      "source_page": "https://vinish.dev/free-3d-models/premium-motorcycles",
+      "source_url": "https://vinish-characters.pages.dev/premium-motorcycles/city-scooter.glb",
+      "license": "CC BY 4.0",
+      "credit": "City Scooter by vinish.dev (https://vinish.dev/free-3d-models/premium-motorcycles), CC BY 4.0",
+      "asset_copyright": "\"City Scooter\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+      "sha256": "046a4d7a95434069bc0f53e7f5d29902077d50b67bcfc4eafe1ac1f718e2fef8",
+      "bytes": 4046336,
+      "triangles_all_scenes": 99823,
+      "scenes": [
+        "City Scooter",
+        "LOD1",
+        "LOD2",
+        "Collision"
+      ],
+      "nodes": 90,
+      "wheel_nodes": [
+        "Wheel_Rear",
+        "Wheel_Front",
+        "COL_Wheel_Rear",
+        "COL_Wheel_Front"
+      ],
+      "door_nodes": [],
+      "animations": [
+        "Ride Forward",
+        "Lean Left and Right",
+        "Steer Left and Right",
+        "Bounce Suspension",
+        "Wheelie",
+        "Brake Hard",
+        "Put On Side Stand",
+        "Lift Off Side Stand",
+        "Start Engine",
+        "Flash Turn Signals",
+        "Lights On and Off",
+        "Lift Seat",
+        "Close Seat",
+        "Open Glove Box",
+        "Close Glove Box",
+        "Open Rear Case",
+        "Close Rear Case"
+      ],
+      "hinges": {}
+    }
+  ]
+}

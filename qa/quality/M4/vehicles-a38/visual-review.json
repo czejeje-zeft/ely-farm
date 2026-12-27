@@ -1,0 +1,85 @@
+{
+  "source": "Vinish.Dev; CC BY 4.0, original models, no external account needed",
+  "actual_engine": "Godot desktop Compatibility",
+  "visual_gate": 8,
+  "status": "FAIL",
+  "interim_six_candidates": true,
+  "review": [
+    {
+      "file": "flagship-luxury-saloon.glb",
+      "visual_self_review_0_10": 6.8,
+      "hyperreal_acceptance": "FAIL",
+      "interim_candidate": true,
+      "reason": "Well-separated hood/doors and detailed cabin and wheels; windshield and chrome overly clean, white roof highly bright, paint needs environment reflections. Suitable interim candidate.",
+      "actual_contact_sheet": "native/flagship-luxury-saloon-contact.jpg",
+      "actual_hinges": 6,
+      "source_bike_pose_test": false
+    },
+    {
+      "file": "luxury-suv.glb",
+      "visual_self_review_0_10": 6.8,
+      "hyperreal_acceptance": "FAIL",
+      "interim_candidate": true,
+      "reason": "Coherent body, visible seats and opening panels, credible SUV silhouette. Simplified lamps and window/paint response; depth and cabin textures need work. Interim family SUV.",
+      "actual_contact_sheet": "native/luxury-suv-contact.jpg",
+      "actual_hinges": 6,
+      "source_bike_pose_test": false
+    },
+    {
+      "file": "desert-performance-pickup.glb",
+      "visual_self_review_0_10": 7.0,
+      "hyperreal_acceptance": "FAIL",
+      "interim_candidate": true,
+      "reason": "Credible pickup off-road silhouette, spare, rack, real tread, engine and open panels. Uniform paint, simplified textures. Interim off-road candidate; not a Jeep.",
+      "actual_contact_sheet": "native/desert-performance-pickup-contact.jpg",
+      "actual_hinges": 6,
+      "source_bike_pose_test": false
+    },
+    {
+      "file": "race-sport-bike.glb",
+      "visual_self_review_0_10": 6.4,
+      "hyperreal_acceptance": "FAIL",
+      "interim_candidate": true,
+      "reason": "Clearly modeled frame, tires and bodywork, working imported lean. Saturated finish; brake and engine detail simplified, seat/rear wheel stylized.",
+      "actual_contact_sheet": "native/race-sport-bike-contact.jpg",
+      "actual_hinges": 0,
+      "source_bike_pose_test": true
+    },
+    {
+      "file": "jump-dirt-bike.glb",
+      "visual_self_review_0_10": 6.7,
+      "hyperreal_acceptance": "FAIL",
+      "interim_candidate": true,
+      "reason": "Knobby tires, spokes, suspension and exhaust distinct; flat color blocks/bright plastics and large mirror parts. Correct category, improve materials.",
+      "actual_contact_sheet": "native/jump-dirt-bike-contact.jpg",
+      "actual_hinges": 0,
+      "source_bike_pose_test": true
+    },
+    {
+      "file": "grand-touring-bike.glb",
+      "visual_self_review_0_10": 6.5,
+      "hyperreal_acceptance": "FAIL",
+      "interim_candidate": true,
+      "reason": "Storage, touring windshield, engine and seating readable; simplified chrome and oversized shapes. Correct category, source candidate only.",
+      "actual_contact_sheet": "native/grand-touring-bike-contact.jpg",
+      "actual_hinges": 0,
+      "source_bike_pose_test": true
+    },
+    {
+      "file": "city-scooter.glb",
+      "visual_self_review_0_10": 5.4,
+      "hyperreal_acceptance": "FAIL",
+      "interim_candidate": false,
+      "reason": "Coherent retro scooter with actual pose, but not a modern Vario-type scooter; reject this category fit. No inaccurate branding.",
+      "actual_contact_sheet": "native/city-scooter-contact.jpg",
+      "actual_hinges": 0,
+      "source_bike_pose_test": true
+    }
+  ],
+  "not_tested": [
+    "real vehicle control",
+    "garage integration",
+    "physical Android",
+    "LOD transition and budgets"
+  ]
+}

@@ -636,3 +636,13 @@ if (vehicles_a34/'manifest.json').exists():
         src=vehicles_a34/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
         copy_changed(src,target/src.name)
     copy_changed(vehicles_a34/'manifest.json',target/'manifest.json')
+
+# A38 premium CC-BY native vehicle specimens; retain attribution.
+premium38=root/'assets/source-premium-vehicles-a38'
+if (premium38/'manifest.json').exists():
+    info=json.loads((premium38/'manifest.json').read_text(encoding='utf-8'))
+    target=out/'vehicles-a38';target.mkdir(exist_ok=True)
+    for item in info['entries']:
+        src=premium38/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        copy_changed(src,target/src.name)
+    copy_changed(premium38/'manifest.json',target/'manifest.json')
