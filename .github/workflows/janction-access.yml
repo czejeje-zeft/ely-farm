@@ -1,0 +1,74 @@
+name: Test JANCTION free GPU
+on:
+  push:
+    paths:
+      - '.github/workflows/janction-access.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Request one free public sample preview
+        run: |
+          mkdir -p gpu-probe
+          python3 - <<'PY'
+          import json, time, urllib.request, urllib.error
+          from pathlib import Path
+          BASE="https://render.janction.jp"
+          p=Path("gpu-probe")
+          def request(path,body=None,key=None):
+              h={"Accept":"application/json"}
+              if body is not None:h["Content-Type"]="application/json"
+              if key:h["X-API-Key"]=key
+              req=urllib.request.Request(BASE+path,data=json.dumps(body).encode() if body is not None else None,headers=h)
+              with urllib.request.urlopen(req,timeout=80) as r:
+                  return json.load(r)
+          report={"provider":"JANCTION Render","trial":"one no-key free preview, provider-owned public cube sample; no project files, no payment","result":"pending"}
+          try:
+              response=request("/v1/try",{"scene_url":BASE+"/samples/cube_scene.py","frames":[1],"width":640,"height":360,"samples":16,"engine":"cycles"})
+              # Never log response bodies, temporary API keys or signed download URLs.
+              key=response.get("api_key") or response.get("key")
+              job=response.get("job") or response
+              jid=job.get("job_id") or response.get("job_id") or job.get("id")
+              report.update({"api_connected":True,"key_issued":bool(key),"job_id_present":bool(jid),"response_fields":list(response.keys())})
+              if key and jid:
+                  for _ in range(24):
+                      job=request("/v1/jobs/"+jid,key=key)
+                      status=job.get("status")
+                      if status in {"succeeded","completed","done","success","failed","error","cancelled","canceled"}:break
+                      time.sleep(5)
+              status=job.get("status") or response.get("status")
+              artifacts=job.get("artifacts") or response.get("artifacts") or []
+              if isinstance(artifacts,dict): artifacts=[{"name":n,**(v if isinstance(v,dict) else {})} for n,v in artifacts.items()]
+              names=[]
+              for a in artifacts:
+                  n=a.get("name") or a.get("filename") if isinstance(a,dict) else str(a)
+                  if n and n.endswith((".png",".jpg",".jpeg",".webp")) and "/" not in n:
+                      names.append(n)
+                      if key and jid:
+                          req=urllib.request.Request(BASE+"/v1/jobs/"+jid+"/artifacts/"+urllib.parse.quote(n),headers={"X-API-Key":key})
+                          try:
+                              with urllib.request.urlopen(req,timeout=40) as f:
+                                  data=f.read()
+                                  if data[:8]==b"\x89PNG\r\n\x1a\n" or data[:2]==b"\xff\xd8" or data[:4]==b"RIFF":
+                                      (p/n).write_bytes(data)
+                          except Exception: pass
+              report.update({"status":status,"artifact_names":names,"downloaded_image":any(x.suffix.lower() in {".png",".jpg",".jpeg",".webp"} for x in p.iterdir())})
+              report["result"]="render_completed" if status in {"succeeded","completed","done","success"} or report["downloaded_image"] else "connected_render_unverified"
+          except urllib.error.HTTPError as e:
+              report.update({"result":"http_error","http_status":e.code})
+          except Exception as e:
+              # Exception type only: request URLs / credentials are not written.
+              report.update({"result":"error","error_type":type(e).__name__})
+          finally:
+              (p/"status.json").write_text(json.dumps(report,indent=2))
+              print(json.dumps(report,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: janction-free-probe
+          path: gpu-probe/
+          retention-days: 3
