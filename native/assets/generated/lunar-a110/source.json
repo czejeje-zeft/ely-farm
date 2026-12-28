@@ -1,0 +1,9 @@
+{
+  "agency": "NASA Scientific Visualization Studio / LRO/LROC camera team",
+  "source": "https://science.nasa.gov/svs/cgi-moon-kit/",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a004700/a004720/lroc_color_2k.jpg?w=1024&h=512&fit=clip",
+  "sha256": "9e011666e0498e712ee82d62bfb98222821daf1905c7feb6dc7f9f1f6a1f61f7",
+  "bytes": 90517,
+  "mapping": "equirectangular centered 0 deg longitude; no baked shadow, 2025 visual color map",
+  "credits": "Ernie Wright / NASA SVS, NASA LRO / Arizona State University LROC team"
+}

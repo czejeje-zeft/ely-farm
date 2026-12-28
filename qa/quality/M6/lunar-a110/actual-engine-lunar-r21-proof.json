@@ -1,0 +1,444 @@
+{
+	"actual_engine_samples": 724,
+	"actual_native": true,
+	"approx_upper_limb_refraction_crossing_minutes": [
+		321,
+		1074
+	],
+	"fixtures": [
+		{
+			"actual_clipped_fraction": 0.0,
+			"actual_images": [
+				{
+					"actual_bbox_px": "(39.0, 39.0)",
+					"centroid_px": "(639.9848, 288.0347)",
+					"delta_pixel_count": 1283,
+					"expected_center_px": "(639.9999, 288.0001)",
+					"expected_full_disk_pixels": 1286.74976565036,
+					"expected_radius_px": 20.2382106781006,
+					"fov_deg": 8.0,
+					"image_size": "(1280, 576)",
+					"name": "full-night-fov8",
+					"visible": true
+				},
+				{
+					"actual_bbox_px": "(3.0, 3.0)",
+					"centroid_px": "(640.0, 288.0)",
+					"delta_pixel_count": 12,
+					"expected_center_px": "(640.0, 288.0)",
+					"expected_full_disk_pixels": 10.686270356694,
+					"expected_radius_px": 1.84432792663574,
+					"fov_deg": 75.0,
+					"image_size": "(1280, 576)",
+					"name": "full-night-fov75",
+					"visible": true
+				}
+			],
+			"actual_primary": "moon",
+			"actual_primary_energy": 0.00179811613634229,
+			"actual_render": true,
+			"actual_surface_luma_p10": 0.450178056955338,
+			"actual_surface_luma_p90": 0.693232178688049,
+			"display": {
+				"cloud_factor": 1.0,
+				"disk_visibility": 1.0,
+				"energy": 0.00179811608043053,
+				"horizon_factor": 1.0,
+				"moon_primary": true,
+				"night_factor": 1.0,
+				"note": "bounded display approximation, not measured lux or DNI",
+				"phase_factor": 0.998953378016964
+			},
+			"moon": {
+				"angular_radius_rad": 0.00491375011861824,
+				"azimuth_deg": 61.4284845994241,
+				"direction": "(0.669064, 0.647765, -0.364354)",
+				"disk_north": "(-0.08574, -0.419699, -0.903605)",
+				"distance_km": 353580.65625,
+				"elevation_deg": 40.3733156408933,
+				"illumination_fraction": 0.999476552009583,
+				"model": "truncated lunar harmonics, WGS84 topocentric parallax, airless; approximate epoch/phase, no libration/refraction/eclipse",
+				"nominal_local_unix": 1800651600.0
+			},
+			"name": "full-night",
+			"single_light": true,
+			"solar": {
+				"approximation": "NOAA fractional-year geometric solar position; no atmospheric refraction or measured DNI",
+				"azimuth_deg": 242.20690923751,
+				"calendar": {
+					"day": 22,
+					"hour": 21,
+					"minute": 0,
+					"month": 1,
+					"second": 0,
+					"weekday": 5,
+					"year": 2027
+				},
+				"day_of_year": 22,
+				"declination_deg": -19.7811935147495,
+				"elevation_deg": -42.9299368773605,
+				"elevation_rad": -0.749268746183274,
+				"equation_time_min": -10.9945912864407,
+				"geometric_above_horizon": false,
+				"hour_angle_deg": 136.50135217839,
+				"model_latitude": -0.25,
+				"model_longitude": 109.25,
+				"nominal_local_unix": 1800651600.0,
+				"sun_direction_world": "(-0.64772, -0.681104, 0.341404)",
+				"timezone_utc_hours": 7.0,
+				"true_solar_min": 1266.00540871356
+			}
+		},
+		{
+			"actual_images": [
+				{
+					"actual_bbox_px": "(34.0, 27.0)",
+					"centroid_px": "(635.4457, 295.4031)",
+					"delta_pixel_count": 516,
+					"expected_center_px": "(639.9997, 287.9998)",
+					"expected_full_disk_pixels": 1112.76948048215,
+					"expected_radius_px": 18.820348739624,
+					"fov_deg": 8.0,
+					"image_size": "(1280, 576)",
+					"name": "quarter-night-fov8",
+					"visible": true
+				}
+			],
+			"actual_primary": "moon",
+			"actual_primary_energy": 0.000391506880987436,
+			"actual_render": true,
+			"display": {
+				"cloud_factor": 1.0,
+				"disk_visibility": 1.0,
+				"energy": 0.000391506889544005,
+				"horizon_factor": 1.0,
+				"moon_primary": true,
+				"night_factor": 1.0,
+				"note": "bounded display approximation, not measured lux or DNI",
+				"phase_factor": 0.217503827524447
+			},
+			"moon": {
+				"angular_radius_rad": 0.00456957408828119,
+				"azimuth_deg": 285.513457241441,
+				"direction": "(-0.8122, 0.538055, -0.225449)",
+				"disk_north": "(-0.038714, -0.435313, -0.899446)",
+				"distance_km": 380211.8125,
+				"elevation_deg": 32.5513445090543,
+				"illumination_fraction": 0.466373056173325,
+				"model": "truncated lunar harmonics, WGS84 topocentric parallax, airless; approximate epoch/phase, no libration/refraction/eclipse",
+				"nominal_local_unix": 1800046800.0
+			},
+			"name": "quarter-night",
+			"single_light": true,
+			"solar": {
+				"approximation": "NOAA fractional-year geometric solar position; no atmospheric refraction or measured DNI",
+				"azimuth_deg": 240.134987395036,
+				"calendar": {
+					"day": 15,
+					"hour": 21,
+					"minute": 0,
+					"month": 1,
+					"second": 0,
+					"weekday": 5,
+					"year": 2027
+				},
+				"day_of_year": 15,
+				"declination_deg": -21.2055683109543,
+				"elevation_deg": -42.9145608056323,
+				"elevation_rad": -0.749000383105593,
+				"equation_time_min": -8.7623270206262,
+				"geometric_above_horizon": false,
+				"hour_angle_deg": 137.059418244843,
+				"model_latitude": -0.25,
+				"model_longitude": 109.25,
+				"nominal_local_unix": 1800046800.0,
+				"sun_direction_world": "(-0.635112, -0.680907, 0.36469)",
+				"timezone_utc_hours": 7.0,
+				"true_solar_min": 1268.23767297937
+			}
+		},
+		{
+			"actual_images": [
+				{
+					"actual_bbox_px": "(32.0, 28.0)",
+					"centroid_px": "(633.9447, 280.2086)",
+					"delta_pixel_count": 398,
+					"expected_center_px": "(640.0, 288.0003)",
+					"expected_full_disk_pixels": 1073.96178785257,
+					"expected_radius_px": 18.4892578125,
+					"fov_deg": 8.0,
+					"image_size": "(1280, 576)",
+					"name": "day-crescent-fov8",
+					"visible": true
+				}
+			],
+			"actual_primary": "sun",
+			"actual_primary_energy": 0.899999976158142,
+			"actual_render": true,
+			"display": {
+				"cloud_factor": 1.0,
+				"disk_visibility": 1.0,
+				"energy": 0.0,
+				"horizon_factor": 1.0,
+				"moon_primary": false,
+				"night_factor": 0.0,
+				"note": "bounded display approximation, not measured lux or DNI",
+				"phase_factor": 0.138431272195288
+			},
+			"moon": {
+				"angular_radius_rad": 0.00448919637654984,
+				"azimuth_deg": 247.726225591116,
+				"direction": "(-0.600347, 0.760998, 0.245899)",
+				"disk_north": "(0.148434, 0.40816, -0.900762)",
+				"distance_km": 387019.34375,
+				"elevation_deg": 49.5522331471566,
+				"illumination_fraction": 0.372063532471657,
+				"model": "truncated lunar harmonics, WGS84 topocentric parallax, airless; approximate epoch/phase, no libration/refraction/eclipse",
+				"nominal_local_unix": 1798794000.0
+			},
+			"name": "day-crescent",
+			"single_light": true,
+			"solar": {
+				"approximation": "NOAA fractional-year geometric solar position; no atmospheric refraction or measured DNI",
+				"azimuth_deg": 122.548186958132,
+				"calendar": {
+					"day": 1,
+					"hour": 9,
+					"minute": 0,
+					"month": 1,
+					"second": 0,
+					"weekday": 5,
+					"year": 2027
+				},
+				"day_of_year": 1,
+				"declination_deg": -23.0680021700367,
+				"elevation_deg": 43.7233281855332,
+				"elevation_rad": 0.763116036767592,
+				"equation_time_min": -2.8480316149111,
+				"geometric_above_horizon": true,
+				"hour_angle_deg": -41.4620079037278,
+				"model_latitude": -0.25,
+				"model_longitude": 109.25,
+				"nominal_local_unix": 1798794000.0,
+				"sun_direction_world": "(0.60918, 0.691177, 0.388811)",
+				"timezone_utc_hours": 7.0,
+				"true_solar_min": 554.151968385089
+			}
+		},
+		{
+			"actual_images": [
+				{
+					"actual_bbox_px": "none",
+					"centroid_px": "(0.0, 0.0)",
+					"delta_pixel_count": 0,
+					"expected_center_px": "(639.9999, 288.0)",
+					"expected_full_disk_pixels": 1002.54350522475,
+					"expected_radius_px": 17.8639163970947,
+					"fov_deg": 8.0,
+					"image_size": "(1280, 576)",
+					"name": "new-day-fov8",
+					"visible": false
+				}
+			],
+			"actual_primary": "sun",
+			"actual_primary_energy": 0.899999976158142,
+			"actual_render": true,
+			"display": {
+				"cloud_factor": 1.0,
+				"disk_visibility": 0.0,
+				"energy": 0.0,
+				"horizon_factor": 1.0,
+				"moon_primary": false,
+				"night_factor": 0.0,
+				"note": "bounded display approximation, not measured lux or DNI",
+				"phase_factor": 0.00000330382841084997
+			},
+			"moon": {
+				"angular_radius_rad": 0.00433735626720792,
+				"azimuth_deg": 175.680180317179,
+				"direction": "(0.031139, 0.910549, 0.412227)",
+				"disk_north": "(-0.146322, 0.412136, -0.899296)",
+				"distance_km": 400567.84375,
+				"elevation_deg": 65.5813195007148,
+				"illumination_fraction": 0.00181764364242554,
+				"model": "truncated lunar harmonics, WGS84 topocentric parallax, airless; approximate epoch/phase, no libration/refraction/eclipse",
+				"nominal_local_unix": 1799409600.0
+			},
+			"name": "new-day",
+			"single_light": true,
+			"solar": {
+				"approximation": "NOAA fractional-year geometric solar position; no atmospheric refraction or measured DNI",
+				"azimuth_deg": 186.771531214847,
+				"calendar": {
+					"day": 8,
+					"hour": 12,
+					"minute": 0,
+					"month": 1,
+					"second": 0,
+					"weekday": 5,
+					"year": 2027
+				},
+				"day_of_year": 8,
+				"declination_deg": -22.3450179781108,
+				"elevation_deg": 67.7411993734704,
+				"elevation_rad": 1.18230696831698,
+				"equation_time_min": -5.92857260495831,
+				"geometric_above_horizon": true,
+				"hour_angle_deg": 2.7678568487604,
+				"model_latitude": -0.25,
+				"model_longitude": 109.25,
+				"nominal_local_unix": 1799409600.0,
+				"sun_direction_world": "(-0.044663, 0.925482, 0.376148)",
+				"timezone_utc_hours": 7.0,
+				"true_solar_min": 731.071427395042
+			}
+		},
+		{
+			"actual_images": [
+				{
+					"actual_bbox_px": "none",
+					"centroid_px": "(0.0, 0.0)",
+					"delta_pixel_count": 0,
+					"expected_center_px": "(640.0002, 288.0001)",
+					"expected_full_disk_pixels": 0.0,
+					"expected_radius_px": 0.0,
+					"fov_deg": 8.0,
+					"image_size": "(1280, 576)",
+					"name": "below-horizon-fov8",
+					"visible": false
+				}
+			],
+			"actual_primary": "sun",
+			"actual_primary_energy": 0.899999976158142,
+			"actual_render": true,
+			"display": {
+				"cloud_factor": 1.0,
+				"disk_visibility": 0.0,
+				"energy": 0.0,
+				"horizon_factor": 0.0,
+				"moon_primary": false,
+				"night_factor": 0.0,
+				"note": "bounded display approximation, not measured lux or DNI",
+				"phase_factor": 0.853355932680778
+			},
+			"moon": {
+				"angular_radius_rad": 0.00476553142665232,
+				"azimuth_deg": 48.9593849208003,
+				"direction": "(0.522407, -0.7213, -0.454772)",
+				"disk_north": "(-0.255643, 0.376314, -0.890525)",
+				"distance_km": 364577.71875,
+				"elevation_deg": -46.1619208226397,
+				"illumination_fraction": 0.923772662878037,
+				"model": "truncated lunar harmonics, WGS84 topocentric parallax, airless; approximate epoch/phase, no libration/refraction/eclipse",
+				"nominal_local_unix": 1800446400.0
+			},
+			"name": "below-horizon",
+			"single_light": true,
+			"solar": {
+				"approximation": "NOAA fractional-year geometric solar position; no atmospheric refraction or measured DNI",
+				"azimuth_deg": 184.576104980021,
+				"calendar": {
+					"day": 20,
+					"hour": 12,
+					"minute": 0,
+					"month": 1,
+					"second": 0,
+					"weekday": 3,
+					"year": 2027
+				},
+				"day_of_year": 20,
+				"declination_deg": -20.3000573211923,
+				"elevation_deg": 69.8829531869171,
+				"elevation_rad": 1.21968762412877,
+				"equation_time_min": -10.2936459520025,
+				"geometric_above_horizon": true,
+				"hour_angle_deg": 1.6765885119994,
+				"model_latitude": -0.25,
+				"model_longitude": 109.25,
+				"nominal_local_unix": 1800446400.0,
+				"sun_direction_world": "(-0.027441, 0.938992, 0.342843)",
+				"timezone_utc_hours": 7.0,
+				"true_solar_min": 726.706354047998
+			}
+		},
+		{
+			"actual_images": [
+				{
+					"actual_bbox_px": "none",
+					"centroid_px": "(0.0, 0.0)",
+					"delta_pixel_count": 0,
+					"expected_center_px": "(639.9999, 288.0001)",
+					"expected_full_disk_pixels": 1286.74976565036,
+					"expected_radius_px": 20.2382106781006,
+					"fov_deg": 8.0,
+					"image_size": "(1280, 576)",
+					"name": "full-cloud-fov8",
+					"visible": false
+				}
+			],
+			"actual_primary": "moon",
+			"actual_primary_energy": 0.0,
+			"actual_render": true,
+			"display": {
+				"cloud_factor": 0.0,
+				"disk_visibility": 0.0,
+				"energy": 0.0,
+				"horizon_factor": 1.0,
+				"moon_primary": false,
+				"night_factor": 1.0,
+				"note": "bounded display approximation, not measured lux or DNI",
+				"phase_factor": 0.998953378016964
+			},
+			"moon": {
+				"angular_radius_rad": 0.00491375011861824,
+				"azimuth_deg": 61.4284845994241,
+				"direction": "(0.669064, 0.647765, -0.364354)",
+				"disk_north": "(-0.08574, -0.419699, -0.903605)",
+				"distance_km": 353580.65625,
+				"elevation_deg": 40.3733156408933,
+				"illumination_fraction": 0.999476552009583,
+				"model": "truncated lunar harmonics, WGS84 topocentric parallax, airless; approximate epoch/phase, no libration/refraction/eclipse",
+				"nominal_local_unix": 1800651600.0
+			},
+			"name": "full-cloud",
+			"single_light": true,
+			"solar": {
+				"approximation": "NOAA fractional-year geometric solar position; no atmospheric refraction or measured DNI",
+				"azimuth_deg": 242.20690923751,
+				"calendar": {
+					"day": 22,
+					"hour": 21,
+					"minute": 0,
+					"month": 1,
+					"second": 0,
+					"weekday": 5,
+					"year": 2027
+				},
+				"day_of_year": 22,
+				"declination_deg": -19.7811935147495,
+				"elevation_deg": -42.9299368773605,
+				"elevation_rad": -0.749268746183274,
+				"equation_time_min": -10.9945912864407,
+				"geometric_above_horizon": false,
+				"hour_angle_deg": 136.50135217839,
+				"model_latitude": -0.25,
+				"model_longitude": 109.25,
+				"nominal_local_unix": 1800651600.0,
+				"sun_direction_world": "(-0.64772, -0.681104, 0.341404)",
+				"timezone_utc_hours": 7.0,
+				"true_solar_min": 1266.00540871356
+			}
+		}
+	],
+	"max_errors": {
+		"altitude_deg": 0.0188289170372258,
+		"diam_arcsec": 0.311522703176934,
+		"direction_deg": 0.0194302489138765,
+		"phase_fraction": 0.00253101292243008
+	},
+	"single_directional_light": true,
+	"usno_reference_rise_set_wib": [
+		320,
+		1074
+	]
+}
