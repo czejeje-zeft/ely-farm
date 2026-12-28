@@ -1,0 +1,175 @@
+{
+	"actual_crossing_m": 13.0739042116329,
+	"actual_door_tests": [
+		{
+			"actual_angle": 1.08210408687592,
+			"actual_driver_door": true,
+			"id": "flagship-luxury-saloon"
+		},
+		{
+			"actual_angle": 1.08210408687592,
+			"actual_driver_door": true,
+			"id": "luxury-suv"
+		},
+		{
+			"actual_angle": 1.08210408687592,
+			"actual_driver_door": true,
+			"id": "desert-performance-pickup"
+		}
+	],
+	"actual_shutter_close_and_reopen": true,
+	"bay_models": [
+		{
+			"hinges": 6,
+			"id": "flagship-luxury-saloon",
+			"position_local": "(-4.22, 0.14, -0.22)",
+			"size_m": [
+				2.30400085449219,
+				1.64051580429077,
+				5.46260070800781
+			]
+		},
+		{
+			"hinges": 6,
+			"id": "luxury-suv",
+			"position_local": "(-0.22, 0.14, -0.22)",
+			"size_m": [
+				2.35403442382813,
+				1.84827327728271,
+				5.16465759277344
+			]
+		},
+		{
+			"hinges": 6,
+			"id": "desert-performance-pickup",
+			"position_local": "(3.55, 0.14, -0.22)",
+			"size_m": [
+				2.29452514648438,
+				2.07637476921082,
+				5.71771240234375
+			]
+		},
+		{
+			"hinges": 0,
+			"id": "race-sport-bike",
+			"position_local": "(-10.78, 0.14, 0.05)",
+			"size_m": [
+				0.80999755859375,
+				1.16800010204315,
+				2.04576110839844
+			]
+		},
+		{
+			"hinges": 0,
+			"id": "jump-dirt-bike",
+			"position_local": "(-9.43, 0.14, 0.05)",
+			"size_m": [
+				0.916000366210938,
+				1.6171942949295,
+				2.27207183837891
+			]
+		},
+		{
+			"hinges": 0,
+			"id": "grand-touring-bike",
+			"position_local": "(-8.08, 0.14, 0.05)",
+			"size_m": [
+				1.07000732421875,
+				1.38799977302551,
+				2.44024658203125
+			]
+		},
+		{
+			"hinges": 0,
+			"id": "modern-commuter",
+			"position_local": "(-6.73, 0.14, 0.05)",
+			"size_m": [
+				0.761276245117188,
+				1.24977457523346,
+				1.93793487548828
+			]
+		}
+	],
+	"canopy_m": [
+		5.4,
+		6.5
+	],
+	"garage_m": [
+		12,
+		8
+	],
+	"limitations": "Parked vehicles and source hinged panels only; private fleet driving and exact Vario replica not claimed.",
+	"rendered": true,
+	"renders": [
+		{
+			"file": "bay-1-open.png",
+			"median_fps": 15.7922996746786,
+			"native_primitives": 2341683,
+			"p95_frame_ms": 73.221,
+			"position_plan": [
+				132.0,
+				57.5086517333984
+			]
+		},
+		{
+			"file": "bay-2-open.png",
+			"median_fps": 18.7687687687688,
+			"native_primitives": 2202762,
+			"p95_frame_ms": 58.664,
+			"position_plan": [
+				135.999992370605,
+				57.5087051391602
+			]
+		},
+		{
+			"file": "bay-3-open.png",
+			"median_fps": 19.168839135102,
+			"native_primitives": 1813723,
+			"p95_frame_ms": 55.14,
+			"position_plan": [
+				139.999992370605,
+				57.5091781616211
+			]
+		},
+		{
+			"file": "flagship-luxury-saloon-door-open.png",
+			"median_fps": 29.211579470102,
+			"native_primitives": 1490497,
+			"p95_frame_ms": 37.381,
+			"position_plan": [
+				134.036178588867,
+				55.0876007080078
+			]
+		},
+		{
+			"file": "luxury-suv-door-open.png",
+			"median_fps": 23.5899129532212,
+			"native_primitives": 1857534,
+			"p95_frame_ms": 52.345,
+			"position_plan": [
+				137.982032775879,
+				54.8007888793945
+			]
+		},
+		{
+			"file": "desert-performance-pickup-door-open.png",
+			"median_fps": 14.8493533106633,
+			"native_primitives": 2094799,
+			"p95_frame_ms": 89.9,
+			"position_plan": [
+				141.569225311279,
+				55.1553344726563
+			]
+		},
+		{
+			"file": "motorcycle-canopy.png",
+			"median_fps": 17.4791561063432,
+			"native_primitives": 2328649,
+			"p95_frame_ms": 61.841,
+			"position_plan": [
+				127.25,
+				57.1500015258789
+			]
+		}
+	]
+}

@@ -1,0 +1,145 @@
+{
+	"actual_travel_m": 13.0727526815608,
+	"route": [
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				132.0,
+				59.1864929199219
+			],
+			"actual_travel_m": 0.819101788569242,
+			"error_m": 0.063507080078125,
+			"label": "garage bay approach 0",
+			"target_plan": [
+				132.0,
+				59.25
+			]
+		},
+		{
+			"actual_input_frames": 71,
+			"actual_plan": [
+				132.0,
+				57.5087051391602
+			],
+			"actual_travel_m": 1.65325876325369,
+			"error_m": 0.0587081909179688,
+			"label": "enter garage bay 0",
+			"target_plan": [
+				132.0,
+				57.4499969482422
+			]
+		},
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				136.0,
+				59.1864852905273
+			],
+			"actual_travel_m": 0.818601910024881,
+			"error_m": 0.0635147094726563,
+			"label": "garage bay approach 1",
+			"target_plan": [
+				136.0,
+				59.25
+			]
+		},
+		{
+			"actual_input_frames": 71,
+			"actual_plan": [
+				135.999992370605,
+				57.5086441040039
+			],
+			"actual_travel_m": 1.65328195504844,
+			"error_m": 0.0586471557617188,
+			"label": "enter garage bay 1",
+			"target_plan": [
+				136.0,
+				57.4499969482422
+			]
+		},
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				140.0,
+				59.186882019043
+			],
+			"actual_travel_m": 0.819271441083401,
+			"error_m": 0.0631179809570313,
+			"label": "garage bay approach 2",
+			"target_plan": [
+				140.0,
+				59.25
+			]
+		},
+		{
+			"actual_input_frames": 71,
+			"actual_plan": [
+				139.999992370605,
+				57.5090713500977
+			],
+			"actual_travel_m": 1.65336118172854,
+			"error_m": 0.0590744018554688,
+			"label": "enter garage bay 2",
+			"target_plan": [
+				140.0,
+				57.4499969482422
+			]
+		},
+		{
+			"actual_input_frames": 67,
+			"actual_plan": [
+				139.999992370605,
+				59.1296463012695
+			],
+			"actual_travel_m": 1.59638018347323,
+			"error_m": 0.0703506469726563,
+			"label": "exit pickup bay",
+			"target_plan": [
+				140.0,
+				59.1999969482422
+			]
+		},
+		{
+			"actual_input_frames": 70,
+			"actual_plan": [
+				141.691558837891,
+				59.1018142700195
+			],
+			"actual_travel_m": 1.65637765871361,
+			"error_m": 0.0734629929065704,
+			"label": "shutter close control",
+			"target_plan": [
+				141.764999389648,
+				59.0999984741211
+			]
+		},
+		{
+			"actual_input_frames": 67,
+			"actual_plan": [
+				140.078319549561,
+				59.240234375
+			],
+			"actual_travel_m": 1.58397346315905,
+			"error_m": 0.0789260342717171,
+			"label": "closed pickup bay approach",
+			"target_plan": [
+				140.0,
+				59.25
+			]
+		},
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				140.008449554443,
+				59.1833267211914
+			],
+			"actual_travel_m": 0.819144336506724,
+			"error_m": 0.0672065541148186,
+			"label": "reopen pickup bay",
+			"target_plan": [
+				140.0,
+				59.25
+			]
+		}
+	]
+}

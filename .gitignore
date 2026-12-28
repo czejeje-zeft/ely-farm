@@ -128,3 +128,7 @@ qa/quality/M1/crop-a47-impostors/*-local.txt
 qa/quality/M4/scooter-a48/**/*.png
 qa/quality/M4/scooter-a48/**/*-local.txt
 qa/quality/M4/scooter-a48/native/*.glb
+
+# A49 actual render originals and raw traces local.
+qa/quality/M3/garage-a49/**/*.png
+qa/quality/M3/garage-a49/*-local.txt
