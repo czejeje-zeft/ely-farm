@@ -1,0 +1,1255 @@
+{
+	"actual_integrated_A112_world": true,
+	"actual_same_camera_sun_and_time": true,
+	"actual_screenshots": [
+		{
+			"actual_source_sample": {
+				"calendar": {
+					"day": 25,
+					"game_seconds": 12483000,
+					"hour": 11,
+					"minute": 30,
+					"month": 5,
+					"second": 0,
+					"timezone": "WIB (UTC+7)",
+					"weekday": 2,
+					"year": 2027
+				},
+				"calendar_label": "Selasa, 25 Mei 2027 | 11:30 WIB",
+				"cloud": 0.135,
+				"cloud_cover_pct": 13.5,
+				"day": 145,
+				"daylight": 1.0,
+				"elevation": 1.20109968761638,
+				"gust_mps": 8.6,
+				"legacy_elevation": 1.49506362860703,
+				"minute": 690.0,
+				"model_grid_latitude": -0.25,
+				"model_grid_longitude": 109.25,
+				"next_source_index": 29772,
+				"next_source_local_unix": 1685016000,
+				"nominal_local_unix": 1811244600.0,
+				"pressure_hpa": 1011.6,
+				"rain": 0.0,
+				"rain_accumulated_mm": 0.0,
+				"rain_guard_used": false,
+				"rain_mm_per_game_second": 0.0,
+				"rain_mm_per_hr": 0.0,
+				"relative_humidity_pct": 63.0,
+				"replay": true,
+				"replay_policy": "ely-era5-v1",
+				"seed": 149217,
+				"solar": {
+					"approximation": "NOAA fractional-year geometric solar position; no atmospheric refraction or measured DNI",
+					"azimuth_deg": 6.20220251667202,
+					"calendar": {
+						"day": 25,
+						"hour": 11,
+						"minute": 30,
+						"month": 5,
+						"second": 0,
+						"weekday": 2,
+						"year": 2027
+					},
+					"day_of_year": 145,
+					"declination_deg": 20.8023782710958,
+					"elevation_deg": 68.8179428749004,
+					"elevation_rad": 1.20109968761638,
+					"equation_time_min": 3.42657893834154,
+					"geometric_above_horizon": true,
+					"hour_angle_deg": -2.39335526541458,
+					"model_latitude": -0.25,
+					"model_longitude": 109.25,
+					"nominal_local_unix": 1811244600.0,
+					"sun_direction_world": "(0.039038, 0.932437, -0.359218)",
+					"timezone_utc_hours": 7.0,
+					"true_solar_min": 710.426578938342
+				},
+				"solar_wm2": 794.0,
+				"source": "ECMWF ERA5 reanalysis via Open-Meteo, 2020-2024; historical replay, not a forecast",
+				"source_index": 29771,
+				"source_local_unix": 1685012400,
+				"source_year": 2023,
+				"source_year_splice": false,
+				"temperature_c": 32.5,
+				"time": "11:30",
+				"timezone": "Asia/Pontianak",
+				"twilight": 0.0,
+				"utc_offset_seconds": 25200,
+				"wetness": 0.0,
+				"wetness_is_visual_target_only": true,
+				"wind": 0.499289472897847,
+				"wind_direction_valid": true,
+				"wind_from_direction_deg": 154.507502731391,
+				"wind_speed_mps": 2.99573683738709,
+				"wind_to_east_mps": -1.28934383392334,
+				"wind_to_south_mps": -2.70407676696777
+			},
+			"actual_sun": "(0.039038, 0.932437, -0.359218)",
+			"camera": "[X: (0.928477, 0.0, -0.371391), Y: (-0.099038, 0.963789, -0.247594), Z: (0.357942, 0.266667, 0.894855), O: (-74.7, 1.76, -77.6)]",
+			"canonical_geometry": {
+				"all_flagstones": {
+					"original_stone_centers_preserved": true,
+					"physical_sloped_colliders": 19,
+					"real_stones": 19,
+					"separate_variants": [
+						{
+							"bounds": "[P: (-0.328596, -0.027, -0.628386), S: (0.657191, 0.099826, 1.214254)]",
+							"physical_closed_volume": true,
+							"triangles": 3888,
+							"variant": 0
+						},
+						{
+							"bounds": "[P: (-0.309483, -0.027, -0.647965), S: (0.642527, 0.100616, 1.319226)]",
+							"physical_closed_volume": true,
+							"triangles": 3888,
+							"variant": 1
+						},
+						{
+							"bounds": "[P: (-0.346975, -0.027, -0.570909), S: (0.69856, 0.098835, 1.232712)]",
+							"physical_closed_volume": true,
+							"triangles": 3888,
+							"variant": 2
+						},
+						{
+							"bounds": "[P: (-0.370612, -0.027, -0.613118), S: (0.704513, 0.099197, 1.221433)]",
+							"physical_closed_volume": true,
+							"triangles": 3888,
+							"variant": 3
+						}
+					]
+				},
+				"existing_garden_batch": {
+					"batched_groups": 14,
+					"instanced_originals": 31,
+					"no_geometry_removed": true,
+					"source_meshes": 83,
+					"surface_draws_after": 66,
+					"surface_draws_before": 83,
+					"tuned_leaf_materials": 5
+				},
+				"existing_lawn_sites": 1677,
+				"fixtures": 45,
+				"ground_mesh": "-9223371032235057938",
+				"house_doors": 12,
+				"house_facade": "(0.9137, 0.8824, 0.8392, 1.0)",
+				"house_windows": 17,
+				"medium_mesh": "-9223371027738764019",
+				"near_mesh": "-9223371027772318459",
+				"source_crops": 9374
+			},
+			"draws": 1513,
+			"file": "actual-eye-garden-baseline.png",
+			"median_fps": 20.6833788367668,
+			"p95_ms": 54.37,
+			"primitives": 3079716,
+			"scale": 0.800000011920929,
+			"screenshot_px": "(960, 540)"
+		},
+		{
+			"actual_source_sample": {
+				"calendar": {
+					"day": 25,
+					"game_seconds": 12483000,
+					"hour": 11,
+					"minute": 30,
+					"month": 5,
+					"second": 0,
+					"timezone": "WIB (UTC+7)",
+					"weekday": 2,
+					"year": 2027
+				},
+				"calendar_label": "Selasa, 25 Mei 2027 | 11:30 WIB",
+				"cloud": 0.135,
+				"cloud_cover_pct": 13.5,
+				"day": 145,
+				"daylight": 1.0,
+				"elevation": 1.20109968761638,
+				"gust_mps": 8.6,
+				"legacy_elevation": 1.49506362860703,
+				"minute": 690.0,
+				"model_grid_latitude": -0.25,
+				"model_grid_longitude": 109.25,
+				"next_source_index": 29772,
+				"next_source_local_unix": 1685016000,
+				"nominal_local_unix": 1811244600.0,
+				"pressure_hpa": 1011.6,
+				"rain": 0.0,
+				"rain_accumulated_mm": 0.0,
+				"rain_guard_used": false,
+				"rain_mm_per_game_second": 0.0,
+				"rain_mm_per_hr": 0.0,
+				"relative_humidity_pct": 63.0,
+				"replay": true,
+				"replay_policy": "ely-era5-v1",
+				"seed": 149217,
+				"solar": {
+					"approximation": "NOAA fractional-year geometric solar position; no atmospheric refraction or measured DNI",
+					"azimuth_deg": 6.20220251667202,
+					"calendar": {
+						"day": 25,
+						"hour": 11,
+						"minute": 30,
+						"month": 5,
+						"second": 0,
+						"weekday": 2,
+						"year": 2027
+					},
+					"day_of_year": 145,
+					"declination_deg": 20.8023782710958,
+					"elevation_deg": 68.8179428749004,
+					"elevation_rad": 1.20109968761638,
+					"equation_time_min": 3.42657893834154,
+					"geometric_above_horizon": true,
+					"hour_angle_deg": -2.39335526541458,
+					"model_latitude": -0.25,
+					"model_longitude": 109.25,
+					"nominal_local_unix": 1811244600.0,
+					"sun_direction_world": "(0.039038, 0.932437, -0.359218)",
+					"timezone_utc_hours": 7.0,
+					"true_solar_min": 710.426578938342
+				},
+				"solar_wm2": 794.0,
+				"source": "ECMWF ERA5 reanalysis via Open-Meteo, 2020-2024; historical replay, not a forecast",
+				"source_index": 29771,
+				"source_local_unix": 1685012400,
+				"source_year": 2023,
+				"source_year_splice": false,
+				"temperature_c": 32.5,
+				"time": "11:30",
+				"timezone": "Asia/Pontianak",
+				"twilight": 0.0,
+				"utc_offset_seconds": 25200,
+				"wetness": 0.0,
+				"wetness_is_visual_target_only": true,
+				"wind": 0.499289472897847,
+				"wind_direction_valid": true,
+				"wind_from_direction_deg": 154.507502731391,
+				"wind_speed_mps": 2.99573683738709,
+				"wind_to_east_mps": -1.28934383392334,
+				"wind_to_south_mps": -2.70407676696777
+			},
+			"actual_sun": "(0.039038, 0.932437, -0.359218)",
+			"camera": "[X: (0.928477, 0.0, -0.371391), Y: (-0.099038, 0.963789, -0.247594), Z: (0.357942, 0.266667, 0.894855), O: (-74.7, 1.76, -77.6)]",
+			"canonical_geometry": {
+				"all_flagstones": {
+					"original_stone_centers_preserved": true,
+					"physical_sloped_colliders": 19,
+					"real_stones": 19,
+					"separate_variants": [
+						{
+							"bounds": "[P: (-0.328596, -0.027, -0.628386), S: (0.657191, 0.099826, 1.214254)]",
+							"physical_closed_volume": true,
+							"triangles": 3888,
+							"variant": 0
+						},
+						{
+							"bounds": "[P: (-0.309483, -0.027, -0.647965), S: (0.642527, 0.100616, 1.319226)]",
+							"physical_closed_volume": true,
+							"triangles": 3888,
+							"variant": 1
+						},
+						{
+							"bounds": "[P: (-0.346975, -0.027, -0.570909), S: (0.69856, 0.098835, 1.232712)]",
+							"physical_closed_volume": true,
+							"triangles": 3888,
+							"variant": 2
+						},
+						{
+							"bounds": "[P: (-0.370612, -0.027, -0.613118), S: (0.704513, 0.099197, 1.221433)]",
+							"physical_closed_volume": true,
+							"triangles": 3888,
+							"variant": 3
+						}
+					]
+				},
+				"existing_garden_batch": {
+					"batched_groups": 14,
+					"instanced_originals": 31,
+					"no_geometry_removed": true,
+					"source_meshes": 83,
+					"surface_draws_after": 66,
+					"surface_draws_before": 83,
+					"tuned_leaf_materials": 5
+				},
+				"existing_lawn_sites": 1677,
+				"fixtures": 45,
+				"ground_mesh": "-9223371032235057938",
+				"house_doors": 12,
+				"house_facade": "(0.9137, 0.8824, 0.8392, 1.0)",
+				"house_windows": 17,
+				"medium_mesh": "-9223371027738764019",
+				"near_mesh": "-9223371027772318459",
+				"source_crops": 9374
+			},
+			"draws": 1535,
+			"file": "actual-eye-garden-physical.png",
+			"median_fps": 19.6328654167076,
+			"p95_ms": 56.983,
+			"primitives": 3099394,
+			"scale": 0.800000011920929,
+			"screenshot_px": "(960, 540)"
+		}
+	],
+	"canonical_existing_source_geometry_unchanged": true,
+	"native_overlap": {
+		"accepted_actual_live_sites": 24,
+		"actual_a74_source_material_path": "res://courtyard_a74_ground.gdshader",
+		"actual_existing_plant_rock_tree_roots": 141,
+		"actual_source_instances": {
+			"layers": {
+				"anchor-mature-broadleaf": 11,
+				"fern-understory": 11,
+				"low-broadleaf-groundcover": 2
+			},
+			"physical_source_instances": 24,
+			"source_triangles": 38501,
+			"spatial_material_batches": 13,
+			"sum_ellipse_bbox_m2_not_visible_coverage": 12.3293560733572
+		},
+		"actual_source_root_placements": [
+			{
+				"actual_source_height_m": 0.484002410508009,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "fern-understory",
+				"local_xz_m": [
+					-6.30999994277954,
+					9.1899995803833
+				],
+				"root_ground_m": 0.0225631912374098,
+				"root_site_clearance_m": 0.15,
+				"source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+				"source_bbox_xz_m": [
+					1.11922371387482,
+					1.01134753227234
+				],
+				"source_id": "fern-1",
+				"source_triangles": 1001,
+				"uniform_source_scale": 1.13165395109128,
+				"yaw_rad": 3.47856526153462
+			},
+			{
+				"actual_source_height_m": 0.496165374149238,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "fern-understory",
+				"local_xz_m": [
+					-10.5699996948242,
+					4.96999979019165
+				],
+				"root_ground_m": 0.0299799588278518,
+				"root_site_clearance_m": 0.15,
+				"source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+				"source_bbox_xz_m": [
+					1.14734971523285,
+					1.0367625951767
+				],
+				"source_id": "fern-1",
+				"source_triangles": 1001,
+				"uniform_source_scale": 1.16009237528658,
+				"yaw_rad": 5.37379978999564
+			},
+			{
+				"actual_source_height_m": 0.496692998586113,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "fern-understory",
+				"local_xz_m": [
+					-7.51000022888184,
+					8.25
+				],
+				"root_ground_m": 0.0248200744127977,
+				"root_site_clearance_m": 0.15,
+				"source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+				"source_bbox_xz_m": [
+					1.14856994152069,
+					1.03786516189575
+				],
+				"source_id": "fern-1",
+				"source_triangles": 1001,
+				"uniform_source_scale": 1.16132602261089,
+				"yaw_rad": 3.57688426150899
+			},
+			{
+				"actual_source_height_m": 0.484902564665682,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "fern-understory",
+				"local_xz_m": [
+					-7.17000007629395,
+					7.6100001335144
+				],
+				"root_ground_m": 0.0255071361311252,
+				"root_site_clearance_m": 0.15,
+				"source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+				"source_bbox_xz_m": [
+					1.12130534648895,
+					1.01322853565216
+				],
+				"source_id": "fern-1",
+				"source_triangles": 1001,
+				"uniform_source_scale": 1.13375861624791,
+				"yaw_rad": 4.86795460644062
+			},
+			{
+				"actual_source_height_m": 0.461086891519102,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "fern-understory",
+				"local_xz_m": [
+					-6.8899998664856,
+					6.98999977111816
+				],
+				"root_ground_m": 0.0235435354918891,
+				"root_site_clearance_m": 0.15,
+				"source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+				"source_bbox_xz_m": [
+					1.06623315811157,
+					0.963464438915253
+				],
+				"source_id": "fern-1",
+				"source_triangles": 1001,
+				"uniform_source_scale": 1.07807480139678,
+				"yaw_rad": 2.21912802099332
+			},
+			{
+				"actual_source_height_m": 0.497115217467125,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "anchor-mature-broadleaf",
+				"local_xz_m": [
+					-8.72999954223633,
+					5.94999980926514
+				],
+				"root_ground_m": 0.0228380316356152,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+				"source_bbox_xz_m": [
+					0.703679919242859,
+					0.615840375423431
+				],
+				"source_id": "calathea-a",
+				"source_triangles": 2360,
+				"uniform_source_scale": 1.17162841824739,
+				"yaw_rad": 4.05514336084261
+			},
+			{
+				"actual_source_height_m": 0.502484875913638,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "fern-understory",
+				"local_xz_m": [
+					-6.48999977111816,
+					9.90999984741211
+				],
+				"root_ground_m": 0.020669939120253,
+				"root_site_clearance_m": 0.15,
+				"source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+				"source_bbox_xz_m": [
+					1.16196322441101,
+					1.04996752738953
+				],
+				"source_id": "fern-1",
+				"source_triangles": 1001,
+				"uniform_source_scale": 1.17486810570723,
+				"yaw_rad": 5.71027988312895
+			},
+			{
+				"actual_source_height_m": 0.475916384510845,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "anchor-mature-broadleaf",
+				"local_xz_m": [
+					-9.67000007629395,
+					6.01000022888184
+				],
+				"root_ground_m": 0.0279277037794543,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+				"source_bbox_xz_m": [
+					0.673672378063202,
+					0.589578628540039
+				],
+				"source_id": "calathea-a",
+				"source_triangles": 2360,
+				"uniform_source_scale": 1.12166584568362,
+				"yaw_rad": 6.02272045613537
+			},
+			{
+				"actual_source_height_m": 0.498319361639366,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "fern-understory",
+				"local_xz_m": [
+					-7.09000015258789,
+					9.67000007629395
+				],
+				"root_ground_m": 0.0262984081629298,
+				"root_site_clearance_m": 0.15,
+				"source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+				"source_bbox_xz_m": [
+					1.15233075618744,
+					1.04126358032227
+				],
+				"source_id": "fern-1",
+				"source_triangles": 1001,
+				"uniform_source_scale": 1.16512864866226,
+				"yaw_rad": 1.98316454624586
+			},
+			{
+				"actual_source_height_m": 0.483149438175004,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "fern-understory",
+				"local_xz_m": [
+					-7.3899998664856,
+					8.85000038146973
+				],
+				"root_ground_m": 0.0276549860025406,
+				"root_site_clearance_m": 0.15,
+				"source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+				"source_bbox_xz_m": [
+					1.11725127696991,
+					1.00956523418427
+				],
+				"source_id": "fern-1",
+				"source_triangles": 1001,
+				"uniform_source_scale": 1.12965960253049,
+				"yaw_rad": 4.06883604552103
+			},
+			{
+				"actual_source_height_m": 0.465189941503862,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "anchor-mature-broadleaf",
+				"local_xz_m": [
+					-5.1100001335144,
+					8.86999988555908
+				],
+				"root_ground_m": 0.022328599509251,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+				"source_bbox_xz_m": [
+					0.658488750457764,
+					0.576290369033813
+				],
+				"source_id": "calathea-a",
+				"source_triangles": 2360,
+				"uniform_source_scale": 1.09638517630937,
+				"yaw_rad": 4.02678389947629
+			},
+			{
+				"actual_source_height_m": 0.461986523307516,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "anchor-mature-broadleaf",
+				"local_xz_m": [
+					-8.05000019073486,
+					3.82999992370605
+				],
+				"root_ground_m": 0.0247359449704377,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+				"source_bbox_xz_m": [
+					0.653954327106476,
+					0.572321951389313
+				],
+				"source_id": "calathea-a",
+				"source_triangles": 2360,
+				"uniform_source_scale": 1.08883518455194,
+				"yaw_rad": 5.74823083331434
+			},
+			{
+				"actual_source_height_m": 0.481530399507993,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "fern-understory",
+				"local_xz_m": [
+					-9.10999965667725,
+					6.09000015258789
+				],
+				"root_ground_m": 0.0260718214468698,
+				"root_site_clearance_m": 0.15,
+				"source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+				"source_bbox_xz_m": [
+					1.11350727081299,
+					1.00618207454681
+				],
+				"source_id": "fern-1",
+				"source_triangles": 1001,
+				"uniform_source_scale": 1.12587410174637,
+				"yaw_rad": 3.99605450807428
+			},
+			{
+				"actual_source_height_m": 0.307247815762731,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "low-broadleaf-groundcover",
+				"local_xz_m": [
+					-9.71000003814697,
+					6.42999982833862
+				],
+				"root_ground_m": 0.0269693183241092,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_c-mid.glb",
+				"source_bbox_xz_m": [
+					0.405965685844421,
+					0.415293484926224
+				],
+				"source_id": "calathea-c",
+				"source_triangles": 1415,
+				"uniform_source_scale": 1.08194517039633,
+				"yaw_rad": 2.75417361199948
+			},
+			{
+				"actual_source_height_m": 0.331622113322014,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "fern-understory",
+				"local_xz_m": [
+					-5.46999979019165,
+					8.48999977111816
+				],
+				"root_ground_m": 0.0241662106962437,
+				"root_site_clearance_m": 0.15,
+				"source": "res://assets/generated/pasture-a22/fern-a22-v0-lod1.glb",
+				"source_bbox_xz_m": [
+					0.638379216194153,
+					0.709488034248352
+				],
+				"source_id": "fern-0",
+				"source_triangles": 351,
+				"uniform_source_scale": 1.15660850900789,
+				"yaw_rad": 1.22684230055016
+			},
+			{
+				"actual_source_height_m": 0.327200759264818,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "fern-understory",
+				"local_xz_m": [
+					-1.83000004291534,
+					5.51000022888184
+				],
+				"root_ground_m": 0.0251786168277874,
+				"root_site_clearance_m": 0.15,
+				"source": "res://assets/generated/pasture-a22/fern-a22-v0-lod1.glb",
+				"source_bbox_xz_m": [
+					0.629868030548096,
+					0.700028777122498
+				],
+				"source_id": "fern-0",
+				"source_triangles": 351,
+				"uniform_source_scale": 1.14118801827927,
+				"yaw_rad": 5.66647521691428
+			},
+			{
+				"actual_source_height_m": 0.473170345832178,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "anchor-mature-broadleaf",
+				"local_xz_m": [
+					-0.270000010728836,
+					11.1899995803833
+				],
+				"root_ground_m": 0.0266612883603017,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+				"source_bbox_xz_m": [
+					0.66978532075882,
+					0.586176753044128
+				],
+				"source_id": "calathea-a",
+				"source_triangles": 2360,
+				"uniform_source_scale": 1.11519383106712,
+				"yaw_rad": 2.24193327049934
+			},
+			{
+				"actual_source_height_m": 0.395273676907037,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "anchor-mature-broadleaf",
+				"local_xz_m": [
+					-10.1300001144409,
+					6.26999998092651
+				],
+				"root_ground_m": 0.0273658537225003,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+				"source_bbox_xz_m": [
+					0.559520483016968,
+					0.489676177501678
+				],
+				"source_id": "calathea-a",
+				"source_triangles": 2360,
+				"uniform_source_scale": 0.93160268802282,
+				"yaw_rad": 0.926667709337533
+			},
+			{
+				"actual_source_height_m": 0.454702797212334,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "anchor-mature-broadleaf",
+				"local_xz_m": [
+					-0.550000011920929,
+					11.7299995422363
+				],
+				"root_ground_m": 0.0252808861643672,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+				"source_bbox_xz_m": [
+					0.643643975257874,
+					0.563298642635345
+				],
+				"source_id": "calathea-a",
+				"source_triangles": 2360,
+				"uniform_source_scale": 1.07166849927659,
+				"yaw_rad": 1.22839490891694
+			},
+			{
+				"actual_source_height_m": 0.4699090125048,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "anchor-mature-broadleaf",
+				"local_xz_m": [
+					-10.4499998092651,
+					4.26999998092651
+				],
+				"root_ground_m": 0.028161819653036,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+				"source_bbox_xz_m": [
+					0.665168762207031,
+					0.582136511802673
+				],
+				"source_id": "calathea-a",
+				"source_triangles": 2360,
+				"uniform_source_scale": 1.10750734175142,
+				"yaw_rad": 5.21603624931091
+			},
+			{
+				"actual_source_height_m": 0.327242403774144,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "low-broadleaf-groundcover",
+				"local_xz_m": [
+					-4.96999979019165,
+					8.48999977111816
+				],
+				"root_ground_m": 0.0225711898016243,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_c-mid.glb",
+				"source_bbox_xz_m": [
+					0.432384461164474,
+					0.442319273948669
+				],
+				"source_id": "calathea-c",
+				"source_triangles": 1415,
+				"uniform_source_scale": 1.15235428910498,
+				"yaw_rad": 3.7250962419506
+			},
+			{
+				"actual_source_height_m": 0.403774388651166,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "anchor-mature-broadleaf",
+				"local_xz_m": [
+					-7.67000007629395,
+					7.1100001335144
+				],
+				"root_ground_m": 0.0119208121121906,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+				"source_bbox_xz_m": [
+					0.571553468704224,
+					0.50020706653595
+				],
+				"source_id": "calathea-a",
+				"source_triangles": 2360,
+				"uniform_source_scale": 0.951637631844288,
+				"yaw_rad": 0.626185357453323
+			},
+			{
+				"actual_source_height_m": 0.483311726592523,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "anchor-mature-broadleaf",
+				"local_xz_m": [
+					-9.05000019073486,
+					3.21000003814697
+				],
+				"root_ground_m": 0.0213660017636528,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+				"source_bbox_xz_m": [
+					0.684140682220459,
+					0.59874016046524
+				],
+				"source_id": "calathea-a",
+				"source_triangles": 2360,
+				"uniform_source_scale": 1.13909559363964,
+				"yaw_rad": 0.400911058525878
+			},
+			{
+				"actual_source_height_m": 0.479494808026814,
+				"base": false,
+				"embed_m": 0.006,
+				"layer": "anchor-mature-broadleaf",
+				"local_xz_m": [
+					-0.370000004768372,
+					12.2299995422363
+				],
+				"root_ground_m": 0.0292695859196783,
+				"root_site_clearance_m": 0.19,
+				"source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+				"source_bbox_xz_m": [
+					0.678737699985504,
+					0.594011664390564
+				],
+				"source_id": "calathea-a",
+				"source_triangles": 2360,
+				"uniform_source_scale": 1.13009967055262,
+				"yaw_rad": 0.425568267348116
+			}
+		],
+		"max_camera_dependent_root_surface_delta_m": 0.00422850178286899,
+		"minimum_existing_root_and_rock_clearance_margin_m": 0.00654087066650388,
+		"only_tested_11x10m_source_plan": true,
+		"precomputed_source_sites": 56.0,
+		"preserved_existing_garden_plant_meshes": true,
+		"preserved_physical_flagstones": 19,
+		"rejected_colliding_sites": 32,
+		"skipped_source_sites": [
+			{
+				"local_xz_m": [
+					-9.27000045776367,
+					3.86999988555908
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-9.48999977111816,
+					5.40999984741211
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-10.210000038147,
+					3.71000003814697
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-8.71000003814697,
+					3.45000004768372
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-10.2700004577637,
+					5.57000017166138
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-5.76999998092651,
+					8.94999980926514
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-9.63000011444092,
+					3.36999988555908
+				],
+				"source_id": "calathea-a",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-8.47000026702881,
+					5.09000015258789
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-2.00999999046326,
+					6.17000007629395
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-1.97000002861023,
+					7.30999994277954
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-8.90999984741211,
+					4.63000011444092
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-1.35000002384186,
+					5.8899998664856
+				],
+				"source_id": "calathea-a",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-6.6100001335144,
+					8.94999980926514
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-8.09000015258789,
+					4.51000022888184
+				],
+				"source_id": "calathea-a",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-5.8899998664856,
+					6.84999990463257
+				],
+				"source_id": "calathea-a",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-10.6700000762939,
+					3.25
+				],
+				"source_id": "calathea-a",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-8.93000030517578,
+					5.32999992370605
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-6.55000019073486,
+					7.67000007629395
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-10.8100004196167,
+					5.65000009536743
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-7.55000019073486,
+					7.90999984741211
+				],
+				"source_id": "fern-1",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-1.45000004768372,
+					7.48999977111816
+				],
+				"source_id": "calathea-a",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-9.86999988555908,
+					3.82999992370605
+				],
+				"source_id": "fern-0",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-6.1100001335144,
+					7.23000001907349
+				],
+				"source_id": "calathea-a",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-5.86999988555908,
+					9.60999965667725
+				],
+				"source_id": "calathea-c",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-7.8899998664856,
+					5.07000017166138
+				],
+				"source_id": "fern-0",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-6.6100001335144,
+					6.67000007629395
+				],
+				"source_id": "calathea-a",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-7.6100001335144,
+					7.57000017166138
+				],
+				"source_id": "calathea-a",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-2.30999994277954,
+					6.55000019073486
+				],
+				"source_id": "calathea-c",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-8.14999961853027,
+					3.39000010490417
+				],
+				"source_id": "calathea-c",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-8.48999977111816,
+					3.82999992370605
+				],
+				"source_id": "fern-0",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-1.85000002384186,
+					7.69000005722046
+				],
+				"source_id": "fern-0",
+				"why": "existing root or rock / native clearance"
+			},
+			{
+				"local_xz_m": [
+					-10.0500001907349,
+					3.21000003814697
+				],
+				"source_id": "fern-0",
+				"why": "existing root or rock / native clearance"
+			}
+		],
+		"source_geometry_matches": 56,
+		"source_root_clearance_proof": [
+			{
+				"local_xz_m": [
+					-6.30999994277954,
+					9.1899995803833
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.0202533066272735
+			},
+			{
+				"local_xz_m": [
+					-10.5699996948242,
+					4.96999979019165
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.0634428644180297
+			},
+			{
+				"local_xz_m": [
+					-7.51000022888184,
+					8.25
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.00654087066650388
+			},
+			{
+				"local_xz_m": [
+					-7.17000007629395,
+					7.6100001335144
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.0460751116275787
+			},
+			{
+				"local_xz_m": [
+					-6.8899998664856,
+					6.98999977111816
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.0606890630722046
+			},
+			{
+				"local_xz_m": [
+					-8.72999954223633,
+					5.94999980926514
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.243050870895386
+			},
+			{
+				"local_xz_m": [
+					-6.48999977111816,
+					9.90999984741211
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.521972692012787
+			},
+			{
+				"local_xz_m": [
+					-9.67000007629395,
+					6.01000022888184
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.0107296288013458
+			},
+			{
+				"local_xz_m": [
+					-7.09000015258789,
+					9.67000007629395
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.412413775920868
+			},
+			{
+				"local_xz_m": [
+					-7.3899998664856,
+					8.85000038146973
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.13652777671814
+			},
+			{
+				"local_xz_m": [
+					-5.1100001335144,
+					8.86999988555908
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.410994467735291
+			},
+			{
+				"local_xz_m": [
+					-8.05000019073486,
+					3.82999992370605
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.0301152098178863
+			},
+			{
+				"local_xz_m": [
+					-9.10999965667725,
+					6.09000015258789
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.306510484218597
+			},
+			{
+				"local_xz_m": [
+					-9.71000003814697,
+					6.42999982833862
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.29247670173645
+			},
+			{
+				"local_xz_m": [
+					-5.46999979019165,
+					8.48999977111816
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.242421782016754
+			},
+			{
+				"local_xz_m": [
+					-1.83000004291534,
+					5.51000022888184
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.14690970659256
+			},
+			{
+				"local_xz_m": [
+					-0.270000010728836,
+					11.1899995803833
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 1.00939792156219
+			},
+			{
+				"local_xz_m": [
+					-10.1300001144409,
+					6.26999998092651
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.0614070475101471
+			},
+			{
+				"local_xz_m": [
+					-0.550000011920929,
+					11.7299995422363
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 1.15289503097534
+			},
+			{
+				"local_xz_m": [
+					-10.4499998092651,
+					4.26999998092651
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.012371711730957
+			},
+			{
+				"local_xz_m": [
+					-4.96999979019165,
+					8.48999977111816
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.603851795196533
+			},
+			{
+				"local_xz_m": [
+					-7.67000007629395,
+					7.1100001335144
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.305226144790649
+			},
+			{
+				"local_xz_m": [
+					-9.05000019073486,
+					3.21000003814697
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 0.121400676965713
+			},
+			{
+				"local_xz_m": [
+					-0.370000004768372,
+					12.2299995422363
+				],
+				"minimum_existing_root_or_rock_clearance_margin_m": 1.03269356250763
+			}
+		],
+		"specimen_coverage_not_claimed_for_live_world": true
+	},
+	"specimen_source_density_not_claimed_for_world": true
+}

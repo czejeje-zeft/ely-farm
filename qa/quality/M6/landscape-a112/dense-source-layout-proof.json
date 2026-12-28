@@ -1,0 +1,751 @@
+{
+  "actual_source_mask_basis": true,
+  "source_transform_plan_only_not_native": true,
+  "bed_area_m2_with_path_pool_garage_exclusion": 28.218,
+  "baseline_projected_coverage_pct": 2.7429300446523497,
+  "candidate_projected_coverage_pct": 42.1872563611879,
+  "new_source_sites": 56,
+  "new_source_triangles": 80756,
+  "source_counts": {
+    "fern-1": 24,
+    "fern-0": 7,
+    "calathea-a": 20,
+    "calathea-c": 5,
+    "grass-d": 0,
+    "grass-e": 0,
+    "grass-b": 0
+  },
+  "target_pct": 42.0,
+  "target_met": true,
+  "no_additional_rock_layer_in_plant_target": true,
+  "source_plan": [
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -6.31,
+        9.190000000000001
+      ],
+      "scale": 1.1316539510912769,
+      "yaw_rad": 3.478565261534622,
+      "height_m": 0.4840024105080088,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.3124
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -9.27,
+        3.87
+      ],
+      "scale": 1.1701320108214417,
+      "yaw_rad": 5.148985005077718,
+      "height_m": 0.5004592731762405,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.3228
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -9.49,
+        5.41
+      ],
+      "scale": 1.136333519610203,
+      "yaw_rad": 2.658922032655854,
+      "height_m": 0.4860038372172192,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.32
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -10.57,
+        4.97
+      ],
+      "scale": 1.1600923752865802,
+      "yaw_rad": 5.373799789995642,
+      "height_m": 0.49616537414923756,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.3288
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -10.21,
+        3.71
+      ],
+      "scale": 1.1146021110183693,
+      "yaw_rad": 0.46188996187732495,
+      "height_m": 0.47670942868178384,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.3024
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -8.71,
+        3.45
+      ],
+      "scale": 1.1748250036999368,
+      "yaw_rad": 3.2127941699217706,
+      "height_m": 0.5024664414130483,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.3032
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -10.27,
+        5.57
+      ],
+      "scale": 1.17741269504377,
+      "yaw_rad": 4.0383083905203,
+      "height_m": 0.5035731833166649,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.3068
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -7.51,
+        8.25
+      ],
+      "scale": 1.1613260226108895,
+      "yaw_rad": 3.5768842615089933,
+      "height_m": 0.49669299858611304,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.3264
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -7.17,
+        7.61
+      ],
+      "scale": 1.1337586162479096,
+      "yaw_rad": 4.8679546064406205,
+      "height_m": 0.4849025646656823,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.3032
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -5.77,
+        8.95
+      ],
+      "scale": 1.1493388740291663,
+      "yaw_rad": 4.860701723331693,
+      "height_m": 0.4915661585277393,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.3016
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -6.89,
+        6.99
+      ],
+      "scale": 1.078074801396784,
+      "yaw_rad": 2.2191280209933186,
+      "height_m": 0.4610868915191016,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.2688
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -9.629999999999999,
+        3.37
+      ],
+      "scale": 1.1739840622032602,
+      "yaw_rad": 2.486261757035779,
+      "height_m": 0.49811470368575733,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.196
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -8.73,
+        5.95
+      ],
+      "scale": 1.1716284182473924,
+      "yaw_rad": 4.055143360842608,
+      "height_m": 0.49711521746712495,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.204
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -6.49,
+        9.91
+      ],
+      "scale": 1.1748681057072325,
+      "yaw_rad": 5.710279883128948,
+      "height_m": 0.5024848759136382,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.318
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -8.47,
+        5.09
+      ],
+      "scale": 1.1009605807413811,
+      "yaw_rad": 1.0674456634012754,
+      "height_m": 0.47087501832099,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.2932
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -9.67,
+        6.01
+      ],
+      "scale": 1.1216658456836186,
+      "yaw_rad": 6.022720456135373,
+      "height_m": 0.4759163845108446,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1868
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -2.01,
+        6.17
+      ],
+      "scale": 1.1193393993989222,
+      "yaw_rad": 2.724887221692717,
+      "height_m": 0.47873554187057993,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.2944
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -1.9700000000000006,
+        7.31
+      ],
+      "scale": 1.122359159244847,
+      "yaw_rad": 2.7829151872332143,
+      "height_m": 0.48002707718769116,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.296
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -7.09,
+        9.67
+      ],
+      "scale": 1.1651286486622574,
+      "yaw_rad": 1.983164546245863,
+      "height_m": 0.498319361639366,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.308
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -8.91,
+        4.63
+      ],
+      "scale": 1.1599204116532542,
+      "yaw_rad": 6.043406308365471,
+      "height_m": 0.49609182621263626,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.3044
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -1.3499999999999996,
+        5.890000000000001
+      ],
+      "scale": 1.1650980207091337,
+      "yaw_rad": 3.1555525466077365,
+      "height_m": 0.49434440724963774,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1996
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -7.390000000000001,
+        8.85
+      ],
+      "scale": 1.1296596025304855,
+      "yaw_rad": 4.068836045521025,
+      "height_m": 0.48314943817500416,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.2832
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -6.61,
+        8.95
+      ],
+      "scale": 1.171472232639032,
+      "yaw_rad": 1.98675586868164,
+      "height_m": 0.5010324789603087,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.2628
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -8.09,
+        4.51
+      ],
+      "scale": 1.0797614974154723,
+      "yaw_rad": 3.827697584352609,
+      "height_m": 0.45813660990167404,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1708
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -5.11,
+        8.870000000000001
+      ],
+      "scale": 1.0963851763093744,
+      "yaw_rad": 4.026783899476286,
+      "height_m": 0.46518994150386195,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.17
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -5.89,
+        6.85
+      ],
+      "scale": 1.1726780130962973,
+      "yaw_rad": 0.25125808658570714,
+      "height_m": 0.49756055454109777,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.204
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -10.67,
+        3.25
+      ],
+      "scale": 1.166872820482432,
+      "yaw_rad": 6.161356209967301,
+      "height_m": 0.4950974446132957,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1876
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -8.93,
+        5.33
+      ],
+      "scale": 1.0991328031050671,
+      "yaw_rad": 3.093188333699469,
+      "height_m": 0.4700932874915297,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.234
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -6.55,
+        7.67
+      ],
+      "scale": 1.1337498710220553,
+      "yaw_rad": 4.9113139110262365,
+      "height_m": 0.4848988243788306,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.2752
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -8.05,
+        3.83
+      ],
+      "scale": 1.0888351845519444,
+      "yaw_rad": 5.748230833314341,
+      "height_m": 0.46198652330751594,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1728
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -10.81,
+        5.65
+      ],
+      "scale": 1.1487593697992031,
+      "yaw_rad": 4.835565912668261,
+      "height_m": 0.4913183076330985,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.2436
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -7.55,
+        7.91
+      ],
+      "scale": 1.1709705407395221,
+      "yaw_rad": 5.4633835557844375,
+      "height_m": 0.5008179079879183,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.2124
+    },
+    {
+      "source_id": "fern-1",
+      "local_xz_m": [
+        -9.11,
+        6.09
+      ],
+      "scale": 1.1258741017463672,
+      "yaw_rad": 3.996054508074276,
+      "height_m": 0.4815303995079926,
+      "root_clearance_m": 0.15,
+      "source_triangles": 1001,
+      "incremental_projected_m2": 0.2332
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -1.4499999999999993,
+        7.49
+      ],
+      "scale": 1.129227629806402,
+      "yaw_rad": 4.081618393189096,
+      "height_m": 0.47912480614016967,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1688
+    },
+    {
+      "source_id": "fern-0",
+      "local_xz_m": [
+        -9.870000000000001,
+        3.83
+      ],
+      "scale": 1.1506297952490718,
+      "yaw_rad": 0.13544641059596174,
+      "height_m": 0.3299079000197552,
+      "root_clearance_m": 0.15,
+      "source_triangles": 351,
+      "incremental_projected_m2": 0.0692
+    },
+    {
+      "source_id": "calathea-c",
+      "local_xz_m": [
+        -9.71,
+        6.43
+      ],
+      "scale": 1.08194517039633,
+      "yaw_rad": 2.7541736119994766,
+      "height_m": 0.30724781576273136,
+      "root_clearance_m": 0.19,
+      "source_triangles": 1415,
+      "incremental_projected_m2": 0.0732
+    },
+    {
+      "source_id": "fern-0",
+      "local_xz_m": [
+        -5.47,
+        8.49
+      ],
+      "scale": 1.1566085090078921,
+      "yaw_rad": 1.2268423005501632,
+      "height_m": 0.3316221133220143,
+      "root_clearance_m": 0.15,
+      "source_triangles": 351,
+      "incremental_projected_m2": 0.0852
+    },
+    {
+      "source_id": "fern-0",
+      "local_xz_m": [
+        -1.83,
+        5.51
+      ],
+      "scale": 1.1411880182792664,
+      "yaw_rad": 5.66647521691428,
+      "height_m": 0.32720075926481834,
+      "root_clearance_m": 0.15,
+      "source_triangles": 351,
+      "incremental_projected_m2": 0.0804
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -6.11,
+        7.23
+      ],
+      "scale": 0.9235376782279212,
+      "yaw_rad": 6.037056283299511,
+      "height_m": 0.3918517395115074,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1112
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -0.2699999999999996,
+        11.19
+      ],
+      "scale": 1.1151938310671166,
+      "yaw_rad": 2.2419332704993398,
+      "height_m": 0.47317034583217754,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1736
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -10.13,
+        6.27
+      ],
+      "scale": 0.9316026880228201,
+      "yaw_rad": 0.9266677093375331,
+      "height_m": 0.3952736769070368,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1132
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -0.5500000000000007,
+        11.73
+      ],
+      "scale": 1.0716684992765937,
+      "yaw_rad": 1.228394908916943,
+      "height_m": 0.45470279721233364,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1684
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -10.45,
+        4.27
+      ],
+      "scale": 1.1075073417514165,
+      "yaw_rad": 5.21603624931091,
+      "height_m": 0.46990901250479994,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1788
+    },
+    {
+      "source_id": "calathea-c",
+      "local_xz_m": [
+        -5.87,
+        9.61
+      ],
+      "scale": 0.9766829342348567,
+      "yaw_rad": 1.835214888492175,
+      "height_m": 0.2773557352508637,
+      "root_clearance_m": 0.19,
+      "source_triangles": 1415,
+      "incremental_projected_m2": 0.0652
+    },
+    {
+      "source_id": "calathea-c",
+      "local_xz_m": [
+        -4.97,
+        8.49
+      ],
+      "scale": 1.1523542891049825,
+      "yaw_rad": 3.7250962419505953,
+      "height_m": 0.32724240377414404,
+      "root_clearance_m": 0.19,
+      "source_triangles": 1415,
+      "incremental_projected_m2": 0.0776
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -7.67,
+        7.11
+      ],
+      "scale": 0.9516376318442885,
+      "yaw_rad": 0.6261853574533233,
+      "height_m": 0.4037743886511658,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1304
+    },
+    {
+      "source_id": "fern-0",
+      "local_xz_m": [
+        -7.890000000000001,
+        5.07
+      ],
+      "scale": 1.174153737506644,
+      "yaw_rad": 2.0300202851225397,
+      "height_m": 0.3366526709464473,
+      "root_clearance_m": 0.15,
+      "source_triangles": 351,
+      "incremental_projected_m2": 0.0836
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -9.05,
+        3.21
+      ],
+      "scale": 1.1390955936396414,
+      "yaw_rad": 0.40091105852587755,
+      "height_m": 0.4833117265925232,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1448
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -0.3699999999999992,
+        12.23
+      ],
+      "scale": 1.1300996705526234,
+      "yaw_rad": 0.42556826734811565,
+      "height_m": 0.4794948080268144,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1824
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -6.61,
+        6.67
+      ],
+      "scale": 1.065384081209654,
+      "yaw_rad": 3.024793511430386,
+      "height_m": 0.4520363546736026,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.156
+    },
+    {
+      "source_id": "calathea-a",
+      "local_xz_m": [
+        -7.609999999999999,
+        7.57
+      ],
+      "scale": 1.1596870323250974,
+      "yaw_rad": 4.976173901176242,
+      "height_m": 0.49204855591541863,
+      "root_clearance_m": 0.19,
+      "source_triangles": 2360,
+      "incremental_projected_m2": 0.1052
+    },
+    {
+      "source_id": "calathea-c",
+      "local_xz_m": [
+        -2.3100000000000005,
+        6.55
+      ],
+      "scale": 1.1188758453179724,
+      "yaw_rad": 5.757929214775767,
+      "height_m": 0.3177352873230153,
+      "root_clearance_m": 0.19,
+      "source_triangles": 1415,
+      "incremental_projected_m2": 0.0776
+    },
+    {
+      "source_id": "calathea-c",
+      "local_xz_m": [
+        -8.15,
+        3.39
+      ],
+      "scale": 1.166358223845799,
+      "yaw_rad": 0.9686248688840244,
+      "height_m": 0.331219202672025,
+      "root_clearance_m": 0.19,
+      "source_triangles": 1415,
+      "incremental_projected_m2": 0.0748
+    },
+    {
+      "source_id": "fern-0",
+      "local_xz_m": [
+        -8.49,
+        3.83
+      ],
+      "scale": 1.0164628030809837,
+      "yaw_rad": 1.9100190169423736,
+      "height_m": 0.2914396187177231,
+      "root_clearance_m": 0.15,
+      "source_triangles": 351,
+      "incremental_projected_m2": 0.0532
+    },
+    {
+      "source_id": "fern-0",
+      "local_xz_m": [
+        -1.8499999999999996,
+        7.69
+      ],
+      "scale": 1.177013073698297,
+      "yaw_rad": 0.9612477402442418,
+      "height_m": 0.3374724981422436,
+      "root_clearance_m": 0.15,
+      "source_triangles": 351,
+      "incremental_projected_m2": 0.0552
+    },
+    {
+      "source_id": "fern-0",
+      "local_xz_m": [
+        -10.05,
+        3.21
+      ],
+      "scale": 1.1160384393345224,
+      "yaw_rad": 2.672195664906757,
+      "height_m": 0.3199898867406582,
+      "root_clearance_m": 0.15,
+      "source_triangles": 351,
+      "incremental_projected_m2": 0.056
+    }
+  ]
+}

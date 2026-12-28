@@ -1,0 +1,689 @@
+{
+  "schema": 1,
+  "source_actual_native_proof_sha256": "3d45c7717b20fe7b31be3a89f2cd215db3074ba35ad538d6f35650c95c1c4582",
+  "actual_existing_root_count": 141,
+  "source_plan_geometry_matches": 56,
+  "accepted_count": 24,
+  "rejected_count": 32,
+  "source_triangles": 38501,
+  "spatial_batches": 13,
+  "minimum_root_clearance_margin_m": 0.00654087066650388,
+  "maximum_micro_height_delta_m": 0.00422850178286899,
+  "accepted_source_transforms": [
+    {
+      "actual_source_height_m": 0.484002410508009,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "fern-understory",
+      "local_xz_m": [
+        -6.30999994277954,
+        9.1899995803833
+      ],
+      "root_ground_m": 0.0225631912374098,
+      "root_site_clearance_m": 0.15,
+      "source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+      "source_bbox_xz_m": [
+        1.11922371387482,
+        1.01134753227234
+      ],
+      "source_id": "fern-1",
+      "source_triangles": 1001,
+      "uniform_source_scale": 1.13165395109128,
+      "yaw_rad": 3.47856526153462
+    },
+    {
+      "actual_source_height_m": 0.496165374149238,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "fern-understory",
+      "local_xz_m": [
+        -10.5699996948242,
+        4.96999979019165
+      ],
+      "root_ground_m": 0.0299799588278518,
+      "root_site_clearance_m": 0.15,
+      "source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+      "source_bbox_xz_m": [
+        1.14734971523285,
+        1.0367625951767
+      ],
+      "source_id": "fern-1",
+      "source_triangles": 1001,
+      "uniform_source_scale": 1.16009237528658,
+      "yaw_rad": 5.37379978999564
+    },
+    {
+      "actual_source_height_m": 0.496692998586113,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "fern-understory",
+      "local_xz_m": [
+        -7.51000022888184,
+        8.25
+      ],
+      "root_ground_m": 0.0248200744127977,
+      "root_site_clearance_m": 0.15,
+      "source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+      "source_bbox_xz_m": [
+        1.14856994152069,
+        1.03786516189575
+      ],
+      "source_id": "fern-1",
+      "source_triangles": 1001,
+      "uniform_source_scale": 1.16132602261089,
+      "yaw_rad": 3.57688426150899
+    },
+    {
+      "actual_source_height_m": 0.484902564665682,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "fern-understory",
+      "local_xz_m": [
+        -7.17000007629395,
+        7.6100001335144
+      ],
+      "root_ground_m": 0.0255071361311252,
+      "root_site_clearance_m": 0.15,
+      "source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+      "source_bbox_xz_m": [
+        1.12130534648895,
+        1.01322853565216
+      ],
+      "source_id": "fern-1",
+      "source_triangles": 1001,
+      "uniform_source_scale": 1.13375861624791,
+      "yaw_rad": 4.86795460644062
+    },
+    {
+      "actual_source_height_m": 0.461086891519102,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "fern-understory",
+      "local_xz_m": [
+        -6.8899998664856,
+        6.98999977111816
+      ],
+      "root_ground_m": 0.0235435354918891,
+      "root_site_clearance_m": 0.15,
+      "source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+      "source_bbox_xz_m": [
+        1.06623315811157,
+        0.963464438915253
+      ],
+      "source_id": "fern-1",
+      "source_triangles": 1001,
+      "uniform_source_scale": 1.07807480139678,
+      "yaw_rad": 2.21912802099332
+    },
+    {
+      "actual_source_height_m": 0.497115217467125,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "anchor-mature-broadleaf",
+      "local_xz_m": [
+        -8.72999954223633,
+        5.94999980926514
+      ],
+      "root_ground_m": 0.0228380316356152,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "source_bbox_xz_m": [
+        0.703679919242859,
+        0.615840375423431
+      ],
+      "source_id": "calathea-a",
+      "source_triangles": 2360,
+      "uniform_source_scale": 1.17162841824739,
+      "yaw_rad": 4.05514336084261
+    },
+    {
+      "actual_source_height_m": 0.502484875913638,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "fern-understory",
+      "local_xz_m": [
+        -6.48999977111816,
+        9.90999984741211
+      ],
+      "root_ground_m": 0.020669939120253,
+      "root_site_clearance_m": 0.15,
+      "source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+      "source_bbox_xz_m": [
+        1.16196322441101,
+        1.04996752738953
+      ],
+      "source_id": "fern-1",
+      "source_triangles": 1001,
+      "uniform_source_scale": 1.17486810570723,
+      "yaw_rad": 5.71027988312895
+    },
+    {
+      "actual_source_height_m": 0.475916384510845,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "anchor-mature-broadleaf",
+      "local_xz_m": [
+        -9.67000007629395,
+        6.01000022888184
+      ],
+      "root_ground_m": 0.0279277037794543,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "source_bbox_xz_m": [
+        0.673672378063202,
+        0.589578628540039
+      ],
+      "source_id": "calathea-a",
+      "source_triangles": 2360,
+      "uniform_source_scale": 1.12166584568362,
+      "yaw_rad": 6.02272045613537
+    },
+    {
+      "actual_source_height_m": 0.498319361639366,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "fern-understory",
+      "local_xz_m": [
+        -7.09000015258789,
+        9.67000007629395
+      ],
+      "root_ground_m": 0.0262984081629298,
+      "root_site_clearance_m": 0.15,
+      "source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+      "source_bbox_xz_m": [
+        1.15233075618744,
+        1.04126358032227
+      ],
+      "source_id": "fern-1",
+      "source_triangles": 1001,
+      "uniform_source_scale": 1.16512864866226,
+      "yaw_rad": 1.98316454624586
+    },
+    {
+      "actual_source_height_m": 0.483149438175004,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "fern-understory",
+      "local_xz_m": [
+        -7.3899998664856,
+        8.85000038146973
+      ],
+      "root_ground_m": 0.0276549860025406,
+      "root_site_clearance_m": 0.15,
+      "source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+      "source_bbox_xz_m": [
+        1.11725127696991,
+        1.00956523418427
+      ],
+      "source_id": "fern-1",
+      "source_triangles": 1001,
+      "uniform_source_scale": 1.12965960253049,
+      "yaw_rad": 4.06883604552103
+    },
+    {
+      "actual_source_height_m": 0.465189941503862,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "anchor-mature-broadleaf",
+      "local_xz_m": [
+        -5.1100001335144,
+        8.86999988555908
+      ],
+      "root_ground_m": 0.022328599509251,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "source_bbox_xz_m": [
+        0.658488750457764,
+        0.576290369033813
+      ],
+      "source_id": "calathea-a",
+      "source_triangles": 2360,
+      "uniform_source_scale": 1.09638517630937,
+      "yaw_rad": 4.02678389947629
+    },
+    {
+      "actual_source_height_m": 0.461986523307516,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "anchor-mature-broadleaf",
+      "local_xz_m": [
+        -8.05000019073486,
+        3.82999992370605
+      ],
+      "root_ground_m": 0.0247359449704377,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "source_bbox_xz_m": [
+        0.653954327106476,
+        0.572321951389313
+      ],
+      "source_id": "calathea-a",
+      "source_triangles": 2360,
+      "uniform_source_scale": 1.08883518455194,
+      "yaw_rad": 5.74823083331434
+    },
+    {
+      "actual_source_height_m": 0.481530399507993,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "fern-understory",
+      "local_xz_m": [
+        -9.10999965667725,
+        6.09000015258789
+      ],
+      "root_ground_m": 0.0260718214468698,
+      "root_site_clearance_m": 0.15,
+      "source": "res://assets/generated/pasture-a22/fern-a22-v1-lod1.glb",
+      "source_bbox_xz_m": [
+        1.11350727081299,
+        1.00618207454681
+      ],
+      "source_id": "fern-1",
+      "source_triangles": 1001,
+      "uniform_source_scale": 1.12587410174637,
+      "yaw_rad": 3.99605450807428
+    },
+    {
+      "actual_source_height_m": 0.307247815762731,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "low-broadleaf-groundcover",
+      "local_xz_m": [
+        -9.71000003814697,
+        6.42999982833862
+      ],
+      "root_ground_m": 0.0269693183241092,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_c-mid.glb",
+      "source_bbox_xz_m": [
+        0.405965685844421,
+        0.415293484926224
+      ],
+      "source_id": "calathea-c",
+      "source_triangles": 1415,
+      "uniform_source_scale": 1.08194517039633,
+      "yaw_rad": 2.75417361199948
+    },
+    {
+      "actual_source_height_m": 0.331622113322014,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "fern-understory",
+      "local_xz_m": [
+        -5.46999979019165,
+        8.48999977111816
+      ],
+      "root_ground_m": 0.0241662106962437,
+      "root_site_clearance_m": 0.15,
+      "source": "res://assets/generated/pasture-a22/fern-a22-v0-lod1.glb",
+      "source_bbox_xz_m": [
+        0.638379216194153,
+        0.709488034248352
+      ],
+      "source_id": "fern-0",
+      "source_triangles": 351,
+      "uniform_source_scale": 1.15660850900789,
+      "yaw_rad": 1.22684230055016
+    },
+    {
+      "actual_source_height_m": 0.327200759264818,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "fern-understory",
+      "local_xz_m": [
+        -1.83000004291534,
+        5.51000022888184
+      ],
+      "root_ground_m": 0.0251786168277874,
+      "root_site_clearance_m": 0.15,
+      "source": "res://assets/generated/pasture-a22/fern-a22-v0-lod1.glb",
+      "source_bbox_xz_m": [
+        0.629868030548096,
+        0.700028777122498
+      ],
+      "source_id": "fern-0",
+      "source_triangles": 351,
+      "uniform_source_scale": 1.14118801827927,
+      "yaw_rad": 5.66647521691428
+    },
+    {
+      "actual_source_height_m": 0.473170345832178,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "anchor-mature-broadleaf",
+      "local_xz_m": [
+        -0.270000010728836,
+        11.1899995803833
+      ],
+      "root_ground_m": 0.0266612883603017,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "source_bbox_xz_m": [
+        0.66978532075882,
+        0.586176753044128
+      ],
+      "source_id": "calathea-a",
+      "source_triangles": 2360,
+      "uniform_source_scale": 1.11519383106712,
+      "yaw_rad": 2.24193327049934
+    },
+    {
+      "actual_source_height_m": 0.395273676907037,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "anchor-mature-broadleaf",
+      "local_xz_m": [
+        -10.1300001144409,
+        6.26999998092651
+      ],
+      "root_ground_m": 0.0273658537225003,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "source_bbox_xz_m": [
+        0.559520483016968,
+        0.489676177501678
+      ],
+      "source_id": "calathea-a",
+      "source_triangles": 2360,
+      "uniform_source_scale": 0.93160268802282,
+      "yaw_rad": 0.926667709337533
+    },
+    {
+      "actual_source_height_m": 0.454702797212334,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "anchor-mature-broadleaf",
+      "local_xz_m": [
+        -0.550000011920929,
+        11.7299995422363
+      ],
+      "root_ground_m": 0.0252808861643672,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "source_bbox_xz_m": [
+        0.643643975257874,
+        0.563298642635345
+      ],
+      "source_id": "calathea-a",
+      "source_triangles": 2360,
+      "uniform_source_scale": 1.07166849927659,
+      "yaw_rad": 1.22839490891694
+    },
+    {
+      "actual_source_height_m": 0.4699090125048,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "anchor-mature-broadleaf",
+      "local_xz_m": [
+        -10.4499998092651,
+        4.26999998092651
+      ],
+      "root_ground_m": 0.028161819653036,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "source_bbox_xz_m": [
+        0.665168762207031,
+        0.582136511802673
+      ],
+      "source_id": "calathea-a",
+      "source_triangles": 2360,
+      "uniform_source_scale": 1.10750734175142,
+      "yaw_rad": 5.21603624931091
+    },
+    {
+      "actual_source_height_m": 0.327242403774144,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "low-broadleaf-groundcover",
+      "local_xz_m": [
+        -4.96999979019165,
+        8.48999977111816
+      ],
+      "root_ground_m": 0.0225711898016243,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_c-mid.glb",
+      "source_bbox_xz_m": [
+        0.432384461164474,
+        0.442319273948669
+      ],
+      "source_id": "calathea-c",
+      "source_triangles": 1415,
+      "uniform_source_scale": 1.15235428910498,
+      "yaw_rad": 3.7250962419506
+    },
+    {
+      "actual_source_height_m": 0.403774388651166,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "anchor-mature-broadleaf",
+      "local_xz_m": [
+        -7.67000007629395,
+        7.1100001335144
+      ],
+      "root_ground_m": 0.0119208121121906,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "source_bbox_xz_m": [
+        0.571553468704224,
+        0.50020706653595
+      ],
+      "source_id": "calathea-a",
+      "source_triangles": 2360,
+      "uniform_source_scale": 0.951637631844288,
+      "yaw_rad": 0.626185357453323
+    },
+    {
+      "actual_source_height_m": 0.483311726592523,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "anchor-mature-broadleaf",
+      "local_xz_m": [
+        -9.05000019073486,
+        3.21000003814697
+      ],
+      "root_ground_m": 0.0213660017636528,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "source_bbox_xz_m": [
+        0.684140682220459,
+        0.59874016046524
+      ],
+      "source_id": "calathea-a",
+      "source_triangles": 2360,
+      "uniform_source_scale": 1.13909559363964,
+      "yaw_rad": 0.400911058525878
+    },
+    {
+      "actual_source_height_m": 0.479494808026814,
+      "base": false,
+      "embed_m": 0.006,
+      "layer": "anchor-mature-broadleaf",
+      "local_xz_m": [
+        -0.370000004768372,
+        12.2299995422363
+      ],
+      "root_ground_m": 0.0292695859196783,
+      "root_site_clearance_m": 0.19,
+      "source": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "source_bbox_xz_m": [
+        0.678737699985504,
+        0.594011664390564
+      ],
+      "source_id": "calathea-a",
+      "source_triangles": 2360,
+      "uniform_source_scale": 1.13009967055262,
+      "yaw_rad": 0.425568267348116
+    }
+  ],
+  "source_root_clearance_proof": [
+    {
+      "local_xz_m": [
+        -6.30999994277954,
+        9.1899995803833
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.0202533066272735
+    },
+    {
+      "local_xz_m": [
+        -10.5699996948242,
+        4.96999979019165
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.0634428644180297
+    },
+    {
+      "local_xz_m": [
+        -7.51000022888184,
+        8.25
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.00654087066650388
+    },
+    {
+      "local_xz_m": [
+        -7.17000007629395,
+        7.6100001335144
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.0460751116275787
+    },
+    {
+      "local_xz_m": [
+        -6.8899998664856,
+        6.98999977111816
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.0606890630722046
+    },
+    {
+      "local_xz_m": [
+        -8.72999954223633,
+        5.94999980926514
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.243050870895386
+    },
+    {
+      "local_xz_m": [
+        -6.48999977111816,
+        9.90999984741211
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.521972692012787
+    },
+    {
+      "local_xz_m": [
+        -9.67000007629395,
+        6.01000022888184
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.0107296288013458
+    },
+    {
+      "local_xz_m": [
+        -7.09000015258789,
+        9.67000007629395
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.412413775920868
+    },
+    {
+      "local_xz_m": [
+        -7.3899998664856,
+        8.85000038146973
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.13652777671814
+    },
+    {
+      "local_xz_m": [
+        -5.1100001335144,
+        8.86999988555908
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.410994467735291
+    },
+    {
+      "local_xz_m": [
+        -8.05000019073486,
+        3.82999992370605
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.0301152098178863
+    },
+    {
+      "local_xz_m": [
+        -9.10999965667725,
+        6.09000015258789
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.306510484218597
+    },
+    {
+      "local_xz_m": [
+        -9.71000003814697,
+        6.42999982833862
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.29247670173645
+    },
+    {
+      "local_xz_m": [
+        -5.46999979019165,
+        8.48999977111816
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.242421782016754
+    },
+    {
+      "local_xz_m": [
+        -1.83000004291534,
+        5.51000022888184
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.14690970659256
+    },
+    {
+      "local_xz_m": [
+        -0.270000010728836,
+        11.1899995803833
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 1.00939792156219
+    },
+    {
+      "local_xz_m": [
+        -10.1300001144409,
+        6.26999998092651
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.0614070475101471
+    },
+    {
+      "local_xz_m": [
+        -0.550000011920929,
+        11.7299995422363
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 1.15289503097534
+    },
+    {
+      "local_xz_m": [
+        -10.4499998092651,
+        4.26999998092651
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.012371711730957
+    },
+    {
+      "local_xz_m": [
+        -4.96999979019165,
+        8.48999977111816
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.603851795196533
+    },
+    {
+      "local_xz_m": [
+        -7.67000007629395,
+        7.1100001335144
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.305226144790649
+    },
+    {
+      "local_xz_m": [
+        -9.05000019073486,
+        3.21000003814697
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 0.121400676965713
+    },
+    {
+      "local_xz_m": [
+        -0.370000004768372,
+        12.2299995422363
+      ],
+      "minimum_existing_root_or_rock_clearance_margin_m": 1.03269356250763
+    }
+  ],
+  "note": "Exact actual A112 verified source selection. A113R2 runtime must preserve these 24 transforms and independently re-run existing root clearance; visual selection never changes simulation or prior saves."
+}

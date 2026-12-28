@@ -1,0 +1,71 @@
+{
+	"a55_facade_retained": true,
+	"fixtures": 45,
+	"garden_receipt": {
+		"applied": false,
+		"headless_visual_skip": true,
+		"native_proof": false,
+		"native_selected_count": 0,
+		"reason": "headless visual allocations skipped"
+	},
+	"headless_visual_skip": true,
+	"house_doors": 12,
+	"house_windows": 17,
+	"isolated_save_path": "user://elyfarm-a113r2-combined-qa-save.json",
+	"native_actual": false,
+	"native_screenshot": null,
+	"resource_gate": {
+		"bays": [
+			{
+				"bay": 1,
+				"colliders": 26,
+				"plant_batches": 0,
+				"plants": 0
+			},
+			{
+				"bay": 2,
+				"colliders": 26,
+				"plant_batches": 0,
+				"plants": 0
+			},
+			{
+				"bay": 3,
+				"colliders": 26,
+				"plant_batches": 0,
+				"plants": 0
+			},
+			{
+				"bay": 4,
+				"colliders": 26,
+				"plant_batches": 0,
+				"plants": 0
+			}
+		],
+		"doors": 12,
+		"far_pose_allocations": 0,
+		"lamps": 45,
+		"logical_roster": 206,
+		"native": false,
+		"near_scene_allocations": 0,
+		"obsolete_greenhouse_instances": 0,
+		"retained_shell_triangles": 68,
+		"same_ledger": true,
+		"same_s7_clock": true,
+		"validated_never_instantiated": 8624,
+		"windows": 17,
+		"year1_arrival_blocked": true
+	},
+	"resume_requested": false,
+	"runtime_schema_version": 4.0,
+	"same_s7_clock_and_ledger": true,
+	"save_schema_version": 2.0,
+	"saved_initial_clock_state": {
+		"elapsed_game_ms": 36000000,
+		"fractional_game_ms": 0.0,
+		"paused": false,
+		"real_to_game": 10.0,
+		"start_local_unix": 1798761600,
+		"version": 1
+	},
+	"visual_candidate_not_in_save": true
+}

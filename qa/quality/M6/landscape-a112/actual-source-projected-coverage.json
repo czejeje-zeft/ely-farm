@@ -1,0 +1,170 @@
+{
+  "grass-b": {
+    "actual_file": "plant-a12/grass_medium_02_b-mid.glb",
+    "sha256": "4c49951bcc9bc0c1629f6dc84274f24d04ab82463f727a9e25abb6c9b1ff6029",
+    "actual_triangles": 704,
+    "actual_bounds_m": [
+      0.17897523567080498,
+      0.17782166739925742,
+      0.19902656227350235
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 8.21380615234375,
+    "actual_opaque_projected_m2_at_source_scale": 0.0029258255882754695,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  },
+  "grass-d": {
+    "actual_file": "plant-a12/grass_medium_02_d-mid.glb",
+    "sha256": "2ec48719016ebd85c9fa557f3369ed770692c354d2086b9554e4c9b9fd31a35f",
+    "actual_triangles": 995,
+    "actual_bounds_m": [
+      0.3138120770454407,
+      0.26037650322541595,
+      0.3612440973520279
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 4.2633056640625,
+    "actual_opaque_projected_m2_at_source_scale": 0.0048330009897794195,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  },
+  "grass-e": {
+    "actual_file": "plant-a12/grass_medium_02_e-mid.glb",
+    "sha256": "1fba2e4faf049f2713c93764c64400a6c1e12ddab8bb12777db25073a2630533",
+    "actual_triangles": 665,
+    "actual_bounds_m": [
+      0.35423658788204193,
+      0.4032361179124564,
+      0.43258142471313477
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 5.10406494140625,
+    "actual_opaque_projected_m2_at_source_scale": 0.007821273521885358,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  },
+  "fern-0": {
+    "actual_file": "pasture-a22/fern-a22-v0-lod1.glb",
+    "sha256": "5e86ccc225fd0f81b336830650694c342bfa258ba51b6a5ac7779fce3cdde775",
+    "actual_triangles": 351,
+    "actual_bounds_m": [
+      0.5519406199455261,
+      0.28671941347420216,
+      0.6134210824966431
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 18.33038330078125,
+    "actual_opaque_projected_m2_at_source_scale": 0.062061547651573575,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  },
+  "fern-1": {
+    "actual_file": "pasture-a22/fern-a22-v1-lod1.glb",
+    "sha256": "0a287f8ffef29828b8616456bfe3f341bfe13a3688f536d594793e78c14db123",
+    "actual_triangles": 1001,
+    "actual_bounds_m": [
+      0.9890158772468567,
+      0.4276947118341923,
+      0.8936897218227386
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 27.02789306640625,
+    "actual_opaque_projected_m2_at_source_scale": 0.23889233691132453,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  },
+  "calathea-a": {
+    "actual_file": "plant-a12/calathea_orbifolia_01_a-mid.glb",
+    "sha256": "e03600a4237c6a544423643cd86bcf9a5274094711c458f406bf8ad3eec68ec3",
+    "actual_triangles": 2360,
+    "actual_bounds_m": [
+      0.6005999147891998,
+      0.4242942640557885,
+      0.5256276577711105
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 46.61865234375,
+    "actual_opaque_projected_m2_at_source_scale": 0.1471713216774857,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  },
+  "calathea-c": {
+    "actual_file": "plant-a12/calathea_orbifolia_01_c-mid.glb",
+    "sha256": "f86f760960e7e565b724bdce8e8e6dbdee45e037ca7b62170d50e08ee8ff4b8d",
+    "actual_triangles": 1415,
+    "actual_bounds_m": [
+      0.37521836161613464,
+      0.2839772514998913,
+      0.3838396817445755
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 46.42486572265625,
+    "actual_opaque_projected_m2_at_source_scale": 0.06686280771239342,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  },
+  "stone-0": {
+    "actual_file": "courtyard-a23/rock_moss_set_01-v0-lod1.glb",
+    "sha256": "c2bd03f46f515bb22808075daeebf008d6b2a15767f1ad8ed2208e431d64299f",
+    "actual_triangles": 2200,
+    "actual_bounds_m": [
+      2.237632155418396,
+      1.4726980924606323,
+      3.364363670349121
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 69.683837890625,
+    "actual_opaque_projected_m2_at_source_scale": 5.245944489647889,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  },
+  "stone-2": {
+    "actual_file": "courtyard-a23/rock_moss_set_01-v2-lod1.glb",
+    "sha256": "8b61457b5bdaaf8b285a5add80d251c7aa2ad434a9eb0ef1014fcdbd12c6d5c2",
+    "actual_triangles": 2200,
+    "actual_bounds_m": [
+      2.108133316040039,
+      1.0996944606304169,
+      2.0783498287200928
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 82.7545166015625,
+    "actual_opaque_projected_m2_at_source_scale": 3.6258382643677876,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  },
+  "stone-4": {
+    "actual_file": "courtyard-a23/rock_moss_set_01-v4-lod1.glb",
+    "sha256": "e7f86a78556a6bb324c1a77fb45c149cc80b3fd52ec5d1e5b2b27b717ef81516",
+    "actual_triangles": 2200,
+    "actual_bounds_m": [
+      1.8137840032577515,
+      1.200895369052887,
+      2.9969455003738403
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 69.7967529296875,
+    "actual_opaque_projected_m2_at_source_scale": 3.7940201368034963,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  },
+  "small-rock": {
+    "actual_file": "courtyard-a23/rock_07-v0-lod1.glb",
+    "sha256": "b2f9a0092fddccea6d670a45e88ead4ce003caf101036838e14842ebfae0d5de",
+    "actual_triangles": 2200,
+    "actual_bounds_m": [
+      0.16806507855653763,
+      0.14369741827249527,
+      0.3198758363723755
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 82.2601318359375,
+    "actual_opaque_projected_m2_at_source_scale": 0.044223011970595937,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  },
+  "pebble": {
+    "actual_file": "courtyard-a23/stone_01-v0-lod1.glb",
+    "sha256": "1aad6d526aa8324ca5be6315ea9b4748ba8252976d2a200ca1ba40f7e1438868",
+    "actual_triangles": 2200,
+    "actual_bounds_m": [
+      0.1464329957962036,
+      0.07100844010710716,
+      0.08896055445075035
+    ],
+    "actual_opaque_projected_coverage_pct_source_bbox": 72.01385498046875,
+    "actual_opaque_projected_m2_at_source_scale": 0.009381072412180981,
+    "mask_resolution": 256,
+    "method": "Actual transformed glTF triangles rasterized orthographically, source texture alpha cutoff and actual UV. Opaque meshes polygon raster. Not measured live scene or photogrammetry claim."
+  }
+}
