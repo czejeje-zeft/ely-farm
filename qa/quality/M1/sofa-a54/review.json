@@ -1,0 +1,108 @@
+{
+  "actual_render_count": 24,
+  "before": [
+    {
+      "dimensions_m": [
+        2.58999991416931,
+        0.91465824842453,
+        0.747711479663849
+      ],
+      "images": [
+        "high-quarter.png",
+        "high-front.png",
+        "high-cushion-close.png",
+        "high-back.png"
+      ],
+      "rendered": true,
+      "triangles": 103296,
+      "variant": "high"
+    },
+    {
+      "dimensions_m": [
+        2.58999991416931,
+        0.914536356925964,
+        0.747711479663849
+      ],
+      "images": [
+        "lod1-quarter.png",
+        "lod1-front.png",
+        "lod1-cushion-close.png",
+        "lod1-back.png"
+      ],
+      "rendered": true,
+      "triangles": 34560,
+      "variant": "lod1"
+    }
+  ],
+  "intermediate": [
+    {
+      "dimensions_m": [
+        2.58999991416931,
+        0.912672698497772,
+        0.748631477355957
+      ],
+      "images": [
+        "high-quarter.png",
+        "high-front.png",
+        "high-cushion-close.png",
+        "high-back.png"
+      ],
+      "rendered": true,
+      "triangles": 103296,
+      "variant": "high"
+    },
+    {
+      "dimensions_m": [
+        2.58999991416931,
+        0.912628948688507,
+        0.748631536960602
+      ],
+      "images": [
+        "lod1-quarter.png",
+        "lod1-front.png",
+        "lod1-cushion-close.png",
+        "lod1-back.png"
+      ],
+      "rendered": true,
+      "triangles": 34560,
+      "variant": "lod1"
+    }
+  ],
+  "final": [
+    {
+      "dimensions_m": [
+        2.58999991416931,
+        0.912672698497772,
+        0.750730812549591
+      ],
+      "images": [
+        "high-quarter.png",
+        "high-front.png",
+        "high-cushion-close.png",
+        "high-back.png"
+      ],
+      "rendered": true,
+      "triangles": 100352,
+      "variant": "high"
+    },
+    {
+      "dimensions_m": [
+        2.58999991416931,
+        0.912628948688507,
+        0.750730812549591
+      ],
+      "images": [
+        "lod1-quarter.png",
+        "lod1-front.png",
+        "lod1-cushion-close.png",
+        "lod1-back.png"
+      ],
+      "rendered": true,
+      "triangles": 34304,
+      "variant": "lod1"
+    }
+  ],
+  "technical": "PASS actual independent modern timber sofa, soft separate seats and pillows, actual scanned linen and timber UV mapping; source high 100352 triangles and LOD 34304 after seam correction. Exact meter-scale fits family-sofa collision footprint.",
+  "visual_review": "First exposure blown, second seams floated; third seams derived from exact mesh and correct physical projected UV. Cleaner rounded upholstery and visible woven material; still idealized folds and straight wood. Candidate for controlled world review, not final photoreal asset.",
+  "visual_gate": "FAIL (candidate substantially better than previous cuboid sofa)."
+}

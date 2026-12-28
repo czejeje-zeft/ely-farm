@@ -1,0 +1,26 @@
+{
+  "file": "modern-timber-linen-sofa.glb",
+  "sha256": "98ae9ca75117bfa631dac6fb6a3ad1be9fb8f453347c848be326b1c9125da71e",
+  "bytes": 6617900,
+  "nominal_dimensions_m": [
+    2.59,
+    0.91,
+    0.82
+  ],
+  "coordinate_system": "+Z front, Y up, meter scale",
+  "license": "Original ELY Farm geometric model, CC0 source PBR materials",
+  "sources": [
+    {
+      "path": "rough_linen/warm-linen.jpg and nor_gl.jpg",
+      "source": "https://polyhaven.com/a/rough_linen"
+    },
+    {
+      "path": "brown_planks_08/diffuse.jpg and nor_gl.jpg",
+      "source": "https://polyhaven.com/a/brown_planks_08"
+    }
+  ],
+  "visual_status": "pending native independent multi-angle review",
+  "lod_file": "modern-timber-linen-sofa-lod1.glb",
+  "lod_sha256": "4b0d4bbb0a81b92c65e99b0735945e3f8a03d8b6c834db9c7436d86de754f5ae",
+  "lod_bytes": 4646268
+}

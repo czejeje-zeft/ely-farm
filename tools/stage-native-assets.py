@@ -719,3 +719,19 @@ if (a52_src/'manifest.json').exists():
         if item.get('lod_file'):
             src=a52_src/item['lod_file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['lod_sha256'];copy_changed(src,a52_dest/src.name)
     copy_changed(a52_src/'manifest.json',a52_dest/'manifest.json')
+
+# A54 new CC0 pure skies, original fitted modern sofa, and crop-derived mask.
+a54_sky=root/'assets/source-sky-a54'
+if (a54_sky/'manifest.json').exists():
+    a54_target=out/'sky-a54';a54_target.mkdir(exist_ok=True)
+    for entry in json.loads((a54_sky/'manifest.json').read_text(encoding='utf-8')).values():
+        src=a54_sky/entry['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==entry['sha256'];copy_changed(src,a54_target/src.name)
+    copy_changed(a54_sky/'manifest.json',a54_target/'manifest.json')
+for group in ['sofa-a54','ground-a54']:
+    a54_src=root/('assets/source-'+group)
+    if not (a54_src/'manifest.json').exists():continue
+    a54_target=out/group;a54_target.mkdir(exist_ok=True);entry=json.loads((a54_src/'manifest.json').read_text(encoding='utf-8'))
+    src=a54_src/entry['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==entry['sha256'];copy_changed(src,a54_target/src.name)
+    if entry.get('lod_file'):
+        src=a54_src/entry['lod_file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==entry['lod_sha256'];copy_changed(src,a54_target/src.name)
+    copy_changed(a54_src/'manifest.json',a54_target/'manifest.json')

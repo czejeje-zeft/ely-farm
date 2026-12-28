@@ -159,3 +159,11 @@ qa/quality/M6/profile-a53/**/*.png
 qa/quality/M6/profile-a53/*-local.txt
 qa/quality/M6/visual-a53/**/*.png
 qa/quality/M6/visual-a53/*-local.txt
+
+# A54 model lab original screenshots and local runtime traces.
+qa/quality/M1/grass-a54/**/*.png
+qa/quality/M1/grass-a54/*-local.txt
+qa/quality/M1/sofa-a54/**/*.png
+qa/quality/M1/sofa-a54/*-local.txt
+qa/quality/M6/visual-a54/**/*.png
+qa/quality/M6/visual-a54/*-local.txt

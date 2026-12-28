@@ -1,0 +1,8 @@
+{
+  "file": "cultivated-mask.png",
+  "sha256": "3b19d4cf9fa14bc0bb89faac14c6c08134045a387f5afe05d394c19603a8958d",
+  "source": "canonical crop-sites.json and vegetation-mask.png; radius 1.5m and bounded 0.75m closing, explicit shared road exclusion",
+  "actual_crop_sites": 6375,
+  "mask_area_m2": 26691.125,
+  "geometry_changed": false
+}
