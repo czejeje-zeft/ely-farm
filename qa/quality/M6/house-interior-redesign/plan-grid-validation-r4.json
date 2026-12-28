@@ -1,0 +1,270 @@
+{
+  "wall_furniture_overlap_flags": [],
+  "gross_centerline_m2": 207,
+  "exterior_openings_unchanged": true,
+  "exterior_window_count": 16,
+  "internal_glazing_count": 1,
+  "physical_doors": 12,
+  "old_physical_doors": 15,
+  "room_area_m2": {
+    "master": 17.73,
+    "ensuite": 3.96,
+    "bed2": 10.017,
+    "bed3": 15.3,
+    "office": 14.4,
+    "hall": 4.293,
+    "living": 42.31,
+    "library": 11.47,
+    "access": 7.12,
+    "bath": 8.4,
+    "kitchen": 14.06,
+    "bakery": 16.34,
+    "service": 11.24,
+    "workshop": 17.28,
+    "laundry": 6.84,
+    "stairs": 6.24
+  },
+  "master_queen_side_clear_m": {
+    "west": 0.685,
+    "east": 0.685
+  },
+  "master_queen_both_side_grid_connected": true,
+  "player_radius_m": 0.3,
+  "required_clearance_radius_m": 0.33,
+  "grid_resolution_m": 0.025,
+  "all_zone_centers_connected": true,
+  "plan_reachable_area": [
+    {
+      "room": "master",
+      "gross_m2": 17.73,
+      "reachable_player_center_m2": 4.98
+    },
+    {
+      "room": "ensuite",
+      "gross_m2": 3.96,
+      "reachable_player_center_m2": 0.63
+    },
+    {
+      "room": "bed2",
+      "gross_m2": 10.017,
+      "reachable_player_center_m2": 1.11
+    },
+    {
+      "room": "bed3",
+      "gross_m2": 15.3,
+      "reachable_player_center_m2": 4.0
+    },
+    {
+      "room": "office",
+      "gross_m2": 14.4,
+      "reachable_player_center_m2": 3.63
+    },
+    {
+      "room": "hall",
+      "gross_m2": 4.293,
+      "reachable_player_center_m2": 2.14
+    },
+    {
+      "room": "living",
+      "gross_m2": 42.31,
+      "reachable_player_center_m2": 16.11
+    },
+    {
+      "room": "library",
+      "gross_m2": 11.47,
+      "reachable_player_center_m2": 3.69
+    },
+    {
+      "room": "access",
+      "gross_m2": 7.12,
+      "reachable_player_center_m2": 3.47
+    },
+    {
+      "room": "bath",
+      "gross_m2": 8.4,
+      "reachable_player_center_m2": 2.65
+    },
+    {
+      "room": "kitchen",
+      "gross_m2": 14.06,
+      "reachable_player_center_m2": 5.35
+    },
+    {
+      "room": "bakery",
+      "gross_m2": 16.34,
+      "reachable_player_center_m2": 4.73
+    },
+    {
+      "room": "service",
+      "gross_m2": 11.24,
+      "reachable_player_center_m2": 3.91
+    },
+    {
+      "room": "workshop",
+      "gross_m2": 17.28,
+      "reachable_player_center_m2": 5.33
+    },
+    {
+      "room": "laundry",
+      "gross_m2": 6.84,
+      "reachable_player_center_m2": 1.34
+    },
+    {
+      "room": "stairs",
+      "gross_m2": 6.24,
+      "reachable_player_center_m2": 2.44
+    }
+  ],
+  "furniture_outside_room": [],
+  "door_swing_conflicts": [],
+  "furniture_overlaps": [],
+  "limits": "Conservative 2D planned collision, not actual engine route. Door swings and furniture geometry must verify in 3D. Gross centerline area includes wall thickness. Stair 1.3m bay, existing 1.10m treads and rail geometry. No structural/code compliance claim.",
+  "r4_lounge_changes": {
+    "family-sofa": {
+      "old": {
+        "id": "family-sofa",
+        "room": "living",
+        "kind": "sofa",
+        "x": 0.67,
+        "z": 6.67,
+        "w": 0.82,
+        "d": 2.65,
+        "h": 0.91,
+        "rotation": 90,
+        "asset": null,
+        "collision": true
+      },
+      "new": {
+        "id": "family-sofa",
+        "room": "living",
+        "kind": "sofa",
+        "x": 1.62,
+        "z": 7.55,
+        "w": 0.82,
+        "d": 2.65,
+        "h": 0.91,
+        "rotation": 90,
+        "asset": null,
+        "collision": true,
+        "custom_yaw": 90
+      }
+    },
+    "family-coffee": {
+      "old": {
+        "id": "family-coffee",
+        "room": "living",
+        "kind": "coffee table",
+        "x": 1.58,
+        "z": 6.8,
+        "w": 0.95,
+        "d": 0.58,
+        "h": 0.43,
+        "rotation": 90,
+        "asset": "modern_coffee_table_01",
+        "collision": true
+      },
+      "new": {
+        "id": "family-coffee",
+        "room": "living",
+        "kind": "coffee table",
+        "x": 1.62,
+        "z": 6.37,
+        "w": 0.95,
+        "d": 0.58,
+        "h": 0.43,
+        "rotation": 0,
+        "asset": "modern_coffee_table_01",
+        "collision": true
+      }
+    },
+    "family-media": {
+      "old": {
+        "id": "family-media",
+        "room": "living",
+        "kind": "media cabinet",
+        "x": 3.15,
+        "z": 6.25,
+        "w": 0.42,
+        "d": 1.3,
+        "h": 0.58,
+        "rotation": 90,
+        "asset": "modern_wooden_cabinet",
+        "collision": true
+      },
+      "new": {
+        "id": "family-media",
+        "room": "living",
+        "kind": "media cabinet",
+        "x": 1.72,
+        "z": 4.83,
+        "w": 1.3,
+        "d": 0.42,
+        "h": 0.58,
+        "rotation": 0,
+        "asset": "modern_wooden_cabinet",
+        "collision": true
+      }
+    },
+    "family-chair": {
+      "old": {
+        "id": "family-chair",
+        "room": "living",
+        "kind": "lounge chair",
+        "x": 2.13,
+        "z": 8.05,
+        "w": 0.77,
+        "d": 0.76,
+        "h": 0.89,
+        "rotation": 180,
+        "asset": "mid_century_lounge_chair",
+        "collision": true
+      },
+      "new": {
+        "id": "family-chair",
+        "room": "living",
+        "kind": "lounge chair",
+        "x": 3.05,
+        "z": 6.05,
+        "w": 0.77,
+        "d": 0.76,
+        "h": 0.89,
+        "rotation": -90,
+        "asset": "mid_century_lounge_chair",
+        "collision": true
+      }
+    },
+    "family-media-screen": {
+      "old": {
+        "id": "family-media-screen",
+        "room": "living",
+        "kind": "media screen",
+        "x": 3.15,
+        "z": 6.25,
+        "w": 0.12,
+        "d": 1.02,
+        "h": 0.52,
+        "rotation": 0,
+        "asset": null,
+        "collision": false,
+        "custom_yaw": 0
+      },
+      "new": {
+        "id": "family-media-screen",
+        "room": "living",
+        "kind": "media screen",
+        "x": 1.72,
+        "z": 4.83,
+        "w": 0.12,
+        "d": 1.02,
+        "h": 0.52,
+        "rotation": 0,
+        "asset": null,
+        "collision": false,
+        "custom_yaw": 90
+      }
+    }
+  },
+  "entry_center_clearance_m": 0.45,
+  "coffee_sofa_edge_clear_m": 0.48,
+  "media_wall_clear_m": 0.055
+}

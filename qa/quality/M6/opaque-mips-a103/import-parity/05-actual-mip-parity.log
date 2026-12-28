@@ -1,0 +1,47 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/generated/house-a15/materials/white_plaster_02/clean-plaster.jpg'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2894)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://test_house_mip_import_a103.gd:12)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/generated/house-a15/materials/white_plaster_02/nor_gl.jpg'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2894)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://test_house_mip_import_a103.gd:12)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/generated/house-a15/materials/white_plaster_02/rough.jpg'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2894)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://test_house_mip_import_a103.gd:12)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/generated/house-a15/materials/wood_floor/diffuse.jpg'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2894)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://test_house_mip_import_a103.gd:12)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/generated/house-a15/materials/wood_floor/nor_gl.jpg'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2894)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://test_house_mip_import_a103.gd:12)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/generated/house-a15/materials/wood_floor/rough.jpg'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2894)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://test_house_mip_import_a103.gd:12)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/generated/house-a15/materials/wood_floor/ao.jpg'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2894)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://test_house_mip_import_a103.gd:12)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/generated/house-a15/materials/marble_01/diffuse.jpg'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2894)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://test_house_mip_import_a103.gd:12)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/generated/house-a15/materials/marble_01/nor_gl.jpg'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2894)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://test_house_mip_import_a103.gd:12)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/generated/house-a15/materials/marble_01/rough.jpg'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2894)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://test_house_mip_import_a103.gd:12)
+WARNING: Loaded resource as image file, this will not work on export: 'res://assets/generated/house-a15/materials/marble_01/ao.jpg'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2894)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://test_house_mip_import_a103.gd:12)
+A103_ACTUAL_IMPORT_PARITY_PASS 11 [{"dimensions":"(1024, 1024)","levels":10,"mip0_and_all_lower_levels_exact":true,"normal_renormalized":false,"path":"res://assets/generated/house-a15/materials/white_plaster_02/clean-plaster.jpg"},{"dimensions":"(1024, 1024)","levels":10,"mip0_and_all_lower_levels_exact":true,"normal_renormalized":true,"path":"res://assets/generated/house-a15/materials/white_plaster_02/nor_gl.jpg"},{"dimensions":"(1024, 1024)","levels":10,"mip0_and_all_lower_levels_exact":true,"normal_renormalized":false,"path":"res://assets/generated/house-a15/materials/white_plaster_02/rough.jpg"},{"dimensions":"(1024, 1024)","levels":10,"mip0_and_all_lower_levels_exact":true,"normal_renormalized":false,"path":"res://assets/generated/house-a15/materials/wood_floor/diffuse.jpg"},{"dimensions":"(1024, 1024)","levels":10,"mip0_and_all_lower_levels_exact":true,"normal_renormalized":true,"path":"res://assets/generated/house-a15/materials/wood_floor/nor_gl.jpg"},{"dimensions":"(1024, 1024)","levels":10,"mip0_and_all_lower_levels_exact":true,"normal_renormalized":false,"path":"res://assets/generated/house-a15/materials/wood_floor/rough.jpg"},{"dimensions":"(1024, 1024)","levels":10,"mip0_and_all_lower_levels_exact":true,"normal_renormalized":false,"path":"res://assets/generated/house-a15/materials/wood_floor/ao.jpg"},{"dimensions":"(1024, 1024)","levels":10,"mip0_and_all_lower_levels_exact":true,"normal_renormalized":false,"path":"res://assets/generated/house-a15/materials/marble_01/diffuse.jpg"},{"dimensions":"(1024, 1024)","levels":10,"mip0_and_all_lower_levels_exact":true,"normal_renormalized":true,"path":"res://assets/generated/house-a15/materials/marble_01/nor_gl.jpg"},{"dimensions":"(1024, 1024)","levels":10,"mip0_and_all_lower_levels_exact":true,"normal_renormalized":false,"path":"res://assets/generated/house-a15/materials/marble_01/rough.jpg"},{"dimensions":"(1024, 1024)","levels":10,"mip0_and_all_lower_levels_exact":true,"normal_renormalized":false,"path":"res://assets/generated/house-a15/materials/marble_01/ao.jpg"}]

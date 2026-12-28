@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+HOUSE_A100_R4_INTERIOR_BUILT doors=12 wallSegments=110 windows=17 furniture=51
+A100_ACTUAL_PHYSICAL_DOORS_OPEN_PASS 13 walls 25
+A100_ACTUAL_ALL_ROOMS_WALKED_PASS 18 travel 101.23753279727
+A100_R4_ACTUAL_ROUTE_PASS 34 actual travel 120.441248131916

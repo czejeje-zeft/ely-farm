@@ -1,0 +1,101 @@
+{
+	"R4_actual_geometry": true,
+	"actual_colliders": 227,
+	"changed_lounge_ids": [
+		"family-sofa",
+		"family-coffee",
+		"family-media",
+		"family-media-screen",
+		"family-chair"
+	],
+	"measured_decoration": [
+		{
+			"base": 0.566000044345856,
+			"object": "reading book/tray",
+			"support": "family-coffee",
+			"top": 0.565000057220459
+		},
+		{
+			"bounds": "[P: (-7.394832, 0.438, -4.170002), S: (0.449668, 0.340323, 0.46)]",
+			"object": "lounge plant",
+			"placement": "within corner against solid wall",
+			"source": "existing calathea"
+		},
+		{
+			"actual_support_y": 1.04450011253357,
+			"bounds": "[P: (-0.035001, 1.0445, 8.481), S: (0.63, 0.3, 0.289)]",
+			"object": "Electronics parts workstation",
+			"support": "workbench-south"
+		},
+		{
+			"actual_support_y": 1.04450011253357,
+			"bounds": "[P: (2.304997, 1.0445, 8.445004), S: (0.609822, 0.184823, 0.254997)]",
+			"object": "Soldering power supply and stand",
+			"support": "workbench-south"
+		}
+	],
+	"preserved_furniture_anchors": 46,
+	"roof_furniture": [
+		{
+			"asset": "OutdoorTeakChairR4_00",
+			"bounds": "[P: (1.295002, 3.102, 1.8251), S: (0.709999, 0.833834, 0.772295)]",
+			"floor_contact": 0.00199999809265128,
+			"max_plan": "(9.505001, 11.59739)",
+			"min_plan": "(8.795002, 10.8251)",
+			"physical": true,
+			"source": "original measured teak seating geometry, existing scanned timber/linen materials"
+		},
+		{
+			"asset": "OutdoorTeakChairR4_01",
+			"bounds": "[P: (3.594997, 3.102, 1.8251), S: (0.709999, 0.833834, 0.772295)]",
+			"floor_contact": 0.00199999809265128,
+			"max_plan": "(11.805, 11.59739)",
+			"min_plan": "(11.095, 10.8251)",
+			"physical": true,
+			"source": "original measured teak seating geometry, existing scanned timber/linen materials"
+		},
+		{
+			"asset": "OutdoorTeakChairR4_02",
+			"bounds": "[P: (1.295002, 3.102, 4.402605), S: (0.709999, 0.833834, 0.772295)]",
+			"floor_contact": 0.00199999809265128,
+			"max_plan": "(9.505001, 14.1749)",
+			"min_plan": "(8.795002, 13.40261)",
+			"physical": true,
+			"source": "original measured teak seating geometry, existing scanned timber/linen materials"
+		},
+		{
+			"asset": "OutdoorTeakChairR4_03",
+			"bounds": "[P: (3.594997, 3.102, 4.402605), S: (0.709999, 0.833834, 0.772295)]",
+			"floor_contact": 0.00199999809265128,
+			"max_plan": "(11.805, 14.1749)",
+			"min_plan": "(11.095, 13.40261)",
+			"physical": true,
+			"source": "original measured teak seating geometry, existing scanned timber/linen materials"
+		},
+		{
+			"asset": "OutdoorTeakSlatTableR4",
+			"bounds": "[P: (2.250003, 3.102, 3.188999), S: (1.1, 0.427, 0.623002)]",
+			"floor_contact": 0.00199999809265128,
+			"max_plan": "(10.85, 12.812)",
+			"min_plan": "(9.750003, 12.189)",
+			"physical": true,
+			"source": "original measured teak seating geometry, existing scanned timber/linen materials"
+		},
+		{
+			"asset": "calathea_orbifolia_01_a",
+			"floor_contact": 0.004,
+			"physical": true,
+			"site": "(7.6, 11.8)",
+			"source_foliage_bounds": "[P: (-0.289999, 3.547, 2.458686), S: (0.78, 0.551032, 0.682634)]"
+		},
+		{
+			"asset": "anthurium_botany_01_b",
+			"floor_contact": 0.004,
+			"physical": true,
+			"site": "(7.6, 14.75)",
+			"source_foliage_bounds": "[P: (-0.290002, 3.547, 5.455244), S: (0.78, 0.485209, 0.589513)]"
+		}
+	],
+	"same_structural_layout": true,
+	"unchanged_gameplay_stations": 14
+}

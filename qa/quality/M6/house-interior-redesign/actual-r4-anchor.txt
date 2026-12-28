@@ -1,0 +1,18 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+HOUSE_A100_R4_INTERIOR_BUILT doors=12 wallSegments=110 windows=17 furniture=51
+A100_ACTUAL_SOURCE_RAY kitchen-dry
+A100_ACTUAL_SOURCE_RAY kitchen-prep
+A100_ACTUAL_SOURCE_RAY kitchen-output
+A100_ACTUAL_SOURCE_RAY kitchen-fridge
+A100_ACTUAL_SOURCE_RAY kitchen-stove
+A100_ACTUAL_SOURCE_RAY bakery-rack
+A100_ACTUAL_SOURCE_RAY bakery-output
+A100_ACTUAL_SOURCE_RAY bakery-prep
+A100_ACTUAL_SOURCE_RAY bakery-mixer
+A100_ACTUAL_SOURCE_RAY bakery-bench
+A100_ACTUAL_SOURCE_RAY bakery-oven
+A100_ACTUAL_SOURCE_RAY main_table
+A100_ACTUAL_SOURCE_RAY main_bed
+A100_ACTUAL_SOURCE_RAY house_shower
+A100_R4_ACTUAL_SOURCE_ANCHOR_RAYS_PASS 14
