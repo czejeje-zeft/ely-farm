@@ -174,3 +174,7 @@ For M1–M6 visual approval, every relevant category ≥8/10 on intended quality
 
 ### A53 graphics-first correction (Dec 28, user feedback)
 Freeze new gameplay additions until measurable graphics progress. 35 actual matched-camera native probes show residence contributes ~2213 draw calls, private vehicles ~2005 at garage. Exact spatial/material batches shall preserve geometry, interactive doors and collisions; no hiding real objects as optimization. Compare actual native-resolution MSAA, natural photographic terrain, lighting, foliage, indoor/outdoor views. Do not call graphics hyperreal without visual evidence meeting threshold.
+
+
+### A54 visual candidate (not release)
+48 independent actual model captures over revisions for new creased grass and modern timber/linen sofa; two licensed pure sky HDRIs and crop-derived ground mask. 12 actual world camera comparisons preserve 1677 lawn tiles, physical sofa footprint, all 44 furniture groups and 15 doors; 850 distant source card trees outside parcel. Three exact static house groups reduce calls without garden batch shading error. 23.2-30.4 FPS in six native stationary camera tests at 1x MSAA2; still no full-route, physical Android or hyperreal pass. A55 focus on realistic indirect/indoor lighting, actual near tree and understory composition, and renderer tiers.

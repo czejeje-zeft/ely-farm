@@ -1,0 +1,195 @@
+{
+	"batch_proof": [
+		{
+			"root": "Measured shell",
+			"stats": {
+				"merged_surfaces": 113,
+				"merged_triangles": 160832,
+				"original_mesh_instances": 436,
+				"original_surfaces": 436,
+				"original_triangles": 160832,
+				"unbatched_rejected": 26
+			}
+		},
+		{
+			"root": "Functionally arranged furniture",
+			"stats": {
+				"merged_surfaces": 157,
+				"merged_triangles": 550479,
+				"original_mesh_instances": 437,
+				"original_surfaces": 454,
+				"original_triangles": 550479,
+				"unbatched_rejected": 10
+			}
+		},
+		{
+			"root": "Roof _ terrace",
+			"stats": {
+				"merged_surfaces": 32,
+				"merged_triangles": 19106,
+				"original_mesh_instances": 78,
+				"original_surfaces": 78,
+				"original_triangles": 19106,
+				"unbatched_rejected": 4
+			}
+		}
+	],
+	"doors": 15,
+	"forest_tree_cards": 850,
+	"furniture": 44,
+	"lawn_sites": 1677,
+	"physical_android": false,
+	"rendered": true,
+	"samples": [
+		{
+			"camera_position": "(-76.0, 1.720136, -81.0)",
+			"file": "courtyard-before.png",
+			"median_draw_calls": 2572,
+			"median_fps": 30.9004387862308,
+			"median_primitives": 1247922,
+			"median_process_ms": 37.256,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 39.092,
+			"site": "courtyard",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-76.9, 1.718437, -77.0)",
+			"file": "porch-lawn-before.png",
+			"median_draw_calls": 3105,
+			"median_fps": 25.7898130238556,
+			"median_primitives": 2021187,
+			"median_process_ms": 114.915,
+			"orientation": "[X: (0.862525, 0.0, 0.506015), Y: (0.079314, 0.987639, -0.135195), Z: (-0.49976, 0.156743, 0.851864)]",
+			"p95_frame_ms": 48.95,
+			"site": "porch-lawn",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-74.15, 1.83959, -93.1)",
+			"file": "living-room-before.png",
+			"median_draw_calls": 2233,
+			"median_fps": 27.7739202888488,
+			"median_primitives": 1037502,
+			"median_process_ms": 34.705,
+			"orientation": "[X: (-0.59701, 0.0, -0.802234), Y: (-0.205443, 0.966653, 0.152888), Z: (0.775482, 0.256089, -0.577102)]",
+			"p95_frame_ms": 40.611,
+			"site": "living-room",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-80.0, 1.718346, -2.0)",
+			"file": "crop-lane-before.png",
+			"median_draw_calls": 1826,
+			"median_fps": 30.3997568019456,
+			"median_primitives": 634172,
+			"median_process_ms": 100.435,
+			"orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+			"p95_frame_ms": 39.061,
+			"site": "crop-lane",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(96.0, 1.720391, 88.60001)",
+			"file": "animal-pond-before.png",
+			"median_draw_calls": 3367,
+			"median_fps": 27.708506511499,
+			"median_primitives": 1294835,
+			"median_process_ms": 39.763,
+			"orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.980799, -0.195019), Z: (0.0, 0.195019, 0.980799)]",
+			"p95_frame_ms": 42.98,
+			"site": "animal-pond",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-64.0, 1.720391, -64.0)",
+			"file": "garage-before.png",
+			"median_draw_calls": 4306,
+			"median_fps": 25.9666069434707,
+			"median_primitives": 1546528,
+			"median_process_ms": 164.657,
+			"orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.996815, -0.079745), Z: (0.0, 0.079745, 0.996815)]",
+			"p95_frame_ms": 43.838,
+			"site": "garage",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-76.0, 1.719219, -81.0)",
+			"file": "courtyard-after.png",
+			"median_draw_calls": 1652,
+			"median_fps": 29.5718003312042,
+			"median_primitives": 1276820,
+			"median_process_ms": 46.068,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 52.648,
+			"site": "courtyard",
+			"variant": "after"
+		},
+		{
+			"camera_position": "(-76.9, 1.718437, -77.0)",
+			"file": "porch-lawn-after.png",
+			"median_draw_calls": 1993,
+			"median_fps": 23.204009652868,
+			"median_primitives": 2158831,
+			"median_process_ms": 53.905,
+			"orientation": "[X: (0.862525, 0.0, 0.506015), Y: (0.079314, 0.987639, -0.135195), Z: (-0.49976, 0.156743, 0.851864)]",
+			"p95_frame_ms": 49.632,
+			"site": "porch-lawn",
+			"variant": "after"
+		},
+		{
+			"camera_position": "(-74.15, 1.83959, -93.1)",
+			"file": "living-room-after.png",
+			"median_draw_calls": 2096,
+			"median_fps": 30.0824258468203,
+			"median_primitives": 1208253,
+			"median_process_ms": 493.048,
+			"orientation": "[X: (-0.59701, 0.0, -0.802234), Y: (-0.205443, 0.966653, 0.152888), Z: (0.775482, 0.256089, -0.577102)]",
+			"p95_frame_ms": 42.751,
+			"site": "living-room",
+			"variant": "after"
+		},
+		{
+			"camera_position": "(-80.0, 1.718346, -2.0)",
+			"file": "crop-lane-after.png",
+			"median_draw_calls": 1788,
+			"median_fps": 30.3711352730365,
+			"median_primitives": 571267,
+			"median_process_ms": 29.507,
+			"orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+			"p95_frame_ms": 41.512,
+			"site": "crop-lane",
+			"variant": "after"
+		},
+		{
+			"camera_position": "(96.0, 1.720391, 88.60001)",
+			"file": "animal-pond-after.png",
+			"median_draw_calls": 2588,
+			"median_fps": 30.0742834801961,
+			"median_primitives": 1297550,
+			"median_process_ms": 33.12,
+			"orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.980799, -0.195019), Z: (0.0, 0.195019, 0.980799)]",
+			"p95_frame_ms": 35.107,
+			"site": "animal-pond",
+			"variant": "after"
+		},
+		{
+			"camera_position": "(-64.0, 1.720391, -64.0)",
+			"file": "garage-after.png",
+			"median_draw_calls": 3555,
+			"median_fps": 29.1120815138282,
+			"median_primitives": 1741179,
+			"median_process_ms": 362.684,
+			"orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.996815, -0.079745), Z: (0.0, 0.079745, 0.996815)]",
+			"p95_frame_ms": 41.305,
+			"site": "garage",
+			"variant": "after"
+		}
+	],
+	"sofa_bounds_m": [
+		0.750730931758881,
+		0.912628948688507,
+		2.59000015258789
+	],
+	"visual_gate": "pending actual visual review"
+}
