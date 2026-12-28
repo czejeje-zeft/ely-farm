@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://estate_a70_forage_review.gd" id="1"]
+[node name="ForageA70FixedReview" type="Node3D"]
+script = ExtResource("1")

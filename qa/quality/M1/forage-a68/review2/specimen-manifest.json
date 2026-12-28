@@ -1,0 +1,21 @@
+{
+  "geometry_exports": [
+    {
+      "file": "forage-lod0.glb",
+      "bytes": 983596,
+      "sha256": "1a27294340fabad8373d67c573a54f65ed45c25a71795c443720b1dc7930ead8"
+    },
+    {
+      "file": "forage-lod1.glb",
+      "bytes": 315280,
+      "sha256": "640ae0996e5c442309b6f8e60c7554beab23f0871e8e8ba3153638b5572d2e7e"
+    },
+    {
+      "file": "forage-lod2.glb",
+      "bytes": 130624,
+      "sha256": "f934ec57cf849d993e57dcbbb938957e4fd76bcc54fdf386a2ed8d46f64d6a58"
+    }
+  ],
+  "actual_lab": "A68_REAL_FORAGE_LAB_PASS",
+  "source": "native/forage_a68_patch.gd"
+}

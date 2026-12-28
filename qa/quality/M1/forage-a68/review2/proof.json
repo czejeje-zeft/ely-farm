@@ -1,0 +1,25 @@
+{
+	"actual_native": true,
+	"source": "original deterministic physical leaf geometry; existing source botanical texture",
+	"species": "generic tropical forage, not a certified cultivar",
+	"variants": [
+		{
+			"actual_triangles": 15200,
+			"bounds_m": "[P: (-1.493723, 0.0, -1.358716), S: (2.928272, 1.141612, 2.707689)]",
+			"lod": 0,
+			"no_alpha": true
+		},
+		{
+			"actual_triangles": 4080,
+			"bounds_m": "[P: (-1.34095, 0.0, -1.324075), S: (2.728126, 0.987129, 2.626408)]",
+			"lod": 1,
+			"no_alpha": true
+		},
+		{
+			"actual_triangles": 1040,
+			"bounds_m": "[P: (-1.338504, 0.0, -1.324105), S: (2.725717, 0.975794, 2.626463)]",
+			"lod": 2,
+			"no_alpha": true
+		}
+	]
+}

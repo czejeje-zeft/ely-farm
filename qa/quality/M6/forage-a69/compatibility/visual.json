@@ -1,0 +1,367 @@
+{
+	"actual_native": true,
+	"facade": "A55 original unchanged",
+	"forage": {
+		"actual_triangles": [
+			15200,
+			4080,
+			1040
+		],
+		"actual_two_view_impostors": true,
+		"canonical_points": 9374,
+		"logical_rows": 7036,
+		"preserved_original_footprint": true,
+		"target_bounds_m": "[P: (-0.942914, 0.0, -0.977025), S: (1.885827, 0.760998, 1.954049)]"
+	},
+	"physical_android": false,
+	"samples": [
+		{
+			"camera_position": "(-77.0, 1.720136, 2.0)",
+			"crops": {
+				"actual_card_count": 949,
+				"culled_visual_only": 5946,
+				"geometry_triangles": 118174,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 28.276,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					3,
+					25,
+					113,
+					949
+				]
+			},
+			"file": "forage-edge-baseline-eco.png",
+			"median_draw_calls": 1416,
+			"median_fps": 24.709050925354,
+			"median_primitives": 1176277,
+			"median_process_ms": 53.011,
+			"msaa": 0,
+			"orientation": "[X: (-0.83205, 0.0, 0.5547), Y: (0.214275, 0.922377, 0.321413), Z: (-0.511643, 0.38629, -0.767464)]",
+			"p95_frame_ms": 43.257,
+			"resolution_scale": 0.800000011920929,
+			"screen_space_aa": 0,
+			"site": "forage-edge",
+			"variant": "baseline-eco"
+		},
+		{
+			"camera_position": "(-80.0, 1.750664, -2.0)",
+			"crops": {
+				"actual_card_count": 515,
+				"culled_visual_only": 6433,
+				"geometry_triangles": 59600,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 29.862,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					10,
+					78,
+					515
+				]
+			},
+			"file": "forage-panorama-baseline-eco.png",
+			"median_draw_calls": 1736,
+			"median_fps": 22.0366248705348,
+			"median_primitives": 821631,
+			"median_process_ms": 39.875,
+			"msaa": 0,
+			"orientation": "[X: (-0.387232, 0.0, 0.921982), Y: (0.01292, 0.999902, 0.005426), Z: (-0.921892, 0.014013, -0.387194)]",
+			"p95_frame_ms": 53.239,
+			"resolution_scale": 0.75,
+			"screen_space_aa": 0,
+			"site": "forage-panorama",
+			"variant": "baseline-eco"
+		},
+		{
+			"camera_position": "(-76.0, 1.743047, -81.0)",
+			"crops": {
+				"actual_card_count": 136,
+				"culled_visual_only": 6900,
+				"geometry_triangles": 0,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 10.327,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					0,
+					0,
+					136
+				]
+			},
+			"file": "courtyard-baseline-eco.png",
+			"median_draw_calls": 1765,
+			"median_fps": 21.2210597797254,
+			"median_primitives": 1839278,
+			"median_process_ms": 34.996,
+			"msaa": 0,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 64.973,
+			"resolution_scale": 0.699999988079071,
+			"screen_space_aa": 0,
+			"site": "courtyard",
+			"variant": "baseline-eco"
+		},
+		{
+			"camera_position": "(-77.0, 1.720391, 2.0)",
+			"crops": {
+				"actual_card_count": 962,
+				"culled_visual_only": 5946,
+				"geometry_triangles": 236400,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 25.127,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					3,
+					20,
+					105,
+					962
+				]
+			},
+			"file": "forage-edge-new-forage-eco.png",
+			"median_draw_calls": 1416,
+			"median_fps": 28.5943040146403,
+			"median_primitives": 1401997,
+			"median_process_ms": 706.172,
+			"msaa": 0,
+			"orientation": "[X: (-0.83205, 0.0, 0.5547), Y: (0.214275, 0.922377, 0.321413), Z: (-0.511643, 0.38629, -0.767464)]",
+			"p95_frame_ms": 41.234,
+			"resolution_scale": 0.699999988079071,
+			"screen_space_aa": 0,
+			"site": "forage-edge",
+			"variant": "new-forage-eco"
+		},
+		{
+			"camera_position": "(-80.0, 1.750664, -2.0)",
+			"crops": {
+				"actual_card_count": 515,
+				"culled_visual_only": 6433,
+				"geometry_triangles": 127520,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 19.485,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					10,
+					78,
+					515
+				]
+			},
+			"file": "forage-panorama-new-forage-eco.png",
+			"median_draw_calls": 1737,
+			"median_fps": 21.577300679685,
+			"median_primitives": 928013,
+			"median_process_ms": 37.332,
+			"msaa": 0,
+			"orientation": "[X: (-0.387232, 0.0, 0.921982), Y: (0.01292, 0.999902, 0.005426), Z: (-0.921892, 0.014013, -0.387194)]",
+			"p95_frame_ms": 55.149,
+			"resolution_scale": 0.649999976158142,
+			"screen_space_aa": 0,
+			"site": "forage-panorama",
+			"variant": "new-forage-eco"
+		},
+		{
+			"camera_position": "(-76.0, 1.743047, -81.0)",
+			"crops": {
+				"actual_card_count": 136,
+				"culled_visual_only": 6900,
+				"geometry_triangles": 0,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 10.351,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					0,
+					0,
+					136
+				]
+			},
+			"file": "courtyard-new-forage-eco.png",
+			"median_draw_calls": 1765,
+			"median_fps": 20.8042940062829,
+			"median_primitives": 1839278,
+			"median_process_ms": 34.265,
+			"msaa": 0,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 51.617,
+			"resolution_scale": 0.649999976158142,
+			"screen_space_aa": 0,
+			"site": "courtyard",
+			"variant": "new-forage-eco"
+		},
+		{
+			"camera_position": "(-77.0, 1.720391, 2.0)",
+			"crops": {
+				"actual_card_count": 962,
+				"culled_visual_only": 5946,
+				"geometry_triangles": 236400,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 27.911,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					3,
+					20,
+					105,
+					962
+				]
+			},
+			"file": "forage-edge-new-forage-fxaa.png",
+			"median_draw_calls": 1415,
+			"median_fps": 28.7935502447452,
+			"median_primitives": 1402023,
+			"median_process_ms": 66.968,
+			"msaa": 0,
+			"orientation": "[X: (-0.83205, 0.0, 0.5547), Y: (0.214275, 0.922377, 0.321413), Z: (-0.511643, 0.38629, -0.767464)]",
+			"p95_frame_ms": 40.129,
+			"resolution_scale": 0.649999976158142,
+			"screen_space_aa": 1,
+			"site": "forage-edge",
+			"variant": "new-forage-fxaa"
+		},
+		{
+			"camera_position": "(-80.0, 1.750664, -2.0)",
+			"crops": {
+				"actual_card_count": 515,
+				"culled_visual_only": 6433,
+				"geometry_triangles": 127520,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 19.164,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					10,
+					78,
+					515
+				]
+			},
+			"file": "forage-panorama-new-forage-fxaa.png",
+			"median_draw_calls": 1736,
+			"median_fps": 26.4242680477751,
+			"median_primitives": 928013,
+			"median_process_ms": 34.039,
+			"msaa": 0,
+			"orientation": "[X: (-0.387232, 0.0, 0.921982), Y: (0.01292, 0.999902, 0.005426), Z: (-0.921892, 0.014013, -0.387194)]",
+			"p95_frame_ms": 45.681,
+			"resolution_scale": 0.649999976158142,
+			"screen_space_aa": 1,
+			"site": "forage-panorama",
+			"variant": "new-forage-fxaa"
+		},
+		{
+			"camera_position": "(-76.0, 1.743047, -81.0)",
+			"crops": {
+				"actual_card_count": 136,
+				"culled_visual_only": 6900,
+				"geometry_triangles": 0,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 11.278,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					0,
+					0,
+					136
+				]
+			},
+			"file": "courtyard-new-forage-fxaa.png",
+			"median_draw_calls": 1765,
+			"median_fps": 30.7087581378209,
+			"median_primitives": 1839278,
+			"median_process_ms": 29.433,
+			"msaa": 0,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 39.028,
+			"resolution_scale": 0.649999976158142,
+			"screen_space_aa": 1,
+			"site": "courtyard",
+			"variant": "new-forage-fxaa"
+		},
+		{
+			"camera_position": "(-77.0, 1.720391, 2.0)",
+			"crops": {
+				"actual_card_count": 962,
+				"culled_visual_only": 5946,
+				"geometry_triangles": 236400,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 21.152,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					3,
+					20,
+					105,
+					962
+				]
+			},
+			"file": "forage-edge-new-forage-msaa2.png",
+			"median_draw_calls": 1417,
+			"median_fps": 29.2004905682415,
+			"median_primitives": 1401109,
+			"median_process_ms": 30.326,
+			"msaa": 1,
+			"orientation": "[X: (-0.83205, 0.0, 0.5547), Y: (0.214275, 0.922377, 0.321413), Z: (-0.511643, 0.38629, -0.767464)]",
+			"p95_frame_ms": 44.43,
+			"resolution_scale": 0.649999976158142,
+			"screen_space_aa": 0,
+			"site": "forage-edge",
+			"variant": "new-forage-msaa2"
+		},
+		{
+			"camera_position": "(-80.0, 1.750664, -2.0)",
+			"crops": {
+				"actual_card_count": 515,
+				"culled_visual_only": 6433,
+				"geometry_triangles": 127520,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 15.771,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					10,
+					78,
+					515
+				]
+			},
+			"file": "forage-panorama-new-forage-msaa2.png",
+			"median_draw_calls": 1737,
+			"median_fps": 28.8683602771363,
+			"median_primitives": 928013,
+			"median_process_ms": 36.89,
+			"msaa": 1,
+			"orientation": "[X: (-0.387232, 0.0, 0.921982), Y: (0.01292, 0.999902, 0.005426), Z: (-0.921892, 0.014013, -0.387194)]",
+			"p95_frame_ms": 47.973,
+			"resolution_scale": 0.649999976158142,
+			"screen_space_aa": 0,
+			"site": "forage-panorama",
+			"variant": "new-forage-msaa2"
+		},
+		{
+			"camera_position": "(-76.0, 1.743047, -81.0)",
+			"crops": {
+				"actual_card_count": 136,
+				"culled_visual_only": 6900,
+				"geometry_triangles": 0,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 8.712,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					0,
+					0,
+					136
+				]
+			},
+			"file": "courtyard-new-forage-msaa2.png",
+			"median_draw_calls": 1765,
+			"median_fps": 29.2329279700655,
+			"median_primitives": 1839278,
+			"median_process_ms": 28.106,
+			"msaa": 1,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 46.389,
+			"resolution_scale": 0.649999976158142,
+			"screen_space_aa": 0,
+			"site": "courtyard",
+			"variant": "new-forage-msaa2"
+		}
+	]
+}

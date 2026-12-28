@@ -18,6 +18,8 @@ var update_time:float=0.
 var refresh_ms:float=0.
 var spatial:Dictionary={}
 var card_count:int=0
+var candidate_triangle_counts:Dictionary={}
+func audited_triangles(kind:String,lod:int)->int:return int(candidate_triangle_counts.get(kind,TRIANGLES[kind])[lod])
 func build(points:Array)->void:
  var maize:Dictionary={}
  for p in points:
@@ -115,9 +117,9 @@ func refresh()->void:
  var spent:Array=[0,0,0];var cap:Array=[85000,85000,110000]
  for v in visible:
   var distance:float=v[0];var row:Dictionary=v[1];var kind:String=row.model;var lod:int=0 if distance<3.2 else 1 if distance<9. else 2 if distance<22. else 3
-  while lod<2 and spent[lod]+int(TRIANGLES[kind][lod])>cap[lod]:lod+=1
-  if lod==2 and distance>14.0 and spent[2]+int(TRIANGLES[kind][2])>cap[2]:lod=3
-  if lod<3:spent[lod]+=int(TRIANGLES[kind][lod]);geometry_triangles+=int(TRIANGLES[kind][lod])
+  while lod<2 and spent[lod]+audited_triangles(kind,lod)>cap[lod]:lod+=1
+  if lod==2 and distance>14.0 and spent[2]+audited_triangles(kind,2)>cap[2]:lod=3
+  if lod<3:spent[lod]+=audited_triangles(kind,lod);geometry_triangles+=audited_triangles(kind,lod)
   var root:=Transform3D(Basis(Vector3.UP,float(row.yaw)).scaled_local(row.scale),row.point)
   if lod<3:place("%s-%d"%[kind,lod],root,used)
   else:

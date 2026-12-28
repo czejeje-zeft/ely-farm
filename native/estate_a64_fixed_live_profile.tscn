@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://estate_a64_fixed_live_profile.gd" id="1"]
+[node name="A64FixedLiveProfile" type="Node3D"]
+script = ExtResource("1")

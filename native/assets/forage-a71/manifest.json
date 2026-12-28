@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "file": "forage-front.png",
+      "sha256": "6bed47fe67765f30fe79347d32b4924f04539f8e65211b79d26a4aecdc4d8a21",
+      "bytes": 154127,
+      "source": "actual Godot orthographic alpha render, original A68 physical foliage geometry and refined A70 leaf material",
+      "license": "original project asset; existing botanical source texture provenance retained"
+    },
+    {
+      "file": "forage-side.png",
+      "sha256": "07d1473db0ce9ac5b9b52fb08bdf832febefe88a2866bbd11c5875123b028aa2",
+      "bytes": 149771,
+      "source": "actual Godot orthographic alpha render, original A68 physical foliage geometry and refined A70 leaf material",
+      "license": "original project asset; existing botanical source texture provenance retained"
+    }
+  ],
+  "original_mesh_generator": "native/forage_a68_patch.gd",
+  "card_render_scene": "native/forage_a68_card.tscn"
+}

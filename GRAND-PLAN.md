@@ -204,3 +204,15 @@ A62 same A55 facade retained. Actual 16 matched native Eco profiles: courtyard 1
 - Quality gate M1 remains FAIL (not hyperreal); prioritize plant leaf material and realistic daylight samples, then anti-aliasing and mobile actual FPS. M0 pass; M2-M6 partial; M7 not started.
 
 - A66 native Continue passed at 10:24; both strict headless New and Continue passed. An exact out-of-road aggregate early-out was added after the native route; A67 review runs the same code.
+
+
+### A67-A71 checkpoint
+- A66 both builds CI success: Android 407962422 bytes, Windows 421894599 bytes (run 52220383598). Native physical Android still unverified.
+- A67 51 leaf material changes and 14 samples: visual gate rejected; grass black speckling worse. Not integrated. Exact fish cull re-entry 12 visible before/after.
+- A68 independently created original physical long tropical forage assets, real renders and GLB exports LOD0 15200, LOD1 4080, LOD2 1040 tris (review2 retains full footprint). Two actual native alpha card views.
+- A69 first in-world image review improved coverage, but adaptive resolution varied .80 to .65; its FPS comparisons are not valid isolated proof.
+- A70 matched native 15 samples at fixed .80, time fixed, actors active. Old forage edge 21.91 FPS, refined 24.49/29.07 repeat; old panorama 18.22 FPS, refined 25.44/25.59 repeat. Native MSAA2 costs performance, Eco unchanged. Photos still not hyperreal; accept only incremental foliage geometry/material gain.
+- A64 strict fixed-resolution repeat 12 samples: no reproducible FPS gain from early-outs; earlier A64 observed FPS was affected by adaptive scale. Keep actual 206 animals and 60 fish active, 12 fish visible at tested cell; A71 turns those opt-in culling changes OFF.
+- A71 New Game actual 16.833 m garden and 9.896 m road, exact canonical forage 9374 input points / 7036 logical rows; old AABB matched within 1 mm per LOD, 45 fixtures, A55 exterior unchanged. Native Continue and strict headless pending.
+- Owner explicitly requested parallel subagents: A73 tree/vegetation; A74 terrain/lawn; A75 architectural surface artifacts; A76 mobile performance/display; A77 character/gameplay. Root integrates only reviewed evidence and schedules single heavy GPU render at a time on connected computer.
+- A71 native Continue and both strict headless New/Continue passed; no script/shader errors. Actual model proof and full A70 fixed-scale evidence retained.
