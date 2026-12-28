@@ -1,0 +1,103 @@
+{
+	"actual_travel_m": 16.7626393614337,
+	"route": [
+		{
+			"actual_input_frames": 133,
+			"actual_plan": [
+				125.884727478027,
+				41.0550079345703
+			],
+			"actual_travel_m": 3.22825660556555,
+			"error_m": 0.0570891350507736,
+			"label": "actual garden path dusk",
+			"target_plan": [
+				125.900001525879,
+				41.0
+			]
+		},
+		{
+			"actual_input_frames": 138,
+			"actual_plan": [
+				125.366874694824,
+				37.776481628418
+			],
+			"actual_travel_m": 3.29538271250203,
+			"error_m": 0.0783244073390961,
+			"label": "actual porch ramp",
+			"target_plan": [
+				125.349998474121,
+				37.6999969482422
+			]
+		},
+		{
+			"actual_input_frames": 66,
+			"actual_plan": [
+				125.350982666016,
+				36.2038421630859
+			],
+			"actual_travel_m": 1.54380764253438,
+			"error_m": 0.0638503581285477,
+			"label": "actual deck",
+			"target_plan": [
+				125.349998474121,
+				36.1399993896484
+			]
+		},
+		{
+			"actual_input_frames": 84,
+			"actual_plan": [
+				125.350051879883,
+				34.173828125
+			],
+			"actual_travel_m": 1.99417158588767,
+			"error_m": 0.0738296657800674,
+			"label": "actual illuminated living room",
+			"target_plan": [
+				125.349998474121,
+				34.0999984741211
+			]
+		},
+		{
+			"actual_input_frames": 80,
+			"actual_plan": [
+				125.350044250488,
+				36.0829467773438
+			],
+			"actual_travel_m": 1.87328397668898,
+			"error_m": 0.057052630931139,
+			"label": "actual return to deck",
+			"target_plan": [
+				125.349998474121,
+				36.1399993896484
+			]
+		},
+		{
+			"actual_input_frames": 64,
+			"actual_plan": [
+				125.35001373291,
+				37.6302032470703
+			],
+			"actual_travel_m": 1.51492582214996,
+			"error_m": 0.069793701171875,
+			"label": "actual ramp down",
+			"target_plan": [
+				125.349998474121,
+				37.6999969482422
+			]
+		},
+		{
+			"actual_input_frames": 138,
+			"actual_plan": [
+				125.88200378418,
+				40.9235916137695
+			],
+			"actual_travel_m": 3.31281101610512,
+			"error_m": 0.0784994289278984,
+			"label": "actual garden path",
+			"target_plan": [
+				125.900001525879,
+				41.0
+			]
+		}
+	]
+}

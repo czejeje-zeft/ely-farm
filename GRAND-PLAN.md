@@ -178,3 +178,5 @@ Freeze new gameplay additions until measurable graphics progress. 35 actual matc
 
 ### A54 visual candidate (not release)
 48 independent actual model captures over revisions for new creased grass and modern timber/linen sofa; two licensed pure sky HDRIs and crop-derived ground mask. 12 actual world camera comparisons preserve 1677 lawn tiles, physical sofa footprint, all 44 furniture groups and 15 doors; 850 distant source card trees outside parcel. Three exact static house groups reduce calls without garden batch shading error. 23.2-30.4 FPS in six native stationary camera tests at 1x MSAA2; still no full-route, physical Android or hyperreal pass. A55 focus on realistic indirect/indoor lighting, actual near tree and understory composition, and renderer tiers.
+
+A55 2026-12-28: real 45 fixtures, 75 direct lights, 25 native views, 106 wall occluders, actual dynamic dusk. New Game walked 16.76 m with door open/close and 15.36 game min elapsed; native Continue restored at 18:02. M1 remains FAIL; night lighting provisional; not hyperreal. A55 lean package CI pending; Android hardware unverified.

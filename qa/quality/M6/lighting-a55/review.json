@@ -1,0 +1,14 @@
+{
+  "revision_1": "Rejected: reflection probe API typo, overly amber plaster and harsh unfilled spotlight pools.",
+  "revision_2": "Verified 25 matched native shots. Neutral mineral plaster, roughness/normal textures, warmer practical lights, real wall occluders and local reflection probe registered. Still insufficient realism: flat diffuse walls daytime, grainy foliage, sparse furnishings and spotlight cutoff.",
+  "actual_fixture_count": 45,
+  "actual_source_count": 75,
+  "occluders": 106,
+  "clock_minutes_advanced": 9.60961093333117,
+  "outside_energy_before": 0.372693587094545,
+  "outside_energy_after": 3.02782586216927,
+  "visual_gate": "FAIL: provisional only",
+  "physical_android": false,
+  "renderer": "actual Intel UHD OpenGL Compatibility",
+  "next": "Test genuine Forward+ AO/indirect/volumetrics, improve material and facade texture, keep lean profile on mobile."
+}

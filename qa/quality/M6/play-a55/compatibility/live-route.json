@@ -1,0 +1,231 @@
+{
+	"actual_minutes_advanced": 15.3587878787841,
+	"actual_native": true,
+	"actual_walk_m": 16.7626393614337,
+	"animals_active": true,
+	"clock_after": {
+		"active_energy": 31.2383045181632,
+		"active_shadows": 1,
+		"daylight": 0.274908436064155,
+		"fixture_count": 45,
+		"groups": {
+			"access": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.731195852160454
+			},
+			"bath": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 1.0850003361702
+			},
+			"bed2": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.919891566038132
+			},
+			"bed3": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.919891566038132
+			},
+			"bedside": {
+				"active": 3,
+				"sources": 3,
+				"total_energy": 0.343376889824867
+			},
+			"daylight": {
+				"active": 3,
+				"sources": 3,
+				"total_energy": 0.233441241085529
+			},
+			"ensuite": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 1.0850003361702
+			},
+			"food": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 1.29728299379349
+			},
+			"hall": {
+				"active": 8,
+				"sources": 8,
+				"total_energy": 2.26434850692749
+			},
+			"laundry": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.731195852160454
+			},
+			"library": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 1.03782641887665
+			},
+			"linen": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.731195852160454
+			},
+			"living": {
+				"active": 4,
+				"sources": 4,
+				"total_energy": 2.00489191710949
+			},
+			"master": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.919891566038132
+			},
+			"office": {
+				"active": 3,
+				"sources": 3,
+				"total_energy": 1.29024212062359
+			},
+			"outside": {
+				"active": 14,
+				"sources": 14,
+				"total_energy": 4.60761857032776
+			},
+			"pendant": {
+				"active": 4,
+				"sources": 4,
+				"total_energy": 2.5743233859539
+			},
+			"service": {
+				"active": 3,
+				"sources": 6,
+				"total_energy": 1.8337530195713
+			},
+			"stairs": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.731195852160454
+			},
+			"work": {
+				"active": 8,
+				"sources": 8,
+				"total_energy": 5.89674067497253
+			}
+		},
+		"sources": 75,
+		"time": "18:00",
+		"visible_local_sources": 72
+	},
+	"clock_before": {
+		"active_energy": 6.6209339722991,
+		"active_shadows": 1,
+		"daylight": 0.673582219950822,
+		"fixture_count": 45,
+		"groups": {
+			"access": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.166047729551792
+			},
+			"bath": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.246393412351608
+			},
+			"bed2": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.20889875292778
+			},
+			"bed3": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.20889875292778
+			},
+			"bedside": {
+				"active": 3,
+				"sources": 3,
+				"total_energy": 0.0277745118364692
+			},
+			"daylight": {
+				"active": 3,
+				"sources": 3,
+				"total_energy": 0.571979075670242
+			},
+			"ensuite": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.246393412351608
+			},
+			"food": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.294600807130337
+			},
+			"hall": {
+				"active": 8,
+				"sources": 8,
+				"total_energy": 0.51421232521534
+			},
+			"laundry": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.166047729551792
+			},
+			"library": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.235680639743805
+			},
+			"linen": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.166047729551792
+			},
+			"living": {
+				"active": 4,
+				"sources": 4,
+				"total_energy": 0.455292165279388
+			},
+			"master": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.20889875292778
+			},
+			"office": {
+				"active": 3,
+				"sources": 3,
+				"total_energy": 0.293001897633076
+			},
+			"outside": {
+				"active": 14,
+				"sources": 14,
+				"total_energy": 0.372693587094545
+			},
+			"pendant": {
+				"active": 4,
+				"sources": 4,
+				"total_energy": 0.584604743868113
+			},
+			"service": {
+				"active": 3,
+				"sources": 6,
+				"total_energy": 0.14832563791424
+			},
+			"stairs": {
+				"active": 2,
+				"sources": 2,
+				"total_energy": 0.166047729551792
+			},
+			"work": {
+				"active": 8,
+				"sources": 8,
+				"total_energy": 1.33909457921982
+			}
+		},
+		"sources": 75,
+		"time": "17:45",
+		"visible_local_sources": 72
+	},
+	"door_closed": true,
+	"fish_active": true,
+	"frozen": false
+}

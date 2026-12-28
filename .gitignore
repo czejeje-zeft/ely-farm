@@ -167,3 +167,9 @@ qa/quality/M1/sofa-a54/**/*.png
 qa/quality/M1/sofa-a54/*-local.txt
 qa/quality/M6/visual-a54/**/*.png
 qa/quality/M6/visual-a54/*-local.txt
+
+# A55 actual native resolution QA images (compressed evidence tracked separately).
+qa/quality/M6/lighting-a55/**/*.png
+qa/quality/M6/lighting-a55/*-local.txt
+qa/quality/M6/play-a55/**/*.png
+qa/quality/M6/play-a55/*-local.txt

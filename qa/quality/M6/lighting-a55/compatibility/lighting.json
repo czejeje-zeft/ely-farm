@@ -1,0 +1,2233 @@
+{
+	"actual_occluders": 106,
+	"clock_test": {
+		"actual_time_advanced": 9.60961093333117,
+		"after": {
+			"active_energy": 22.052909463644,
+			"active_shadows": 3,
+			"daylight": 0.421094670483195,
+			"fixture_count": 45,
+			"groups": {
+				"access": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.520373478531837
+				},
+				"bath": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.77216711640358
+				},
+				"bed2": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.654663398861885
+				},
+				"bed3": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.654663398861885
+				},
+				"bedside": {
+					"active": 3,
+					"sources": 3,
+					"total_energy": 0.225644834339619
+				},
+				"daylight": {
+					"active": 3,
+					"sources": 3,
+					"total_energy": 0.357576750218868
+				},
+				"ensuite": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.77216711640358
+				},
+				"food": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.923243254423141
+				},
+				"hall": {
+					"active": 8,
+					"sources": 8,
+					"total_energy": 1.61147919297218
+				},
+				"laundry": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.520373478531837
+				},
+				"library": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.738594621419907
+				},
+				"linen": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.520373478531837
+				},
+				"living": {
+					"active": 4,
+					"sources": 4,
+					"total_energy": 1.42683054506779
+				},
+				"master": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.654663398861885
+				},
+				"office": {
+					"active": 3,
+					"sources": 3,
+					"total_energy": 0.918232470750809
+				},
+				"outside": {
+					"active": 14,
+					"sources": 14,
+					"total_energy": 3.02782586216927
+				},
+				"pendant": {
+					"active": 4,
+					"sources": 4,
+					"total_energy": 1.83208042383194
+				},
+				"service": {
+					"active": 3,
+					"sources": 6,
+					"total_energy": 1.20502266287804
+				},
+				"stairs": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.520373478531837
+				},
+				"work": {
+					"active": 8,
+					"sources": 8,
+					"total_energy": 4.19656050205231
+				}
+			},
+			"sources": 75,
+			"time": "17:54",
+			"visible_local_sources": 72
+		},
+		"before": {
+			"active_energy": 6.6209339722991,
+			"active_shadows": 3,
+			"daylight": 0.673582219950822,
+			"fixture_count": 45,
+			"groups": {
+				"access": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.166047729551792
+				},
+				"bath": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.246393412351608
+				},
+				"bed2": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.20889875292778
+				},
+				"bed3": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.20889875292778
+				},
+				"bedside": {
+					"active": 3,
+					"sources": 3,
+					"total_energy": 0.0277745118364692
+				},
+				"daylight": {
+					"active": 3,
+					"sources": 3,
+					"total_energy": 0.571979075670242
+				},
+				"ensuite": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.246393412351608
+				},
+				"food": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.294600807130337
+				},
+				"hall": {
+					"active": 8,
+					"sources": 8,
+					"total_energy": 0.51421232521534
+				},
+				"laundry": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.166047729551792
+				},
+				"library": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.235680639743805
+				},
+				"linen": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.166047729551792
+				},
+				"living": {
+					"active": 4,
+					"sources": 4,
+					"total_energy": 0.455292165279388
+				},
+				"master": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.20889875292778
+				},
+				"office": {
+					"active": 3,
+					"sources": 3,
+					"total_energy": 0.293001897633076
+				},
+				"outside": {
+					"active": 14,
+					"sources": 14,
+					"total_energy": 0.372693587094545
+				},
+				"pendant": {
+					"active": 4,
+					"sources": 4,
+					"total_energy": 0.584604743868113
+				},
+				"service": {
+					"active": 3,
+					"sources": 6,
+					"total_energy": 0.14832563791424
+				},
+				"stairs": {
+					"active": 2,
+					"sources": 2,
+					"total_energy": 0.166047729551792
+				},
+				"work": {
+					"active": 8,
+					"sources": 8,
+					"total_energy": 1.33909457921982
+				}
+			},
+			"sources": 75,
+			"time": "17:45",
+			"visible_local_sources": 72
+		}
+	},
+	"note": "Actual native fixtures and direct lights with clock-driven output; window fill is diffuse approximation, not real GI. No fake emissive window planes. Reflection probe actual scene node, no claim captured if device doesn't support it.",
+	"physical_android": false,
+	"rendered": true,
+	"samples": [
+		{
+			"camera_position": "(-76.0, 1.720136, -81.0)",
+			"file": "courtyard-old-noon.png",
+			"light_rig": {},
+			"median_draw_calls": 1670,
+			"median_fps": 28.3390483747556,
+			"median_primitives": 1281378,
+			"median_process_ms": 56.203,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 37.887,
+			"site": "courtyard",
+			"variant": "old-noon",
+			"world_time": "12:00"
+		},
+		{
+			"camera_position": "(-76.0, 1.719219, -81.0)",
+			"file": "courtyard-old-night.png",
+			"light_rig": {},
+			"median_draw_calls": 3231,
+			"median_fps": 27.8512741957945,
+			"median_primitives": 1959566,
+			"median_process_ms": 50.215,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 40.732,
+			"site": "courtyard",
+			"variant": "old-night",
+			"world_time": "21:00"
+		},
+		{
+			"camera_position": "(-74.15, 1.83959, -93.1)",
+			"file": "living-room-old-noon.png",
+			"light_rig": {},
+			"median_draw_calls": 2093,
+			"median_fps": 26.4200792602378,
+			"median_primitives": 1199065,
+			"median_process_ms": 62.18,
+			"orientation": "[X: (-0.59701, 0.0, -0.802234), Y: (-0.205443, 0.966653, 0.152888), Z: (0.775482, 0.256089, -0.577102)]",
+			"p95_frame_ms": 39.708,
+			"site": "living-room",
+			"variant": "old-noon",
+			"world_time": "12:00"
+		},
+		{
+			"camera_position": "(-74.15, 1.83959, -93.1)",
+			"file": "living-room-old-night.png",
+			"light_rig": {},
+			"median_draw_calls": 2333,
+			"median_fps": 28.613121977739,
+			"median_primitives": 1371623,
+			"median_process_ms": 33.13,
+			"orientation": "[X: (-0.59701, 0.0, -0.802234), Y: (-0.205443, 0.966653, 0.152888), Z: (0.775482, 0.256089, -0.577102)]",
+			"p95_frame_ms": 38.246,
+			"site": "living-room",
+			"variant": "old-night",
+			"world_time": "21:00"
+		},
+		{
+			"camera_position": "(-74.0, 1.717656, -76.5)",
+			"file": "entry-path-old-noon.png",
+			"light_rig": {},
+			"median_draw_calls": 1662,
+			"median_fps": 27.1215860703534,
+			"median_primitives": 1773693,
+			"median_process_ms": 40.422,
+			"orientation": "[X: (0.997054, 0.0, -0.076697), Y: (-0.002117, 0.999619, -0.027519), Z: (0.076667, 0.0276, 0.996675)]",
+			"p95_frame_ms": 40.295,
+			"site": "entry-path",
+			"variant": "old-noon",
+			"world_time": "12:00"
+		},
+		{
+			"camera_position": "(-74.0, 1.717656, -76.5)",
+			"file": "entry-path-old-night.png",
+			"light_rig": {},
+			"median_draw_calls": 3337,
+			"median_fps": 28.5054587953593,
+			"median_primitives": 2334066,
+			"median_process_ms": 33.622,
+			"orientation": "[X: (0.997054, 0.0, -0.076697), Y: (-0.002117, 0.999619, -0.027519), Z: (0.076667, 0.0276, 0.996675)]",
+			"p95_frame_ms": 39.18,
+			"site": "entry-path",
+			"variant": "old-night",
+			"world_time": "21:00"
+		},
+		{
+			"camera_position": "(-66.25, 1.83959, -88.5)",
+			"file": "bakery-old-noon.png",
+			"light_rig": {},
+			"median_draw_calls": 3927,
+			"median_fps": 22.3763705526964,
+			"median_primitives": 1402162,
+			"median_process_ms": 57.324,
+			"orientation": "[X: (-0.866186, 0.0, 0.499721), Y: (0.213697, 0.903953, 0.370409), Z: (-0.451725, 0.427633, -0.782991)]",
+			"p95_frame_ms": 62.068,
+			"site": "bakery",
+			"variant": "old-noon",
+			"world_time": "12:00"
+		},
+		{
+			"camera_position": "(-66.25, 1.83959, -88.5)",
+			"file": "bakery-old-night.png",
+			"light_rig": {},
+			"median_draw_calls": 4326,
+			"median_fps": 18.4128153194623,
+			"median_primitives": 1534561,
+			"median_process_ms": 56.261,
+			"orientation": "[X: (-0.866186, 0.0, 0.499721), Y: (0.213697, 0.903953, 0.370409), Z: (-0.451725, 0.427633, -0.782991)]",
+			"p95_frame_ms": 61.836,
+			"site": "bakery",
+			"variant": "old-night",
+			"world_time": "21:00"
+		},
+		{
+			"camera_position": "(-64.0, 1.720391, -64.0)",
+			"file": "garage-old-noon.png",
+			"light_rig": {},
+			"median_draw_calls": 3434,
+			"median_fps": 26.752989646593,
+			"median_primitives": 1694417,
+			"median_process_ms": 48.563,
+			"orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.996815, -0.079745), Z: (0.0, 0.079745, 0.996815)]",
+			"p95_frame_ms": 40.808,
+			"site": "garage",
+			"variant": "old-noon",
+			"world_time": "12:00"
+		},
+		{
+			"camera_position": "(-64.0, 1.720391, -64.0)",
+			"file": "garage-old-night.png",
+			"light_rig": {},
+			"median_draw_calls": 3653,
+			"median_fps": 28.8817005545286,
+			"median_primitives": 1771825,
+			"median_process_ms": 229.367,
+			"orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.996815, -0.079745), Z: (0.0, 0.079745, 0.996815)]",
+			"p95_frame_ms": 44.143,
+			"site": "garage",
+			"variant": "old-night",
+			"world_time": "21:00"
+		},
+		{
+			"camera_position": "(-76.0, 1.719219, -81.0)",
+			"file": "courtyard-new-noon.png",
+			"light_rig": {
+				"active_energy": 4.70187601447105,
+				"active_shadows": 3,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.172592002898455
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.849160015583038
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.172592002898455
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.206359997391701
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.360191993415356
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.165087997913361
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.318919997662306
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.205240003764629
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.409499999135733
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.937999993562698
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 52
+			},
+			"median_draw_calls": 2439,
+			"median_fps": 17.8817302362177,
+			"median_primitives": 1301996,
+			"median_process_ms": 83.023,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 63.025,
+			"site": "courtyard",
+			"variant": "new-noon",
+			"world_time": "12:00"
+		},
+		{
+			"camera_position": "(-76.0, 1.719219, -81.0)",
+			"file": "courtyard-new-dusk.png",
+			"light_rig": {
+				"active_energy": 35.4031998813152,
+				"active_shadows": 3,
+				"daylight": 0.0203515118773536,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.399000003933907
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.47400003671646
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 2.57279998064041
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.17919999361038
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.27799999713898
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 1.46599996089935
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.35400003194809
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.92499992251396
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.70000004768372
+					}
+				},
+				"sources": 75,
+				"time": "18:15",
+				"visible_local_sources": 69
+			},
+			"median_draw_calls": 3641,
+			"median_fps": 17.8628844985888,
+			"median_primitives": 2032613,
+			"median_process_ms": 65.881,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 70.51,
+			"site": "courtyard",
+			"variant": "new-dusk",
+			"world_time": "18:15"
+		},
+		{
+			"camera_position": "(-76.0, 1.719219, -81.0)",
+			"file": "courtyard-new-night.png",
+			"light_rig": {
+				"active_energy": 35.4031998813152,
+				"active_shadows": 3,
+				"daylight": 0.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.399000003933907
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.47400003671646
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 2.57279998064041
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.17919999361038
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.27799999713898
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 1.46599996089935
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.35400003194809
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.92499992251396
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.70000004768372
+					}
+				},
+				"sources": 75,
+				"time": "21:00",
+				"visible_local_sources": 69
+			},
+			"median_draw_calls": 3625,
+			"median_fps": 18.8323917137476,
+			"median_primitives": 1984540,
+			"median_process_ms": 60.234,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 63.293,
+			"site": "courtyard",
+			"variant": "new-night",
+			"world_time": "21:00"
+		},
+		{
+			"camera_position": "(-74.15, 1.83959, -93.1)",
+			"file": "living-room-new-noon.png",
+			"light_rig": {
+				"active_energy": 4.70187601447105,
+				"active_shadows": 3,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.172592002898455
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.849160015583038
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.172592002898455
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.206359997391701
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.360191993415356
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.165087997913361
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.318919997662306
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.205240003764629
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.409499999135733
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.937999993562698
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 52
+			},
+			"median_draw_calls": 2399,
+			"median_fps": 16.069936363052,
+			"median_primitives": 1225127,
+			"median_process_ms": 60.146,
+			"orientation": "[X: (-0.59701, 0.0, -0.802234), Y: (-0.205443, 0.966653, 0.152888), Z: (0.775482, 0.256089, -0.577102)]",
+			"p95_frame_ms": 66.664,
+			"site": "living-room",
+			"variant": "new-noon",
+			"world_time": "12:00"
+		},
+		{
+			"camera_position": "(-74.15, 1.83959, -93.1)",
+			"file": "living-room-new-dusk.png",
+			"light_rig": {
+				"active_energy": 35.4031998813152,
+				"active_shadows": 3,
+				"daylight": 0.0203515118773536,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.399000003933907
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.47400003671646
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 2.57279998064041
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.17919999361038
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.27799999713898
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 1.46599996089935
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.35400003194809
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.92499992251396
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.70000004768372
+					}
+				},
+				"sources": 75,
+				"time": "18:15",
+				"visible_local_sources": 69
+			},
+			"median_draw_calls": 2694,
+			"median_fps": 18.3257586864096,
+			"median_primitives": 1435278,
+			"median_process_ms": 56.01,
+			"orientation": "[X: (-0.59701, 0.0, -0.802234), Y: (-0.205443, 0.966653, 0.152888), Z: (0.775482, 0.256089, -0.577102)]",
+			"p95_frame_ms": 63.801,
+			"site": "living-room",
+			"variant": "new-dusk",
+			"world_time": "18:15"
+		},
+		{
+			"camera_position": "(-74.15, 1.83959, -93.1)",
+			"file": "living-room-new-night.png",
+			"light_rig": {
+				"active_energy": 35.4031998813152,
+				"active_shadows": 3,
+				"daylight": 0.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.399000003933907
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.47400003671646
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 2.57279998064041
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.17919999361038
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.27799999713898
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 1.46599996089935
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.35400003194809
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.92499992251396
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.70000004768372
+					}
+				},
+				"sources": 75,
+				"time": "21:00",
+				"visible_local_sources": 69
+			},
+			"median_draw_calls": 2559,
+			"median_fps": 19.2837996798889,
+			"median_primitives": 1399375,
+			"median_process_ms": 56.844,
+			"orientation": "[X: (-0.59701, 0.0, -0.802234), Y: (-0.205443, 0.966653, 0.152888), Z: (0.775482, 0.256089, -0.577102)]",
+			"p95_frame_ms": 61.146,
+			"site": "living-room",
+			"variant": "new-night",
+			"world_time": "21:00"
+		},
+		{
+			"camera_position": "(-74.0, 1.717656, -76.5)",
+			"file": "entry-path-new-noon.png",
+			"light_rig": {
+				"active_energy": 4.70187601447105,
+				"active_shadows": 3,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.172592002898455
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.849160015583038
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.172592002898455
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.206359997391701
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.360191993415356
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.165087997913361
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.318919997662306
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.205240003764629
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.409499999135733
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.937999993562698
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 52
+			},
+			"median_draw_calls": 2303,
+			"median_fps": 18.7244878852563,
+			"median_primitives": 1744778,
+			"median_process_ms": 58.797,
+			"orientation": "[X: (0.997055, 0.0, -0.076697), Y: (-0.002117, 0.999619, -0.027519), Z: (0.076667, 0.0276, 0.996675)]",
+			"p95_frame_ms": 57.213,
+			"site": "entry-path",
+			"variant": "new-noon",
+			"world_time": "12:00"
+		},
+		{
+			"camera_position": "(-74.0, 1.717656, -76.5)",
+			"file": "entry-path-new-dusk.png",
+			"light_rig": {
+				"active_energy": 35.4031998813152,
+				"active_shadows": 3,
+				"daylight": 0.0203515118773536,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.399000003933907
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.47400003671646
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 2.57279998064041
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.17919999361038
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.27799999713898
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 1.46599996089935
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.35400003194809
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.92499992251396
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.70000004768372
+					}
+				},
+				"sources": 75,
+				"time": "18:15",
+				"visible_local_sources": 69
+			},
+			"median_draw_calls": 2730,
+			"median_fps": 18.2635058625854,
+			"median_primitives": 2092037,
+			"median_process_ms": 62.238,
+			"orientation": "[X: (0.997055, 0.0, -0.076697), Y: (-0.002117, 0.999619, -0.027519), Z: (0.076667, 0.0276, 0.996675)]",
+			"p95_frame_ms": 58.81,
+			"site": "entry-path",
+			"variant": "new-dusk",
+			"world_time": "18:15"
+		},
+		{
+			"camera_position": "(-74.0, 1.717656, -76.5)",
+			"file": "entry-path-new-night.png",
+			"light_rig": {
+				"active_energy": 35.4031998813152,
+				"active_shadows": 3,
+				"daylight": 0.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.399000003933907
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.47400003671646
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 2.57279998064041
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.17919999361038
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.27799999713898
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 1.46599996089935
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.35400003194809
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.92499992251396
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.70000004768372
+					}
+				},
+				"sources": 75,
+				"time": "21:00",
+				"visible_local_sources": 69
+			},
+			"median_draw_calls": 3649,
+			"median_fps": 18.6511489107729,
+			"median_primitives": 2308307,
+			"median_process_ms": 60.693,
+			"orientation": "[X: (0.997055, 0.0, -0.076697), Y: (-0.002117, 0.999619, -0.027519), Z: (0.076667, 0.0276, 0.996675)]",
+			"p95_frame_ms": 62.394,
+			"site": "entry-path",
+			"variant": "new-night",
+			"world_time": "21:00"
+		},
+		{
+			"camera_position": "(-66.25, 1.83959, -88.5)",
+			"file": "bakery-new-noon.png",
+			"light_rig": {
+				"active_energy": 4.70187601447105,
+				"active_shadows": 3,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.172592002898455
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.849160015583038
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.172592002898455
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.206359997391701
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.360191993415356
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.165087997913361
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.318919997662306
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.146328002214432
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.205240003764629
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.409499999135733
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.937999993562698
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 52
+			},
+			"median_draw_calls": 2199,
+			"median_fps": 24.6870911200533,
+			"median_primitives": 963491,
+			"median_process_ms": 38.844,
+			"orientation": "[X: (-0.866186, 0.0, 0.499721), Y: (0.213697, 0.903953, 0.370409), Z: (-0.451725, 0.427633, -0.782991)]",
+			"p95_frame_ms": 46.643,
+			"site": "bakery",
+			"variant": "new-noon",
+			"world_time": "12:00"
+		},
+		{
+			"camera_position": "(-66.25, 1.83959, -88.5)",
+			"file": "bakery-new-dusk.png",
+			"light_rig": {
+				"active_energy": 35.4031998813152,
+				"active_shadows": 3,
+				"daylight": 0.0203515118773536,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.399000003933907
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.47400003671646
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 2.57279998064041
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.17919999361038
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.27799999713898
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 1.46599996089935
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.35400003194809
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.92499992251396
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.70000004768372
+					}
+				},
+				"sources": 75,
+				"time": "18:15",
+				"visible_local_sources": 69
+			},
+			"median_draw_calls": 2654,
+			"median_fps": 25.8625148709461,
+			"median_primitives": 1139114,
+			"median_process_ms": 44.129,
+			"orientation": "[X: (-0.866186, 0.0, 0.499721), Y: (0.213697, 0.903953, 0.370409), Z: (-0.451725, 0.427633, -0.782991)]",
+			"p95_frame_ms": 47.778,
+			"site": "bakery",
+			"variant": "new-dusk",
+			"world_time": "18:15"
+		},
+		{
+			"camera_position": "(-66.25, 1.83959, -88.5)",
+			"file": "bakery-new-night.png",
+			"light_rig": {
+				"active_energy": 35.4031998813152,
+				"active_shadows": 3,
+				"daylight": 0.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.399000003933907
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.47400003671646
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 2.57279998064041
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.17919999361038
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.27799999713898
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 1.46599996089935
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.35400003194809
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.92499992251396
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.70000004768372
+					}
+				},
+				"sources": 75,
+				"time": "21:00",
+				"visible_local_sources": 69
+			},
+			"median_draw_calls": 2589,
+			"median_fps": 27.6472214542438,
+			"median_primitives": 1087284,
+			"median_process_ms": 43.052,
+			"orientation": "[X: (-0.866186, 0.0, 0.499721), Y: (0.213697, 0.903953, 0.370409), Z: (-0.451725, 0.427633, -0.782991)]",
+			"p95_frame_ms": 46.345,
+			"site": "bakery",
+			"variant": "new-night",
+			"world_time": "21:00"
+		},
+		{
+			"camera_position": "(-64.0, 1.720391, -64.0)",
+			"file": "garage-new-noon.png",
+			"light_rig": {
+				"active_energy": 3.62965053832158,
+				"active_shadows": 0,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.108891315758228
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.155031938105822
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.0395331438630819
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.0498406868427992
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.682112440466881
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.00881026824936271
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.206359997391701
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.213753329589963
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.150420624762774
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.115601712837815
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.248841281980276
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.0380365625023842
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.0709697939455509
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.370823446661234
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.116312000900507
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.937999993562698
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 52
+			},
+			"median_draw_calls": 3542,
+			"median_fps": 30.3554624654707,
+			"median_primitives": 1724533,
+			"median_process_ms": 36.309,
+			"orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.996815, -0.079745), Z: (0.0, 0.079745, 0.996815)]",
+			"p95_frame_ms": 38.439,
+			"site": "garage",
+			"variant": "new-noon",
+			"world_time": "12:00"
+		},
+		{
+			"camera_position": "(-64.0, 1.720391, -64.0)",
+			"file": "garage-new-dusk.png",
+			"light_rig": {
+				"active_energy": 28.4840102363378,
+				"active_shadows": 1,
+				"daylight": 0.0203515118773536,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.777795106172562
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.10737100243568
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.28237958997488
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.356004886329174
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.13182757422328
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.0629304889589548
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.47400003671646
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 1.52680952101946
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.07443302869797
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.825726479291916
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 1.77743765711784
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.271689727902412
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.506927091628313
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.16753908991814
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.64873892068863
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.70000004768372
+					}
+				},
+				"sources": 75,
+				"time": "18:15",
+				"visible_local_sources": 69
+			},
+			"median_draw_calls": 4584,
+			"median_fps": 25.2640088929311,
+			"median_primitives": 1833851,
+			"median_process_ms": 51.295,
+			"orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.996815, -0.079745), Z: (0.0, 0.079745, 0.996815)]",
+			"p95_frame_ms": 48.735,
+			"site": "garage",
+			"variant": "new-dusk",
+			"world_time": "18:15"
+		},
+		{
+			"camera_position": "(-64.0, 1.720391, -64.0)",
+			"file": "garage-new-night.png",
+			"light_rig": {
+				"active_energy": 28.4840102363378,
+				"active_shadows": 1,
+				"daylight": 0.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.777795106172562
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.10737100243568
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.28237958997488
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.356004886329174
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.13182757422328
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.0629304889589548
+					},
+					"food": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.47400003671646
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 1.52680952101946
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.07443302869797
+					},
+					"linen": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.825726479291916
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 1.77743765711784
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.271689727902412
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.506927091628313
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.16753908991814
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.64873892068863
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.70000004768372
+					}
+				},
+				"sources": 75,
+				"time": "21:00",
+				"visible_local_sources": 69
+			},
+			"median_draw_calls": 4268,
+			"median_fps": 26.7974381649114,
+			"median_primitives": 1801941,
+			"median_process_ms": 182.47,
+			"orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.996815, -0.079745), Z: (0.0, 0.079745, 0.996815)]",
+			"p95_frame_ms": 42.4,
+			"site": "garage",
+			"variant": "new-night",
+			"world_time": "21:00"
+		}
+	]
+}

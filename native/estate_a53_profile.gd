@@ -8,8 +8,10 @@ var flat:StandardMaterial3D
 var base_scale:float
 var base_msaa:int
 func a33_path()->String:return "user://elyfarm-a53-profile-save.json"
+func profile_enabled()->bool:return true
 func _ready()->void:
  await super._ready()
+ if not profile_enabled():return
  out_a30=ProjectSettings.globalize_path("res://../qa/quality/M6/profile-a53/wide");DirAccess.make_dir_recursive_absolute(out_a30)
  for n in geometry.find_children("*","MeshInstance3D",true,false):
   if n.material_override is ShaderMaterial and n.material_override in geometry.terrain_materials:terrain_nodes.append(n);terrain_original.append(n.material_override)
