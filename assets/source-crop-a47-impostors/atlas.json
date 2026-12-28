@@ -1,0 +1,240 @@
+[
+  {
+    "center_y_m": 1.21405565738678,
+    "file": "corn-row-front.png",
+    "kind": "corn-row",
+    "rendered": true,
+    "side": "front",
+    "source_bounds_m": [
+      5.05315494537354,
+      2.42811131477356,
+      1.84086155891418
+    ],
+    "world_height_m": 2.77923512458801,
+    "world_width_m": 5.55847024917603,
+    "sha256": "37b6920425e09fa94b1cda7f2de3c04b296e79f129f9353f6b28237cd259de33",
+    "alpha_fraction": 0.3065456814236111,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 1.21405565738678,
+    "file": "corn-row-side.png",
+    "kind": "corn-row",
+    "rendered": true,
+    "side": "side",
+    "source_bounds_m": [
+      5.05315494537354,
+      2.42811131477356,
+      1.84086155891418
+    ],
+    "world_height_m": 2.69993019104004,
+    "world_width_m": 2.02494764328003,
+    "sha256": "e222eea8b8f2248cfc31e93346daf0b17631a4b22b630579627b096320cdca6c",
+    "alpha_fraction": 0.368927001953125,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 0.378696024417877,
+    "file": "young-corn-row-front.png",
+    "kind": "young-corn-row",
+    "rendered": true,
+    "side": "front",
+    "source_bounds_m": [
+      4.75066328048706,
+      0.757392048835754,
+      1.37052571773529
+    ],
+    "world_height_m": 2.61286473274231,
+    "world_width_m": 5.22572946548462,
+    "sha256": "a2242b575a6e8417b773f85271ff300efa4246da94db718620086169cd126c49",
+    "alpha_fraction": 0.08651055230034722,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 0.378696024417877,
+    "file": "young-corn-row-side.png",
+    "kind": "young-corn-row",
+    "rendered": true,
+    "side": "side",
+    "source_bounds_m": [
+      4.75066328048706,
+      0.757392048835754,
+      1.37052571773529
+    ],
+    "world_height_m": 0.83313125371933,
+    "world_width_m": 1.66626250743866,
+    "sha256": "37f3c0d6eafc73df13e35e7670f9473745608d21ed67de1347f281ee3872d4b3",
+    "alpha_fraction": 0.2993604871961806,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 1.30508434772491,
+    "file": "dry-corn-row-front.png",
+    "kind": "dry-corn-row",
+    "rendered": true,
+    "side": "front",
+    "source_bounds_m": [
+      5.04467344284058,
+      2.61016869544983,
+      1.54525554180145
+    ],
+    "world_height_m": 2.87118554115295,
+    "world_width_m": 5.74237108230591,
+    "sha256": "aed6695792b03b7a0f53863c6d4b9565cbf28478bd7ddf8f0e6093906dc66f37",
+    "alpha_fraction": 0.1829562717013889,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 1.30508434772491,
+    "file": "dry-corn-row-side.png",
+    "kind": "dry-corn-row",
+    "rendered": true,
+    "side": "side",
+    "source_bounds_m": [
+      5.04467344284058,
+      2.61016869544983,
+      1.54525554180145
+    ],
+    "world_height_m": 2.87118554115295,
+    "world_width_m": 2.15338915586472,
+    "sha256": "13eb9bfcc14565206693822e3f854b8b55ee6814c52951b34d12327bd0d89118",
+    "alpha_fraction": 0.2369537353515625,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 0.380499005317688,
+    "file": "meadow-grass-patch-front.png",
+    "kind": "meadow-grass-patch",
+    "rendered": true,
+    "side": "front",
+    "source_bounds_m": [
+      1.88582706451416,
+      0.760998010635376,
+      1.9540491104126
+    ],
+    "world_height_m": 1.03720486164093,
+    "world_width_m": 2.07440972328186,
+    "sha256": "2cd47131f34fa2fafbaea7d113c6974cb8959f5047331ea428fb880a956d6dcb",
+    "alpha_fraction": 0.1516960991753472,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 0.380499005317688,
+    "file": "meadow-grass-patch-side.png",
+    "kind": "meadow-grass-patch",
+    "rendered": true,
+    "side": "side",
+    "source_bounds_m": [
+      1.88582706451416,
+      0.760998010635376,
+      1.9540491104126
+    ],
+    "world_height_m": 1.07472705841064,
+    "world_width_m": 2.14945411682129,
+    "sha256": "50b501a5a0b7940767c23230f6a4af93bce72c07bc0ac08d7a4a585585c462a0",
+    "alpha_fraction": 0.1451076931423611,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 0.353805065155029,
+    "file": "grass-clump-front.png",
+    "kind": "grass-clump",
+    "rendered": true,
+    "side": "front",
+    "source_bounds_m": [
+      0.925031065940857,
+      0.707610130310059,
+      0.992647528648376
+    ],
+    "world_height_m": 0.778371155261993,
+    "world_width_m": 1.55674231052399,
+    "sha256": "5196be45de50ff611644f24763a64ca50e80e2e733b2bd4a901fe69aaae9bea2",
+    "alpha_fraction": 0.051198323567708336,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 0.353805065155029,
+    "file": "grass-clump-side.png",
+    "kind": "grass-clump",
+    "rendered": true,
+    "side": "side",
+    "source_bounds_m": [
+      0.925031065940857,
+      0.707610130310059,
+      0.992647528648376
+    ],
+    "world_height_m": 0.778371155261993,
+    "world_width_m": 1.55674231052399,
+    "sha256": "fd9b8548167a009155d000d9230bd0bcc05bc824723b033cd37889d37d6bf6ee",
+    "alpha_fraction": 0.0574951171875,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 0.0991079434752464,
+    "file": "young-pumpkin-vine-front.png",
+    "kind": "young-pumpkin-vine",
+    "rendered": true,
+    "side": "front",
+    "source_bounds_m": [
+      0.540169298648834,
+      0.198215886950493,
+      0.607173979282379
+    ],
+    "world_height_m": 0.297093123197556,
+    "world_width_m": 0.594186246395111,
+    "sha256": "e3e619263002f58d26960c0bc739da5148104d5f1ae2ff24ece07ade6c27bbf1",
+    "alpha_fraction": 0.15294053819444445,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 0.0991079434752464,
+    "file": "young-pumpkin-vine-side.png",
+    "kind": "young-pumpkin-vine",
+    "rendered": true,
+    "side": "side",
+    "source_bounds_m": [
+      0.540169298648834,
+      0.198215886950493,
+      0.607173979282379
+    ],
+    "world_height_m": 0.333945691585541,
+    "world_width_m": 0.667891383171082,
+    "sha256": "9c557b60869b500cc01d2ef8eb2c182d4a879e1bcf5b1fd996e3ae89570e9372",
+    "alpha_fraction": 0.08537462022569445,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 1.58538126945496,
+    "file": "common-reed-front.png",
+    "kind": "common-reed",
+    "rendered": true,
+    "side": "front",
+    "source_bounds_m": [
+      2.83749723434448,
+      3.17076253890991,
+      2.19331955909729
+    ],
+    "world_height_m": 4.16166257858276,
+    "world_width_m": 3.12124693393707,
+    "sha256": "1938ae33e07a0039d7d87d0d50c2710c6bc66c99dec4201de3a0be816b7ac58a",
+    "alpha_fraction": 0.16696675618489584,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  },
+  {
+    "center_y_m": 1.58538126945496,
+    "file": "common-reed-side.png",
+    "kind": "common-reed",
+    "rendered": true,
+    "side": "side",
+    "source_bounds_m": [
+      2.83749723434448,
+      3.17076253890991,
+      2.19331955909729
+    ],
+    "world_height_m": 3.48783874511719,
+    "world_width_m": 2.61587905883789,
+    "sha256": "c33ee8a3fbd46316fac04d267c40b8c47488564574a05b6667e2e46b7032a932",
+    "alpha_fraction": 0.2144622802734375,
+    "license": "CC0 source Tevy, actual Godot native rendered derivative"
+  }
+]

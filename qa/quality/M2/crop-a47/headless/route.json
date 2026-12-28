@@ -1,0 +1,90 @@
+{
+	"exact_canonical_points": 14805,
+	"limitations": "Initial sample stage cohorts, source field geometry and far native-baked impostors only; actual harvest economics and full agronomic cycle not completed.",
+	"logical_rows": 7036,
+	"rendered": false,
+	"renders": [],
+	"replaced_crop_points": 9374,
+	"views": [
+		{
+			"actual_lod": {
+				"culled_visual_only": 0,
+				"geometry_triangles": 0,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 0.0,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					0,
+					0,
+					0
+				]
+			},
+			"site": "young-maize"
+		},
+		{
+			"actual_lod": {
+				"culled_visual_only": 0,
+				"geometry_triangles": 0,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 0.0,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					0,
+					0,
+					0
+				]
+			},
+			"site": "mature-maize"
+		},
+		{
+			"actual_lod": {
+				"culled_visual_only": 0,
+				"geometry_triangles": 0,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 0.0,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					0,
+					0,
+					0
+				]
+			},
+			"site": "dry-maize"
+		},
+		{
+			"actual_lod": {
+				"culled_visual_only": 0,
+				"geometry_triangles": 0,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 0.0,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					0,
+					0,
+					0
+				]
+			},
+			"site": "forage"
+		},
+		{
+			"actual_lod": {
+				"culled_visual_only": 0,
+				"geometry_triangles": 0,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 0.0,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					0,
+					0,
+					0,
+					0
+				]
+			},
+			"site": "pumpkin-vine"
+		}
+	]
+}

@@ -1,0 +1,146 @@
+{
+	"exact_canonical_points": 14805,
+	"limitations": "Initial sample stage cohorts, source field geometry and far native-baked impostors only; actual harvest economics and full agronomic cycle not completed.",
+	"logical_rows": 7036,
+	"rendered": true,
+	"renders": [
+		{
+			"file": "young-maize.png",
+			"median_fps": 15.7482795004646,
+			"native_primitives": 1092848,
+			"p95_frame_ms": 78.646,
+			"position_plan": [
+				4.19999694824219,
+				8.0
+			]
+		},
+		{
+			"file": "mature-maize.png",
+			"median_fps": 13.2752761257434,
+			"native_primitives": 1133624,
+			"p95_frame_ms": 91.21,
+			"position_plan": [
+				46.0,
+				4.19999694824219
+			]
+		},
+		{
+			"file": "dry-maize.png",
+			"median_fps": 29.9060948621329,
+			"native_primitives": 307221,
+			"p95_frame_ms": 36.516,
+			"position_plan": [
+				312.0,
+				4.19999694824219
+			]
+		},
+		{
+			"file": "forage.png",
+			"median_fps": 22.0994475138122,
+			"native_primitives": 910393,
+			"p95_frame_ms": 54.047,
+			"position_plan": [
+				5.0,
+				132.0
+			]
+		},
+		{
+			"file": "pumpkin-vine.png",
+			"median_fps": 30.1150394507017,
+			"native_primitives": 217081,
+			"p95_frame_ms": 40.177,
+			"position_plan": [
+				263.0,
+				66.0
+			]
+		}
+	],
+	"replaced_crop_points": 9374,
+	"views": [
+		{
+			"actual_lod": {
+				"actual_card_count": 699,
+				"culled_visual_only": 6296,
+				"geometry_triangles": 58668,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 13.08,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					1,
+					10,
+					30,
+					699
+				]
+			},
+			"site": "young-maize"
+		},
+		{
+			"actual_lod": {
+				"actual_card_count": 555,
+				"culled_visual_only": 6439,
+				"geometry_triangles": 99372,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 16.361,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					1,
+					10,
+					31,
+					555
+				]
+			},
+			"site": "mature-maize"
+		},
+		{
+			"actual_lod": {
+				"actual_card_count": 481,
+				"culled_visual_only": 6502,
+				"geometry_triangles": 146576,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 19.325,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					1,
+					10,
+					42,
+					481
+				]
+			},
+			"site": "dry-maize"
+		},
+		{
+			"actual_lod": {
+				"actual_card_count": 1988,
+				"culled_visual_only": 4924,
+				"geometry_triangles": 116822,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 63.784,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					4,
+					21,
+					99,
+					1988
+				]
+			},
+			"site": "forage"
+		},
+		{
+			"actual_lod": {
+				"actual_card_count": 631,
+				"culled_visual_only": 6282,
+				"geometry_triangles": 75596,
+				"logical_rows_or_groups": 7036,
+				"refresh_ms": 17.794,
+				"source_sites": 9374,
+				"visible_lod0_1_2_3": [
+					6,
+					23,
+					94,
+					631
+				]
+			},
+			"site": "pumpkin-vine"
+		}
+	]
+}

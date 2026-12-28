@@ -1004,9 +1004,12 @@
         "qa/quality/M2/cinematic-a39/review.json",
         "qa/quality/M2/cinematic-a39/forward_plus/metrics.json",
         "qa/quality/M2/pond-a45/review.json",
-        "qa/quality/M2/pond-a45/wide/route.json"
+        "qa/quality/M2/pond-a45/wide/route.json",
+        "qa/quality/M2/crop-a47/review.json",
+        "qa/quality/M2/crop-a47/wide/route.json",
+        "qa/quality/M2/crop-a47/wide/contact.jpg"
       ],
-      "review": "A30 native 10-ha integration: actual input-driven 494.769m route, furnished 17-room source homestead, door/equip/POV/map/gate mechanics; 26.58-30.18 FPS median over seven 45-frame samples at Eco desktop. Full world visual FAIL; old farm/vehicle/animal proxies still present, physical Android not tested. M1 remains failed, M2 is isolated progress only, not gate pass. A31 six actual render iterations correct forest white silhouettes, add original CC0 asphalt/gravel PBR, bounded 3D verge blade patches and fill visible black bank gap; 29.16-30.27 FPS median on five 45-frame samples. Still FAIL on photorealism; measured frames not full route or device qualification. A39 real full-world Forward+ visual probe, 36 SSS leaf materials, actual displacement, volumetric fog, SSAO/SSIL/glow, 20 planar updates. 10.4\u201326.4 FPS, final visual and performance gates FAIL; not physical Android or full device qualification. A45 actual two recessed pond beds at canonical source water extents; player reached -0.559m and climbed, 12.796m native input. Cyan concept planes and reflection seam fixed after actual review. Visual and performance FAIL; no swimming."
+      "review": "A30 native 10-ha integration: actual input-driven 494.769m route, furnished 17-room source homestead, door/equip/POV/map/gate mechanics; 26.58-30.18 FPS median over seven 45-frame samples at Eco desktop. Full world visual FAIL; old farm/vehicle/animal proxies still present, physical Android not tested. M1 remains failed, M2 is isolated progress only, not gate pass. A31 six actual render iterations correct forest white silhouettes, add original CC0 asphalt/gravel PBR, bounded 3D verge blade patches and fill visible black bank gap; 29.16-30.27 FPS median on five 45-frame samples. Still FAIL on photorealism; measured frames not full route or device qualification. A39 real full-world Forward+ visual probe, 36 SSS leaf materials, actual displacement, volumetric fog, SSAO/SSIL/glow, 20 planar updates. 10.4\u201326.4 FPS, final visual and performance gates FAIL; not physical Android or full device qualification. A45 actual two recessed pond beds at canonical source water extents; player reached -0.559m and climbed, 12.796m native input. Cyan concept planes and reflection seam fixed after actual review. Visual and performance FAIL; no swimming. A47 actual three iterative five-view crop runs; 9374 source sites mapped, 7036 source groups; source soil mask, directional impostors, mipmapped alpha. 13.3\u201330.1 FPS, visually and performance FAIL. No completed agronomic calendar."
     },
     {
       "id": "M3",
@@ -1347,5 +1350,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "A46 actual 7 separate pens and 11 rebuilt shelters, 53.45m input route and 13 native rendered views. Technical pass, visual FAIL. A47 real-source field geometry and actual baked impostors next."
+  "last_checkpoint": "A47 exact source crops mapped and three native iterative review runs; cultivated soil improved, final visual/performance still FAIL. Next individually render modern scooter A48 and garage A49."
 }

@@ -658,3 +658,16 @@ if (a44_src/'manifest.json').exists():
         copy_changed(a44_file,a44_target/a44_file.name)
     copy_changed(a44_src/'manifest.json',a44_target/'manifest.json')
     print('A44_NATIVE_CROPS_STAGED',len(a44_manifest['entries']))
+
+# A47 real native rendered alpha impostors, checksum before staging.
+a47_src=root/'assets/source-crop-a47-impostors'
+if (a47_src/'atlas.json').exists():
+    a47_target=out/'crop-a47-impostors';a47_target.mkdir(exist_ok=True)
+    a47_atlas=json.loads((a47_src/'atlas.json').read_text(encoding='utf-8'))
+    for item in a47_atlas:
+        src=a47_src/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256'],src
+        copy_changed(src,a47_target/src.name)
+        imp=(a47_target/src.name).with_suffix(src.suffix+'.import')
+        if imp.exists():text_changed(imp,imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true').replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true').replace('mipmaps/alpha_test_threshold=0.5','mipmaps/alpha_test_threshold=0.38'))
+    copy_changed(a47_src/'atlas.json',a47_target/'atlas.json')
+    print('A47_NATIVE_BAKED_IMPOSTORS_STAGED',len(a47_atlas))

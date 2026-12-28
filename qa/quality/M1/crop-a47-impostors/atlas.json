@@ -1,0 +1,198 @@
+[
+	{
+		"center_y_m": 1.21405565738678,
+		"file": "corn-row-front.png",
+		"kind": "corn-row",
+		"rendered": true,
+		"side": "front",
+		"source_bounds_m": [
+			5.05315494537354,
+			2.42811131477356,
+			1.84086155891418
+		],
+		"world_height_m": 2.77923512458801,
+		"world_width_m": 5.55847024917603
+	},
+	{
+		"center_y_m": 1.21405565738678,
+		"file": "corn-row-side.png",
+		"kind": "corn-row",
+		"rendered": true,
+		"side": "side",
+		"source_bounds_m": [
+			5.05315494537354,
+			2.42811131477356,
+			1.84086155891418
+		],
+		"world_height_m": 2.69993019104004,
+		"world_width_m": 2.02494764328003
+	},
+	{
+		"center_y_m": 0.378696024417877,
+		"file": "young-corn-row-front.png",
+		"kind": "young-corn-row",
+		"rendered": true,
+		"side": "front",
+		"source_bounds_m": [
+			4.75066328048706,
+			0.757392048835754,
+			1.37052571773529
+		],
+		"world_height_m": 2.61286473274231,
+		"world_width_m": 5.22572946548462
+	},
+	{
+		"center_y_m": 0.378696024417877,
+		"file": "young-corn-row-side.png",
+		"kind": "young-corn-row",
+		"rendered": true,
+		"side": "side",
+		"source_bounds_m": [
+			4.75066328048706,
+			0.757392048835754,
+			1.37052571773529
+		],
+		"world_height_m": 0.83313125371933,
+		"world_width_m": 1.66626250743866
+	},
+	{
+		"center_y_m": 1.30508434772491,
+		"file": "dry-corn-row-front.png",
+		"kind": "dry-corn-row",
+		"rendered": true,
+		"side": "front",
+		"source_bounds_m": [
+			5.04467344284058,
+			2.61016869544983,
+			1.54525554180145
+		],
+		"world_height_m": 2.87118554115295,
+		"world_width_m": 5.74237108230591
+	},
+	{
+		"center_y_m": 1.30508434772491,
+		"file": "dry-corn-row-side.png",
+		"kind": "dry-corn-row",
+		"rendered": true,
+		"side": "side",
+		"source_bounds_m": [
+			5.04467344284058,
+			2.61016869544983,
+			1.54525554180145
+		],
+		"world_height_m": 2.87118554115295,
+		"world_width_m": 2.15338915586472
+	},
+	{
+		"center_y_m": 0.380499005317688,
+		"file": "meadow-grass-patch-front.png",
+		"kind": "meadow-grass-patch",
+		"rendered": true,
+		"side": "front",
+		"source_bounds_m": [
+			1.88582706451416,
+			0.760998010635376,
+			1.9540491104126
+		],
+		"world_height_m": 1.03720486164093,
+		"world_width_m": 2.07440972328186
+	},
+	{
+		"center_y_m": 0.380499005317688,
+		"file": "meadow-grass-patch-side.png",
+		"kind": "meadow-grass-patch",
+		"rendered": true,
+		"side": "side",
+		"source_bounds_m": [
+			1.88582706451416,
+			0.760998010635376,
+			1.9540491104126
+		],
+		"world_height_m": 1.07472705841064,
+		"world_width_m": 2.14945411682129
+	},
+	{
+		"center_y_m": 0.353805065155029,
+		"file": "grass-clump-front.png",
+		"kind": "grass-clump",
+		"rendered": true,
+		"side": "front",
+		"source_bounds_m": [
+			0.925031065940857,
+			0.707610130310059,
+			0.992647528648376
+		],
+		"world_height_m": 0.778371155261993,
+		"world_width_m": 1.55674231052399
+	},
+	{
+		"center_y_m": 0.353805065155029,
+		"file": "grass-clump-side.png",
+		"kind": "grass-clump",
+		"rendered": true,
+		"side": "side",
+		"source_bounds_m": [
+			0.925031065940857,
+			0.707610130310059,
+			0.992647528648376
+		],
+		"world_height_m": 0.778371155261993,
+		"world_width_m": 1.55674231052399
+	},
+	{
+		"center_y_m": 0.0991079434752464,
+		"file": "young-pumpkin-vine-front.png",
+		"kind": "young-pumpkin-vine",
+		"rendered": true,
+		"side": "front",
+		"source_bounds_m": [
+			0.540169298648834,
+			0.198215886950493,
+			0.607173979282379
+		],
+		"world_height_m": 0.297093123197556,
+		"world_width_m": 0.594186246395111
+	},
+	{
+		"center_y_m": 0.0991079434752464,
+		"file": "young-pumpkin-vine-side.png",
+		"kind": "young-pumpkin-vine",
+		"rendered": true,
+		"side": "side",
+		"source_bounds_m": [
+			0.540169298648834,
+			0.198215886950493,
+			0.607173979282379
+		],
+		"world_height_m": 0.333945691585541,
+		"world_width_m": 0.667891383171082
+	},
+	{
+		"center_y_m": 1.58538126945496,
+		"file": "common-reed-front.png",
+		"kind": "common-reed",
+		"rendered": true,
+		"side": "front",
+		"source_bounds_m": [
+			2.83749723434448,
+			3.17076253890991,
+			2.19331955909729
+		],
+		"world_height_m": 4.16166257858276,
+		"world_width_m": 3.12124693393707
+	},
+	{
+		"center_y_m": 1.58538126945496,
+		"file": "common-reed-side.png",
+		"kind": "common-reed",
+		"rendered": true,
+		"side": "side",
+		"source_bounds_m": [
+			2.83749723434448,
+			3.17076253890991,
+			2.19331955909729
+		],
+		"world_height_m": 3.48783874511719,
+		"world_width_m": 2.61587905883789
+	}
+]

@@ -8,6 +8,8 @@ uniform bool use_normal=true;
 uniform float alpha_cutoff=.40;
 uniform float source_height=1.;
 uniform float wind_strength=.30;
+uniform float field_saturation=1.;
+uniform float field_value=1.;
 varying float height_ratio;
 void vertex(){
  height_ratio=clamp(VERTEX.y/max(source_height,.12),0.,1.);
@@ -22,6 +24,8 @@ void fragment(){
  vec3 floor_color=vec3(.032,.033,.012);
  if(!OUTPUT_IS_SRGB)floor_color=pow(floor_color,vec3(2.2));
  base=max(base,floor_color);
+ float gray=dot(base,vec3(.2126,.7152,.0722));
+ base=mix(vec3(gray),base,field_saturation)*field_value;
  vec3 up=normalize((VIEW_MATRIX*vec4(0.,1.,0.,0.)).xyz);
  NORMAL=normalize(mix(FRONT_FACING?NORMAL:-NORMAL,up,.52));
  if(use_normal){NORMAL_MAP=texture(normal_map,UV).rgb;NORMAL_MAP_DEPTH=.18;}
