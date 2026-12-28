@@ -1,0 +1,341 @@
+{
+	"actual_route_m": 53.4521984593011,
+	"pens": [
+		{
+			"actual_crossing": true,
+			"colliders": 26,
+			"furniture": 6,
+			"kind": "sapi",
+			"open_after_test": true,
+			"physical_gate_collision": -0.345539093017578,
+			"shelters": 3
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 19,
+			"furniture": 4,
+			"kind": "domba",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345541954040527,
+			"shelters": 2
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 11,
+			"furniture": 17,
+			"kind": "ayam",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345596313476563,
+			"shelters": 1
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 11,
+			"furniture": 10,
+			"kind": "kalkun",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345584869384766,
+			"shelters": 1
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 11,
+			"furniture": 14,
+			"kind": "itik",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345947265625,
+			"shelters": 1
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 11,
+			"furniture": 11,
+			"kind": "angsa",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345443725585938,
+			"shelters": 1
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 18,
+			"furniture": 13,
+			"kind": "isolation",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345901489257813,
+			"shelters": 2
+		}
+	],
+	"physical_android": false,
+	"rendered": false,
+	"renders": [],
+	"shelter_entries": [
+		{
+			"kind": "sapi",
+			"physical_floor_y": 0.150833278894424
+		},
+		{
+			"kind": "domba",
+			"physical_floor_y": 0.150827273726463
+		},
+		{
+			"kind": "ayam",
+			"physical_floor_y": 0.150828570127487
+		},
+		{
+			"kind": "kalkun",
+			"physical_floor_y": 0.150825425982475
+		},
+		{
+			"kind": "itik",
+			"physical_floor_y": 0.15082810819149
+		},
+		{
+			"kind": "angsa",
+			"physical_floor_y": 0.15082012116909
+		}
+	],
+	"source_replacements": [
+		{
+			"area": [
+				137.0,
+				177.0,
+				14.0,
+				20.0
+			],
+			"kind": "sapi",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					136.350006103516,
+					176.350006103516,
+					15.3000001907349,
+					21.2999992370605
+				],
+				"removed_instances": 0,
+				"removed_triangles": 656,
+				"retained_instances": 0,
+				"retained_triangles": 15204
+			}
+		},
+		{
+			"area": [
+				151.0,
+				177.0,
+				8.0,
+				8.0
+			],
+			"kind": "sapi",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					150.350006103516,
+					176.350006103516,
+					9.30000019073486,
+					9.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 252,
+				"retained_instances": 0,
+				"retained_triangles": 14952
+			}
+		},
+		{
+			"area": [
+				151.0,
+				187.0,
+				6.0,
+				6.0
+			],
+			"kind": "sapi",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					150.350006103516,
+					186.350006103516,
+					7.30000019073486,
+					7.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 262,
+				"retained_instances": 0,
+				"retained_triangles": 14690
+			}
+		},
+		{
+			"area": [
+				187.0,
+				182.0,
+				10.0,
+				12.0
+			],
+			"kind": "domba",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					186.350006103516,
+					181.350006103516,
+					11.3000001907349,
+					13.3000001907349
+				],
+				"removed_instances": 0,
+				"removed_triangles": 584,
+				"retained_instances": 0,
+				"retained_triangles": 14106
+			}
+		},
+		{
+			"area": [
+				198.0,
+				182.0,
+				6.0,
+				6.0
+			],
+			"kind": "domba",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					197.350006103516,
+					181.350006103516,
+					7.30000019073486,
+					7.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 244,
+				"retained_instances": 0,
+				"retained_triangles": 13862
+			}
+		},
+		{
+			"area": [
+				267.0,
+				137.0,
+				10.0,
+				6.0
+			],
+			"kind": "ayam",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					266.350006103516,
+					136.350006103516,
+					11.3000001907349,
+					7.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 498,
+				"retained_instances": 0,
+				"retained_triangles": 13364
+			}
+		},
+		{
+			"area": [
+				242.0,
+				190.0,
+				5.0,
+				3.0
+			],
+			"kind": "kalkun",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					241.350006103516,
+					189.350006103516,
+					6.30000019073486,
+					4.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 374,
+				"retained_instances": 0,
+				"retained_triangles": 12990
+			}
+		},
+		{
+			"area": [
+				287.0,
+				192.0,
+				8.0,
+				6.0
+			],
+			"kind": "itik",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					286.350006103516,
+					191.350006103516,
+					9.30000019073486,
+					7.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 255,
+				"retained_instances": 0,
+				"retained_triangles": 12735
+			}
+		},
+		{
+			"area": [
+				327.0,
+				192.0,
+				6.0,
+				5.0
+			],
+			"kind": "angsa",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					326.350006103516,
+					191.350006103516,
+					7.30000019073486,
+					6.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 267,
+				"retained_instances": 0,
+				"retained_triangles": 12468
+			}
+		},
+		{
+			"area": [
+				352.0,
+				173.0,
+				7.0,
+				7.0
+			],
+			"kind": "isolation",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					351.350006103516,
+					172.350006103516,
+					8.30000019073486,
+					8.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 229,
+				"retained_instances": 0,
+				"retained_triangles": 12239
+			}
+		},
+		{
+			"area": [
+				362.0,
+				173.0,
+				6.0,
+				7.0
+			],
+			"kind": "isolation",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					361.350006103516,
+					172.350006103516,
+					7.30000019073486,
+					8.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 218,
+				"retained_instances": 0,
+				"retained_triangles": 12021
+			}
+		}
+	]
+}

@@ -1,0 +1,472 @@
+{
+	"actual_route_m": 53.452252142597,
+	"pens": [
+		{
+			"actual_crossing": true,
+			"colliders": 26,
+			"furniture": 6,
+			"kind": "sapi",
+			"open_after_test": true,
+			"physical_gate_collision": -0.345539093017578,
+			"shelters": 3
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 19,
+			"furniture": 4,
+			"kind": "domba",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345541954040527,
+			"shelters": 2
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 11,
+			"furniture": 17,
+			"kind": "ayam",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345596313476563,
+			"shelters": 1
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 11,
+			"furniture": 10,
+			"kind": "kalkun",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345584869384766,
+			"shelters": 1
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 11,
+			"furniture": 14,
+			"kind": "itik",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345947265625,
+			"shelters": 1
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 11,
+			"furniture": 11,
+			"kind": "angsa",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345443725585938,
+			"shelters": 1
+		},
+		{
+			"actual_crossing": true,
+			"colliders": 18,
+			"furniture": 13,
+			"kind": "isolation",
+			"open_after_test": false,
+			"physical_gate_collision": -0.345901489257813,
+			"shelters": 2
+		}
+	],
+	"physical_android": false,
+	"rendered": true,
+	"renders": [
+		{
+			"file": "pen-sapi.png",
+			"median_fps": 29.7424305514247,
+			"native_primitives": 165184,
+			"p95_frame_ms": 35.704,
+			"position_plan": [
+				168.919628143311,
+				189.0
+			]
+		},
+		{
+			"file": "pen-domba.png",
+			"median_fps": 29.9481896319367,
+			"native_primitives": 480722,
+			"p95_frame_ms": 38.515,
+			"position_plan": [
+				186.080299377441,
+				194.0
+			]
+		},
+		{
+			"file": "pen-ayam.png",
+			"median_fps": 30.333363666697,
+			"native_primitives": 777101,
+			"p95_frame_ms": 38.765,
+			"position_plan": [
+				266.080101013184,
+				145.799999237061
+			]
+		},
+		{
+			"file": "pen-kalkun.png",
+			"median_fps": 29.7672203369649,
+			"native_primitives": 650596,
+			"p95_frame_ms": 43.296,
+			"position_plan": [
+				241.080211639404,
+				195.919998168945
+			]
+		},
+		{
+			"file": "pen-itik.png",
+			"median_fps": 30.5017538508464,
+			"native_primitives": 552804,
+			"p95_frame_ms": 41.35,
+			"position_plan": [
+				286.079635620117,
+				202.599998474121
+			]
+		},
+		{
+			"file": "pen-angsa.png",
+			"median_fps": 29.4724432655467,
+			"native_primitives": 412055,
+			"p95_frame_ms": 40.892,
+			"position_plan": [
+				326.080215454102,
+				202.599998474121
+			]
+		},
+		{
+			"file": "pen-isolation.png",
+			"median_fps": 30.0237187378029,
+			"native_primitives": 70958,
+			"p95_frame_ms": 42.386,
+			"position_plan": [
+				351.07942199707,
+				176.400001525879
+			]
+		},
+		{
+			"file": "interior-sapi.png",
+			"median_fps": 19.5978520754125,
+			"native_primitives": 1080372,
+			"p95_frame_ms": 58.546,
+			"position_plan": [
+				144.0,
+				196.115829467773
+			]
+		},
+		{
+			"file": "interior-domba.png",
+			"median_fps": 19.3102382883405,
+			"native_primitives": 1117856,
+			"p95_frame_ms": 57.416,
+			"position_plan": [
+				192.0,
+				193.115867614746
+			]
+		},
+		{
+			"file": "interior-ayam.png",
+			"median_fps": 30.7106443093176,
+			"native_primitives": 998163,
+			"p95_frame_ms": 42.027,
+			"position_plan": [
+				272.0,
+				142.115690231323
+			]
+		},
+		{
+			"file": "interior-kalkun.png",
+			"median_fps": 29.7610190172912,
+			"native_primitives": 580663,
+			"p95_frame_ms": 37.387,
+			"position_plan": [
+				244.5,
+				192.115791320801
+			]
+		},
+		{
+			"file": "interior-itik.png",
+			"median_fps": 25.9289029481163,
+			"native_primitives": 1081567,
+			"p95_frame_ms": 47.09,
+			"position_plan": [
+				291.0,
+				197.115684509277
+			]
+		},
+		{
+			"file": "interior-angsa.png",
+			"median_fps": 28.1936338774705,
+			"native_primitives": 971879,
+			"p95_frame_ms": 44.606,
+			"position_plan": [
+				330.0,
+				196.115783691406
+			]
+		}
+	],
+	"shelter_entries": [
+		{
+			"kind": "sapi",
+			"physical_floor_y": 0.150833278894424
+		},
+		{
+			"kind": "domba",
+			"physical_floor_y": 0.150827273726463
+		},
+		{
+			"kind": "ayam",
+			"physical_floor_y": 0.150820896029472
+		},
+		{
+			"kind": "kalkun",
+			"physical_floor_y": 0.150830283761024
+		},
+		{
+			"kind": "itik",
+			"physical_floor_y": 0.150819078087807
+		},
+		{
+			"kind": "angsa",
+			"physical_floor_y": 0.150831058621407
+		}
+	],
+	"source_replacements": [
+		{
+			"area": [
+				137.0,
+				177.0,
+				14.0,
+				20.0
+			],
+			"kind": "sapi",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					136.350006103516,
+					176.350006103516,
+					15.3000001907349,
+					21.2999992370605
+				],
+				"removed_instances": 0,
+				"removed_triangles": 656,
+				"retained_instances": 0,
+				"retained_triangles": 15204
+			}
+		},
+		{
+			"area": [
+				151.0,
+				177.0,
+				8.0,
+				8.0
+			],
+			"kind": "sapi",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					150.350006103516,
+					176.350006103516,
+					9.30000019073486,
+					9.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 252,
+				"retained_instances": 0,
+				"retained_triangles": 14952
+			}
+		},
+		{
+			"area": [
+				151.0,
+				187.0,
+				6.0,
+				6.0
+			],
+			"kind": "sapi",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					150.350006103516,
+					186.350006103516,
+					7.30000019073486,
+					7.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 262,
+				"retained_instances": 0,
+				"retained_triangles": 14690
+			}
+		},
+		{
+			"area": [
+				187.0,
+				182.0,
+				10.0,
+				12.0
+			],
+			"kind": "domba",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					186.350006103516,
+					181.350006103516,
+					11.3000001907349,
+					13.3000001907349
+				],
+				"removed_instances": 0,
+				"removed_triangles": 584,
+				"retained_instances": 0,
+				"retained_triangles": 14106
+			}
+		},
+		{
+			"area": [
+				198.0,
+				182.0,
+				6.0,
+				6.0
+			],
+			"kind": "domba",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					197.350006103516,
+					181.350006103516,
+					7.30000019073486,
+					7.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 244,
+				"retained_instances": 0,
+				"retained_triangles": 13862
+			}
+		},
+		{
+			"area": [
+				267.0,
+				137.0,
+				10.0,
+				6.0
+			],
+			"kind": "ayam",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					266.350006103516,
+					136.350006103516,
+					11.3000001907349,
+					7.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 498,
+				"retained_instances": 0,
+				"retained_triangles": 13364
+			}
+		},
+		{
+			"area": [
+				242.0,
+				190.0,
+				5.0,
+				3.0
+			],
+			"kind": "kalkun",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					241.350006103516,
+					189.350006103516,
+					6.30000019073486,
+					4.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 374,
+				"retained_instances": 0,
+				"retained_triangles": 12990
+			}
+		},
+		{
+			"area": [
+				287.0,
+				192.0,
+				8.0,
+				6.0
+			],
+			"kind": "itik",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					286.350006103516,
+					191.350006103516,
+					9.30000019073486,
+					7.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 255,
+				"retained_instances": 0,
+				"retained_triangles": 12735
+			}
+		},
+		{
+			"area": [
+				327.0,
+				192.0,
+				6.0,
+				5.0
+			],
+			"kind": "angsa",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					326.350006103516,
+					191.350006103516,
+					7.30000019073486,
+					6.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 267,
+				"retained_instances": 0,
+				"retained_triangles": 12468
+			}
+		},
+		{
+			"area": [
+				352.0,
+				173.0,
+				7.0,
+				7.0
+			],
+			"kind": "isolation",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					351.350006103516,
+					172.350006103516,
+					8.30000019073486,
+					8.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 229,
+				"retained_instances": 0,
+				"retained_triangles": 12239
+			}
+		},
+		{
+			"area": [
+				362.0,
+				173.0,
+				6.0,
+				7.0
+			],
+			"kind": "isolation",
+			"proxy": {
+				"affected_nodes": 1,
+				"rect": [
+					361.350006103516,
+					172.350006103516,
+					7.30000019073486,
+					8.30000019073486
+				],
+				"removed_instances": 0,
+				"removed_triangles": 218,
+				"retained_instances": 0,
+				"retained_triangles": 12021
+			}
+		}
+	]
+}

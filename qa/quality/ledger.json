@@ -1033,7 +1033,12 @@
         "qa/quality/M3/forage-a37/wide/resume.json",
         "qa/quality/M3/workshop-a40/review.json",
         "qa/quality/M3/workshop-a40/wide/route.json",
-        "qa/quality/M3/workshop-a40/wide/resume.json"
+        "qa/quality/M3/workshop-a40/wide/resume.json",
+        "qa/quality/M3/pens-a46/review.json",
+        "qa/quality/M3/pens-a46/wide/route.json",
+        "qa/quality/M3/pens-a46/wide/pen-contact.jpg",
+        "qa/quality/M3/pens-a46/wide/interior-contact.jpg",
+        "qa/quality/M3/pens-a46/wide/resume.json"
       ],
       "required_gameplay_tasks": [
         {
@@ -1060,7 +1065,7 @@
           "status": "NOT_STARTED"
         }
       ],
-      "review": "A32 canonical 10x25m first greenhouse bay replaces 2156 old instances and 5097 triangle faces; native actual 243 crop instances, closed-door collision, real sliding door, irrigation, harvest, pause, disk snapshot, actual menu Continue. Eco desktop 26.22-30.39 median FPS / 35.21-44.92ms p95 on five 45-frame samples. Visual FAIL; other 3 bays are proxies, remaining other architecture and physical mobile unqualified; prerequisite M1 not passed. A33 all four greenhouse bays replaced: 8624 old instances removed, 972 source crops, 36 leaf material corrections, actual 56.440m four-bay route with 4 independent harvest states and actual menu Continue; 28.12\u201329.93 FPS median in 4 short rendered samples. Visual FAIL, no complete growth loop or physical Android test. A35 actual grain warehouse 10x20m and drying slab native integration: 125.761m input route from greenhouse to 4 grain transfers, conservative ledger and actual Continue. Actual screenshot review exposed misdirected truss look_at, fixed and verified both exterior and interior render. Still visual FAIL, 24.29\u201330.20 FPS short desktop samples, mobile unknown. A37 actual shared forage/grain stock ledger, 77m input route, bunker cover/dispatch and Continue PASS; visuals FAIL; sampled stock is not feed sufficiency. A40 actual workshop input 25.46m, closed shutter collision and opening, drill guard/motor operation, pause freeze, Continue verified; visuals fail."
+      "review": "A32 canonical 10x25m first greenhouse bay replaces 2156 old instances and 5097 triangle faces; native actual 243 crop instances, closed-door collision, real sliding door, irrigation, harvest, pause, disk snapshot, actual menu Continue. Eco desktop 26.22-30.39 median FPS / 35.21-44.92ms p95 on five 45-frame samples. Visual FAIL; other 3 bays are proxies, remaining other architecture and physical mobile unqualified; prerequisite M1 not passed. A33 all four greenhouse bays replaced: 8624 old instances removed, 972 source crops, 36 leaf material corrections, actual 56.440m four-bay route with 4 independent harvest states and actual menu Continue; 28.12\u201329.93 FPS median in 4 short rendered samples. Visual FAIL, no complete growth loop or physical Android test. A35 actual grain warehouse 10x20m and drying slab native integration: 125.761m input route from greenhouse to 4 grain transfers, conservative ledger and actual Continue. Actual screenshot review exposed misdirected truss look_at, fixed and verified both exterior and interior render. Still visual FAIL, 24.29\u201330.20 FPS short desktop samples, mobile unknown. A37 actual shared forage/grain stock ledger, 77m input route, bunker cover/dispatch and Continue PASS; visuals FAIL; sampled stock is not feed sufficiency. A40 actual workshop input 25.46m, closed shutter collision and opening, drill guard/motor operation, pause freeze, Continue verified; visuals fail. A46 actual 7 separated physical gates and 11 shelters, 53.45m locally staged input route, six raised-floor shelter entries. Visual FAIL: sparse, repetitive interiors and coarse materials; 19.3\u201330.7 FPS, physical Android unqualified. Native Continue restored all seven gate states, inherited herd/stock restoration true."
     },
     {
       "id": "M4",
@@ -1185,7 +1190,12 @@
         "qa/quality/M4/tractor-a41/wide/resume.json",
         "qa/quality/M5/herd-a42/review.json",
         "qa/quality/M5/herd-a42/wide/route.json",
-        "qa/quality/M5/herd-a42/wide/resume.json"
+        "qa/quality/M5/herd-a42/wide/resume.json",
+        "qa/quality/M3/pens-a46/review.json",
+        "qa/quality/M3/pens-a46/wide/route.json",
+        "qa/quality/M3/pens-a46/wide/pen-contact.jpg",
+        "qa/quality/M3/pens-a46/wide/interior-contact.jpg",
+        "qa/quality/M3/pens-a46/wide/resume.json"
       ],
       "required_gameplay_tasks": [
         {
@@ -1269,7 +1279,7 @@
           "review": "A16 wide desktop-at-20:9 proxy actual GUI click, responsive HUD, status and pause/resume. Physical Android controls and complete game UI still unqualified. A17 actual wide desktop control clicks start machine and pause freezes motor rotation; not physical Android. A18 true simultaneous native screen-touch events steer and throttle, actual GUI/POV/pause, wide desktop proxy only. A19 real native GUI transfer, save/load and pause/resume tested on wide desktop proxy."
         }
       ],
-      "review": "Real greenhouse and grain transfer interactions on canonical map; sample closed mass reconciliation, not full feed sufficiency or farming simulation. M1 still fails. A37 actual shared forage/grain stock ledger, 77m input route, bunker cover/dispatch and Continue PASS; visuals FAIL; sampled stock is not feed sufficiency. A40 actual workshop input 25.46m, closed shutter collision and opening, drill guard/motor operation, pause freeze, Continue verified; visuals fail. A41 real canonical tractor: 24.24m, native keyboard and simultaneous screen touch, actual GUI, corrected chase collision, park/Continue. Rendered visuals FAIL. A42 real 206 livestock individuals source rigs, shared feed mass, clock-based feeding, saved needs and individual motion all restored. Visual and performance FAIL; legacy pens and ponds not yet replaced."
+      "review": "Real greenhouse and grain transfer interactions on canonical map; sample closed mass reconciliation, not full feed sufficiency or farming simulation. M1 still fails. A37 actual shared forage/grain stock ledger, 77m input route, bunker cover/dispatch and Continue PASS; visuals FAIL; sampled stock is not feed sufficiency. A40 actual workshop input 25.46m, closed shutter collision and opening, drill guard/motor operation, pause freeze, Continue verified; visuals fail. A41 real canonical tractor: 24.24m, native keyboard and simultaneous screen touch, actual GUI, corrected chase collision, park/Continue. Rendered visuals FAIL. A42 real 206 livestock individuals source rigs, shared feed mass, clock-based feeding, saved needs and individual motion all restored. Visual and performance FAIL; legacy pens and ponds not yet replaced. A46 actual 7 separated physical gates and 11 shelters, 53.45m locally staged input route, six raised-floor shelter entries. Visual FAIL: sparse, repetitive interiors and coarse materials; 19.3\u201330.7 FPS, physical Android unqualified. Native Continue restored all seven gate states, inherited herd/stock restoration true."
     },
     {
       "id": "M6",
@@ -1337,5 +1347,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "A45 two physical waterfowl ponds source extents, native descent and climb verified, removed cyan legacy overlays and reflection seam. A46 separate pens and shelters next. A44 sources reviewed; A47 field geometry and impostors being prepared."
+  "last_checkpoint": "A46 actual 7 separate pens and 11 rebuilt shelters, 53.45m input route and 13 native rendered views. Technical pass, visual FAIL. A47 real-source field geometry and actual baked impostors next."
 }

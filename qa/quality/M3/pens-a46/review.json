@@ -1,0 +1,34 @@
+{
+  "technical": "PASS actual 7 physical pen gates block/open/cross/close and 6 shelter floor entrances; 11 rebuilt shelter footprints",
+  "visual": "FAIL final; interim only",
+  "actual_route_m": 53.452252142597,
+  "rendered": true,
+  "physical_android": false,
+  "visual_review": {
+    "fences": 5,
+    "architecture": 4,
+    "furnishing": 3,
+    "ground_and_animals": 3,
+    "observations": [
+      "Actual pen views show separate enclosures, waterfowl pond integration and open-air shelter coverage.",
+      "Shelter surfaces are flat and repetitive; interiors are too empty and troughs/nest boxes insufficiently detailed.",
+      "Grass/animal render remains synthetic; roof edges and support detailing read as primitive geometry.",
+      "Cow and sheep interiors below 20 FPS, other samples 25.9\u201330.7 FPS; not a 600 second or physical Android benchmark."
+    ]
+  },
+  "limitations": [
+    "Separate staged local approaches, not continuous tour; no animal shelter navigation, animal gate escape, full husbandry or swimming acceptance.",
+    "Actual runtime quit reports one leaked Node3D."
+  ],
+  "evidence": [
+    "wide/pen-contact.jpg",
+    "wide/interior-contact.jpg",
+    "wide/route.json",
+    "headless/route.json",
+    "wide/resume.json"
+  ],
+  "resume": {
+    "gates_restored": true,
+    "rendered": true
+  }
+}

@@ -1,0 +1,467 @@
+{
+	"actual_travel_m": 53.452252142597,
+	"route": [
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				171.191379547119,
+				189.0
+			],
+			"actual_travel_m": 0.810766419395804,
+			"error_m": 0.0586204528808594,
+			"label": "gate approach sapi",
+			"target_plan": [
+				171.25,
+				189.0
+			]
+		},
+		{
+			"actual_input_frames": 94,
+			"actual_plan": [
+				168.919628143311,
+				189.0
+			],
+			"actual_travel_m": 2.23727538855746,
+			"error_m": 0.0696277618408203,
+			"label": "enter sapi",
+			"target_plan": [
+				168.85000038147,
+				189.0
+			]
+		},
+		{
+			"actual_input_frames": 95,
+			"actual_plan": [
+				171.191331863403,
+				189.0
+			],
+			"actual_travel_m": 2.23794721905142,
+			"error_m": 0.0586681365966797,
+			"label": "exit sapi",
+			"target_plan": [
+				171.25,
+				189.0
+			]
+		},
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				183.808618545532,
+				194.0
+			],
+			"actual_travel_m": 0.811225952580571,
+			"error_m": 0.0586185455322266,
+			"label": "gate approach domba",
+			"target_plan": [
+				183.75,
+				194.0
+			]
+		},
+		{
+			"actual_input_frames": 94,
+			"actual_plan": [
+				186.080299377441,
+				194.0
+			],
+			"actual_travel_m": 2.23819937929511,
+			"error_m": 0.0697002410888672,
+			"label": "enter domba",
+			"target_plan": [
+				186.14999961853,
+				194.0
+			]
+		},
+		{
+			"actual_input_frames": 95,
+			"actual_plan": [
+				183.808609008789,
+				194.0
+			],
+			"actual_travel_m": 2.23749219626188,
+			"error_m": 0.0586090087890625,
+			"label": "exit domba",
+			"target_plan": [
+				183.75,
+				194.0
+			]
+		},
+		{
+			"actual_input_frames": 45,
+			"actual_plan": [
+				183.754913330078,
+				195.086212158203
+			],
+			"actual_travel_m": 1.05237815482542,
+			"error_m": 0.0639783069491386,
+			"label": "latch domba",
+			"target_plan": [
+				183.75,
+				195.150001525879
+			]
+		},
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				263.808685302734,
+				145.799999237061
+			],
+			"actual_travel_m": 0.809883126989007,
+			"error_m": 0.058685302734375,
+			"label": "gate approach ayam",
+			"target_plan": [
+				263.75,
+				145.799999237061
+			]
+		},
+		{
+			"actual_input_frames": 94,
+			"actual_plan": [
+				266.080101013184,
+				145.799999237061
+			],
+			"actual_travel_m": 2.23640998080373,
+			"error_m": 0.0699005126953125,
+			"label": "enter ayam",
+			"target_plan": [
+				266.150001525879,
+				145.799999237061
+			]
+		},
+		{
+			"actual_input_frames": 95,
+			"actual_plan": [
+				263.808799743652,
+				145.799999237061
+			],
+			"actual_travel_m": 2.23558309674263,
+			"error_m": 0.0587997436523438,
+			"label": "exit ayam",
+			"target_plan": [
+				263.75,
+				145.799999237061
+			]
+		},
+		{
+			"actual_input_frames": 45,
+			"actual_plan": [
+				263.75492477417,
+				146.886184692383
+			],
+			"actual_travel_m": 1.05272799171507,
+			"error_m": 0.0640039145946503,
+			"label": "latch ayam",
+			"target_plan": [
+				263.75,
+				146.949998855591
+			]
+		},
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				238.808597564697,
+				195.919998168945
+			],
+			"actual_travel_m": 0.809982299804688,
+			"error_m": 0.0585975646972656,
+			"label": "gate approach kalkun",
+			"target_plan": [
+				238.75,
+				195.919998168945
+			]
+		},
+		{
+			"actual_input_frames": 94,
+			"actual_plan": [
+				241.080211639404,
+				195.919998168945
+			],
+			"actual_travel_m": 2.23577880859375,
+			"error_m": 0.0697898864746094,
+			"label": "enter kalkun",
+			"target_plan": [
+				241.150001525879,
+				195.919998168945
+			]
+		},
+		{
+			"actual_input_frames": 95,
+			"actual_plan": [
+				238.808597564697,
+				195.919998168945
+			],
+			"actual_travel_m": 2.23577880859375,
+			"error_m": 0.0585975646972656,
+			"label": "exit kalkun",
+			"target_plan": [
+				238.75,
+				195.919998168945
+			]
+		},
+		{
+			"actual_input_frames": 45,
+			"actual_plan": [
+				238.754909515381,
+				197.006248474121
+			],
+			"actual_travel_m": 1.05197003623471,
+			"error_m": 0.0639399886131287,
+			"label": "latch kalkun",
+			"target_plan": [
+				238.75,
+				197.069999694824
+			]
+		},
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				283.808372497559,
+				202.599998474121
+			],
+			"actual_travel_m": 0.817996778525412,
+			"error_m": 0.0583724975585938,
+			"label": "gate approach itik",
+			"target_plan": [
+				283.75,
+				202.599998474121
+			]
+		},
+		{
+			"actual_input_frames": 94,
+			"actual_plan": [
+				286.079635620117,
+				202.599998474121
+			],
+			"actual_travel_m": 2.23543548583984,
+			"error_m": 0.0703659057617188,
+			"label": "enter itik",
+			"target_plan": [
+				286.150001525879,
+				202.599998474121
+			]
+		},
+		{
+			"actual_input_frames": 95,
+			"actual_plan": [
+				283.808372497559,
+				202.599998474121
+			],
+			"actual_travel_m": 2.23543548583984,
+			"error_m": 0.0583724975585938,
+			"label": "exit itik",
+			"target_plan": [
+				283.75,
+				202.599998474121
+			]
+		},
+		{
+			"actual_input_frames": 45,
+			"actual_plan": [
+				283.7548828125,
+				203.686248779297
+			],
+			"actual_travel_m": 1.05195885244757,
+			"error_m": 0.0639379397034645,
+			"label": "latch itik",
+			"target_plan": [
+				283.75,
+				203.75
+			]
+		},
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				323.808647155762,
+				202.599998474121
+			],
+			"actual_travel_m": 0.810089111328125,
+			"error_m": 0.0586471557617188,
+			"label": "gate approach angsa",
+			"target_plan": [
+				323.75,
+				202.599998474121
+			]
+		},
+		{
+			"actual_input_frames": 94,
+			"actual_plan": [
+				326.080215454102,
+				202.599998474121
+			],
+			"actual_travel_m": 2.23574066162109,
+			"error_m": 0.0697860717773438,
+			"label": "enter angsa",
+			"target_plan": [
+				326.150001525879,
+				202.599998474121
+			]
+		},
+		{
+			"actual_input_frames": 95,
+			"actual_plan": [
+				323.808563232422,
+				202.599998474121
+			],
+			"actual_travel_m": 2.23583221435547,
+			"error_m": 0.058563232421875,
+			"label": "exit angsa",
+			"target_plan": [
+				323.75,
+				202.599998474121
+			]
+		},
+		{
+			"actual_input_frames": 45,
+			"actual_plan": [
+				323.754920959473,
+				203.686279296875
+			],
+			"actual_travel_m": 1.05199063103646,
+			"error_m": 0.0639104321599007,
+			"label": "latch angsa",
+			"target_plan": [
+				323.75,
+				203.75
+			]
+		},
+		{
+			"actual_input_frames": 35,
+			"actual_plan": [
+				348.808471679688,
+				176.400001525879
+			],
+			"actual_travel_m": 0.809783935546875,
+			"error_m": 0.0584716796875,
+			"label": "gate approach isolation",
+			"target_plan": [
+				348.75,
+				176.400001525879
+			]
+		},
+		{
+			"actual_input_frames": 94,
+			"actual_plan": [
+				351.07942199707,
+				176.400001525879
+			],
+			"actual_travel_m": 2.23512268066406,
+			"error_m": 0.0705718994140625,
+			"label": "enter isolation",
+			"target_plan": [
+				351.149993896484,
+				176.400001525879
+			]
+		},
+		{
+			"actual_input_frames": 95,
+			"actual_plan": [
+				348.808319091797,
+				176.400001525879
+			],
+			"actual_travel_m": 2.23526001023129,
+			"error_m": 0.058319091796875,
+			"label": "exit isolation",
+			"target_plan": [
+				348.75,
+				176.400001525879
+			]
+		},
+		{
+			"actual_input_frames": 45,
+			"actual_plan": [
+				348.754852294922,
+				177.486125946045
+			],
+			"actual_travel_m": 1.05181673029438,
+			"error_m": 0.0640611425042152,
+			"label": "latch isolation",
+			"target_plan": [
+				348.75,
+				177.550003051758
+			]
+		},
+		{
+			"actual_input_frames": 71,
+			"actual_plan": [
+				144.0,
+				196.115829467773
+			],
+			"actual_travel_m": 1.69220361020416,
+			"error_m": 0.065826416015625,
+			"label": "physical shelter entry sapi",
+			"target_plan": [
+				144.0,
+				196.050003051758
+			]
+		},
+		{
+			"actual_input_frames": 72,
+			"actual_plan": [
+				192.0,
+				193.115867614746
+			],
+			"actual_travel_m": 1.69192513637245,
+			"error_m": 0.0658645629882813,
+			"label": "physical shelter entry domba",
+			"target_plan": [
+				192.0,
+				193.050003051758
+			]
+		},
+		{
+			"actual_input_frames": 72,
+			"actual_plan": [
+				272.0,
+				142.115690231323
+			],
+			"actual_travel_m": 1.6921109687537,
+			"error_m": 0.0656909942626953,
+			"label": "physical shelter entry ayam",
+			"target_plan": [
+				272.0,
+				142.049999237061
+			]
+		},
+		{
+			"actual_input_frames": 72,
+			"actual_plan": [
+				244.5,
+				192.115791320801
+			],
+			"actual_travel_m": 1.69201115705073,
+			"error_m": 0.0657882690429688,
+			"label": "physical shelter entry kalkun",
+			"target_plan": [
+				244.5,
+				192.050003051758
+			]
+		},
+		{
+			"actual_input_frames": 72,
+			"actual_plan": [
+				291.0,
+				197.115684509277
+			],
+			"actual_travel_m": 1.69211926776916,
+			"error_m": 0.0656814575195313,
+			"label": "physical shelter entry itik",
+			"target_plan": [
+				291.0,
+				197.050003051758
+			]
+		},
+		{
+			"actual_input_frames": 72,
+			"actual_plan": [
+				330.0,
+				196.115783691406
+			],
+			"actual_travel_m": 1.69202056527138,
+			"error_m": 0.0657806396484375,
+			"label": "physical shelter entry angsa",
+			"target_plan": [
+				330.0,
+				196.050003051758
+			]
+		}
+	]
+}
