@@ -1,0 +1,315 @@
+{
+	"actual_doors": 12,
+	"actual_player_input": true,
+	"actual_room_route_targets": 18,
+	"actual_source_builder": "A100-R31",
+	"events": [
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(7.68, 13.8)",
+			"closed_collision": true,
+			"door_real_E": "service-exit",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.0,
+			"style": "hinge"
+		},
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(3.349998, 9.68)",
+			"closed_collision": true,
+			"door_real_E": "front-entry",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.0,
+			"style": "hinge"
+		},
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(5.5, 3.82)",
+			"closed_collision": true,
+			"door_real_E": "master-entry",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.0,
+			"style": "hinge"
+		},
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(5.419998, 3.830002)",
+			"closed_collision": true,
+			"door_real_E": "bed2-entry",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.0,
+			"style": "hinge"
+		},
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(7.32, 3.82)",
+			"closed_collision": true,
+			"door_real_E": "bed3-entry",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.0,
+			"style": "hinge"
+		},
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(13.15, 4.68)",
+			"closed_collision": true,
+			"door_real_E": "office-entry",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.0,
+			"style": "hinge"
+		},
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(1.120003, 1.540001)",
+			"closed_collision": true,
+			"door_real_E": "ensuite-door",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.900000035762787,
+			"style": "pocket-slide"
+		},
+		{
+			"actual_pocket_open_close_reopen": true,
+			"save_state": {
+				"direction": 1.0,
+				"open": true,
+				"version": 1
+			},
+			"translation_m": 0.900000035762787
+		},
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(7.82, 8.300003)",
+			"closed_collision": true,
+			"door_real_E": "library-door",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.0,
+			"style": "hinge"
+		},
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(13.66, 5.32)",
+			"closed_collision": true,
+			"door_real_E": "bath-entry",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.0,
+			"style": "hinge"
+		},
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(10.02, 10.81)",
+			"closed_collision": true,
+			"door_real_E": "kitchen-bakery-door",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.0,
+			"style": "hinge"
+		},
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(9.900002, 13.72)",
+			"closed_collision": true,
+			"door_real_E": "workshop-door",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.0,
+			"style": "hinge"
+		},
+		{
+			"actor_swing_clear": true,
+			"clear_approach": "(12.75, 13.72)",
+			"closed_collision": true,
+			"door_real_E": "laundry-door",
+			"opened_aperture_clear": true,
+			"panel_translation_m": 0.0,
+			"style": "hinge"
+		},
+		{
+			"continuous_actual_room_walk": "entry",
+			"player_position": "(3.362503, 8.362503)",
+			"room": "living",
+			"travel_m": 0.0
+		},
+		{
+			"continuous_actual_room_walk": "private-lobby",
+			"player_position": "(6.893715, 3.96463)",
+			"room": "hall",
+			"travel_m": 5.86840021051466
+		},
+		{
+			"continuous_actual_room_walk": "master",
+			"player_position": "(3.68869, 3.101624)",
+			"room": "master",
+			"travel_m": 9.73903515655547
+		},
+		{
+			"continuous_actual_room_walk": "master-west-bed",
+			"player_position": "(2.213219, 1.471024)",
+			"room": "master",
+			"travel_m": 12.2511604106985
+		},
+		{
+			"continuous_actual_room_walk": "private-ensuite",
+			"player_position": "(1.327614, 1.556961)",
+			"room": "ensuite",
+			"travel_m": 13.1421032953076
+		},
+		{
+			"continuous_actual_room_walk": "master-east-bed",
+			"player_position": "(4.409966, 1.465157)",
+			"room": "master",
+			"travel_m": 17.6763042300008
+		},
+		{
+			"continuous_actual_room_walk": "bed2",
+			"player_position": "(5.41098, 1.601128)",
+			"room": "bed2",
+			"travel_m": 23.7865703040734
+		},
+		{
+			"continuous_actual_room_walk": "bed3",
+			"player_position": "(9.153046, 3.715157)",
+			"room": "bed3",
+			"travel_m": 29.2352095097303
+		},
+		{
+			"continuous_actual_room_walk": "office",
+			"player_position": "(13.30323, 2.859406)",
+			"room": "office",
+			"travel_m": 38.5668705403805
+		},
+		{
+			"continuous_actual_room_walk": "guest-bath",
+			"player_position": "(13.52187, 7.396507)",
+			"room": "bath",
+			"travel_m": 43.1415188130923
+		},
+		{
+			"continuous_actual_room_walk": "library",
+			"player_position": "(10.32876, 7.925087)",
+			"room": "library",
+			"travel_m": 54.9408932770602
+		},
+		{
+			"continuous_actual_room_walk": "dining",
+			"player_position": "(4.231369, 6.365891)",
+			"room": "living",
+			"travel_m": 62.3757526618429
+		},
+		{
+			"continuous_actual_room_walk": "kitchen",
+			"player_position": "(8.545601, 11.06672)",
+			"room": "kitchen",
+			"travel_m": 69.5106942239217
+		},
+		{
+			"continuous_actual_room_walk": "bakery",
+			"player_position": "(12.60115, 11.1525)",
+			"room": "bakery",
+			"travel_m": 73.5965241664089
+		},
+		{
+			"continuous_actual_room_walk": "service",
+			"player_position": "(9.945595, 13.80218)",
+			"room": "service",
+			"travel_m": 81.3335176375695
+		},
+		{
+			"continuous_actual_room_walk": "workshop",
+			"player_position": "(9.815063, 15.52644)",
+			"room": "workshop",
+			"travel_m": 83.0634758481756
+		},
+		{
+			"continuous_actual_room_walk": "laundry",
+			"player_position": "(12.66219, 15.57348)",
+			"room": "laundry",
+			"travel_m": 88.5530807790346
+		},
+		{
+			"continuous_actual_room_walk": "stair-foot",
+			"player_position": "(14.32436, 13.57413)",
+			"room": "stairs",
+			"travel_m": 91.5556378574111
+		},
+		{
+			"actual_roof_stair_ascent": true,
+			"continuous_route_travel_m": 96.9973028437234,
+			"roof_height_m": 3.10082054138184
+		},
+		{
+			"actual_roof_lounge_east_egress": true,
+			"operation_facings": {
+				"electronics-station": {
+					"aabb": "[P: (0.884997, 1.055, 8.355003), S: (0.77, 0.13, 0.389999)]",
+					"expected": "(0.0, 0.0, -1.0)",
+					"front_dir": "(-0.0, 0.0, -1.0)"
+				},
+				"printer-unit": {
+					"aabb": "[P: (-0.285, 1.055, 7.049999), S: (0.432996, 0.552, 0.46)]",
+					"expected": "(1.0, 0.0, 0.0)",
+					"front_dir": "(1.0, 0.0, -0.0)"
+				},
+				"work-server": {
+					"aabb": "[P: (3.389997, 0.135, 7.760004), S: (0.62, 1.95, 0.8)]",
+					"expected": "(0.0, 0.0, -1.0)",
+					"front_dir": "(-0.0, 0.0, -1.0)"
+				}
+			},
+			"roof_furniture": [
+				{
+					"asset": "mid_century_lounge_chair",
+					"bounds": "[P: (1.26916, 3.106, 1.799997), S: (0.761672, 0.882979, 0.9)]",
+					"floor_contact": 0.00599994659423819,
+					"max_plan": "(9.530832, 11.7)",
+					"min_plan": "(8.76916, 10.8)",
+					"physical": true
+				},
+				{
+					"asset": "mid_century_lounge_chair",
+					"bounds": "[P: (3.569163, 3.106, 1.799997), S: (0.761672, 0.882979, 0.9)]",
+					"floor_contact": 0.00599994659423819,
+					"max_plan": "(11.83084, 11.7)",
+					"min_plan": "(11.06916, 10.8)",
+					"physical": true
+				},
+				{
+					"asset": "mid_century_lounge_chair",
+					"bounds": "[P: (1.269164, 3.106, 4.300003), S: (0.761672, 0.882979, 0.9)]",
+					"floor_contact": 0.00599994659423819,
+					"max_plan": "(9.530835, 14.2)",
+					"min_plan": "(8.769163, 13.3)",
+					"physical": true
+				},
+				{
+					"asset": "mid_century_lounge_chair",
+					"bounds": "[P: (3.569167, 3.106, 4.300003), S: (0.761672, 0.882979, 0.9)]",
+					"floor_contact": 0.00599994659423819,
+					"max_plan": "(11.83084, 14.2)",
+					"min_plan": "(11.06917, 13.3)",
+					"physical": true
+				},
+				{
+					"asset": "modern_coffee_table_01",
+					"bounds": "[P: (2.395003, 3.106, 3.169495), S: (0.81, 0.45, 0.661007)]",
+					"floor_contact": 0.00599994659423819,
+					"max_plan": "(10.705, 12.8305)",
+					"min_plan": "(9.895003, 12.16949)",
+					"physical": true
+				},
+				{
+					"asset": "measured planter with existing calathea source",
+					"floor_contact": 0.004,
+					"physical": true,
+					"site": "(7.6, 11.8)"
+				},
+				{
+					"asset": "measured planter with existing calathea source",
+					"floor_contact": 0.004,
+					"physical": true,
+					"site": "(7.6, 14.75)"
+				}
+			]
+		}
+	],
+	"solid_wall_ray_checks": 25,
+	"staged_doors_before_continuous_route": true,
+	"travel_m": 110.759528362192
+}

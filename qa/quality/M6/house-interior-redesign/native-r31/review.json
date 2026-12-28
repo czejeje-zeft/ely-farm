@@ -1,0 +1,1485 @@
+{
+	"a55_exterior_unchanged": true,
+	"actual_doors": 12,
+	"actual_entry_E_and_social_walk_m": 8.70286360802129,
+	"actual_food_rice_g": 350,
+	"actual_food_rolls": 6,
+	"actual_native_full_a98_r31": true,
+	"actual_native_samples": [
+		{
+			"actual_eye": "(-5.5, 1.83, 9.0)",
+			"actual_plan": "(2.0, 18.0)",
+			"clock": "Jumat, 01 Jan 2027 | 12:00 WIB",
+			"file": "01-a55-courtyard-day.png",
+			"frame_samples": 12,
+			"lighting": {
+				"active_energy": 0.917976021766663,
+				"active_shadows": 1,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bath": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed2": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed3": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.917976021766663
+					},
+					"ensuite": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"food": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"hall": {
+						"active": 0,
+						"sources": 8,
+						"total_energy": 0.0
+					},
+					"laundry": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"library": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"living": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"master": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"office": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"work": {
+						"active": 0,
+						"sources": 8,
+						"total_energy": 0.0
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 3
+			},
+			"short_median_sample_fps": 18.0358914239336,
+			"staged_after_actual_entry_walk": true
+		},
+		{
+			"actual_eye": "(-2.849998, 1.83, -1.75)",
+			"actual_plan": "(4.65, 7.25)",
+			"clock": "Jumat, 01 Jan 2027 | 12:00 WIB",
+			"file": "02-entry-lounge.png",
+			"frame_samples": 12,
+			"lighting": {
+				"active_energy": 2.10514003783464,
+				"active_shadows": 1,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bath": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed2": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed3": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.917976021766663
+					},
+					"ensuite": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"food": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.288904000073671
+					},
+					"hall": {
+						"active": 0,
+						"sources": 8,
+						"total_energy": 0.0
+					},
+					"laundry": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"library": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"living": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"master": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.16125999763608
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.737000018358231
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 18
+			},
+			"short_median_sample_fps": 25.7234726688103,
+			"staged_after_actual_entry_walk": true
+		},
+		{
+			"actual_eye": "(-6.25, 1.83, -7.449997)",
+			"actual_plan": "(1.25, 1.55)",
+			"clock": "Jumat, 01 Jan 2027 | 12:00 WIB",
+			"file": "06-private-ensuite.png",
+			"frame_samples": 12,
+			"lighting": {
+				"active_energy": 2.05545556358993,
+				"active_shadows": 1,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bath": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed2": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed3": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.917976021766663
+					},
+					"ensuite": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"food": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.28742928057909
+					},
+					"hall": {
+						"active": 0,
+						"sources": 8,
+						"total_energy": 0.0
+					},
+					"laundry": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"library": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"living": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"master": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.16125999763608
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.688790263608098
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 18
+			},
+			"short_median_sample_fps": 41.5178942124056,
+			"staged_after_actual_entry_walk": true
+		},
+		{
+			"actual_eye": "(2.400002, 1.83, -0.75)",
+			"actual_plan": "(9.9, 8.25)",
+			"clock": "Jumat, 01 Jan 2027 | 12:00 WIB",
+			"file": "10-library.png",
+			"frame_samples": 12,
+			"lighting": {
+				"active_energy": 2.10514003783464,
+				"active_shadows": 1,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bath": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed2": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed3": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.917976021766663
+					},
+					"ensuite": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"food": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.288904000073671
+					},
+					"hall": {
+						"active": 0,
+						"sources": 8,
+						"total_energy": 0.0
+					},
+					"laundry": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"library": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"living": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"master": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.16125999763608
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.737000018358231
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 18
+			},
+			"short_median_sample_fps": 37.3999551200539,
+			"staged_after_actual_entry_walk": true
+		},
+		{
+			"actual_eye": "(5.949997, 1.83, -1.550003)",
+			"actual_plan": "(13.45, 7.45)",
+			"clock": "Jumat, 01 Jan 2027 | 12:00 WIB",
+			"file": "12-guest-bath.png",
+			"frame_samples": 12,
+			"lighting": {
+				"active_energy": 2.10514003783464,
+				"active_shadows": 1,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bath": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed2": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed3": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.917976021766663
+					},
+					"ensuite": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"food": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.288904000073671
+					},
+					"hall": {
+						"active": 0,
+						"sources": 8,
+						"total_energy": 0.0
+					},
+					"laundry": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"library": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"living": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"master": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.16125999763608
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.737000018358231
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 18
+			},
+			"short_median_sample_fps": 34.4328902968115,
+			"staged_after_actual_entry_walk": true
+		},
+		{
+			"actual_eye": "(1.050003, 1.83, 2.800003)",
+			"actual_plan": "(8.55, 11.8)",
+			"clock": "Jumat, 01 Jan 2027 | 12:00 WIB",
+			"file": "14-kitchen-window-serving.png",
+			"frame_samples": 12,
+			"lighting": {
+				"active_energy": 2.10514003783464,
+				"active_shadows": 1,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bath": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed2": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed3": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.917976021766663
+					},
+					"ensuite": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"food": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.288904000073671
+					},
+					"hall": {
+						"active": 0,
+						"sources": 8,
+						"total_energy": 0.0
+					},
+					"laundry": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"library": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"living": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"master": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.16125999763608
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.737000018358231
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 18
+			},
+			"short_median_sample_fps": 24.1621765288617,
+			"staged_after_actual_entry_walk": true
+		},
+		{
+			"actual_eye": "(2.050003, 1.83, 6.449997)",
+			"actual_plan": "(9.55, 15.45)",
+			"clock": "Jumat, 01 Jan 2027 | 12:00 WIB",
+			"file": "18-electronics-workshop.png",
+			"frame_samples": 12,
+			"lighting": {
+				"active_energy": 2.102788887918,
+				"active_shadows": 1,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bath": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed2": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed3": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.917976021766663
+					},
+					"ensuite": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"food": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.288904000073671
+					},
+					"hall": {
+						"active": 0,
+						"sources": 8,
+						"total_energy": 0.0
+					},
+					"laundry": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"library": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"living": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"master": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.158908847719431
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.737000018358231
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 18
+			},
+			"short_median_sample_fps": 14.6989651928504,
+			"staged_after_actual_entry_walk": true
+		},
+		{
+			"actual_eye": "(2.349998, 1.83, 6.75)",
+			"actual_plan": "(9.85, 15.75)",
+			"clock": "Jumat, 01 Jan 2027 | 12:00 WIB",
+			"file": "18b-printer-server.png",
+			"frame_samples": 12,
+			"lighting": {
+				"active_energy": 2.10227020829916,
+				"active_shadows": 1,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bath": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed2": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed3": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.917976021766663
+					},
+					"ensuite": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"food": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 0.288904000073671
+					},
+					"hall": {
+						"active": 0,
+						"sources": 8,
+						"total_energy": 0.0
+					},
+					"laundry": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"library": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"living": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"master": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.158390168100595
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 0.737000018358231
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 18
+			},
+			"short_median_sample_fps": 18.2268883056285,
+			"staged_after_actual_entry_walk": true
+		},
+		{
+			"actual_eye": "(2.800003, 4.81, 6.550003)",
+			"actual_plan": "(10.3, 15.55)",
+			"clock": "Jumat, 01 Jan 2027 | 12:00 WIB",
+			"file": "20-rooftop-lounge.png",
+			"frame_samples": 12,
+			"lighting": {
+				"active_energy": 0.917976021766663,
+				"active_shadows": 1,
+				"daylight": 1.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bath": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed2": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bed3": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"bedside": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"daylight": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.917976021766663
+					},
+					"ensuite": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"food": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"hall": {
+						"active": 0,
+						"sources": 8,
+						"total_energy": 0.0
+					},
+					"laundry": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"library": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"living": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"master": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"office": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"outside": {
+						"active": 0,
+						"sources": 14,
+						"total_energy": 0.0
+					},
+					"pendant": {
+						"active": 0,
+						"sources": 4,
+						"total_energy": 0.0
+					},
+					"service": {
+						"active": 0,
+						"sources": 6,
+						"total_energy": 0.0
+					},
+					"stairs": {
+						"active": 0,
+						"sources": 2,
+						"total_energy": 0.0
+					},
+					"work": {
+						"active": 0,
+						"sources": 8,
+						"total_energy": 0.0
+					}
+				},
+				"sources": 75,
+				"time": "12:00",
+				"visible_local_sources": 3
+			},
+			"short_median_sample_fps": 21.6487703498441,
+			"staged_after_actual_entry_walk": true
+		},
+		{
+			"actual_eye": "(-2.849998, 1.83, -1.75)",
+			"actual_plan": "(4.65, 7.25)",
+			"clock": "Jumat, 01 Jan 2027 | 21:00 WIB",
+			"file": "21-living-night.png",
+			"frame_samples": 12,
+			"lighting": {
+				"active_energy": 35.7218733131886,
+				"active_shadows": 1,
+				"daylight": 0.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.399000003933907
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.23280000686646
+					},
+					"food": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.62640005350113
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 2.57279998064041
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830753520131111
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.17919999361038
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.27799999713898
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.0451999604702
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 1.46599996089935
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.35400003194809
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.92499992251396
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.82791993021965
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.70000004768372
+					}
+				},
+				"sources": 75,
+				"time": "21:00",
+				"visible_local_sources": 69
+			},
+			"short_median_sample_fps": 32.0708123536769,
+			"staged_after_actual_entry_walk": true
+		},
+		{
+			"actual_eye": "(-5.5, 1.83, 9.0)",
+			"actual_plan": "(2.0, 18.0)",
+			"clock": "Jumat, 01 Jan 2027 | 21:00 WIB",
+			"file": "22-a55-courtyard-night.png",
+			"frame_samples": 12,
+			"lighting": {
+				"active_energy": 34.8373316600919,
+				"active_shadows": 1,
+				"daylight": 0.0,
+				"fixture_count": 45,
+				"groups": {
+					"access": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.745845884084702
+					},
+					"bath": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.16288593411446
+					},
+					"bed2": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.944492056965828
+					},
+					"bed3": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.927372708916664
+					},
+					"bedside": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 0.399000003933907
+					},
+					"daylight": {
+						"active": 0,
+						"sources": 3,
+						"total_energy": 0.0
+					},
+					"ensuite": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.1167094707489
+					},
+					"food": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.62640005350113
+					},
+					"hall": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 2.45974238961935
+					},
+					"laundry": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.830800011754036
+					},
+					"library": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.16506126523018
+					},
+					"living": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.27799999713898
+					},
+					"master": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 1.01137644052505
+					},
+					"office": {
+						"active": 3,
+						"sources": 3,
+						"total_energy": 1.25706459581852
+					},
+					"outside": {
+						"active": 14,
+						"sources": 14,
+						"total_energy": 5.35400003194809
+					},
+					"pendant": {
+						"active": 4,
+						"sources": 4,
+						"total_energy": 2.92499992251396
+					},
+					"service": {
+						"active": 3,
+						"sources": 6,
+						"total_energy": 2.13079996407032
+					},
+					"stairs": {
+						"active": 2,
+						"sources": 2,
+						"total_energy": 0.829212203621864
+					},
+					"work": {
+						"active": 8,
+						"sources": 8,
+						"total_energy": 6.67356872558594
+					}
+				},
+				"sources": 75,
+				"time": "21:00",
+				"visible_local_sources": 69
+			},
+			"short_median_sample_fps": 18.0972546464701,
+			"staged_after_actual_entry_walk": true
+		}
+	],
+	"actual_source_house_furniture": 51,
+	"actual_windows": 17,
+	"light_proof": {
+		"bedside_3_relocated": true,
+		"external_source_transforms_unchanged": true,
+		"external_sources_exact": 23,
+		"fixture_count": 45,
+		"hall_4_lamps_reallocated": true,
+		"old_layout_internal_count": 44,
+		"pendants_2_relocated": true,
+		"warm_source_palette_preserved": true
+	},
+	"limits": "Actual full native staged eye-level cameras after real entry/social walk. All room route and pocket passed separately headless. Short 0.8-resolution Intel UHD frame samples only; no Android or photorealism claim.",
+	"shared_station_layout": {
+		"actual_source_layout": {
+			"bakery-bench": {
+				"actual_source_bounds": "[P: (4.125, 0.135, 3.13), S: (2.25, 0.9195, 0.6)]",
+				"actual_standing_approach": "(12.75, 11.45)",
+				"destinations": [],
+				"id": "bakery-bench",
+				"position": "(5.25, 1.1345, 3.095)",
+				"room": "bakery",
+				"size": "(0.28, 0.15, 0.045)",
+				"source_id": "bakery-second-prep",
+				"title": "Pastry bench and proof bowl",
+				"zone": ""
+			},
+			"bakery-mixer": {
+				"actual_source_bounds": "[P: (3.679998, 1.065, 0.249998), S: (0.34, 0.44, 0.34)]",
+				"actual_standing_approach": "(11.98, 10.22)",
+				"destinations": [],
+				"id": "bakery-mixer",
+				"position": "(3.849998, 1.285, 0.624998)",
+				"room": "bakery",
+				"size": "(0.25, 0.2, 0.045)",
+				"source_id": "bakery-mixer",
+				"title": "Stand mixer",
+				"zone": ""
+			},
+			"bakery-output": {
+				"actual_source_bounds": "[P: (3.450597, 0.135, 2.77), S: (0.458807, 1.45289, 0.7)]",
+				"actual_standing_approach": "(11.82, 11.49)",
+				"destinations": [
+					"house-carried"
+				],
+				"id": "bakery-output",
+				"position": "(3.944404, 1.64289, 3.12)",
+				"room": "bakery",
+				"size": "(0.045, 0.16, 0.4)",
+				"source_id": "bakery-rack",
+				"title": "Bakery finished roll tray",
+				"zone": "bakery-output"
+			},
+			"bakery-oven": {
+				"actual_source_bounds": "[P: (6.506301, 0.1345, 1.170003), S: (0.838698, 1.3505, 0.76)]",
+				"actual_standing_approach": "(13.45, 10.55)",
+				"destinations": [],
+				"id": "bakery-oven",
+				"position": "(6.471301, 1.1245, 1.550003)",
+				"room": "bakery",
+				"size": "(0.045, 0.28, 0.29)",
+				"source_id": "bakery-oven",
+				"title": "Bakery oven",
+				"zone": ""
+			},
+			"bakery-prep": {
+				"actual_source_bounds": "[P: (3.450001, 0.135, 0.094998), S: (3.4, 0.9195, 0.65)]",
+				"actual_standing_approach": "(12.65, 10.3)",
+				"destinations": [
+					"house-carried"
+				],
+				"id": "bakery-prep",
+				"position": "(5.150002, 1.1195, 0.779998)",
+				"room": "bakery",
+				"size": "(0.3, 0.14, 0.045)",
+				"source_id": "bakery-bench",
+				"title": "Bakery preparation storage",
+				"zone": "bakery-prep"
+			},
+			"bakery-rack": {
+				"actual_source_bounds": "[P: (3.450597, 0.135, 2.77), S: (0.458807, 1.45289, 0.7)]",
+				"actual_standing_approach": "(11.82, 11.49)",
+				"destinations": [
+					"bakery-prep",
+					"house-carried"
+				],
+				"id": "bakery-rack",
+				"position": "(3.944404, 0.968505, 3.12)",
+				"room": "bakery",
+				"size": "(0.045, 0.24, 0.4)",
+				"source_id": "bakery-rack",
+				"title": "Bakery ingredient rack",
+				"zone": "bakery-rack"
+			},
+			"kitchen-dry": {
+				"actual_source_bounds": "[P: (-0.389998, 0.135, 0.850003), S: (0.618202, 0.9125, 2.4)]",
+				"actual_standing_approach": "(8.22, 10.82)",
+				"destinations": [
+					"kitchen-prep",
+					"house-carried"
+				],
+				"id": "kitchen-dry",
+				"position": "(0.258203, 0.785, 1.810003)",
+				"room": "kitchen",
+				"size": "(0.045, 0.28, 0.22)",
+				"source_id": "kitchen-counter",
+				"title": "Kitchen dry cabinet",
+				"zone": "kitchen-dry"
+			},
+			"kitchen-fridge": {
+				"actual_source_bounds": "[P: (2.239998, 0.135, 0.115003), S: (0.72, 1.89, 0.781703)]",
+				"actual_standing_approach": "(9.88, 10.25)",
+				"destinations": [
+					"kitchen-prep",
+					"bakery-prep",
+					"house-carried"
+				],
+				"id": "kitchen-fridge",
+				"position": "(2.599998, 1.415, 0.926706)",
+				"room": "kitchen",
+				"size": "(0.2, 0.3, 0.045)",
+				"source_id": "kitchen-tall",
+				"title": "Kitchen refrigerator",
+				"zone": "kitchen-fridge"
+			},
+			"kitchen-output": {
+				"actual_source_bounds": "[P: (-0.389998, 0.135, 0.850003), S: (0.618202, 0.9125, 2.4)]",
+				"actual_standing_approach": "(8.22, 11.95)",
+				"destinations": [
+					"house-carried"
+				],
+				"id": "kitchen-output",
+				"position": "(0.258203, 1.1025, 2.930003)",
+				"room": "kitchen",
+				"size": "(0.045, 0.12, 0.24)",
+				"source_id": "kitchen-counter",
+				"title": "Kitchen serving dishes",
+				"zone": "kitchen-output"
+			},
+			"kitchen-prep": {
+				"actual_source_bounds": "[P: (-0.389998, 0.135, 0.850003), S: (0.618202, 0.9125, 2.4)]",
+				"actual_standing_approach": "(8.22, 11.45)",
+				"destinations": [
+					"house-carried"
+				],
+				"id": "kitchen-prep",
+				"position": "(0.258203, 1.1025, 2.450003)",
+				"room": "kitchen",
+				"size": "(0.045, 0.12, 0.24)",
+				"source_id": "kitchen-counter",
+				"title": "Kitchen prep board",
+				"zone": "kitchen-prep"
+			},
+			"kitchen-stove": {
+				"actual_source_bounds": "[P: (2.256612, 0.135, 2.96061), S: (0.526769, 0.9, 0.67877)]",
+				"actual_standing_approach": "(9.6, 11.2)",
+				"destinations": [],
+				"id": "kitchen-stove",
+				"position": "(2.519997, 1.115, 2.92561)",
+				"room": "kitchen",
+				"size": "(0.33, 0.16, 0.045)",
+				"source_id": "kitchen-stove",
+				"title": "Stove and pot",
+				"zone": ""
+			}
+		},
+		"added_thin_interaction_targets": 11,
+		"existing_collision_count": 227,
+		"no_a55_change": true,
+		"original_collision_shapes_and_transforms_unchanged": true,
+		"owns_job_ticks": false,
+		"shared_ledger_attached": true,
+		"station_count": 11,
+		"visuals": {
+			"actual_house_furniture_preserved": true,
+			"actual_stove_top_y": 1.0349999666214,
+			"counter_source_bounds": "[P: (-0.389998, 0.135, 0.850003), S: (0.618202, 0.9125, 2.4)]",
+			"food_anchor_positions": {
+				"mixer_dough": "(3.849998, 1.22, 0.419998)",
+				"omelette": "(0.068203, 1.0535, 2.930003)",
+				"pot": "(2.519997, 1.041, 3.244995)",
+				"proof_dough": "(5.25, 1.0615, 3.43)",
+				"rice_bowl": "(-0.249998, 1.0535, 2.930003)"
+			},
+			"layout_revision": "A100-R2",
+			"new_colliders": 0,
+			"no_a55_material_change": true,
+			"physical_bread_roll_models": 6,
+			"proof_bench_source_bounds": "[P: (4.125, 0.135, 3.13), S: (2.25, 0.9195, 0.6)]",
+			"rack_shelf_y": [
+				0.466812030302851,
+				0.841504785926719,
+				1.21619754155059,
+				1.59089029717445
+			],
+			"rack_source_bounds": "[P: (3.450597, 0.135, 2.77), S: (0.458807, 1.45289, 0.7)]",
+			"serving_top": {
+				"actual_source_geometry_unchanged": true,
+				"edge_margin_m": 0.015,
+				"omelette": "(0.068203, 1.0535, 2.930003)",
+				"plate_gap_m": 0.0482018518447876,
+				"rice_bowl": "(-0.249998, 1.0535, 2.930003)",
+				"single_output_target": "kitchen-output",
+				"source_id": "kitchen-counter",
+				"source_top_aabb": "[P: (-0.389998, 0.135, 0.850003), S: (0.618202, 0.9125, 2.4)]"
+			},
+			"source_rack_fit": 0.764679093109934,
+			"stove_source_bounds": "[P: (2.256612, 0.135, 2.96061), S: (0.526769, 0.9, 0.67877)]"
+		}
+	}
+}
