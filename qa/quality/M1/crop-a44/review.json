@@ -1,0 +1,51 @@
+{
+  "visual_gate": "FAIL final",
+  "interim_candidates": true,
+  "source_compatibility": "Actual published source GLBs use meshopt/quantization/KTX2; first import failed. Decoded native geometry with exact triangle counts and actual Godot KTX2 PNG, original source retained. Fresh native path imported and rendered. Original black back faces corrected with foliage material and actual repeat renders.",
+  "source_license": "CC0 1.0, Tevy",
+  "physical_android": false,
+  "models": [
+    {
+      "kind": "corn-row",
+      "self_visual_score": 6.8,
+      "review": "Recognizable tall corn, stalks, husks and arched leaves; source LODs consistent. After correction no black leaf backs, still too smooth/uniform for photoreal.",
+      "actual_contact_sheet": "native/corn-row-contact.jpg"
+    },
+    {
+      "kind": "young-corn-row",
+      "self_visual_score": 6.6,
+      "review": "Coherent low growth stage and realistic scale; dark back faces corrected; saturated green and repeated row still CGI.",
+      "actual_contact_sheet": "native/young-corn-row-contact.jpg"
+    },
+    {
+      "kind": "dry-corn-row",
+      "self_visual_score": 6.9,
+      "review": "Dry tassels and curled leaves, convincing harvest-stage silhouette; yellow too clean and regular for final realism.",
+      "actual_contact_sheet": "native/dry-corn-row-contact.jpg"
+    },
+    {
+      "kind": "meadow-grass-patch",
+      "self_visual_score": 6.6,
+      "review": "Distinct grass blades and seed heads, actual LOD2 cheap; source LOD2 becomes too uniform and lush, keep distant only.",
+      "actual_contact_sheet": "native/meadow-grass-patch-contact.jpg"
+    },
+    {
+      "kind": "grass-clump",
+      "self_visual_score": 6.8,
+      "review": "Separated blade strands and seed heads, two close LODs show geometry and distant card; color needs environmental variation.",
+      "actual_contact_sheet": "native/grass-clump-contact.jpg"
+    },
+    {
+      "kind": "young-pumpkin-vine",
+      "self_visual_score": 5.4,
+      "review": "Flowers and leaf shape corrected from black, but extremely simplified 340 triangles and tiny plant; sample growth state only, not mature pumpkin or hyperreal closeup.",
+      "actual_contact_sheet": "native/young-pumpkin-vine-contact.jpg"
+    },
+    {
+      "kind": "common-reed",
+      "self_visual_score": 6.7,
+      "review": "Real 3m reed silhouette and plume geometry; LOD2 visibly planar; suitable distant source and sparse bank specimen only.",
+      "actual_contact_sheet": "native/common-reed-contact.jpg"
+    }
+  ]
+}

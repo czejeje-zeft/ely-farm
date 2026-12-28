@@ -107,3 +107,7 @@ qa/quality/M5/herd-a42/*-local.txt
 
 # A43 actual full-size grass render originals retained locally.
 qa/quality/M1/grass-a43/**/*.png
+
+# A44 full native source captures and local import traces.
+qa/quality/M1/crop-a44/**/*.png
+qa/quality/M1/crop-a44/*-local.txt

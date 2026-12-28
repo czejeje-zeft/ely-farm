@@ -1,0 +1,8 @@
+Tevy source models, CC0 1.0 (https://tevy.dev/docs). Pinned versions and SHA-256 in original and native derivative manifests. Meshopt decompressed, dequantized, Basis KTX2 decoded to PNG; triangle counts verified unchanged. Material correction authored for ELY Farm.
+https://tevy.dev/models/corn-row
+https://tevy.dev/models/young-corn-row
+https://tevy.dev/models/dry-corn-row
+https://tevy.dev/models/meadow-grass-patch
+https://tevy.dev/models/grass-clump
+https://tevy.dev/models/young-pumpkin-vine
+https://tevy.dev/models/common-reed

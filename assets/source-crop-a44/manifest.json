@@ -1,0 +1,321 @@
+{
+  "provider": "tevy.dev",
+  "license_page": "https://tevy.dev/docs",
+  "entries": [
+    {
+      "file": "corn-row-lod0.glb",
+      "source": "https://tevy.dev/models/corn-row/v1/lod0.glb",
+      "model": "corn-row",
+      "lod": 0,
+      "bytes": 796688,
+      "sha256": "3567d1caaf1f13fb5dc7df3016ede0c7f84a672bab78e1b20a276922d35756d6",
+      "triangles": 13936,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "corn-row-lod1.glb",
+      "source": "https://tevy.dev/models/corn-row/v1/lod1.glb",
+      "model": "corn-row",
+      "lod": 1,
+      "bytes": 261172,
+      "sha256": "fb3e1e4e5634641fccee13c3b8e94a1097c1a863a7bb6a6d262c928da152b326",
+      "triangles": 3520,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "corn-row-lod2.glb",
+      "source": "https://tevy.dev/models/corn-row/v1/lod2.glb",
+      "model": "corn-row",
+      "lod": 2,
+      "bytes": 117120,
+      "sha256": "c857e0c271ecdaeaf205b845ddc583d70e1e69cc01b8062fb5b4a999de7eaea2",
+      "triangles": 1880,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "young-corn-row-lod0.glb",
+      "source": "https://tevy.dev/models/young-corn-row/v1/lod0.glb",
+      "model": "young-corn-row",
+      "lod": 0,
+      "bytes": 490912,
+      "sha256": "2a9450d8c30cc455ac62ee1582f1f63e0e8bd9090125c701bb1dd3c4eb3002c1",
+      "triangles": 7328,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "young-corn-row-lod1.glb",
+      "source": "https://tevy.dev/models/young-corn-row/v1/lod1.glb",
+      "model": "young-corn-row",
+      "lod": 1,
+      "bytes": 161352,
+      "sha256": "199534b9ca3fb9695cf80081e69bedc1a3e3bd2be8e0b2c9ac6d690b7a99cb87",
+      "triangles": 1912,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "young-corn-row-lod2.glb",
+      "source": "https://tevy.dev/models/young-corn-row/v1/lod2.glb",
+      "model": "young-corn-row",
+      "lod": 2,
+      "bytes": 73780,
+      "sha256": "25879781efd35604adce796a36f56b2b54f90e76463a4cf68759bb9b21ee720f",
+      "triangles": 1074,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "dry-corn-row-lod0.glb",
+      "source": "https://tevy.dev/models/dry-corn-row/v1/lod0.glb",
+      "model": "dry-corn-row",
+      "lod": 0,
+      "bytes": 655104,
+      "sha256": "14171e5e5d01d32dbae1cefccf1462aa137792a4b62dbf979dec7fbf4a0ba57f",
+      "triangles": 14416,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "dry-corn-row-lod1.glb",
+      "source": "https://tevy.dev/models/dry-corn-row/v1/lod1.glb",
+      "model": "dry-corn-row",
+      "lod": 1,
+      "bytes": 216712,
+      "sha256": "7605d8388c90c313fcf09e17e7194d1c0d6044f5dd31b5c4f336b53d4e986549",
+      "triangles": 3840,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "dry-corn-row-lod2.glb",
+      "source": "https://tevy.dev/models/dry-corn-row/v1/lod2.glb",
+      "model": "dry-corn-row",
+      "lod": 2,
+      "bytes": 110608,
+      "sha256": "9b2f175a0df0edbe785c829c449b00489c95058a1dda0e12633abd6900a2dbaf",
+      "triangles": 2240,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "meadow-grass-patch-lod0.glb",
+      "source": "https://tevy.dev/models/meadow-grass-patch/v1/lod0.glb",
+      "model": "meadow-grass-patch",
+      "lod": 0,
+      "bytes": 928372,
+      "sha256": "9eae3876877776adb5e52a6a627b2567e205a9c4a608a68a9dbbbc1a485c36c8",
+      "triangles": 11024,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "meadow-grass-patch-lod1.glb",
+      "source": "https://tevy.dev/models/meadow-grass-patch/v1/lod1.glb",
+      "model": "meadow-grass-patch",
+      "lod": 1,
+      "bytes": 309904,
+      "sha256": "278a721e1384ed22e443a562ba1113ad7142e2da43e8412b5afe116bda511f82",
+      "triangles": 2030,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "meadow-grass-patch-lod2.glb",
+      "source": "https://tevy.dev/models/meadow-grass-patch/v1/lod2.glb",
+      "model": "meadow-grass-patch",
+      "lod": 2,
+      "bytes": 86080,
+      "sha256": "d5788fadc048c9f7817f2b087e0ac0067373eef83c1bdad3fe0b7260020a9ae7",
+      "triangles": 304,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "grass-clump-lod0.glb",
+      "source": "https://tevy.dev/models/grass-clump/v1/lod0.glb",
+      "model": "grass-clump",
+      "lod": 0,
+      "bytes": 882196,
+      "sha256": "c29abb5fec295815a295a92df096ceb0522e72c43d0bda3d7e7b4f4363ca4fb3",
+      "triangles": 4916,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "grass-clump-lod1.glb",
+      "source": "https://tevy.dev/models/grass-clump/v1/lod1.glb",
+      "model": "grass-clump",
+      "lod": 1,
+      "bytes": 264404,
+      "sha256": "4da6d57ecf7138e85524ba459d72ff907f227892914afe9dc828a616af92110b",
+      "triangles": 718,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "grass-clump-lod2.glb",
+      "source": "https://tevy.dev/models/grass-clump/v1/lod2.glb",
+      "model": "grass-clump",
+      "lod": 2,
+      "bytes": 505872,
+      "sha256": "52ae22acce7853d468307bd1ba2c3b4f90a9dba33724d764cc44e02fa412d870",
+      "triangles": 72,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "young-pumpkin-vine-lod0.glb",
+      "source": "https://tevy.dev/models/young-pumpkin-vine/v1/lod0.glb",
+      "model": "young-pumpkin-vine",
+      "lod": 0,
+      "bytes": 79036,
+      "sha256": "57489640725665d432ed53ff5215a3c770176884770b0db709f7e710f99cbcfe",
+      "triangles": 340,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "young-pumpkin-vine-lod1.glb",
+      "source": "https://tevy.dev/models/young-pumpkin-vine/v1/lod1.glb",
+      "model": "young-pumpkin-vine",
+      "lod": 1,
+      "bytes": 34788,
+      "sha256": "c3787cfb1498d7826b4cb21359a88908ef891b9ddfd0f2d38b2358431cc4b46c",
+      "triangles": 180,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "young-pumpkin-vine-lod2.glb",
+      "source": "https://tevy.dev/models/young-pumpkin-vine/v1/lod2.glb",
+      "model": "young-pumpkin-vine",
+      "lod": 2,
+      "bytes": 19500,
+      "sha256": "d78a7a9f79061177ba01cdb6eb52bb34b682927b51be63d9e54c4b5b104eba09",
+      "triangles": 140,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "common-reed-lod0.glb",
+      "source": "https://tevy.dev/models/common-reed/v1/lod0.glb",
+      "model": "common-reed",
+      "lod": 0,
+      "bytes": 1210800,
+      "sha256": "b1c835c55230b2b3e9c33ba823a416daafbddfc109b810c4b7b09ecdd58ececf",
+      "triangles": 17108,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "common-reed-lod1.glb",
+      "source": "https://tevy.dev/models/common-reed/v1/lod1.glb",
+      "model": "common-reed",
+      "lod": 1,
+      "bytes": 355124,
+      "sha256": "2f828380660cc87e638e1c360fef6043115ff16dea1e2be61a1c0ac1d294da9c",
+      "triangles": 4040,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    },
+    {
+      "file": "common-reed-lod2.glb",
+      "source": "https://tevy.dev/models/common-reed/v1/lod2.glb",
+      "model": "common-reed",
+      "lod": 2,
+      "bytes": 183936,
+      "sha256": "b1d5e6fc9f3d931a9f5f31a87e447c640c6c8cad6ea995016dd4b0799c300349",
+      "triangles": 72,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      }
+    }
+  ]
+}

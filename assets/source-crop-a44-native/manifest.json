@@ -1,0 +1,384 @@
+{
+  "provider": "tevy.dev",
+  "license_page": "https://tevy.dev/docs",
+  "entries": [
+    {
+      "file": "corn-row-lod0.glb",
+      "source": "https://tevy.dev/models/corn-row/v1/lod0.glb",
+      "model": "corn-row",
+      "lod": 0,
+      "bytes": 2278356,
+      "sha256": "d31a8f40afe0c338a5b0c8176ce90c96a11a985f96fd5d34ab330183cdd0fc31",
+      "triangles": 13936,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "3567d1caaf1f13fb5dc7df3016ede0c7f84a672bab78e1b20a276922d35756d6",
+      "source_bytes": 796688,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "corn-row-lod1.glb",
+      "source": "https://tevy.dev/models/corn-row/v1/lod1.glb",
+      "model": "corn-row",
+      "lod": 1,
+      "bytes": 728600,
+      "sha256": "204ff6911c02e8b3ecdd5a2921fbd15bf00a75097e3da8c04e2203fa09bb9bbd",
+      "triangles": 3520,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "fb3e1e4e5634641fccee13c3b8e94a1097c1a863a7bb6a6d262c928da152b326",
+      "source_bytes": 261172,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "corn-row-lod2.glb",
+      "source": "https://tevy.dev/models/corn-row/v1/lod2.glb",
+      "model": "corn-row",
+      "lod": 2,
+      "bytes": 335380,
+      "sha256": "1b87e1ae637615c7e70ef791f223b36c44406561ed736025f28203cf42684404",
+      "triangles": 1880,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "c857e0c271ecdaeaf205b845ddc583d70e1e69cc01b8062fb5b4a999de7eaea2",
+      "source_bytes": 117120,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "young-corn-row-lod0.glb",
+      "source": "https://tevy.dev/models/young-corn-row/v1/lod0.glb",
+      "model": "young-corn-row",
+      "lod": 0,
+      "bytes": 1237028,
+      "sha256": "15dc816ef30da0832fb458ba3b793a3c0b70f0019d65b70e5ae5ef8c61abccd3",
+      "triangles": 7328,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "2a9450d8c30cc455ac62ee1582f1f63e0e8bd9090125c701bb1dd3c4eb3002c1",
+      "source_bytes": 490912,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "young-corn-row-lod1.glb",
+      "source": "https://tevy.dev/models/young-corn-row/v1/lod1.glb",
+      "model": "young-corn-row",
+      "lod": 1,
+      "bytes": 410064,
+      "sha256": "1e8796ab54cd02f8a199be25b7c1a9c0133d21fb354925fecb996e48cf5af010",
+      "triangles": 1912,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "199534b9ca3fb9695cf80081e69bedc1a3e3bd2be8e0b2c9ac6d690b7a99cb87",
+      "source_bytes": 161352,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "young-corn-row-lod2.glb",
+      "source": "https://tevy.dev/models/young-corn-row/v1/lod2.glb",
+      "model": "young-corn-row",
+      "lod": 2,
+      "bytes": 193612,
+      "sha256": "905e4bf07c4c02eab5e1090e651ab9ae5a154b6d9722fbac01d246525f4b70d3",
+      "triangles": 1074,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "25879781efd35604adce796a36f56b2b54f90e76463a4cf68759bb9b21ee720f",
+      "source_bytes": 73780,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "dry-corn-row-lod0.glb",
+      "source": "https://tevy.dev/models/dry-corn-row/v1/lod0.glb",
+      "model": "dry-corn-row",
+      "lod": 0,
+      "bytes": 2023624,
+      "sha256": "298520eccb6a19cced6a1fda15808181f6d4a67b71be38c0753593eaf7eb87aa",
+      "triangles": 14416,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "14171e5e5d01d32dbae1cefccf1462aa137792a4b62dbf979dec7fbf4a0ba57f",
+      "source_bytes": 655104,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "dry-corn-row-lod1.glb",
+      "source": "https://tevy.dev/models/dry-corn-row/v1/lod1.glb",
+      "model": "dry-corn-row",
+      "lod": 1,
+      "bytes": 640560,
+      "sha256": "9d7393343693aca4e3d8777855edf2c8772313a122fe1ef1c266da5112ffe608",
+      "triangles": 3840,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "7605d8388c90c313fcf09e17e7194d1c0d6044f5dd31b5c4f336b53d4e986549",
+      "source_bytes": 216712,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "dry-corn-row-lod2.glb",
+      "source": "https://tevy.dev/models/dry-corn-row/v1/lod2.glb",
+      "model": "dry-corn-row",
+      "lod": 2,
+      "bytes": 332720,
+      "sha256": "ab9620a0573b178317117f6d96cd3deba746ae70d6d7cde46b622102c8ca7725",
+      "triangles": 2240,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "9b2f175a0df0edbe785c829c449b00489c95058a1dda0e12633abd6900a2dbaf",
+      "source_bytes": 110608,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "meadow-grass-patch-lod0.glb",
+      "source": "https://tevy.dev/models/meadow-grass-patch/v1/lod0.glb",
+      "model": "meadow-grass-patch",
+      "lod": 0,
+      "bytes": 2241040,
+      "sha256": "3c860ab61cf6b7924177f195f365148d447d21c74230e7d0eeedde48ab193557",
+      "triangles": 11024,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "9eae3876877776adb5e52a6a627b2567e205a9c4a608a68a9dbbbc1a485c36c8",
+      "source_bytes": 928372,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "meadow-grass-patch-lod1.glb",
+      "source": "https://tevy.dev/models/meadow-grass-patch/v1/lod1.glb",
+      "model": "meadow-grass-patch",
+      "lod": 1,
+      "bytes": 714668,
+      "sha256": "bbe96aca88121e20b5056ecd6cb16d094cf137fa43f92546ff73ff35cb7b16c1",
+      "triangles": 2030,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "278a721e1384ed22e443a562ba1113ad7142e2da43e8412b5afe116bda511f82",
+      "source_bytes": 309904,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "meadow-grass-patch-lod2.glb",
+      "source": "https://tevy.dev/models/meadow-grass-patch/v1/lod2.glb",
+      "model": "meadow-grass-patch",
+      "lod": 2,
+      "bytes": 193792,
+      "sha256": "1ea0bf4ccbb85f2d5ff23d63abe8a227e63a1dd9b3e02a89123f98f38131760c",
+      "triangles": 304,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "d5788fadc048c9f7817f2b087e0ac0067373eef83c1bdad3fe0b7260020a9ae7",
+      "source_bytes": 86080,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "grass-clump-lod0.glb",
+      "source": "https://tevy.dev/models/grass-clump/v1/lod0.glb",
+      "model": "grass-clump",
+      "lod": 0,
+      "bytes": 2024600,
+      "sha256": "994f4a6153c030dc1c659d8e949fb91645eadd1790c1fdc5ca48fe558fa82563",
+      "triangles": 4916,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "c29abb5fec295815a295a92df096ceb0522e72c43d0bda3d7e7b4f4363ca4fb3",
+      "source_bytes": 882196,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "grass-clump-lod1.glb",
+      "source": "https://tevy.dev/models/grass-clump/v1/lod1.glb",
+      "model": "grass-clump",
+      "lod": 1,
+      "bytes": 580972,
+      "sha256": "c56d9a7e34babf126e688e0c7778ad306cb848a3249bdd30e88986d397f5dbeb",
+      "triangles": 718,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "4da6d57ecf7138e85524ba459d72ff907f227892914afe9dc828a616af92110b",
+      "source_bytes": 264404,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "grass-clump-lod2.glb",
+      "source": "https://tevy.dev/models/grass-clump/v1/lod2.glb",
+      "model": "grass-clump",
+      "lod": 2,
+      "bytes": 861340,
+      "sha256": "f059c12f545910934faa186ca797fe2c9a547587d6aea9670e5c862a72e5700e",
+      "triangles": 72,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "52ae22acce7853d468307bd1ba2c3b4f90a9dba33724d764cc44e02fa412d870",
+      "source_bytes": 505872,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "young-pumpkin-vine-lod0.glb",
+      "source": "https://tevy.dev/models/young-pumpkin-vine/v1/lod0.glb",
+      "model": "young-pumpkin-vine",
+      "lod": 0,
+      "bytes": 185564,
+      "sha256": "6a43274e8a366d385a5e4fce68b118861048c1726e77215107d177d76cc80abe",
+      "triangles": 340,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "57489640725665d432ed53ff5215a3c770176884770b0db709f7e710f99cbcfe",
+      "source_bytes": 79036,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "young-pumpkin-vine-lod1.glb",
+      "source": "https://tevy.dev/models/young-pumpkin-vine/v1/lod1.glb",
+      "model": "young-pumpkin-vine",
+      "lod": 1,
+      "bytes": 76728,
+      "sha256": "88278df37babd9dab8284c2abb26cc80af8d9fc76ab1fd3c2ba4a5973730ea32",
+      "triangles": 180,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "c3787cfb1498d7826b4cb21359a88908ef891b9ddfd0f2d38b2358431cc4b46c",
+      "source_bytes": 34788,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "young-pumpkin-vine-lod2.glb",
+      "source": "https://tevy.dev/models/young-pumpkin-vine/v1/lod2.glb",
+      "model": "young-pumpkin-vine",
+      "lod": 2,
+      "bytes": 37640,
+      "sha256": "e17c86a10226a3c00dbd18409d508fa94fcfd3a81ef8171c32504fc3826f82a9",
+      "triangles": 140,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "d78a7a9f79061177ba01cdb6eb52bb34b682927b51be63d9e54c4b5b104eba09",
+      "source_bytes": 19500,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "common-reed-lod0.glb",
+      "source": "https://tevy.dev/models/common-reed/v1/lod0.glb",
+      "model": "common-reed",
+      "lod": 0,
+      "bytes": 3308340,
+      "sha256": "7f687ba62c1da4a8bc101e6f3cbeb0a3737e62511b9b6971df13a8f29746ac2d",
+      "triangles": 17108,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "b1c835c55230b2b3e9c33ba823a416daafbddfc109b810c4b7b09ecdd58ececf",
+      "source_bytes": 1210800,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "common-reed-lod1.glb",
+      "source": "https://tevy.dev/models/common-reed/v1/lod1.glb",
+      "model": "common-reed",
+      "lod": 1,
+      "bytes": 933280,
+      "sha256": "4ab095255a88654879be76a942356e92f72e508a3c340fc08d27d9bf6347db01",
+      "triangles": 4040,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "2f828380660cc87e638e1c360fef6043115ff16dea1e2be61a1c0ac1d294da9c",
+      "source_bytes": 355124,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    },
+    {
+      "file": "common-reed-lod2.glb",
+      "source": "https://tevy.dev/models/common-reed/v1/lod2.glb",
+      "model": "common-reed",
+      "lod": 2,
+      "bytes": 416772,
+      "sha256": "9737a27f8ff770e12f806dc034e14c4bea60d574ce9158783bf2287e8f72a1eb",
+      "triangles": 72,
+      "license": "CC0 1.0",
+      "asset_metadata": {
+        "generator": "tevy.dev",
+        "version": "2.0",
+        "copyright": "CC0 1.0, https://tevy.dev"
+      },
+      "source_sha256": "b1d5e6fc9f3d931a9f5f31a87e447c640c6c8cad6ea995016dd4b0799c300349",
+      "source_bytes": 183936,
+      "derivative": "Meshopt decoded and dequantized; triangle count unchanged; original source retained; actual Godot KTX2 decode embedded PNG, alpha preserved, per-LOD max texture sizes 2048/1024/512"
+    }
+  ]
+}

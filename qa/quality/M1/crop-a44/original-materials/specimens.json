@@ -1,0 +1,296 @@
+[
+	{
+		"actual_source_scale_m": [
+			5.05315494537354,
+			2.42811131477356,
+			1.84086155891418
+		],
+		"file": "corn-row-lod0.glb",
+		"images": [
+			"corn-row-lod0-quarter.png",
+			"corn-row-lod0-side.png"
+		],
+		"rendered": true,
+		"triangles": 13936.0
+	},
+	{
+		"actual_source_scale_m": [
+			5.01128578186035,
+			2.44836783409119,
+			1.77055132389069
+		],
+		"file": "corn-row-lod1.glb",
+		"images": [
+			"corn-row-lod1-quarter.png",
+			"corn-row-lod1-side.png"
+		],
+		"rendered": true,
+		"triangles": 3520.0
+	},
+	{
+		"actual_source_scale_m": [
+			5.00395011901855,
+			2.4533360004425,
+			1.71664786338806
+		],
+		"file": "corn-row-lod2.glb",
+		"images": [
+			"corn-row-lod2-quarter.png",
+			"corn-row-lod2-side.png"
+		],
+		"rendered": true,
+		"triangles": 1880.0
+	},
+	{
+		"actual_source_scale_m": [
+			4.75066328048706,
+			0.757392048835754,
+			1.37052571773529
+		],
+		"file": "young-corn-row-lod0.glb",
+		"images": [
+			"young-corn-row-lod0-quarter.png",
+			"young-corn-row-lod0-side.png"
+		],
+		"rendered": true,
+		"triangles": 7328.0
+	},
+	{
+		"actual_source_scale_m": [
+			4.73784732818604,
+			0.740889608860016,
+			1.34947752952576
+		],
+		"file": "young-corn-row-lod1.glb",
+		"images": [
+			"young-corn-row-lod1-quarter.png",
+			"young-corn-row-lod1-side.png"
+		],
+		"rendered": true,
+		"triangles": 1912.0
+	},
+	{
+		"actual_source_scale_m": [
+			4.71447944641113,
+			0.730904757976532,
+			1.34569919109344
+		],
+		"file": "young-corn-row-lod2.glb",
+		"images": [
+			"young-corn-row-lod2-quarter.png",
+			"young-corn-row-lod2-side.png"
+		],
+		"rendered": true,
+		"triangles": 1074.0
+	},
+	{
+		"actual_source_scale_m": [
+			5.04467344284058,
+			2.61016869544983,
+			1.54525554180145
+		],
+		"file": "dry-corn-row-lod0.glb",
+		"images": [
+			"dry-corn-row-lod0-quarter.png",
+			"dry-corn-row-lod0-side.png"
+		],
+		"rendered": true,
+		"triangles": 14416.0
+	},
+	{
+		"actual_source_scale_m": [
+			5.00288391113281,
+			2.67587947845459,
+			1.4927579164505
+		],
+		"file": "dry-corn-row-lod1.glb",
+		"images": [
+			"dry-corn-row-lod1-quarter.png",
+			"dry-corn-row-lod1-side.png"
+		],
+		"rendered": true,
+		"triangles": 3840.0
+	},
+	{
+		"actual_source_scale_m": [
+			4.99137878417969,
+			2.70811295509338,
+			1.48079454898834
+		],
+		"file": "dry-corn-row-lod2.glb",
+		"images": [
+			"dry-corn-row-lod2-quarter.png",
+			"dry-corn-row-lod2-side.png"
+		],
+		"rendered": true,
+		"triangles": 2240.0
+	},
+	{
+		"actual_source_scale_m": [
+			1.88582706451416,
+			0.760998010635376,
+			1.9540491104126
+		],
+		"file": "meadow-grass-patch-lod0.glb",
+		"images": [
+			"meadow-grass-patch-lod0-quarter.png",
+			"meadow-grass-patch-lod0-side.png"
+		],
+		"rendered": true,
+		"triangles": 11024.0
+	},
+	{
+		"actual_source_scale_m": [
+			1.88704788684845,
+			0.755141615867615,
+			1.95679914951324
+		],
+		"file": "meadow-grass-patch-lod1.glb",
+		"images": [
+			"meadow-grass-patch-lod1-quarter.png",
+			"meadow-grass-patch-lod1-side.png"
+		],
+		"rendered": true,
+		"triangles": 2030.0
+	},
+	{
+		"actual_source_scale_m": [
+			1.21441614627838,
+			0.759403884410858,
+			1.21189594268799
+		],
+		"file": "meadow-grass-patch-lod2.glb",
+		"images": [
+			"meadow-grass-patch-lod2-quarter.png",
+			"meadow-grass-patch-lod2-side.png"
+		],
+		"rendered": true,
+		"triangles": 304.0
+	},
+	{
+		"actual_source_scale_m": [
+			0.925031065940857,
+			0.707610130310059,
+			0.992647528648376
+		],
+		"file": "grass-clump-lod0.glb",
+		"images": [
+			"grass-clump-lod0-quarter.png",
+			"grass-clump-lod0-side.png"
+		],
+		"rendered": true,
+		"triangles": 4916.0
+	},
+	{
+		"actual_source_scale_m": [
+			0.927231132984161,
+			0.707806766033173,
+			0.995138823986053
+		],
+		"file": "grass-clump-lod1.glb",
+		"images": [
+			"grass-clump-lod1-quarter.png",
+			"grass-clump-lod1-side.png"
+		],
+		"rendered": true,
+		"triangles": 718.0
+	},
+	{
+		"actual_source_scale_m": [
+			1.09970057010651,
+			0.688072144985199,
+			0.952433884143829
+		],
+		"file": "grass-clump-lod2.glb",
+		"images": [
+			"grass-clump-lod2-quarter.png",
+			"grass-clump-lod2-side.png"
+		],
+		"rendered": true,
+		"triangles": 72.0
+	},
+	{
+		"actual_source_scale_m": [
+			0.540169298648834,
+			0.198215886950493,
+			0.607173979282379
+		],
+		"file": "young-pumpkin-vine-lod0.glb",
+		"images": [
+			"young-pumpkin-vine-lod0-quarter.png",
+			"young-pumpkin-vine-lod0-side.png"
+		],
+		"rendered": true,
+		"triangles": 340.0
+	},
+	{
+		"actual_source_scale_m": [
+			0.524255216121674,
+			0.201443389058113,
+			0.63316023349762
+		],
+		"file": "young-pumpkin-vine-lod1.glb",
+		"images": [
+			"young-pumpkin-vine-lod1-quarter.png",
+			"young-pumpkin-vine-lod1-side.png"
+		],
+		"rendered": true,
+		"triangles": 180.0
+	},
+	{
+		"actual_source_scale_m": [
+			0.630553126335144,
+			0.206925794482231,
+			0.580827832221985
+		],
+		"file": "young-pumpkin-vine-lod2.glb",
+		"images": [
+			"young-pumpkin-vine-lod2-quarter.png",
+			"young-pumpkin-vine-lod2-side.png"
+		],
+		"rendered": true,
+		"triangles": 140.0
+	},
+	{
+		"actual_source_scale_m": [
+			2.83749723434448,
+			3.17076253890991,
+			2.19331955909729
+		],
+		"file": "common-reed-lod0.glb",
+		"images": [
+			"common-reed-lod0-quarter.png",
+			"common-reed-lod0-side.png"
+		],
+		"rendered": true,
+		"triangles": 17108.0
+	},
+	{
+		"actual_source_scale_m": [
+			2.83381056785584,
+			3.17096853256226,
+			2.17449450492859
+		],
+		"file": "common-reed-lod1.glb",
+		"images": [
+			"common-reed-lod1-quarter.png",
+			"common-reed-lod1-side.png"
+		],
+		"rendered": true,
+		"triangles": 4040.0
+	},
+	{
+		"actual_source_scale_m": [
+			3.84139156341553,
+			2.8236870765686,
+			3.32697057723999
+		],
+		"file": "common-reed-lod2.glb",
+		"images": [
+			"common-reed-lod2-quarter.png",
+			"common-reed-lod2-side.png"
+		],
+		"rendered": true,
+		"triangles": 72.0
+	}
+]

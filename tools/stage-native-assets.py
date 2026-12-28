@@ -646,3 +646,15 @@ if (premium38/'manifest.json').exists():
         src=premium38/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
         copy_changed(src,target/src.name)
     copy_changed(premium38/'manifest.json',target/'manifest.json')
+
+# A44 decoded native Tevy crop models; verify derivative checksums.
+a44_src=root/'assets/source-crop-a44-native'
+if (a44_src/'manifest.json').exists():
+    a44_target=out/'crop-a44-native';a44_target.mkdir(exist_ok=True)
+    a44_manifest=json.loads((a44_src/'manifest.json').read_text(encoding='utf-8'))
+    for a44_entry in a44_manifest['entries']:
+        a44_file=a44_src/a44_entry['file']
+        assert hashlib.sha256(a44_file.read_bytes()).hexdigest()==a44_entry['sha256'],a44_file
+        copy_changed(a44_file,a44_target/a44_file.name)
+    copy_changed(a44_src/'manifest.json',a44_target/'manifest.json')
+    print('A44_NATIVE_CROPS_STAGED',len(a44_manifest['entries']))
