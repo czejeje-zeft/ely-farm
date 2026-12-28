@@ -1,0 +1,150 @@
+name: A97 lean native estate candidate
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/native-playable-a97.yml'
+      - 'native/estate_live_aerial_map_a97*'
+      - 'native/estate_vegetation_a73.gd'
+      - 'native/forest_card_a73.gdshader'
+      - 'native/estate_vegetation_a83_baked.gd'
+      - 'native/estate_player_a79.gd'
+      - 'native/assets/grip-a79/**'
+      - 'assets/source-tree-a81-baked/**'
+      - 'tools/stage-native-assets.py'
+      - 'native/menu_live_aerial_map_a97.*'
+      - 'native/immersive_hud_a95r2.gd'
+      - 'native/test_estate_live_aerial_map_a97.gd'
+      - 'native/estate_a95.gd'
+      - 'native/menu_a95.gd'
+      - 'native/*a89*controls*'
+      - 'native/estate_bindings_a89.gd'
+      - 'native/estate_shortcuts_a89.gd'
+      - 'native/mobile_touch_router_a89.gd'
+      - 'native/mobile_hud_a84r2.gd'
+      - 'native/mobile_quality_a76.gd'
+      - 'native/estate.gd'
+      - 'native/game_state.gd'
+      - 'tools/prepare-playable-a97-lean.py'
+      - 'tools/a97-lean-resource-manifest.json'
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Official Godot 4.8 and export templates
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot" "$HOME/.local/share/godot/export_templates/4.8.stable"
+          cd "$RUNNER_TEMP/godot"
+          release=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
+          curl -fL --retry 2 "$release/Godot_v4.8-stable_linux.x86_64.zip" -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+          curl -fL --retry 2 "$release/Godot_v4.8-stable_export_templates.tpz" -o templates.tpz
+          echo 'b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78  templates.tpz' | sha256sum -c
+          unzip -j templates.tpz 'templates/version.txt' 'templates/windows_debug_x86_64.exe' 'templates/android_debug.apk' -d "$HOME/.local/share/godot/export_templates/4.8.stable"
+      - name: Stage exactly the actual native A97 runtime dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install Pillow
+          python - <<'PY'
+          from pathlib import Path
+          import json, subprocess
+          m=json.loads(Path("tools/a97-lean-resource-manifest.json").read_text())
+          tracked=set(subprocess.check_output(["git","ls-files","native"],text=True).splitlines())
+          missing=["native/"+p for k in ("assets","scripts","shaders","data","scenes") for p in m[k] if not p.startswith("assets/generated/") and "native/"+p not in tracked]
+          assert not missing, f"Missing non-generated runtime dependencies: {missing}"
+          print("A97_TRACKED_SOURCE_PREFLIGHT_OK")
+          PY
+          python tools/stage-native-assets.py
+          godot=Godot_v4.8-stable_linux.x86_64
+          "$godot" --headless --path native --editor --import --quit
+          python tools/stage-native-assets.py
+          "$godot" --headless --path native --editor --import --quit
+          timeout 180 "$godot" --headless --path native --script res://test_estate_live_aerial_map_a97.gd --quit-after 120 2>&1 | tee "$RUNNER_TEMP/a97-projection.txt"
+          grep -q 'A97_LIVE_MAP_PROJECTION_HEADLESS_PASS' "$RUNNER_TEMP/a97-projection.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|Error loading resource' "$RUNNER_TEMP/a97-projection.txt"; then exit 1; fi
+          timeout 480 "$godot" --headless --path native --fixed-fps 60 res://estate_live_aerial_map_a97_menu_qa.tscn --quit-after 24000 -- --a97-map-menu-qa 2>&1 | tee "$RUNNER_TEMP/a97-full-map.txt"
+          grep -q 'A97_ACTUAL_MENU_MAP_HEADLESS_PASS' "$RUNNER_TEMP/a97-full-map.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|Error loading resource' "$RUNNER_TEMP/a97-full-map.txt"; then exit 1; fi
+          python tools/prepare-playable-a97-lean.py --source native --target "$RUNNER_TEMP/a97-native"
+          "$godot" --headless --path "$RUNNER_TEMP/a97-native" --editor --import --quit
+          python tools/prepare-playable-a97-lean.py --target "$RUNNER_TEMP/a97-native" --tune-imports
+          "$godot" --headless --path "$RUNNER_TEMP/a97-native" --editor --import --quit
+          timeout 240 "$godot" --headless --path "$RUNNER_TEMP/a97-native" --script res://lean_check_a97.gd --quit-after 4000 2>&1 | tee "$RUNNER_TEMP/a97-assets.txt"
+          grep -q "A97_LEAN_RESOURCES_OK $(python -c 'import json;print(len(json.load(open("tools/a97-lean-resource-manifest.json"))["assets"]))')" "$RUNNER_TEMP/a97-assets.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|Error loading resource' "$RUNNER_TEMP/a97-assets.txt"; then exit 1; fi
+          cp native/estate_live_aerial_map_a97_menu_qa.gd native/estate_live_aerial_map_a97_menu_qa.tscn "$RUNNER_TEMP/a97-native/"
+          "$godot" --headless --path "$RUNNER_TEMP/a97-native" --editor --import --quit
+          timeout 480 "$godot" --headless --path "$RUNNER_TEMP/a97-native" --fixed-fps 60 res://estate_live_aerial_map_a97_menu_qa.tscn --quit-after 24000 -- --a97-map-menu-qa 2>&1 | tee "$RUNNER_TEMP/a97-lean-map.txt"
+          grep -q 'A97_ACTUAL_MENU_MAP_HEADLESS_PASS' "$RUNNER_TEMP/a97-lean-map.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|Error loading resource' "$RUNNER_TEMP/a97-lean-map.txt"; then exit 1; fi
+          rm -f "$RUNNER_TEMP/a97-native/estate_live_aerial_map_a97_menu_qa.gd" "$RUNNER_TEMP/a97-native/estate_live_aerial_map_a97_menu_qa.tscn"
+          mkdir -p candidate-build/windows candidate-build/android
+          "$godot" --headless --path "$RUNNER_TEMP/a97-native" --export-debug Windows "$PWD/candidate-build/windows/ElyFarm-Estate-A97.exe"
+          test -s candidate-build/windows/ElyFarm-Estate-A97.exe
+          sha256sum candidate-build/windows/ElyFarm-Estate-A97.exe > candidate-build/windows/SHA256SUMS.txt
+          du -h candidate-build/windows/ElyFarm-Estate-A97.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-Estate-A97-Windows-test
+          path: candidate-build/windows/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Prepare Android SDK and debug signing
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdk="$ANDROID_HOME"
+          test -d "$sdk"
+          sdkmanager_bin="$(command -v sdkmanager || true)"
+          if [ -z "$sdkmanager_bin" ]; then
+            sdkmanager_bin="$(find "$sdk/cmdline-tools" -type f -name sdkmanager -print 2>/dev/null | sort -V | tail -1 || true)"
+          fi
+          if [ -x "$sdk/build-tools/36.1.0/apksigner" ] && [ -d "$sdk/platforms/android-36" ]; then
+            echo "Required Android SDK already installed."
+          else
+            test -n "$sdkmanager_bin" && test -x "$sdkmanager_bin"
+            "$sdkmanager_bin" --install "platform-tools" "build-tools;36.1.0" "platforms;android-36" </dev/null
+          fi
+          mkdir -p "$HOME/.config/godot"
+          cat > "$HOME/.config/godot/editor_settings-4.8.tres" <<EOF
+          [gd_resource type="EditorSettings" format=3]
+          [resource]
+          export/android/java_sdk_path = "$JAVA_HOME"
+          export/android/android_sdk_path = "$sdk"
+          EOF
+          keytool -genkeypair -keystore "$RUNNER_TEMP/elyfarm-test.keystore" -storepass android -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 30 -dname "CN=Ely Farm Debug, O=Local Test"
+          echo "GODOT_ANDROID_KEYSTORE_DEBUG_PATH=$RUNNER_TEMP/elyfarm-test.keystore" >> "$GITHUB_ENV"
+          echo "GODOT_ANDROID_KEYSTORE_DEBUG_USER=androiddebugkey" >> "$GITHUB_ENV"
+          echo "GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD=android" >> "$GITHUB_ENV"
+      - name: Export and verify lean standalone Android APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          Godot_v4.8-stable_linux.x86_64 --headless --path "$RUNNER_TEMP/a97-native" --export-debug Android "$PWD/candidate-build/android/ElyFarm-Estate-A97.apk"
+          test -s candidate-build/android/ElyFarm-Estate-A97.apk
+          "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --verbose candidate-build/android/ElyFarm-Estate-A97.apk
+          "$ANDROID_HOME/build-tools/36.1.0/aapt" dump badging candidate-build/android/ElyFarm-Estate-A97.apk | tee "$RUNNER_TEMP/a97-package.txt"
+          grep -q "package: name='id.elyfarm.estate.a97'" "$RUNNER_TEMP/a97-package.txt"
+          unzip -l candidate-build/android/ElyFarm-Estate-A97.apk | grep 'lib/arm64-v8a/libgodot_android.so'
+          sha256sum candidate-build/android/ElyFarm-Estate-A97.apk > candidate-build/android/SHA256SUMS.txt
+          du -h candidate-build/android/ElyFarm-Estate-A97.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-Estate-A97-Android-test
+          path: candidate-build/android/
+          if-no-files-found: error
+          retention-days: 7

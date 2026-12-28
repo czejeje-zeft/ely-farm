@@ -1,0 +1,40 @@
+{
+  "actual_native_pass": "A97_ACTUAL_LIVE_MAP_PASS 5",
+  "script_runtime_errors": 0,
+  "cleanup_warning": "1 ObjectDB exit cleanup warning",
+  "headless_projection_max_px": 6.82393801980652e-05,
+  "native_max_projection_error_px": 3.0517578125e-05,
+  "actual_mobile_layout_safe": true,
+  "physical_android": false,
+  "actual_shared_world": true,
+  "actual_vehicle_marker": true,
+  "render_requests": 6,
+  "independent_marker_updates": 111,
+  "closed_viewport_update_disabled": true,
+  "matched_performance": {
+    "closed_after": {
+      "frames": 30,
+      "map_requests": 3,
+      "median_fps": 19.7156996116007,
+      "p95_ms": 53.874,
+      "update_mode": 0
+    },
+    "closed_before": {
+      "frames": 30,
+      "map_requests": 0,
+      "median_fps": 26.8290719824001,
+      "p95_ms": 41.96,
+      "update_mode": 0
+    },
+    "open": {
+      "frames": 30,
+      "map_requests": 1,
+      "median_fps": 25.062656641604,
+      "p95_ms": 48.333,
+      "update_mode": 1
+    }
+  },
+  "visual_decision": "Accept real map/navigation subject to integration; aerial source vegetation cards look flat/sparse because actual current LOD, not a generated image. No full visual realism claim.",
+  "source_helper": "native/estate_live_aerial_map_a97.gd",
+  "contact_sheet": "A97-live-map-actual-proof.jpg"
+}

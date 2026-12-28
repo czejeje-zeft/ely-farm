@@ -1,0 +1,33 @@
+extends Node
+const Ledger=preload("res://sim_goods_ledger_s4.gd")
+func _ready()->void:
+ # Fixture prices and capacities only: not a claim of real Indonesian prices.
+ var items:Dictionary={
+ "rice":{"unit":"g","mass_mg":1000,"volume_ul":1400,"price_basis":1000,"buy_idr":14000,"sell_idr":11000},
+ "egg":{"unit":"count","mass_mg":60000,"volume_ul":65000,"price_basis":1,"buy_idr":2500,"sell_idr":2000},
+ "meal":{"unit":"count","mass_mg":300000,"volume_ul":350000,"price_basis":1,"buy_idr":15000,"sell_idr":12000}
+ }
+ var zones:Dictionary={}
+ for z in ["farm","lumbung","kitchen","shop","meal_tray"]:zones[z]={"capacity_mg":20000000,"capacity_ul":30000000}
+ zones["tiny"]={"capacity_mg":100,"capacity_ul":100}
+ var l=Ledger.new();assert(l.setup(items,zones,100000))
+ assert(l.produce("harvest1","farm","rice",5000,1,"field-fixture").ok)
+ assert(not l.produce("harvest1","farm","rice",5000,1,"field-fixture").ok and l.stock("farm","rice")==5000)
+ assert(l.transfer("move1","farm","lumbung","rice",3000).ok and l.stock("farm","rice")==2000 and l.stock("lumbung","rice")==3000)
+ var before:Dictionary=l.state();assert(not l.produce("overflow","farm","rice",1000000000000,2,"fixture-overflow").ok and l.state()==before);assert(not l.transfer("too-big","farm","tiny","rice",1).ok and l.state()==before)
+ var sale:Dictionary=l.sell("sale1","farm","shop","rice",1000);assert(sale.ok and sale.details.total_idr==11000 and l.cash_idr==111000)
+ assert(l.stock("farm","rice")==1000 and l.stock("shop","rice")==1000)
+ assert(l.produce("restock-eggs","shop","egg",10,2,"merchant-fixture").ok)
+ var buy:Dictionary=l.buy("buy1","shop","kitchen","rice",500);assert(buy.ok and buy.details.total_idr==7000 and l.cash_idr==104000)
+ assert(l.buy("buy2","shop","kitchen","egg",2).ok and l.cash_idr==99000)
+ before=l.state();assert(not l.buy("bad-buy","shop","kitchen","rice",9999999).ok and l.state()==before)
+ before=l.state();assert(not l.sell("bad-sale","farm","shop","rice",9999).ok and l.state()==before)
+ var craft:Dictionary=l.craft("cook1","kitchen","meal_tray",{"id":"fixture-rice-egg","ingredients":{"rice":250,"egg":1},"output_item":"meal","output_qty":1},100)
+ assert(craft.ok and l.stock("kitchen","rice")==250 and l.stock("kitchen","egg")==1 and l.stock("meal_tray","meal")==1)
+ before=l.state();assert(not l.craft("cook1","kitchen","meal_tray",{"id":"fixture-rice-egg","ingredients":{"rice":250,"egg":1},"output_item":"meal","output_qty":1},101).ok and l.state()==before)
+ assert(l.consume("eat1","meal_tray","meal",1,"player meal").ok and l.stock("meal_tray","meal")==0)
+ assert(l.stock("farm","rice")+l.stock("lumbung","rice")+l.stock("kitchen","rice")+l.stock("shop","rice")==4750)
+ var c=Ledger.new();assert(c.setup(items,zones,0) and c.restore(JSON.parse_string(JSON.stringify(l.state()))));assert(c.cash_idr==99000 and c.stock("lumbung","rice")==3000 and c.stock("kitchen","egg")==1)
+ var original:Dictionary=c.state();var corrupt:Dictionary=c.state();corrupt.cash_idr=-1;assert(not c.restore(corrupt) and c.state()==original)
+ print("S4_GOODS_LEDGER_ACTUAL_PASS ",{"fixture_prices":true,"actual_cash_idr":c.cash_idr,"harvest_stock":5000,"rice_consumed_cooking":250,"remaining_rice":4750,"transactions":c.transactions.size(),"duplicate_prevented":true,"capacity_and_funds_rejected":true,"sale_and_buy_atomic":true,"recipe_and_meal_atomic":true,"save_roundtrip":true})
+ get_tree().quit()

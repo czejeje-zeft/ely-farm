@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+S0_ACTUAL_CLOCK_PASS { "real_to_game": 10, "fps60_600s": 600000, "fps10_600s": 600000, "pause_no_advance": true, "sleep_receipt": { "from_ms": 600000, "to_ms": 29400000, "elapsed_game_ms": 28800000, "from_local_unix": 1798785600, "to_local_unix": 1798814400, "minutes_crossed": 480, "hours_crossed": 8, "days_crossed": 0 }, "save_roundtrip": true, "leap_calendar": true, "year_rollover": true }

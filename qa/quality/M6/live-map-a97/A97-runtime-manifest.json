@@ -1,0 +1,189 @@
+{
+  "component": "A97 live aerial map runtime delta on exact A95R2 baseline",
+  "runtime_files": [
+    {
+      "path": "native/estate_live_aerial_map_a97.gd",
+      "sha256": "a2d344b3cd6e0478dd78a42a8a6727fe6ae823b9da695a00a4ba5527824ef014",
+      "bytes": 13382,
+      "tested_source_sha256": "e91cc8f6adb0c21d03fc0d7b87e50b9185fe5f2184b62370912c3b8f700a5d5a",
+      "note": "Trailing blank whitespace normalized after actual proof; no code semantics changed."
+    },
+    {
+      "path": "native/estate_live_aerial_map_a97_runtime.gd",
+      "sha256": "d784b0e9bd381816ef1614e4d9421fabd651596b21008631cea0e7b942b3ddcd",
+      "bytes": 1427
+    },
+    {
+      "path": "native/estate_live_aerial_map_a97_runtime.tscn",
+      "sha256": "f70c167141791d4a513b59bbf42462d87fea879f0acaa15a9441cab46d27bcb6",
+      "bytes": 196
+    },
+    {
+      "path": "native/menu_live_aerial_map_a97.gd",
+      "sha256": "9c5da692284f6d25dcfd1f95bc041fc6e1ed3956ee6d87d4fa0c884c08870a1a",
+      "bytes": 778
+    },
+    {
+      "path": "native/menu_live_aerial_map_a97.tscn",
+      "sha256": "0b7e762d3cf5ca209c0e4587848926963608052dce7f1e0266296382f1c2d5f0",
+      "bytes": 296
+    }
+  ],
+  "runtime_extra_assets": [],
+  "runtime_extra_asset_bytes": 0,
+  "runtime_qa_files_shipped": false,
+  "entry_scene": "res://menu_live_aerial_map_a97.tscn",
+  "runtime_save": "user://elyfarm-a97-map-save.json",
+  "runtime_settings": "user://elyfarm-a97-map-settings.json",
+  "runtime_controls": "user://elyfarm-a97-map-controls.json",
+  "qa_sources_not_shipped": [
+    {
+      "path": "native/test_estate_live_aerial_map_a97.gd",
+      "sha256": "ff26931e82b0bee12e35d8a312c96073a82e8858dbba3639178438c3e972534d",
+      "bytes": 2802
+    },
+    {
+      "path": "native/estate_live_aerial_map_a97_menu_qa.gd",
+      "sha256": "1b6b4c1a76a160bed4139108b3d61cf53d258709dba5e34428bcd79a5056088a",
+      "bytes": 5292
+    },
+    {
+      "path": "native/estate_live_aerial_map_a97_menu_qa.tscn",
+      "sha256": "6eed634bc7cc1acdf7e4807951324f7579cc0a4dd9df161e9d3b9543b0aea69b",
+      "bytes": 195
+    },
+    {
+      "path": "native/estate_live_aerial_map_a97_qa.gd",
+      "sha256": "817d01c5020494b21df46ec5e6533b0e354fb9fbfaa366983baf533861ef6b53",
+      "bytes": 9668
+    },
+    {
+      "path": "native/estate_live_aerial_map_a97_qa.tscn",
+      "sha256": "12e0dce29f6da7f8e0348239352315e4f4996b4b71c0ac32af2ef80c1fa42fcb",
+      "bytes": 186
+    },
+    {
+      "path": "native/map_touch_regression_a97.gd",
+      "sha256": "2258bb9b9f78a76f817c25723a9bc14ffffd28aa60a4447d4db9730f33986c3c",
+      "bytes": 4964
+    }
+  ],
+  "baseline_reference_files": [
+    {
+      "path": "native/project.godot",
+      "sha256": "9ca6edf59b44e6330ac8aa8cedb7422988275e9b66d0d8cea4b8f25aae3c15d0",
+      "bytes": 672
+    },
+    {
+      "path": "native/game_state.gd",
+      "sha256": "6b0ee5ad5d6a75c09c11c67d78e2f29235020c172d537a71dec577bc44f031c6",
+      "bytes": 1765
+    },
+    {
+      "path": "native/estate_a95r2.gd",
+      "sha256": "af5a20dda84581e97a3ece73fb8c946f3a7e57a6416f4dd9c715cefb7651ce1d",
+      "bytes": 1708
+    },
+    {
+      "path": "native/estate_a95r2.tscn",
+      "sha256": "b154c43b4c5208ed090fb726a2bb8b9e773ff4aece752e80dd8912d38b527e6d",
+      "bytes": 172
+    },
+    {
+      "path": "native/menu_a95r2.gd",
+      "sha256": "05c0ca45b50743c2cfea1d5f412c5e24c5d73ffd6d09df6c9a820a7346a057b6",
+      "bytes": 839
+    },
+    {
+      "path": "native/menu_a95r2.tscn",
+      "sha256": "fe9ec5252f36ebff48d63d396021a631acbc7a1e9d007e3ccc61e8dcfed8deb3",
+      "bytes": 276
+    },
+    {
+      "path": "native/immersive_hud_a95r2.gd",
+      "sha256": "42cca8d0292b1fdbb5c3eb52f0106167f5f9e0cdf04b48ecc9efb3eef81cb55b",
+      "bytes": 13294
+    },
+    {
+      "path": "native/estate_a95.gd",
+      "sha256": "599a58c4c7aebdbddb81d8bc24939fec8b3d4057e26b034f3a3772c0a49f5108",
+      "bytes": 1680
+    },
+    {
+      "path": "native/estate_a95.tscn",
+      "sha256": "f34988d14580f5a6458bb73ad6941003d72da2943dd44a567efe4aa9e4607853",
+      "bytes": 180
+    },
+    {
+      "path": "native/menu_a95.gd",
+      "sha256": "8a7b688e715b7b5276c7fb4455f37c11a7788e431267967932d2e4a16eb18712",
+      "bytes": 842
+    },
+    {
+      "path": "native/menu_a95.tscn",
+      "sha256": "ea41a3ca5c51627e6cf02a92516e305f405bba5e22abaa062eb893ab708990aa",
+      "bytes": 281
+    },
+    {
+      "path": "native/estate_a89_controls_candidate.gd",
+      "sha256": "ebdd9a92b4e897fdd982860112f99194d1b2c990ed3817c38675b9e795d9d0b9",
+      "bytes": 1720
+    },
+    {
+      "path": "native/estate_a89_controls_candidate.tscn",
+      "sha256": "10eb80b2d9ba9d5f31c194bcc0a49b585065fad6943300c9cff7ba43b666d74f",
+      "bytes": 195
+    },
+    {
+      "path": "native/menu_a89_controls_candidate.gd",
+      "sha256": "b59fab3f6f7c92d39a7ce93aad24547a39acb24d372e3197a0ea61e7ed3648f3",
+      "bytes": 504
+    },
+    {
+      "path": "native/menu_a89_controls_candidate.tscn",
+      "sha256": "e01e73ff41bf45be3df13e4fc6b9e349f4c14a0e2fe2d368f358bc0ca64689f1",
+      "bytes": 290
+    },
+    {
+      "path": "native/estate_bindings_a89.gd",
+      "sha256": "81882edf688ca8e92e8766020f2967ddd567e3ac7e5d453fab278be6ce9f5e66",
+      "bytes": 3721
+    },
+    {
+      "path": "native/estate_shortcuts_a89.gd",
+      "sha256": "578ecccc43cbaffd5aac37b9d2c8347c1172fb9d1d2442f2229e9b200d41fae2",
+      "bytes": 13137
+    },
+    {
+      "path": "native/mobile_touch_router_a89.gd",
+      "sha256": "a1df2414ed9357b8610df4c2b849504e07536ca1eb758d91cfd7ded99cf1cace",
+      "bytes": 1213
+    },
+    {
+      "path": "native/mobile_touch_router_a84.gd",
+      "sha256": "5dd7dcfdc608e90d5ad9dd1905ad53fd309d8d2efe47ec509c5aa36f988835f6",
+      "bytes": 3281
+    },
+    {
+      "path": "native/mobile_hud_a84.gd",
+      "sha256": "3a19c1a117633be41d71edabd70840f8844f7feaa35a74792f2722e298231fa9",
+      "bytes": 9385
+    },
+    {
+      "path": "native/estate_player.gd",
+      "sha256": "770357b5f96a94a4eed85da32b78902f866f91f966cc3f3e06841cfdaa1daa19",
+      "bytes": 19241
+    },
+    {
+      "path": "native/estate.gd",
+      "sha256": "3dcec693f6a2ca83c66445dba92669211cd517a11b4904b96b9be493d3d1a8dc",
+      "bytes": 42276
+    }
+  ],
+  "native_visual_evidence": "qa/quality/M6/live-map-a97/mobile/visual.json (actual five map captures, separate from headless)",
+  "headless_commands": [
+    "godot --headless --path native --script res://test_estate_live_aerial_map_a97.gd --quit-after 120",
+    "godot --headless --path native --fixed-fps 60 res://estate_live_aerial_map_a97_menu_qa.tscn --quit-after 24000 -- --a97-map-menu-qa"
+  ],
+  "headless_gate": "Require A97_LIVE_MAP_PROJECTION_HEADLESS_PASS and A97_ACTUAL_MENU_MAP_HEADLESS_PASS; exit0 and no ERROR lines. Actual UI New, M/Esc/map close, real movement, Pause Save & Main Menu, Continue and restored projection. No aerial pixel claim headless. Verify reference hashes, allow line-ending-only normalization in disposable clone only."
+}
