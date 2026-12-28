@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://estate_integrated_r31_a104_qa.gd" id="1"]
+[node name="ElyFarmIntegratedA104QA" type="Node3D"]
+script=ExtResource("1")

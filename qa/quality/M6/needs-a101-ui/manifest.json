@@ -1,0 +1,102 @@
+{
+  "source": [
+    {
+      "path": "native/needs_stations_a101_water_ui.gd",
+      "sha256": "2eaf1f43f72471d2e29e2c06d88af0960465cc53d183f80c4bf535b34859b085"
+    },
+    {
+      "path": "native/needs_a101_water_ui_actual_qa.gd",
+      "sha256": "7b469eaf4d2e2cf14a27fed78227e6b79a8d6aa52ec407e8ec5e4c6b0fa2d48c"
+    },
+    {
+      "path": "native/needs_a101_water_ui_actual_qa.tscn",
+      "sha256": "ed9bf317aea95d8019082e88dc604cee4b8512a06278ec0822807a1fc4fa78aa"
+    },
+    {
+      "path": "native/sim_needs_kitchen_a101_layout_qa.gd",
+      "sha256": "5f902f66a836468c73ac02d1e07c6c328fe9b6e2616f884d2c5c9b2d587f148f"
+    },
+    {
+      "path": "native/sim_needs_kitchen_a101_layout_qa.tscn",
+      "sha256": "62f5591ecbeb084bd034df61c3d327d48bf47e6dadd282ce3f31e25aeca07fd1"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "native/needs_stations_a101_water.gd",
+      "sha256": "8a4aa5d45d06be5c592a7fb038792c5befd772f4dd3bd5e91e2e6423f591fe01"
+    },
+    {
+      "path": "native/house_a100_interior_builder.gd",
+      "sha256": "1401b6102e441eb71c84cbf6547378901c9604550ce436a9478e771019aebffa"
+    },
+    {
+      "path": "native/house_station_anchors_a100.gd",
+      "sha256": "df1b77f8d747d49775ccb0252a11efadf85ba64479b5cc2e5ca85dbc25375255"
+    },
+    {
+      "path": "native/sim_world_climate_adapter_s1.gd",
+      "sha256": "0017f51159124204ff1e1df467b84ce2eb3877028b5eefb1019bb4a675fd3eab"
+    },
+    {
+      "path": "native/sim_estate_runtime_s4.gd",
+      "sha256": "4a3c8e4e5c024afe2fa0984c8d6e4c25fe6ac2c6a171b843ffd6a3dc1512b0d7"
+    },
+    {
+      "path": "native/sim_utility_s6.gd",
+      "sha256": "a6652ec2018fe9a3d2f13e0b5109dfaf34be3ade4346ff9062a3060ee2c9aa74"
+    },
+    {
+      "path": "native/sim_estate_runtime_s6_candidate.gd",
+      "sha256": "af7d00f636e748832ef881cc50530b1bf74e0a24bc15f818e241eed9ee65aa4b"
+    },
+    {
+      "path": "native/player_needs_state.gd",
+      "sha256": "5d0f9acbe5c0d921f808eb4bb45a4fde01399aff53f4b94b27c4e7df9699a5d7"
+    },
+    {
+      "path": "native/sim_prepared_meal_bridge_s4.gd",
+      "sha256": "c62102653b70aa6858ef64e5e6f6840a285ce6dbf736e093dd17e9f4bc71f6b8"
+    },
+    {
+      "path": "native/sim_calendar_hud_s0.gd",
+      "sha256": "1b93eedc806a8cca142fe2effdcb8e94e938f5ad59b795fccbda4851ff0a8c41"
+    },
+    {
+      "path": "native/sim_goods_shop_hud_s4r2.gd",
+      "sha256": "5982555f84ccb09023f0529a2e117d56d8042334e5fe04a586163021bf3e9f05"
+    },
+    {
+      "path": "native/sim_life_status_hud_s5.gd",
+      "sha256": "f27f5a220af69e23b1e784f11757fb70d8172c93e8b2bde8ab09026a633170aa"
+    },
+    {
+      "path": "native/kitchen_stations_a100r2_ui.gd",
+      "sha256": "f04cd33187323fe934a367095fd62c5fb99061b3bf8792d38e4880501d716229"
+    }
+  ],
+  "proof": [
+    {
+      "path": "qa/quality/M6/needs-a101-ui/actual-desktop.json",
+      "sha256": "e172a89d79c66ed8292c2adbf4fbbccf942751d17076eda1b060e352a8a6e3c8"
+    },
+    {
+      "path": "qa/quality/M6/needs-a101-ui/actual-mobile.json",
+      "sha256": "17c5362e1d6dcedd61bb838ba81e4df155efd60e5d469306b219163a67d04050"
+    },
+    {
+      "path": "qa/quality/M6/needs-a101-ui/headless-desktop.txt",
+      "sha256": "ea09ca5fd36b8e3cb6677b2d4f26faf4bf5ec9db23b10f710184c6200e45f2f6"
+    },
+    {
+      "path": "qa/quality/M6/needs-a101-ui/headless-layout.txt",
+      "sha256": "9403a5b3196d60d83169a78e68182e34ef6dc374bf61aa0da51172f52711955e"
+    },
+    {
+      "path": "qa/quality/M6/needs-a101-ui/headless-mobile.txt",
+      "sha256": "04a0b80b5cb3014b998211793d60e26a4ab3963e4e73c8ca6a49121dd038139d"
+    }
+  ],
+  "integration": "Replace StationsR2 preload with needs_stations_a101_water_ui.gd; install identical; optional configure_ui. Insufficient shower must assert disabled and unchanged tank, not click disabled button.",
+  "scope": "Headless actual R2 station E/ray, mouse and synthetic touch only. No physical Android or visual acceptance. Layout proof precedes only live-progress label addition."
+}

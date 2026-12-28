@@ -21,6 +21,7 @@ var proof_lights:Dictionary={}
 func create_geometry()->EstateGeometry:return WorldR2.new()
 func create_player()->EstatePlayer:return AvatarBlink.new()
 func create_kitchen_ui()->KitchenUI:return KitchenR2.new()
+func create_needs_ui101()->StationsR2:return StationsR2.new()
 func house_layout_valid61()->bool:return home.house.doors.size()==12 and home.house.window_count==17 and home.house.privacy_glazing_count==1
 func apply_palette_and_lighting()->void:
  super.apply_palette_and_lighting()
@@ -33,7 +34,7 @@ func control_path()->String:return "user://elyfarm-a101-combined-qa-controls.jso
 func _ready()->void:
  await super._ready()
  if not simulation_fault.is_empty():return
- needs_model=Needs.new();meal_bridge=Meal.new();needs_ui=StationsR2.new()
+ needs_model=Needs.new();meal_bridge=Meal.new();needs_ui=create_needs_ui101()
  needs_utility=needs_ui.utility_schema(0)
  if not loaded.is_empty():
   var s:Dictionary=loaded.get("player_needs_shared",{})

@@ -1,0 +1,294 @@
+{
+	"actual_final_tank_ml": 137000,
+	"actual_historical_days": 3,
+	"actual_s6_treatment_fixture_ml": 200000,
+	"actual_source": "A100-R2 house shower/table",
+	"cancel_unused_refund_ml": 21000,
+	"carry_remainder_ml": 6000,
+	"completed_shower_ml": 42000,
+	"mobile_synthetic": false,
+	"modal_arbitration": true,
+	"physical_android": false,
+	"real_meal_kcal": 547.5,
+	"real_paid_water_ml": 6000,
+	"route": [
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:31",
+			"actual_refill_ml": 6000,
+			"tank_after": 6000,
+			"tank_before": 0
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:34",
+			"actual_refill_ml": 10000,
+			"tank_after": 16000,
+			"tank_before": 6000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:37",
+			"actual_refill_ml": 10000,
+			"tank_after": 26000,
+			"tank_before": 16000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:40",
+			"actual_refill_ml": 10000,
+			"tank_after": 36000,
+			"tank_before": 26000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:43",
+			"actual_refill_ml": 10000,
+			"tank_after": 46000,
+			"tank_before": 36000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:46",
+			"actual_refill_ml": 10000,
+			"tank_after": 56000,
+			"tank_before": 46000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:49",
+			"actual_refill_ml": 10000,
+			"tank_after": 66000,
+			"tank_before": 56000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:52",
+			"actual_refill_ml": 10000,
+			"tank_after": 76000,
+			"tank_before": 66000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:55",
+			"actual_refill_ml": 10000,
+			"tank_after": 86000,
+			"tank_before": 76000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:58",
+			"actual_refill_ml": 10000,
+			"tank_after": 96000,
+			"tank_before": 86000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:61",
+			"actual_refill_ml": 10000,
+			"tank_after": 106000,
+			"tank_before": 96000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:64",
+			"actual_refill_ml": 10000,
+			"tank_after": 116000,
+			"tank_before": 106000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:67",
+			"actual_refill_ml": 10000,
+			"tank_after": 126000,
+			"tank_before": 116000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:70",
+			"actual_refill_ml": 10000,
+			"tank_after": 136000,
+			"tank_before": 126000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:73",
+			"actual_refill_ml": 10000,
+			"tank_after": 146000,
+			"tank_before": 136000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:76",
+			"actual_refill_ml": 10000,
+			"tank_after": 156000,
+			"tank_before": 146000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:79",
+			"actual_refill_ml": 10000,
+			"tank_after": 166000,
+			"tank_before": 156000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:82",
+			"actual_refill_ml": 10000,
+			"tank_after": 176000,
+			"tank_before": 166000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:85",
+			"actual_refill_ml": 10000,
+			"tank_after": 186000,
+			"tank_before": 176000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:88",
+			"actual_refill_ml": 10000,
+			"tank_after": 196000,
+			"tank_before": 186000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_ledger": "house-tank-refill:91",
+			"actual_refill_ml": 4000,
+			"tank_after": 200000,
+			"tank_before": 196000
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "house_shower"
+		},
+		{
+			"actual_E": true,
+			"real_ray": true,
+			"standing_capsule": true,
+			"station": "main_table"
+		}
+	],
+	"save_restore": true,
+	"shared_clock": true,
+	"tank_cap_ml": 200000,
+	"ui": {
+		"active_claims": 0,
+		"actual_touch_actions": 0,
+		"canceled_touches": 0,
+		"close_hit": "(614.0, 48.0)",
+		"mobile_synthetic": false,
+		"modal_rect": "[P: (315.0, 430.0), S: (650.0, 420.0)]",
+		"physical_android": false,
+		"scroll_rect": "[P: (333.0, 483.0), S: (614.0, 265.0)]"
+	},
+	"utility_mass_balance": true
+}
