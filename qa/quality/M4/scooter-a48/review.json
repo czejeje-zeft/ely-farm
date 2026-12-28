@@ -1,0 +1,54 @@
+{
+  "technical": "PASS individual native source-derived model and separate reimport GLB actual render, steering pivot quaternion changed",
+  "visual": "FAIL final; generic commuter interim parking asset only, not exact Vario",
+  "review": [
+    "Initial body too rounded, white rim bands, conspicuous incorrect dark surface patches.",
+    "Second version adjusted proportions/trim and dark wheels but winding and overlapping faces produced dark shading artifacts.",
+    "Third actual corrected winding and removed intersecting panels; cleaner body and coherent color, still retro proportions, simplistic lighting and missing OEM-level surfaces.",
+    "Reimport matches rendered model, retaining source wheel/fork, no mesh on deleted legacy Hull; actual reimport steering verified."
+  ],
+  "image_mean_abs_difference_0_255": {
+    "actual-fork-steering.png": [
+      0.032699652777777775,
+      0.03477105034722222,
+      0.035634765625
+    ],
+    "detail.png": [
+      0.025435112847222222,
+      0.03287868923611111,
+      0.03658854166666667
+    ],
+    "front-quarter.png": [
+      0.03385959201388889,
+      0.03711154513888889,
+      0.03850368923611111
+    ],
+    "profile.png": [
+      0.04774739583333333,
+      0.05015842013888889,
+      0.05074001736111111
+    ],
+    "rear-quarter.png": [
+      0.029761284722222222,
+      0.03624457465277778,
+      0.039264322916666664
+    ]
+  },
+  "source_manifest": {
+    "file": "modern-commuter-a48.glb",
+    "sha256": "91f51d3a573c1e11a4bfa6d44c6233000893b1df3fbadadabdbd8a59986ceb75",
+    "license": "CC BY 4.0 adaptation; Original City Scooter by Vinish.Dev, ELY Farm original new bodywork. Not OEM/Honda or exact Vario replica.",
+    "source_credit_path": "assets/source-premium-vehicles-a38/manifest.json",
+    "status": "interim parked generic commuter only; final visual rejected",
+    "node_count": 57,
+    "mesh_count": 44,
+    "materials": 31
+  },
+  "evidence": [
+    "before-bodywork-fix/contact.jpg",
+    "before-winding-fix/contact.jpg",
+    "native/contact.jpg",
+    "reimported/contact.jpg"
+  ],
+  "physical_android": false
+}

@@ -1,0 +1,10 @@
+{
+  "file": "modern-commuter-a48.glb",
+  "sha256": "91f51d3a573c1e11a4bfa6d44c6233000893b1df3fbadadabdbd8a59986ceb75",
+  "license": "CC BY 4.0 adaptation; Original City Scooter by Vinish.Dev, ELY Farm original new bodywork. Not OEM/Honda or exact Vario replica.",
+  "source_credit_path": "assets/source-premium-vehicles-a38/manifest.json",
+  "status": "interim parked generic commuter only; final visual rejected",
+  "node_count": 57,
+  "mesh_count": 44,
+  "materials": 31
+}

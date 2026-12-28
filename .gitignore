@@ -123,3 +123,8 @@ qa/quality/M3/pens-a46/*-local.txt
 qa/quality/M2/crop-a47/**/*.png
 qa/quality/M1/crop-a47-impostors/*.png
 qa/quality/M1/crop-a47-impostors/*-local.txt
+
+# A48 actual original renders and raw export duplicate.
+qa/quality/M4/scooter-a48/**/*.png
+qa/quality/M4/scooter-a48/**/*-local.txt
+qa/quality/M4/scooter-a48/native/*.glb

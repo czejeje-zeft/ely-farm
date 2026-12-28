@@ -671,3 +671,12 @@ if (a47_src/'atlas.json').exists():
         if imp.exists():text_changed(imp,imp.read_text(encoding='utf-8').replace('mipmaps/generate=false','mipmaps/generate=true').replace('mipmaps/preserve_alpha_test_coverage=false','mipmaps/preserve_alpha_test_coverage=true').replace('mipmaps/alpha_test_threshold=0.5','mipmaps/alpha_test_threshold=0.38'))
     copy_changed(a47_src/'atlas.json',a47_target/'atlas.json')
     print('A47_NATIVE_BAKED_IMPOSTORS_STAGED',len(a47_atlas))
+
+# A48 individually rendered and reimport-verified CC-BY scooter derivative.
+a48_src=root/'assets/source-scooter-a48'
+if (a48_src/'manifest.json').exists():
+    a48_info=json.loads((a48_src/'manifest.json').read_text(encoding='utf-8'))
+    a48_target=out/'scooter-a48';a48_target.mkdir(exist_ok=True)
+    a48_glb=a48_src/a48_info['file'];assert hashlib.sha256(a48_glb.read_bytes()).hexdigest()==a48_info['sha256']
+    copy_changed(a48_glb,a48_target/a48_glb.name)
+    copy_changed(a48_src/'manifest.json',a48_target/'manifest.json')
