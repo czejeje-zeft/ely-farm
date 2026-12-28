@@ -1,0 +1,98 @@
+{
+	"actual_ponds": [
+		{
+			"actual_player_y": -0.559209227561951,
+			"recessed_floor_y": -0.559999942779541,
+			"rect": [
+				290.0,
+				202.0,
+				12.0,
+				10.0
+			]
+		},
+		{
+			"actual_player_y": -0.559178352355957,
+			"recessed_floor_y": -0.559999942779541,
+			"rect": [
+				330.0,
+				203.0,
+				10.0,
+				8.0
+			]
+		}
+	],
+	"actual_walk_m": 12.7960034785792,
+	"proxy_removal": [
+		{
+			"affected_nodes": 2,
+			"rect": [
+				289.709991455078,
+				201.710006713867,
+				12.5799999237061,
+				10.5799999237061
+			],
+			"removed_instances": 24,
+			"removed_triangles": 32,
+			"retained_instances": 24,
+			"retained_triangles": 15896
+		},
+		{
+			"affected_nodes": 2,
+			"rect": [
+				329.709991455078,
+				202.710006713867,
+				10.5799999237061,
+				8.57999992370605
+			],
+			"removed_instances": 24,
+			"removed_triangles": 36,
+			"retained_instances": 0,
+			"retained_triangles": 15860
+		}
+	],
+	"removed_concept_planes": 2,
+	"rendered": true,
+	"renders": [
+		{
+			"file": "01-pond-before-descend.png",
+			"median_fps": 19.0208087647887,
+			"native_primitives": 1472815,
+			"p95_frame_ms": 63.788,
+			"position_plan": [
+				296.0,
+				213.599998474121
+			]
+		},
+		{
+			"file": "01-actual-bank-descent.png",
+			"median_fps": 17.7809388335704,
+			"native_primitives": 1320149,
+			"p95_frame_ms": 61.56,
+			"position_plan": [
+				296.0,
+				210.469146728516
+			]
+		},
+		{
+			"file": "02-pond-before-descend.png",
+			"median_fps": 24.2512428761974,
+			"native_primitives": 1234841,
+			"p95_frame_ms": 45.458,
+			"position_plan": [
+				335.0,
+				212.599998474121
+			]
+		},
+		{
+			"file": "02-actual-bank-descent.png",
+			"median_fps": 24.1849666247461,
+			"native_primitives": 1092142,
+			"p95_frame_ms": 47.401,
+			"position_plan": [
+				335.0,
+				209.468254089355
+			]
+		}
+	],
+	"scope": "physical shallow banks and water surface only; swimming AI and fish simulation not qualified"
+}

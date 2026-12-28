@@ -111,3 +111,6 @@ qa/quality/M1/grass-a43/**/*.png
 # A44 full native source captures and local import traces.
 qa/quality/M1/crop-a44/**/*.png
 qa/quality/M1/crop-a44/*-local.txt
+
+# A45 actual native full-resolution original captures.
+qa/quality/M2/pond-a45/**/*.png

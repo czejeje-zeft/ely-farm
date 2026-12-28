@@ -1,0 +1,56 @@
+{
+	"actual_ponds": [
+		{
+			"actual_player_y": -0.559209227561951,
+			"recessed_floor_y": -0.559999942779541,
+			"rect": [
+				290.0,
+				202.0,
+				12.0,
+				10.0
+			]
+		},
+		{
+			"actual_player_y": -0.559178352355957,
+			"recessed_floor_y": -0.559999942779541,
+			"rect": [
+				330.0,
+				203.0,
+				10.0,
+				8.0
+			]
+		}
+	],
+	"actual_walk_m": 12.7959146844223,
+	"proxy_removal": [
+		{
+			"affected_nodes": 2,
+			"rect": [
+				289.709991455078,
+				201.710006713867,
+				12.5799999237061,
+				10.5799999237061
+			],
+			"removed_instances": 24,
+			"removed_triangles": 32,
+			"retained_instances": 24,
+			"retained_triangles": 15896
+		},
+		{
+			"affected_nodes": 2,
+			"rect": [
+				329.709991455078,
+				202.710006713867,
+				10.5799999237061,
+				8.57999992370605
+			],
+			"removed_instances": 24,
+			"removed_triangles": 36,
+			"retained_instances": 0,
+			"retained_triangles": 15860
+		}
+	],
+	"rendered": false,
+	"renders": [],
+	"scope": "physical shallow banks and water surface only; swimming AI and fish simulation not qualified"
+}

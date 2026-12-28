@@ -24,7 +24,9 @@ func _ready()->void:
 func candidate_saved_state()->Dictionary:
  bind_herd()
  var d:Dictionary=super.candidate_saved_state()
- if d.is_empty():print("A42_RESTORE_FAILED_PARENT");return d
+ if d.is_empty():
+  if GameState.resume_requested:print("A42_RESTORE_FAILED_PARENT")
+  return d
  var h:=AnimalA42Restore.restore(living.herd,d.get("herd",{}))
  var w:=water_station.restore(d.get("water",{}))
  var stock_ok:=supplier.valid()
