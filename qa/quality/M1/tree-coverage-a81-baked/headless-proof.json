@@ -1,0 +1,29 @@
+{
+	"headless_import_and_geometry_only": true,
+	"results": [
+		{
+			"leaf_area_ratio": 1.46163180157521,
+			"leaf_binary_exact_except_positions": true,
+			"leaf_import_order_may_differ": true,
+			"mode": "eco",
+			"original_nonleaf_surfaces": [
+				"island_tree_01",
+				"island_tree_01_branches"
+			],
+			"same_textures_alpha_and_nonleaf_geometry": true,
+			"triangles": 130846
+		},
+		{
+			"leaf_area_ratio": 1.61535301875473,
+			"leaf_binary_exact_except_positions": true,
+			"leaf_import_order_may_differ": true,
+			"mode": "mid",
+			"original_nonleaf_surfaces": [
+				"island_tree_01",
+				"island_tree_01_branches"
+			],
+			"same_textures_alpha_and_nonleaf_geometry": true,
+			"triangles": 71840
+		}
+	]
+}

@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://a78_menu_settings_aspect_qa.gd" id="1"]
+[node name="A78MenuSettingsAspectQA" type="Node"]
+script = ExtResource("1")

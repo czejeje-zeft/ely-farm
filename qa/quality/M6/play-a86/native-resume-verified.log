@@ -1,0 +1,53 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 - Build 27.20.100.8984 - Compatibility - Using Device: Intel - Intel(R) UHD Graphics
+
+A86_NATIVE_MENU_INPUT Continue
+HYDRO_TRIAL 5340 triangles 5 collision channels 6 water surfaces, planar false
+HOUSE_A15_BUILT doors=15 wallSegments=108 windows=16 furniture=44
+A47_CROP_SOURCE_ROWS 7036 exact source point count 9374
+GREENHOUSE_A16_BUILT beds=4 cropInstances=243 batches=45
+GREENHOUSE_A16_BUILT beds=4 cropInstances=243 batches=45
+GREENHOUSE_A16_BUILT beds=4 cropInstances=243 batches=45
+GREENHOUSE_A16_BUILT beds=4 cropInstances=243 batches=45
+A33_FOUR_BAYS_REPLACED { "rect": [69.6500015258789, 74.6500015258789, 40.7000007629395, 25.7000007629395], "removed_instances": 8624, "retained_instances": 0, "removed_triangles": 16940, "retained_triangles": 68, "affected_nodes": 24 }
+A35_GRAIN_PROXY_REPLACED { "rect": [174.149993896484, 131.25, 11.6499996185303, 21.5], "removed_instances": 0, "retained_instances": 156, "removed_triangles": 494, "retained_triangles": 29673, "affected_nodes": 1 } DRYING_SLAB { "rect": [174.899993896484, 152.0, 30.2000007629395, 10.1000003814697], "removed_instances": 0, "retained_instances": 156, "removed_triangles": 42, "retained_triangles": 29631, "affected_nodes": 1 }
+A37_FORAGE_REPLACED { "rect": [184.199996948242, 131.25, 35.5999984741211, 21.5], "removed_instances": 108, "retained_instances": 48, "removed_triangles": 13167, "retained_triangles": 16464, "affected_nodes": 2 }
+WORKSHOP_A17_BUILT panels=14 props=37 vehicle=false
+A40_WORKSHOP_REPLACED { "rect": [335.200012207031, 26.2000007629395, 11.6000003814697, 13.6000003814697], "removed_instances": 0, "retained_instances": 48, "removed_triangles": 536, "retained_triangles": 15928, "affected_nodes": 1 }
+A42_LIVING_HERD { "individuals": 206, "moving_now": 0, "all_walk_distance_m": 0.0, "walk_distance_by_species": { "cow": 0.0, "dorper": 0.0, "hen": 0.0, "duck": 0.0, "goose": 0.0, "turkey": 0.0 }, "max_wander_m": 0.0, "near": 0, "near_high": 0, "far": 0, "culled_visual_only": 206, "max_near": 0, "far_pose_meshes": 48, "far_pose_batch_changes": 0 }
+A45_RECESSED_PONDS [{ "rect": [289.709991455078, 201.710006713867, 12.5799999237061, 10.5799999237061], "removed_instances": 24, "retained_instances": 24, "removed_triangles": 32, "retained_triangles": 15896, "affected_nodes": 2 }, { "rect": [329.709991455078, 202.710006713867, 10.5799999237061, 8.57999992370605], "removed_instances": 24, "retained_instances": 0, "removed_triangles": 36, "retained_triangles": 15860, "affected_nodes": 2 }] concept planes removed 2
+A46_PENS_BUILT 7 shelters 11
+A49_GARAGE_BUILT [{ "id": "flagship-luxury-saloon", "size_m": [2.30400085449219, 1.64051580429077, 5.46260070800781], "position_local": (-4.22, 0.14, -0.22), "hinges": 6 }, { "id": "luxury-suv", "size_m": [2.35403442382813, 1.84827327728271, 5.16465759277344], "position_local": (-0.22, 0.14, -0.22), "hinges": 6 }, { "id": "desert-performance-pickup", "size_m": [2.29452514648438, 2.07637476921082, 5.71771240234375], "position_local": (3.55, 0.14, -0.22), "hinges": 6 }, { "id": "race-sport-bike", "size_m": [0.80999755859375, 1.16800010204315, 2.04576110839844], "position_local": (-10.78, 0.14, 0.05), "hinges": 0 }, { "id": "jump-dirt-bike", "size_m": [0.91600036621094, 1.6171942949295, 2.27207183837891], "position_local": (-9.43, 0.14, 0.05), "hinges": 0 }, { "id": "grand-touring-bike", "size_m": [1.07000732421875, 1.38799977302551, 2.44024658203125], "position_local": (-8.08, 0.14, 0.05), "hinges": 0 }, { "id": "modern-commuter", "size_m": [0.76127624511719, 1.24977457523346, 1.93793487548828], "position_local": (-6.73, 0.14, 0.05), "hinges": 0 }]
+A50_DRIVEABLE_CARS ["flagship-luxury-saloon", "luxury-suv", "desert-performance-pickup"]
+A51_RIDEABLE_BIKES ["race-sport-bike", "jump-dirt-bike", "grand-touring-bike", "modern-commuter"]
+A52_FISH_CELL_COUNT 5 fish 60
+A52_FISH_AND_WATERFOWL { "selected": 13, "currently_swimming": { "duck": 0, "goose": 0 }, "actual_swim_distance_m": { "duck": 0.0, "goose": 0.0 }, "pond_visits": { "duck": 0, "goose": 0 }, "pen_escapes": 0 }
+HUMAN_CONTROLLER_READY
+SFX_SOURCE_READY ["grass", "gravel", "dirt", "wood", "gate", "metal"]
+A42_RESTORE_CHECK true true true true true
+ESTATE_READY_MS=31483 roots=3 plants=171 animals=206 crop_positions=14805
+A54_FOREST_BELT 850 native source impostors 32 batches
+A54_ACTUAL_SOFA_BOUNDS (0.750731, 0.912629, 2.59)
+A53_STATIC_BATCH Measured shell { "original_mesh_instances": 436, "original_surfaces": 436, "merged_surfaces": 113, "original_triangles": 160832, "merged_triangles": 160832, "unbatched_rejected": 26 }
+A53_STATIC_BATCH Functionally arranged furniture { "original_mesh_instances": 437, "original_surfaces": 454, "merged_surfaces": 157, "original_triangles": 550479, "merged_triangles": 550479, "unbatched_rejected": 10 }
+A53_STATIC_BATCH Roof _ terrace { "original_mesh_instances": 78, "original_surfaces": 78, "merged_surfaces": 32, "original_triangles": 19106, "merged_triangles": 19106, "unbatched_rejected": 4 }
+A54_VISUAL_READY lawn tiles 1677 forest 850
+A55_LIGHT_RIG fixtures=45 sources=75 old_hidden=13
+A55_ACTUAL_OCCLUDERS 106 local reflection probe (8.2, 3.5, 4.1)
+A57_PHYSICAL_MICRODETAIL pebbles=510 edge tufts=69
+A57_REAL_HEIGHTFIELD vertices=27555 triangles=54448 relief m=0.03557267280307 slab stones=19
+A59_MICRO_PATCH_READY near triangles=51200 medium=12800 exact base triangles=54448
+A60_FLAGSTONES_REAL_VOLUME { "real_stones": 19, "physical_sloped_colliders": 19, "separate_variants": [{ "variant": 0, "triangles": 3888, "bounds": "[P: (-0.328596, -0.027, -0.628386), S: (0.657191, 0.099826, 1.214254)]", "physical_closed_volume": true }, { "variant": 1, "triangles": 3888, "bounds": "[P: (-0.309483, -0.027, -0.647965), S: (0.642527, 0.100616, 1.319226)]", "physical_closed_volume": true }, { "variant": 2, "triangles": 3888, "bounds": "[P: (-0.346975, -0.027, -0.570909), S: (0.69856, 0.098835, 1.232712)]", "physical_closed_volume": true }, { "variant": 3, "triangles": 3888, "bounds": "[P: (-0.370612, -0.027, -0.613118), S: (0.704513, 0.099197, 1.221433)]", "physical_closed_volume": true }], "original_stone_centers_preserved": true }
+A58_GARDEN_EXACT_BATCH { "source_meshes": 83, "batched_groups": 14, "instanced_originals": 31, "surface_draws_before": 83, "surface_draws_after": 66, "tuned_leaf_materials": 5, "no_geometry_removed": true }
+A58_EXACT_OLD_ROAD_OVERLAYS_HIDDEN 2
+A58_PHYSICAL_ROADS segments 30 triangles 119616 relief 0.03547024682236
+A53_STATIC_BATCH RealDayNightFixtureRigA55 { "original_mesh_instances": 121, "original_surfaces": 121, "merged_surfaces": 81, "original_triangles": 41784, "merged_triangles": 41784, "unbatched_rejected": 0 }
+A71_ACTUAL_FORAGE { "canonical_points": 9374, "logical_rows": 7036, "target_bounds_m": "[P: (-0.942914, 0.0, -0.977025), S: (1.885827, 0.760998, 1.954049)]", "actual_triangles": [15200, 4080, 1040], "preserved_original_footprint": true, "actual_two_view_impostors": true }
+A78_ACTUAL_A74_GROUND { "exact_physical_stones": 19, "contact_mask_nonzero_pixels": 16836, "contact_extent_m": 0.12, "ground_materials_swapped": 7, "leaf_materials_swapped": 25, "actual_geometry_retained": true, "no_facade_changes": true, "same_source_textures": true }
+A73_CANONICAL_TREES { "all_exact_tree_sites": 1130, "legacy_tree_sites": 1130, "canonical_source_tree_sites": 43, "canonical_tree_records": 43, "new_card_batches": 22, "old_card_triangles": 4520, "retained_legacy_background_sites": 1087, "new_card_triangles": 4434, "near_actual_triangles": 0, "near_actual_trees": 0, "actual_shadow_triangles": 0, "decorative_plants_unchanged": true, "source": "Poly Haven CC0 island_tree_01 and island_tree_02 generic canopy; no claim of specific farm species", "baked_source_only": true, "prewarmed_packed_scenes": 4, "prewarm_ms": 211.577, "runtime_mesh_edits": 0, "switches": [] }
+A86_BAKED_TREE_PROOF { "all_exact_tree_sites": 1130, "legacy_tree_sites": 1130, "canonical_source_tree_sites": 43, "canonical_tree_records": 43, "new_card_batches": 22, "old_card_triangles": 4520, "retained_legacy_background_sites": 1087, "new_card_triangles": 4434, "near_actual_triangles": 0, "near_actual_trees": 0, "actual_shadow_triangles": 0, "decorative_plants_unchanged": true, "source": "Poly Haven CC0 island_tree_01 and island_tree_02 generic canopy; no claim of specific farm species", "baked_source_only": true, "prewarmed_packed_scenes": 4, "prewarm_ms": 211.577, "runtime_mesh_edits": 0, "switches": [] }
+A78_GRAIN_RIB_PROOF { "rib_batches": 2, "physical_ribs_retained": 264, "visual_batches": [{ "node": "/root/ElyFarmAquaticA86/@Node3D@38/CanonicalGrainFeedBank/GrainWarehouseShell/@MultiMeshInstance3D@4083", "instances": 132, "distance_m": 45.8744773864746, "projected_rib_px": 0.28515058135697, "visible": false }, { "node": "/root/ElyFarmAquaticA86/@Node3D@38/CanonicalGrainFeedBank/GrainWarehouseShell/@MultiMeshInstance3D@4102", "instances": 132, "distance_m": 55.8695449829102, "projected_rib_px": 0.23413711173417, "visible": false }], "threshold_show_px": 1.3, "threshold_hide_px": 1.0, "rendered": true, "geometry_collision_material_changed": false }
+A66_ACTUAL_GROUND { "global_patch_active": true, "near_grid_m": 0.02, "near_triangles": 51200, "medium_triangles": 12800, "old_surface_clipped_not_overlay": true, "height_source": "real turf/mud/gravel scan displacement", "physical_base_collision_preserved": true } gravel { "actual_closed_gravel": 530, "triangles": 33920, "photo_scan": "rock_01", "diameter_m": [0.011, 0.048], "surface": "matched coarse or micro triangle barycentric height; embedded closed mesh" }
+A86_PLAYABLE_CONTINUE_PASS 10:25
+WARNING: 1 ObjectDB instance was leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)

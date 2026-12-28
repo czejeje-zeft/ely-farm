@@ -1,0 +1,370 @@
+{
+	"actual_ui_clicks": true,
+	"actual_world": true,
+	"animated_animals": 206,
+	"facade": "A55 unchanged",
+	"fish": 60,
+	"fixed_eco_hold_seconds": 6.241,
+	"frames": 131,
+	"layout": [
+		{
+			"actual_window": "(64, 64)",
+			"clipped_controls": [],
+			"hud_bounds": "[P: (0.0, 0.0), S: (1280.0, 1280.0)]",
+			"hud_scale_label": "33 FPS  ·  Eco | 80% 3D",
+			"logical_viewport": "[P: (0.0, 0.0), S: (1280.0, 1280.0)]",
+			"nominal_3d_pixels": "(51, 51)",
+			"requested_window": "(64, 64)",
+			"tag": "pause",
+			"viewport_scale": 0.800000011920929,
+			"visible_controls": [
+				{
+					"node": "@Label@6000",
+					"rect": "[P: (28.0, 25.0), S: (352.0, 26.0)]",
+					"text": "ELY FARM | LIVING ESTATE A78"
+				},
+				{
+					"node": "@Label@6001",
+					"rect": "[P: (28.0, 55.0), S: (352.0, 23.0)]",
+					"text": "Private residence  ·  x 125  z 44  |  Day 1  10:00"
+				},
+				{
+					"node": "@Label@6002",
+					"rect": "[P: (28.0, 82.0), S: (352.0, 23.0)]",
+					"text": "33 FPS  ·  Eco | 80% 3D"
+				},
+				{
+					"node": "@Button@6006",
+					"rect": "[P: (955.0, 25.0), S: (94.0, 80.0)]",
+					"text": "Map"
+				},
+				{
+					"node": "@Button@6007",
+					"rect": "[P: (1053.0, 25.0), S: (101.0, 80.0)]",
+					"text": "Third person"
+				},
+				{
+					"node": "@Button@6008",
+					"rect": "[P: (1158.0, 25.0), S: (94.0, 80.0)]",
+					"text": "Pause"
+				},
+				{
+					"node": "@Label@6011",
+					"rect": "[P: (16.0, 1228.0), S: (265.0, 23.0)]",
+					"text": "Left drag: move  •  Right drag: look"
+				},
+				{
+					"node": "@Label@6014",
+					"rect": "[P: (639.0, 1228.0), S: (135.0, 23.0)]",
+					"text": "0/8 | Empty hand"
+				},
+				{
+					"node": "@Button@6015",
+					"rect": "[P: (778.0, 1216.0), S: (94.0, 48.0)]",
+					"text": "Equip"
+				},
+				{
+					"node": "@Button@6016",
+					"rect": "[P: (876.0, 1216.0), S: (94.0, 48.0)]",
+					"text": "Next"
+				},
+				{
+					"node": "@Button@6017",
+					"rect": "[P: (974.0, 1216.0), S: (94.0, 48.0)]",
+					"text": "Drop"
+				},
+				{
+					"node": "@Button@6018",
+					"rect": "[P: (1072.0, 1216.0), S: (94.0, 48.0)]",
+					"text": "Run"
+				},
+				{
+					"node": "@Button@6019",
+					"rect": "[P: (1170.0, 1216.0), S: (94.0, 48.0)]",
+					"text": "Jump"
+				},
+				{
+					"node": "@Label@6026",
+					"rect": "[P: (462.0, 449.0), S: (356.0, 40.0)]",
+					"text": "PAUSED"
+				},
+				{
+					"node": "@Button@6027",
+					"rect": "[P: (462.0, 498.0), S: (356.0, 48.0)]",
+					"text": "Resume"
+				},
+				{
+					"node": "@Button@6028",
+					"rect": "[P: (462.0, 555.0), S: (356.0, 48.0)]",
+					"text": "Graphics: Eco | 80% 3D"
+				},
+				{
+					"node": "@CheckButton@6032",
+					"rect": "[P: (462.0, 612.0), S: (356.0, 48.0)]",
+					"text": "Adaptive resolution (Eco/Balanced)"
+				},
+				{
+					"node": "@Button@6029",
+					"rect": "[P: (462.0, 669.0), S: (356.0, 48.0)]",
+					"text": "Save estate"
+				},
+				{
+					"node": "@Button@6030",
+					"rect": "[P: (462.0, 726.0), S: (356.0, 48.0)]",
+					"text": "Save & Main Menu"
+				},
+				{
+					"node": "@Button@6031",
+					"rect": "[P: (462.0, 783.0), S: (356.0, 48.0)]",
+					"text": "Save & Quit"
+				}
+			]
+		},
+		{
+			"actual_window": "(64, 64)",
+			"clipped_controls": [],
+			"hud_bounds": "[P: (0.0, 0.0), S: (1280.0, 1280.0)]",
+			"hud_scale_label": "33 FPS  ·  Eco | 80% 3D",
+			"logical_viewport": "[P: (0.0, 0.0), S: (1280.0, 1280.0)]",
+			"nominal_3d_pixels": "(51, 51)",
+			"requested_window": "(64, 64)",
+			"tag": "gameplay",
+			"viewport_scale": 0.800000011920929,
+			"visible_controls": [
+				{
+					"node": "@Label@6000",
+					"rect": "[P: (28.0, 25.0), S: (330.0, 26.0)]",
+					"text": "ELY FARM | LIVING ESTATE A78"
+				},
+				{
+					"node": "@Label@6001",
+					"rect": "[P: (28.0, 55.0), S: (330.0, 23.0)]",
+					"text": "Private residence | 125, 44 m | Day 1 10:00"
+				},
+				{
+					"node": "@Label@6002",
+					"rect": "[P: (28.0, 82.0), S: (330.0, 23.0)]",
+					"text": "33 FPS  ·  Eco | 80% 3D"
+				},
+				{
+					"node": "@Button@6006",
+					"rect": "[P: (955.0, 25.0), S: (94.0, 80.0)]",
+					"text": "Map"
+				},
+				{
+					"node": "@Button@6007",
+					"rect": "[P: (1053.0, 25.0), S: (101.0, 80.0)]",
+					"text": "Third person"
+				},
+				{
+					"node": "@Button@6008",
+					"rect": "[P: (1158.0, 25.0), S: (94.0, 80.0)]",
+					"text": "Pause"
+				},
+				{
+					"node": "@Label@6011",
+					"rect": "[P: (16.0, 1228.0), S: (265.0, 23.0)]",
+					"text": "Left drag: move  •  Right drag: look"
+				},
+				{
+					"node": "@Label@6014",
+					"rect": "[P: (639.0, 1228.0), S: (135.0, 23.0)]",
+					"text": "0/8 | Empty hand"
+				},
+				{
+					"node": "@Button@6015",
+					"rect": "[P: (778.0, 1216.0), S: (94.0, 48.0)]",
+					"text": "Equip"
+				},
+				{
+					"node": "@Button@6016",
+					"rect": "[P: (876.0, 1216.0), S: (94.0, 48.0)]",
+					"text": "Next"
+				},
+				{
+					"node": "@Button@6017",
+					"rect": "[P: (974.0, 1216.0), S: (94.0, 48.0)]",
+					"text": "Drop"
+				},
+				{
+					"node": "@Button@6018",
+					"rect": "[P: (1072.0, 1216.0), S: (94.0, 48.0)]",
+					"text": "Run"
+				},
+				{
+					"node": "@Button@6019",
+					"rect": "[P: (1170.0, 1216.0), S: (94.0, 48.0)]",
+					"text": "Jump"
+				}
+			]
+		}
+	],
+	"mobile_jump": {
+		"click_path": "GUI Button mouse input, not physical Android touch",
+		"jump_released": true,
+		"landed": true,
+		"max_rise_m": 0.891718551516533,
+		"motion_transitions": [
+			"Idle",
+			"A77Ascend",
+			"A77Apex",
+			"A77Descend",
+			"A77Land"
+		]
+	},
+	"mobile_layout": true,
+	"note": "Desktop UI resize is not physical Android; no FPS inference from this settings test.",
+	"physical_android": false,
+	"presets": [
+		{
+			"actual_msaa": 0,
+			"actual_scale": 0.800000011920929,
+			"adaptive_choice": false,
+			"adaptive_effective": false,
+			"frame_cap": 30,
+			"geometry_quality": 0,
+			"pause_label": "Graphics: Eco | 80% 3D",
+			"preset": 0,
+			"shadow_budget": 1,
+			"shadow_distance": 16.0,
+			"stored_quality": 0.0
+		},
+		{
+			"actual_msaa": 1,
+			"actual_scale": 0.899999976158142,
+			"adaptive_choice": false,
+			"adaptive_effective": false,
+			"frame_cap": 30,
+			"geometry_quality": 0,
+			"pause_label": "Graphics: Balanced | 90% 3D",
+			"preset": 1,
+			"shadow_budget": 2,
+			"shadow_distance": 24.0,
+			"stored_quality": 1.0
+		},
+		{
+			"actual_msaa": 1,
+			"actual_scale": 0.899999976158142,
+			"adaptive_choice": true,
+			"adaptive_effective": true,
+			"frame_cap": 30,
+			"geometry_quality": 0,
+			"pause_label": "Graphics: Balanced | 90% 3D | adaptive",
+			"preset": 1,
+			"shadow_budget": 2,
+			"shadow_distance": 24.0,
+			"stored_quality": 1.0
+		},
+		{
+			"actual_msaa": 1,
+			"actual_scale": 1.0,
+			"adaptive_choice": true,
+			"adaptive_effective": false,
+			"frame_cap": 60,
+			"geometry_quality": 0,
+			"pause_label": "Graphics: Detail | 100% 3D",
+			"preset": 2,
+			"shadow_budget": 3,
+			"shadow_distance": 36.0,
+			"stored_quality": 2.0
+		},
+		{
+			"actual_msaa": 0,
+			"actual_scale": 0.800000011920929,
+			"adaptive_choice": true,
+			"adaptive_effective": true,
+			"frame_cap": 30,
+			"geometry_quality": 0,
+			"pause_label": "Graphics: Eco | 80% 3D | adaptive",
+			"preset": 0,
+			"shadow_budget": 1,
+			"shadow_distance": 16.0,
+			"stored_quality": 0.0
+		},
+		{
+			"actual_msaa": 0,
+			"actual_scale": 0.800000011920929,
+			"adaptive_choice": false,
+			"adaptive_effective": false,
+			"frame_cap": 30,
+			"geometry_quality": 0,
+			"pause_label": "Graphics: Eco | 80% 3D",
+			"preset": 0,
+			"shadow_budget": 1,
+			"shadow_distance": 16.0,
+			"stored_quality": 0.0
+		}
+	],
+	"rendered": false,
+	"safe_hud": {
+		"actual_gameplay_container": true,
+		"controls": [
+			{
+				"rect": "[P: (82.0, 49.0), S: (330.0, 26.0)]",
+				"text": "ELY FARM | LIVING ESTATE A78"
+			},
+			{
+				"rect": "[P: (82.0, 79.0), S: (330.0, 23.0)]",
+				"text": "Private residence | 125, 44 m | Day 1 10:02"
+			},
+			{
+				"rect": "[P: (82.0, 106.0), S: (330.0, 23.0)]",
+				"text": "3 FPS  ·  Eco | 80% 3D"
+			},
+			{
+				"rect": "[P: (912.0, 49.0), S: (94.0, 80.0)]",
+				"text": "Map"
+			},
+			{
+				"rect": "[P: (1010.0, 49.0), S: (101.0, 80.0)]",
+				"text": "Third person"
+			},
+			{
+				"rect": "[P: (1115.0, 49.0), S: (94.0, 80.0)]",
+				"text": "Pause"
+			},
+			{
+				"rect": "[P: (70.0, 1204.0), S: (265.0, 23.0)]",
+				"text": "Left drag: move  •  Right drag: look"
+			},
+			{
+				"rect": "[P: (596.0, 1204.0), S: (135.0, 23.0)]",
+				"text": "0/8 | Empty hand"
+			},
+			{
+				"rect": "[P: (735.0, 1192.0), S: (94.0, 48.0)]",
+				"text": "Equip"
+			},
+			{
+				"rect": "[P: (833.0, 1192.0), S: (94.0, 48.0)]",
+				"text": "Next"
+			},
+			{
+				"rect": "[P: (931.0, 1192.0), S: (94.0, 48.0)]",
+				"text": "Drop"
+			},
+			{
+				"rect": "[P: (1029.0, 1192.0), S: (94.0, 48.0)]",
+				"text": "Run"
+			},
+			{
+				"rect": "[P: (1127.0, 1192.0), S: (94.0, 48.0)]",
+				"text": "Jump"
+			}
+		],
+		"margins": {
+			"bottom": 40.0,
+			"left": 70.0,
+			"right": 59.0,
+			"top": 40.0
+		},
+		"overflow": [],
+		"physical": "[P: (0.0, 0.0), S: (2400.0, 1080.0)]",
+		"physical_safe": "[P: (100.0, 20.0), S: (2220.0, 1040.0)]",
+		"production_integration": false,
+		"safe_logical": "[P: (70.0, 40.0), S: (1151.0, 1200.0)]",
+		"synthetic_cutout": true
+	},
+	"settings_path": "user://elyfarm-a78-ui-qa-settings.json",
+	"world_time_advanced": 4.81003946666578
+}

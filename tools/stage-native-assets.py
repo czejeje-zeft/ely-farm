@@ -758,3 +758,16 @@ if (a59_src/'manifest.json').exists():
     for entry in json.loads((a59_src/'manifest.json').read_text(encoding='utf-8'))['maps']:
         src=a59_src/entry['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==entry['sha256'];copy_changed(src,a59_dest/src.name)
     copy_changed(a59_src/'manifest.json',a59_dest/'manifest.json')
+
+# A83 recovered leaf-only baked meshes: checksum of original and derivative,
+# plus all referenced shared images, before staging alongside source A26.
+a81_baked=root/'assets/source-tree-a81-baked'
+if (a81_baked/'provenance.json').exists():
+    a81_bank=json.loads((a81_baked/'provenance.json').read_text(encoding='utf-8'))
+    for item in a81_bank['assets']:
+        original=root/item['input'];src=root/item['output'];dst=out/'tree-a26'/src.name
+        assert hashlib.sha256(original.read_bytes()).hexdigest()==item['source_sha256'],original
+        assert hashlib.sha256(src.read_bytes()).hexdigest()==item['output_sha256'],src
+        for shared in item['shared_textures']:
+            image=out/'tree-a26'/shared['file'];assert hashlib.sha256(image.read_bytes()).hexdigest()==shared['sha256'],image
+        copy_changed(src,dst)

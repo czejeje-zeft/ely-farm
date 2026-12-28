@@ -1,0 +1,10 @@
+/workspace/scratch/9abfb55456fc/ely-farm-a71-verified/tools/stage-native-assets.py:168: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  mask.putdata([255 if g-r>=17 and g>=90 and g-b>=28 else 0 for r,g,b in mask_source.getdata()])
+Preserved GPU instance transforms: home 409
+Preserved GPU instance transforms: greenhouse 8624
+Preserved GPU instance transforms: farm 156
+Native asset staging: 7 source textures; canonical plant sites: 171 ; animals: 206 ; world GLBs: 14
+Vegetation mask plus three native photo-textured foliage LODs, fern and flower source meshes staged.
+NATIVE_STAGE_CHANGED {'copied_or_written': 0, 'unchanged': 783}
+A44_NATIVE_CROPS_STAGED 21
+A47_NATIVE_BAKED_IMPOSTORS_STAGED 14

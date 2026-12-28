@@ -1,0 +1,103 @@
+{
+	"actual_travel_m": 15.5363576309755,
+	"route": [
+		{
+			"actual_input_frames": 135,
+			"actual_plan": [
+				125.883476257324,
+				41.0621948242188
+			],
+			"actual_travel_m": 3.23569745011628,
+			"error_m": 0.0643527805805206,
+			"label": "grip garden",
+			"target_plan": [
+				125.900001525879,
+				41.0
+			]
+		},
+		{
+			"actual_input_frames": 141,
+			"actual_plan": [
+				125.36515045166,
+				37.7654724121094
+			],
+			"actual_travel_m": 3.34886339353397,
+			"error_m": 0.0672057941555977,
+			"label": "grip ramp",
+			"target_plan": [
+				125.349998474121,
+				37.6999969482422
+			]
+		},
+		{
+			"actual_input_frames": 65,
+			"actual_plan": [
+				125.351036071777,
+				36.2170104980469
+			],
+			"actual_travel_m": 1.51947957649827,
+			"error_m": 0.0770180970430374,
+			"label": "grip deck",
+			"target_plan": [
+				125.349998474121,
+				36.1399993896484
+			]
+		},
+		{
+			"actual_input_frames": 57,
+			"actual_plan": [
+				124.550514221191,
+				37.3379440307617
+			],
+			"actual_travel_m": 1.35396069381386,
+			"error_m": 0.0800176188349724,
+			"label": "actual watering can bench",
+			"target_plan": [
+				124.5,
+				37.4000015258789
+			]
+		},
+		{
+			"actual_input_frames": 56,
+			"actual_plan": [
+				125.296905517578,
+				36.2090682983398
+			],
+			"actual_travel_m": 1.32941413205117,
+			"error_m": 0.0871170237660408,
+			"label": "carry along porch",
+			"target_plan": [
+				125.349998474121,
+				36.1399993896484
+			]
+		},
+		{
+			"actual_input_frames": 59,
+			"actual_plan": [
+				125.346473693848,
+				37.6350326538086
+			],
+			"actual_travel_m": 1.39441449660808,
+			"error_m": 0.0650598481297493,
+			"label": "carry down ramp",
+			"target_plan": [
+				125.349998474121,
+				37.6999969482422
+			]
+		},
+		{
+			"actual_input_frames": 141,
+			"actual_plan": [
+				125.883811950684,
+				40.9337615966797
+			],
+			"actual_travel_m": 3.35452788835391,
+			"error_m": 0.0681881830096245,
+			"label": "carry along physical stone path",
+			"target_plan": [
+				125.900001525879,
+				41.0
+			]
+		}
+	]
+}

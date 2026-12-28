@@ -1,0 +1,125 @@
+{
+  "source": "Poly Haven island_tree_01 CC0",
+  "method": "A81 measured projected foliage area recovery; source original reference qa/quality/M6/vegetation-a73/source-projected-coverage.json",
+  "baked_native_visual_test_pending": false,
+  "stage": "Run python tools/bake_a81_leaf_coverage.py; identical verified GLBs are copied into native/assets/generated/tree-a26 beside existing shared A26 textures; source GLBs intentionally reference shared textures from source-tree-a26 when staged. No duplicate images.",
+  "assets": [
+    {
+      "mode": "eco",
+      "input": "assets/source-tree-a26/island_tree_01-eco.glb",
+      "output": "assets/source-tree-a81-baked/island_tree_01-eco-a81-baked.glb",
+      "source_sha256": "19c69eda094d95479f1f3d33a17da9638aa675810a93831a05bad264a5bc77cd",
+      "output_sha256": "505d37aa8fac713b2117cfb78212db349f14eb464532a546d49e6b96b3a8f596",
+      "runtime": "native/assets/generated/tree-a26/island_tree_01-eco-a81-baked.glb",
+      "shared_textures": [
+        {
+          "file": "a26-shared-d93014f038fc2dfab942-normal.jpg",
+          "sha256": "d93014f038fc2dfab942ec89cfc1679345bad2a279a0be63fbe58ef0817900b5"
+        },
+        {
+          "file": "a26-shared-08df798e0cadae17359d-material.jpg",
+          "sha256": "08df798e0cadae17359d480bfda1dba59f757a7b1d03e288d3360c289dd28f78"
+        },
+        {
+          "file": "a26-shared-c9754d0a62cb6d97eb9b-material.jpg",
+          "sha256": "c9754d0a62cb6d97eb9bf0f82effbdd81cfba613ba451a27054438e2eba8188f"
+        },
+        {
+          "file": "a26-shared-36f926fdd322ef4bdbff-normal.png",
+          "sha256": "36f926fdd322ef4bdbff73b1fd169c461840fb89891058abad50144451c03f3d"
+        },
+        {
+          "file": "a26-shared-9b80d530ea9c61a6c946-alpha.png",
+          "sha256": "9b80d530ea9c61a6c946ed14161f1a021ac11bf6065d079f610b9d4aac93be1b"
+        },
+        {
+          "file": "a26-shared-cf4d604711d955d74a13-material.jpg",
+          "sha256": "cf4d604711d955d74a13b656bdbf840015ac38a71e24821849efade730634cc6"
+        },
+        {
+          "file": "a26-shared-e4cac77b4f35ad47ba4f-normal.jpg",
+          "sha256": "e4cac77b4f35ad47ba4fcdb9061f91acf3318d9889dd259cb5e6e132b0ab60c7"
+        },
+        {
+          "file": "a26-shared-52cb2c660983836249e3-material.jpg",
+          "sha256": "52cb2c660983836249e3f31ad286ca1bab8033e93070569b23e1867e3ae70b4d"
+        },
+        {
+          "file": "a26-shared-a39d8291ba54adf1ca42-material.jpg",
+          "sha256": "a39d8291ba54adf1ca42f15abe2f622d0ac59fb13c87087a0fabc755b91dfee8"
+        }
+      ],
+      "factor": 1.209,
+      "leaf_components": 37985,
+      "bounds_capped": 5,
+      "original_triangle_count": 130846,
+      "area_ratio": 1.4616216689991037,
+      "leaf_area_m2_before": 44.7520289627831,
+      "leaf_area_m2_after": 65.41053526367926,
+      "binary_only_positions_changed": true,
+      "centres_preserved": true,
+      "bounds_preserved": true,
+      "texture_uv_material_normal_index_nonleaf_binary_unchanged": true,
+      "bytes": 7468548
+    },
+    {
+      "mode": "mid",
+      "input": "assets/source-tree-a26/island_tree_01-mid.glb",
+      "output": "assets/source-tree-a81-baked/island_tree_01-mid-a81-baked.glb",
+      "source_sha256": "2c49eb852a1ceeaf78df283e3b430f6f9f0a48f47763088e6a8649020d0fb837",
+      "output_sha256": "3f45d4f57afe951cb8f9224fc383932a1b09a816c9ba22bd47f625bfec9e5042",
+      "runtime": "native/assets/generated/tree-a26/island_tree_01-mid-a81-baked.glb",
+      "shared_textures": [
+        {
+          "file": "a26-shared-d93014f038fc2dfab942-normal.jpg",
+          "sha256": "d93014f038fc2dfab942ec89cfc1679345bad2a279a0be63fbe58ef0817900b5"
+        },
+        {
+          "file": "a26-shared-08df798e0cadae17359d-material.jpg",
+          "sha256": "08df798e0cadae17359d480bfda1dba59f757a7b1d03e288d3360c289dd28f78"
+        },
+        {
+          "file": "a26-shared-c9754d0a62cb6d97eb9b-material.jpg",
+          "sha256": "c9754d0a62cb6d97eb9bf0f82effbdd81cfba613ba451a27054438e2eba8188f"
+        },
+        {
+          "file": "a26-shared-36f926fdd322ef4bdbff-normal.png",
+          "sha256": "36f926fdd322ef4bdbff73b1fd169c461840fb89891058abad50144451c03f3d"
+        },
+        {
+          "file": "a26-shared-9b80d530ea9c61a6c946-alpha.png",
+          "sha256": "9b80d530ea9c61a6c946ed14161f1a021ac11bf6065d079f610b9d4aac93be1b"
+        },
+        {
+          "file": "a26-shared-cf4d604711d955d74a13-material.jpg",
+          "sha256": "cf4d604711d955d74a13b656bdbf840015ac38a71e24821849efade730634cc6"
+        },
+        {
+          "file": "a26-shared-e4cac77b4f35ad47ba4f-normal.jpg",
+          "sha256": "e4cac77b4f35ad47ba4fcdb9061f91acf3318d9889dd259cb5e6e132b0ab60c7"
+        },
+        {
+          "file": "a26-shared-52cb2c660983836249e3-material.jpg",
+          "sha256": "52cb2c660983836249e3f31ad286ca1bab8033e93070569b23e1867e3ae70b4d"
+        },
+        {
+          "file": "a26-shared-a39d8291ba54adf1ca42-material.jpg",
+          "sha256": "a39d8291ba54adf1ca42f15abe2f622d0ac59fb13c87087a0fabc755b91dfee8"
+        }
+      ],
+      "factor": 1.271,
+      "leaf_components": 28708,
+      "bounds_capped": 4,
+      "original_triangle_count": 71840,
+      "area_ratio": 1.6153449220754317,
+      "leaf_area_m2_before": 40.40908036605959,
+      "leaf_area_m2_after": 65.27460277505239,
+      "binary_only_positions_changed": true,
+      "centres_preserved": true,
+      "bounds_preserved": true,
+      "texture_uv_material_normal_index_nonleaf_binary_unchanged": true,
+      "bytes": 4834028
+    }
+  ],
+  "native_review": "A83 incremental canopy recovery, not photoreal or species-specific. Actual fixed native A/B and real walk LOD proof: qa/quality/M6/vegetation-a83/compatibility/visual.json."
+}

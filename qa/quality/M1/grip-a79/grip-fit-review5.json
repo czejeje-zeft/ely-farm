@@ -1,0 +1,289 @@
+{
+  "source_avatar": "assets\\source-human-a28\\farmer-a28-eco.glb",
+  "avatar_sha256": "c9e80f22f0727778deaaef1bcdaec6de9b47389eefd93e435f4edcc877d6d29b",
+  "source_tool": "assets\\source-tools-a13\\watering_can_metal_01-mid.glb",
+  "tool_sha256": "59a86e85beea9f05dfb50c19a4eda0344036dcf04fa464f6be12d52f5c0ab2f6",
+  "strap_anchor_tool_m": [
+    -0.0006,
+    0.087,
+    -0.173
+  ],
+  "strap_samples": 234,
+  "actual_strap_center_wrist_m": [
+    -0.01995367517274917,
+    0.10674364229789617,
+    0.03541805461140376
+  ],
+  "tool_basis_columns_in_wrist": [
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "finger_rotations_quaternion_xyzw": {
+    "finger1-1.R": [
+      -0.06071222342588918,
+      0.9476322931182408,
+      0.3026862007595402,
+      -0.0817809686657274
+    ],
+    "finger1-2.R": [
+      0.13991972857997706,
+      0.03235286569529376,
+      -0.17412867598139783,
+      0.9741945215594128
+    ],
+    "finger1-3.R": [
+      0.40170081151428766,
+      -0.06322398176657279,
+      -0.5549042212848904,
+      0.7257551180381383
+    ],
+    "finger2-1.R": [
+      -0.11610826037183991,
+      0.05030186454170726,
+      -0.6784432199163255,
+      0.7236735394130569
+    ],
+    "finger2-2.R": [
+      -0.15114400616472368,
+      -0.01545079535199616,
+      -0.630538890242397,
+      0.7611422141855984
+    ],
+    "finger2-3.R": [
+      -0.11799105616348186,
+      -0.018008464576656644,
+      -0.4378261891965623,
+      0.8911015845135916
+    ],
+    "finger3-1.R": [
+      0.06797356209017444,
+      -0.022656376354418976,
+      0.7352981112912718,
+      -0.673945822005559
+    ],
+    "finger3-2.R": [
+      0.1399775489943002,
+      -0.02091584452519324,
+      0.7706338016040053,
+      -0.6213633052013168
+    ],
+    "finger3-3.R": [
+      -0.08198554812259519,
+      0.02216176167849758,
+      -0.583727665471249,
+      0.807495658676769
+    ],
+    "finger4-1.R": [
+      -0.017133418164166917,
+      -0.09654009274488612,
+      0.7392082981016022,
+      -0.6663013946350056
+    ],
+    "finger4-2.R": [
+      -0.09677159403367348,
+      0.015484764311460036,
+      -0.5071709071080901,
+      0.8562553075138032
+    ],
+    "finger4-3.R": [
+      -0.0175472740091862,
+      0.012232756930819039,
+      -0.3781179234752531,
+      0.9255102856151738
+    ],
+    "finger5-1.R": [
+      -0.13709748346822684,
+      -0.08984381209523769,
+      -0.5490239519355414,
+      0.8195761524446372
+    ],
+    "finger5-2.R": [
+      -0.15053550827705614,
+      0.06315124312040435,
+      -0.44103101562330854,
+      0.8825206085403269
+    ],
+    "finger5-3.R": [
+      -0.14651807864317282,
+      0.06567989555058938,
+      -0.3475221420958077,
+      0.9238219334397284
+    ]
+  },
+  "solver": {
+    "success": true,
+    "loss": 0.585117464340041,
+    "iterations": 22,
+    "mesh_refinement_evaluations": 542,
+    "mesh_refined_loss": 24.746358141375346,
+    "actual_surface_refinement_evaluations": 550,
+    "actual_surface_refinement_loss": 10.749306512910717,
+    "thumb_adjust_deg": [
+      0.33466651300302863,
+      1.3278837210154062,
+      -0.1398099420131894,
+      1.781252157062655
+    ]
+  },
+  "digits": [
+    {
+      "digit": 2,
+      "angles_deg": [
+        73.16900869413803,
+        68.37930924686212,
+        46.39517173305452
+      ],
+      "centerline_clearance_to_strip_m": [
+        0.0063134409778063645,
+        0.0063134409778063645,
+        0.02599423750101607
+      ],
+      "tip_wrist_m": [
+        0.01269018897689633,
+        0.0735397447640065,
+        0.013581142043570207
+      ]
+    },
+    {
+      "digit": 3,
+      "angles_deg": [
+        74.39563771085224,
+        96.63247426529406,
+        63.91213404448232
+      ],
+      "centerline_clearance_to_strip_m": [
+        0.004986968483264655,
+        0.002178978277182205,
+        0.0257034879307013
+      ],
+      "tip_wrist_m": [
+        -0.0013647592600772676,
+        0.08191243557053257,
+        -0.003555625670315695
+      ]
+    },
+    {
+      "digit": 4,
+      "angles_deg": [
+        74.64823853283235,
+        53.30022730818067,
+        37.04614093107202
+      ],
+      "centerline_clearance_to_strip_m": [
+        0.005374646439061946,
+        0.0035241176764042497,
+        0.018116035405472845
+      ],
+      "tip_wrist_m": [
+        -0.010374640932394109,
+        0.06005906967380403,
+        0.03169261666208782
+      ]
+    },
+    {
+      "digit": 5,
+      "angles_deg": [
+        45.059312064482114,
+        45.062777632062705,
+        31.938922131878876
+      ],
+      "centerline_clearance_to_strip_m": [
+        0.01530220925428073,
+        0.011255054019800353,
+        0.01198217464671263
+      ],
+      "tip_wrist_m": [
+        -0.03260230524302572,
+        0.0806957136067141,
+        0.03710882404079903
+      ]
+    }
+  ],
+  "mesh_contact_vertex_metrics": [
+    {
+      "digit": 1,
+      "surface_sample_count": 243,
+      "actual_nearest_handle_vertex_m": 0.00256814918479124,
+      "sample_count_within_3mm": 2
+    },
+    {
+      "digit": 2,
+      "surface_sample_count": 336,
+      "actual_nearest_handle_vertex_m": 0.002108667917038152,
+      "sample_count_within_3mm": 2
+    },
+    {
+      "digit": 3,
+      "surface_sample_count": 337,
+      "actual_nearest_handle_vertex_m": 0.0016892519042246714,
+      "sample_count_within_3mm": 1
+    },
+    {
+      "digit": 4,
+      "surface_sample_count": 335,
+      "actual_nearest_handle_vertex_m": 0.0018339863517369836,
+      "sample_count_within_3mm": 1
+    },
+    {
+      "digit": 5,
+      "surface_sample_count": 317,
+      "actual_nearest_handle_vertex_m": 0.00626523374092596,
+      "sample_count_within_3mm": 0
+    }
+  ],
+  "baseline_source_idle_mesh_contact_vertex_metrics": [
+    {
+      "digit": 1,
+      "actual_nearest_handle_vertex_m": 0.006858462309292426,
+      "sample_count_within_3mm": 0
+    },
+    {
+      "digit": 2,
+      "actual_nearest_handle_vertex_m": 0.0134435768933298,
+      "sample_count_within_3mm": 0
+    },
+    {
+      "digit": 3,
+      "actual_nearest_handle_vertex_m": 0.0003189095402413304,
+      "sample_count_within_3mm": 3
+    },
+    {
+      "digit": 4,
+      "actual_nearest_handle_vertex_m": 0.005050324243579705,
+      "sample_count_within_3mm": 0
+    },
+    {
+      "digit": 5,
+      "actual_nearest_handle_vertex_m": 0.02358365731848287,
+      "sample_count_within_3mm": 0
+    }
+  ],
+  "baseline_approx_strap_intrusion": {
+    "inside_approx_strap_sample_count": 0,
+    "total_hand_mesh_samples": 14530
+  },
+  "candidate_approx_strap_intrusion": {
+    "inside_approx_strap_sample_count": 0,
+    "total_hand_mesh_samples": 14530
+  },
+  "limitations": "Original A28 rig/skin source; actual measured handle point cloud. Vertex distances and approximate strap interior sample counts are not continuous skin/tool collision proof. Native side/front/first-person review required.",
+  "solver_revision5": {
+    "loss": 41.23181283649004,
+    "evals": 617,
+    "pinky_splay_deg": -23.943060418097172,
+    "pinky_extra_dip_deg": 16.832562505121686
+  }
+}

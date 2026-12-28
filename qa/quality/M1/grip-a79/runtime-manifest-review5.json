@@ -1,0 +1,96 @@
+{
+  "candidate": "A79 watering-can grip review5, isolated native accepted only incremental",
+  "files": [
+    {
+      "path": "native/estate_player_a79.gd",
+      "bytes": 9181,
+      "sha256": "ec6433fc6e29660db29f326d496b9186e86368343cc22915bc556b86dcf8b735"
+    },
+    {
+      "path": "native/estate_player_a79.gd.uid",
+      "bytes": 19,
+      "sha256": "3e67b10cf89cdae089b22a2973d3fca39e4bb62ba5bf648bf3cbcbd79234aab0"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm.glb",
+      "bytes": 2806576,
+      "sha256": "ee5003d9d69aba9f8075c138985e42713da3cb5f771dcfab23c8391863f4dbb9"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm.glb.import",
+      "bytes": 1235,
+      "sha256": "4efc38036eeeef662fb110a5c273d6c80f37e0fb09a044772351b06778b2bb34"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm_male_worksuit01_ao.jpg",
+      "bytes": 103945,
+      "sha256": "326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm_male_worksuit01_ao.jpg.import",
+      "bytes": 1202,
+      "sha256": "2d4f591fe43d6913bdef9c21a5e693eff207858a55625938bcdb0eed0351c31a"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm_male_worksuit01_diffuse.jpg",
+      "bytes": 669821,
+      "sha256": "4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm_male_worksuit01_diffuse.jpg.import",
+      "bytes": 1216,
+      "sha256": "55f41e56eef1eab8169564ace986b867bb65667a69e9cc461aa7216f13d1221f"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm_male_worksuit01_normal.png",
+      "bytes": 826125,
+      "sha256": "32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm_male_worksuit01_normal.png.import",
+      "bytes": 1214,
+      "sha256": "3630f34d3114a123882392a2263918807ec8924631e899bd7cbc052e501df737"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm_skin-detail-normal.png",
+      "bytes": 439538,
+      "sha256": "21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm_skin-detail-normal.png.import",
+      "bytes": 1201,
+      "sha256": "2834a8684c7231c9b0877200a9080f9a99933a0f90d39c8888435fe268c4821d"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm_young_lightskinned_male_diffuse3.jpg",
+      "bytes": 634327,
+      "sha256": "fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm_young_lightskinned_male_diffuse3.jpg.import",
+      "bytes": 1243,
+      "sha256": "90c0262c889c1877b576be741a310ddb93d23b8cb629d2e2de2f6aa9bc34d841"
+    },
+    {
+      "path": "native/assets/grip-a79/grip-can.json",
+      "bytes": 8839,
+      "sha256": "807ca7c341b7f9134e07f1ddc4a80b6d8532966a197fb9c6d4902a396f2ce122"
+    }
+  ],
+  "dependencies": [
+    "native/estate_player_a77.gd and base EstatePlayer",
+    "existing A28 ECO/DETAIL rig with same bone order; profile fit on ECO, detail visually unverified",
+    "existing watering_can_metal_01 tool asset + EstateInventory",
+    "Godot 4.8 Compatibility"
+  ],
+  "factory": "Preload res://estate_player_a79.gd instead of A77 in existing factory; extends A77, existing instance behavior and touch jump inherited. Single existing inventory owner. Include grip-can.json in non-resource export filter (e.g. *.json). No .godot cache to commit. All extracted texture images and .import settings accompany GLB; fresh editor import regenerates scene/cache.",
+  "provenance": "Original MakeHuman CC0 skinned body and CC0 source textures from A28 manifest; actual Poly Haven CC0 watering_can_metal_01 source mesh from A13 manifest.",
+  "source_avatar_sha256": "c9e80f22f0727778deaaef1bcdaec6de9b47389eefd93e435f4edcc877d6d29b",
+  "source_tool_sha256": "59a86e85beea9f05dfb50c19a4eda0344036dcf04fa464f6be12d52f5c0ab2f6",
+  "offline_fit": {
+    "inside_approx_strap_sample_count": 0,
+    "total_hand_mesh_samples": 14530
+  },
+  "actual_qa": "qa/quality/M1/grip-a79/compatibility-v5/grip-flow.json",
+  "limits": "Only watering can, no other tool fits. The original source is CC0; rig and hand quality not photoreal. Pinky gap and incomplete continuous collision. Android hardware and Detail path need QA."
+}

@@ -1,0 +1,11 @@
+{
+  "source_sha256": "f436dfe3171532880bbe52e52a4f8fbf517abafe26bbd12c68ebc294ea84afba",
+  "files_verified": 26,
+  "runtime_manifest_paths": 1265,
+  "missing": 0,
+  "editor_import": "PASS",
+  "new": "PASS garden 16.8337385603227 road 9.89596054842696",
+  "continue": "PASS 10:18",
+  "grip": "FAIL actual watering can target 1.37538766860962 m residual; ray assertion; own process stopped after failure",
+  "rendered": false
+}

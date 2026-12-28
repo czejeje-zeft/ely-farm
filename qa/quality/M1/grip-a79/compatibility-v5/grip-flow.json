@@ -1,0 +1,442 @@
+{
+	"actual_native": true,
+	"actual_player_inputs": true,
+	"limits": "Single watering can only, source-fit contact; not exact continuous skin/tool collision proof. No Android hardware claim.",
+	"rows": [
+		{
+			"actual_input_pickup_equip_drop": true,
+			"checks": [
+				{
+					"actual_tool_anchor_wrist_m": "(-0.007176, 0.059971, -0.00214)",
+					"baseline": true,
+					"first_visible": false,
+					"phase": "equipped_idle",
+					"third_visible": true
+				},
+				{
+					"actual_tool_anchor_wrist_m": "(-0.007176, 0.059971, -0.00214)",
+					"baseline": true,
+					"first_visible": false,
+					"phase": "pov_roundtrip",
+					"third_visible": true
+				},
+				{
+					"actual_tool_anchor_wrist_m": "(-0.007176, 0.059971, -0.00214)",
+					"baseline": true,
+					"first_visible": false,
+					"phase": "walk_stop",
+					"third_visible": true
+				},
+				{
+					"actual_tool_anchor_wrist_m": "(-0.007176, 0.059971, -0.00214)",
+					"baseline": true,
+					"first_visible": false,
+					"phase": "actual_run",
+					"third_visible": true
+				},
+				{
+					"actual_tool_anchor_wrist_m": "(-0.007175, 0.059971, -0.00214)",
+					"baseline": true,
+					"first_visible": false,
+					"phase": "actual_jump",
+					"third_visible": true
+				},
+				{
+					"actual_tool_anchor_wrist_m": "(-0.007176, 0.059971, -0.00214)",
+					"baseline": true,
+					"first_visible": false,
+					"phase": "landed",
+					"third_visible": true
+				}
+			],
+			"tag": "baseline",
+			"unique_ownership": true,
+			"walk_distance_m": 2.47250032424927
+		},
+		{
+			"actual_input_pickup_equip_drop": true,
+			"checks": [
+				{
+					"active": true,
+					"blend": 1.0,
+					"finger_target_error_deg": 0.0,
+					"first_handle_attachment_error_m": 0.0,
+					"first_visible": false,
+					"forearm_wrist_angle_deg": 33.1836988560362,
+					"max_wrist_target_error_m": 0.000000240274005136598,
+					"phase": "equipped_idle",
+					"source_fit": [
+						{
+							"actual_nearest_handle_vertex_m": 0.00256814918479124,
+							"digit": 1.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 243.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00210866791703815,
+							"digit": 2.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 336.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00168925190422467,
+							"digit": 3.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 337.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00183398635173698,
+							"digit": 4.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 335.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00626523374092596,
+							"digit": 5.0,
+							"sample_count_within_3mm": 0.0,
+							"surface_sample_count": 317.0
+						}
+					],
+					"third_visible": true,
+					"wrist_handle_attachment_error_m": 0.0000000614390600617298,
+					"wrist_target_error_m": 0.0000000745058059692383
+				},
+				{
+					"active": true,
+					"blend": 1.0,
+					"finger_target_error_deg": 0.0,
+					"first_handle_attachment_error_m": 0.0,
+					"first_visible": false,
+					"forearm_wrist_angle_deg": 33.1836373843336,
+					"max_wrist_target_error_m": 0.000000244397227788795,
+					"phase": "pov_roundtrip",
+					"source_fit": [
+						{
+							"actual_nearest_handle_vertex_m": 0.00256814918479124,
+							"digit": 1.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 243.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00210866791703815,
+							"digit": 2.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 336.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00168925190422467,
+							"digit": 3.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 337.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00183398635173698,
+							"digit": 4.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 335.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00626523374092596,
+							"digit": 5.0,
+							"sample_count_within_3mm": 0.0,
+							"surface_sample_count": 317.0
+						}
+					],
+					"third_visible": true,
+					"wrist_handle_attachment_error_m": 0.0,
+					"wrist_target_error_m": 0.000000140577270713038
+				},
+				{
+					"active": true,
+					"blend": 1.0,
+					"finger_target_error_deg": 0.0,
+					"first_handle_attachment_error_m": 0.000000119209289550781,
+					"first_visible": false,
+					"forearm_wrist_angle_deg": 33.1837159315091,
+					"max_wrist_target_error_m": 0.000000244397227788795,
+					"phase": "walk_stop",
+					"source_fit": [
+						{
+							"actual_nearest_handle_vertex_m": 0.00256814918479124,
+							"digit": 1.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 243.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00210866791703815,
+							"digit": 2.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 336.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00168925190422467,
+							"digit": 3.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 337.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00183398635173698,
+							"digit": 4.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 335.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00626523374092596,
+							"digit": 5.0,
+							"sample_count_within_3mm": 0.0,
+							"surface_sample_count": 317.0
+						}
+					],
+					"third_visible": true,
+					"wrist_handle_attachment_error_m": 0.000000119209289550781,
+					"wrist_target_error_m": 0.0000000745058059692383
+				},
+				{
+					"active": true,
+					"blend": 1.0,
+					"finger_target_error_deg": 0.0,
+					"first_handle_attachment_error_m": 0.0,
+					"first_visible": false,
+					"forearm_wrist_angle_deg": 33.1837159315091,
+					"max_wrist_target_error_m": 0.000000244397227788795,
+					"phase": "actual_run",
+					"source_fit": [
+						{
+							"actual_nearest_handle_vertex_m": 0.00256814918479124,
+							"digit": 1.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 243.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00210866791703815,
+							"digit": 2.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 336.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00168925190422467,
+							"digit": 3.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 337.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00183398635173698,
+							"digit": 4.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 335.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00626523374092596,
+							"digit": 5.0,
+							"sample_count_within_3mm": 0.0,
+							"surface_sample_count": 317.0
+						}
+					],
+					"third_visible": true,
+					"wrist_handle_attachment_error_m": 0.000000238418579101563,
+					"wrist_target_error_m": 0.0000000894069671630859
+				},
+				{
+					"active": true,
+					"blend": 1.0,
+					"finger_target_error_deg": 0.0,
+					"first_handle_attachment_error_m": 0.0,
+					"first_visible": false,
+					"forearm_wrist_angle_deg": 33.1837091013199,
+					"max_wrist_target_error_m": 0.000000244397227788795,
+					"phase": "actual_jump",
+					"source_fit": [
+						{
+							"actual_nearest_handle_vertex_m": 0.00256814918479124,
+							"digit": 1.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 243.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00210866791703815,
+							"digit": 2.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 336.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00168925190422467,
+							"digit": 3.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 337.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00183398635173698,
+							"digit": 4.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 335.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00626523374092596,
+							"digit": 5.0,
+							"sample_count_within_3mm": 0.0,
+							"surface_sample_count": 317.0
+						}
+					],
+					"third_visible": true,
+					"wrist_handle_attachment_error_m": 0.0,
+					"wrist_target_error_m": 0.0000000614390600617298
+				},
+				{
+					"active": true,
+					"blend": 1.0,
+					"finger_target_error_deg": 0.0,
+					"first_handle_attachment_error_m": 0.0,
+					"first_visible": false,
+					"forearm_wrist_angle_deg": 33.1837022711307,
+					"max_wrist_target_error_m": 0.000000244397227788795,
+					"phase": "landed",
+					"source_fit": [
+						{
+							"actual_nearest_handle_vertex_m": 0.00256814918479124,
+							"digit": 1.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 243.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00210866791703815,
+							"digit": 2.0,
+							"sample_count_within_3mm": 2.0,
+							"surface_sample_count": 336.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00168925190422467,
+							"digit": 3.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 337.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00183398635173698,
+							"digit": 4.0,
+							"sample_count_within_3mm": 1.0,
+							"surface_sample_count": 335.0
+						},
+						{
+							"actual_nearest_handle_vertex_m": 0.00626523374092596,
+							"digit": 5.0,
+							"sample_count_within_3mm": 0.0,
+							"surface_sample_count": 317.0
+						}
+					],
+					"third_visible": true,
+					"wrist_handle_attachment_error_m": 0.000000245756240246919,
+					"wrist_target_error_m": 0.0000000614390600617298
+				}
+			],
+			"tag": "A79",
+			"unique_ownership": true,
+			"walk_distance_m": 2.47250032424927
+		}
+	],
+	"same_source_avatar": "A28 ECO",
+	"screenshots": [
+		{
+			"file": "baseline-grip-outer.png",
+			"motion": "Idle",
+			"pov": "actual native diagnostic"
+		},
+		{
+			"file": "baseline-grip-front.png",
+			"motion": "Idle",
+			"pov": "actual native diagnostic"
+		},
+		{
+			"file": "baseline-grip-rear.png",
+			"motion": "Idle",
+			"pov": "actual native diagnostic"
+		},
+		{
+			"file": "baseline-body.png",
+			"motion": "Idle",
+			"pov": "actual native diagnostic"
+		},
+		{
+			"file": "baseline-first-person.png",
+			"pov": "actual first person"
+		},
+		{
+			"file": "baseline-moving-carry.png",
+			"motion": "Jog",
+			"pov": "actual native diagnostic"
+		},
+		{
+			"file": "baseline-jump-carry.png",
+			"motion": "A77Descend",
+			"pov": "actual native diagnostic"
+		},
+		{
+			"file": "A79-grip-outer.png",
+			"motion": "Idle",
+			"pov": "actual native diagnostic"
+		},
+		{
+			"file": "A79-grip-front.png",
+			"motion": "Idle",
+			"pov": "actual native diagnostic"
+		},
+		{
+			"file": "A79-grip-rear.png",
+			"motion": "Idle",
+			"pov": "actual native diagnostic"
+		},
+		{
+			"file": "A79-body.png",
+			"motion": "Idle",
+			"pov": "actual native diagnostic"
+		},
+		{
+			"file": "A79-first-person.png",
+			"pov": "actual first person"
+		},
+		{
+			"file": "A79-moving-carry.png",
+			"motion": "Jog",
+			"pov": "actual native diagnostic"
+		},
+		{
+			"file": "A79-jump-carry.png",
+			"motion": "A77Descend",
+			"pov": "actual native diagnostic"
+		}
+	],
+	"source_approx_strap_intrusion": {
+		"inside_approx_strap_sample_count": 0.0,
+		"total_hand_mesh_samples": 14530.0
+	},
+	"source_sampled_contact": [
+		{
+			"actual_nearest_handle_vertex_m": 0.00256814918479124,
+			"digit": 1.0,
+			"sample_count_within_3mm": 2.0,
+			"surface_sample_count": 243.0
+		},
+		{
+			"actual_nearest_handle_vertex_m": 0.00210866791703815,
+			"digit": 2.0,
+			"sample_count_within_3mm": 2.0,
+			"surface_sample_count": 336.0
+		},
+		{
+			"actual_nearest_handle_vertex_m": 0.00168925190422467,
+			"digit": 3.0,
+			"sample_count_within_3mm": 1.0,
+			"surface_sample_count": 337.0
+		},
+		{
+			"actual_nearest_handle_vertex_m": 0.00183398635173698,
+			"digit": 4.0,
+			"sample_count_within_3mm": 1.0,
+			"surface_sample_count": 335.0
+		},
+		{
+			"actual_nearest_handle_vertex_m": 0.00626523374092596,
+			"digit": 5.0,
+			"sample_count_within_3mm": 0.0,
+			"surface_sample_count": 317.0
+		}
+	]
+}

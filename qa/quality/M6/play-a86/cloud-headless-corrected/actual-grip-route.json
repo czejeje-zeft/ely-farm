@@ -1,0 +1,191 @@
+{
+	"actual_native": false,
+	"actual_view_key": true,
+	"actual_walk_m": 15.5363576309755,
+	"facade": "A55 unchanged",
+	"fixture_count": 45,
+	"pickup_equip_drop": true,
+	"records": [
+		{
+			"active": true,
+			"blend": 1.0,
+			"finger_target_error_deg": 0.0,
+			"first_handle_attachment_error_m": 0.0,
+			"first_visible": true,
+			"forearm_wrist_angle_deg": 33.1836407994282,
+			"max_wrist_target_error_m": 0.000000266976257989882,
+			"source_fit": [
+				{
+					"actual_nearest_handle_vertex_m": 0.00256814918479124,
+					"digit": 1.0,
+					"sample_count_within_3mm": 2.0,
+					"surface_sample_count": 243.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00210866791703815,
+					"digit": 2.0,
+					"sample_count_within_3mm": 2.0,
+					"surface_sample_count": 336.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00168925190422467,
+					"digit": 3.0,
+					"sample_count_within_3mm": 1.0,
+					"surface_sample_count": 337.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00183398635173698,
+					"digit": 4.0,
+					"sample_count_within_3mm": 1.0,
+					"surface_sample_count": 335.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00626523374092596,
+					"digit": 5.0,
+					"sample_count_within_3mm": 0.0,
+					"surface_sample_count": 317.0
+				}
+			],
+			"tag": "01-water-can-first-person",
+			"third_visible": false,
+			"wrist_handle_attachment_error_m": 0.0,
+			"wrist_target_error_m": 0.000000266976257989882
+		},
+		{
+			"active": true,
+			"blend": 1.0,
+			"finger_target_error_deg": 0.0,
+			"first_handle_attachment_error_m": 0.0,
+			"first_visible": false,
+			"forearm_wrist_angle_deg": 33.183692025847,
+			"max_wrist_target_error_m": 0.000000266976257989882,
+			"source_fit": [
+				{
+					"actual_nearest_handle_vertex_m": 0.00256814918479124,
+					"digit": 1.0,
+					"sample_count_within_3mm": 2.0,
+					"surface_sample_count": 243.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00210866791703815,
+					"digit": 2.0,
+					"sample_count_within_3mm": 2.0,
+					"surface_sample_count": 336.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00168925190422467,
+					"digit": 3.0,
+					"sample_count_within_3mm": 1.0,
+					"surface_sample_count": 337.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00183398635173698,
+					"digit": 4.0,
+					"sample_count_within_3mm": 1.0,
+					"surface_sample_count": 335.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00626523374092596,
+					"digit": 5.0,
+					"sample_count_within_3mm": 0.0,
+					"surface_sample_count": 317.0
+				}
+			],
+			"tag": "02-water-can-third-person",
+			"third_visible": true,
+			"wrist_handle_attachment_error_m": 0.0,
+			"wrist_target_error_m": 0.000000140577270713038
+		},
+		{
+			"active": true,
+			"blend": 1.0,
+			"finger_target_error_deg": 0.0,
+			"first_handle_attachment_error_m": 0.0,
+			"first_visible": false,
+			"forearm_wrist_angle_deg": 33.1836783654686,
+			"max_wrist_target_error_m": 0.000000266976257989882,
+			"source_fit": [
+				{
+					"actual_nearest_handle_vertex_m": 0.00256814918479124,
+					"digit": 1.0,
+					"sample_count_within_3mm": 2.0,
+					"surface_sample_count": 243.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00210866791703815,
+					"digit": 2.0,
+					"sample_count_within_3mm": 2.0,
+					"surface_sample_count": 336.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00168925190422467,
+					"digit": 3.0,
+					"sample_count_within_3mm": 1.0,
+					"surface_sample_count": 337.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00183398635173698,
+					"digit": 4.0,
+					"sample_count_within_3mm": 1.0,
+					"surface_sample_count": 335.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00626523374092596,
+					"digit": 5.0,
+					"sample_count_within_3mm": 0.0,
+					"surface_sample_count": 317.0
+				}
+			],
+			"tag": "03-carried-to-garden",
+			"third_visible": true,
+			"wrist_handle_attachment_error_m": 0.000000119209289550781,
+			"wrist_target_error_m": 0.000000190827975643515
+		},
+		{
+			"active": true,
+			"blend": 1.0,
+			"finger_target_error_deg": 0.0,
+			"first_handle_attachment_error_m": 0.0,
+			"first_visible": true,
+			"forearm_wrist_angle_deg": 33.1837159315091,
+			"max_wrist_target_error_m": 0.000000266976257989882,
+			"source_fit": [
+				{
+					"actual_nearest_handle_vertex_m": 0.00256814918479124,
+					"digit": 1.0,
+					"sample_count_within_3mm": 2.0,
+					"surface_sample_count": 243.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00210866791703815,
+					"digit": 2.0,
+					"sample_count_within_3mm": 2.0,
+					"surface_sample_count": 336.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00168925190422467,
+					"digit": 3.0,
+					"sample_count_within_3mm": 1.0,
+					"surface_sample_count": 337.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00183398635173698,
+					"digit": 4.0,
+					"sample_count_within_3mm": 1.0,
+					"surface_sample_count": 335.0
+				},
+				{
+					"actual_nearest_handle_vertex_m": 0.00626523374092596,
+					"digit": 5.0,
+					"sample_count_within_3mm": 0.0,
+					"surface_sample_count": 317.0
+				}
+			],
+			"tag": "04-first-person-return",
+			"third_visible": false,
+			"wrist_handle_attachment_error_m": 0.00000762939453125,
+			"wrist_target_error_m": 0.0000000298023223876953
+		}
+	],
+	"water_can_only": true
+}

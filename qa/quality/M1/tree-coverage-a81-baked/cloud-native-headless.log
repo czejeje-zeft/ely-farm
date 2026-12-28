@@ -1,0 +1,9 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+eco island_tree_01 index/uv/norm equal true true true vertex counts 12577/12577 index counts 66000/66000
+eco island_tree_01_leaves index/uv/norm equal false false false vertex counts 151940/151940 index counts 227910/227910
+eco island_tree_01_branches index/uv/norm equal true true true vertex counts 32692/32692 index counts 98628/98628
+mid island_tree_01 index/uv/norm equal true true true vertex counts 4154/4154 index counts 18600/18600
+mid island_tree_01_leaves index/uv/norm equal false false false vertex counts 114832/114832 index counts 172248/172248
+mid island_tree_01_branches index/uv/norm equal true true true vertex counts 8840/8840 index counts 24672/24672
+A83_HEADLESS_ASSETS_PASS [{ "mode": "eco", "triangles": 130846, "leaf_area_ratio": 1.46163180157521, "original_nonleaf_surfaces": ["island_tree_01", "island_tree_01_branches"], "same_textures_alpha_and_nonleaf_geometry": true, "leaf_binary_exact_except_positions": true, "leaf_import_order_may_differ": true }, { "mode": "mid", "triangles": 71840, "leaf_area_ratio": 1.61535301875473, "original_nonleaf_surfaces": ["island_tree_01", "island_tree_01_branches"], "same_textures_alpha_and_nonleaf_geometry": true, "leaf_binary_exact_except_positions": true, "leaf_import_order_may_differ": true }]

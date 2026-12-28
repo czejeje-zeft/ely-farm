@@ -1,0 +1,429 @@
+{
+	"a55_unchanged": true,
+	"actual_native": true,
+	"animals_alive": true,
+	"canonical_target": 40,
+	"fish_alive": true,
+	"fixed_scale": 0.800000011920929,
+	"movement": [
+		{
+			"end": "(-23.0, 0.040839, 41.99496)",
+			"frames": 159,
+			"input": "back",
+			"lod_events": [
+				{
+					"distance_m": 6.20610809326172,
+					"frame_ms": 16.704,
+					"mode": "eco",
+					"position": "(-23.0, 0.038378, 60.79389)"
+				},
+				{
+					"distance_m": 10.2150230407715,
+					"frame_ms": 40.161,
+					"mode": "mid",
+					"position": "(-23.0, 0.040826, 56.78498)"
+				},
+				{
+					"distance_m": 25.0050392150879,
+					"frame_ms": 18.399,
+					"mode": "card",
+					"position": "(-23.0, 0.040839, 41.99496)"
+				}
+			],
+			"lod_sequence": [
+				"eco",
+				"mid",
+				"card"
+			],
+			"median_frame_ms": 24.19,
+			"p95_frame_ms": 86.149,
+			"reached": true,
+			"start": "(-23.0, 0.040391, 60.8)",
+			"switches": [
+				{
+					"candidate": 40,
+					"elapsed_ms": 0.034,
+					"event": "remove",
+					"mode": "eco",
+					"source": "island_tree_01"
+				},
+				{
+					"candidate": 40,
+					"elapsed_ms": 0.167,
+					"event": "add",
+					"mode": "mid",
+					"source": "island_tree_01"
+				},
+				{
+					"candidate": 40,
+					"elapsed_ms": 0.047,
+					"event": "remove",
+					"mode": "mid",
+					"source": "island_tree_01"
+				}
+			],
+			"travel_m": 18.8050422668457,
+			"worst_frame_ms": 98.027
+		},
+		{
+			"end": "(-23.0, 0.04084, 61.25338)",
+			"frames": 170,
+			"input": "forward",
+			"lod_events": [
+				{
+					"distance_m": 24.9867057800293,
+					"frame_ms": 31.574,
+					"mode": "card",
+					"position": "(-23.0, 0.038435, 42.01329)"
+				},
+				{
+					"distance_m": 21.6133651733398,
+					"frame_ms": 17.61,
+					"mode": "mid",
+					"position": "(-23.0, 0.038078, 45.38663)"
+				},
+				{
+					"distance_m": 6.53995895385742,
+					"frame_ms": 19.543,
+					"mode": "eco",
+					"position": "(-23.0, 0.04084, 60.46004)"
+				}
+			],
+			"lod_sequence": [
+				"card",
+				"mid",
+				"eco"
+			],
+			"median_frame_ms": 26.92,
+			"p95_frame_ms": 76.653,
+			"reached": true,
+			"start": "(-23.0, 0.040839, 41.99496)",
+			"switches": [
+				{
+					"candidate": 40,
+					"elapsed_ms": 0.144,
+					"event": "add",
+					"mode": "mid",
+					"source": "island_tree_01"
+				},
+				{
+					"candidate": 41,
+					"elapsed_ms": 0.172,
+					"event": "add",
+					"mode": "mid",
+					"source": "island_tree_02"
+				},
+				{
+					"candidate": 40,
+					"elapsed_ms": 0.046,
+					"event": "remove",
+					"mode": "mid",
+					"source": "island_tree_01"
+				},
+				{
+					"candidate": 41,
+					"elapsed_ms": 0.014,
+					"event": "remove",
+					"mode": "mid",
+					"source": "island_tree_02"
+				},
+				{
+					"candidate": 40,
+					"elapsed_ms": 0.166,
+					"event": "add",
+					"mode": "eco",
+					"source": "island_tree_01"
+				}
+			],
+			"travel_m": 19.2584228515625,
+			"worst_frame_ms": 90.887
+		}
+	],
+	"samples": [
+		{
+			"camera_position": "(-23.0, 1.720136, 50.0)",
+			"file": "corridor-tree-mid-a83-baked.png",
+			"median_draw_calls": 299,
+			"median_fps": 29.9499835275091,
+			"median_primitives": 228496,
+			"median_process_ms": 24.939,
+			"orientation": "[X: (-1.0, 0.0, -0.0), Y: (0.0, 0.987997, -0.154476), Z: (0.0, -0.154476, -0.987997)]",
+			"p95_frame_ms": 35.996,
+			"scale": 0.800000011920929,
+			"site": "corridor-tree-mid",
+			"variant": "a83-baked",
+			"vegetation": {
+				"actual_shadow_triangles": 0,
+				"all_exact_tree_sites": 1130,
+				"baked_source_only": true,
+				"canonical_source_tree_sites": 43,
+				"canonical_tree_records": 43,
+				"decorative_plants_unchanged": true,
+				"legacy_tree_sites": 1130,
+				"near_actual_trees": 1,
+				"near_actual_triangles": 71840,
+				"new_card_batches": 22,
+				"new_card_triangles": 4434,
+				"old_card_triangles": 4520,
+				"prewarm_ms": 309.779,
+				"prewarmed_packed_scenes": 4,
+				"retained_legacy_background_sites": 1087,
+				"runtime_mesh_edits": 0,
+				"source": "Poly Haven CC0 island_tree_01 and island_tree_02 generic canopy; no claim of specific farm species",
+				"switches": [
+					{
+						"candidate": 9,
+						"elapsed_ms": 0.201,
+						"event": "add",
+						"mode": "mid",
+						"source": "island_tree_02"
+					},
+					{
+						"candidate": 8,
+						"elapsed_ms": 0.139,
+						"event": "add",
+						"mode": "mid",
+						"source": "island_tree_01"
+					},
+					{
+						"candidate": 9,
+						"elapsed_ms": 0.745,
+						"event": "remove",
+						"mode": "mid",
+						"source": "island_tree_02"
+					},
+					{
+						"candidate": 8,
+						"elapsed_ms": 0.023,
+						"event": "remove",
+						"mode": "mid",
+						"source": "island_tree_01"
+					},
+					{
+						"candidate": 40,
+						"elapsed_ms": 7.087,
+						"event": "add",
+						"mode": "mid",
+						"source": "island_tree_01"
+					}
+				]
+			}
+		},
+		{
+			"camera_position": "(-23.0, 1.720391, 59.89999)",
+			"file": "corridor-tree-close-a83-baked.png",
+			"median_draw_calls": 258,
+			"median_fps": 29.8178131615827,
+			"median_primitives": 379619,
+			"median_process_ms": 8.676,
+			"orientation": "[X: (-1.0, 0.0, -0.0), Y: (0.0, 0.936524, -0.350603), Z: (0.0, -0.350603, -0.936524)]",
+			"p95_frame_ms": 35.591,
+			"scale": 0.800000011920929,
+			"site": "corridor-tree-close",
+			"variant": "a83-baked",
+			"vegetation": {
+				"actual_shadow_triangles": 0,
+				"all_exact_tree_sites": 1130,
+				"baked_source_only": true,
+				"canonical_source_tree_sites": 43,
+				"canonical_tree_records": 43,
+				"decorative_plants_unchanged": true,
+				"legacy_tree_sites": 1130,
+				"near_actual_trees": 2,
+				"near_actual_triangles": 125743,
+				"new_card_batches": 22,
+				"new_card_triangles": 4434,
+				"old_card_triangles": 4520,
+				"prewarm_ms": 309.779,
+				"prewarmed_packed_scenes": 4,
+				"retained_legacy_background_sites": 1087,
+				"runtime_mesh_edits": 0,
+				"source": "Poly Haven CC0 island_tree_01 and island_tree_02 generic canopy; no claim of specific farm species",
+				"switches": [
+					{
+						"candidate": 9,
+						"elapsed_ms": 0.201,
+						"event": "add",
+						"mode": "mid",
+						"source": "island_tree_02"
+					},
+					{
+						"candidate": 8,
+						"elapsed_ms": 0.139,
+						"event": "add",
+						"mode": "mid",
+						"source": "island_tree_01"
+					},
+					{
+						"candidate": 9,
+						"elapsed_ms": 0.745,
+						"event": "remove",
+						"mode": "mid",
+						"source": "island_tree_02"
+					},
+					{
+						"candidate": 8,
+						"elapsed_ms": 0.023,
+						"event": "remove",
+						"mode": "mid",
+						"source": "island_tree_01"
+					},
+					{
+						"candidate": 40,
+						"elapsed_ms": 7.087,
+						"event": "add",
+						"mode": "mid",
+						"source": "island_tree_01"
+					},
+					{
+						"candidate": 41,
+						"elapsed_ms": 0.162,
+						"event": "add",
+						"mode": "mid",
+						"source": "island_tree_02"
+					}
+				]
+			}
+		}
+	],
+	"vegetation": {
+		"actual_shadow_triangles": 0,
+		"all_exact_tree_sites": 1130,
+		"baked_source_only": true,
+		"canonical_source_tree_sites": 43,
+		"canonical_tree_records": 43,
+		"decorative_plants_unchanged": true,
+		"legacy_tree_sites": 1130,
+		"near_actual_trees": 1,
+		"near_actual_triangles": 130846,
+		"new_card_batches": 22,
+		"new_card_triangles": 4434,
+		"old_card_triangles": 4520,
+		"prewarm_ms": 309.779,
+		"prewarmed_packed_scenes": 4,
+		"retained_legacy_background_sites": 1087,
+		"runtime_mesh_edits": 0,
+		"source": "Poly Haven CC0 island_tree_01 and island_tree_02 generic canopy; no claim of specific farm species",
+		"switches": [
+			{
+				"candidate": 9,
+				"elapsed_ms": 0.201,
+				"event": "add",
+				"mode": "mid",
+				"source": "island_tree_02"
+			},
+			{
+				"candidate": 8,
+				"elapsed_ms": 0.139,
+				"event": "add",
+				"mode": "mid",
+				"source": "island_tree_01"
+			},
+			{
+				"candidate": 9,
+				"elapsed_ms": 0.745,
+				"event": "remove",
+				"mode": "mid",
+				"source": "island_tree_02"
+			},
+			{
+				"candidate": 8,
+				"elapsed_ms": 0.023,
+				"event": "remove",
+				"mode": "mid",
+				"source": "island_tree_01"
+			},
+			{
+				"candidate": 40,
+				"elapsed_ms": 7.087,
+				"event": "add",
+				"mode": "mid",
+				"source": "island_tree_01"
+			},
+			{
+				"candidate": 41,
+				"elapsed_ms": 0.162,
+				"event": "add",
+				"mode": "mid",
+				"source": "island_tree_02"
+			},
+			{
+				"candidate": 40,
+				"elapsed_ms": 0.045,
+				"event": "remove",
+				"mode": "mid",
+				"source": "island_tree_01"
+			},
+			{
+				"candidate": 41,
+				"elapsed_ms": 0.012,
+				"event": "remove",
+				"mode": "mid",
+				"source": "island_tree_02"
+			},
+			{
+				"candidate": 40,
+				"elapsed_ms": 3.316,
+				"event": "add",
+				"mode": "eco",
+				"source": "island_tree_01"
+			},
+			{
+				"candidate": 40,
+				"elapsed_ms": 0.034,
+				"event": "remove",
+				"mode": "eco",
+				"source": "island_tree_01"
+			},
+			{
+				"candidate": 40,
+				"elapsed_ms": 0.167,
+				"event": "add",
+				"mode": "mid",
+				"source": "island_tree_01"
+			},
+			{
+				"candidate": 40,
+				"elapsed_ms": 0.047,
+				"event": "remove",
+				"mode": "mid",
+				"source": "island_tree_01"
+			},
+			{
+				"candidate": 40,
+				"elapsed_ms": 0.144,
+				"event": "add",
+				"mode": "mid",
+				"source": "island_tree_01"
+			},
+			{
+				"candidate": 41,
+				"elapsed_ms": 0.172,
+				"event": "add",
+				"mode": "mid",
+				"source": "island_tree_02"
+			},
+			{
+				"candidate": 40,
+				"elapsed_ms": 0.046,
+				"event": "remove",
+				"mode": "mid",
+				"source": "island_tree_01"
+			},
+			{
+				"candidate": 41,
+				"elapsed_ms": 0.014,
+				"event": "remove",
+				"mode": "mid",
+				"source": "island_tree_02"
+			},
+			{
+				"candidate": 40,
+				"elapsed_ms": 0.166,
+				"event": "add",
+				"mode": "eco",
+				"source": "island_tree_01"
+			}
+		]
+	}
+}
