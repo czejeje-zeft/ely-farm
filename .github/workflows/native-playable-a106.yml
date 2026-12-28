@@ -1,0 +1,155 @@
+name: A106 lean native estate candidate (manual QA only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Official Godot 4.8 and export templates
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot" "$HOME/.local/share/godot/export_templates/4.8.stable"
+          cd "$RUNNER_TEMP/godot"
+          release=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
+          curl -fL --retry 2 "$release/Godot_v4.8-stable_linux.x86_64.zip" -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+          curl -fL --retry 2 "$release/Godot_v4.8-stable_export_templates.tpz" -o templates.tpz
+          echo 'b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78  templates.tpz' | sha256sum -c
+          unzip -j templates.tpz 'templates/version.txt' 'templates/windows_debug_x86_64.exe' 'templates/android_debug.apk' -d "$HOME/.local/share/godot/export_templates/4.8.stable"
+      - name: Verify committed source and materialize full native source assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tools/prepare-playable-a106-lean.py --source native --tracked-preflight
+          python -m pip install Pillow
+          python tools/stage-native-assets.py
+          godot=Godot_v4.8-stable_linux.x86_64
+          "$godot" --headless --path native --editor --import --quit
+          python tools/stage-native-assets.py
+          "$godot" --headless --path native --editor --import --quit
+          python tools/prepare-playable-a106-lean.py --source native --check-only
+      - name: Stage exact A106 lean runtime and verify native resource load
+        shell: bash
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/a106-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          python tools/prepare-playable-a106-lean.py --source native --target "$stage"
+          "$godot" --headless --path "$stage" --editor --import --quit
+          python tools/prepare-playable-a106-lean.py --source native --target "$stage" --tune-imports
+          "$godot" --headless --path "$stage" --editor --import --quit
+          python tools/prepare-playable-a106-lean.py --source native --target "$stage" --verify-import-policy
+          # QA-only raw JPEG decoding intentionally warns about export; only
+          # the exact known 11 source-path warnings can pass the validator.
+          cp native/test_house_mip_import_a103.gd "$stage/"
+          timeout 180 "$godot" --headless --path "$stage" --script res://test_house_mip_import_a103.gd --quit-after 4000 2>&1 | tee "$RUNNER_TEMP/a106-mip-parity.txt"
+          python tools/validate-a106-mip-parity.py "$RUNNER_TEMP/a106-mip-parity.txt" tools/a106-lean-resource-manifest.json | tee "$RUNNER_TEMP/a106-mip-strict.txt"
+          rm -f "$stage/test_house_mip_import_a103.gd" "$stage/test_house_mip_import_a103.gd.uid"
+          strict() {
+            local log="$1" marker="$2"; shift 2
+            timeout 480 "$godot" --headless --path "$stage" "$@" 2>&1 | tee "$log"
+            grep -Fq "$marker" "$log"
+            if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$log"; then exit 1; fi
+          }
+          expected="A106_LEAN_RESOURCES_OK $(python -c 'import json;print(len(json.load(open("tools/a106-lean-resource-manifest.json"))["assets"]))')"
+          strict "$RUNNER_TEMP/a106-assets.txt" "$expected" --script res://lean_check_a106.gd --quit-after 8000
+          # Bare startup verifies actual project.godot menu. New/Continue tests
+          # below use actual world QA wrapper, not a claim about physical Android.
+          timeout 120 "$godot" --headless --path "$stage" --quit-after 120 2>&1 | tee "$RUNNER_TEMP/a106-startup.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a106-startup.txt"; then exit 1; fi
+          cp native/estate_integrated_r4_a105_qa.gd native/estate_integrated_r4_a105_qa.tscn native/estate_integrated_r4_s6_a106_qa.gd native/estate_integrated_r4_s6_a106_qa.tscn "$stage/"
+          "$godot" --headless --path "$stage" --editor --import --quit
+          # A105 regression verifies real shared meal/needs route and restores its
+          # isolated save before the separate A106 S6 utility/world regression.
+          export XDG_DATA_HOME="$RUNNER_TEMP/a106-a105-qa-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a106-a105-qa-config"
+          strict "$RUNNER_TEMP/a106-a105-regression-new.txt" 'A105_ACTUAL_COMBINED_FUNCTIONAL_PASS' --fixed-fps 60 res://estate_integrated_r4_a105_qa.tscn --quit-after 24000 -- --a105-combined-qa
+          strict "$RUNNER_TEMP/a106-a105-regression-resume.txt" 'A105_ACTUAL_COMBINED_CONTINUE_PASS' --fixed-fps 60 res://estate_integrated_r4_a105_qa.tscn --quit-after 24000 -- --a105-combined-qa --a105-resume-qa
+          export XDG_DATA_HOME="$RUNNER_TEMP/a106-qa-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a106-qa-config"
+          strict "$RUNNER_TEMP/a106-lean-new.txt" 'A106_S6_ACTUAL_NEW_PASS' --fixed-fps 60 res://estate_integrated_r4_s6_a106_qa.tscn --quit-after 24000 -- --a106-s6-qa
+          strict "$RUNNER_TEMP/a106-lean-resume.txt" 'A106_S6_ACTUAL_CONTINUE_PASS' --fixed-fps 60 res://estate_integrated_r4_s6_a106_qa.tscn --quit-after 24000 -- --a106-s6-qa --a106-s6-resume-qa
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          rm -f "$stage/estate_integrated_r4_a105_qa.gd" "$stage/estate_integrated_r4_a105_qa.gd.uid" "$stage/estate_integrated_r4_a105_qa.tscn" "$stage/estate_integrated_r4_s6_a106_qa.gd" "$stage/estate_integrated_r4_s6_a106_qa.gd.uid" "$stage/estate_integrated_r4_s6_a106_qa.tscn"
+          mkdir -p candidate-build/windows candidate-build/android
+          # Evidence and exact provenance shared by Windows/Android artifacts.
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          p=pathlib.Path("tools/a106-lean-resource-manifest.json")
+          m=json.loads(p.read_text())
+          source_bytes=sum((pathlib.Path("native")/x).stat().st_size for x in set(sum((m[k] for k in ("assets","scripts","shaders","data","scenes")),[])+["project.godot","export_presets.cfg"]))
+          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True}
+          for kind in ("windows","android"):
+              (pathlib.Path("candidate-build")/kind/"BUILD-PROVENANCE.json").write_text(json.dumps(stamp,indent=2)+"\n")
+          PY
+          for f in a106-assets.txt a106-startup.txt a106-lean-new.txt a106-lean-resume.txt a106-a105-regression-new.txt a106-a105-regression-resume.txt a106-mip-parity.txt a106-mip-strict.txt; do
+            cp "$RUNNER_TEMP/$f" candidate-build/windows/
+            cp "$RUNNER_TEMP/$f" candidate-build/android/
+          done
+          "$godot" --headless --path "$stage" --export-debug Windows "$PWD/candidate-build/windows/ElyFarm-Estate-A106.exe"
+          test -s candidate-build/windows/ElyFarm-Estate-A106.exe
+          sha256sum candidate-build/windows/ElyFarm-Estate-A106.exe > candidate-build/windows/SHA256SUMS.txt
+          du -h candidate-build/windows/ElyFarm-Estate-A106.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-Estate-A106-Windows-test
+          path: candidate-build/windows/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Prepare Android SDK and debug signing
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdk="$ANDROID_HOME"
+          test -d "$sdk"
+          sdkmanager_bin="$(command -v sdkmanager || true)"
+          if [ -z "$sdkmanager_bin" ]; then
+            sdkmanager_bin="$(find "$sdk/cmdline-tools" -type f -name sdkmanager -print 2>/dev/null | sort -V | tail -1 || true)"
+          fi
+          if [ -x "$sdk/build-tools/36.1.0/apksigner" ] && [ -d "$sdk/platforms/android-36" ]; then
+            echo "Required Android SDK already installed."
+          else
+            test -n "$sdkmanager_bin" && test -x "$sdkmanager_bin"
+            "$sdkmanager_bin" --install "platform-tools" "build-tools;36.1.0" "platforms;android-36" </dev/null
+          fi
+          mkdir -p "$HOME/.config/godot"
+          cat > "$HOME/.config/godot/editor_settings-4.8.tres" <<EOF
+          [gd_resource type="EditorSettings" format=3]
+          [resource]
+          export/android/java_sdk_path = "$JAVA_HOME"
+          export/android/android_sdk_path = "$sdk"
+          EOF
+          keytool -genkeypair -keystore "$RUNNER_TEMP/elyfarm-test.keystore" -storepass android -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 30 -dname "CN=Ely Farm Debug, O=Local Test"
+          echo "GODOT_ANDROID_KEYSTORE_DEBUG_PATH=$RUNNER_TEMP/elyfarm-test.keystore" >> "$GITHUB_ENV"
+          echo "GODOT_ANDROID_KEYSTORE_DEBUG_USER=androiddebugkey" >> "$GITHUB_ENV"
+          echo "GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD=android" >> "$GITHUB_ENV"
+      - name: Export and verify lean standalone Android APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          Godot_v4.8-stable_linux.x86_64 --headless --path "$RUNNER_TEMP/a106-native" --export-debug Android "$PWD/candidate-build/android/ElyFarm-Estate-A106.apk"
+          test -s candidate-build/android/ElyFarm-Estate-A106.apk
+          "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --verbose candidate-build/android/ElyFarm-Estate-A106.apk
+          "$ANDROID_HOME/build-tools/36.1.0/aapt" dump badging candidate-build/android/ElyFarm-Estate-A106.apk | tee "$RUNNER_TEMP/a106-package.txt"
+          grep -q "package: name='id.elyfarm.estate.a106'" "$RUNNER_TEMP/a106-package.txt"
+          unzip -l candidate-build/android/ElyFarm-Estate-A106.apk | grep 'lib/arm64-v8a/libgodot_android.so'
+          sha256sum candidate-build/android/ElyFarm-Estate-A106.apk > candidate-build/android/SHA256SUMS.txt
+          du -h candidate-build/android/ElyFarm-Estate-A106.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-Estate-A106-Android-test
+          path: candidate-build/android/
+          if-no-files-found: error
+          retention-days: 7
