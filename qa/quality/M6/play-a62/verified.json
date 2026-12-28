@@ -1,0 +1,9 @@
+{
+  "actual_native_new": "A62_PLAYABLE_ROUTE_PASS garden 16.8334977854975 road 9.89601773722097",
+  "actual_native_continue": "A62_PLAYABLE_CONTINUE_PASS 10:24",
+  "headless_new": "A62_PLAYABLE_ROUTE_PASS garden 16.8331074388698 road 9.89601773722097",
+  "headless_continue": "A62_PLAYABLE_CONTINUE_PASS 10:18",
+  "script_errors": false,
+  "facade": "A55 exact owner requested design, no A56 cladding",
+  "physical_android": false
+}

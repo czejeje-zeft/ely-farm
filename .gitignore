@@ -206,3 +206,8 @@ qa/quality/M6/facade-a61/**/*.png
 qa/quality/M6/facade-a61/*-local.txt
 qa/quality/M6/play-a61/**/*.png
 qa/quality/M6/play-a61/*-local.txt
+
+qa/quality/M6/performance-a62/**/*.png
+qa/quality/M6/performance-a62/*-local.txt
+qa/quality/M6/play-a62/**/*.png
+qa/quality/M6/play-a62/*-local.txt

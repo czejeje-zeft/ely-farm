@@ -1,0 +1,32 @@
+{
+  "verified_same_eco_renderer_resolution_scale": 0.8,
+  "actual_native_samples": 16,
+  "results_fps": {
+    "courtyard eco-baseline-day": 16.35,
+    "courtyard eco-baseline-night": 14.49,
+    "path-close eco-baseline-day": 18.87,
+    "path-close eco-baseline-night": 16.59,
+    "living-room eco-baseline-day": 21.13,
+    "living-room eco-baseline-night": 20.33,
+    "garage eco-baseline-day": 19.68,
+    "garage eco-baseline-night": 22.14,
+    "courtyard eco-optimized-day": 24.7,
+    "courtyard eco-optimized-night": 23.61,
+    "path-close eco-optimized-day": 25.39,
+    "path-close eco-optimized-night": 21.0,
+    "living-room eco-optimized-day": 29.92,
+    "living-room eco-optimized-night": 30.81,
+    "garage eco-optimized-day": 33.37,
+    "garage eco-optimized-night": 29.22
+  },
+  "exact_fixture_batch": {
+    "merged_surfaces": 81,
+    "merged_triangles": 41784,
+    "original_mesh_instances": 121,
+    "original_surfaces": 121,
+    "original_triangles": 41784,
+    "unbatched_rejected": 0
+  },
+  "review": "Day redundant lamps off when daylight, night fixtures remain. No exterior facade changes. Auxiliary illumination fades with distance; 16m near shadow range. Stationary visual benchmark with actors frozen, not live game FPS. Actual gameplay passed separately.",
+  "physical_android": false
+}

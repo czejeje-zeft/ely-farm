@@ -10,6 +10,7 @@ var legacy:Array[OmniLight3D]=[]
 var fixture_count:int=0
 var timer:float=0.
 var shadow_budget:int=3
+var optimized_mode:bool=false
 var dark_trim:StandardMaterial3D
 var metal_trim:StandardMaterial3D
 var shade:StandardMaterial3D
@@ -71,13 +72,13 @@ func local_holder(id:String,pos:Vector3)->Node3D:
 func spot_at(holder:Node3D,pos:Vector3,dir:Vector3,col:Color,power:float,reach:float,group:String,mat:Material=null,shadow:bool=true)->void:
  var l:=SpotLight3D.new();l.position=pos;l.light_color=col;l.light_energy=0.;l.spot_range=reach;l.spot_angle=58. if group!="daylight" else 63.;l.spot_attenuation=.8;l.spot_angle_attenuation=.72;l.shadow_enabled=false;l.shadow_blur=1.7;l.light_specular=.45;holder.add_child(l);l.look_at(l.global_position+dir,Vector3.FORWARD if absf(dir.normalized().dot(Vector3.UP))>.94 else Vector3.UP)
  entries.append({"light":l,"power":power,"group":group,"material":mat,"shadow":shadow})
-func omni_at(holder:Node3D,pos:Vector3,col:Color,power:float,reach:float,group:String,mat:Material=null)->void:
- var l:=OmniLight3D.new();l.position=pos;l.light_color=col;l.light_energy=0.;l.omni_range=reach;l.omni_attenuation=1.5;l.light_specular=.35;l.shadow_enabled=false;holder.add_child(l);entries.append({"light":l,"power":power,"group":group,"material":mat,"shadow":false})
+func omni_at(holder:Node3D,pos:Vector3,col:Color,power:float,reach:float,group:String,mat:Material=null,aux:bool=false)->void:
+ var l:=OmniLight3D.new();l.position=pos;l.light_color=col;l.light_energy=0.;l.omni_range=reach;l.omni_attenuation=1.5;l.light_specular=.35;l.shadow_enabled=false;holder.add_child(l);entries.append({"light":l,"power":power,"group":group,"material":mat,"shadow":false,"aux":aux})
 func ceiling(id:String,pos:Vector3,col:Color,power:float,reach:float,group:String)->void:
- var n:=local_holder(id,pos);var m:=fixture_material(col);cylinder_at(n,Vector3.ZERO,.115,.125,.036,dark_trim);cylinder_at(n,Vector3(0,-.026,0),.105,.105,.022,m);cylinder_at(n,Vector3(0,-.018,0),.122,.122,.012,metal_trim);fixture_count+=1;spot_at(n,Vector3(0,-.055,0),Vector3.DOWN,col,power,reach,group,m);omni_at(n,Vector3(0,-.07,0),col,power*.34,reach*.82,group)
+ var n:=local_holder(id,pos);var m:=fixture_material(col);cylinder_at(n,Vector3.ZERO,.115,.125,.036,dark_trim);cylinder_at(n,Vector3(0,-.026,0),.105,.105,.022,m);cylinder_at(n,Vector3(0,-.018,0),.122,.122,.012,metal_trim);fixture_count+=1;spot_at(n,Vector3(0,-.055,0),Vector3.DOWN,col,power,reach,group,m);omni_at(n,Vector3(0,-.07,0),col,power*.34,reach*.82,group,null,true)
 func pendant(id:String,pos:Vector3,col:Color,power:float,reach:float)->void:
  # Existing actual pendant source mesh is retained; add actual emitting bulb.
- var n:=local_holder(id,pos);var m:=fixture_material(col);cylinder_at(n,Vector3(0,.025,0),.075,.075,.035,m);fixture_count+=1;spot_at(n,Vector3(0,-.055,0),Vector3.DOWN,col,power,reach,"pendant",m);omni_at(n,Vector3(0,-.08,0),col,power*.30,reach*.80,"pendant")
+ var n:=local_holder(id,pos);var m:=fixture_material(col);cylinder_at(n,Vector3(0,.025,0),.075,.075,.035,m);fixture_count+=1;spot_at(n,Vector3(0,-.055,0),Vector3.DOWN,col,power,reach,"pendant",m);omni_at(n,Vector3(0,-.08,0),col,power*.30,reach*.80,"pendant",null,true)
 func practical(id:String,pos:Vector3,col:Color,power:float,reach:float,group:String)->void:
  var n:=local_holder(id,pos);var m:=fixture_material(col);var bulb:=SphereMesh.new();bulb.radius=.035;bulb.height=.07;bulb.material=m;var mi:=MeshInstance3D.new();mi.mesh=bulb;n.add_child(mi);fixture_count+=1;omni_at(n,Vector3.ZERO,col,power,reach,group,m)
 func daylight_window(pos:Vector3,dir:Vector3,col:Color,power:float)->void:
@@ -97,7 +98,13 @@ func apply(s:Dictionary)->void:
    "outside","service":factor=night
    "bedside":factor=night*.70
    _:factor=.14+.86*night
-  var d:float=cam.global_position.distance_to(l.global_position) if cam else 0.;var fade:float=1.-smoothstep(26.,38.,d) if e.group!="service" else 1.-smoothstep(30.,45.,d)
+  var d:float=cam.global_position.distance_to(l.global_position) if cam else 0.
+  if optimized_mode and e.group not in ["daylight","outside","service","bedside"]:
+   # Turn off redundant artificial lamps in full daylight; retain task light inside.
+   var task:float=.11 if e.group in ["food","work","office"] and cam and home.inside_at(cam.global_position) else 0.
+   factor=maxf(night,task)
+  if optimized_mode and bool(e.get("aux",false)):factor*=1.-smoothstep(12.,24.,d)
+  var fade:float=1.-smoothstep(26.,38.,d) if e.group!="service" else 1.-smoothstep(30.,45.,d)
   l.light_energy=float(e.power)*factor*fade;l.visible=factor>.025 and fade>.005;
   if e.shadow and l.visible and l.light_energy>.12 and d<18.:rank.append({"light":l,"score":d/l.light_energy})
   if e.material is StandardMaterial3D:e.material.emission_energy_multiplier=factor*2.0

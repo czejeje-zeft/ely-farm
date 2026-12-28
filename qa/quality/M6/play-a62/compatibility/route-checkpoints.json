@@ -1,0 +1,117 @@
+{
+	"actual_travel_m": 26.7295155227184,
+	"route": [
+		{
+			"actual_input_frames": 134,
+			"actual_plan": [
+				125.883743286133,
+				41.0598297119141
+			],
+			"actual_travel_m": 3.18146223621443,
+			"error_m": 0.0619993917644024,
+			"label": "actual stone path",
+			"target_plan": [
+				125.900001525879,
+				41.0
+			]
+		},
+		{
+			"actual_input_frames": 142,
+			"actual_plan": [
+				125.365081787109,
+				37.7651901245117
+			],
+			"actual_travel_m": 3.34600735735148,
+			"error_m": 0.0669152960181236,
+			"label": "actual slab edges to porch",
+			"target_plan": [
+				125.349998474121,
+				37.6999969482422
+			]
+		},
+		{
+			"actual_input_frames": 65,
+			"actual_plan": [
+				125.351005554199,
+				36.2167129516602
+			],
+			"actual_travel_m": 1.51950005907565,
+			"error_m": 0.0767201706767082,
+			"label": "actual deck",
+			"target_plan": [
+				125.349998474121,
+				36.1399993896484
+			]
+		},
+		{
+			"actual_input_frames": 85,
+			"actual_plan": [
+				125.350044250488,
+				34.1625595092773
+			],
+			"actual_travel_m": 2.0183192291297,
+			"error_m": 0.0625610500574112,
+			"label": "actual interior",
+			"target_plan": [
+				125.349998474121,
+				34.0999984741211
+			]
+		},
+		{
+			"actual_input_frames": 79,
+			"actual_plan": [
+				125.350044250488,
+				36.0716705322266
+			],
+			"actual_travel_m": 1.8732835855335,
+			"error_m": 0.0683288723230362,
+			"label": "actual exit",
+			"target_plan": [
+				125.349998474121,
+				36.1399993896484
+			]
+		},
+		{
+			"actual_input_frames": 65,
+			"actual_plan": [
+				125.35001373291,
+				37.6435852050781
+			],
+			"actual_travel_m": 1.53951200470328,
+			"error_m": 0.0564117468893528,
+			"label": "actual ramp down",
+			"target_plan": [
+				125.349998474121,
+				37.6999969482422
+			]
+		},
+		{
+			"actual_input_frames": 141,
+			"actual_plan": [
+				125.885696411133,
+				40.9448394775391
+			],
+			"actual_travel_m": 3.35541331348941,
+			"error_m": 0.056985255330801,
+			"label": "actual slate path return",
+			"target_plan": [
+				125.900001525879,
+				41.0
+			]
+		},
+		{
+			"actual_input_frames": 411,
+			"actual_plan": [
+				129.931304931641,
+				123.000047683716
+			],
+			"actual_travel_m": 9.89601773722097,
+			"error_m": 0.0686950832605362,
+			"label": "actual road 10m traversal",
+			"target_plan": [
+				130.0,
+				123.0
+			]
+		}
+	]
+}
