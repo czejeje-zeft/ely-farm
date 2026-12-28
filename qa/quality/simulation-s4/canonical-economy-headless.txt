@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+S4_CANONICAL_ECONOMY_ACTUAL_PASS { "catalog_items": 53, "crop_types": 11, "finite_opening_market": true, "initial_farm_stock_zero": true, "seeds_not_saleable": true, "sale_cash": 5000, "dry_mass_preserved": true, "saved_transaction_replay_denied": true, "prices_gameplay_calibration": true }

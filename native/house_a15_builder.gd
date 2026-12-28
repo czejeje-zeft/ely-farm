@@ -160,11 +160,12 @@ func window_frame(w:Dictionary,o:Dictionary)->void:
 	visual_box(root,Vector3(width+.12,.055,.27),Vector3(0,-.025,0),mats["stone"],.005)
 
 func model_bounds(node:Node3D)->AABB:
+	var local:=interior.global_transform.affine_inverse()
 	var first:=true;var result:=AABB()
 	if node is MeshInstance3D:
-		result=(node as MeshInstance3D).global_transform*(node as MeshInstance3D).get_aabb();first=false
+		result=(local*(node as MeshInstance3D).global_transform)*(node as MeshInstance3D).get_aabb();first=false
 	for n in node.find_children("*","MeshInstance3D",true,false):
-		var mi:=n as MeshInstance3D;var bb:AABB=mi.global_transform*mi.get_aabb();result=bb if first else result.merge(bb);first=false
+		var mi:=n as MeshInstance3D;var bb:AABB=(local*mi.global_transform)*mi.get_aabb();result=bb if first else result.merge(bb);first=false
 	return result
 
 func prop(asset_name:String,center:Vector3,desired:Vector3,rotation_angle:float,collision:bool)->Node3D:

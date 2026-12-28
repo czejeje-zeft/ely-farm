@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://sim_goods_shop_hud_s4_qa.gd" id="1"]
+[node name="GoodsShopHudQA" type="Node"]
+script=ExtResource("1")

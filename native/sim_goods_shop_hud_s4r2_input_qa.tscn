@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://sim_goods_shop_hud_s4r2_input_qa.gd" id="1"]
+[node name="GoodsShopResponsiveInputQA" type="Node"]
+script=ExtResource("1")

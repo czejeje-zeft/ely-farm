@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+S4_SHARED_RUNTIME_ACTUAL_PASS { "same_goods": true, "same_clock": true, "actual_history": true, "cooked_g": 350, "saved_mid_cooking": true, "pause_and_replay": true, "crop_days": 179, "farm_sale_idr": 5000, "shop_balance": 2491500 }

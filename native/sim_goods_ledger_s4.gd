@@ -33,11 +33,12 @@ func stock(zone:String,item:String)->int:
  return total
 
 func usage_for(bank:Dictionary,zone:String)->Dictionary:
- var mg:int=0;var ul:int=0;var quantities:Dictionary={}
+ var mg:int=0;var ul:int=0;var quantities:Dictionary={};var dry_grams:Dictionary={}
  for b in bank.get(zone,[]):
   var qty:int=int(b.qty_base);var v:Dictionary=catalog[b.item_id]
   mg=mini(MAX_CAPACITY+1,mg+mini(MAX_CAPACITY+1,qty*int(v.mass_mg)));ul=mini(MAX_CAPACITY+1,ul+mini(MAX_CAPACITY+1,qty*int(v.volume_ul)));quantities[b.item_id]=int(quantities.get(b.item_id,0))+qty
- return {"mass_mg":mg,"volume_ul":ul,"quantities":quantities}
+  if b.has("dry_g"):dry_grams[b.item_id]=int(dry_grams.get(b.item_id,0))+int(b.dry_g)
+ return {"mass_mg":mg,"volume_ul":ul,"quantities":quantities,"known_dry_g":dry_grams}
 
 func stats(zone:String)->Dictionary:
  if not zones.has(zone):return {}
@@ -49,8 +50,16 @@ func _fail(reason:String)->Dictionary:return {"ok":false,"reason":reason}
 func _fits(bank:Dictionary,zone:String)->bool:
  var u:=usage_for(bank,zone);return int(u.mass_mg)<=int(zones[zone].capacity_mg) and int(u.volume_ul)<=int(zones[zone].capacity_ul)
 
-func _add(bank:Dictionary,zone:String,item:String,qty:int,stamp:int,source:String,id:String,quality:int=1000)->void:
- bank[zone].append({"lot_id":id,"item_id":item,"qty_base":qty,"created_game_s":stamp,"source":source,"quality":quality})
+func _add(bank:Dictionary,zone:String,item:String,qty:int,stamp:int,source:String,id:String,quality:int=1000,meta:Dictionary={})->void:
+ var batch:Dictionary={"lot_id":id,"item_id":item,"qty_base":qty,"created_game_s":stamp,"source":source,"quality":quality}
+ if meta.has("dry_g"):
+  batch["dry_g"]=int(meta.dry_g);batch["moisture_fraction"]=1.0-float(meta.dry_g)/float(qty)
+ if meta.has("tradable"):batch["tradable"]=bool(meta.tradable)
+ if meta.has("source_event"):batch["source_event"]=str(meta.source_event)
+ bank[zone].append(batch)
+@warning_ignore("integer_division")
+func _split_dry(total_dry:int,count:int,total_qty:int)->int:
+ return (total_dry*count)/total_qty
 
 func _take(bank:Dictionary,zone:String,item:String,qty:int)->Dictionary:
  if not zones.has(zone) or not catalog.has(item) or not _valid_qty(qty):return _fail("invalid item/zone/quantity")
@@ -62,8 +71,13 @@ func _take(bank:Dictionary,zone:String,item:String,qty:int)->Dictionary:
  var received:Array=[];var remaining:int=qty;var kept:Array=[]
  for batch in arr:
   if remaining<=0 or batch.item_id!=item:kept.append(batch);continue
-  var count:int=mini(remaining,int(batch.qty_base));var split:Dictionary=batch.duplicate(true);split.qty_base=count;received.append(split);remaining-=count
-  batch.qty_base=int(batch.qty_base)-count
+  var old_qty:int=int(batch.qty_base);var count:int=mini(remaining,old_qty);var split:Dictionary=batch.duplicate(true);split.qty_base=count;remaining-=count
+  batch.qty_base=old_qty-count
+  if batch.has("dry_g"):
+   var allocated_dry:int=_split_dry(int(batch.dry_g),count,old_qty);split["dry_g"]=allocated_dry;split["moisture_fraction"]=1.0-float(allocated_dry)/float(count)
+   batch["dry_g"]=int(batch.dry_g)-allocated_dry
+   if int(batch.qty_base)>0:batch["moisture_fraction"]=1.0-float(batch.dry_g)/float(batch.qty_base)
+  received.append(split)
   if int(batch.qty_base)>0:kept.append(batch)
  bank[zone]=kept;assert(remaining==0)
  return {"ok":true,"lots":received}
@@ -81,6 +95,24 @@ func produce(tx:String,zone:String,item:String,qty:int,stamp:int,source:String)-
  if not _fits(bank,zone):return _fail("storage capacity")
  return _commit(tx,"production",bank,cash_idr,{"zone":zone,"item_id":item,"qty_base":qty,"source":source})
 
+func produce_bundle(tx:String,zone:String,harvest_lots:Array,stamp:int,source:String)->Dictionary:
+ # Trusted farm event only; crop harvest + storage should share one rollback
+ # boundary. Non-stored biological losses stay in the crop receipt, never sold.
+ if _duplicate(tx):return _fail("duplicate transaction or empty id")
+ if not zones.has(zone) or harvest_lots.is_empty() or stamp<0 or source.is_empty():return _fail("invalid harvest deposit")
+ var bank:Dictionary=lots.duplicate(true);var n:int=0
+ for row in harvest_lots:
+  if not row is Dictionary:return _fail("invalid harvest batch")
+  var item:String=str(row.get("item_id",""));var q:float=float(row.get("qty_base",0))
+  if not catalog.has(item) or not is_finite(q) or floor(q)!=q or not _valid_qty(int(q)):return _fail("invalid harvest item or quantity")
+  var meta:Dictionary=row.duplicate(true);meta["source_event"]=tx
+  if row.has("dry_g"):
+   var dm:float=float(row.dry_g)
+   if catalog[item].unit!="g" or not is_finite(dm) or floor(dm)!=dm or dm<0. or dm>q:return _fail("invalid dry mass")
+  _add(bank,zone,item,int(q),stamp,source,tx+":"+str(n),1000,meta);n+=1
+ if not _fits(bank,zone):return _fail("storage capacity")
+ return _commit(tx,"produce_bundle",bank,cash_idr,{"zone":zone,"source":source,"harvest_lots":harvest_lots.duplicate(true)})
+
 func _move(tx:String,kind:String,from:String,to:String,item:String,qty:int,new_cash:int,details:Dictionary)->Dictionary:
  if _duplicate(tx):return _fail("duplicate transaction or empty id")
  if not zones.has(from) or not zones.has(to) or not catalog.has(item) or from==to or not _valid_qty(qty):return _fail("invalid transfer")
@@ -88,10 +120,14 @@ func _move(tx:String,kind:String,from:String,to:String,item:String,qty:int,new_c
  var bank:Dictionary=lots.duplicate(true);var consumed:=_take(bank,from,item,qty)
  if not consumed.ok:return consumed
  var n:int=0
+ if kind=="sell":
+  for b in consumed.lots:
+   if not bool(b.get("tradable",true)):return _fail("batch is not saleable")
  for b in consumed.lots:
-  _add(bank,to,item,int(b.qty_base),int(b.created_game_s),str(b.source),tx+":"+str(n),int(b.quality));n+=1
+  _add(bank,to,item,int(b.qty_base),int(b.created_game_s),str(b.source),tx+":"+str(n),int(b.quality),b);n+=1
  if not _fits(bank,to):return _fail("storage capacity")
  details.merge({"from":from,"to":to,"item_id":item,"qty_base":qty},true)
+ details["batches"]=consumed.lots.duplicate(true)
  return _commit(tx,kind,bank,new_cash,details)
 
 func _private_zone(zone:String)->bool:
@@ -113,7 +149,7 @@ func transfer_bundle(tx:String,from:String,to:String,quantities:Dictionary)->Dic
   var taken:=_take(bank,from,str(item),int(raw))
   if not taken.ok:return taken
   for b in taken.lots:
-   _add(bank,to,str(item),int(b.qty_base),int(b.created_game_s),str(b.source),tx+":"+str(n),int(b.quality))
+   _add(bank,to,str(item),int(b.qty_base),int(b.created_game_s),str(b.source),tx+":"+str(n),int(b.quality),b)
    n+=1;moved.append(b)
  if not _fits(bank,to):return _fail("storage capacity")
  return _commit(tx,"transfer_bundle",bank,cash_idr,{"from":from,"to":to,"quantities":quantities.duplicate(true),"batches":moved})
@@ -152,12 +188,14 @@ func _unit_money(price:int,qty:int,basis:int,up:bool)->int:
 func buy(tx:String,shop_zone:String,destination:String,item:String,qty:int)->Dictionary:
  if _private_zone(shop_zone) or _private_zone(destination):return _fail("station reservation is not public stock")
  if not catalog.has(item) or not _valid_qty(qty):return _fail("invalid buy item or quantity")
+ if not bool(catalog[item].get("buy_allowed",true)):return _fail("item not sold by shop")
  var d:Dictionary=catalog[item];var cost:int=_unit_money(int(d.buy_idr),qty,int(d.price_basis),true)
  return _move(tx,"buy",shop_zone,destination,item,qty,cash_idr-cost,{"price_basis":int(d.price_basis),"buy_idr":int(d.buy_idr),"total_idr":cost})
 
 func sell(tx:String,from:String,shop_zone:String,item:String,qty:int)->Dictionary:
  if _private_zone(from) or _private_zone(shop_zone):return _fail("station reservation is not public stock")
  if not catalog.has(item) or not _valid_qty(qty):return _fail("invalid sell item or quantity")
+ if not bool(catalog[item].get("sale_allowed",true)):return _fail("item not saleable")
  var d:Dictionary=catalog[item];var income:int=_unit_money(int(d.sell_idr),qty,int(d.price_basis),false)
  return _move(tx,"sell",from,shop_zone,item,qty,cash_idr+income,{"price_basis":int(d.price_basis),"sell_idr":int(d.sell_idr),"total_idr":income})
 
@@ -200,6 +238,9 @@ func restore(data:Dictionary)->bool:
    var q:float=float(b.get("qty_base",0));var id:String=str(b.get("lot_id",""))
    if not is_finite(q) or q<=0 or q>MAX_QTY or floor(q)!=q or id.is_empty() or ids.has(id):return false
    if int(b.get("created_game_s",-1))<0 or int(b.get("quality",-1))<0 or int(b.get("quality",1001))>1000:return false
+   if b.has("dry_g"):
+    var dm:float=float(b.dry_g)
+    if catalog[b.item_id].unit!="g" or not is_finite(dm) or floor(dm)!=dm or dm<0. or dm>q:return false
    ids[id]=true
   if not _fits(bank,zone):return false
  for tx in txs:

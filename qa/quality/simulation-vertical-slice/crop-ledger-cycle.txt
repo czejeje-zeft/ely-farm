@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+S2_ACTUAL_CLOCK_CLIMATE_HARVEST_LEDGER_PASS { "crop": "maize_lamuru", "actual_history_replay": true, "game_days_tested": 179, "harvest_wet_grain_g": 571865, "dry_g": 893540, "loss_dry_g": 13403, "sale_fixture_idr": 8000, "stock_rollback_capacity": true, "seed_debit": true, "no_duplicate": true, "save_restore": true }
