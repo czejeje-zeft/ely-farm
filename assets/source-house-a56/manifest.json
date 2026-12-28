@@ -1,0 +1,31 @@
+{
+  "source": "Poly Haven white_plaster_02 and brown_planks_08 and rock_wall_14 (CC0), existing verified source files.",
+  "method": "Low-frequency albedo correction and rotated tangent-space wood textures; original grain retained.",
+  "files": [
+    {
+      "file": "mineral-plaster-albedo.png",
+      "sha256": "a55b1fcc21cc057d0ab35d471b1eaedacc5166a645b235eaea55d0e0b2c8fd11",
+      "bytes": 1513260
+    },
+    {
+      "file": "stone-neutral-albedo.jpg",
+      "sha256": "cae952ed9c9ccb9f1712db5a2b67ddcbbb62927b19c5a3c89f8a972669a9f33f",
+      "bytes": 1854427
+    },
+    {
+      "file": "vertical-timber-albedo.jpg",
+      "sha256": "91480ae2a2371cdd9355722d0dfbc1e963a7fcfa951c0c2b7b8eeb1f59e12220",
+      "bytes": 1839515
+    },
+    {
+      "file": "vertical-timber-normal.png",
+      "sha256": "d68d4acfbf27dbbb515424ac993278963879c64ee602538fc2ee31da699327bc",
+      "bytes": 5548889
+    },
+    {
+      "file": "vertical-timber-rough.png",
+      "sha256": "5202f4627448d791ae87c8e5ddc8cba5c3eb131106f2e0e377f0368c25ac536d",
+      "bytes": 621926
+    }
+  ]
+}

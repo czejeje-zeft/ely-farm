@@ -735,3 +735,10 @@ for group in ['sofa-a54','ground-a54']:
     if entry.get('lod_file'):
         src=a54_src/entry['lod_file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==entry['lod_sha256'];copy_changed(src,a54_target/src.name)
     copy_changed(a54_src/'manifest.json',a54_target/'manifest.json')
+# A56 color-corrected mineral plaster and vertical timber source maps.
+a56_src=root/'assets/source-house-a56'
+if (a56_src/'manifest.json').exists():
+    a56_dest=out/'house-a56';a56_dest.mkdir(exist_ok=True)
+    for entry in json.loads((a56_src/'manifest.json').read_text(encoding='utf-8'))['files']:
+        src=a56_src/entry['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==entry['sha256'];copy_changed(src,a56_dest/src.name)
+    copy_changed(a56_src/'manifest.json',a56_dest/'manifest.json')

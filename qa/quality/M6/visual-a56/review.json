@@ -1,0 +1,10 @@
+{
+  "actual_compatibility_samples": 12,
+  "actual_board_count": 99,
+  "actual_displaced_stone_triangles": 44244,
+  "revision1": "Wood and mineral stone visible but courtyard wing still too dark at night.",
+  "revision2": "Three shielded wall sconces and horizontal flashing; better warm contrast. Later vertical reveal trim not yet re-rendered.",
+  "quality_gate": "FAIL, ground lawn stones and shadows still too flat; next A57 ground geometry.",
+  "forward_plus": "Actual Vulkan Intel UHD started; >4 minutes loading and no completed matched render before stopped to prioritize ground. No GI claim.",
+  "physical_android": false
+}
