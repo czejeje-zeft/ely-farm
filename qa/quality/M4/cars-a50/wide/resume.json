@@ -1,0 +1,72 @@
+{
+	"actual_reverse_three": true,
+	"rendered": true,
+	"renders": [
+		{
+			"file": "flagship-luxury-saloon-resume-road-first-corrected.png",
+			"median_fps": 19.2804534762658,
+			"native_primitives": 1165496,
+			"p95_frame_ms": 60.425,
+			"position_plan": [
+				176.857427597046,
+				122.247581243515
+			]
+		},
+		{
+			"file": "flagship-luxury-saloon-resume-road-third-corrected.png",
+			"median_fps": 17.6922260358798,
+			"native_primitives": 1110889,
+			"p95_frame_ms": 59.233,
+			"position_plan": [
+				174.858139038086,
+				122.195871591568
+			]
+		},
+		{
+			"file": "luxury-suv-resume-road-first-corrected.png",
+			"median_fps": 29.2740046838408,
+			"native_primitives": 1114924,
+			"p95_frame_ms": 41.814,
+			"position_plan": [
+				246.447162628174,
+				122.331922292709
+			]
+		},
+		{
+			"file": "luxury-suv-resume-road-third-corrected.png",
+			"median_fps": 30.5036146783394,
+			"native_primitives": 1009246,
+			"p95_frame_ms": 40.272,
+			"position_plan": [
+				244.4973487854,
+				122.777440786362
+			]
+		},
+		{
+			"file": "desert-performance-pickup-resume-road-first-corrected.png",
+			"median_fps": 29.9356383774884,
+			"native_primitives": 499621,
+			"p95_frame_ms": 38.533,
+			"position_plan": [
+				318.702880859375,
+				122.303118944168
+			]
+		},
+		{
+			"file": "desert-performance-pickup-resume-road-third-corrected.png",
+			"median_fps": 30.0066014523195,
+			"native_primitives": 565079,
+			"p95_frame_ms": 37.479,
+			"position_plan": [
+				316.741943359375,
+				122.696170806885
+			]
+		}
+	],
+	"restored": true,
+	"restored_cars": [
+		"flagship-luxury-saloon",
+		"luxury-suv",
+		"desert-performance-pickup"
+	]
+}

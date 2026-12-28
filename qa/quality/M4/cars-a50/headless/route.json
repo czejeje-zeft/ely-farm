@@ -1,0 +1,152 @@
+{
+	"cars": [
+		{
+			"actual_collision_count": 0,
+			"actual_driver_door": true,
+			"actual_ignition": true,
+			"actual_pause": true,
+			"actual_turn_rad": 0.151075422763824,
+			"audio_engine_active": true,
+			"camera_corrections": 201,
+			"driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.0583680011332035,
+					"actual_wrist_error_m": 0.0000119864625958144,
+					"ankle_target": "(0.31, 0.37, 1.144768)",
+					"clamped_ankle_m": 0.058370154350996,
+					"clamped_wrist_m": 0.0000000298023223876953,
+					"wrist_target": "(0.560166, 0.929515, 0.68657)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.046345267444849,
+					"actual_wrist_error_m": 0.00000354111921296862,
+					"ankle_target": "(0.45, 0.37, 1.144768)",
+					"clamped_ankle_m": 0.0463501699268818,
+					"clamped_wrist_m": 0.0,
+					"wrist_target": "(0.244563, 0.928433, 0.685509)"
+				}
+			},
+			"id": "flagship-luxury-saloon",
+			"native_audio_bus_peak_db": -30.4904937744141,
+			"odometer_m": 21.4118105953676,
+			"parked": {
+				"odometer": 21.4118105953676,
+				"position": [
+					-66.9117660522461,
+					0.0319935232400894,
+					-49.9980239868164
+				],
+				"version": 1,
+				"yaw": 0.151075422763824
+			},
+			"safe_exit": true,
+			"simultaneous_native_touch": true,
+			"wheels": {
+				"wheel_FL": 54.9020784496604,
+				"wheel_FR": 54.9020784496604,
+				"wheel_RL": 54.9020784496604,
+				"wheel_RR": 54.9020784496604
+			}
+		},
+		{
+			"actual_collision_count": 0,
+			"actual_driver_door": true,
+			"actual_ignition": true,
+			"actual_pause": true,
+			"actual_turn_rad": 0.421152383089066,
+			"audio_engine_active": true,
+			"camera_corrections": 9,
+			"driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.00785040948539972,
+					"actual_wrist_error_m": 0.00000203093577511027,
+					"ankle_target": "(0.32, 0.52, 0.83621)",
+					"clamped_ankle_m": 0.00785420555621386,
+					"clamped_wrist_m": 0.0,
+					"wrist_target": "(0.568659, 0.975302, 0.455032)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.00000261259469880315,
+					"actual_wrist_error_m": 0.00000608609843766317,
+					"ankle_target": "(0.46, 0.52, 0.83621)",
+					"clamped_ankle_m": 0.00000000745058059692383,
+					"clamped_wrist_m": 0.0,
+					"wrist_target": "(0.253055, 0.974403, 0.453775)"
+				}
+			},
+			"id": "luxury-suv",
+			"native_audio_bus_peak_db": -43.1097106933594,
+			"odometer_m": 19.3485742997727,
+			"parked": {
+				"odometer": 19.3485742997727,
+				"position": [
+					-63.3180046081543,
+					0.0317000672221184,
+					-52.024112701416
+				],
+				"version": 1,
+				"yaw": 0.421152383089066
+			},
+			"safe_exit": true,
+			"simultaneous_native_touch": false,
+			"wheels": {
+				"wheel_FL": 49.6117289737762,
+				"wheel_FR": 49.6117289737762,
+				"wheel_RL": 49.6117289737762,
+				"wheel_RR": 49.6117289737762
+			}
+		},
+		{
+			"actual_collision_count": 0,
+			"actual_driver_door": true,
+			"actual_ignition": true,
+			"actual_pause": true,
+			"actual_turn_rad": 0.370847940444946,
+			"audio_engine_active": true,
+			"camera_corrections": 11,
+			"driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.0537155754864216,
+					"actual_wrist_error_m": 0.00000330469993059523,
+					"ankle_target": "(0.32, 0.620375, 1.132502)",
+					"clamped_ankle_m": 0.0537198968231678,
+					"clamped_wrist_m": 0.0,
+					"wrist_target": "(0.5786, 1.044273, 0.749372)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.0416403636336327,
+					"actual_wrist_error_m": 0.0126052889972925,
+					"ankle_target": "(0.46, 0.620375, 1.132502)",
+					"clamped_ankle_m": 0.0416396223008633,
+					"clamped_wrist_m": 0.0126058692112565,
+					"wrist_target": "(0.262954, 1.043472, 0.748345)"
+				}
+			},
+			"id": "desert-performance-pickup",
+			"native_audio_bus_peak_db": -39.0796203613281,
+			"odometer_m": 19.3485680155572,
+			"parked": {
+				"odometer": 19.3485680155572,
+				"position": [
+					-59.6520309448242,
+					0.0297327358275652,
+					-51.9901351928711
+				],
+				"version": 1,
+				"yaw": 0.370847940444946
+			},
+			"safe_exit": true,
+			"simultaneous_native_touch": false,
+			"wheels": {
+				"wheel_FL": 47.7742420137216,
+				"wheel_FR": 47.7742420137216,
+				"wheel_RL": 47.7742420137216,
+				"wheel_RR": 47.7742420137216
+			}
+		}
+	],
+	"limitations": "Kinematic car controller, actual source wheel and steering pivots; three distinct CC0 generic positional source loops; no suspension/tire simulation or motorcycles yet. Physical Android not tested.",
+	"physical_android": false,
+	"rendered": false,
+	"renders": []
+}

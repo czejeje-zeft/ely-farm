@@ -680,3 +680,13 @@ if (a48_src/'manifest.json').exists():
     a48_glb=a48_src/a48_info['file'];assert hashlib.sha256(a48_glb.read_bytes()).hexdigest()==a48_info['sha256']
     copy_changed(a48_glb,a48_target/a48_glb.name)
     copy_changed(a48_src/'manifest.json',a48_target/'manifest.json')
+
+# A50 CC0 recorded engine loops, independently verified source provenance.
+a50_audio=root/'assets/source-car-a50-audio'
+if (a50_audio/'manifest.json').exists():
+    a50_info=json.loads((a50_audio/'manifest.json').read_text(encoding='utf-8'))
+    a50_dest=out/'car-a50-audio';a50_dest.mkdir(exist_ok=True)
+    for item in a50_info['files']:
+        src=a50_audio/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
+        copy_changed(src,a50_dest/src.name)
+    copy_changed(a50_audio/'manifest.json',a50_dest/'manifest.json')

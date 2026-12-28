@@ -1,0 +1,382 @@
+{
+  "technical": "PASS three source cars actually mount, close driver door, ignite, roll wheels, physically stop against closed shutter (sedan), leave garage apron, independently staged input on shared main farm road, native touchscreen simultaneous steering/acceleration, pause, safe exit, restore all cars and actual reverse",
+  "actual_total_odometer_m": 52.9765366022184,
+  "driver_contact_max_before_m": 0.472033858299255,
+  "driver_contact_max_after_m": 0.0583680830895901,
+  "actual_route": {
+    "cars": [
+      {
+        "actual_collision_count": 29,
+        "actual_driver_door": true,
+        "actual_ignition": true,
+        "actual_pause": true,
+        "actual_turn_rad": -0.0258857011795044,
+        "audio_engine_active": true,
+        "camera_corrections": 1302,
+        "closed_shutter_vehicle_collision": true,
+        "driver_targets": {
+          "L": {
+            "actual_ankle_error_m": 0.0583680830895901,
+            "actual_wrist_error_m": 3.57627868652344e-06,
+            "ankle_target": "(0.31, 0.37, 1.144768)",
+            "clamped_ankle_m": 0.058370653539896,
+            "clamped_wrist_m": 0.0,
+            "wrist_target": "(0.560198, 0.930073, 0.687161)"
+          },
+          "R": {
+            "actual_ankle_error_m": 0.0463505312800407,
+            "actual_wrist_error_m": 6.00684984419786e-07,
+            "ankle_target": "(0.45, 0.37, 1.144768)",
+            "clamped_ankle_m": 0.046353243291378,
+            "clamped_wrist_m": 0.0,
+            "wrist_target": "(0.244586, 0.929065, 0.68614)"
+          }
+        },
+        "id": "flagship-luxury-saloon",
+        "native_audio_bus_peak_db": -37.6599349975586,
+        "odometer_m": 18.820742182259,
+        "parked": {
+          "odometer": 18.820742182259,
+          "position": [
+            -23.5178298950195,
+            0.0319120362401009,
+            -2.35199737548828
+          ],
+          "version": 1,
+          "yaw": 1.54491066932678
+        },
+        "safe_exit": true,
+        "simultaneous_native_touch": true,
+        "wheels": {
+          "wheel_FL": 48.2583132878435,
+          "wheel_FR": 48.2583132878435,
+          "wheel_RL": 48.2583132878435,
+          "wheel_RR": 48.2583132878435
+        }
+      },
+      {
+        "actual_collision_count": 0,
+        "actual_driver_door": true,
+        "actual_ignition": true,
+        "actual_pause": true,
+        "actual_turn_rad": 0.224653005599976,
+        "audio_engine_active": true,
+        "camera_corrections": 343,
+        "closed_shutter_vehicle_collision": false,
+        "driver_targets": {
+          "L": {
+            "actual_ankle_error_m": 0.00785023253411055,
+            "actual_wrist_error_m": 6.05104560236214e-06,
+            "ankle_target": "(0.32, 0.52, 0.83621)",
+            "clamped_ankle_m": 0.00784979201853275,
+            "clamped_wrist_m": 0.0,
+            "wrist_target": "(0.568654, 0.974864, 0.454398)"
+          },
+          "R": {
+            "actual_ankle_error_m": 1.37123072363465e-06,
+            "actual_wrist_error_m": 3.12356200993236e-06,
+            "ankle_target": "(0.46, 0.52, 0.83621)",
+            "clamped_ankle_m": 7.45058059692383e-09,
+            "clamped_wrist_m": 0.0,
+            "wrist_target": "(0.253049, 0.973906, 0.453098)"
+          }
+        },
+        "id": "luxury-suv",
+        "native_audio_bus_peak_db": -39.4745635986328,
+        "odometer_m": 17.0772307481675,
+        "parked": {
+          "odometer": 17.0772307481675,
+          "position": [
+            46.4252090454102,
+            0.0310708172619343,
+            -2.24249267578125
+          ],
+          "version": 1,
+          "yaw": 1.79544937610626
+        },
+        "safe_exit": true,
+        "simultaneous_native_touch": false,
+        "wheels": {
+          "wheel_FL": 43.7877711491474,
+          "wheel_FR": 43.7877711491474,
+          "wheel_RL": 43.7877711491474,
+          "wheel_RR": 43.7877711491474
+        }
+      },
+      {
+        "actual_collision_count": 0,
+        "actual_driver_door": true,
+        "actual_ignition": true,
+        "actual_pause": true,
+        "actual_turn_rad": 0.197819471359253,
+        "audio_engine_active": true,
+        "camera_corrections": 335,
+        "closed_shutter_vehicle_collision": false,
+        "driver_targets": {
+          "L": {
+            "actual_ankle_error_m": 0.0537223368883133,
+            "actual_wrist_error_m": 2.44379043579102e-06,
+            "ankle_target": "(0.32, 0.620375, 1.132502)",
+            "clamped_ankle_m": 0.053720336407423,
+            "clamped_wrist_m": 0.0,
+            "wrist_target": "(0.57859, 1.043877, 0.748861)"
+          },
+          "R": {
+            "actual_ankle_error_m": 0.0416406095027924,
+            "actual_wrist_error_m": 0.0181272123008966,
+            "ankle_target": "(0.46, 0.620375, 1.132502)",
+            "clamped_ankle_m": 0.0416392870247364,
+            "clamped_wrist_m": 0.0181227382272482,
+            "wrist_target": "(0.262951, 1.043021, 0.74779)"
+          }
+        },
+        "id": "desert-performance-pickup",
+        "native_audio_bus_peak_db": -46.8895149230957,
+        "odometer_m": 17.0785636717919,
+        "parked": {
+          "odometer": 17.0785636717919,
+          "position": [
+            118.429992675781,
+            0.0298793110996485,
+            -2.21382904052734
+          ],
+          "version": 1,
+          "yaw": 1.76861584186554
+        },
+        "safe_exit": true,
+        "simultaneous_native_touch": false,
+        "wheels": {
+          "wheel_FL": 42.1692930167702,
+          "wheel_FR": 42.1692930167702,
+          "wheel_RL": 42.1692930167702,
+          "wheel_RR": 42.1692930167702
+        }
+      }
+    ],
+    "limitations": "Kinematic controller; physical garage apron exits and separate staged shared-road driving tests, not a continuous garage-to-main-road route; actual source wheel and steering pivots; three distinct CC0 generic positional source loops; no suspension/tire simulation or motorcycles yet. Physical Android not tested.",
+    "physical_android": false,
+    "rendered": true,
+    "renders": [
+      {
+        "file": "sedan-physical-shutter-stop.png",
+        "median_fps": 12.2961906401397,
+        "native_primitives": 1732283,
+        "p95_frame_ms": 100.339,
+        "position_plan": [
+          132.190002441406,
+          55.758544921875
+        ]
+      },
+      {
+        "file": "flagship-luxury-saloon-mounted.png",
+        "median_fps": 15.0310390957327,
+        "native_primitives": 1731635,
+        "p95_frame_ms": 84.06,
+        "position_plan": [
+          132.190002441406,
+          55.758544921875
+        ]
+      },
+      {
+        "file": "flagship-luxury-saloon-apron-third.png",
+        "median_fps": 25.8117804966187,
+        "native_primitives": 840674,
+        "p95_frame_ms": 47.013,
+        "position_plan": [
+          132.190002441406,
+          61.455883026123
+        ]
+      },
+      {
+        "file": "flagship-luxury-saloon-road-third.png",
+        "median_fps": 28.9913895573015,
+        "native_primitives": 957309,
+        "p95_frame_ms": 42.668,
+        "position_plan": [
+          172.994272232056,
+          122.589999914169
+        ]
+      },
+      {
+        "file": "flagship-luxury-saloon-road-first.png",
+        "median_fps": 30.4127003436635,
+        "native_primitives": 1019575,
+        "p95_frame_ms": 37.008,
+        "position_plan": [
+          172.994272232056,
+          122.589999914169
+        ]
+      },
+      {
+        "file": "luxury-suv-mounted.png",
+        "median_fps": 17.8234056963605,
+        "native_primitives": 1440599,
+        "p95_frame_ms": 78.886,
+        "position_plan": [
+          136.189998626709,
+          53.8962097167969
+        ]
+      },
+      {
+        "file": "luxury-suv-apron-third.png",
+        "median_fps": 22.6182936759251,
+        "native_primitives": 936378,
+        "p95_frame_ms": 51.509,
+        "position_plan": [
+          136.189998626709,
+          61.5269508361816
+        ]
+      },
+      {
+        "file": "luxury-suv-road-third.png",
+        "median_fps": 30.3103782735209,
+        "native_primitives": 986219,
+        "p95_frame_ms": 38.663,
+        "position_plan": [
+          244.745765686035,
+          122.589999914169
+        ]
+      },
+      {
+        "file": "luxury-suv-road-first.png",
+        "median_fps": 30.0996297745538,
+        "native_primitives": 1096717,
+        "p95_frame_ms": 40.529,
+        "position_plan": [
+          244.745765686035,
+          122.589999914169
+        ]
+      },
+      {
+        "file": "desert-performance-pickup-mounted.png",
+        "median_fps": 20.8507089241034,
+        "native_primitives": 1241501,
+        "p95_frame_ms": 55.576,
+        "position_plan": [
+          139.969997406006,
+          54.1425018310547
+        ]
+      },
+      {
+        "file": "desert-performance-pickup-apron-third.png",
+        "median_fps": 23.612193336639,
+        "native_primitives": 1147744,
+        "p95_frame_ms": 52.569,
+        "position_plan": [
+          139.969997406006,
+          61.7745513916016
+        ]
+      },
+      {
+        "file": "desert-performance-pickup-road-third.png",
+        "median_fps": 29.7840655249442,
+        "native_primitives": 552217,
+        "p95_frame_ms": 39.436,
+        "position_plan": [
+          316.991928100586,
+          122.579999923706
+        ]
+      },
+      {
+        "file": "desert-performance-pickup-road-first.png",
+        "median_fps": 30.1168533911577,
+        "native_primitives": 706065,
+        "p95_frame_ms": 40.352,
+        "position_plan": [
+          316.991928100586,
+          122.579999923706
+        ]
+      }
+    ]
+  },
+  "actual_resume": {
+    "actual_reverse_three": true,
+    "rendered": true,
+    "renders": [
+      {
+        "file": "flagship-luxury-saloon-resume-road-first-corrected.png",
+        "median_fps": 19.2804534762658,
+        "native_primitives": 1165496,
+        "p95_frame_ms": 60.425,
+        "position_plan": [
+          176.857427597046,
+          122.247581243515
+        ]
+      },
+      {
+        "file": "flagship-luxury-saloon-resume-road-third-corrected.png",
+        "median_fps": 17.6922260358798,
+        "native_primitives": 1110889,
+        "p95_frame_ms": 59.233,
+        "position_plan": [
+          174.858139038086,
+          122.195871591568
+        ]
+      },
+      {
+        "file": "luxury-suv-resume-road-first-corrected.png",
+        "median_fps": 29.2740046838408,
+        "native_primitives": 1114924,
+        "p95_frame_ms": 41.814,
+        "position_plan": [
+          246.447162628174,
+          122.331922292709
+        ]
+      },
+      {
+        "file": "luxury-suv-resume-road-third-corrected.png",
+        "median_fps": 30.5036146783394,
+        "native_primitives": 1009246,
+        "p95_frame_ms": 40.272,
+        "position_plan": [
+          244.4973487854,
+          122.777440786362
+        ]
+      },
+      {
+        "file": "desert-performance-pickup-resume-road-first-corrected.png",
+        "median_fps": 29.9356383774884,
+        "native_primitives": 499621,
+        "p95_frame_ms": 38.533,
+        "position_plan": [
+          318.702880859375,
+          122.303118944168
+        ]
+      },
+      {
+        "file": "desert-performance-pickup-resume-road-third-corrected.png",
+        "median_fps": 30.0066014523195,
+        "native_primitives": 565079,
+        "p95_frame_ms": 37.479,
+        "position_plan": [
+          316.741943359375,
+          122.696170806885
+        ]
+      }
+    ],
+    "restored": true,
+    "restored_cars": [
+      "flagship-luxury-saloon",
+      "luxury-suv",
+      "desert-performance-pickup"
+    ]
+  },
+  "visual": "FAIL final; road and roof camera fix improved, world and models still synthetic/coarse, steering wheel not sufficiently visible in first person, no full cabin polish",
+  "physical_android": false,
+  "audio": "three CC0 positional engine recordings with actual mixed bus peaks, pitch linked to speed, stopped on pause; generic sample not exact car",
+  "limitations": [
+    "Kinematic car motion with no complete suspension, tire friction, crash or transmission simulation.",
+    "Garage apron exits and separate staged shared-road route; not continuous garage-to-service-road turn. Crop trample not implemented.",
+    "Native first-person corrected layer mask and road shade used in actual Continue/reverse render; entire initial route render is prior shade/layer version.",
+    "Physical Android untested, final visual and performance FAIL; source models interim."
+  ],
+  "evidence": [
+    "before-seat-ik-correction/route.json",
+    "before-road-camera-fix/route-contact.jpg",
+    "before-first-person-render-fix/route-contact.jpg",
+    "wide/route.json",
+    "wide/route-contact.jpg",
+    "wide/corrected-contact.jpg",
+    "wide/resume.json"
+  ]
+}

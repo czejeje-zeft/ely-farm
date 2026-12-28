@@ -132,3 +132,9 @@ qa/quality/M4/scooter-a48/native/*.glb
 # A49 actual render originals and raw traces local.
 qa/quality/M3/garage-a49/**/*.png
 qa/quality/M3/garage-a49/*-local.txt
+
+# A50 actual native original renders and raw diagnostics local.
+qa/quality/M4/cars-a50/**/*.png
+qa/quality/M4/cars-a50/*-local.txt
+qa/quality/M4/cars-a50-import-local.txt
+native/inspect_a50_wheel_local.gd

@@ -1,0 +1,143 @@
+{
+	"cars": [
+		{
+			"actual_collision_count": 0,
+			"actual_driver_door": true,
+			"actual_ignition": true,
+			"actual_pause": true,
+			"actual_turn_rad": 0.379276543855667,
+			"camera_corrections": 171,
+			"driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.445432752370834,
+					"actual_wrist_error_m": 0.0901585891842842,
+					"ankle_target": "(0.31, 0.36, 1.244768)",
+					"clamped_ankle_m": 0.445432841777802,
+					"clamped_wrist_m": 0.090163491666317,
+					"wrist_target": "(0.559346, 0.907827, 0.672764)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.437069654464722,
+					"actual_wrist_error_m": 0.117841638624668,
+					"ankle_target": "(0.45, 0.36, 1.244768)",
+					"clamped_ankle_m": 0.437069118022919,
+					"clamped_wrist_m": 0.117849573493004,
+					"wrist_target": "(0.24361, 0.907914, 0.672794)"
+				}
+			},
+			"id": "flagship-luxury-saloon",
+			"odometer_m": 19.3486727380077,
+			"parked": {
+				"odometer": 19.3486727380077,
+				"position": [
+					-67.4045181274414,
+					0.0327388644218445,
+					-51.9954299926758
+				],
+				"version": 1,
+				"yaw": 0.379276543855667
+			},
+			"safe_exit": true,
+			"wheels": {
+				"wheel_FL": 49.611981379507,
+				"wheel_FR": 49.611981379507,
+				"wheel_RL": 49.611981379507,
+				"wheel_RR": 49.611981379507
+			}
+		},
+		{
+			"actual_collision_count": 0,
+			"actual_driver_door": true,
+			"actual_ignition": true,
+			"actual_pause": true,
+			"actual_turn_rad": 0.421152383089066,
+			"camera_corrections": 9,
+			"driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.364783853292465,
+					"actual_wrist_error_m": 0.115399092435837,
+					"ankle_target": "(0.32, 0.52, 0.94621)",
+					"clamped_ankle_m": 0.364791244268417,
+					"clamped_wrist_m": 0.115402981638908,
+					"wrist_target": "(0.568483, 0.956052, 0.437778)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.358839839696884,
+					"actual_wrist_error_m": 0.142859145998955,
+					"ankle_target": "(0.46, 0.52, 0.94621)",
+					"clamped_ankle_m": 0.358839452266693,
+					"clamped_wrist_m": 0.142861008644104,
+					"wrist_target": "(0.252781, 0.955826, 0.43766)"
+				}
+			},
+			"id": "luxury-suv",
+			"odometer_m": 19.3485742997727,
+			"parked": {
+				"odometer": 19.3485742997727,
+				"position": [
+					-63.3180046081543,
+					0.0317000672221184,
+					-52.024112701416
+				],
+				"version": 1,
+				"yaw": 0.421152383089066
+			},
+			"safe_exit": true,
+			"wheels": {
+				"wheel_FL": 49.6117289737762,
+				"wheel_FR": 49.6117289737762,
+				"wheel_RL": 49.6117289737762,
+				"wheel_RR": 49.6117289737762
+			}
+		},
+		{
+			"actual_collision_count": 0,
+			"actual_driver_door": true,
+			"actual_ignition": true,
+			"actual_pause": true,
+			"actual_turn_rad": 0.370847940444946,
+			"camera_corrections": 11,
+			"driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.472033858299255,
+					"actual_wrist_error_m": 0.235846772789955,
+					"ankle_target": "(0.32, 0.620375, 1.232502)",
+					"clamped_ankle_m": 0.472032606601715,
+					"clamped_wrist_m": 0.235848903656006,
+					"wrist_target": "(0.578419, 1.024569, 0.73311)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.463836520910263,
+					"actual_wrist_error_m": 0.263402134180069,
+					"ankle_target": "(0.46, 0.620375, 1.232502)",
+					"clamped_ankle_m": 0.46384134888649,
+					"clamped_wrist_m": 0.263406336307526,
+					"wrist_target": "(0.26267, 1.024435, 0.733048)"
+				}
+			},
+			"id": "desert-performance-pickup",
+			"odometer_m": 19.348812561715,
+			"parked": {
+				"odometer": 19.348812561715,
+				"position": [
+					-59.6520347595215,
+					0.0305595584213734,
+					-51.9898910522461
+				],
+				"version": 1,
+				"yaw": 0.370847940444946
+			},
+			"safe_exit": true,
+			"wheels": {
+				"wheel_FL": 47.7748458313951,
+				"wheel_FR": 47.7748458313951,
+				"wheel_RL": 47.7748458313951,
+				"wheel_RR": 47.7748458313951
+			}
+		}
+	],
+	"limitations": "Kinematic car controller, actual source wheel and steering pivots; no dedicated engine audio, suspension/tire simulation or motorcycles yet.",
+	"physical_android": false,
+	"rendered": false,
+	"renders": []
+}

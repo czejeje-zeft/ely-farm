@@ -1,0 +1,59 @@
+{
+  "files": [
+    {
+      "asset": "sedan",
+      "file": "sedan-idle.wav",
+      "page": "https://freesound.org/people/RichieMcMullen/sounds/386793/",
+      "author": "RichieMcMullen",
+      "source_url": "https://cdn.freesound.org/previews/386/386793_7236624-hq.mp3",
+      "source_file": "sedan-source.mp3",
+      "source_sha256": "e48f220fdcdea1b3195913b45e5e3bf0e2fd1e61a9534e6dd27e5c0c2a95e7fb",
+      "sha256": "8779b6b1db263df0fb982177523d66c0fb562d81b07d0f4999bae2eef8b943a5",
+      "license": "CC0 1.0",
+      "duration_s": 6.98,
+      "start_s": 0.4,
+      "end_s": 7.5,
+      "loop_crossfade_s": 0.12,
+      "rms_dbfs": -18.4163750790475,
+      "loop_boundary_delta": 0.016541034466489773,
+      "description": "actual field recording, not music; mono derivative for 3D positional audio; generic engine sample not exact OEM model"
+    },
+    {
+      "asset": "suv",
+      "file": "suv-idle.wav",
+      "page": "https://freesound.org/people/AndrewAlexander/sounds/369054/",
+      "author": "AndrewAlexander",
+      "source_url": "https://cdn.freesound.org/previews/369/369054_1535801-hq.mp3",
+      "source_file": "suv-source.mp3",
+      "source_sha256": "153bccb8d8fab0b4bc4f7a37488ea55504f762b403a3587b636dba6920b6f0f2",
+      "sha256": "8d3bd3318c0d7d738c9b81b55d4aca233ef07b92ec0dedff756fb0ddc107d357",
+      "license": "CC0 1.0",
+      "duration_s": 3.63,
+      "start_s": 0.25,
+      "end_s": 4.0,
+      "loop_crossfade_s": 0.12,
+      "rms_dbfs": -18.4163750790475,
+      "loop_boundary_delta": 0.008057644072596126,
+      "description": "actual field recording, not music; mono derivative for 3D positional audio; generic engine sample not exact OEM model"
+    },
+    {
+      "asset": "pickup",
+      "file": "pickup-idle.wav",
+      "page": "https://freesound.org/people/Mihacappy/sounds/819133/",
+      "author": "Mihacappy",
+      "source_url": "https://cdn.freesound.org/previews/819/819133_10594370-hq.mp3",
+      "source_file": "pickup-source.mp3",
+      "source_sha256": "f224b5f1a632659debee21469050ce81c6773c6be62bd6c799a7bd213533d718",
+      "sha256": "88d34253c979a4f695c2a4b379e5d0bd4c259a3784b313db72488da096b3a10c",
+      "license": "CC0 1.0",
+      "duration_s": 9.88,
+      "start_s": 2.0,
+      "end_s": 12.0,
+      "loop_crossfade_s": 0.12,
+      "rms_dbfs": -20.443739620902193,
+      "loop_boundary_delta": 0.023115385676647227,
+      "description": "actual field recording, not music; mono derivative for 3D positional audio; generic engine sample not exact OEM model"
+    }
+  ],
+  "no_music": true
+}

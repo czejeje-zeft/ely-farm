@@ -6,6 +6,7 @@ uniform sampler2D surface_rough : repeat_enable,filter_linear_mipmap;
 uniform sampler2D verge_color : source_color,repeat_enable,filter_linear_mipmap_anisotropic;
 uniform float scale_m=2.;
 uniform float wetness=0.;
+uniform float surface_gain=1.;
 uniform bool is_asphalt=true;
 uniform bool is_verge=false;
 varying vec3 wp;
@@ -31,7 +32,7 @@ void fragment(){
   base=mix(base*vec3(.53,.61,.55),texture(verge_color,p*.78).rgb,smoothstep(.52,.88,dry)*.35);
  }
  if(is_asphalt)base=mix(base,texture(verge_color,p*.51).rgb,edge*.37);
- ALBEDO=base*variation*(1.-track)*mix(1.,.54,wetness);
+ ALBEDO=base*surface_gain*variation*(1.-track)*mix(1.,.54,wetness);
  NORMAL_MAP=texture(surface_normal,uv).rgb;
  NORMAL_MAP_DEPTH=is_asphalt?.54:.72;
  ROUGHNESS=mix(texture(surface_rough,uv).r,.34,wetness*.67);
