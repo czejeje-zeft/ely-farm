@@ -1,0 +1,16 @@
+{
+  "commit": "cb2803251c5b8fe1875c1033f60970abd7a954cc",
+  "github_run_id": 52209691096,
+  "result": "success",
+  "windows": {
+    "artifact_id": 18015967851,
+    "bytes": 390029900,
+    "expires_at": "2027-01-04T02:35:19Z"
+  },
+  "android": {
+    "artifact_id": 18015103665,
+    "bytes": 376836729,
+    "expires_at": "2027-01-04T02:35:56Z"
+  },
+  "verified": "GitHub job 161450458078 all steps success: lean resource loads, headless New/Continue, Windows build, APK signing and arm64 package verification. Physical Android not tested."
+}
