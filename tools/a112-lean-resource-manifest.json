@@ -1080,6 +1080,7 @@
     "climate_director_a109_solar_candidate.gd",
     "climate_director_a111_lunar_proposal.gd",
     "climate_director_a30.gd",
+    "climate_director_a39.gd",
     "courtyard_a23_lab.gd",
     "crop_a44_material.gd",
     "crop_atlas_cpu_s2.gd",
@@ -1595,7 +1596,7 @@
     "assets/generated/house-a15/furniture/old_bed_frame.glb": "Plan metadata for custom built bed, not loaded by A100 furnish.",
     "assets/generated/house-a15/furniture/wooden_bookshelf_worn.glb": "Plan metadata for custom built shelf, not loaded by A100 furnish."
   },
-  "parent_manifest_sha256": "3b61c6d830d10798dec5fafc8a71d815205eb8f36e678dd7efc554cb71f77231",
+  "parent_manifest_sha256": "9c03048635291a7216e487618db1a2077b27f2610f2500b4516a92bf812d4bb6",
   "qa_reference_data": [
     "assets/generated/house-interior-a100/r4-actual-engine-waypoints.json"
   ],
@@ -1607,5 +1608,6 @@
     "version_code": 1120,
     "version_name": "0.112.0-test",
     "application_name": "Ely Farm Estate A112"
-  }
+  },
+  "runtime_world": "estate_integrated_a112_lunar_candidate.tscn"
 }

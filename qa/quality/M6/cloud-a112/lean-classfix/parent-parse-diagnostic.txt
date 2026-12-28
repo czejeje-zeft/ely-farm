@@ -1,0 +1,12 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+SCRIPT ERROR: Parse Error: Could not resolve class "res://estate_integrated_a111_candidate.gd".
+          at: GDScript::reload (res://estate_integrated_a112_lunar_candidate.gd:1)
+SCRIPT ERROR: Parse Error: Could not resolve script "res://climate_director_a111_lunar_proposal.gd".
+          at: GDScript::reload (res://estate_integrated_a112_lunar_candidate.gd:5)
+SCRIPT ERROR: Parse Error: Could not resolve class "res://estate_integrated_a111_candidate.gd".
+          at: GDScript::reload (res://estate_integrated_a112_lunar_candidate.gd:1)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "d" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://estate_integrated_a112_lunar_candidate.gd:7)
+ERROR: Failed to load script "res://estate_integrated_a112_lunar_candidate.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:50)

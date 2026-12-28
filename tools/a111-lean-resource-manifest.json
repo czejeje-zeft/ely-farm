@@ -1078,6 +1078,7 @@
     "climate_director.gd",
     "climate_director_a109_solar_candidate.gd",
     "climate_director_a30.gd",
+    "climate_director_a39.gd",
     "courtyard_a23_lab.gd",
     "crop_a44_material.gd",
     "crop_atlas_cpu_s2.gd",
@@ -1584,5 +1585,6 @@
     "version_code": 1110,
     "version_name": "0.111.0-test",
     "application_name": "Ely Farm Estate A111"
-  }
+  },
+  "runtime_world": "estate_integrated_a111_candidate.tscn"
 }

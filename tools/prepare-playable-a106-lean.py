@@ -126,6 +126,13 @@ func _initialize()->void:
  for entries in [data.scripts,data.scenes,data.shaders]:
   for entry in entries:assert(ResourceLoader.exists("res://"+entry),"Runtime code missing: "+entry)
  assert(load("res://"+data.startup)!=null,"A106 startup scene failed")
+ if data.has("runtime_world"):
+  var world:=load("res://"+str(data.runtime_world)) as PackedScene;assert(world!=null,"Actual runtime world failed to load")
+  var state:=world.get_state();var script:Variant=null
+  for i in range(state.get_node_property_count(0)):
+   if state.get_node_property_name(0,i)==&"script":script=state.get_node_property_value(0,i)
+  assert(script is Script and script.can_instantiate(),"Actual runtime world root script cannot instantiate")
+  print("A106_RUNTIME_ROOT_SCRIPT_VALID ",data.runtime_world)
  print("A106_LEAN_RESOURCES_OK ",count);quit()
 '''.replace('a106',tag).replace('A106',label),encoding='utf-8')
     tune_generic(dst)

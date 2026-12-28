@@ -1,0 +1,28 @@
+WorkerThreadPool: 9 threads, 2 max low-priority.
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+TextServer: Added interface "Dummy" (dummy)
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)" (advanced)
+SDL: Init OK!
+Using "default" pen tablet driver...
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)" (advanced).
+TextureStreaming settings: enabled=0, budget_mb=512, min_lod=0, max_lod=3
+CORE API HASH: 1042805133
+EDITOR API HASH: 4070343878
+SceneTreeFTI: traversal method DEFAULT
+Loading resource: res://game_state.gd remapped: res://game_state.gd
+Completed load for: 'res://game_state.gd' remapped 'res://game_state.gd' at thread -1
+Loaded system CA certificates
+Loading resource: res://estate_integrated_a112_lunar_candidate_qa.tscn remapped: res://estate_integrated_a112_lunar_candidate_qa.tscn
+Loading resource: res://estate_integrated_a112_lunar_candidate_qa.gd remapped: res://estate_integrated_a112_lunar_candidate_qa.gd
+SCRIPT ERROR: Parse Error: Could not resolve class "res://estate_integrated_a112_lunar_candidate.gd".
+          at: GDScript::reload (res://estate_integrated_a112_lunar_candidate_qa.gd:1)
+SCRIPT ERROR: Parse Error: Could not resolve class "res://estate_integrated_a112_lunar_candidate.gd".
+          at: GDScript::reload (res://estate_integrated_a112_lunar_candidate_qa.gd:1)
+ERROR: Failed to load script "res://estate_integrated_a112_lunar_candidate_qa.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:50)
+Completed load for: 'res://estate_integrated_a112_lunar_candidate_qa.gd' remapped 'res://estate_integrated_a112_lunar_candidate_qa.gd' at thread -1
+Completed load for: 'res://estate_integrated_a112_lunar_candidate_qa.tscn' remapped 'res://estate_integrated_a112_lunar_candidate_qa.tscn' at thread -1
+XR: Clearing primary interface
+XR: Removed interface "Native mobile"
+XR: Removed interface "OpenXR"
