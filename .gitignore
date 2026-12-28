@@ -194,3 +194,15 @@ qa/quality/M1/micro-a59/**/*.png
 qa/quality/M1/micro-a59/*-local.txt
 qa/quality/M6/micro-a59/**/*.png
 qa/quality/M6/micro-a59/*-local.txt
+
+qa/quality/M1/flagstone-a60/**/*.png
+qa/quality/M1/flagstone-a60/gl_compatibility/*.glb
+qa/quality/M1/flagstone-a60/*-local.txt
+qa/quality/M6/flagstone-a60/**/*.png
+qa/quality/M6/flagstone-a60/*-local.txt
+qa/quality/M6/play-a60/**/*.png
+qa/quality/M6/play-a60/*-local.txt
+qa/quality/M6/facade-a61/**/*.png
+qa/quality/M6/facade-a61/*-local.txt
+qa/quality/M6/play-a61/**/*.png
+qa/quality/M6/play-a61/*-local.txt

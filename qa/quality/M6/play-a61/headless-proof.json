@@ -1,0 +1,8 @@
+{
+  "new_game_actual_headless": "A61_PLAYABLE_ROUTE_PASS garden 17.0070778070949 road 9.8959822258912",
+  "continue_actual_headless": "A61_PLAYABLE_CONTINUE_PASS 10:22",
+  "native_continue": "A61_PLAYABLE_CONTINUE_PASS 10:25",
+  "script_errors": false,
+  "headless_has_no_render_proof": true,
+  "physical_android": false
+}

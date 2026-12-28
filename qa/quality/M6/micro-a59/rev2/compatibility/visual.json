@@ -1,0 +1,259 @@
+{
+	"actual_native": true,
+	"micro": {
+		"actual_vertex_displacement": true,
+		"base_clipped_under_patch": true,
+		"coarse_collision_retained": true,
+		"medium_triangles": 28800,
+		"micro_relief_visual_only_under_2cm": true,
+		"near_grid_m": 0.02,
+		"near_triangles": 80000,
+		"texture_samples": "3 baked PBR atlases; extra height fetch only in vertex stage"
+	},
+	"note": "Fine vertices physically displace from source height, old render clipped rather than overlaid. Original coarse collision retained for <=2cm extra relief.",
+	"old_road_planes_removed": 2,
+	"physical_android": false,
+	"road": {
+		"physical_collision": true,
+		"rectangles": [
+			[
+				5.0,
+				120.0,
+				390.0,
+				6.0
+			],
+			[
+				135.0,
+				60.0,
+				5.0,
+				60.0
+			],
+			[
+				340.0,
+				55.0,
+				6.0,
+				65.0
+			]
+		],
+		"relief_range_m": [
+			0.002,
+			0.037470246822359
+		],
+		"segments": 30,
+		"triangles": 119616
+	},
+	"samples": [
+		{
+			"camera_position": "(-74.0, 1.739137, -82.0)",
+			"file": "path-close-a57-before.png",
+			"median_draw_calls": 2118,
+			"median_fps": 11.5500115500116,
+			"median_primitives": 2535176,
+			"median_process_ms": 68.318,
+			"orientation": "[X: (0.980581, 0.0, -0.196116), Y: (-0.110553, 0.825971, -0.552765), Z: (0.161986, 0.563712, 0.809931)]",
+			"p95_frame_ms": 107.943,
+			"site": "path-close",
+			"variant": "a57-before"
+		},
+		{
+			"camera_position": "(-76.0, 1.743047, -81.0)",
+			"file": "courtyard-a57-before.png",
+			"median_draw_calls": 2891,
+			"median_fps": 10.1861000478747,
+			"median_primitives": 2105075,
+			"median_process_ms": 57.444,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 114.964,
+			"site": "courtyard",
+			"variant": "a57-before"
+		},
+		{
+			"camera_position": "(-75.3, 1.740117, -78.5)",
+			"file": "grass-bed-a57-before.png",
+			"median_draw_calls": 1862,
+			"median_fps": 10.1836104972657,
+			"median_primitives": 3135645,
+			"median_process_ms": 55.314,
+			"orientation": "[X: (0.796163, 0.0, -0.605082), Y: (-0.291985, 0.875866, -0.384192), Z: (0.529971, 0.482554, 0.697332)]",
+			"p95_frame_ms": 127.382,
+			"site": "grass-bed",
+			"variant": "a57-before"
+		},
+		{
+			"camera_position": "(-74.0, 1.739531, -82.0)",
+			"file": "path-close-a59-micro-pbr.png",
+			"median_draw_calls": 2078,
+			"median_fps": 10.0828812841558,
+			"median_primitives": 2569545,
+			"median_process_ms": 71.949,
+			"micro": {
+				"actual_vertex_displacement": true,
+				"base_clipped_under_patch": true,
+				"coarse_collision_retained": true,
+				"medium_triangles": 28800,
+				"micro_relief_visual_only_under_2cm": true,
+				"near_grid_m": 0.02,
+				"near_triangles": 80000,
+				"texture_samples": "3 baked PBR atlases; extra height fetch only in vertex stage"
+			},
+			"orientation": "[X: (0.980581, 0.0, -0.196116), Y: (-0.110553, 0.825971, -0.552765), Z: (0.161986, 0.563712, 0.809931)]",
+			"p95_frame_ms": 117.197,
+			"site": "path-close",
+			"variant": "a59-micro-pbr"
+		},
+		{
+			"camera_position": "(-76.0, 1.743047, -81.0)",
+			"file": "courtyard-a59-micro-pbr.png",
+			"median_draw_calls": 2893,
+			"median_fps": 12.6601509089988,
+			"median_primitives": 2213875,
+			"median_process_ms": 63.312,
+			"micro": {
+				"actual_vertex_displacement": true,
+				"base_clipped_under_patch": true,
+				"coarse_collision_retained": true,
+				"medium_triangles": 28800,
+				"micro_relief_visual_only_under_2cm": true,
+				"near_grid_m": 0.02,
+				"near_triangles": 80000,
+				"texture_samples": "3 baked PBR atlases; extra height fetch only in vertex stage"
+			},
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 103.171,
+			"site": "courtyard",
+			"variant": "a59-micro-pbr"
+		},
+		{
+			"camera_position": "(-75.3, 1.740117, -78.5)",
+			"file": "grass-bed-a59-micro-pbr.png",
+			"median_draw_calls": 1865,
+			"median_fps": 10.6277831507126,
+			"median_primitives": 3244445,
+			"median_process_ms": 71.819,
+			"micro": {
+				"actual_vertex_displacement": true,
+				"base_clipped_under_patch": true,
+				"coarse_collision_retained": true,
+				"medium_triangles": 28800,
+				"micro_relief_visual_only_under_2cm": true,
+				"near_grid_m": 0.02,
+				"near_triangles": 80000,
+				"texture_samples": "3 baked PBR atlases; extra height fetch only in vertex stage"
+			},
+			"orientation": "[X: (0.796163, 0.0, -0.605082), Y: (-0.291985, 0.875866, -0.384192), Z: (0.529971, 0.482554, 0.697332)]",
+			"p95_frame_ms": 139.805,
+			"site": "grass-bed",
+			"variant": "a59-micro-pbr"
+		},
+		{
+			"camera_position": "(-74.0, 1.739531, -82.0)",
+			"file": "path-close-a59-clay-world.png",
+			"median_draw_calls": 2078,
+			"median_fps": 13.419936657899,
+			"median_primitives": 2569547,
+			"median_process_ms": 63.819,
+			"micro": {
+				"actual_vertex_displacement": true,
+				"base_clipped_under_patch": true,
+				"coarse_collision_retained": true,
+				"medium_triangles": 28800,
+				"micro_relief_visual_only_under_2cm": true,
+				"near_grid_m": 0.02,
+				"near_triangles": 80000,
+				"texture_samples": "3 baked PBR atlases; extra height fetch only in vertex stage"
+			},
+			"orientation": "[X: (0.980581, 0.0, -0.196116), Y: (-0.110553, 0.825971, -0.552765), Z: (0.161986, 0.563712, 0.809931)]",
+			"p95_frame_ms": 83.325,
+			"site": "path-close",
+			"variant": "a59-clay-world"
+		},
+		{
+			"camera_position": "(-80.0, 1.750664, -2.0)",
+			"file": "main-road-a58-road-no-overlay.png",
+			"median_draw_calls": 1805,
+			"median_fps": 19.5986202571339,
+			"median_primitives": 634721,
+			"median_process_ms": 186.779,
+			"micro": {
+				"actual_vertex_displacement": true,
+				"base_clipped_under_patch": false,
+				"coarse_collision_retained": true,
+				"medium_triangles": 28800,
+				"micro_relief_visual_only_under_2cm": true,
+				"near_grid_m": 0.02,
+				"near_triangles": 80000,
+				"texture_samples": "3 baked PBR atlases; extra height fetch only in vertex stage"
+			},
+			"orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+			"p95_frame_ms": 59.943,
+			"site": "main-road",
+			"variant": "a58-road-no-overlay"
+		},
+		{
+			"camera_position": "(-74.0, 1.739531, -82.0)",
+			"file": "path-close-a59-eco.png",
+			"median_draw_calls": 1607,
+			"median_fps": 19.7024923652842,
+			"median_primitives": 2569547,
+			"median_process_ms": 58.357,
+			"micro": {
+				"actual_vertex_displacement": true,
+				"base_clipped_under_patch": true,
+				"coarse_collision_retained": true,
+				"medium_triangles": 28800,
+				"micro_relief_visual_only_under_2cm": true,
+				"near_grid_m": 0.02,
+				"near_triangles": 80000,
+				"texture_samples": "3 baked PBR atlases; extra height fetch only in vertex stage"
+			},
+			"orientation": "[X: (0.980581, 0.0, -0.196116), Y: (-0.110553, 0.825971, -0.552765), Z: (0.161986, 0.563712, 0.809931)]",
+			"p95_frame_ms": 58.544,
+			"site": "path-close",
+			"variant": "a59-eco"
+		},
+		{
+			"camera_position": "(-76.0, 1.743047, -81.0)",
+			"file": "courtyard-a59-eco.png",
+			"median_draw_calls": 2047,
+			"median_fps": 24.2577139530371,
+			"median_primitives": 1944755,
+			"median_process_ms": 34.314,
+			"micro": {
+				"actual_vertex_displacement": true,
+				"base_clipped_under_patch": true,
+				"coarse_collision_retained": true,
+				"medium_triangles": 28800,
+				"micro_relief_visual_only_under_2cm": true,
+				"near_grid_m": 0.02,
+				"near_triangles": 80000,
+				"texture_samples": "3 baked PBR atlases; extra height fetch only in vertex stage"
+			},
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 48.134,
+			"site": "courtyard",
+			"variant": "a59-eco"
+		},
+		{
+			"camera_position": "(-75.3, 1.740117, -78.5)",
+			"file": "grass-bed-a59-eco.png",
+			"median_draw_calls": 1467,
+			"median_fps": 19.776525264511,
+			"median_primitives": 2993265,
+			"median_process_ms": 41.044,
+			"micro": {
+				"actual_vertex_displacement": true,
+				"base_clipped_under_patch": true,
+				"coarse_collision_retained": true,
+				"medium_triangles": 28800,
+				"micro_relief_visual_only_under_2cm": true,
+				"near_grid_m": 0.02,
+				"near_triangles": 80000,
+				"texture_samples": "3 baked PBR atlases; extra height fetch only in vertex stage"
+			},
+			"orientation": "[X: (0.796163, 0.0, -0.605082), Y: (-0.291985, 0.875866, -0.384192), Z: (0.529971, 0.482554, 0.697332)]",
+			"p95_frame_ms": 57.935,
+			"site": "grass-bed",
+			"variant": "a59-eco"
+		}
+	]
+}

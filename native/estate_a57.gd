@@ -5,11 +5,12 @@ var ground57:GroundA57
 var finish57:Node3D
 var qa57:bool=false
 var resume57:bool=false
+func use_a56_facade()->bool:return true
 func a33_path()->String:return "user://elyfarm-a57-qa-save.json" if qa57 or resume57 else "user://elyfarm-a57-save.json"
 func _ready()->void:
  qa57="--a57-ground-qa" in OS.get_cmdline_user_args();resume57="--a57-resume-qa" in OS.get_cmdline_user_args()
  await super._ready();var h:EstateHomesteadA30=(geometry as EstateGeometryA30).homestead
- finish57=Finish57.new();h.house.add_child(finish57);finish57.apply_house(h);finish57.add_warm_facade_lamps(lights_a55,h)
+ if use_a56_facade():finish57=Finish57.new();h.house.add_child(finish57);finish57.apply_house(h);finish57.add_warm_facade_lamps(lights_a55,h)
  ground57=Ground57.new();h.garden.add_child(ground57);ground57.apply_home(h,lawn_a54,stream_a54);ground57.apply_world_materials(geometry);stream_a54.refresh(true);apply_a55_sample(climate.sample());assert(not lookdev_mode)
  out_a30=ProjectSettings.globalize_path("res://../qa/quality/M6/play-a57/"+("headless" if DisplayServer.get_name()=="headless" else "compatibility"));DirAccess.make_dir_recursive_absolute(out_a30)
  for l in overlay_root.find_children("*","Label",true,false):

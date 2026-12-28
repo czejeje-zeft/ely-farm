@@ -1,0 +1,67 @@
+{
+  "actual_native_samples": 11,
+  "actual_vertex_displacement": true,
+  "near_and_medium_real_triangles": [
+    80000,
+    28800
+  ],
+  "rev2": "Original scan detail restored at close range, more natural albedo. Physical relief visible in clay lab. Fixed 2 exact road overlay planes; world road texture no longer peeking as stripe. Still not hyperreal; Eco 20-24 FPS at tested viewpoints.",
+  "physical_android": false,
+  "samples": [
+    [
+      "path-close",
+      "a57-before",
+      11.55
+    ],
+    [
+      "courtyard",
+      "a57-before",
+      10.19
+    ],
+    [
+      "grass-bed",
+      "a57-before",
+      10.18
+    ],
+    [
+      "path-close",
+      "a59-micro-pbr",
+      10.08
+    ],
+    [
+      "courtyard",
+      "a59-micro-pbr",
+      12.66
+    ],
+    [
+      "grass-bed",
+      "a59-micro-pbr",
+      10.63
+    ],
+    [
+      "path-close",
+      "a59-clay-world",
+      13.42
+    ],
+    [
+      "main-road",
+      "a58-road-no-overlay",
+      19.6
+    ],
+    [
+      "path-close",
+      "a59-eco",
+      19.7
+    ],
+    [
+      "courtyard",
+      "a59-eco",
+      24.26
+    ],
+    [
+      "grass-bed",
+      "a59-eco",
+      19.78
+    ]
+  ]
+}
