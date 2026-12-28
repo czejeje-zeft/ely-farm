@@ -1,0 +1,21 @@
+{
+	"actual_world_restart_loaded_remap": true,
+	"jump_peak_m": 0.891189578920603,
+	"movement_during_jump_m": 1.13477325439453,
+	"native": true,
+	"old_key_inactive": true,
+	"physical_android": false,
+	"player_control_restored": true,
+	"render_scale": 0.800000011920929,
+	"reset_persisted": true,
+	"router": {
+		"active_claims": 0,
+		"cancelled": 0,
+		"emitted_actions": 8,
+		"physical_android": false,
+		"presses_claimed": 8,
+		"releases_claimed": 8
+	},
+	"synthetic_touch_bag_pause_guide": true,
+	"synthetic_touch_map_pov_run": true
+}

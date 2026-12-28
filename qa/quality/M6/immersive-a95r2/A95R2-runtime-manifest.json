@@ -1,0 +1,39 @@
+{
+  "base": "exact A95 wrapper on A86 + accepted A89 controls, unchanged assets",
+  "startup": "res://menu_a95r2.tscn",
+  "world": "res://estate_a95r2.tscn",
+  "runtime_sha256": {
+    "native/immersive_hud_a95r2.gd": "42cca8d0292b1fdbb5c3eb52f0106167f5f9e0cdf04b48ecc9efb3eef81cb55b",
+    "native/estate_a95r2.gd": "af5a20dda84581e97a3ece73fb8c946f3a7e57a6416f4dd9c715cefb7651ce1d",
+    "native/estate_a95r2.tscn": "b154c43b4c5208ed090fb726a2bb8b9e773ff4aece752e80dd8912d38b527e6d",
+    "native/menu_a95r2.gd": "05c0ca45b50743c2cfea1d5f412c5e24c5d73ffd6d09df6c9a820a7346a057b6",
+    "native/menu_a95r2.tscn": "fe9ec5252f36ebff48d63d396021a631acbc7a1e9d007e3ccc61e8dcfed8deb3"
+  },
+  "qa_not_shipping_sha256": {
+    "native/estate_a95r2_qa.gd": "39f4d5c9af04ed9f887b1ff919886956003050fdc54b7dfde729e1a8b48b5837",
+    "native/estate_a95r2_qa.tscn": "4808b7ae64af05f5d8394d9aa4e35431427aabf1dd127e74f526683377fcd8db"
+  },
+  "proof_sha256": {
+    "qa\\quality\\M6\\immersive-a95r2\\native-mobile.txt": "c08b61200b0b3ed6f77a7e80487eb95a30e38f162fa6a0a8fb4ce1e00bab051e",
+    "qa\\quality\\M6\\immersive-a95r2\\native-desktop.txt": "8d91f166fd2652e8914e8864cbcca6ca9e3a4c337672de090893f70d4cc12efa",
+    "qa\\quality\\M6\\immersive-a95r2\\mobile\\proof.json": "606c556958576b51c9d57c7c207a909e256d5585dc049b941a038c71a4fa1093",
+    "qa\\quality\\M6\\immersive-a95r2\\desktop\\proof.json": "65adf1d54b61772051211428aa1d0829a0b8177d912cb55b6ae011f0dc838368",
+    "qa\\quality\\M6\\immersive-a95r2\\mobile\\01-prior-HUD-matched.png": "a64e64d0b1aa703755e90b1f0706d6f57c1d6dba943e8197b7b5ad3c8c4609c6",
+    "qa\\quality\\M6\\immersive-a95r2\\mobile\\02-immersive-HUD-matched.png": "c8b63d323ecc3866f7aa0d459739d2d6d468b4a129af9675930006878d05fbb7",
+    "qa\\quality\\M6\\immersive-a95r2\\mobile\\03-tools-on-demand.png": "ed1caed932c2531e6a575dadef2a3063db87db1aee2f457dbe6822431935d865",
+    "qa\\quality\\M6\\immersive-a95r2\\desktop\\01-prior-HUD-matched.png": "7163b0b6173c75e2f2e39ef6928bff3db3d6944238f1f79b066b10af737064cf",
+    "qa\\quality\\M6\\immersive-a95r2\\desktop\\02-immersive-HUD-matched.png": "f7c141c6c22f020a958641a8358538bf2b161da11c588fb2969c9e7221517a47"
+  },
+  "mobile_coverage": {
+    "prior_pct": 15.1710069444444,
+    "minimal_pct": 2.11458333333333,
+    "relative_reduction_pct": 86.0616810665446
+  },
+  "desktop_coverage": {
+    "prior_pct": 8.61449652777778,
+    "minimal_pct": 0.263888888888889,
+    "relative_reduction_pct": 96.9366881971805
+  },
+  "physical_android": false,
+  "coverage_method": "union of visible painted element bounds, conservative; hit boxes excluded"
+}

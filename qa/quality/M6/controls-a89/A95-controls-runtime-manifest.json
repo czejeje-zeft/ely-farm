@@ -1,0 +1,46 @@
+{
+  "milestone": "A95 controls on accepted A86 (internal A89 source names)",
+  "base": "A86 2fab58f + exactly existing A86 runtime assets",
+  "startup": "res://menu_a89_controls_candidate.tscn",
+  "world": "res://estate_a89_controls_candidate.tscn",
+  "runtime_sha256": {
+    "native/estate_bindings_a89.gd": "81882edf688ca8e92e8766020f2967ddd567e3ac7e5d453fab278be6ce9f5e66",
+    "native/estate_shortcuts_a89.gd": "578ecccc43cbaffd5aac37b9d2c8347c1172fb9d1d2442f2229e9b200d41fae2",
+    "native/mobile_touch_router_a84.gd": "5dd7dcfdc608e90d5ad9dd1905ad53fd309d8d2efe47ec509c5aa36f988835f6",
+    "native/mobile_touch_router_a89.gd": "a1df2414ed9357b8610df4c2b849504e07536ca1eb758d91cfd7ded99cf1cace",
+    "native/mobile_hud_a84r2.gd": "437897b3c33eb7d997741d3dce47af02bb46b7e40bdc179c8e692a81c8f0fc59",
+    "native/estate_a84_a86_candidate.gd": "c6853db40dbba829ab7c60b5a3a3f1b9ef775fd45102113fd9cd2734b83790b3",
+    "native/estate_a84_a86_candidate.tscn": "b534454a4f3fcb45bf04bbf58fb64c2c8b4d8b2667d522b98e25acdd0cf80024",
+    "native/menu_a84_a86_candidate.gd": "adcd86295d65bb5cc43959dfd4c7ed66c2c2174b258ef403dafd03b3296a7b51",
+    "native/menu_a84_a86_candidate.tscn": "c899aff39f256a8ba1773c0347060db026c7ba24dda9ef06ea1a9768d03a952a",
+    "native/estate_a89_controls_candidate.gd": "ebdd9a92b4e897fdd982860112f99194d1b2c990ed3817c38675b9e795d9d0b9",
+    "native/estate_a89_controls_candidate.tscn": "10eb80b2d9ba9d5f31c194bcc0a49b585065fad6943300c9cff7ba43b666d74f",
+    "native/menu_a89_controls_candidate.gd": "b59fab3f6f7c92d39a7ce93aad24547a39acb24d372e3197a0ea61e7ed3648f3",
+    "native/menu_a89_controls_candidate.tscn": "e01e73ff41bf45be3df13e4fc6b9e349f4c14a0e2fe2d368f358bc0ca64689f1"
+  },
+  "qa_not_shipping_sha256": {
+    "native/estate_a89_controls_qa.gd": "7ab17e666ee4409bca01cf6fe7f0647df13bb4f93a6c3e76f4d6243e06dfdbde",
+    "native/estate_a89_controls_qa.tscn": "f802d306a287ad46fe4a33ff316cdf47a60beeed7fff07212090d26bd1b440a0",
+    "native/a89_persistence_qa.gd": "c30350712e2206139684f4279147896212677897c7936c50ed0507d7d4c6ed5b",
+    "native/a89_persistence_qa.tscn": "650e3f16021eac5bab196deaca1929a83ecbf7a058c6409b9821afd334a497eb"
+  },
+  "proof_sha256": {
+    "qa\\quality\\M6\\controls-a89\\native-windows.txt": "50b8b2172b918930cbf3e77fa6e4b9dc9944648d9e5b88f2f7f8044e4c46d089",
+    "qa\\quality\\M6\\controls-a89\\native-mobile-restart.txt": "3255da6689521a4214b3d56f681e6ce2d75c6a0c7709784b2beb0171a559de38",
+    "qa\\quality\\M6\\controls-a89\\windows\\controls-proof.json": "9e0e3ff9aa1eb42fdeef003866de108cca723a9d9785110bdec8242c9d4a1630",
+    "qa\\quality\\M6\\controls-a89\\mobile-synthetic\\controls-proof.json": "4d619d76cd5e5b528fd7d9b99aa4889b24e7e63329cd179fe876b3e5ebf9b3a7",
+    "qa\\quality\\M6\\controls-a89\\windows\\windows-controls.png": "638ca13a37e80241b27b3554255ab519f7a509726517de83972a60b0615b285d",
+    "qa\\quality\\M6\\controls-a89\\windows\\windows-actual-two-items-bag.png": "fe9a34d8c0e7da0d17805eb3523e1900696ff382f61b18c1050fd9072ebf2ebc",
+    "qa\\quality\\M6\\controls-a89\\mobile-synthetic\\mobile-hud-safe-actual.png": "754a8a96ebe594f07257e460e7054e290c75ff4bc0371278a8285f0078bcb5a7",
+    "qa\\quality\\M6\\controls-a89\\mobile-synthetic\\mobile-controls-actual.png": "81d9956e8d35fdfe3f61d95bb29c34b28413051e1f5a2784a09fc6dd6ee3fb42",
+    "qa\\quality\\M6\\controls-a89\\mobile-synthetic\\mobile-bag-actual.png": "7eb5d1f7c12cbc728ed2615fc8a39ed67e89914f63ca66b1089bf413d4a8f5dd",
+    "qa\\quality\\M6\\controls-a89\\cloud-verified\\qa\\quality\\M6\\controls-a89\\cloud\\mobile-first.txt": "a0bca4d94ec19dad5de45b8613f0a101ccce0c5126d57888bb5f9c2920d045e0",
+    "qa\\quality\\M6\\controls-a89\\cloud-verified\\qa\\quality\\M6\\controls-a89\\cloud\\persistence-defaults.txt": "9e9a7704d6d7f85b1e925eb5ad475e9f1cfeffb2bbeee135c6979281c06f23fd",
+    "qa\\quality\\M6\\controls-a89\\cloud-verified\\qa\\quality\\M6\\controls-a89\\cloud\\persistence-read-reset.txt": "2ce8cbdd122f8d108cfc275bef26132e16d2fa016b5491d0955172fb474bc13a",
+    "qa\\quality\\M6\\controls-a89\\cloud-verified\\qa\\quality\\M6\\controls-a89\\cloud\\persistence-write.txt": "69062076e3521d5b4cd4072d16aa5ca44edb20d5f7f951270a15caf16c1d38b7",
+    "qa\\quality\\M6\\controls-a89\\cloud-verified\\qa\\quality\\M6\\controls-a89\\cloud\\windows-keyboard-first.txt": "49e03e2c7ed332da28324cf5a879b517a6f03d14802bb7a7abbdb6cfdd00639f"
+  },
+  "physical_android_verified": false,
+  "display_config": "retain canvas_items/expand, 1280x720 base, sensor landscape=4, Android immersive_mode=true",
+  "no_production_changes": true
+}

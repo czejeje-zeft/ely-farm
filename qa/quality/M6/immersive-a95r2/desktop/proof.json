@@ -1,0 +1,14 @@
+{
+	"after_pct": 0.263888888888889,
+	"before_pct": 8.61449652777778,
+	"coverage_metric": "union of visible painted element bounding rectangles, conservative not alpha pixel count; excludes hit boxes and hidden controls",
+	"desktop": {
+		"map_view_pause_bag_controls_shortcuts": true,
+		"permanent_tool_buttons": 0
+	},
+	"fixed_3d_scale": 0.800000011920929,
+	"logical_view": "[P: (0.0, 0.0), S: (1600.0, 720.0)]",
+	"matched_camera_time": true,
+	"native": true,
+	"reduction_pct": 96.9366881971805
+}

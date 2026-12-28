@@ -1,0 +1,30 @@
+{
+	"after_pct": 2.11458333333333,
+	"before_pct": 15.1710069444444,
+	"coverage_metric": "union of visible painted element bounding rectangles, conservative not alpha pixel count; excludes hit boxes and hidden controls",
+	"fixed_3d_scale": 0.800000011920929,
+	"logical_view": "[P: (0.0, 0.0), S: (1600.0, 720.0)]",
+	"matched_camera_time": true,
+	"mobile": {
+		"actual_equip_next_drop": true,
+		"actual_pickups": 2,
+		"bag_actual": true,
+		"hit_target_logical": 76.0,
+		"map_pov_pause_run": true,
+		"movement_during_jump_m": 1.13477325439453,
+		"outside_touch_preserved": true,
+		"physical_android": false,
+		"router": {
+			"active_claims": 0,
+			"cancelled": 0,
+			"emitted_actions": 18,
+			"physical_android": false,
+			"presses_claimed": 18,
+			"releases_claimed": 18
+		},
+		"two_finger_jump_peak_m": 0.891189578920603,
+		"visible_icon_count_idle": 6
+	},
+	"native": true,
+	"reduction_pct": 86.0616810665446
+}
