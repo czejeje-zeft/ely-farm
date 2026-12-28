@@ -1,0 +1,295 @@
+{
+  "technical": "PASS 6 independently reviewed source LOD sets, 36 native views, 12 extracted authored lower tiers; no reconstructed geometry",
+  "native_specimens": {
+    "native_views": [
+      {
+        "id": "flagship-luxury-saloon",
+        "variants": [
+          {
+            "actual_center_offset_m": 0.820257902145386,
+            "images": [
+              "flagship-luxury-saloon-lod0-quarter.png",
+              "flagship-luxury-saloon-lod0-profile.png"
+            ],
+            "lod": 0,
+            "native_size_m": [
+              2.30399894714355,
+              1.64051580429077,
+              5.46259784698486
+            ],
+            "native_triangles": 176403
+          },
+          {
+            "actual_center_offset_m": 0.819973587989807,
+            "images": [
+              "flagship-luxury-saloon-lod1-quarter.png",
+              "flagship-luxury-saloon-lod1-profile.png"
+            ],
+            "lod": 1,
+            "native_size_m": [
+              2.30399894714355,
+              1.63994717597961,
+              5.46259784698486
+            ],
+            "native_triangles": 67565
+          },
+          {
+            "actual_center_offset_m": 0.824003994464874,
+            "images": [
+              "flagship-luxury-saloon-lod2-quarter.png",
+              "flagship-luxury-saloon-lod2-profile.png"
+            ],
+            "lod": 2,
+            "native_size_m": [
+              2.29966115951538,
+              1.63117754459381,
+              5.46259784698486
+            ],
+            "native_triangles": 20076
+          }
+        ]
+      },
+      {
+        "id": "luxury-suv",
+        "variants": [
+          {
+            "actual_center_offset_m": 0.924136638641357,
+            "images": [
+              "luxury-suv-lod0-quarter.png",
+              "luxury-suv-lod0-profile.png"
+            ],
+            "lod": 0,
+            "native_size_m": [
+              2.35403728485107,
+              1.84827327728271,
+              5.16465854644775
+            ],
+            "native_triangles": 183103
+          },
+          {
+            "actual_center_offset_m": 0.924136638641357,
+            "images": [
+              "luxury-suv-lod1-quarter.png",
+              "luxury-suv-lod1-profile.png"
+            ],
+            "lod": 1,
+            "native_size_m": [
+              2.35403728485107,
+              1.84827327728271,
+              5.16465854644775
+            ],
+            "native_triangles": 70387
+          },
+          {
+            "actual_center_offset_m": 0.926289081573486,
+            "images": [
+              "luxury-suv-lod2-quarter.png",
+              "luxury-suv-lod2-profile.png"
+            ],
+            "lod": 2,
+            "native_size_m": [
+              2.34369134902954,
+              1.8405773639679,
+              5.16465950012207
+            ],
+            "native_triangles": 19618
+          }
+        ]
+      },
+      {
+        "id": "desert-performance-pickup",
+        "variants": [
+          {
+            "actual_center_offset_m": 1.03818726539612,
+            "images": [
+              "desert-performance-pickup-lod0-quarter.png",
+              "desert-performance-pickup-lod0-profile.png"
+            ],
+            "lod": 0,
+            "native_size_m": [
+              2.2945249080658,
+              2.07637453079224,
+              5.7177152633667
+            ],
+            "native_triangles": 177287
+          },
+          {
+            "actual_center_offset_m": 1.03818726539612,
+            "images": [
+              "desert-performance-pickup-lod1-quarter.png",
+              "desert-performance-pickup-lod1-profile.png"
+            ],
+            "lod": 1,
+            "native_size_m": [
+              2.2945249080658,
+              2.07637453079224,
+              5.7177152633667
+            ],
+            "native_triangles": 73666
+          },
+          {
+            "actual_center_offset_m": 1.04439771175385,
+            "images": [
+              "desert-performance-pickup-lod2-quarter.png",
+              "desert-performance-pickup-lod2-profile.png"
+            ],
+            "lod": 2,
+            "native_size_m": [
+              2.2945249080658,
+              2.0639533996582,
+              5.71228218078613
+            ],
+            "native_triangles": 20774
+          }
+        ]
+      },
+      {
+        "id": "race-sport-bike",
+        "variants": [
+          {
+            "actual_center_offset_m": 0.583999991416931,
+            "images": [
+              "race-sport-bike-lod0-quarter.png",
+              "race-sport-bike-lod0-profile.png"
+            ],
+            "lod": 0,
+            "native_size_m": [
+              0.810000002384186,
+              1.16799998283386,
+              2.04576516151428
+            ],
+            "native_triangles": 93504
+          },
+          {
+            "actual_center_offset_m": 0.584127366542816,
+            "images": [
+              "race-sport-bike-lod1-quarter.png",
+              "race-sport-bike-lod1-profile.png"
+            ],
+            "lod": 1,
+            "native_size_m": [
+              0.80774998664856,
+              1.16609919071198,
+              2.04518508911133
+            ],
+            "native_triangles": 35367
+          },
+          {
+            "actual_center_offset_m": 0.584132671356201,
+            "images": [
+              "race-sport-bike-lod2-quarter.png",
+              "race-sport-bike-lod2-profile.png"
+            ],
+            "lod": 2,
+            "native_size_m": [
+              0.803861916065216,
+              1.16609919071198,
+              2.04076027870178
+            ],
+            "native_triangles": 5618
+          }
+        ]
+      },
+      {
+        "id": "jump-dirt-bike",
+        "variants": [
+          {
+            "actual_center_offset_m": 0.808597207069397,
+            "images": [
+              "jump-dirt-bike-lod0-quarter.png",
+              "jump-dirt-bike-lod0-profile.png"
+            ],
+            "lod": 0,
+            "native_size_m": [
+              0.915997624397278,
+              1.61719441413879,
+              2.27206969261169
+            ],
+            "native_triangles": 79582
+          },
+          {
+            "actual_center_offset_m": 0.808597207069397,
+            "images": [
+              "jump-dirt-bike-lod1-quarter.png",
+              "jump-dirt-bike-lod1-profile.png"
+            ],
+            "lod": 1,
+            "native_size_m": [
+              0.915997624397278,
+              1.61719441413879,
+              2.27180576324463
+            ],
+            "native_triangles": 32199
+          },
+          {
+            "actual_center_offset_m": 0.816526174545288,
+            "images": [
+              "jump-dirt-bike-lod2-quarter.png",
+              "jump-dirt-bike-lod2-profile.png"
+            ],
+            "lod": 2,
+            "native_size_m": [
+              0.899718523025513,
+              1.59998857975006,
+              2.26571416854858
+            ],
+            "native_triangles": 4280
+          }
+        ]
+      },
+      {
+        "id": "grand-touring-bike",
+        "variants": [
+          {
+            "actual_center_offset_m": 0.694000005722046,
+            "images": [
+              "grand-touring-bike-lod0-quarter.png",
+              "grand-touring-bike-lod0-profile.png"
+            ],
+            "lod": 0,
+            "native_size_m": [
+              1.07000005245209,
+              1.38800001144409,
+              2.44025039672852
+            ],
+            "native_triangles": 94232
+          },
+          {
+            "actual_center_offset_m": 0.694378793239594,
+            "images": [
+              "grand-touring-bike-lod1-quarter.png",
+              "grand-touring-bike-lod1-profile.png"
+            ],
+            "lod": 1,
+            "native_size_m": [
+              1.06879997253418,
+              1.38639616966248,
+              2.43986225128174
+            ],
+            "native_triangles": 35210
+          },
+          {
+            "actual_center_offset_m": 0.694401204586029,
+            "images": [
+              "grand-touring-bike-lod2-quarter.png",
+              "grand-touring-bike-lod2-profile.png"
+            ],
+            "lod": 2,
+            "native_size_m": [
+              1.05969977378845,
+              1.38636231422424,
+              2.43663620948792
+            ],
+            "native_triangles": 6413
+          }
+        ]
+      }
+    ],
+    "physical_android": false,
+    "rendered": true,
+    "six_source_models": true
+  },
+  "visual": "Interim LOD selection only, not final hyperreal acceptance. LOD1 close silhouette preserved; LOD2 spokes/tires and trim collapse so distance-only.",
+  "all_contacts_reviewed": true,
+  "physical_android": false
+}

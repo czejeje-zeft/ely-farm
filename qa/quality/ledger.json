@@ -1103,7 +1103,11 @@
         "qa/quality/M4/cars-a50/review.json",
         "qa/quality/M4/cars-a50/wide/route.json",
         "qa/quality/M4/cars-a50/wide/resume.json",
-        "qa/quality/M4/cars-a50/wide/corrected-contact.jpg"
+        "qa/quality/M4/cars-a50/wide/corrected-contact.jpg",
+        "qa/quality/M4/vehicle-lod-a51/review.json",
+        "qa/quality/M4/vehicle-lod-a51/native/specimens.json",
+        "qa/quality/M4/helmet-a51/native/proof.json",
+        "qa/quality/M4/helmet-a51/native/contact.jpg"
       ],
       "required_gameplay_tasks": [
         {
@@ -1187,7 +1191,7 @@
           "review": "Unique item state and input equip/drop proven; actual source first-person right arm and wrist model attached. Fixed baked arm and actual speed bob, no live finger grip, synchronous pickup or tool use. Not mobile verified."
         }
       ],
-      "review": "A34 seven independent native source-response/model reviews: five provider-denial signs rejected; two genuine CC0 models (offroad 4x4 and generic retro scooter) both rejected for warps, fused mesh and appearance. No vehicle was integrated from A34. Original vehicle modeling remains necessary; M1 failed. A36 own parameterized sedan three actual renders; corrected winding and curvature, separate four doors/wheels and actual 4.98MB GLB exported. Still visually unacceptable toy-like silhouette, incomplete wheel wells and cabin; stored but not integrated. No driving proof. A38 seven individually reviewed authored CC BY source models; 3 cars six actual hinged panels each, 4 bikes imported lean animation pose; six interim candidates, one incorrect scooter; all below final hyperreal gate. A41 real canonical tractor: 24.24m, native keyboard and simultaneous screen touch, actual GUI, corrected chase collision, park/Continue. Rendered visuals FAIL. A42 real 206 livestock individuals source rigs, shared feed mass, clock-based feeding, saved needs and individual motion all restored. Visual and performance FAIL; legacy pens and ponds not yet replaced. A48 independent three iterations and actual reimport proof for generic modern scooter CC BY derivative; wheel/fork remains functional, final visual FAIL, not Vario. A49 actual 7 parked models, 3 physical shutters, 13.07m actual staged input route, source 3 driver door tests and Continue. Interim architecture and visual FAIL; 14.8\u201329.2 FPS. A50 native 3 driveable source cars; 53m local cumulative input routes incl physical shutter collision, reverse after Continue, source engines and multi-touch. Worst driver target error reduced from ~47cm to ~6cm. Visual/performance FAIL, staged test route, Android unqualified."
+      "review": "A34 seven independent native source-response/model reviews: five provider-denial signs rejected; two genuine CC0 models (offroad 4x4 and generic retro scooter) both rejected for warps, fused mesh and appearance. No vehicle was integrated from A34. Original vehicle modeling remains necessary; M1 failed. A36 own parameterized sedan three actual renders; corrected winding and curvature, separate four doors/wheels and actual 4.98MB GLB exported. Still visually unacceptable toy-like silhouette, incomplete wheel wells and cabin; stored but not integrated. No driving proof. A38 seven individually reviewed authored CC BY source models; 3 cars six actual hinged panels each, 4 bikes imported lean animation pose; six interim candidates, one incorrect scooter; all below final hyperreal gate. A41 real canonical tractor: 24.24m, native keyboard and simultaneous screen touch, actual GUI, corrected chase collision, park/Continue. Rendered visuals FAIL. A42 real 206 livestock individuals source rigs, shared feed mass, clock-based feeding, saved needs and individual motion all restored. Visual and performance FAIL; legacy pens and ponds not yet replaced. A48 independent three iterations and actual reimport proof for generic modern scooter CC BY derivative; wheel/fork remains functional, final visual FAIL, not Vario. A49 actual 7 parked models, 3 physical shutters, 13.07m actual staged input route, source 3 driver door tests and Continue. Interim architecture and visual FAIL; 14.8\u201329.2 FPS. A50 native 3 driveable source cars; 53m local cumulative input routes incl physical shutter collision, reverse after Continue, source engines and multi-touch. Worst driver target error reduced from ~47cm to ~6cm. Visual/performance FAIL, staged test route, Android unqualified. A51 independently reviewed 6 authored vehicle source LOD sets, 36 real native views; LOD1 suitable interim, LOD2 distance-only due collapsed details. Four real helmet specimen views, interim only; bike runtime testing pending."
     },
     {
       "id": "M5",
@@ -1369,5 +1373,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "A50 native 3 car drive, actual physical shutter block, road tests, source wheels, seat IK, CC0 engine loops, multi-touch, Continue and reverse, actual corrected first person. A51 motorcycle source LODs and rider implementation next."
+  "last_checkpoint": "A51 six individually rendered authored vehicle LOD sets (36 native frames), four-view helmet specimen and four source motorcycle audio loops. Bike game route source prepared, headless test in progress."
 }

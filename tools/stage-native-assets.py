@@ -690,3 +690,22 @@ if (a50_audio/'manifest.json').exists():
         src=a50_audio/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256']
         copy_changed(src,a50_dest/src.name)
     copy_changed(a50_audio/'manifest.json',a50_dest/'manifest.json')
+
+# A51 independently rendered authored source vehicle LODs.
+a51_lod=root/'assets/source-vehicle-lod-a51'
+if (a51_lod/'manifest.json').exists():
+    a51_info=json.loads((a51_lod/'manifest.json').read_text(encoding='utf-8'));a51_dest=out/'vehicle-lod-a51';a51_dest.mkdir(exist_ok=True)
+    for item in a51_info['entries']:
+        src=a51_lod/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256'];copy_changed(src,a51_dest/src.name)
+    copy_changed(a51_lod/'manifest.json',a51_dest/'manifest.json')
+# A51 separately reviewed helmet specimen and four recorded engine loops.
+a51_helm=root/'assets/source-helmet-a51'
+if (a51_helm/'manifest.json').exists():
+    a51_info=json.loads((a51_helm/'manifest.json').read_text(encoding='utf-8'));a51_dest=out/'helmet-a51';a51_dest.mkdir(exist_ok=True)
+    src=a51_helm/a51_info['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==a51_info['sha256'];copy_changed(src,a51_dest/src.name);copy_changed(a51_helm/'manifest.json',a51_dest/'manifest.json')
+a51_audio=root/'assets/source-bike-a51-audio'
+if (a51_audio/'manifest.json').exists():
+    a51_info=json.loads((a51_audio/'manifest.json').read_text(encoding='utf-8'));a51_dest=out/'bike-a51-audio';a51_dest.mkdir(exist_ok=True)
+    for item in a51_info['files']:
+        src=a51_audio/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256'];copy_changed(src,a51_dest/src.name)
+    copy_changed(a51_audio/'manifest.json',a51_dest/'manifest.json')

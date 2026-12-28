@@ -1,0 +1,15 @@
+{
+  "file": "black-motorcycle-helmet.glb",
+  "source": "https://mint.gg/free-3d-models/black-motorcycle-helmet",
+  "source_url": "https://mint.gg/free-3d-models/download/black-motorcycle-helmet.glb",
+  "license": "CC0 1.0",
+  "sha256": "2ec2a968dee8afa6e8f1c3e4706111d19eddd4396087e6ae7721590da3a4c5a3",
+  "bytes": 1337564,
+  "triangles": 19262,
+  "visual_candidate": "Interim visual helmet only, rendered four angles, +Z front; molded contours and baked sheen still not hyperreal. No safety certification.",
+  "native_dimensions_m": [
+    0.276821,
+    0.31,
+    0.33125
+  ]
+}

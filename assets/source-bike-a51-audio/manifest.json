@@ -1,0 +1,73 @@
+{
+  "files": [
+    {
+      "asset": "sport",
+      "file": "sport-idle.wav",
+      "page": "https://freesound.org/people/Sclolex/sounds/211668/",
+      "author": "Sclolex",
+      "source_url": "https://cdn.freesound.org/previews/211/211668_985466-hq.mp3",
+      "source_file": "sport-source.mp3",
+      "source_sha256": "79ea74a80ec5788e316b5ad005e81a17e2c313ce26961b8064670a4e8f4a7540",
+      "sha256": "7ae513ebf9fa7c3361b74e999fccdfc9d6eec48f6246ca6dcb0251ec81697a0f",
+      "license": "CC0 1.0",
+      "duration_s": 8.88,
+      "start_s": 5.0,
+      "end_s": 14.0,
+      "loop_crossfade_s": 0.12,
+      "rms_dbfs": -22.712434038046116,
+      "description": "generic nonmusical motorcycle engine SFX for positional audio, not exact OEM vehicle audio"
+    },
+    {
+      "asset": "trail",
+      "file": "trail-idle.wav",
+      "page": "https://freesound.org/people/Singular_Estudio/sounds/510231/",
+      "author": "Singular_Estudio",
+      "source_url": "https://cdn.freesound.org/previews/510/510231_2053141-hq.mp3",
+      "source_file": "trail-source.mp3",
+      "source_sha256": "8695ad4cba5a390fe32056353499b13b3e7901d77ee1db2baba57a2f15af4124",
+      "sha256": "3f12731b2eb96faf598a6eae23434a2526637bfe7f158af1f002b16706c673f9",
+      "license": "CC0 1.0",
+      "duration_s": 9.88,
+      "start_s": 10.0,
+      "end_s": 20.0,
+      "loop_crossfade_s": 0.12,
+      "rms_dbfs": -18.416375079047505,
+      "description": "generic nonmusical motorcycle engine SFX for positional audio, not exact OEM vehicle audio"
+    },
+    {
+      "asset": "touring",
+      "file": "touring-idle.wav",
+      "page": "https://freesound.org/people/brucehep/sounds/724080/",
+      "author": "brucehep",
+      "source_url": "https://cdn.freesound.org/previews/724/724080_5796720-hq.mp3",
+      "source_file": "touring-source.mp3",
+      "source_sha256": "e8cb6c5d36915b0439893466d4f0959f8bfb2fa99a90a6a870b5ae0c74c51558",
+      "sha256": "2a178790106656fe7968d4b238f8821043365239128bdefd4171b3d1727d33f2",
+      "license": "CC0 1.0",
+      "duration_s": 9.88,
+      "start_s": 7.0,
+      "end_s": 17.0,
+      "loop_crossfade_s": 0.12,
+      "rms_dbfs": -18.416375079047505,
+      "description": "generic nonmusical motorcycle engine SFX for positional audio, not exact OEM vehicle audio"
+    },
+    {
+      "asset": "scooter",
+      "file": "scooter-idle.wav",
+      "page": "https://freesound.org/people/Dmitry_mansurev64/sounds/747916/",
+      "author": "Dmitry_mansurev64",
+      "source_url": "https://cdn.freesound.org/previews/747/747916_16197341-hq.mp3",
+      "source_file": "scooter-source.mp3",
+      "source_sha256": "e85de21b96ae247928d0e1cb237713ed64513103690600c6ba6ba5b57139249d",
+      "sha256": "8aa50246c5e6c3a69dad88d66956680b0b1f80ffec5b18d1efddbc122b890ee1",
+      "license": "CC0 1.0",
+      "duration_s": 7.88,
+      "start_s": 0.3,
+      "end_s": 8.3,
+      "loop_crossfade_s": 0.12,
+      "rms_dbfs": -19.330932892440607,
+      "description": "generic nonmusical motorcycle engine SFX for positional audio, not exact OEM vehicle audio"
+    }
+  ],
+  "no_music": true
+}

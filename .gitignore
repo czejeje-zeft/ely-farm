@@ -138,3 +138,12 @@ qa/quality/M4/cars-a50/**/*.png
 qa/quality/M4/cars-a50/*-local.txt
 qa/quality/M4/cars-a50-import-local.txt
 native/inspect_a50_wheel_local.gd
+
+# A51 source model actual PNG originals & local traces.
+qa/quality/M4/vehicle-lod-a51/**/*.png
+qa/quality/M4/vehicle-lod-a51/*-local.txt
+qa/quality/M4/helmet-a51/**/*.png
+qa/quality/M4/helmet-a51/*-local.txt
+qa/quality/M4/bikes-a51/**/*.png
+qa/quality/M4/bikes-a51/*-local.txt
+qa/quality/M4/bikes-a51-import-local.txt
