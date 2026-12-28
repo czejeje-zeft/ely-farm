@@ -33,6 +33,8 @@ var focus:Vector3=Vector3.ZERO
 var focus_override:bool=false
 var active:bool=false
 var player_ref:Node3D
+# Optional A52 controller; older candidate routes still use the same ordinary wander.
+var aquatic_controller:Node3D
 var rng:=RandomNumberGenerator.new()
 func build(is_rendered:bool)->void:
  rendered=is_rendered;rng.seed=192604
@@ -74,6 +76,7 @@ func _physics_process(dt:float)->void:
   update_visuals(refresh)
 func step(dt:float)->void:
  for a in agents:
+  if is_instance_valid(aquatic_controller) and aquatic_controller.handles(a):aquatic_controller.step_agent(a,dt,self);continue
   a.timer=float(a.timer)-dt;var kind:String=a.species
   if a.mode=="walk" and is_instance_valid(player_ref) and Vector2(to_local(player_ref.global_position).x,to_local(player_ref.global_position).z).distance_to(a.position)<float(RADIUS[kind])+.55:
    a.mode="idle";a.timer=1.3
@@ -113,10 +116,13 @@ func update_visuals(select:bool)->void:
  var cam:=get_viewport().get_camera_3d()
  for key in far_batches:indices[key]=0
  for a in agents:
-  var origin:=Vector3(a.position.x,0.,a.position.y);var basis:=Basis(Vector3.UP,a.heading);var transform:=Transform3D(basis,origin)
+  var aquatic:bool=is_instance_valid(aquatic_controller) and aquatic_controller.handles(a)
+  var y:float=aquatic_controller.local_height(a) if aquatic else 0.
+  var moving:bool=aquatic_controller.is_moving(a) if aquatic else a.mode=="walk"
+  var origin:=Vector3(a.position.x,y,a.position.y);var basis:=Basis(Vector3.UP,a.heading);var transform:=Transform3D(basis,origin)
   if visual_nodes.has(a.id):
    var v:Dictionary=visual_nodes[a.id];var n:Node3D=v.node;n.transform=transform;var ap:AnimationPlayer=v.animation
-   var clip:String="walk" if a.mode=="walk" else v.feed if a.mode=="feed" else "idle"
+   var clip:String="walk" if moving else v.feed if a.mode=="feed" else "idle"
    if v.mode!=clip:
     ap.play(clip,.13);ap.seek(ap.get_animation(clip).length*a.phase,true);ap.speed_scale=1.;v.mode=clip
    elif not ap.is_playing():ap.play(clip);ap.seek(ap.get_animation(clip).length*a.phase,true)
@@ -130,7 +136,7 @@ func update_visuals(select:bool)->void:
      for delta in [Vector3(radius,height,0),Vector3(-radius,height,0),Vector3(0,height,radius),Vector3(0,height,-radius)]:
       if cam.is_position_in_frustum(world+delta):inside=true;break
      if not inside:culled_current+=1;continue
-   var pose:int=4+mini(3,int(float(a.phase)*4.)) if a.mode=="walk" else 2+mini(1,int(float(a.phase)*2.)) if a.mode=="feed" else mini(1,int(float(a.phase)*2.))
+   var pose:int=4+mini(3,int(float(a.phase)*4.)) if moving else 2+mini(1,int(float(a.phase)*2.)) if a.mode=="feed" else mini(1,int(float(a.phase)*2.))
    var k:String=a.species+"-"+str(pose);var mm:MultiMesh=far_batches[k];mm.set_instance_transform(indices[k],transform);indices[k]=int(indices[k])+1
  far_current=0
  for key in far_batches:

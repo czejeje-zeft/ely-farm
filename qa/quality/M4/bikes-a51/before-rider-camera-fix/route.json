@@ -1,0 +1,561 @@
+{
+	"bikes": [
+		{
+			"actual_audio_bus_peak_db": -40.7059516906738,
+			"actual_brake": true,
+			"actual_driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.0000170615112438099,
+					"actual_wrist_error_m": 0.0127168698236346,
+					"ankle_target": "(0.353622, 0.174793, -0.271591)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.0127228703349829,
+					"grip_target": "(0.671219, 0.561714, 0.241974)",
+					"wrist_target": "(0.684967, 0.594315, 0.223316)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.0000170607818290591,
+					"actual_wrist_error_m": 0.132734507322311,
+					"ankle_target": "(0.019035, 0.394002, -0.271591)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.132760733366013,
+					"grip_target": "(0.267387, 0.959762, 0.492722)",
+					"wrist_target": "(0.287623, 0.974149, 0.46136)"
+				}
+			},
+			"actual_odometer_m": 10.3587917139521,
+			"front_spin_total": 34.5293057131736,
+			"id": "race-sport-bike",
+			"maximum_actual_lean_rad": 0.58,
+			"native_touch": false,
+			"parked": {
+				"odometer": 10.3587917139521,
+				"position": [
+					-153.458969116211,
+					0.0351014249026775,
+					-3.28131866455078
+				],
+				"version": 1,
+				"yaw": 2.25404572486877
+			},
+			"rear_spin_total": 32.3712241061003,
+			"safe_exit": true
+		},
+		{
+			"actual_audio_bus_peak_db": -44.870246887207,
+			"actual_brake": true,
+			"actual_driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.000000476837158203125,
+					"actual_wrist_error_m": 0.0000102764979601488,
+					"ankle_target": "(0.413101, 0.25887, -0.178841)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.0,
+					"grip_target": "(0.926678, 0.888038, 0.090973)",
+					"wrist_target": "(0.926418, 0.926987, 0.081865)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.00000782275492383633,
+					"actual_wrist_error_m": 0.0000111331919470103,
+					"ankle_target": "(0.03635, 0.486153, -0.178841)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.0,
+					"grip_target": "(0.429161, 1.340856, 0.347542)",
+					"wrist_target": "(0.450996, 1.345155, 0.314304)"
+				}
+			},
+			"actual_odometer_m": 10.46366994048,
+			"front_spin_total": 30.0680170703449,
+			"id": "jump-dirt-bike",
+			"maximum_actual_lean_rad": 0.542821260229059,
+			"native_touch": false,
+			"parked": {
+				"odometer": 10.46366994048,
+				"position": [
+					-77.2923812866211,
+					0.0320286564528942,
+					-3.20726013183594
+				],
+				"version": 1,
+				"yaw": 2.17450976371765
+			},
+			"rear_spin_total": 31.234835643224,
+			"safe_exit": true
+		},
+		{
+			"actual_audio_bus_peak_db": -36.2971382141113,
+			"actual_brake": true,
+			"actual_driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.0000000596046447753906,
+					"actual_wrist_error_m": 0.000000594741152326606,
+					"ankle_target": "(0.379007, 0.11556, 0.126876)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.0,
+					"grip_target": "(0.720554, 0.740242, 0.17396)",
+					"wrist_target": "(0.729803, 0.769092, 0.147843)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.000000119209289550781,
+					"actual_wrist_error_m": 0.193707928061485,
+					"ankle_target": "(-0.088228, 0.386285, 0.126876)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.193708017468452,
+					"grip_target": "(0.241035, 1.175024, 0.440467)",
+					"wrist_target": "(0.259428, 1.181822, 0.405603)"
+				}
+			},
+			"actual_odometer_m": 10.2566084872233,
+			"front_spin_total": 33.0858338297525,
+			"id": "grand-touring-bike",
+			"maximum_actual_lean_rad": 0.525149226086408,
+			"native_touch": false,
+			"parked": {
+				"odometer": 10.2566084872233,
+				"position": [
+					-1.42885208129883,
+					0.034000001847744,
+					-3.02835845947266
+				],
+				"version": 1,
+				"yaw": 2.12192916870117
+			},
+			"rear_spin_total": 32.0519015225727,
+			"safe_exit": true
+		},
+		{
+			"actual_audio_bus_peak_db": -30.1113319396973,
+			"actual_brake": true,
+			"actual_driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.0000153785767906811,
+					"actual_wrist_error_m": 0.00000729250086806132,
+					"ankle_target": "(0.297544, 0.207045, 0.069038)",
+					"clamped_ankle_m": 0.0000000298023223876953,
+					"clamped_wrist_m": 0.0,
+					"grip_target": "(0.712523, 0.663884, 0.119301)",
+					"wrist_target": "(0.720796, 0.695058, 0.095642)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.0000153789515024982,
+					"actual_wrist_error_m": 0.0710579976439476,
+					"ankle_target": "(0.039654, 0.360316, 0.069046)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.0710678845643997,
+					"grip_target": "(0.271004, 1.046574, 0.326691)",
+					"wrist_target": "(0.289143, 1.057711, 0.292824)"
+				}
+			},
+			"actual_odometer_m": 11.1717264221516,
+			"front_spin_total": 48.9988000971559,
+			"id": "modern-commuter",
+			"maximum_actual_lean_rad": 0.536236544594556,
+			"native_touch": true,
+			"parked": {
+				"odometer": 11.1717264221516,
+				"position": [
+					75.3805541992188,
+					0.0284281279891729,
+					-3.45021057128906
+				],
+				"version": 1,
+				"yaw": 1.83126413822174
+			},
+			"rear_spin_total": 48.9988000971559,
+			"safe_exit": true
+		}
+	],
+	"limitations": "Meter-scale simplified kinematic balance, source pivot motion and rider IK; local canopy exits and separate shared road tests, no fully physical bike fall, tire/terrain simulation or physical mobile validation.",
+	"lod_comparison": [
+		{
+			"adaptive": [
+				{
+					"id": "flagship-luxury-saloon",
+					"lod": 1,
+					"native_triangles": 67565,
+					"switches": 2
+				},
+				{
+					"id": "luxury-suv",
+					"lod": 1,
+					"native_triangles": 70387,
+					"switches": 2
+				},
+				{
+					"id": "desert-performance-pickup",
+					"lod": 1,
+					"native_triangles": 73666,
+					"switches": 2
+				},
+				{
+					"id": "race-sport-bike",
+					"lod": 1,
+					"native_triangles": 35367,
+					"switches": 2
+				},
+				{
+					"id": "jump-dirt-bike",
+					"lod": 1,
+					"native_triangles": 32199,
+					"switches": 2
+				},
+				{
+					"id": "grand-touring-bike",
+					"lod": 1,
+					"native_triangles": 35210,
+					"switches": 2
+				}
+			],
+			"after": {
+				"file": "garage-adaptive.png",
+				"median_fps": 14.166914587672,
+				"native_primitives": 1530710,
+				"p95_frame_ms": 82.228,
+				"position_plan": [
+					136.0,
+					61.0
+				]
+			},
+			"all_high": [
+				{
+					"id": "flagship-luxury-saloon",
+					"lod": 0,
+					"native_triangles": 176403,
+					"switches": 1
+				},
+				{
+					"id": "luxury-suv",
+					"lod": 0,
+					"native_triangles": 183103,
+					"switches": 1
+				},
+				{
+					"id": "desert-performance-pickup",
+					"lod": 0,
+					"native_triangles": 177287,
+					"switches": 1
+				},
+				{
+					"id": "race-sport-bike",
+					"lod": 0,
+					"native_triangles": 93504,
+					"switches": 1
+				},
+				{
+					"id": "jump-dirt-bike",
+					"lod": 0,
+					"native_triangles": 79582,
+					"switches": 1
+				},
+				{
+					"id": "grand-touring-bike",
+					"lod": 0,
+					"native_triangles": 94232,
+					"switches": 1
+				}
+			],
+			"before": {
+				"file": "garage-all-high.png",
+				"median_fps": 13.1480337115584,
+				"native_primitives": 1864696,
+				"p95_frame_ms": 92.444,
+				"position_plan": [
+					136.0,
+					61.0
+				]
+			},
+			"site": "garage"
+		},
+		{
+			"adaptive": [
+				{
+					"id": "flagship-luxury-saloon",
+					"lod": 2,
+					"native_triangles": 20076,
+					"switches": 4
+				},
+				{
+					"id": "luxury-suv",
+					"lod": 2,
+					"native_triangles": 19618,
+					"switches": 4
+				},
+				{
+					"id": "desert-performance-pickup",
+					"lod": 2,
+					"native_triangles": 20774,
+					"switches": 4
+				},
+				{
+					"id": "race-sport-bike",
+					"lod": 2,
+					"native_triangles": 5618,
+					"switches": 4
+				},
+				{
+					"id": "jump-dirt-bike",
+					"lod": 2,
+					"native_triangles": 4280,
+					"switches": 4
+				},
+				{
+					"id": "grand-touring-bike",
+					"lod": 2,
+					"native_triangles": 6413,
+					"switches": 4
+				}
+			],
+			"after": {
+				"file": "distance-adaptive.png",
+				"median_fps": 15.8516287548546,
+				"native_primitives": 755976,
+				"p95_frame_ms": 73.648,
+				"position_plan": [
+					137.0,
+					83.0
+				]
+			},
+			"all_high": [
+				{
+					"id": "flagship-luxury-saloon",
+					"lod": 0,
+					"native_triangles": 176403,
+					"switches": 3
+				},
+				{
+					"id": "luxury-suv",
+					"lod": 0,
+					"native_triangles": 183103,
+					"switches": 3
+				},
+				{
+					"id": "desert-performance-pickup",
+					"lod": 0,
+					"native_triangles": 177287,
+					"switches": 3
+				},
+				{
+					"id": "race-sport-bike",
+					"lod": 0,
+					"native_triangles": 93504,
+					"switches": 3
+				},
+				{
+					"id": "jump-dirt-bike",
+					"lod": 0,
+					"native_triangles": 79582,
+					"switches": 3
+				},
+				{
+					"id": "grand-touring-bike",
+					"lod": 0,
+					"native_triangles": 94232,
+					"switches": 3
+				}
+			],
+			"before": {
+				"file": "distance-all-high.png",
+				"median_fps": 16.0351490467104,
+				"native_primitives": 1033090,
+				"p95_frame_ms": 76.319,
+				"position_plan": [
+					137.0,
+					83.0
+				]
+			},
+			"site": "distance"
+		}
+	],
+	"physical_android": false,
+	"rendered": true,
+	"renders": [
+		{
+			"file": "garage-all-high.png",
+			"median_fps": 13.1480337115584,
+			"native_primitives": 1864696,
+			"p95_frame_ms": 92.444,
+			"position_plan": [
+				136.0,
+				61.0
+			]
+		},
+		{
+			"file": "garage-adaptive.png",
+			"median_fps": 14.166914587672,
+			"native_primitives": 1530710,
+			"p95_frame_ms": 82.228,
+			"position_plan": [
+				136.0,
+				61.0
+			]
+		},
+		{
+			"file": "distance-all-high.png",
+			"median_fps": 16.0351490467104,
+			"native_primitives": 1033090,
+			"p95_frame_ms": 76.319,
+			"position_plan": [
+				137.0,
+				83.0
+			]
+		},
+		{
+			"file": "distance-adaptive.png",
+			"median_fps": 15.8516287548546,
+			"native_primitives": 755976,
+			"p95_frame_ms": 73.648,
+			"position_plan": [
+				137.0,
+				83.0
+			]
+		},
+		{
+			"file": "race-sport-bike-canopy-mounted.png",
+			"median_fps": 12.4054087582186,
+			"native_primitives": 1582885,
+			"p95_frame_ms": 98.32,
+			"position_plan": [
+				125.220001220703,
+				53.8384170532227
+			]
+		},
+		{
+			"file": "race-sport-bike-apron.png",
+			"median_fps": 21.871787581199,
+			"native_primitives": 1189801,
+			"p95_frame_ms": 59.911,
+			"position_plan": [
+				125.220001220703,
+				59.2835998535156
+			]
+		},
+		{
+			"file": "race-sport-bike-actual-lean.png",
+			"instant_fps": 11.0,
+			"lean_rad": -0.58,
+			"motion_snapshot": true,
+			"speed_m_s": 4.43311303853989
+		},
+		{
+			"file": "race-sport-bike-road-first.png",
+			"median_fps": 12.48268028111,
+			"native_primitives": 1479535,
+			"p95_frame_ms": 98.585,
+			"position_plan": [
+				46.3769378662109,
+				121.852256774902
+			]
+		},
+		{
+			"file": "jump-dirt-bike-canopy-mounted.png",
+			"median_fps": 17.4510933109959,
+			"native_primitives": 1582077,
+			"p95_frame_ms": 64.681,
+			"position_plan": [
+				126.569999694824,
+				53.941162109375
+			]
+		},
+		{
+			"file": "jump-dirt-bike-apron.png",
+			"median_fps": 20.1199146915617,
+			"native_primitives": 988226,
+			"p95_frame_ms": 62.947,
+			"position_plan": [
+				126.569999694824,
+				59.3870086669922
+			]
+		},
+		{
+			"file": "jump-dirt-bike-actual-lean.png",
+			"instant_fps": 22.0,
+			"lean_rad": -0.542821260229059,
+			"motion_snapshot": true,
+			"speed_m_s": 4.48018670082092
+		},
+		{
+			"file": "jump-dirt-bike-road-first.png",
+			"median_fps": 13.8268600583494,
+			"native_primitives": 1266821,
+			"p95_frame_ms": 87.956,
+			"position_plan": [
+				122.618011474609,
+				121.854531288147
+			]
+		},
+		{
+			"file": "grand-touring-bike-canopy-mounted.png",
+			"median_fps": 15.5654136508678,
+			"native_primitives": 1545320,
+			"p95_frame_ms": 79.389,
+			"position_plan": [
+				127.919998168945,
+				53.7568817138672
+			]
+		},
+		{
+			"file": "grand-touring-bike-apron.png",
+			"median_fps": 14.8656885043631,
+			"native_primitives": 943845,
+			"p95_frame_ms": 82.805,
+			"position_plan": [
+				127.919998168945,
+				59.2025375366211
+			]
+		},
+		{
+			"file": "grand-touring-bike-actual-lean.png",
+			"instant_fps": 24.0,
+			"lean_rad": -0.525149226086408,
+			"motion_snapshot": true,
+			"speed_m_s": 4.3866965174675
+		},
+		{
+			"file": "grand-touring-bike-road-first.png",
+			"median_fps": 30.5296901236452,
+			"native_primitives": 626682,
+			"p95_frame_ms": 55.89,
+			"position_plan": [
+				198.321426391602,
+				122.125136613846
+			]
+		},
+		{
+			"file": "modern-commuter-canopy-mounted.png",
+			"median_fps": 17.1520702548798,
+			"native_primitives": 1432889,
+			"p95_frame_ms": 72.655,
+			"position_plan": [
+				129.269996643066,
+				53.7790374755859
+			]
+		},
+		{
+			"file": "modern-commuter-apron.png",
+			"median_fps": 18.5380864987116,
+			"native_primitives": 899830,
+			"p95_frame_ms": 68.783,
+			"position_plan": [
+				129.269996643066,
+				59.2244186401367
+			]
+		},
+		{
+			"file": "modern-commuter-actual-lean.png",
+			"instant_fps": 25.0,
+			"lean_rad": -0.536236544594556,
+			"motion_snapshot": true,
+			"speed_m_s": 4.3866004049778
+		},
+		{
+			"file": "modern-commuter-road-first.png",
+			"median_fps": 27.0014850816795,
+			"native_primitives": 602361,
+			"p95_frame_ms": 52.359,
+			"position_plan": [
+				274.313758850098,
+				122.050540447235
+			]
+		}
+	]
+}

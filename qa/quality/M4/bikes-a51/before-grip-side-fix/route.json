@@ -1,0 +1,173 @@
+{
+	"bikes": [
+		{
+			"actual_audio_bus_peak_db": -40.6468315124512,
+			"actual_brake": true,
+			"actual_driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.000017145694073406,
+					"actual_wrist_error_m": 0.0121828075498343,
+					"ankle_target": "(0.353539, 0.174933, -0.271576)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.0121930195018649,
+					"grip_target": "(0.670158, 0.562044, 0.241089)",
+					"wrist_target": "(0.68396, 0.594668, 0.222508)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.000017145694073406,
+					"actual_wrist_error_m": 0.155255436897278,
+					"ankle_target": "(0.353539, 0.174933, -0.271576)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.155251026153564,
+					"grip_target": "(0.670158, 0.562044, 0.241089)",
+					"wrist_target": "(0.666883, 0.598529, 0.225023)"
+				}
+			},
+			"actual_odometer_m": 9.95396644400898,
+			"front_spin_total": 33.1798881466966,
+			"id": "race-sport-bike",
+			"maximum_actual_lean_rad": 0.579602081865182,
+			"native_touch": false,
+			"parked": {
+				"odometer": 9.95396644400898,
+				"position": [
+					-153.725067138672,
+					0.035101443529129,
+					-2.95797729492188
+				],
+				"version": 1,
+				"yaw": 2.14695715904236
+			},
+			"rear_spin_total": 31.1061451375281,
+			"safe_exit": true
+		},
+		{
+			"actual_audio_bus_peak_db": -29.4748229980469,
+			"actual_brake": true,
+			"actual_driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.00000193049140762014,
+					"actual_wrist_error_m": 0.00000170896248619101,
+					"ankle_target": "(0.400928, 0.277349, -0.178841)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.0,
+					"grip_target": "(0.883759, 0.928569, 0.088371)",
+					"wrist_target": "(0.881923, 0.967562, 0.079642)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.00000193049140762014,
+					"actual_wrist_error_m": 0.0217306651175022,
+					"ankle_target": "(0.400928, 0.277349, -0.178841)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.0217307396233082,
+					"grip_target": "(0.883759, 0.928569, 0.088371)",
+					"wrist_target": "(0.863944, 0.962639, 0.08154)"
+				}
+			},
+			"actual_odometer_m": 9.95458962582052,
+			"front_spin_total": 28.6051426029325,
+			"id": "jump-dirt-bike",
+			"maximum_actual_lean_rad": 0.505042048941479,
+			"native_touch": false,
+			"parked": {
+				"odometer": 9.95458962582052,
+				"position": [
+					-77.6679000854492,
+					0.0320286564528942,
+					-2.84477233886719
+				],
+				"version": 1,
+				"yaw": 2.0634491443634
+			},
+			"rear_spin_total": 29.7151929128971,
+			"safe_exit": true
+		},
+		{
+			"actual_audio_bus_peak_db": -35.791690826416,
+			"actual_brake": true,
+			"actual_driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.000000242573321429518,
+					"actual_wrist_error_m": 0.00000032951450634755,
+					"ankle_target": "(0.375133, 0.127575, 0.126876)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.0,
+					"grip_target": "(0.695179, 0.762983, 0.172914)",
+					"wrist_target": "(0.703623, 0.792156, 0.146883)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.0492208823561668,
+					"actual_wrist_error_m": 0.140778437256813,
+					"ankle_target": "(0.375133, 0.127575, 0.126876)",
+					"clamped_ankle_m": 0.0492209941148758,
+					"clamped_wrist_m": 0.140778437256813,
+					"grip_target": "(0.695179, 0.762983, 0.172914)",
+					"wrist_target": "(0.686277, 0.795187, 0.150923)"
+				}
+			},
+			"actual_odometer_m": 9.95449134043884,
+			"front_spin_total": 32.1112623885124,
+			"id": "grand-touring-bike",
+			"maximum_actual_lean_rad": 0.501265076302091,
+			"native_touch": false,
+			"parked": {
+				"odometer": 9.95449134043884,
+				"position": [
+					-1.65958023071289,
+					0.034001462161541,
+					-2.82221984863281
+				],
+				"version": 1,
+				"yaw": 2.05550837516785
+			},
+			"rear_spin_total": 31.1077854388714,
+			"safe_exit": true
+		},
+		{
+			"actual_audio_bus_peak_db": -26.0585250854492,
+			"actual_brake": true,
+			"actual_driver_targets": {
+				"L": {
+					"actual_ankle_error_m": 0.00000208190067496616,
+					"actual_wrist_error_m": 0.00000785370320954826,
+					"ankle_target": "(0.291473, 0.215506, 0.069038)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.0,
+					"grip_target": "(0.69178, 0.683843, 0.117538)",
+					"wrist_target": "(0.699281, 0.715332, 0.09404)"
+				},
+				"R": {
+					"actual_ankle_error_m": 0.00000208190067496616,
+					"actual_wrist_error_m": 0.108412683010101,
+					"ankle_target": "(0.291473, 0.215506, 0.069038)",
+					"clamped_ankle_m": 0.0,
+					"clamped_wrist_m": 0.108409903943539,
+					"grip_target": "(0.69178, 0.683843, 0.117538)",
+					"wrist_target": "(0.681197, 0.71731, 0.098356)"
+				}
+			},
+			"actual_odometer_m": 10.9147007385618,
+			"front_spin_total": 47.8714944673763,
+			"id": "modern-commuter",
+			"maximum_actual_lean_rad": 0.51488419691901,
+			"native_touch": true,
+			"parked": {
+				"odometer": 10.9147007385618,
+				"position": [
+					75.2230834960938,
+					0.0284136608242989,
+					-3.18544769287109
+				],
+				"version": 1,
+				"yaw": 1.75029933452606
+			},
+			"rear_spin_total": 47.8714944673763,
+			"safe_exit": true
+		}
+	],
+	"limitations": "Meter-scale simplified kinematic balance, source pivot motion and rider IK; local canopy exits and separate shared road tests, no fully physical bike fall, tire/terrain simulation or physical mobile validation.",
+	"lod_comparison": [],
+	"physical_android": false,
+	"rendered": false,
+	"renders": []
+}

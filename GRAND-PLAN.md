@@ -158,3 +158,9 @@ For M1–M6 visual approval, every relevant category ≥8/10 on intended quality
 - A49 private garage 12x8m, 5.4x6.5m motor canopy, seven parked models and 18 car hinges. Three shutter tests incl closed physical stop, 13.07m native input, three driver doors, real Continue. First pickup collision failure fixed by parking shift and clear ray positions. Actual render 14.8-29.2 FPS; visual FAIL, fixture and storage polish pending. Lean signed APK/Windows CI candidate pending.
 - A50 three source cars driving: physical wheelbase, source pivots, actual human seat targets, ignition, camera and UI; testing pending. A51 motorcycles next.
 - Subsequent A52 husbandry/swimming/fish compartments and sluice; A53 crop cycle, rice and other crop source, harvest and feed milling; A54 solar/orchard/bee hives and furnished interiors; A55 visual/audio/UX and full 600s mobile/desktop benchmark. All final visual gates require actual render >=8/10 and genuine device evidence.
+
+
+### A50-A51 vehicle gameplay checkpoint
+- A50: three source cars, real ignition/driving/braking, driver doors, shutter collision, source seated IK and actual handheld touch, saved parking and Continue.
+- A51: 4 source bikes including separate audited scooter; real steering/fork/wheel motion, bounded kinematic lean, separate hands/foot contact, physical safe exit, engine recordings, actual native touch and Continue. Actual authored vehicle LODs for 6 models, substantially fewer triangles without a broad FPS pass.
+- M1 FAIL, M2-M5 PARTIAL, M6/M7 NOT_STARTED. Honest visual defects: low-detail grass, farm structures, character pose and materials; neither physical Android nor hyperreal graphics accepted. Next A52 fish cells/waterfowl.
