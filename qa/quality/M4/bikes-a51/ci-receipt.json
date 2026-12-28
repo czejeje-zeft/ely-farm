@@ -1,0 +1,28 @@
+{
+  "commit": "f744c8f6c4f8494b873e454f7ba52fff921cfd7b",
+  "workflow_run": 52202384855,
+  "job": 161426955555,
+  "status": "completed",
+  "conclusion": "success",
+  "verified_steps": [
+    "lean resource verification, actual headless route and Continue; standalone Windows export",
+    "Android SDK and debug signing",
+    "APK export, signature verification, package ID and ARM64 binary check",
+    "both artifact uploads"
+  ],
+  "artifacts": [
+    {
+      "id": 18013116858,
+      "name": "ElyFarm-Estate-A51-Android-test",
+      "bytes": 366003870,
+      "expires": "2027-01-04T01:35:46Z"
+    },
+    {
+      "id": 18012368258,
+      "name": "ElyFarm-Estate-A51-Windows-test",
+      "bytes": 379302574,
+      "expires": "2027-01-04T01:35:10Z"
+    }
+  ],
+  "physical_android": false
+}
