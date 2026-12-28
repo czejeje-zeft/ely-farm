@@ -1,0 +1,43 @@
+{
+	"fish": {
+		"actual_count_by_species": {
+			"gabus": 12,
+			"gurame": 12,
+			"lele": 12,
+			"nila": 12,
+			"sepat": 12
+		},
+		"actual_swim_m": 1228.06785690788,
+		"actual_visible_by_species": {},
+		"feed_consumed_g": 1115,
+		"feed_stock_g": 18500,
+		"mass_conserved": true,
+		"native_lod_triangles_per_species": {
+			"gabus": 3052,
+			"gurame": 3112,
+			"lele": 3212,
+			"nila": 3052,
+			"sepat": 3112
+		},
+		"simulation_count": 60,
+		"visually_drawn": 0
+	},
+	"rendered": true,
+	"restored": true,
+	"waterfowl": {
+		"actual_swim_distance_m": {
+			"duck": 118.223999999999,
+			"goose": 59.856
+		},
+		"currently_swimming": {
+			"duck": 0,
+			"goose": 2
+		},
+		"pen_escapes": 0,
+		"pond_visits": {
+			"duck": 8,
+			"goose": 7
+		},
+		"selected": 13
+	}
+}

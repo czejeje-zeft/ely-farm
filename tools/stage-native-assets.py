@@ -716,4 +716,6 @@ if (a52_src/'manifest.json').exists():
     a52_info=json.loads((a52_src/'manifest.json').read_text(encoding='utf-8'));a52_dest=out/'fish-a52';a52_dest.mkdir(exist_ok=True)
     for item in a52_info['entries']:
         src=a52_src/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256'];copy_changed(src,a52_dest/src.name)
+        if item.get('lod_file'):
+            src=a52_src/item['lod_file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['lod_sha256'];copy_changed(src,a52_dest/src.name)
     copy_changed(a52_src/'manifest.json',a52_dest/'manifest.json')

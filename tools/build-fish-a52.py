@@ -6,6 +6,7 @@ from PIL import Image
 from scipy.ndimage import gaussian_filter
 from scipy.interpolate import PchipInterpolator
 OUT=Path('assets/source-fish-a52');OUT.mkdir(exist_ok=True)
+LOW=False
 SPECS={
 'sepat':dict(length=.22,rx=.065,ry=.155,profile=[(0,.22,.30),(.1,.72,.74),(.23,1.,1.),(.45,.93,.90),(.65,.66,.61),(.82,.41,.40),(1,.18,.22)],color=[(111,123,89),(185,183,137),(206,196,151)],fin=(112,124,92),pattern='stripe',dorsal=(.43,.91,.060),anal=(.30,.98,.079),feelers=True,source='https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?genusname=Trichopodus&speciesname=pectoralis'),
 'gabus':dict(length=.43,rx=.099,ry=.094,profile=[(0,.52,.42),(.08,.95,.70),(.21,1.,.90),(.42,.89,1.),(.64,.70,.76),(.83,.44,.51),(1,.23,.35)],color=[(54,60,42),(116,112,71),(191,178,132)],fin=(77,80,49),pattern='mottle',dorsal=(.23,.99,.045),anal=(.60,.99,.040),source='https://www.fishbase.se/physiology/Channa_striata'),
@@ -71,7 +72,7 @@ def bodytex(s,seed):
 def fintex(s):
  h,w=192,256;v,u=np.mgrid[0:h,0:w];v=v/h;u=u/w;rgb=np.array(s['fin'])[None,None,:]*(.67+.46*v[...,None]);rgb=np.broadcast_to(rgb,(h,w,3)).copy();rays=.5+.5*np.cos(u*2*np.pi*18);rgb+=rays[...,None]*22-v[...,None]*12;alpha=100+130*(1-v)**.65+23*rays;return np.dstack((rgb,alpha))
 def body(g,s,mat):
- n,k=76,56;v=[];uv=[];f=[]
+ n,k=(34,24) if LOW else (76,56);v=[];uv=[];f=[]
  for i in range(n+1):
   t=i/n;rx,ry=profile(s,t)
   for j in range(k+1):
@@ -84,7 +85,7 @@ def body(g,s,mat):
   for j in range(k):a=i*(k+1)+j;f.append([c,a,a+1] if i==0 else [c,a+1,a])
  g.mesh('Body',v,f,mat,uv)
 def sphere(g,name,center,scale,mat):
- v=[];f=[];n,k=12,24
+ v=[];f=[];n,k=(7,12) if LOW else (12,24)
  for i in range(n+1):
   ph=np.pi*i/n
   for j in range(k):
@@ -93,7 +94,7 @@ def sphere(g,name,center,scale,mat):
   for j in range(k):a=i*k+j;b=i*k+(j+1)%k;c=a+k;d=b+k;f.extend([[a,b,c],[b,d,c]])
  g.mesh(name,v,f,mat)
 def tube(g,name,pts,r,mat):
- pts=np.asarray(pts);v=[];f=[];k=8
+ pts=np.asarray(pts);v=[];f=[];k=5 if LOW else 8
  for i,p in enumerate(pts):
   ab=pts[min(i+1,len(pts)-1)]-pts[max(i-1,0)];ab/=max(np.linalg.norm(ab),1e-10);axis=np.cross(ab,[0,1,0]);
   if np.linalg.norm(axis)<.01:axis=np.cross(ab,[1,0,0])
@@ -103,19 +104,19 @@ def tube(g,name,pts,r,mat):
   for j in range(k):a=i*k+j;b=i*k+(j+1)%k;c=a+k;d=b+k;f.extend([[a,b,c],[b,d,c]])
  g.mesh(name,v,f,mat)
 def longfin(g,s,name,config,side,mat):
- a,b,amp=config;n=26;v=[];uv=[];f=[]
+ a,b,amp=config;n=14 if LOW else 26;v=[];uv=[];f=[]
  for i in range(n+1):
   frac=i/n;t=a+(b-a)*frac;rx,ry=profile(s,t);base=side*ry*.92;env=np.sin(np.pi*frac)**.50;tooth=(.96+.04*(-1)**i) if s['pattern'] in ['bars','subtle','stripe'] else 1.;outer=base+side*amp*s['length']*env*tooth
   v.extend([[0.,base,z(s,t)],[0.,outer,z(s,t)-s['length']*.035*env]]);uv.extend([[frac,0],[frac,1]])
   if i<n:k=2*i;f.extend([[k,k+1,k+2],[k+1,k+3,k+2]])
  g.mesh(name,v,f,mat,uv)
 def tail(g,s,mat):
- l=s['length'];n=24;v=[];f=[];uv=[];height=s['tail'][0]*l;start=z(s,1);depth=s['tail'][1];rounding=s['tail'][2]
+ l=s['length'];n=14 if LOW else 24;v=[];f=[];uv=[];height=s['tail'][0]*l;start=z(s,1);depth=s['tail'][1];rounding=s['tail'][2]
  for i in range(n+1):a=(i/n-.5)*np.pi;v.extend([[0,np.sin(a)*height*.27,start],[0,np.sin(a)*height,start-l*(depth+rounding*np.cos(a))]]);uv.extend([[i/n,0],[i/n,1]])
  for i in range(n):k=2*i;f.extend([[k,k+1,k+2],[k+1,k+3,k+2]])
  g.mesh('Tail',v,f,mat,uv)
 def pectoral(g,s,side,mat):
- l=s['length'];rx,ry=profile(s,.27);base=np.array([side*rx*.87,-ry*.06,z(s,.27)]);v=[base];uv=[[.5,0]];n=14
+ l=s['length'];rx,ry=profile(s,.27);base=np.array([side*rx*.87,-ry*.06,z(s,.27)]);v=[base];uv=[[.5,0]];n=8 if LOW else 14
  for i in range(n+1):a=i/n*np.pi;v.append(base+np.array([side*(.035+.09*np.sin(a))*l,-.065*l*np.sin(a),( -.04-.185*np.sin(a)-.05*i/n)*l]));uv.append([i/n,1])
  f=[[0,i,i+1] for i in range(1,n+1)];g.mesh('Pectoral_'+str(side),v,f,mat,uv)
 def build(name,s,seed):
@@ -139,7 +140,8 @@ def build(name,s,seed):
   for t2 in np.linspace(.006,mouth_end,20):
    xx,yy=profile(s,t2);q=t2/mouth_end;py=-yy*(.14+.20*q);px=side*xx*np.sqrt(max(0.,1-(py/max(yy,.00001))**2))*1.008;pts.append([px,py,z(s,t2)])
   tube(g,'Jaw seam '+str(side),pts,l*.0012,dark)
- f=OUT/(name+'.glb');hashv=g.save(f);return {'id':name,'file':f.name,'sha256':hashv,'bytes':f.stat().st_size,'nominal_length_m':l,'morphology_reference':s['source'],'license':'Original ELY Farm geometry/textures, no external scan','visual_status':'candidate pending native render; morphology-inspired species representation, not taxonomic calibration'}
+ f=OUT/(name+('-lod1' if LOW else '')+'.glb');hashv=g.save(f);return {'id':name,'file':f.name,'sha256':hashv,'bytes':f.stat().st_size,'nominal_length_m':l,'morphology_reference':s['source'],'license':'Original ELY Farm geometry/textures, no external scan','visual_status':'candidate pending native render; morphology-inspired species representation, not taxonomic calibration'}
 entries=[]
-for i,(name,s) in enumerate(SPECS.items()):entries.append(build(name,s,22031+i));print('A52_FISH',name,entries[-1]['bytes'],flush=True)
+for i,(name,s) in enumerate(SPECS.items()):
+ LOW=False;high=build(name,s,22031+i);LOW=True;low=build(name,s,22031+i);high.update({'lod_file':low['file'],'lod_sha256':low['sha256'],'lod_bytes':low['bytes']});entries.append(high);print('A52_FISH',name,high['bytes'],low['bytes'],flush=True)
 (OUT/'manifest.json').write_text(json.dumps({'entries':entries},indent=2)+'\n',encoding='utf-8')

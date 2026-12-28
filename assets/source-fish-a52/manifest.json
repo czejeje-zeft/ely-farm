@@ -8,7 +8,10 @@
       "nominal_length_m": 0.22,
       "morphology_reference": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?genusname=Trichopodus&speciesname=pectoralis",
       "license": "Original ELY Farm geometry/textures, no external scan",
-      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration"
+      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration",
+      "lod_file": "sepat-lod1.glb",
+      "lod_sha256": "29730c41841ceb17856d4e9592ccb3c69f341d62163ca6022668a21c736afa8b",
+      "lod_bytes": 955856
     },
     {
       "id": "gabus",
@@ -18,7 +21,10 @@
       "nominal_length_m": 0.43,
       "morphology_reference": "https://www.fishbase.se/physiology/Channa_striata",
       "license": "Original ELY Farm geometry/textures, no external scan",
-      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration"
+      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration",
+      "lod_file": "gabus-lod1.glb",
+      "lod_sha256": "e336f53c81b2d63889b4de8b5c24f64e23f89c498bff9e3c5e42315a09fdccd9",
+      "lod_bytes": 946528
     },
     {
       "id": "lele",
@@ -28,7 +34,10 @@
       "nominal_length_m": 0.31,
       "morphology_reference": "https://www.fishbase.se/physiology/Clarias_batrachus",
       "license": "Original ELY Farm geometry/textures, no external scan",
-      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration"
+      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration",
+      "lod_file": "lele-lod1.glb",
+      "lod_sha256": "0425d3cc26baadb82de69a02866786a15d91d8f351fcd38de5bb65daaeb66f5a",
+      "lod_bytes": 483664
     },
     {
       "id": "nila",
@@ -38,7 +47,10 @@
       "nominal_length_m": 0.27,
       "morphology_reference": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm",
       "license": "Original ELY Farm geometry/textures, no external scan",
-      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration"
+      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration",
+      "lod_file": "nila-lod1.glb",
+      "lod_sha256": "a2e36b566c8b29c31c630f4d032df3d945d402bc18dcdcf43127e452aac32b76",
+      "lod_bytes": 959444
     },
     {
       "id": "gurame",
@@ -48,7 +60,10 @@
       "nominal_length_m": 0.36,
       "morphology_reference": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?genusname=Osphronemus&speciesname=goramy",
       "license": "Original ELY Farm geometry/textures, no external scan",
-      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration"
+      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration",
+      "lod_file": "gurame-lod1.glb",
+      "lod_sha256": "4a6d4463699c302c58d5a11c2fde69630ce475b6440e54c89161bf1a63c8b7a5",
+      "lod_bytes": 935520
     }
   ]
 }

@@ -1,0 +1,269 @@
+{
+  "technical": "PASS actual native five separated water compartments with 60 sample fish, independently reviewed LOD meshes, all 10 sluice interactions, screen isolation and per-species feed ledgers; duck and goose enter/swim/return within distinct ponds; native Continue preserves state.",
+  "native_route": {
+    "actual_gate_interactions": [
+      {
+        "feed_delivered_g": 300,
+        "inlet_open": true,
+        "native_visible": 12,
+        "outlet_closed": true,
+        "simulated_count": 12,
+        "species": "sepat"
+      },
+      {
+        "feed_delivered_g": 300,
+        "inlet_open": true,
+        "native_visible": 12,
+        "outlet_closed": true,
+        "simulated_count": 12,
+        "species": "lele"
+      },
+      {
+        "feed_delivered_g": 300,
+        "inlet_open": true,
+        "native_visible": 12,
+        "outlet_closed": true,
+        "simulated_count": 12,
+        "species": "gabus"
+      },
+      {
+        "feed_delivered_g": 300,
+        "inlet_open": true,
+        "native_visible": 12,
+        "outlet_closed": true,
+        "simulated_count": 12,
+        "species": "gurame"
+      },
+      {
+        "feed_delivered_g": 300,
+        "inlet_open": true,
+        "native_visible": 10,
+        "outlet_closed": true,
+        "simulated_count": 12,
+        "species": "nila"
+      }
+    ],
+    "fish": {
+      "actual_count_by_species": {
+        "gabus": 12,
+        "gurame": 12,
+        "lele": 12,
+        "nila": 12,
+        "sepat": 12
+      },
+      "actual_swim_m": 1228.06785690788,
+      "actual_visible_by_species": {
+        "gabus": 0,
+        "gurame": 0,
+        "lele": 0,
+        "nila": 10,
+        "sepat": 0
+      },
+      "feed_consumed_g": 1115,
+      "feed_stock_g": 18500,
+      "mass_conserved": true,
+      "native_lod_triangles_per_species": {
+        "gabus": 3052,
+        "gurame": 3112,
+        "lele": 3212,
+        "nila": 3052,
+        "sepat": 3112
+      },
+      "simulation_count": 60,
+      "visually_drawn": 10
+    },
+    "limitations": "Sample fish stock and feed mass diagnostic, not biological stocking or nutrition guidance. Water gates move physically but not a hydraulic engineering or water-level solver; fish screens retain compartment boundaries. Waterfowl use source locomotion below waterline, not a captured swimming clip.",
+    "physical_android": false,
+    "rendered": true,
+    "renders": [
+      {
+        "file": "duck-actual-swimming.png",
+        "median_fps": 16.5595813737829,
+        "native_primitives": 1357585,
+        "p95_frame_ms": 74.598,
+        "position_plan": [
+          296.0,
+          212.650001525879
+        ]
+      },
+      {
+        "file": "goose-actual-swimming.png",
+        "median_fps": 19.1277735271614,
+        "native_primitives": 1198331,
+        "p95_frame_ms": 66.959,
+        "position_plan": [
+          335.0,
+          211.650001525879
+        ]
+      },
+      {
+        "file": "sepat-sluice-open.png",
+        "median_fps": 30.2398016269013,
+        "native_primitives": 26832,
+        "p95_frame_ms": 41.83,
+        "position_plan": [
+          4.16999816894531,
+          38.1999969482422
+        ]
+      },
+      {
+        "file": "sepat-fish-cell.png",
+        "median_fps": 30.1941483740451,
+        "native_primitives": 72734,
+        "p95_frame_ms": 41.761,
+        "position_plan": [
+          3.64999389648438,
+          59.0999984741211
+        ]
+      },
+      {
+        "file": "lele-sluice-open.png",
+        "median_fps": 30.6288094581764,
+        "native_primitives": 39880,
+        "p95_frame_ms": 42.656,
+        "position_plan": [
+          4.16999816894531,
+          149.200000762939
+        ]
+      },
+      {
+        "file": "lele-fish-cell.png",
+        "median_fps": 30.2452892961921,
+        "native_primitives": 69670,
+        "p95_frame_ms": 40.587,
+        "position_plan": [
+          3.64999389648438,
+          165.099998474121
+        ]
+      },
+      {
+        "file": "gabus-sluice-open.png",
+        "median_fps": 30.1050666827227,
+        "native_primitives": 38342,
+        "p95_frame_ms": 41.133,
+        "position_plan": [
+          4.16999816894531,
+          194.199996948242
+        ]
+      },
+      {
+        "file": "gabus-fish-cell.png",
+        "median_fps": 29.6199757116199,
+        "native_primitives": 72372,
+        "p95_frame_ms": 40.336,
+        "position_plan": [
+          3.64999389648438,
+          210.099998474121
+        ]
+      },
+      {
+        "file": "gurame-sluice-open.png",
+        "median_fps": 30.14590618594,
+        "native_primitives": 29710,
+        "p95_frame_ms": 41.407,
+        "position_plan": [
+          90.1999969482422,
+          4.17000579833984
+        ]
+      },
+      {
+        "file": "gurame-fish-cell.png",
+        "median_fps": 30.5941381631279,
+        "native_primitives": 77112,
+        "p95_frame_ms": 39.161,
+        "position_plan": [
+          111.099998474121,
+          3.65000152587891
+        ]
+      },
+      {
+        "file": "nila-sluice-open.png",
+        "median_fps": 30.0246201885546,
+        "native_primitives": 38864,
+        "p95_frame_ms": 39.582,
+        "position_plan": [
+          194.199999809265,
+          4.17000579833984
+        ]
+      },
+      {
+        "file": "nila-fish-cell.png",
+        "median_fps": 29.915936219224,
+        "native_primitives": 106363,
+        "p95_frame_ms": 37.868,
+        "position_plan": [
+          215.10000038147,
+          3.65000152587891
+        ]
+      }
+    ],
+    "waterfowl": {
+      "actual_swim_distance_m": {
+        "duck": 118.223999999999,
+        "goose": 59.8559999999998
+      },
+      "currently_swimming": {
+        "duck": 0,
+        "goose": 2
+      },
+      "pen_escapes": 0,
+      "pond_visits": {
+        "duck": 8,
+        "goose": 7
+      },
+      "selected": 13
+    }
+  },
+  "resume": {
+    "fish": {
+      "actual_count_by_species": {
+        "gabus": 12,
+        "gurame": 12,
+        "lele": 12,
+        "nila": 12,
+        "sepat": 12
+      },
+      "actual_swim_m": 1228.06785690788,
+      "actual_visible_by_species": {},
+      "feed_consumed_g": 1115,
+      "feed_stock_g": 18500,
+      "mass_conserved": true,
+      "native_lod_triangles_per_species": {
+        "gabus": 3052,
+        "gurame": 3112,
+        "lele": 3212,
+        "nila": 3052,
+        "sepat": 3112
+      },
+      "simulation_count": 60,
+      "visually_drawn": 0
+    },
+    "rendered": true,
+    "restored": true,
+    "waterfowl": {
+      "actual_swim_distance_m": {
+        "duck": 118.223999999999,
+        "goose": 59.856
+      },
+      "currently_swimming": {
+        "duck": 0,
+        "goose": 2
+      },
+      "pen_escapes": 0,
+      "pond_visits": {
+        "duck": 8,
+        "goose": 7
+      },
+      "selected": 13
+    }
+  },
+  "native_fps_range": [
+    16.5595813737829,
+    30.6288094581764
+  ],
+  "visual_gate": "FAIL",
+  "performance_gate": "FAIL",
+  "physical_android": false,
+  "visual_review": "Actual fish silhouettes visible below water, with LOD reducing ~74% geometry. Waterfowl float and move below waterline; source locomotion not captured paddle animation, no wake yet. Feeder is plain block, gate visual/basic physical leaf, grass and fence remain coarse. Source models not hyperreal. No hydraulic or production fish stocking simulation.",
+  "diagnostics": "First headless route opened/closed all gates and fed cells but missed goose swimming in test time. Corrected physical travel phase boundaries, waited for actual waterfowl before gate circuit. Final actual rendered route passed. Initial Continue rejected exact float lane comparison after JSON round-trip; canonical lane tolerance 0.1mm and preserved original lane fixed it, repeat native Continue succeeded. Verbose Godot teardown reported one orphan Node3D after success marker; no script/shader error during route; cleanup remains open."
+}

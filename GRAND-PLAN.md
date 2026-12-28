@@ -164,3 +164,9 @@ For M1–M6 visual approval, every relevant category ≥8/10 on intended quality
 - A50: three source cars, real ignition/driving/braking, driver doors, shutter collision, source seated IK and actual handheld touch, saved parking and Continue.
 - A51: 4 source bikes including separate audited scooter; real steering/fork/wheel motion, bounded kinematic lean, separate hands/foot contact, physical safe exit, engine recordings, actual native touch and Continue. Actual authored vehicle LODs for 6 models, substantially fewer triangles without a broad FPS pass.
 - M1 FAIL, M2-M5 PARTIAL, M6/M7 NOT_STARTED. Honest visual defects: low-detail grass, farm structures, character pose and materials; neither physical Android nor hyperreal graphics accepted. Next A52 fish cells/waterfowl.
+
+
+### A52 aquatic gameplay checkpoint
+- Original separate sepat, gabus, lele, nila and gurame specimens, native multi-angle visual review before integration, revised morphology and audited ~74% lighter LOD. Not hyperreal close-up; candidate only.
+- Actual five separate fish cells, 60 sample fish, 10 physical water gates and permanent fish screens, 1500g feed dispatch and conservation, 13 selected waterfowl independently enter/simulate swimming/return, separate duck and goose ponds. Actual native Continue restored all.
+- M1 visual gate FAIL, M5 partial, no hydraulic/stocking recommendations. Next A53 isolate performance bottlenecks with matched camera/time and actual frame metrics before further graphical changes. Remaining visual tasks include wake, feeder/gate materials, natural foliage and crop coverage, indoor detail, and mobile device qualification.

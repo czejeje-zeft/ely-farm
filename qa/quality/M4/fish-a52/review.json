@@ -1,7 +1,7 @@
 {
   "actual_rendered_species": 5,
   "actual_rendered_views_each_revision": 20,
-  "total_actual_views": 40,
+  "total_actual_views": 60,
   "before": [
     {
       "images": [
@@ -175,5 +175,119 @@
   },
   "technical": "PASS separate GLBs native imported, rendered side/front-quarter/rear-quarter/top. Rounded profiles, separate morphologies, transparent fins, normal mapped scales, eyes and jaw refined after first review.",
   "visual_gate": "FAIL - provisional for small actual underwater gameplay specimens; not hyperreal close-up or validated identification reference. Real fish scan/detail and fin deformation still needed.",
-  "next": "Use only as reversible A52 gameplay candidate, no final visual approval."
+  "next": "Use only as reversible A52 gameplay candidate, no final visual approval.",
+  "lod1": [
+    {
+      "images": [
+        "sepat-side.png",
+        "sepat-front-quarter.png",
+        "sepat-rear-quarter.png",
+        "sepat-top.png"
+      ],
+      "native_dimensions_m": [
+        0.0772884264588356,
+        0.0887665674090385,
+        0.218899995088577
+      ],
+      "native_triangles": 3112,
+      "rendered": true,
+      "species": "sepat"
+    },
+    {
+      "images": [
+        "gabus-side.png",
+        "gabus-front-quarter.png",
+        "gabus-rear-quarter.png",
+        "gabus-top.png"
+      ],
+      "native_dimensions_m": [
+        0.182629838585854,
+        0.105135194957256,
+        0.430000007152557
+      ],
+      "native_triangles": 3052,
+      "rendered": true,
+      "species": "gabus"
+    },
+    {
+      "images": [
+        "lele-side.png",
+        "lele-front-quarter.png",
+        "lele-rear-quarter.png",
+        "lele-top.png"
+      ],
+      "native_dimensions_m": [
+        0.159570664167404,
+        0.0748650729656219,
+        0.305350005626678
+      ],
+      "native_triangles": 3212,
+      "rendered": true,
+      "species": "lele"
+    },
+    {
+      "images": [
+        "nila-side.png",
+        "nila-front-quarter.png",
+        "nila-rear-quarter.png",
+        "nila-top.png"
+      ],
+      "native_dimensions_m": [
+        0.10492405295372,
+        0.126065999269485,
+        0.263520002365112
+      ],
+      "native_triangles": 3052,
+      "rendered": true,
+      "species": "nila"
+    },
+    {
+      "images": [
+        "gurame-side.png",
+        "gurame-front-quarter.png",
+        "gurame-rear-quarter.png",
+        "gurame-top.png"
+      ],
+      "native_dimensions_m": [
+        0.139354065060616,
+        0.195195823907852,
+        0.358919978141785
+      ],
+      "native_triangles": 3112,
+      "rendered": true,
+      "species": "gurame"
+    }
+  ],
+  "lod_comparison": [
+    {
+      "species": "sepat",
+      "high": 12164,
+      "lod1": 3112,
+      "reduction_pct": 74.4
+    },
+    {
+      "species": "gabus",
+      "high": 12068,
+      "lod1": 3052,
+      "reduction_pct": 74.7
+    },
+    {
+      "species": "lele",
+      "high": 12324,
+      "lod1": 3212,
+      "reduction_pct": 73.9
+    },
+    {
+      "species": "nila",
+      "high": 12068,
+      "lod1": 3052,
+      "reduction_pct": 74.7
+    },
+    {
+      "species": "gurame",
+      "high": 12164,
+      "lod1": 3112,
+      "reduction_pct": 74.4
+    }
+  ]
 }

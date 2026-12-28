@@ -2,8 +2,9 @@ extends Node3D
 var camera:Camera3D
 var out:String
 var proof:Array=[]
+var low:bool=false
 func _ready()->void:
- out=ProjectSettings.globalize_path("res://../qa/quality/M4/fish-a52/native");DirAccess.make_dir_recursive_absolute(out)
+ low="--fish-lod" in OS.get_cmdline_user_args();out=ProjectSettings.globalize_path("res://../qa/quality/M4/fish-a52/"+("lod1" if low else "native"));DirAccess.make_dir_recursive_absolute(out)
  var env:=Environment.new();env.background_mode=Environment.BG_COLOR;env.background_color=Color("#394d50");env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR;env.ambient_light_color=Color("#e5e9e3");env.ambient_light_energy=.68;env.tonemap_mode=Environment.TONE_MAPPER_FILMIC;var w:=WorldEnvironment.new();w.environment=env;add_child(w)
  var sun:=DirectionalLight3D.new();sun.rotation_degrees=Vector3(-38,-48,0);sun.light_energy=1.1;sun.light_color=Color("#f6f2e4");add_child(sun)
  var fill:=DirectionalLight3D.new();fill.rotation_degrees=Vector3(-12,125,0);fill.light_energy=.52;fill.light_color=Color("#b8d4df");add_child(fill)
@@ -20,7 +21,7 @@ func review()->void:
  assert(DisplayServer.get_name()!="headless")
  var data:Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://assets/generated/fish-a52/manifest.json"));assert(data.entries.size()==5)
  for e in data.entries:
-  var n:Node3D=(load("res://assets/generated/fish-a52/"+e.file) as PackedScene).instantiate();add_child(n);var b:=bounds(n);n.position-=b.get_center();var len:float=b.size.z;var list:Array=[];var triangles:int=0
+  var n:Node3D=(load("res://assets/generated/fish-a52/"+(e.lod_file if low else e.file)) as PackedScene).instantiate();add_child(n);var b:=bounds(n);n.position-=b.get_center();var len:float=b.size.z;var list:Array=[];var triangles:int=0
   for m in n.find_children("*","MeshInstance3D",true,false):
    for i in range(m.mesh.get_surface_count()):var arrays:Array=m.mesh.surface_get_arrays(i);triangles+=arrays[Mesh.ARRAY_INDEX].size()/3
   for a in [["side",Vector3(1.86,.13,0)],["front-quarter",Vector3(1.35,.42,1.3)],["rear-quarter",Vector3(-1.35,.38,-1.3)],["top",Vector3(.15,1.75,.10)]]:
