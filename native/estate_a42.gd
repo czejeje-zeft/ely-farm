@@ -49,9 +49,10 @@ func toggle_pause()->void:
  super.toggle_pause();sync_living_pause()
 func toggle_map()->void:
  super.toggle_map();sync_living_pause()
+func legacy_livestock_tick_enabled()->bool:return true
 func _process(dt:float)->void:
  super._process(dt)
- if living and last_feed_hour>=0 and not pause_ui.visible and not map_ui.visible:
+ if legacy_livestock_tick_enabled() and living and last_feed_hour>=0 and not pause_ui.visible and not map_ui.visible:
   var now:=floori(climate.absolute_minute/60.)
   if now>last_feed_hour:
    living.herd.tick_hour();last_feed_hour+=1;assert(supplier.valid())

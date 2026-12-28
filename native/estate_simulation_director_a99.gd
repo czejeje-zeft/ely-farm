@@ -12,14 +12,16 @@ func sim_qa99()->bool:return "--a99-simulation-qa" in OS.get_cmdline_user_args()
 func a33_path()->String:return "user://elyfarm-a99-qa-save.json" if sim_qa99() else "user://elyfarm-a99-save.json"
 func settings_path()->String:return "user://elyfarm-a99-qa-settings.json" if sim_qa99() else "user://elyfarm-a99-settings.json"
 func control_path()->String:return "user://elyfarm-a99-qa-controls.json" if sim_qa99() else "user://elyfarm-a99-controls.json"
+func create_sim_runtime()->SimRuntime:return SimRuntime.new()
+func create_farm_shop()->SimShop:return SimShop.new()
 func _ready()->void:
  await super._ready()
- shared_runtime=SimRuntime.new()
+ shared_runtime=create_sim_runtime()
  if not loaded.is_empty() and not loaded.has("farm_runtime_s4"):
   simulation_fault="Saved A99 world is missing canonical farm state";push_error(simulation_fault);return
  if not shared_runtime.initialize(simulation_climate,loaded.get("farm_runtime_s4",{})):
   simulation_fault="Canonical farm state rejected";push_error(simulation_fault);return
- farm_shop=SimShop.new();farm_shop.name="CanonicalFarmShopS4";add_child(farm_shop)
+ farm_shop=create_farm_shop();farm_shop.name="CanonicalFarmShopS4";add_child(farm_shop)
  var zones:Array[String]=["kitchen-dry","kitchen-fridge","seedbank","tool-store","feedbank","farm","kitchen-output","bakery-output","house-carried","field-maize-159-118","kitchen-prep","bakery-rack","bakery-prep"]
  var categories:Dictionary={"kitchen-dry":["Kitchen"],"kitchen-fridge":["Kitchen"],"seedbank":["Propagation"],"tool-store":["Tools"],"feedbank":["Farm produce","Feed & residue"]}
  var dispatch:Array[String]=["farm","kitchen-output","bakery-output"]

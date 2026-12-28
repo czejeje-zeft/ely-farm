@@ -55,6 +55,9 @@ func refresh_rows()->void:
  super.refresh_rows()
  if not is_instance_valid(content):return
  product_hint.text="%d stock items · scroll to browse"%item_buttons.size()
+ var selected_style:=StyleBoxFlat.new();selected_style.bg_color=Color(.16,.31,.21,.98);selected_style.border_color=Color(.47,.74,.55,.75);selected_style.set_border_width_all(1);selected_style.set_corner_radius_all(5)
+ for tab in ["buy","sell","storage"]:
+  buttons[tab].add_theme_stylebox_override("disabled",selected_style);buttons[tab].add_theme_color_override("font_disabled_color",Color(.92,.99,.94))
  step_group.visible=quantity_group.visible
  # Two logical lines, readable at the narrower list width. Original tooltip
  # remains full text so neither quantity nor price is ever discarded.
