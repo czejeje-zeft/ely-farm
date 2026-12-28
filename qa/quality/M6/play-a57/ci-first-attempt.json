@@ -1,0 +1,10 @@
+{
+  "previous_run": 52212925159,
+  "job": 161460780822,
+  "status": "failed",
+  "root_cause": "A54 assumed home.grass_field exists in headless mode, causing null and test timeout. Both actual native A57 New and Continue were already independently verified.",
+  "fix": "Create identical 1677 canonical lawn sites in headless if original visual grass field omitted. Strict CI grep now exits 1 on any script errors.",
+  "local_fixed_headless_new": "A57_PLAYABLE_ROUTE_PASS 16.7771791536361 m collider y=0.05607525259256",
+  "local_fixed_headless_continue": "A57_PLAYABLE_CONTINUE_PASS 10:12",
+  "new_ci": "pending"
+}

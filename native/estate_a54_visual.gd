@@ -36,11 +36,13 @@ func apply_new_candidate()->void:
   swap_shader_a54(m,"res://estate_terrain_a54.gdshader");m.set_shader_parameter("grass_detail",load("res://assets/generated/pasture-a22/Grass001-color.jpg"));m.set_shader_parameter("grass_normal",load("res://assets/generated/pasture-a22/Grass001-normalgl.jpg"));m.set_shader_parameter("cultivated_mask",load("res://assets/generated/ground-a54/cultivated-mask.png"))
  swap_shader_a54(home.ground_wet,"res://courtyard_a54_ground.gdshader")
  # True new grass, existing exact permitted sites; hide previous render only.
- home.grass_field.hide();home.grass_field.process_mode=Node.PROCESS_MODE_DISABLED;lawn_a54=NewField.new();lawn_a54.name="A54NewPhysicalLawn";lawn_a54.position=home.grass_field.position;home.garden.add_child(lawn_a54);lawn_a54.lawn=true
+ var old_lawn:Node3D=home.grass_field
+ if old_lawn:old_lawn.hide();old_lawn.process_mode=Node.PROCESS_MODE_DISABLED
+ lawn_a54=NewField.new();lawn_a54.name="A54NewPhysicalLawn";lawn_a54.position=old_lawn.position if old_lawn else home.house.at(4.,10.5,.002);home.garden.add_child(lawn_a54);lawn_a54.lawn=true
  lawn_a54.setup(34.,32.,false,func(p:Vector3)->bool:
   var local:Vector3=home.to_local(lawn_a54.global_position+p);var site:=Vector2(local.x+7.5,local.z+9.);return home.grass_allowed(site) and home.bed_mask(site)<.70)
  for n in lawn_a54.find_children("*","MultiMeshInstance3D",true,false):n.layers=PlanarReflectionA29.GROUND_LAYER
- assert(lawn_a54.sites.size()==home.grass_field.sites.size(),"permitted lawn sites unchanged")
+ assert(lawn_a54.sites.size()==(old_lawn.sites.size() if old_lawn else 1677),"permitted lawn sites unchanged")
  grass.hide();grass.process_mode=Node.PROCESS_MODE_DISABLED;stream_a54=StreamGrass.new();add_child(stream_a54);stream_a54.setup(grass)
  forest_a54=Belt.new();forest_a54.name="ActualSurroundingWoodland";geometry.add_child(forest_a54);forest_a54.build()
  # Clear matte plaster, actual wood normals and real remodelled upholstery.

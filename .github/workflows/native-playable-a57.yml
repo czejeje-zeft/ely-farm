@@ -55,13 +55,13 @@ jobs:
           "$godot" --headless --path "$RUNNER_TEMP/a57-native" --editor --import --quit
           timeout 240 "$godot" --headless --path "$RUNNER_TEMP/a57-native" --script res://lean_check_a57.gd --quit-after 4000 2>&1 | tee "$RUNNER_TEMP/a57-assets.txt"
           grep -q "A57_LEAN_RESOURCES_OK $(python -c 'import json;print(len(json.load(open("tools/a57-lean-resource-manifest.json"))["assets"]))')" "$RUNNER_TEMP/a57-assets.txt"
-          ! grep -E 'SCRIPT ERROR|Parse Error|Error loading resource' "$RUNNER_TEMP/a57-assets.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|Error loading resource' "$RUNNER_TEMP/a57-assets.txt"; then exit 1; fi
           timeout 480 "$godot" --headless --path "$RUNNER_TEMP/a57-native" --quit-after 30000 -- --a57-ground-qa 2>&1 | tee "$RUNNER_TEMP/a57-play.txt"
           grep -q 'A57_PLAYABLE_ROUTE_PASS' "$RUNNER_TEMP/a57-play.txt"
-          ! grep -E 'SCRIPT ERROR|Parse Error|Error loading resource' "$RUNNER_TEMP/a57-play.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|Error loading resource' "$RUNNER_TEMP/a57-play.txt"; then exit 1; fi
           timeout 180 "$godot" --headless --path "$RUNNER_TEMP/a57-native" --quit-after 6000 -- --a57-resume-qa 2>&1 | tee "$RUNNER_TEMP/a57-resume.txt"
           grep -q 'A57_PLAYABLE_CONTINUE_PASS' "$RUNNER_TEMP/a57-resume.txt"
-          ! grep -E 'SCRIPT ERROR|Parse Error|Error loading resource' "$RUNNER_TEMP/a57-resume.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|Error loading resource' "$RUNNER_TEMP/a57-resume.txt"; then exit 1; fi
           mkdir -p candidate-build/windows candidate-build/android
           "$godot" --headless --path "$RUNNER_TEMP/a57-native" --export-debug Windows "$PWD/candidate-build/windows/ElyFarm-Estate-A57.exe"
           test -s candidate-build/windows/ElyFarm-Estate-A57.exe
