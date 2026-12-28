@@ -147,3 +147,9 @@ qa/quality/M4/helmet-a51/*-local.txt
 qa/quality/M4/bikes-a51/**/*.png
 qa/quality/M4/bikes-a51/*-local.txt
 qa/quality/M4/bikes-a51-import-local.txt
+
+# A52 native specimen pictures and gameplay raw traces.
+qa/quality/M4/fish-a52/**/*.png
+qa/quality/M4/*a52*-local.txt
+qa/quality/M5/aquatic-a52/**/*.png
+qa/quality/M5/aquatic-a52/*-local.txt

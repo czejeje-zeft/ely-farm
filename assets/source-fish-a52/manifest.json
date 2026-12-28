@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "id": "sepat",
+      "file": "sepat.glb",
+      "sha256": "5f8e225622741d1992f223828ae166b2fa5d51598414ecdfc6a13debac912d2d",
+      "bytes": 1205256,
+      "nominal_length_m": 0.22,
+      "morphology_reference": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?genusname=Trichopodus&speciesname=pectoralis",
+      "license": "Original ELY Farm geometry/textures, no external scan",
+      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration"
+    },
+    {
+      "id": "gabus",
+      "file": "gabus.glb",
+      "sha256": "62f62e401d5203a130a9493ebd0f5aa8cc890cc06d95a4615fda383436b14568",
+      "bytes": 1194924,
+      "nominal_length_m": 0.43,
+      "morphology_reference": "https://www.fishbase.se/physiology/Channa_striata",
+      "license": "Original ELY Farm geometry/textures, no external scan",
+      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration"
+    },
+    {
+      "id": "lele",
+      "file": "lele.glb",
+      "sha256": "150fb47a64443faae8da80b2d7afb9e238b7ee055f9136a6068a7579760633e7",
+      "bytes": 734896,
+      "nominal_length_m": 0.31,
+      "morphology_reference": "https://www.fishbase.se/physiology/Clarias_batrachus",
+      "license": "Original ELY Farm geometry/textures, no external scan",
+      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration"
+    },
+    {
+      "id": "nila",
+      "file": "nila.glb",
+      "sha256": "813228946f5a614c41569dc2d31a83c52dbecc516d937ef3157ace7626123d04",
+      "bytes": 1207832,
+      "nominal_length_m": 0.27,
+      "morphology_reference": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm",
+      "license": "Original ELY Farm geometry/textures, no external scan",
+      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration"
+    },
+    {
+      "id": "gurame",
+      "file": "gurame.glb",
+      "sha256": "0ec798711f9634c775473c25fe5540747485b4361ea79c0ae47d8aa2856eac19",
+      "bytes": 1184928,
+      "nominal_length_m": 0.36,
+      "morphology_reference": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?genusname=Osphronemus&speciesname=goramy",
+      "license": "Original ELY Farm geometry/textures, no external scan",
+      "visual_status": "candidate pending native render; morphology-inspired species representation, not taxonomic calibration"
+    }
+  ]
+}

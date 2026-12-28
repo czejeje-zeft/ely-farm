@@ -1,0 +1,82 @@
+[
+	{
+		"images": [
+			"sepat-side.png",
+			"sepat-front-quarter.png",
+			"sepat-rear-quarter.png",
+			"sepat-top.png"
+		],
+		"native_dimensions_m": [
+			0.0772884264588356,
+			0.0887772813439369,
+			0.218899995088577
+		],
+		"native_triangles": 12164,
+		"rendered": true,
+		"species": "sepat"
+	},
+	{
+		"images": [
+			"gabus-side.png",
+			"gabus-front-quarter.png",
+			"gabus-rear-quarter.png",
+			"gabus-top.png"
+		],
+		"native_dimensions_m": [
+			0.182629838585854,
+			0.105183362960815,
+			0.430000007152557
+		],
+		"native_triangles": 12068,
+		"rendered": true,
+		"species": "gabus"
+	},
+	{
+		"images": [
+			"lele-side.png",
+			"lele-front-quarter.png",
+			"lele-rear-quarter.png",
+			"lele-top.png"
+		],
+		"native_dimensions_m": [
+			0.159570515155792,
+			0.074898324906826,
+			0.305350005626678
+		],
+		"native_triangles": 12324,
+		"rendered": true,
+		"species": "lele"
+	},
+	{
+		"images": [
+			"nila-side.png",
+			"nila-front-quarter.png",
+			"nila-rear-quarter.png",
+			"nila-top.png"
+		],
+		"native_dimensions_m": [
+			0.10492405295372,
+			0.126752972602844,
+			0.263520002365112
+		],
+		"native_triangles": 12068,
+		"rendered": true,
+		"species": "nila"
+	},
+	{
+		"images": [
+			"gurame-side.png",
+			"gurame-front-quarter.png",
+			"gurame-rear-quarter.png",
+			"gurame-top.png"
+		],
+		"native_dimensions_m": [
+			0.139354065060616,
+			0.195486336946487,
+			0.358919978141785
+		],
+		"native_triangles": 12164,
+		"rendered": true,
+		"species": "gurame"
+	}
+]

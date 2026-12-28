@@ -709,3 +709,11 @@ if (a51_audio/'manifest.json').exists():
     for item in a51_info['files']:
         src=a51_audio/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256'];copy_changed(src,a51_dest/src.name)
     copy_changed(a51_audio/'manifest.json',a51_dest/'manifest.json')
+
+# A52 independently rendered original fish specimens (morphology-inspired).
+a52_src=root/'assets/source-fish-a52'
+if (a52_src/'manifest.json').exists():
+    a52_info=json.loads((a52_src/'manifest.json').read_text(encoding='utf-8'));a52_dest=out/'fish-a52';a52_dest.mkdir(exist_ok=True)
+    for item in a52_info['entries']:
+        src=a52_src/item['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==item['sha256'];copy_changed(src,a52_dest/src.name)
+    copy_changed(a52_src/'manifest.json',a52_dest/'manifest.json')

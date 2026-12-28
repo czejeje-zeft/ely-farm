@@ -1,0 +1,179 @@
+{
+  "actual_rendered_species": 5,
+  "actual_rendered_views_each_revision": 20,
+  "total_actual_views": 40,
+  "before": [
+    {
+      "images": [
+        "sepat-side.png",
+        "sepat-front-quarter.png",
+        "sepat-rear-quarter.png",
+        "sepat-top.png"
+      ],
+      "native_dimensions_m": [
+        0.0795653164386749,
+        0.079540878534317,
+        0.218899995088577
+      ],
+      "native_triangles": 8196,
+      "rendered": true,
+      "species": "sepat"
+    },
+    {
+      "images": [
+        "gabus-side.png",
+        "gabus-front-quarter.png",
+        "gabus-rear-quarter.png",
+        "gabus-top.png"
+      ],
+      "native_dimensions_m": [
+        0.179243832826614,
+        0.104934439063072,
+        0.427850008010864
+      ],
+      "native_triangles": 8100,
+      "rendered": true,
+      "species": "gabus"
+    },
+    {
+      "images": [
+        "lele-side.png",
+        "lele-front-quarter.png",
+        "lele-rear-quarter.png",
+        "lele-top.png"
+      ],
+      "native_dimensions_m": [
+        0.130705460906029,
+        0.0761772021651268,
+        0.308450013399124
+      ],
+      "native_triangles": 8356,
+      "rendered": true,
+      "species": "lele"
+    },
+    {
+      "images": [
+        "nila-side.png",
+        "nila-front-quarter.png",
+        "nila-rear-quarter.png",
+        "nila-top.png"
+      ],
+      "native_dimensions_m": [
+        0.105792455375195,
+        0.114276111125946,
+        0.268649995326996
+      ],
+      "native_triangles": 8100,
+      "rendered": true,
+      "species": "nila"
+    },
+    {
+      "images": [
+        "gurame-side.png",
+        "gurame-front-quarter.png",
+        "gurame-rear-quarter.png",
+        "gurame-top.png"
+      ],
+      "native_dimensions_m": [
+        0.142095848917961,
+        0.168315857648849,
+        0.35819998383522
+      ],
+      "native_triangles": 8196,
+      "rendered": true,
+      "species": "gurame"
+    }
+  ],
+  "after": [
+    {
+      "images": [
+        "sepat-side.png",
+        "sepat-front-quarter.png",
+        "sepat-rear-quarter.png",
+        "sepat-top.png"
+      ],
+      "native_dimensions_m": [
+        0.0772884264588356,
+        0.0887772813439369,
+        0.218899995088577
+      ],
+      "native_triangles": 12164,
+      "rendered": true,
+      "species": "sepat"
+    },
+    {
+      "images": [
+        "gabus-side.png",
+        "gabus-front-quarter.png",
+        "gabus-rear-quarter.png",
+        "gabus-top.png"
+      ],
+      "native_dimensions_m": [
+        0.182629838585854,
+        0.105183362960815,
+        0.430000007152557
+      ],
+      "native_triangles": 12068,
+      "rendered": true,
+      "species": "gabus"
+    },
+    {
+      "images": [
+        "lele-side.png",
+        "lele-front-quarter.png",
+        "lele-rear-quarter.png",
+        "lele-top.png"
+      ],
+      "native_dimensions_m": [
+        0.159570515155792,
+        0.074898324906826,
+        0.305350005626678
+      ],
+      "native_triangles": 12324,
+      "rendered": true,
+      "species": "lele"
+    },
+    {
+      "images": [
+        "nila-side.png",
+        "nila-front-quarter.png",
+        "nila-rear-quarter.png",
+        "nila-top.png"
+      ],
+      "native_dimensions_m": [
+        0.10492405295372,
+        0.126752972602844,
+        0.263520002365112
+      ],
+      "native_triangles": 12068,
+      "rendered": true,
+      "species": "nila"
+    },
+    {
+      "images": [
+        "gurame-side.png",
+        "gurame-front-quarter.png",
+        "gurame-rear-quarter.png",
+        "gurame-top.png"
+      ],
+      "native_dimensions_m": [
+        0.139354065060616,
+        0.195486336946487,
+        0.358919978141785
+      ],
+      "native_triangles": 12164,
+      "rendered": true,
+      "species": "gurame"
+    }
+  ],
+  "source_review": {
+    "sepat": "Distinct compressed, slender body, broken lateral stripe and paired threadlike pelvic fins; still idealized scale rows and fin rays.",
+    "gabus": "Elongate head and body, longer dorsal, mottled crossbars. Jaw and pectorals still too simple; no authentic live scan.",
+    "lele": "Wider flattened head, tiny eyes, no scales, 8 barbels, smaller round tail. Barbels remain too straight and body sheen synthetic.",
+    "nila": "Deeper body, visible crossbars, truncated tail and long spiny dorsal silhouette; fin rays, eye and jaw still simplified.",
+    "gurame": "Tall compressed silhouette with dorsal/anal fins and long pelvic rays; side coloration still generic and no authentic age/sex morphology."
+  },
+  "technical": "PASS separate GLBs native imported, rendered side/front-quarter/rear-quarter/top. Rounded profiles, separate morphologies, transparent fins, normal mapped scales, eyes and jaw refined after first review.",
+  "visual_gate": "FAIL - provisional for small actual underwater gameplay specimens; not hyperreal close-up or validated identification reference. Real fish scan/detail and fin deformation still needed.",
+  "next": "Use only as reversible A52 gameplay candidate, no final visual approval."
+}
