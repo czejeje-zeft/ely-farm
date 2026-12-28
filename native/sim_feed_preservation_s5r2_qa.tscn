@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://sim_feed_preservation_s5r2_qa.gd" id="1"]
+[node name="S5R2PreservationQA" type="Node"]
+script=ExtResource("1")

@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "status": "provisional game calibration from actual current model geometry; NOT certified real structural storage design or measured local density",
+  "bins": {
+    "geometry": {
+      "upper_m": [
+        2.38,
+        2.6,
+        3.85
+      ],
+      "hopper_top_m": [
+        2.36,
+        3.82
+      ],
+      "hopper_bottom_m": [
+        0.68,
+        1.2
+      ],
+      "hopper_height_m": 0.52,
+      "volume_m3": 25.9980012956,
+      "usable_fill_fraction": 0.9,
+      "usable_m3": 23.3982011661
+    },
+    "paddy": {
+      "count": 3,
+      "density_kg_m3": [
+        400,
+        520
+      ],
+      "target_moisture": 0.14,
+      "wet_mass_range_kg": [
+        28077.84,
+        36501.19
+      ],
+      "provisional_zone_ids": [
+        "grain-rice-1",
+        "grain-rice-2",
+        "grain-rice-3"
+      ]
+    },
+    "maize": {
+      "count": 3,
+      "density_kg_m3": [
+        650,
+        720
+      ],
+      "target_moisture": 0.15,
+      "wet_mass_range_kg": [
+        45626.49,
+        50540.11
+      ],
+      "provisional_zone_ids": [
+        "grain-maize-1",
+        "grain-maize-2",
+        "grain-maize-3"
+      ]
+    }
+  },
+  "hay_barn": {
+    "building_m": [
+      15,
+      20
+    ],
+    "actual_slots": 160,
+    "actual_bale_bounds_m": [
+      1.632,
+      0.73,
+      1.218
+    ],
+    "slot_total_volume_m3": 232.1722368,
+    "density_kg_m3": [
+      100,
+      150
+    ],
+    "maximum_moisture_game": 0.2,
+    "wet_mass_range_kg": [
+      23217.22,
+      34825.84
+    ],
+    "existing_legacy_nominal_kg": 24000,
+    "provisional_zone_id": "dry-bale-bank"
+  },
+  "silage": {
+    "count": 9,
+    "bunker_footprint_m": [
+      5,
+      4
+    ],
+    "source_pile_footprint_m": [
+      4.7,
+      3.56
+    ],
+    "source_surface_height_average_m": 0.6365565634,
+    "source_surface_volume_each_m3": 10.6508644187,
+    "total_m3": 95.8577797687,
+    "dm_density_kg_m3": [
+      200,
+      240
+    ],
+    "reference_dm_fraction": 0.35,
+    "wet_mass_range_kg": [
+      54775.87,
+      65731.05
+    ],
+    "dry_mass_range_kg": [
+      19171.56,
+      23005.87
+    ],
+    "provisional_zone_ids": [
+      "silage-1",
+      "silage-2",
+      "silage-3",
+      "silage-4",
+      "silage-5",
+      "silage-6",
+      "silage-7",
+      "silage-8",
+      "silage-9"
+    ]
+  },
+  "rules": [
+    "Do not sum old feedbank 90t/180m3 zone with split physical capacity. Feedbank becomes bounded receiving/processing staging until separate store assets are audited.",
+    "Actual item/lot wet mass and dry_g recorded, storage rules by preservation and moisture, density assumption conservative volume. Unknown moisture or quality cannot be assigned stable inventory.",
+    "Raw harvest wet grain cannot go directly into long-term dry bins: actual drying, moisture check, contamination control. Grain, seed, hay/straw, silage, sealed/open and processed ration separate.",
+    "Hay and fresh forage not equivalent; actual bale slot count and mass/volume limits; avoid fake 150kg/bale universal claim.",
+    "Silage packing, actual seal, fermentation timer, feed-out losses, spoiled portions tracked; no automatic conversion raw stalk to ration.",
+    "365-day readiness checks finished qualified ration or auditable reserve of compatible tested ingredients plus verified processing capacity; raw DM alone insufficient. Include storage and processing loss margin."
+  ],
+  "references": [
+    "https://www.fao.org/4/x5048e/x5048e02.htm",
+    "https://agris.fao.org/search/en/providers/122650/records/647248a953aa8c896304e6a1",
+    "https://agris.fao.org/search/en/records/6511ac9758c30050e8a3c6cf",
+    "https://blog-nwcrops.extension.umn.edu/2019/11/corn-test-weights-in-northwest.html",
+    "https://www.fao.org/4/s4314e/s4314e0q.htm",
+    "https://extension.umn.edu/agriculture/animals-and-livestock/dairy/dairy-news/plan-for-winter-forage-needs",
+    "https://blog-crop-news.extension.umn.edu/2020/01/dont-get-robbed-by-hay-and-silage.html",
+    "https://extension.psu.edu/from-harvest-to-feed-understanding-silage-management"
+  ]
+}

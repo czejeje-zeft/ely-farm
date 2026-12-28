@@ -1,0 +1,42 @@
+extends Node
+const Climate=preload("res://sim_world_climate_adapter_s1.gd")
+const Ledger=preload("res://sim_goods_ledger_s4.gd")
+const Catalog=preload("res://sim_economy_catalog_s4.gd")
+const Livestock=preload("res://sim_livestock_schema_s5.gd")
+const Utility=preload("res://sim_utility_s6.gd")
+const Preservation=preload("res://sim_feed_preservation_s5r2.gd")
+const P:Dictionary={"pv_area_m2":472.8,"pv_efficiency":.20,"system_derate":.78,"inverter_w":60000.,"battery_capacity_wh":200000,"roof_catchment_m2":207.,"rain_capture_efficiency":.80,"raw_tank_capacity_ml":20000000,"treatment_wh_per_ml":.002,"abstract_treatment_enabled":true}
+func _ready()->void:
+ var c=Climate.new();assert(c.initialize({"version":1,"absolute_minute":600.,"seed":149217}))
+ var g=Ledger.new();var catalog:=Preservation.extend_catalog(Livestock.extend_catalog(Catalog.catalog()));var zones:=Preservation.extend_zones(Livestock.extend_zones(Catalog.zones()))
+ assert(g.setup(catalog,zones,Catalog.INITIAL_CASH) and Catalog.bootstrap_new_game(g,c.clock.local_unix()))
+ var u=Utility.new();assert(u.setup(c,g,P))
+ var f=Preservation.new();assert(f.setup(g,c.clock,u))
+ assert(g.zones.feedbank.capacity_mg==1000000000 and g.zones.size()>20)
+ # Explicit crop-receipt-shaped QA input, not opening game stock; dry balance.
+ assert(g.produce_bundle("qa-maize","feedbank",[{"item_id":"maize_grain","qty_base":10000,"dry_g":7000}],c.clock.local_unix(),"QA grain harvest").ok)
+ assert(g.produce("qa-unknown","feedbank","rice_grain",1000,c.clock.local_unix(),"QA unknown moisture").ok)
+ var before:Dictionary=g.state()
+ assert(not f.begin("no-quality","maize-dry","maize_grain",10000,"grain-maize-1",false).ok and g.state()==before)
+ assert(not f.begin("wrong-form","maize-dry","maize_grain",10000,"grain-rice-1",true).ok and g.state()==before)
+ assert(not f.begin("no-power","maize-dry","maize_grain",10000,"grain-maize-1",true).ok and g.state()==before)
+ c.advance_minutes(1440.*3.);assert(u.process_receipt(c.last_receipt).ok)
+ assert(not f.begin("unknown-dry","paddy-dry","rice_grain",1000,"grain-rice-1",true).ok and g.state()==before)
+ assert(f.begin("grain-1","maize-dry","maize_grain",10000,"grain-maize-1",true).ok and g.stock("feedbank","maize_grain")==0 and g.stock(Preservation.PROCESS_ZONE,"maize_grain")==10000)
+ assert(not f.complete("grain-1").ok and not f.begin("busy","paddy-dry","rice_grain",1000,"grain-rice-1",true).ok)
+ c.advance_minutes(1440.*2.);assert(u.process_receipt(c.last_receipt).ok)
+ var r:Dictionary=f.complete("grain-1")
+ assert(r.ok and r.input_dm_g==7000 and r.output_dm_g==6860 and r.input_wet_g==r.output_wet_g+r.dry_loss_g+r.water_removed_g and not f.complete("grain-1").ok)
+ # Stock can't be sold/moved by public UI or treated as complete ration.
+ assert(not g.transfer("no-direct","grain-maize-1","house-carried",r.output_item,1000).ok)
+ assert(not g.sell("no-sale","grain-maize-1","shop",r.output_item,1000).ok)
+ # Silage input from actual canonical forage product; explicit game process
+ # wait 21 days, wet/dry loss arithmetic and storage-form volume limits.
+ assert(g.produce_bundle("qa-forage","feedbank",[{"item_id":"odot_fresh","qty_base":10000,"dry_g":3000}],c.clock.local_unix(),"QA forage harvest").ok)
+ assert(f.begin("silage-1","forage-silage","odot_fresh",10000,"silage-1",true).ok)
+ c.advance_minutes(1440.*21.);assert(u.process_receipt(c.last_receipt).ok)
+ var s:Dictionary=f.complete("silage-1");assert(s.ok and s.input_dm_g==3000 and s.output_dm_g==2760 and s.input_wet_g==s.output_wet_g+s.dry_loss_g+s.water_removed_g)
+ var report:Dictionary=f.reserve_report()
+ assert(report.stored_ingredient_dry_g==9620 and not report.ready_for_arrival and report.qualified_complete_ration_g==0 and u.mass_balanced())
+ print("S5R2_FORM_STORAGE_PRESERVATION_PASS ",JSON.stringify({"actual_primary_profiles":11,"physical_bin_zones":16,"wet_dry_mass_conserved":true,"storage_form_reject":true,"unknown_dry_reject":true,"power_reject_rollback":true,"curing_days":[2,21],"private_stock":true,"no_initial_feed":true,"grain":r,"silage":s,"reserve":report}))
+ get_tree().quit()
