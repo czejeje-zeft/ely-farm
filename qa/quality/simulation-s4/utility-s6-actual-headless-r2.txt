@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+S6_ACTUAL_HISTORY_UTILITY_PASS { "game_calibration_only": true, "historical_days": 30, "generated_wh": 9788134, "spill_wh": 9588134, "captured_ml": 46781999, "overflow_ml": 26781999, "treated_ml": 20000, "same_goods": true, "finite_power_water": true, "capacity_rollback": true, "duplicate_denied": true, "restore": true, "mass_balance": true }

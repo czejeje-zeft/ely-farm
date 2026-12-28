@@ -1,0 +1,185 @@
+{
+  "runtime": [
+    {
+      "path": "native/estate_player_a94_stable_blink.gd",
+      "actual_tested_source_sha256": "841514953c07daaa4f43dfb014817c0eeffad670fe8aeb97a1b67da9d56b8978",
+      "local_checkpoint_sha256": "84be3a4726653e77e418b17ee1950df3655eb4be3a5743d2ea9aabd626c3a384",
+      "whitespace_only_normalization": true
+    },
+    {
+      "path": "native/estate_player_a87.gd",
+      "actual_tested_source_sha256": "046a5b91cf6c3ed34fe0b9bc9b7d9a97f24488add77c02f00dbb6ed17edcc517",
+      "local_checkpoint_sha256": "aa5bbd121866b35c479bc3b0fd2f42f11c1514c8aca03338b25bf5eb8a60f617",
+      "whitespace_only_normalization": true
+    },
+    {
+      "path": "native/estate_player_a87_r2.gd",
+      "actual_tested_source_sha256": "9713e9c6015e63b05f42d72733b8407bb466c7053963959c07b02bdb77dddb27",
+      "local_checkpoint_sha256": "a22a54c2c4c469e4cdd6eb813b51735c0732759c004719b7e8426796f01673df",
+      "whitespace_only_normalization": true
+    },
+    {
+      "path": "native/estate_player_a90_r2.gd",
+      "actual_tested_source_sha256": "05f1b65754d1aef1d174a0ae404fd77ae2f6a9b905e7f5290479cded23883001",
+      "local_checkpoint_sha256": "7e6f1beefb2e7ffbaab3920afaec83c3371c571ac0987a77a6081c03e7eb7884",
+      "whitespace_only_normalization": true
+    },
+    {
+      "path": "native/avatar_a90_sole_profile.gd",
+      "actual_tested_source_sha256": "980d9d61c2a014f76f1267aa1bdc3aa6fb6c4cfeb682948c495038fdc4e841c9",
+      "local_checkpoint_sha256": "79ddac101fb95f6a03d1f68f9f781d7266cf6bc73e2625f5fa7973119a31cadb",
+      "whitespace_only_normalization": true
+    },
+    {
+      "path": "native/assets/avatar-a90/sole-samples.json",
+      "actual_tested_source_sha256": "eb8229063e42e1555eac24e9778bf548c4302a64cfe7bbf41db2959907bb9ff6",
+      "local_checkpoint_sha256": "1b1ab8ac0fc3142a56e9fe232beb85d2fb483fc3acd789629e56e900fd517dab",
+      "whitespace_only_normalization": true
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail.glb",
+      "actual_tested_source_sha256": "52de65b9ae4c3641f825710415dd01540a000ec3ce8dca0bb61dfe6913abe71f",
+      "local_checkpoint_sha256": "52de65b9ae4c3641f825710415dd01540a000ec3ce8dca0bb61dfe6913abe71f",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail_brown_eye.jpg",
+      "actual_tested_source_sha256": "3fdc49281ba142ef6f7e6a7bfdc09098600f0173c3ed58285403e9db667003f9",
+      "local_checkpoint_sha256": "3fdc49281ba142ef6f7e6a7bfdc09098600f0173c3ed58285403e9db667003f9",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail_eyebrow001.png",
+      "actual_tested_source_sha256": "3dd927e4548b21f9cc15f3c1391019e4c8a6bc39841eb4e8ff7cfa77521587e8",
+      "local_checkpoint_sha256": "3dd927e4548b21f9cc15f3c1391019e4c8a6bc39841eb4e8ff7cfa77521587e8",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail_eyelashes01.png",
+      "actual_tested_source_sha256": "a7b766f5f9d8aeb323692992ac25b7083516d50ac7c3b13811fdec091b31e14e",
+      "local_checkpoint_sha256": "a7b766f5f9d8aeb323692992ac25b7083516d50ac7c3b13811fdec091b31e14e",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail_male_worksuit01_ao.jpg",
+      "actual_tested_source_sha256": "326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6",
+      "local_checkpoint_sha256": "326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail_male_worksuit01_diffuse.jpg",
+      "actual_tested_source_sha256": "4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4",
+      "local_checkpoint_sha256": "4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail_male_worksuit01_normal.png",
+      "actual_tested_source_sha256": "32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e",
+      "local_checkpoint_sha256": "32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail_shoes02_diffuse.jpg",
+      "actual_tested_source_sha256": "f179416d68a58a3088cf17d6a268654a8565e677f5077ebc646ba90559043bcc",
+      "local_checkpoint_sha256": "f179416d68a58a3088cf17d6a268654a8565e677f5077ebc646ba90559043bcc",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail_short04_diffuse.png",
+      "actual_tested_source_sha256": "c696a11aa2e3d35d75dbd5b61a7509e7bdbfc671100c698ff5f6c88837986163",
+      "local_checkpoint_sha256": "c696a11aa2e3d35d75dbd5b61a7509e7bdbfc671100c698ff5f6c88837986163",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail_skin-detail-normal.png",
+      "actual_tested_source_sha256": "21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c",
+      "local_checkpoint_sha256": "21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail_young_lightskinned_male_diffuse3.jpg",
+      "actual_tested_source_sha256": "fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112",
+      "local_checkpoint_sha256": "fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco.glb",
+      "actual_tested_source_sha256": "e4107ddc1007e70011abd678a52d0ec542f3e8dc602d56f60eb85694660c9349",
+      "local_checkpoint_sha256": "e4107ddc1007e70011abd678a52d0ec542f3e8dc602d56f60eb85694660c9349",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco_brown_eye.jpg",
+      "actual_tested_source_sha256": "3fdc49281ba142ef6f7e6a7bfdc09098600f0173c3ed58285403e9db667003f9",
+      "local_checkpoint_sha256": "3fdc49281ba142ef6f7e6a7bfdc09098600f0173c3ed58285403e9db667003f9",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco_eyebrow001.png",
+      "actual_tested_source_sha256": "3dd927e4548b21f9cc15f3c1391019e4c8a6bc39841eb4e8ff7cfa77521587e8",
+      "local_checkpoint_sha256": "3dd927e4548b21f9cc15f3c1391019e4c8a6bc39841eb4e8ff7cfa77521587e8",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco_eyelashes01.png",
+      "actual_tested_source_sha256": "a7b766f5f9d8aeb323692992ac25b7083516d50ac7c3b13811fdec091b31e14e",
+      "local_checkpoint_sha256": "a7b766f5f9d8aeb323692992ac25b7083516d50ac7c3b13811fdec091b31e14e",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco_male_worksuit01_ao.jpg",
+      "actual_tested_source_sha256": "326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6",
+      "local_checkpoint_sha256": "326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco_male_worksuit01_diffuse.jpg",
+      "actual_tested_source_sha256": "4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4",
+      "local_checkpoint_sha256": "4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco_male_worksuit01_normal.png",
+      "actual_tested_source_sha256": "32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e",
+      "local_checkpoint_sha256": "32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco_shoes02_diffuse.jpg",
+      "actual_tested_source_sha256": "f179416d68a58a3088cf17d6a268654a8565e677f5077ebc646ba90559043bcc",
+      "local_checkpoint_sha256": "f179416d68a58a3088cf17d6a268654a8565e677f5077ebc646ba90559043bcc",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco_short04_diffuse.png",
+      "actual_tested_source_sha256": "c696a11aa2e3d35d75dbd5b61a7509e7bdbfc671100c698ff5f6c88837986163",
+      "local_checkpoint_sha256": "c696a11aa2e3d35d75dbd5b61a7509e7bdbfc671100c698ff5f6c88837986163",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco_skin-detail-normal.png",
+      "actual_tested_source_sha256": "21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c",
+      "local_checkpoint_sha256": "21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco_young_lightskinned_male_diffuse3.jpg",
+      "actual_tested_source_sha256": "fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112",
+      "local_checkpoint_sha256": "fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112",
+      "whitespace_only_normalization": false
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/manifest-detail.json",
+      "actual_tested_source_sha256": "f05aa264b1cdb6feea9d2627293cd453fda5a3639ab62a5d404cd375d1dc68ea",
+      "local_checkpoint_sha256": "25204215a9fd0e8dc40258ef84dbd0b672bf8bca20f2ae95ea059674abd3a841",
+      "whitespace_only_normalization": true
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/manifest-eco.json",
+      "actual_tested_source_sha256": "c4055befdbc4e6839ea253bacf07418baf0c029db188668f77b4e85992ee506f",
+      "local_checkpoint_sha256": "26974d5a84ca150fcef23a9c6f100bf73edfa90e645275307666508dff662a25",
+      "whitespace_only_normalization": true
+    }
+  ],
+  "note": "The original tested source SHA is preserved. For text only, trim trailing whitespace/blank end-lines; compared exact original archive contents before committing. Binary GLBs and texture SHA unchanged."
+}

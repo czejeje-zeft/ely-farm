@@ -1,0 +1,19 @@
+{
+  "archive_url": "https://files.makehumancommunity.org/functional/faceunits01.zip",
+  "archive_sha256": "d113107bd7eb59f3af4df6fc0ec29bfcc593f496d0b336aec14f086a80ce7146",
+  "author": "Mika Suominen",
+  "license": "CC0 functional asset pack per https://static.makehumancommunity.org/assets/assetpacks.html",
+  "official_page": "https://static.makehumancommunity.org/assets/assetpacks/faceunits01.html",
+  "entries": {
+    "targets/faceunits/eyeBlinkLeft.target": {
+      "file": "eyeBlinkLeft.target",
+      "sha256": "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8",
+      "bytes": 16277
+    },
+    "targets/faceunits/eyeBlinkRight.target": {
+      "file": "eyeBlinkRight.target",
+      "sha256": "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5",
+      "bytes": 16075
+    }
+  }
+}

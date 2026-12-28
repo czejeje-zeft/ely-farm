@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://estate_a99_avatar_blink_candidate.gd" id="1"]
+[node name="A99StableAvatarBlinkCandidate" type="Node3D"]
+script=ExtResource("1")

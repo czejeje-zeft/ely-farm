@@ -1,0 +1,85 @@
+{
+  "source_original_a28_sha256": "ce6c6c97e8da79824d89a1d2d33076b28510b3c4e5010e2fd367ebe637156131",
+  "morph_source": {
+    "archive_url": "https://files.makehumancommunity.org/functional/faceunits01.zip",
+    "archive_sha256": "d113107bd7eb59f3af4df6fc0ec29bfcc593f496d0b336aec14f086a80ce7146",
+    "author": "Mika Suominen",
+    "license": "CC0 functional asset pack per https://static.makehumancommunity.org/assets/assetpacks.html",
+    "official_page": "https://static.makehumancommunity.org/assets/assetpacks/faceunits01.html",
+    "entries": {
+      "targets/faceunits/eyeBlinkLeft.target": {
+        "file": "eyeBlinkLeft.target",
+        "sha256": "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8",
+        "bytes": 16277
+      },
+      "targets/faceunits/eyeBlinkRight.target": {
+        "file": "eyeBlinkRight.target",
+        "sha256": "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5",
+        "bytes": 16075
+      }
+    }
+  },
+  "candidate_sha256": "52de65b9ae4c3641f825710415dd01540a000ec3ce8dca0bb61dfe6913abe71f",
+  "candidate_bytes": 11960476,
+  "shape_targets": [
+    "eyeBlinkLeft",
+    "eyeBlinkRight"
+  ],
+  "source_rig_joints": 163,
+  "source_animation_count": 5,
+  "same_base_silhouette_weights_uv_materials": true,
+  "actual_reconstructed_geometry_checks": {
+    "Human skin - genuine MakeHuman CC0 texture": {
+      "positions_unchanged": true,
+      "indices_unchanged": true,
+      "normal_unchanged": true,
+      "targets": {
+        "eyeBlinkLeft": {
+          "affected_vertices": 3384,
+          "max_offset_mm": 13.215227127075195,
+          "p95_nonzero_mm": 9.82169246673584
+        },
+        "eyeBlinkRight": {
+          "affected_vertices": 3384,
+          "max_offset_mm": 13.215227127075195,
+          "p95_nonzero_mm": 9.82169246673584
+        }
+      }
+    },
+    "Eyebrow hairs": {
+      "positions_unchanged": true,
+      "indices_unchanged": true,
+      "normal_unchanged": true,
+      "targets": {
+        "eyeBlinkLeft": {
+          "affected_vertices": 42,
+          "max_offset_mm": 3.8437087535858154,
+          "p95_nonzero_mm": 2.2218565940856934
+        },
+        "eyeBlinkRight": {
+          "affected_vertices": 42,
+          "max_offset_mm": 3.8437087535858154,
+          "p95_nonzero_mm": 2.2218565940856934
+        }
+      }
+    },
+    "Eyelashes": {
+      "positions_unchanged": true,
+      "indices_unchanged": true,
+      "normal_unchanged": true,
+      "targets": {
+        "eyeBlinkLeft": {
+          "affected_vertices": 65,
+          "max_offset_mm": 16.489967346191406,
+          "p95_nonzero_mm": 15.630927085876465
+        },
+        "eyeBlinkRight": {
+          "affected_vertices": 65,
+          "max_offset_mm": 16.489967346191406,
+          "p95_nonzero_mm": 15.630927085876465
+        }
+      }
+    }
+  },
+  "native_review_pending": true
+}

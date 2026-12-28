@@ -1,0 +1,2370 @@
+{
+	"actual_authored_blink_events": [
+		{
+			"actual_physics_sec": 2.71666666666666,
+			"count": 1
+		},
+		{
+			"actual_physics_sec": 6.33333333333332,
+			"count": 2
+		}
+	],
+	"actual_blink_samples": [
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.0946502057613169
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.312757201646091
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.555555555555556
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.724279835390947
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.75
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.75
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.732100157170452
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.632142149275936
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.475674765144153
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.298691238047247
+		},
+		{
+			"has_can": true,
+			"motion": "Idle",
+			"weight": 0.137184801257364
+		},
+		{
+			"has_can": true,
+			"motion": "Idle",
+			"weight": 0.0271486880466473
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.0946502057613169
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.312757201646091
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.555555555555556
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.724279835390947
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.75
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.75
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.732100157170452
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.632142149275936
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.475674765144153
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.298691238047247
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.137184801257364
+		},
+		{
+			"has_can": true,
+			"motion": "Walk",
+			"weight": 0.0271486880466473
+		}
+	],
+	"actual_drop": true,
+	"actual_native": false,
+	"actual_peak_shape": 0.75,
+	"actual_visible_avatar_capture_tags": [],
+	"continued_real_route_m": 9.51974434079602,
+	"samples": [
+		{
+			"actual_position": "(-74.13819, 0.081838, -84.1657)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00460377606478604,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00374735891819,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000596046447753906,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0039999783039093,
+				"approx_source_sole_gap_before_m": 0.000769242644309998,
+				"knee_flex_deg": 29.4310342378185,
+				"target_error_m": 0.0000000149011611938477,
+				"vertical_correction_m": 0.00323075735569,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.14986, 0.081836, -84.23725)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00445817478678443,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00393659621477127,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000298023223876953,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400008261203766,
+				"approx_source_sole_gap_before_m": 0.000721625983715057,
+				"knee_flex_deg": 25.1881207254066,
+				"target_error_m": 0.0000000596046447753906,
+				"vertical_correction_m": 0.00327837401628494,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.16154, 0.073037, -84.30886)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00560448521917517,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00509659200906754,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(-0.007997, 0.97281, -0.231468)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000596046447753906,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00517468154430389,
+				"approx_source_sole_gap_before_m": 0.00528678297996521,
+				"knee_flex_deg": 13.6556331797852,
+				"target_error_m": 0.00121379271149635,
+				"vertical_correction_m": -0.00128678297996521,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.17328, 0.047634, -84.38071)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00442137095061216,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400000065565109,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.002636, 0.996374, -0.085042)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000596046447753906,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400000065565109,
+				"approx_source_sole_gap_before_m": -0.00569625943899155,
+				"knee_flex_deg": 21.772657310185,
+				"target_error_m": 0.000000044703483581543,
+				"vertical_correction_m": 0.00969625943899155,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.1836, 0.062181, -84.44257)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0169015696102923,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.015549935400486,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(-0.002961, 0.910225, 0.414103)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000894069671630859,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0157269611954689,
+				"approx_source_sole_gap_before_m": 0.0179071500897408,
+				"knee_flex_deg": 13.6927211069784,
+				"target_error_m": 0.0127619775012136,
+				"vertical_correction_m": -0.0139071500897408,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.19434, 0.079072, -84.50707)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0236021300608462,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0210343822836876,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(-0.001447, 0.979635, 0.200779)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 13.65660722183,
+				"actual_ground_range_m": 0.00490182638168335,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0210343822836876,
+				"approx_source_sole_gap_before_m": -0.00246096599448417,
+				"knee_flex_deg": 19.1244017236743,
+				"target_error_m": 0.00000763032585382462,
+				"vertical_correction_m": 0.00646096599448417,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.20596, 0.08184, -84.57797)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0289283902807669,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.025485061109066,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 13.65660722183,
+				"actual_ground_range_m": 0.00380080938339233,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.025485061109066,
+				"approx_source_sole_gap_before_m": 0.0119518164013086,
+				"knee_flex_deg": 13.6927347673567,
+				"target_error_m": 0.00659112771973014,
+				"vertical_correction_m": -0.00784706744010515,
+				"weight": 0.986827039770909
+			}
+		},
+		{
+			"actual_position": "(-74.24097, 0.081839, -84.79264)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00651273266835646,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00371168553829193,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 15.5271612477438,
+				"actual_ground_range_m": 0.0315256714820862,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00465336003791621,
+				"approx_source_sole_gap_before_m": -0.00518074075434338,
+				"knee_flex_deg": 37.0098394616213,
+				"target_error_m": 0.000000044703483581543,
+				"vertical_correction_m": 0.00918074075434338,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.25264, 0.081839, -84.8642)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00689253888346932,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400005280971527,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 10.846756189746,
+				"actual_ground_range_m": 0.0332691967487335,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399999623121425,
+				"approx_source_sole_gap_before_m": -0.000015640230011868,
+				"knee_flex_deg": 31.9752387225132,
+				"target_error_m": 0.000000044703483581543,
+				"vertical_correction_m": 0.00401564023001187,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.26431, 0.08184, -84.93575)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00707887654954737,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0047895684838295,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 10.8467553359723,
+				"actual_ground_range_m": 0.0337433367967606,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00478955345445424,
+				"approx_source_sole_gap_before_m": 0.00344913404463625,
+				"knee_flex_deg": 26.8897803948452,
+				"target_error_m": 0.0000107896858025924,
+				"vertical_correction_m": 0.000550865955363754,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.27599, 0.075351, -85.00734)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0176315849477595,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0146748423576355,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.039283, 0.980674, -0.191664)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 1.00725504053436,
+				"actual_ground_range_m": 0.0331794172525406,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400009751319885,
+				"approx_source_sole_gap_before_m": 0.00202552229166031,
+				"knee_flex_deg": 29.7692242243825,
+				"target_error_m": 0.000000044703483581543,
+				"vertical_correction_m": 0.00197447770833969,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.28771, 0.053166, -85.07923)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0166897035457871,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0140729174017906,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.079562, 0.917932, -0.388678)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 1.00725504053436,
+				"actual_ground_range_m": 0.0331388860940933,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400004535913467,
+				"approx_source_sole_gap_before_m": -0.0179403573274612,
+				"knee_flex_deg": 41.0135597492994,
+				"target_error_m": 0.00000762939453125,
+				"vertical_correction_m": 0.0219403573274612,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.31976, 0.081292, -85.27772)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0061741132627834,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399964302778244,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.033375, 0.991653, 0.124539)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000298023223876953,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399964302778244,
+				"approx_source_sole_gap_before_m": 0.000281810760498047,
+				"knee_flex_deg": 31.7866708599075,
+				"target_error_m": 0.0,
+				"vertical_correction_m": 0.00371787201001384,
+				"weight": 0.999914681726056
+			}
+		},
+		{
+			"actual_position": "(-74.33142, 0.081837, -85.34917)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00448800217021595,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399667769670486,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000596046447753906,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400001555681229,
+				"approx_source_sole_gap_before_m": 0.000869765877723694,
+				"knee_flex_deg": 33.3918336167522,
+				"target_error_m": 0.0000000745058059692383,
+				"vertical_correction_m": 0.00313023412227631,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.34309, 0.081838, -85.42073)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00445696372877468,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00393578410148621,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000894069671630859,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400009006261826,
+				"approx_source_sole_gap_before_m": 0.000709019601345062,
+				"knee_flex_deg": 28.6332135012476,
+				"target_error_m": 0.0000000596046447753906,
+				"vertical_correction_m": 0.00329098039865494,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.35477, 0.08184, -85.49228)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00438403202728792,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00392339378595352,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000298023223876953,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399992614984512,
+				"approx_source_sole_gap_before_m": 0.000245518982410431,
+				"knee_flex_deg": 22.8209957251336,
+				"target_error_m": 0.0,
+				"vertical_correction_m": 0.00375448101758957,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.36645, 0.08184, -85.56384)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00437686727805571,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00396900624036789,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000596046447753906,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400009751319885,
+				"approx_source_sole_gap_before_m": 0.000506676733493805,
+				"knee_flex_deg": 22.0470943110361,
+				"target_error_m": 0.000000044703483581543,
+				"vertical_correction_m": 0.0034933232665062,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.37813, 0.081507, -85.63544)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00433257222175598,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00298710912466049,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.004011, 0.998608, -0.052602)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000894069671630859,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399990379810333,
+				"approx_source_sole_gap_before_m": 0.00132770091295242,
+				"knee_flex_deg": 23.4733470927615,
+				"target_error_m": 0.000000104308128356934,
+				"vertical_correction_m": 0.00267229908704758,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.38983, 0.068533, -85.70703)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00570710680701516,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400011986494064,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.021896, 0.957642, -0.287126)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000894069671630859,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400011986494064,
+				"approx_source_sole_gap_before_m": -0.0122643560171127,
+				"knee_flex_deg": 31.2700899926011,
+				"target_error_m": 0.0000000894069671630859,
+				"vertical_correction_m": 0.0162643560171127,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.42229, 0.07787, -85.90857)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00913179598071358,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00651878863573074,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.116384, 0.97751, 0.175868)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 12.1780129929475,
+				"actual_ground_range_m": 0.0269029140472412,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0065187662595808,
+				"approx_source_sole_gap_before_m": 0.00645554906868399,
+				"knee_flex_deg": 30.017119110119,
+				"target_error_m": 0.00000762991840019822,
+				"vertical_correction_m": -0.00245554906868399,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.4337, 0.08184, -85.9792)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00604909048839049,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00493341684341431,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 7.67437066934871,
+				"actual_ground_range_m": 0.0138723850250244,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400070580500764,
+				"approx_source_sole_gap_before_m": 0.00968261589471074,
+				"knee_flex_deg": 30.4487460845287,
+				"target_error_m": 0.00000762991840019822,
+				"vertical_correction_m": -0.00568261589471074,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.44542, 0.081839, -86.05075)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00668691572817889,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00525855273008347,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 7.67437066934871,
+				"actual_ground_range_m": 0.0154311656951904,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00525855273008347,
+				"approx_source_sole_gap_before_m": 0.00948886639442295,
+				"knee_flex_deg": 24.1403287255916,
+				"target_error_m": 0.00000762991840019822,
+				"vertical_correction_m": -0.00548886639442295,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.45714, 0.08184, -86.1223)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00459618256850676,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00370245426893234,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 4.55820827799123,
+				"actual_ground_range_m": 0.0168625712394714,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": -0.000711964074324861,
+				"approx_source_sole_gap_before_m": 0.00973869115114212,
+				"knee_flex_deg": 23.6390338216477,
+				"target_error_m": 0.0000000745058059692383,
+				"vertical_correction_m": -0.00573869115114212,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.46886, 0.081839, -86.19385)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00446872345425866,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00311131775379181,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 4.55820827799123,
+				"actual_ground_range_m": 0.0221104323863983,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": -0.00166410202529815,
+				"approx_source_sole_gap_before_m": 0.0101135596632957,
+				"knee_flex_deg": 26.8008376714733,
+				"target_error_m": 0.0000000894069671630859,
+				"vertical_correction_m": -0.00611355966329575,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.51579, 0.048407, -86.48058)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0133666436780583,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0123344361782074,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.99766, -0.06837)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 21.6105204584344,
+				"actual_ground_range_m": 0.0282170921564102,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00255739284808841,
+				"approx_source_sole_gap_before_m": -0.00575426776394915,
+				"knee_flex_deg": 35.5172518826768,
+				"target_error_m": 0.0000000298023223876953,
+				"vertical_correction_m": 0.00975426776394915,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.52602, 0.065635, -86.54095)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0183019638061523,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0159170851111412,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(-0.013137, 0.924806, 0.380213)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 13.7585221819831,
+				"actual_ground_range_m": 0.0292544811964035,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400002397031074,
+				"approx_source_sole_gap_before_m": -0.00296391790911643,
+				"knee_flex_deg": 33.9317600706417,
+				"target_error_m": 0.0000000149011611938477,
+				"vertical_correction_m": 0.00696391790911643,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.53698, 0.080406, -86.60688)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0183723589236086,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0159946084022522,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(-0.005617, 0.986679, 0.162584)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 13.7585221819831,
+				"actual_ground_range_m": 0.0291613191366196,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399994485354614,
+				"approx_source_sole_gap_before_m": 0.0114702414592456,
+				"knee_flex_deg": 16.7749942341083,
+				"target_error_m": 0.0000000298023223876953,
+				"vertical_correction_m": -0.00747024145924563,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.5486, 0.081836, -86.67812)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0225131525234743,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.021185614168644,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 13.7265210381743,
+				"actual_ground_range_m": 0.0335815697908401,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00589961483911004,
+				"approx_source_sole_gap_before_m": 0.0100256919661365,
+				"knee_flex_deg": 13.6927211069784,
+				"target_error_m": 0.00212633796036243,
+				"vertical_correction_m": -0.00602569196613647,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.56027, 0.081836, -86.74967)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0204970030622049,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0193280950188637,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 6.83744112336401,
+				"actual_ground_range_m": 0.0349065512418747,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00271006589076439,
+				"approx_source_sole_gap_before_m": -0.000933580106223797,
+				"knee_flex_deg": 21.3512892799086,
+				"target_error_m": 0.0000000596046447753906,
+				"vertical_correction_m": 0.0049335801062238,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.57194, 0.081839, -86.82122)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00592347234487534,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00363404303789139,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0541391809610953,
+				"actual_ground_range_m": 0.0340513736009598,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400006026029587,
+				"approx_source_sole_gap_before_m": 0.00114426761865616,
+				"knee_flex_deg": 20.9741125735621,
+				"target_error_m": 0.00000762940908316523,
+				"vertical_correction_m": 0.00285573238134384,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.58361, 0.08184, -86.89278)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0122093361887065,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00964675098657608,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone ramp",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 6.7917706365919,
+				"actual_ground_range_m": 0.033641055226326,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00964675098657608,
+				"approx_source_sole_gap_before_m": 0.00774151773614958,
+				"knee_flex_deg": 14.1100593256445,
+				"target_error_m": 0.00000763010757509619,
+				"vertical_correction_m": -0.00352857402624924,
+				"weight": 0.943086275432312
+			}
+		},
+		{
+			"actual_position": "(-74.61859, 0.069309, -87.10687)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00441695140166716,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400006026029587,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.982656, 0.185436)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0240177810192108,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400009360883054,
+				"approx_source_sole_gap_before_m": -0.0122705078610024,
+				"knee_flex_deg": 40.0215977157601,
+				"target_error_m": 0.0000000894069671630859,
+				"vertical_correction_m": 0.0162705078610024,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.62974, 0.082104, -87.17467)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00429834086786617,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00344455987215042,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.982656, 0.185436)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0293404757976532,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400003811174603,
+				"approx_source_sole_gap_before_m": -0.00162785024588942,
+				"knee_flex_deg": 32.6791716787531,
+				"target_error_m": 0.00000762952549848706,
+				"vertical_correction_m": 0.00562785024588942,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.63345, 0.091549, -87.22473)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00378272614695809,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00248796492815018,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.982656, 0.185436)",
+			"segment": "continued actual flagstone ramp",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0296600759029388,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399991750810159,
+				"approx_source_sole_gap_before_m": 0.00941086127746722,
+				"knee_flex_deg": 23.8423275721039,
+				"target_error_m": 0.0,
+				"vertical_correction_m": -0.00541086127746722,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.6346, 0.107535, -87.30937)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00473371554504741,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400007516145706,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.982656, 0.185436)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.023497998714447,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400007516145706,
+				"approx_source_sole_gap_before_m": 0.031069814824134,
+				"knee_flex_deg": 21.6688520951791,
+				"target_error_m": 0.00000762939453125,
+				"vertical_correction_m": -0.027069814824134,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.63528, 0.12048, -87.37798)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.014323428273201,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0139183774590492,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.982656, 0.185436)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0236549377441406,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0139505098247685,
+				"approx_source_sole_gap_before_m": 0.0291337627391999,
+				"knee_flex_deg": 13.6927211069784,
+				"target_error_m": 0.0104696564376354,
+				"vertical_correction_m": -0.0251337627391999,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.63597, 0.133429, -87.4466)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0480669675902887,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0476609244942665,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.982656, 0.185436)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0236304700374603,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0476945960003358,
+				"approx_source_sole_gap_before_m": 0.0529145337655403,
+				"knee_flex_deg": 13.6927211069784,
+				"target_error_m": 0.047319196164608,
+				"vertical_correction_m": -0.0489145337655403,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.63667, 0.148555, -87.5145)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0772387392141602,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0768313929438591,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.949374, 0.314147)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0269361138343811,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0768313885014641,
+				"approx_source_sole_gap_before_m": 0.087493532035616,
+				"knee_flex_deg": 13.6927211069784,
+				"target_error_m": 0.0663457736372948,
+				"vertical_correction_m": -0.07,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.63736, 0.160599, -87.58292)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0959807891737331,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0950275659561157,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.994962, 0.100254)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0295146703720093,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0957251641878903,
+				"approx_source_sole_gap_before_m": 0.110439448118218,
+				"knee_flex_deg": 13.6927347673567,
+				"target_error_m": 0.0645007789134979,
+				"vertical_correction_m": -0.07,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.63808, 0.160812, -87.65541)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0995633636008609,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0982099324464798,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0340743064880371,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0987421275659458,
+				"approx_source_sole_gap_before_m": 0.118384286793976,
+				"knee_flex_deg": 13.6927211069784,
+				"target_error_m": 0.0620744936168194,
+				"vertical_correction_m": -0.07,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.63879, 0.160836, -87.72791)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.101880162277005,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0997096449136734,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0324719548225403,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0997096449136734,
+				"approx_source_sole_gap_before_m": 0.124694854752546,
+				"knee_flex_deg": 13.6927347673567,
+				"target_error_m": 0.0592168383300304,
+				"vertical_correction_m": -0.07,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64093, 0.160806, -87.9454)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00467757067897103,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399991869926453,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399991869926453,
+				"approx_source_sole_gap_before_m": 0.000840947031974792,
+				"knee_flex_deg": 33.1108942758112,
+				"target_error_m": 0.00000762975832913071,
+				"vertical_correction_m": 0.00315905296802521,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64166, 0.160809, -88.01789)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00442798977548426,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399996340274811,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399996340274811,
+				"approx_source_sole_gap_before_m": 0.0000457018613815308,
+				"knee_flex_deg": 34.1936158630417,
+				"target_error_m": 0.0,
+				"vertical_correction_m": 0.00395429813861847,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64239, 0.160811, -88.09038)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00430536405606703,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0035460889339447,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399996340274811,
+				"approx_source_sole_gap_before_m": 0.00098361074924469,
+				"knee_flex_deg": 28.6196350851777,
+				"target_error_m": 0.00000762939453125,
+				"vertical_correction_m": 0.00301638925075531,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.6431, 0.160812, -88.16286)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00390541418032213,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00257560610771179,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400008261203766,
+				"approx_source_sole_gap_before_m": 0.00213196873664856,
+				"knee_flex_deg": 28.5724111572562,
+				"target_error_m": 0.0000107897576526739,
+				"vertical_correction_m": 0.00186803126335144,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64382, 0.160818, -88.23535)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00459538942033594,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00315214693546295,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400003790855408,
+				"approx_source_sole_gap_before_m": 0.00159566104412079,
+				"knee_flex_deg": 31.7869440674743,
+				"target_error_m": 0.0000000596046447753906,
+				"vertical_correction_m": 0.00240433895587921,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64598, 0.160831, -88.45284)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00586465272036466,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00345423817634583,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00371921062469482,
+				"approx_source_sole_gap_before_m": 0.00102949142456055,
+				"knee_flex_deg": 30.7532359177279,
+				"target_error_m": 0.00000762940908316523,
+				"vertical_correction_m": 0.00268973625513775,
+				"weight": 0.905480050580173
+			}
+		},
+		{
+			"actual_position": "(-74.64671, 0.160827, -88.52533)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00467773188244213,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0039999783039093,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0039999783039093,
+				"approx_source_sole_gap_before_m": 0.000748932361602783,
+				"knee_flex_deg": 32.8522623326995,
+				"target_error_m": 0.00000762945273891091,
+				"vertical_correction_m": 0.00325106763839722,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64742, 0.160827, -88.59782)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00445820797573436,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00393661856651306,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400006771087646,
+				"approx_source_sole_gap_before_m": 0.000689923763275146,
+				"knee_flex_deg": 29.8975907996437,
+				"target_error_m": 0.00000762991840019822,
+				"vertical_correction_m": 0.00331007623672485,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64814, 0.160826, -88.6703)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00440008667382327,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00390784442424774,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399984419345856,
+				"approx_source_sole_gap_before_m": 0.000680088996887207,
+				"knee_flex_deg": 23.2015738656867,
+				"target_error_m": 0.00000763032585382462,
+				"vertical_correction_m": 0.00331991100311279,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64885, 0.160831, -88.7428)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00432777811180462,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400000810623169,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400000810623169,
+				"approx_source_sole_gap_before_m": 0.000324726104736328,
+				"knee_flex_deg": 22.1963339444009,
+				"target_error_m": 0.0000000298023223876953,
+				"vertical_correction_m": 0.00367527389526367,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64909, 0.160839, -88.79696)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00392036817290566,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00273416936397552,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual porch deck",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400006771087646,
+				"approx_source_sole_gap_before_m": 0.00191587209701538,
+				"knee_flex_deg": 22.2260725880471,
+				"target_error_m": 0.00000762991840019822,
+				"vertical_correction_m": 0.00208412790298462,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64964, 0.160814, -88.06528)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00461721826683391,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400000810623169,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual ramp down",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400000810623169,
+				"approx_source_sole_gap_before_m": 0.00109961628913879,
+				"knee_flex_deg": 33.8836072369931,
+				"target_error_m": 0.0000000298023223876953,
+				"vertical_correction_m": 0.00290038371086121,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64968, 0.160808, -87.99277)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00431758436289701,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00398832559585571,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual ramp down",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0039999932050705,
+				"approx_source_sole_gap_before_m": -0.00023314356803894,
+				"knee_flex_deg": 32.810980669356,
+				"target_error_m": 0.00000762939453125,
+				"vertical_correction_m": 0.00423314356803894,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64973, 0.16081, -87.92027)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0042038465088064,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0031440407037735,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual ramp down",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400014221668243,
+				"approx_source_sole_gap_before_m": 0.00132277607917786,
+				"knee_flex_deg": 28.0620321017161,
+				"target_error_m": 0.00000762991840019822,
+				"vertical_correction_m": 0.00267722392082214,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64977, 0.160815, -87.84776)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00413591346957467,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00275734066963196,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual ramp down",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400009751319885,
+				"approx_source_sole_gap_before_m": 0.00203916430473328,
+				"knee_flex_deg": 29.3697264598285,
+				"target_error_m": 0.0000000894069671630859,
+				"vertical_correction_m": 0.00196083569526672,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64979, 0.160817, -87.77527)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00475557554851879,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0032922774553299,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual ramp down",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000298023223876953,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400005280971527,
+				"approx_source_sole_gap_before_m": 0.0014713853597641,
+				"knee_flex_deg": 32.6887612643478,
+				"target_error_m": 0.00000762962736189365,
+				"vertical_correction_m": 0.0025286146402359,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64989, 0.157818, -87.55772)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00617211244323037,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399860739707947,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.990073, 0.140554)",
+			"segment": "continued actual ramp down",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0283801183104515,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399853909813383,
+				"approx_source_sole_gap_before_m": 0.0253479616828055,
+				"knee_flex_deg": 15.6638180787957,
+				"target_error_m": 0.00000762939453125,
+				"vertical_correction_m": -0.0213479616828055,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64992, 0.140033, -87.48493)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00473880971019918,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399982184171677,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.982656, 0.185436)",
+			"segment": "continued actual ramp down",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0236649736762047,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399983890510439,
+				"approx_source_sole_gap_before_m": 0.0142304707419784,
+				"knee_flex_deg": 26.7079880798962,
+				"target_error_m": 0.0000076305732363835,
+				"vertical_correction_m": -0.0102304707419784,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64995, 0.126364, -87.41226)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00473635034127669,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399986654520035,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.982656, 0.185436)",
+			"segment": "continued actual ramp down",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0236635431647301,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399985380626558,
+				"approx_source_sole_gap_before_m": 0.000224673842619566,
+				"knee_flex_deg": 27.9204969217352,
+				"target_error_m": 0.000000134110450744629,
+				"vertical_correction_m": 0.00377532615738043,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.64995, 0.119655, -87.37624)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0047186321832917,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399980694055557,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.982656, 0.185436)",
+			"segment": "continued actual ramp down",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 10.6865933763511,
+				"actual_ground_range_m": 0.0236477479338646,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399982823610885,
+				"approx_source_sole_gap_before_m": -0.00631998397335888,
+				"knee_flex_deg": 28.2713910601554,
+				"target_error_m": 0.000000119209289550781,
+				"vertical_correction_m": 0.0103199839733589,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.5351, 0.081839, -86.70006)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.010962001979351,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00515181571245193,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 13.7652439419,
+				"actual_ground_range_m": 0.0221779495477676,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00515181173341631,
+				"approx_source_sole_gap_before_m": 0.0121028690742683,
+				"knee_flex_deg": 26.4363377962264,
+				"target_error_m": 0.0000107896858025924,
+				"vertical_correction_m": -0.00776888765685,
+				"weight": 0.958782325820998
+			}
+		},
+		{
+			"actual_position": "(-74.52357, 0.081818, -86.62847)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00251621380448341,
+				"max_penetration_m": 0.00202977657318115,
+				"min_clearance_m": -0.00202977657318115,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.108414191973224,
+				"actual_ground_range_m": 0.00521543622016907,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399999524042518,
+				"approx_source_sole_gap_before_m": 0.0324239394588354,
+				"knee_flex_deg": 14.1078736651101,
+				"target_error_m": 0.0000107895930341328,
+				"vertical_correction_m": -0.0284239394588354,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.51202, 0.06972, -86.55682)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00454689697785811,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00312806665897369,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(-0.009496, 0.961442, 0.274845)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 5.7994799001988,
+				"actual_ground_range_m": 0.00601525604724884,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400042161345482,
+				"approx_source_sole_gap_before_m": 0.00732820358235941,
+				"knee_flex_deg": 26.9563064373611,
+				"target_error_m": 0.00000762962736189365,
+				"vertical_correction_m": -0.00332820358235941,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.5004, 0.047519, -86.48475)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0053494010459293,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399994105100632,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 0.99766, -0.06837)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 6.7917706365919,
+				"actual_ground_range_m": 0.0357107669115067,
+				"actual_rays": 51,
+				"approx_source_sole_gap_after_m": 0.00399994105100632,
+				"approx_source_sole_gap_before_m": -0.0116670206189156,
+				"knee_flex_deg": 29.979156918712,
+				"target_error_m": 0.0,
+				"vertical_correction_m": 0.0156670206189156,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.48911, 0.056089, -86.41542)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0109723108735952,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0094379223883152,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.016524, 0.914228, -0.404862)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 4.72839311333267,
+				"actual_ground_range_m": 0.0344385951757431,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0094379223883152,
+				"approx_source_sole_gap_before_m": -0.00422925502061844,
+				"knee_flex_deg": 24.9568231993533,
+				"target_error_m": 0.0000000745058059692383,
+				"vertical_correction_m": 0.00822925502061844,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.47884, 0.076193, -86.35338)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0155070603571155,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0136014148592949,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.010385, 0.96703, -0.254451)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 4.72839311333267,
+				"actual_ground_range_m": 0.0347538441419601,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0136014148592949,
+				"approx_source_sole_gap_before_m": 0.0193672403693199,
+				"knee_flex_deg": 13.6927211069784,
+				"target_error_m": 0.00815636850893497,
+				"vertical_correction_m": -0.0153672403693199,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.44445, 0.081839, -86.14018)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00668348642912778,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399980694055557,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 11.0512665676481,
+				"actual_ground_range_m": 0.0275022685527802,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00161817806562903,
+				"approx_source_sole_gap_before_m": 0.004950150847435,
+				"knee_flex_deg": 29.7127112391898,
+				"target_error_m": 0.000000178813934326172,
+				"vertical_correction_m": -0.000950150847434997,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.43292, 0.081839, -86.0686)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00533062761480158,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399995595216751,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 13.0621024338302,
+				"actual_ground_range_m": 0.0302844792604446,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399996405475821,
+				"approx_source_sole_gap_before_m": 0.0074742492884077,
+				"knee_flex_deg": 29.8626885329849,
+				"target_error_m": 0.0000000149011611938477,
+				"vertical_correction_m": -0.0034742492884077,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.42141, 0.081839, -85.99703)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00532714954831383,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399978458881378,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 13.0621024338302,
+				"actual_ground_range_m": 0.030288890004158,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399980368016818,
+				"approx_source_sole_gap_before_m": 0.00732776877114159,
+				"knee_flex_deg": 22.7446615309695,
+				"target_error_m": 0.000000163912773132324,
+				"vertical_correction_m": -0.00332776877114159,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.40985, 0.078598, -85.92541)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0054546364329078,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399443507194519,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.079418, 0.989591, 0.120009)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 9.48540898815593,
+				"actual_ground_range_m": 0.0312984734773636,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399441746877194,
+				"approx_source_sole_gap_before_m": 0.00835772447351743,
+				"knee_flex_deg": 15.6875461559723,
+				"target_error_m": 0.00000762945273891091,
+				"vertical_correction_m": -0.00435772447351743,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.3983, 0.060824, -85.85364)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.0154245340011337,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.0140475705265999,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.149554, 0.945351, 0.289733)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 9.48540898815593,
+				"actual_ground_range_m": 0.0329417735338211,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400065826906515,
+				"approx_source_sole_gap_before_m": -0.00438701472117953,
+				"knee_flex_deg": 31.0471526180919,
+				"target_error_m": 0.00000762952549848706,
+				"vertical_correction_m": 0.0184303500443766,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.38674, 0.046121, -85.78172)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00447814979336479,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399994850158691,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.011505, 0.99886, 0.046337)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 9.48540898815593,
+				"actual_ground_range_m": 0.0344000607728958,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": -0.00134938967470061,
+				"approx_source_sole_gap_before_m": -0.0147183350036101,
+				"knee_flex_deg": 32.4939369484623,
+				"target_error_m": 0.0,
+				"vertical_correction_m": 0.0187183350036101,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.37656, 0.064854, -85.72095)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00288754295219075,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00207766145467758,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.029762, 0.920223, -0.390262)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 9.48540898815593,
+				"actual_ground_range_m": 0.0314687043428421,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0026322857624564,
+				"approx_source_sole_gap_before_m": 0.00436781154106834,
+				"knee_flex_deg": 23.3971495023808,
+				"target_error_m": 0.00000762991840019822,
+				"vertical_correction_m": -0.000367811541068342,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.3428, 0.081837, -85.5125)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00453483922915025,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00392574071884155,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000298023223876953,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400008261203766,
+				"approx_source_sole_gap_before_m": 0.00107014924287796,
+				"knee_flex_deg": 33.0688339709023,
+				"target_error_m": 0.0000000596046447753906,
+				"vertical_correction_m": 0.00292985075712204,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.33131, 0.081839, -85.44091)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00442856685681777,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400006771087646,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000894069671630859,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400006771087646,
+				"approx_source_sole_gap_before_m": 0.00000255554914474487,
+				"knee_flex_deg": 34.0936628747277,
+				"target_error_m": 0.0000107898504211335,
+				"vertical_correction_m": 0.00399744445085526,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.31982, 0.081839, -85.36933)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00447362458164042,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00379185378551483,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 0.0,
+				"actual_ground_range_m": 0.0000000298023223876953,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400013476610184,
+				"approx_source_sole_gap_before_m": 0.00112258642911911,
+				"knee_flex_deg": 28.5122918321817,
+				"target_error_m": 0.00000763032585382462,
+				"vertical_correction_m": 0.00287741357088089,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.30833, 0.081824, -85.29775)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00560268624262376,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400000810623169,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.006226, 0.999711, 0.023232)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 12.7156615787488,
+				"actual_ground_range_m": 0.00339552760124207,
+				"actual_rays": 51,
+				"approx_source_sole_gap_after_m": 0.00400000810623169,
+				"approx_source_sole_gap_before_m": -0.0237901397049427,
+				"knee_flex_deg": 40.3906328366159,
+				"target_error_m": 0.00000762952549848706,
+				"vertical_correction_m": 0.0277901397049427,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.29683, 0.070527, -85.22608)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00527486205101013,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00397340208292007,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.068561, 0.964287, 0.255832)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 6.27857327424559,
+				"actual_ground_range_m": 0.000835061073303223,
+				"actual_rays": 51,
+				"approx_source_sole_gap_after_m": 0.00400003790855408,
+				"approx_source_sole_gap_before_m": -0.0223148018121719,
+				"knee_flex_deg": 41.8422939220537,
+				"target_error_m": 0.0000107896339613944,
+				"vertical_correction_m": 0.0263148018121719,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.2521, 0.081935, -84.95341)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00417097454721277,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400009751319885,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.015821, 0.996891, -0.077193)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 4.91820407036733,
+				"actual_ground_range_m": 0.00614702701568604,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400009751319885,
+				"approx_source_sole_gap_before_m": 0.00781334191560745,
+				"knee_flex_deg": 28.9031698980032,
+				"target_error_m": 0.000000044703483581543,
+				"vertical_correction_m": -0.00381334191560745,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.24068, 0.081837, -84.88181)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00422892651774667,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00383918732404709,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 4.91820407036733,
+				"actual_ground_range_m": 0.00740256905555725,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400001555681229,
+				"approx_source_sole_gap_before_m": 0.00734896212816238,
+				"knee_flex_deg": 27.3684263915014,
+				"target_error_m": 0.0000000149011611938477,
+				"vertical_correction_m": -0.00334896212816238,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.22926, 0.081839, -84.81021)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00427116589112715,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00388297438621521,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 4.91820407036733,
+				"actual_ground_range_m": 0.00753065943717957,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400009751319885,
+				"approx_source_sole_gap_before_m": 0.00733441859483719,
+				"knee_flex_deg": 19.0045319037406,
+				"target_error_m": 0.0000000894069671630859,
+				"vertical_correction_m": -0.00333441859483719,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.21783, 0.08184, -84.73862)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00459419935941696,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400009751319885,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 4.91820407036733,
+				"actual_ground_range_m": 0.00891116261482239,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400009751319885,
+				"approx_source_sole_gap_before_m": 0.0069195032119751,
+				"knee_flex_deg": 16.4480877200532,
+				"target_error_m": 0.0000000745058059692383,
+				"vertical_correction_m": -0.0029195032119751,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.20641, 0.081838, -84.66702)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00459671697833321,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00361174345016479,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 4.91820407036733,
+				"actual_ground_range_m": 0.0112596750259399,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400000065565109,
+				"approx_source_sole_gap_before_m": 0.00895775109529495,
+				"knee_flex_deg": 16.5711404081401,
+				"target_error_m": 0.0000000745058059692383,
+				"vertical_correction_m": -0.00495775109529495,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.195, 0.081839, -84.59543)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00531169230287725,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00376369059085846,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "L",
+			"solver": {
+				"actual_floor_slope_deg": 4.91820407036733,
+				"actual_ground_range_m": 0.0207217037677765,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": -0.000290454903494136,
+				"approx_source_sole_gap_before_m": 0.00859370082616806,
+				"knee_flex_deg": 19.0302134150198,
+				"target_error_m": 0.0000000894069671630859,
+				"vertical_correction_m": -0.00459370082616806,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.1607, 0.047777, -84.38066)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00660867244005203,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00399982184171677,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.002636, 0.996374, -0.085042)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 2.43931519060155,
+				"actual_ground_range_m": 0.0277576893568039,
+				"actual_rays": 51,
+				"approx_source_sole_gap_after_m": 0.00399982184171677,
+				"approx_source_sole_gap_before_m": -0.0243978761136532,
+				"knee_flex_deg": 43.0442979329492,
+				"target_error_m": 0.00000763115531299263,
+				"vertical_correction_m": 0.0283978761136532,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.15111, 0.070892, -84.32209)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00796928392215209,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00708285719156265,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(-0.011355, 0.944384, -0.328649)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 6.72992925007296,
+				"actual_ground_range_m": 0.0193583369255066,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00730814784765244,
+				"approx_source_sole_gap_before_m": -0.000402785837650299,
+				"knee_flex_deg": 36.6990658543857,
+				"target_error_m": 0.00000762975832913071,
+				"vertical_correction_m": 0.00771092393055372,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.1402, 0.081844, -84.25405)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00445347279310226,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00400007516145706,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(-0.00323, 0.995614, -0.093498)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 6.72992925007296,
+				"actual_ground_range_m": 0.0230665802955627,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400007516145706,
+				"approx_source_sole_gap_before_m": 0.0116085633635521,
+				"knee_flex_deg": 25.3219514520038,
+				"target_error_m": 0.00000762962736189365,
+				"vertical_correction_m": -0.00760856336355209,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.12886, 0.081836, -84.18246)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00437608903104609,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00394190847873688,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 6.72992925007296,
+				"actual_ground_range_m": 0.0260278284549713,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.0039999932050705,
+				"approx_source_sole_gap_before_m": 0.0144758224487305,
+				"knee_flex_deg": 19.7476428250596,
+				"target_error_m": 0.00000762940908316523,
+				"vertical_correction_m": -0.0104758224487305,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.11754, 0.08184, -84.11086)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00413369048725475,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00338657945394516,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 6.77448598912354,
+				"actual_ground_range_m": 0.0263683497905731,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00399994105100632,
+				"approx_source_sole_gap_before_m": 0.015350416302681,
+				"knee_flex_deg": 22.2769165162287,
+				"target_error_m": 0.000000044703483581543,
+				"vertical_correction_m": -0.011350416302681,
+				"weight": 1.0
+			}
+		},
+		{
+			"actual_position": "(-74.11754, 0.081839, -84.07593)",
+			"actual_source_sole": {
+				"lowest_10percent_mean_m": 0.00438767874782736,
+				"max_penetration_m": 0.0,
+				"min_clearance_m": 0.00296942889690399,
+				"n": 117
+			},
+			"clip": "Walk",
+			"floor_normal": "(0.0, 1.0, 0.0)",
+			"segment": "continued actual flagstone return",
+			"side": "R",
+			"solver": {
+				"actual_floor_slope_deg": 1.21910456342141,
+				"actual_ground_range_m": 0.0270917266607285,
+				"actual_rays": 4,
+				"approx_source_sole_gap_after_m": 0.00400001555681229,
+				"approx_source_sole_gap_before_m": 0.00419744849205017,
+				"knee_flex_deg": 32.3965657716546,
+				"target_error_m": 0.0000107896039480693,
+				"vertical_correction_m": -0.000197448492050171,
+				"weight": 1.0
+			}
+		}
+	],
+	"source": "res://assets/avatar-a94-stable/farmer-a28-blink-eco.glb",
+	"source_grip_restored": {
+		"active": true,
+		"blend": 1.0,
+		"finger_target_error_deg": 0.0,
+		"first_handle_attachment_error_m": 0.0,
+		"first_visible": true,
+		"forearm_wrist_angle_deg": 33.1837125164145,
+		"max_wrist_target_error_m": 0.000000240274005136598,
+		"source_fit": [
+			{
+				"actual_nearest_handle_vertex_m": 0.00256814918479124,
+				"digit": 1.0,
+				"sample_count_within_3mm": 2.0,
+				"surface_sample_count": 243.0
+			},
+			{
+				"actual_nearest_handle_vertex_m": 0.00210866791703815,
+				"digit": 2.0,
+				"sample_count_within_3mm": 2.0,
+				"surface_sample_count": 336.0
+			},
+			{
+				"actual_nearest_handle_vertex_m": 0.00168925190422467,
+				"digit": 3.0,
+				"sample_count_within_3mm": 1.0,
+				"surface_sample_count": 337.0
+			},
+			{
+				"actual_nearest_handle_vertex_m": 0.00183398635173698,
+				"digit": 4.0,
+				"sample_count_within_3mm": 1.0,
+				"surface_sample_count": 335.0
+			},
+			{
+				"actual_nearest_handle_vertex_m": 0.00626523374092596,
+				"digit": 5.0,
+				"sample_count_within_3mm": 0.0,
+				"surface_sample_count": 317.0
+			}
+		],
+		"third_visible": false,
+		"wrist_handle_attachment_error_m": 0.00000763032585382462,
+		"wrist_target_error_m": 0.000000240274005136598
+	}
+}
