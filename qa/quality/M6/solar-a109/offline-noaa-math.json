@@ -1,0 +1,761 @@
+{
+  "source": "https://gml.noaa.gov/grad/solcalc/solareqns.PDF",
+  "method": "independent Python scalar NOAA identity vs vector ENU; checks morning/afternoon sign, June/Dec seasonal noon, leap day and night; not native GDScript execution or astronomical observation",
+  "n": 45,
+  "june": {
+    "nominal_local": "2027-06-21T11:44:00",
+    "azimuth_deg": 0.18588444422012237,
+    "elevation_deg": 66.2978997738077,
+    "source_direction_east_up_south": [
+      0.001304143999324608,
+      0.9156478589821289,
+      -0.4019792252714963
+    ],
+    "pole_2m_shadow_xz_m": [
+      -0.002848571066991512,
+      0.8780214387621736
+    ],
+    "pole_2m_length_m": 0.8780260595694874,
+    "equation_time_min": -1.3258009963744608,
+    "declination_deg": 23.451968102971
+  },
+  "december": {
+    "nominal_local": "2027-12-21T11:42:00",
+    "azimuth_deg": 180.6858264878308,
+    "elevation_deg": 66.82847580125039,
+    "source_direction_east_up_south": [
+      -0.004709876200346889,
+      0.919331013477352,
+      0.39345686513883865
+    ],
+    "pole_2m_shadow_xz_m": [
+      0.010246312005796197,
+      -0.855963432911059
+    ],
+    "pole_2m_length_m": 0.8560247574635942,
+    "equation_time_min": 2.1763384679268545,
+    "declination_deg": -23.419764104321715
+  },
+  "samples": [
+    {
+      "nominal_local": "2027-03-21T05:30:00",
+      "azimuth_deg": 90.19654172767005,
+      "elevation_deg": -5.234489397878326,
+      "source_direction_east_up_south": [
+        0.9958238026493684,
+        -0.09123203989045052,
+        0.003415988053128643
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": -7.9412836346447175,
+      "declination_deg": -0.1729121600513851
+    },
+    {
+      "nominal_local": "2027-03-21T06:00:00",
+      "azimuth_deg": 90.1549154851531,
+      "elevation_deg": 2.266965063995917,
+      "source_direction_east_up_south": [
+        0.9992137153904885,
+        0.039555681978814865,
+        0.0027016659169662558
+      ],
+      "pole_2m_shadow_xz_m": [
+        -50.52188031674665,
+        -0.13660064910084005
+      ],
+      "pole_2m_length_m": 50.522064986271175,
+      "equation_time_min": -7.934892417271886,
+      "declination_deg": -0.16468169703071997
+    },
+    {
+      "nominal_local": "2027-03-21T07:30:00",
+      "azimuth_deg": 90.03881295912579,
+      "elevation_deg": 24.771414459406767,
+      "source_direction_east_up_south": [
+        0.9079864268068376,
+        0.41899912936397044,
+        0.000615082747116584
+      ],
+      "pole_2m_shadow_xz_m": [
+        -4.334073095498489,
+        -0.0029359619340988286
+      ],
+      "pole_2m_length_m": 4.334074089929282,
+      "equation_time_min": -7.915710648161261,
+      "declination_deg": -0.13999089923049127
+    },
+    {
+      "nominal_local": "2027-03-21T11:25:00",
+      "azimuth_deg": 88.46525805797422,
+      "elevation_deg": 83.53128317644467,
+      "source_direction_east_up_south": [
+        0.11262029727828417,
+        0.9936335159008207,
+        -0.0030174027779739324
+      ],
+      "pole_2m_shadow_xz_m": [
+        -0.22668377319415087,
+        0.006073472220264989
+      ],
+      "pole_2m_length_m": 0.22676512098280802,
+      "equation_time_min": -7.865568112871817,
+      "declination_deg": -0.0755248140893351
+    },
+    {
+      "nominal_local": "2027-03-21T11:30:00",
+      "azimuth_deg": 88.07787645290163,
+      "elevation_deg": 84.78093458374721,
+      "source_direction_east_up_south": [
+        0.09091277812857537,
+        0.9958541851020792,
+        -0.003051030582920502
+      ],
+      "pole_2m_shadow_xz_m": [
+        -0.1825825095453235,
+        0.006127464499449301
+      ],
+      "pole_2m_length_m": 0.18268529938957914,
+      "equation_time_min": -7.864500366620078,
+      "declination_deg": -0.07415326550136674
+    },
+    {
+      "nominal_local": "2027-03-21T12:00:00",
+      "azimuth_deg": 274.60101085964885,
+      "elevation_deg": 87.7071320153172,
+      "source_direction_east_up_south": [
+        -0.03987848999014308,
+        0.9991993828645362,
+        -0.003209255246275498
+      ],
+      "pole_2m_shadow_xz_m": [
+        0.07982088594934511,
+        0.0064236533795189186
+      ],
+      "pole_2m_length_m": 0.08007894327773415,
+      "equation_time_min": -7.85809312202718,
+      "declination_deg": -0.06592403700579935
+    },
+    {
+      "nominal_local": "2027-03-21T16:30:00",
+      "azimuth_deg": 270.1006491827512,
+      "elevation_deg": 20.199853618455908,
+      "source_direction_east_up_south": [
+        -0.938492456911345,
+        0.34529580129797927,
+        -0.0016486135064548617
+      ],
+      "pole_2m_shadow_xz_m": [
+        5.4358752894389,
+        0.009548992488513701
+      ],
+      "pole_2m_length_m": 5.435883676605855,
+      "equation_time_min": -7.800369289879305,
+      "declination_deg": 0.0081340204073048
+    },
+    {
+      "nominal_local": "2027-03-21T18:00:00",
+      "azimuth_deg": 270.022782578291,
+      "elevation_deg": -2.3048447718221947,
+      "source_direction_east_up_south": [
+        -0.9991909191183155,
+        -0.04021628148908518,
+        -0.00039730930856852543
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": -7.781104838557627,
+      "declination_deg": 0.03281797010819909
+    },
+    {
+      "nominal_local": "2027-03-21T21:00:00",
+      "azimuth_deg": 269.8501591073397,
+      "elevation_deg": -47.314238210698115,
+      "source_direction_east_up_south": [
+        -0.6779747015034495,
+        -0.7350830976137431,
+        0.001773054960383393
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": -7.742541753428809,
+      "declination_deg": 0.0821826204366746
+    },
+    {
+      "nominal_local": "2027-06-21T05:30:00",
+      "azimuth_deg": 66.52281311372228,
+      "elevation_deg": -3.371882152193961,
+      "source_direction_east_up_south": [
+        0.915630891305099,
+        -0.058816481234048146,
+        -0.3976942197506459
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": -1.2688675413540245,
+      "declination_deg": 23.44990239563742
+    },
+    {
+      "nominal_local": "2027-06-21T06:00:00",
+      "azimuth_deg": 66.48633950674537,
+      "elevation_deg": 3.5067533137754947,
+      "source_direction_east_up_south": [
+        0.9152480493004992,
+        0.0611661868245603,
+        -0.39822067480352397
+      ],
+      "pole_2m_shadow_xz_m": [
+        -29.9266015037248,
+        13.020941650187186
+      ],
+      "pole_2m_length_m": 32.63658068824495,
+      "equation_time_min": -1.273434074761463,
+      "declination_deg": 23.450085295403543
+    },
+    {
+      "nominal_local": "2027-06-21T07:30:00",
+      "azimuth_deg": 64.05353058205586,
+      "elevation_deg": 23.989809748628325,
+      "source_direction_east_up_south": [
+        0.8215280497840679,
+        0.40657415944329245,
+        -0.39973630844716396
+      ],
+      "pole_2m_shadow_xz_m": [
+        -4.041221168157647,
+        1.9663635731031637
+      ],
+      "pole_2m_length_m": 4.494224541741601,
+      "equation_time_min": -1.2871340676617227,
+      "declination_deg": 23.45061599354486
+    },
+    {
+      "nominal_local": "2027-06-21T11:25:00",
+      "azimuth_deg": 10.879366863504586,
+      "elevation_deg": 65.83785375561894,
+      "source_direction_east_up_south": [
+        0.07725586087974484,
+        0.9123907420328428,
+        -0.4019635130363055
+      ],
+      "pole_2m_shadow_xz_m": [
+        -0.1693481911217462,
+        0.8811214198441226
+      ],
+      "pole_2m_length_m": 0.8972478845582921,
+      "equation_time_min": -1.3229084902194923,
+      "declination_deg": 23.451874403310118
+    },
+    {
+      "nominal_local": "2027-06-21T11:30:00",
+      "azimuth_deg": 8.112557697822467,
+      "elevation_deg": 66.04408647999253,
+      "source_direction_east_up_south": [
+        0.057298735709721896,
+        0.9138581524060693,
+        -0.4019703125443881
+      ],
+      "pole_2m_shadow_xz_m": [
+        -0.12539962697462795,
+        0.8797214567404201
+      ],
+      "pole_2m_length_m": 0.8886140376422504,
+      "equation_time_min": -1.3236696748576127,
+      "declination_deg": 23.45189917779456
+    },
+    {
+      "nominal_local": "2027-06-21T12:00:00",
+      "azimuth_deg": 351.13668010027845,
+      "elevation_deg": 65.99419570339083,
+      "source_direction_east_up_south": [
+        -0.0626833762257099,
+        0.9135042488709225,
+        -0.4019711204050831
+      ],
+      "pole_2m_shadow_xz_m": [
+        0.13723718593139683,
+        0.8800640410855524
+      ],
+      "pole_2m_length_m": 0.8907001524723129,
+      "equation_time_min": -1.3282368002224763,
+      "declination_deg": 23.452046074516133
+    },
+    {
+      "nominal_local": "2027-06-21T16:30:00",
+      "azimuth_deg": 294.6643054989168,
+      "elevation_deg": 16.903034446222453,
+      "source_direction_east_up_south": [
+        -0.8695078873000773,
+        0.2907528670689694,
+        -0.3992728443234403
+      ],
+      "pole_2m_shadow_xz_m": [
+        5.981078680774085,
+        2.7464757156030304
+      ],
+      "pole_2m_length_m": 6.581521939643402,
+      "equation_time_min": -1.3693417726261925,
+      "declination_deg": 23.453233129565458
+    },
+    {
+      "nominal_local": "2027-06-21T18:00:00",
+      "azimuth_deg": 293.4876705846827,
+      "elevation_deg": -3.680909511944645,
+      "source_direction_east_up_south": [
+        -0.9152538467878013,
+        -0.06419980730369625,
+        -0.39772953207211087
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": -1.3830435075457919,
+      "declination_deg": 23.453574807938406
+    },
+    {
+      "nominal_local": "2027-06-21T21:00:00",
+      "azimuth_deg": 303.2227512794924,
+      "elevation_deg": -43.868500689074125,
+      "source_direction_east_up_south": [
+        -0.6030935482982163,
+        -0.693005588509669,
+        -0.39499547629743087
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": -1.4104465530834338,
+      "declination_deg": 23.4541771541524
+    },
+    {
+      "nominal_local": "2027-09-23T05:30:00",
+      "azimuth_deg": 89.65172824226057,
+      "elevation_deg": -1.3659690326555378,
+      "source_direction_east_up_south": [
+        0.9996973562880579,
+        -0.023838398751049244,
+        -0.00607672408900092
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": 7.54215005373136,
+      "declination_deg": 0.3541291647037118
+    },
+    {
+      "nominal_local": "2027-09-23T06:00:00",
+      "azimuth_deg": 89.62510091184778,
+      "elevation_deg": 6.1357696627020655,
+      "source_direction_east_up_south": [
+        0.9942501256990478,
+        0.10688481416191743,
+        -0.006505693583309461
+      ],
+      "pole_2m_shadow_xz_m": [
+        -18.604141916603425,
+        0.12173279495914416
+      ],
+      "pole_2m_length_m": 18.604540180463722,
+      "equation_time_min": 7.54983670977305,
+      "declination_deg": 0.3460262215156743
+    },
+    {
+      "nominal_local": "2027-09-23T07:30:00",
+      "azimuth_deg": 89.49688613049562,
+      "elevation_deg": 28.64083182822011,
+      "source_direction_east_up_south": [
+        0.8776077773966412,
+        0.4793174307598427,
+        -0.007706466292072273
+      ],
+      "pole_2m_shadow_xz_m": [
+        -3.661906373842507,
+        0.03215600267178067
+      ],
+      "pole_2m_length_m": 3.6620475555754606,
+      "equation_time_min": 7.572890073711725,
+      "declination_deg": 0.3217165033466589
+    },
+    {
+      "nominal_local": "2027-09-23T11:25:00",
+      "azimuth_deg": 78.90698801807375,
+      "elevation_deg": 87.35890590778205,
+      "source_direction_east_up_south": [
+        0.04521852288046934,
+        0.9989377772813367,
+        -0.008865794309093015
+      ],
+      "pole_2m_shadow_xz_m": [
+        -0.09053321219572655,
+        0.017750443542583313
+      ],
+      "pole_2m_length_m": 0.09225692795901502,
+      "equation_time_min": 7.633037639611388,
+      "declination_deg": 0.2582349827953636
+    },
+    {
+      "nominal_local": "2027-09-23T11:30:00",
+      "azimuth_deg": 69.30075529491735,
+      "elevation_deg": 88.56600915299786,
+      "source_direction_east_up_south": [
+        0.023409836331057043,
+        0.9996868194171492,
+        -0.008845487356692569
+      ],
+      "pole_2m_shadow_xz_m": [
+        -0.04683434026809668,
+        0.017696516918868217
+      ],
+      "pole_2m_length_m": 0.05006617759932998,
+      "equation_time_min": 7.634316622292199,
+      "declination_deg": 0.25688421761626645
+    },
+    {
+      "nominal_local": "2027-09-23T12:00:00",
+      "azimuth_deg": 274.62432017019574,
+      "elevation_deg": 83.81936327677779,
+      "source_direction_east_up_south": [
+        -0.10731290177620383,
+        0.9941874058986477,
+        -0.008680038299932684
+      ],
+      "pole_2m_shadow_xz_m": [
+        0.21588063002911106,
+        0.017461573639804422
+      ],
+      "pole_2m_length_m": 0.21658567121521277,
+      "equation_time_min": 7.641989853169484,
+      "declination_deg": 0.24877954527976395
+    },
+    {
+      "nominal_local": "2027-09-23T16:30:00",
+      "azimuth_deg": 270.2564230378516,
+      "elevation_deg": 16.321212588250958,
+      "source_direction_east_up_south": [
+        -0.9596917039757112,
+        0.2810220379180718,
+        -0.0042950581567147055
+      ],
+      "pole_2m_shadow_xz_m": [
+        6.830010280229314,
+        0.030567411641693895
+      ],
+      "pole_2m_length_m": 6.830078681442299,
+      "equation_time_min": 7.710997045362289,
+      "declination_deg": 0.1758313519930667
+    },
+    {
+      "nominal_local": "2027-09-23T18:00:00",
+      "azimuth_deg": 270.12531251632004,
+      "elevation_deg": -6.184078768979318,
+      "source_direction_east_up_south": [
+        -0.9941785584045146,
+        -0.10772309895551217,
+        -0.002174387302710348
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": 7.733978397158059,
+      "declination_deg": 0.15151289539900192
+    },
+    {
+      "nominal_local": "2027-09-23T21:00:00",
+      "azimuth_deg": 269.8532753018737,
+      "elevation_deg": -51.194900420648736,
+      "source_direction_east_up_south": [
+        -0.6266711186176829,
+        -0.779282191316981,
+        0.0016048011298472563
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": 7.779908927484734,
+      "declination_deg": 0.1028725285004446
+    },
+    {
+      "nominal_local": "2027-12-21T05:30:00",
+      "azimuth_deg": 113.44932096642196,
+      "elevation_deg": -2.355893314748538,
+      "source_direction_east_up_south": [
+        0.9166369912366124,
+        -0.041106509768999634,
+        0.3976014098960185
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": 2.2964292214008823,
+      "declination_deg": -23.416880628612237
+    },
+    {
+      "nominal_local": "2027-12-21T06:00:00",
+      "azimuth_deg": 113.47335951050378,
+      "elevation_deg": 4.523342441218027,
+      "source_direction_east_up_south": [
+        0.9143884228136597,
+        0.07886523577432027,
+        0.39708196485185343
+      ],
+      "pole_2m_shadow_xz_m": [
+        -23.18863093062352,
+        -10.069885950462078
+      ],
+      "pole_2m_length_m": 25.280727985799448,
+      "equation_time_min": 2.2867470240678216,
+      "declination_deg": -23.417132488425274
+    },
+    {
+      "nominal_local": "2027-12-21T07:30:00",
+      "azimuth_deg": 115.88274337416793,
+      "elevation_deg": 25.01188923984511,
+      "source_direction_east_up_south": [
+        0.8153164984309088,
+        0.4228063172894415,
+        0.3955930047997589
+      ],
+      "pole_2m_shadow_xz_m": [
+        -3.8566902389623743,
+        -1.871272914443929
+      ],
+      "pole_2m_length_m": 4.286691255460221,
+      "equation_time_min": 2.2576976903757613,
+      "declination_deg": -23.41786773071187
+    },
+    {
+      "nominal_local": "2027-12-21T11:25:00",
+      "azimuth_deg": 170.86297996720438,
+      "elevation_deg": 66.51424323685883,
+      "source_direction_east_up_south": [
+        0.06328356330085387,
+        0.9171591716290634,
+        0.3934644132734717
+      ],
+      "pole_2m_shadow_xz_m": [
+        -0.13799908512815556,
+        -0.8580068224681174
+      ],
+      "pole_2m_length_m": 0.8690336327772611,
+      "equation_time_min": 2.1818279324058247,
+      "declination_deg": -23.419643698445594
+    },
+    {
+      "nominal_local": "2027-12-21T11:30:00",
+      "azimuth_deg": 173.71920823871213,
+      "elevation_deg": 66.68188642197163,
+      "source_direction_east_up_south": [
+        0.04330486959111102,
+        0.9183212870693558,
+        0.3934599115348076
+      ],
+      "pole_2m_shadow_xz_m": [
+        -0.09431311285249655,
+        -0.8569112293812954
+      ],
+      "pole_2m_length_m": 0.8620857372069735,
+      "equation_time_min": 2.1802133978748106,
+      "declination_deg": -23.419679224947227
+    },
+    {
+      "nominal_local": "2027-12-21T12:00:00",
+      "azimuth_deg": 191.02570578554116,
+      "elevation_deg": 66.36727543947939,
+      "source_direction_east_up_south": [
+        -0.07666658972313971,
+        0.9161339202282245,
+        0.3934728379793056
+      ],
+      "pole_2m_shadow_xz_m": [
+        0.16736983104837067,
+        -0.8589854153228708
+      ],
+      "pole_2m_length_m": 0.8751391912619186,
+      "equation_time_min": 2.170525948864805,
+      "declination_deg": -23.419890406297718
+    },
+    {
+      "nominal_local": "2027-12-21T16:30:00",
+      "azimuth_deg": 245.61106963430643,
+      "elevation_deg": 16.329381737362546,
+      "source_direction_east_up_south": [
+        -0.8740243855963731,
+        0.2811588678822704,
+        0.3962714529133313
+      ],
+      "pole_2m_shadow_xz_m": [
+        6.217299082043204,
+        -2.818843708527536
+      ],
+      "pole_2m_length_m": 6.826469638743041,
+      "equation_time_min": 2.0833208622079553,
+      "declination_deg": -23.421638466266224
+    },
+    {
+      "nominal_local": "2027-12-21T18:00:00",
+      "azimuth_deg": 246.48812283737325,
+      "elevation_deg": -4.2705507234816835,
+      "source_direction_east_up_south": [
+        -0.9144314445892654,
+        -0.07446617691160543,
+        0.39783152419404727
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": 2.054245593494846,
+      "declination_deg": -23.4221601191731
+    },
+    {
+      "nominal_local": "2027-12-21T21:00:00",
+      "azimuth_deg": 235.95621640174744,
+      "elevation_deg": -44.31370956743789,
+      "source_direction_east_up_south": [
+        -0.5928916755993747,
+        -0.6985865143112413,
+        0.40057002262705044
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": 1.9960853438547774,
+      "declination_deg": -23.42311186479289
+    },
+    {
+      "nominal_local": "2028-02-29T05:30:00",
+      "azimuth_deg": 98.12182044145509,
+      "elevation_deg": -6.394758018931044,
+      "source_direction_east_up_south": [
+        0.9838104445654295,
+        -0.11137801208296284,
+        0.1403992435464631
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": -12.976661464444495,
+      "declination_deg": -8.042750069097286
+    },
+    {
+      "nominal_local": "2028-02-29T06:00:00",
+      "azimuth_deg": 98.03172844016169,
+      "elevation_deg": 1.0317703859322895,
+      "source_direction_east_up_south": [
+        0.9900303021534077,
+        0.018006817112286962,
+        0.13969880226944267
+      ],
+      "pole_2m_shadow_xz_m": [
+        -109.96172127253516,
+        -15.516212709698607
+      ],
+      "pole_2m_length_m": 111.05103782527799,
+      "equation_time_min": -12.973142915360404,
+      "declination_deg": -8.03488696036988
+    },
+    {
+      "nominal_local": "2028-02-29T07:30:00",
+      "azimuth_deg": 98.61939501410879,
+      "elevation_deg": 23.304036922881348,
+      "source_direction_east_up_south": [
+        0.9080456209002886,
+        0.3956102131051323,
+        0.13764341484692014
+      ],
+      "pole_2m_shadow_xz_m": [
+        -4.59060757695342,
+        -0.6958536978434468
+      ],
+      "pole_2m_length_m": 4.64304752230521,
+      "equation_time_min": -12.962561193739532,
+      "declination_deg": -8.01129266283912
+    },
+    {
+      "nominal_local": "2028-02-29T11:25:00",
+      "azimuth_deg": 135.15944594709137,
+      "elevation_deg": 79.10516812289077,
+      "source_direction_east_up_south": [
+        0.1332755982464283,
+        0.9819757652545076,
+        0.13401944398064358
+      ],
+      "pole_2m_shadow_xz_m": [
+        -0.27144376258997804,
+        -0.27295876074071657
+      ],
+      "pole_2m_length_m": 0.3849522065323332,
+      "equation_time_min": -12.93474715204152,
+      "declination_deg": -7.949650345312386
+    },
+    {
+      "nominal_local": "2028-02-29T11:30:00",
+      "azimuth_deg": 140.14935392679328,
+      "elevation_deg": 79.94904323508594,
+      "source_direction_east_up_south": [
+        0.1118329586298269,
+        0.9846529272368341,
+        0.13398508218467248
+      ],
+      "pole_2m_shadow_xz_m": [
+        -0.2271520360857633,
+        -0.2721468214402528
+      ],
+      "pole_2m_length_m": 0.3544882789570633,
+      "equation_time_min": -12.93415247893532,
+      "declination_deg": -7.948338259455748
+    },
+    {
+      "nominal_local": "2028-02-29T12:00:00",
+      "azimuth_deg": 187.48612140998088,
+      "elevation_deg": 82.24297626194102,
+      "source_direction_east_up_south": [
+        -0.017585018234631947,
+        0.9908493589228743,
+        0.13382195281722975
+      ],
+      "pole_2m_shadow_xz_m": [
+        0.035494836982582594,
+        -0.27011563687683865
+      ],
+      "pole_2m_length_m": 0.2724377740655658,
+      "equation_time_min": -12.930581920147938,
+      "declination_deg": -7.9404652673159735
+    },
+    {
+      "nominal_local": "2028-02-29T16:30:00",
+      "azimuth_deg": 261.647884801946,
+      "elevation_deg": 21.298964378373956,
+      "source_direction_east_up_south": [
+        -0.9218162771956192,
+        0.36323439008801356,
+        0.13533487708125355
+      ],
+      "pole_2m_shadow_xz_m": [
+        5.075600231422242,
+        -0.7451655502578444
+      ],
+      "pole_2m_length_m": 5.130008714076867,
+      "equation_time_min": -12.898252847802546,
+      "declination_deg": -7.869571696608867
+    },
+    {
+      "nominal_local": "2028-02-29T18:00:00",
+      "azimuth_deg": 262.1484972396021,
+      "elevation_deg": -0.9843822119638862,
+      "source_direction_east_up_south": [
+        -0.9904792452403264,
+        -0.017179865484717366,
+        0.1365859325482693
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": -12.887399061931692,
+      "declination_deg": -7.845925929392742
+    },
+    {
+      "nominal_local": "2028-02-29T21:00:00",
+      "azimuth_deg": 258.5908904036591,
+      "elevation_deg": -45.43798705614285,
+      "source_direction_east_up_south": [
+        -0.687815427786611,
+        -0.7124914163793873,
+        0.13880172507723285
+      ],
+      "pole_2m_shadow_xz_m": null,
+      "pole_2m_length_m": null,
+      "equation_time_min": -12.865575741313679,
+      "declination_deg": -7.7986126947111964
+    }
+  ]
+}

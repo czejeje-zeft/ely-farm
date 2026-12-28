@@ -9,6 +9,8 @@ var history:S1=S1.new()
 var last_receipt:Dictionary={}
 var accumulated_rain_mm:float=0.
 var source_ready:bool=false
+# Optional visual-only transform; no new preload or change to old clock.
+var visual_sample_transform:Callable=Callable()
 const NOMINAL_START={"year":2027,"month":1,"day":1,"hour":0,"minute":0,"second":0}
 func initialize(legacy:Dictionary)->bool:
  source_ready=history.initialize()
@@ -62,4 +64,4 @@ func sample()->Dictionary:
  base["calendar"]=clock.calendar()
  base["calendar_label"]=clock.calendar_label()
  base["rain_accumulated_mm"]=accumulated_rain_mm
- return base
+ return visual_sample_transform.call(base) if visual_sample_transform.is_valid() else base

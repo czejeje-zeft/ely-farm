@@ -1,0 +1,138 @@
+{
+  "actual_native_r4": true,
+  "same_camera_all_pairs": true,
+  "actual_weather_same_all_pairs": true,
+  "rows": [
+    {
+      "site": "morning",
+      "source": "Selasa, 25 Mei 2027 | 07:30 WIB",
+      "cloud_pct": 32.5,
+      "GHI_Wm2": 307.0,
+      "rain_mm_hr": 0.0,
+      "nominal_azimuth_deg": 66.7168471404186,
+      "nominal_elevation_deg": 25.5808346839204,
+      "legacy_angular_error_deg": 34.79284051331688,
+      "candidate_angular_error_deg": 0.0,
+      "light_energy": [
+        0.631500005722046,
+        0.366271823644638
+      ],
+      "median_fps": [
+        20.2294014120122,
+        19.7281461461066
+      ],
+      "p95_ms": [
+        56.984,
+        56.733
+      ],
+      "mean_img_abs_RGB_delta": 9.215737802010995,
+      "before_sha256": "131715994abb38437587f069bfa4f16b7e4c182c7e1097a2e79a80e279ec45b5",
+      "after_sha256": "d0975453c45f2ed97149c41301f57579d067ccc0dc7c2cb5b0cad71290b09a9a"
+    },
+    {
+      "site": "noon",
+      "source": "Selasa, 25 Mei 2027 | 11:30 WIB",
+      "cloud_pct": 13.5,
+      "GHI_Wm2": 794.0,
+      "rain_mm_hr": 0.0,
+      "nominal_azimuth_deg": 6.20220251667202,
+      "nominal_elevation_deg": 68.8179428749004,
+      "legacy_angular_error_deg": 17.992025778850792,
+      "candidate_angular_error_deg": 0.0,
+      "light_energy": [
+        0.741699993610382,
+        0.622542321681976
+      ],
+      "median_fps": [
+        19.552253397204,
+        20.2326757713708
+      ],
+      "p95_ms": [
+        61.751,
+        53.788
+      ],
+      "mean_img_abs_RGB_delta": 12.604106761791089,
+      "before_sha256": "a2dc6d4219b40f0a387901023733fa43ffa79248cc0033c8c00a88e54c3268ea",
+      "after_sha256": "34045322d5bc86b15d1b6b743782c0dda349783e3e1e7e972fd2b09774321f8c"
+    },
+    {
+      "site": "afternoon",
+      "source": "Selasa, 25 Mei 2027 | 16:30 WIB",
+      "cloud_pct": 48.0,
+      "GHI_Wm2": 185.0,
+      "rain_mm_hr": 0.0,
+      "nominal_azimuth_deg": 291.815885893405,
+      "nominal_elevation_deg": 16.134583593712,
+      "legacy_angular_error_deg": 39.244540858339,
+      "candidate_angular_error_deg": 0.0,
+      "light_energy": [
+        0.541599988937378,
+        0.23964624106884
+      ],
+      "median_fps": [
+        20.0008000320013,
+        20.7400033184005
+      ],
+      "p95_ms": [
+        59.813,
+        52.837
+      ],
+      "mean_img_abs_RGB_delta": 23.034586588541668,
+      "before_sha256": "f77260991cc808fd994700130798af6639b92e67e05989a76b947b2abdba27b7",
+      "after_sha256": "b12b30f0ebba3b048b53d9548c5ab166cade8cedae9ee08e324e372098282da8"
+    },
+    {
+      "site": "rain-overcast",
+      "source": "Senin, 04 Jan 2027 | 13:45 WIB",
+      "cloud_pct": 100.0,
+      "GHI_Wm2": 580.0,
+      "rain_mm_hr": 2.7,
+      "nominal_azimuth_deg": 229.726461298583,
+      "nominal_elevation_deg": 53.5723157144751,
+      "legacy_angular_error_deg": 32.664824331825734,
+      "candidate_angular_error_deg": 0.0,
+      "light_energy": [
+        0.239999994635582,
+        0.0259505584836006
+      ],
+      "median_fps": [
+        19.5901735689378,
+        19.376840799876
+      ],
+      "p95_ms": [
+        59.86,
+        53.87
+      ],
+      "mean_img_abs_RGB_delta": 15.541899504484954,
+      "before_sha256": "9789db2d65dec0520edaf338a810c2917ca16d81eea41dde27daeb5cf44d0dc7",
+      "after_sha256": "7110aa39ad6caec523695e07085f057260fc6c2d10955da8dc95474114a818b7"
+    },
+    {
+      "site": "night",
+      "source": "Selasa, 25 Mei 2027 | 21:00 WIB",
+      "cloud_pct": 98.0,
+      "GHI_Wm2": 0.0,
+      "rain_mm_hr": 0.0,
+      "nominal_azimuth_deg": 300.509780080386,
+      "nominal_elevation_deg": -45.9164371186288,
+      "legacy_angular_error_deg": 108.93547642266866,
+      "candidate_angular_error_deg": 0.0,
+      "light_energy": [
+        0.0,
+        0.0
+      ],
+      "median_fps": [
+        14.99722551328,
+        20.3649397197784
+      ],
+      "p95_ms": [
+        72.806,
+        90.078
+      ],
+      "mean_img_abs_RGB_delta": 0.1526924415870949,
+      "before_sha256": "582bec554112277f948f696a0cfc51635b43552f48575d190875bd81dbfe6f34",
+      "after_sha256": "059b21aa8ae3ef84d45e86b1a668881e449f6dccd5550c57fb884515c3621dcf"
+    }
+  ],
+  "verdict": "Accept physically correct direction, seasons, actual native courtyard shadow change and overcast attenuation incremental. Material/grass/furniture still below hyperreal. Sunset glow residual baked cloud illumination can mismatch directions; source sky old hot disk suppression not visible in this courtyard FOV. Night practical lights retained."
+}

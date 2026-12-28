@@ -52,26 +52,32 @@ func build_rain()->void:
 	streak.material=mat;rain.mesh=streak
 	add_child(rain);rain.global_position=subject.global_position+Vector3(0,7.8,0)
 
+func apply_solar_sky_sample(s:Dictionary)->void:
+	# Virtual hook. Default retains the exact legacy source behavior.
+	var daylight:float=s["daylight"]
+	var cloud:float=s["cloud"]
+	var rain_amount:float=s["rain"]
+	var twilight:float=s["twilight"]
+	sun.rotation_degrees=Vector3(-maxf(2.0,rad_to_deg(s["elevation"])),fposmod(float(s["minute"])/1440.0*360.0+40,360),0)
+	sun.light_energy=daylight*lerpf(.82,.24,cloud)
+	sun.light_color=Color("#f0f6f0").lerp(Color("#ffbb79"),twilight*.7*(1.0-cloud*.65))
+	sky_shader.set_shader_parameter("cloud_mix",cloud)
+	sky_shader.set_shader_parameter("daylight",daylight)
+	sky_shader.set_shader_parameter("twilight",twilight)
+	sky_shader.set_shader_parameter("rain_amount",rain_amount)
+
 func apply_sample()->void:
 	if not candidate:return
 	last_sample=climate.sample()
 	var daylight:float=last_sample["daylight"]
-	var cloud:float=last_sample["cloud"]
 	var rain_amount:float=last_sample["rain"]
-	var twilight:float=last_sample["twilight"]
-	sun.rotation_degrees=Vector3(-maxf(2.0,rad_to_deg(last_sample["elevation"])),fposmod(float(last_sample["minute"])/1440.0*360.0+40,360),0)
-	sun.light_energy=daylight*lerpf(.82,.24,cloud)
-	sun.light_color=Color("#f0f6f0").lerp(Color("#ffbb79"),twilight*.7*(1.0-cloud*.65))
+	apply_solar_sky_sample(last_sample)
 	environment.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
 	environment.ambient_light_energy=lerpf(.11,.56,daylight)*lerpf(1.0,.88,rain_amount)
 	environment.ambient_light_color=Color("#91a6d1").lerp(Color("#dbe6df"),daylight)
 	environment.fog_enabled=true
 	environment.fog_density=lerpf(.00016,.00175,rain_amount)
 	environment.fog_light_color=Color("#24394d").lerp(Color("#c1d0d0"),daylight)
-	sky_shader.set_shader_parameter("cloud_mix",cloud)
-	sky_shader.set_shader_parameter("daylight",daylight)
-	sky_shader.set_shader_parameter("twilight",twilight)
-	sky_shader.set_shader_parameter("rain_amount",rain_amount)
 	for mat in terrain_materials:
 		mat.set_shader_parameter("wetness",float(last_sample["wetness"]))
 	var light:=lerpf(.10,1.0,daylight)*lerpf(1.0,.72,rain_amount)

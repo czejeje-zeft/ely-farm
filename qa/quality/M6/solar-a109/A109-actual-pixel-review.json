@@ -1,0 +1,114 @@
+{
+  "actual_native_fixture_images": true,
+  "original_engine_exit_code": 1,
+  "engine_detector_failure": "logical viewport 1280x1280 versus actual saved PNG 768x768; original unproject_position center 640,640, actual pixel center 384,384. Independent offline detector exact scale via camera size 24m and actual image width/height. No engine return code hidden.",
+  "rows": [
+    {
+      "name": "march-morning",
+      "expected_m": 4.33407402038574,
+      "measured_actual_png_m": 4.421884570126691,
+      "tip_error_m": 0.0878105497409507,
+      "dark_pixels": 1091,
+      "alignment_dot": 0.9999997994725024,
+      "pass": true,
+      "same_reference_actual_png": true,
+      "camera_width_m": 24.0,
+      "image_px": [
+        768,
+        768
+      ],
+      "ppm": 32.0,
+      "visible_sha": "737bc3b9f9b368486f520acebb34f7a1df2516fcb4326d5c7ff458339fae24de",
+      "hidden_sha": "5e5288cb2a9ebff42e308b1151e898f0216d06a9f17bd434287203f47fc5684f"
+    },
+    {
+      "name": "march-noon",
+      "expected_m": 0.226765111088753,
+      "measured_actual_png_m": 0.3300995745452115,
+      "tip_error_m": 0.1033344634564585,
+      "dark_pixels": 49,
+      "alignment_dot": 0.9998492633399078,
+      "pass": true,
+      "same_reference_actual_png": true,
+      "camera_width_m": 24.0,
+      "image_px": [
+        768,
+        768
+      ],
+      "ppm": 32.0,
+      "visible_sha": "10fbced42572fba5fbd46b96f3f65ce3b222ac8399203bc962d7b625705e4a55",
+      "hidden_sha": "91b160f6f7a1431a30ce137a6dcb2bb3ebb024938a37756b1000bf9a0139e430"
+    },
+    {
+      "name": "march-afternoon",
+      "expected_m": 5.43588399887085,
+      "measured_actual_png_m": 5.484503777078453,
+      "tip_error_m": 0.04861977820760366,
+      "dark_pixels": 1363,
+      "alignment_dot": 0.9999987889876398,
+      "pass": true,
+      "same_reference_actual_png": true,
+      "camera_width_m": 24.0,
+      "image_px": [
+        768,
+        768
+      ],
+      "ppm": 32.0,
+      "visible_sha": "084cec45c8fa51580f6bebcec5dae436f9581b65b47e82b7528cc771670b7f5a",
+      "hidden_sha": "a3ef09c7716248f5c1e6854624ba5aa23a52a74feadcf5f5bcffcb9ff1e51865"
+    },
+    {
+      "name": "june-noon",
+      "expected_m": 0.888614058494568,
+      "measured_actual_png_m": 0.9987788238985061,
+      "tip_error_m": 0.11016476540393816,
+      "dark_pixels": 211,
+      "alignment_dot": 0.9999997955026019,
+      "pass": true,
+      "same_reference_actual_png": true,
+      "camera_width_m": 24.0,
+      "image_px": [
+        768,
+        768
+      ],
+      "ppm": 32.0,
+      "visible_sha": "eda9189e0bbcaf2604fd7104600d95f86d2859eae10313a54f67adcbdd086291",
+      "hidden_sha": "e76b8630951f9c3df091914a22fd114c726332b3c853af774d96533ba3ffcd80"
+    },
+    {
+      "name": "december-noon",
+      "expected_m": 0.86208575963974,
+      "measured_actual_png_m": 0.962788569726209,
+      "tip_error_m": 0.10070281008646897,
+      "dark_pixels": 203,
+      "alignment_dot": 0.9999976157588946,
+      "pass": true,
+      "same_reference_actual_png": true,
+      "camera_width_m": 24.0,
+      "image_px": [
+        768,
+        768
+      ],
+      "ppm": 32.0,
+      "visible_sha": "a8ac1fa04991702980e29958d8a7a4d0dc41f5a77be27e5a795da7b931f87e25",
+      "hidden_sha": "dc862474ae94b412fd02c21cb48b30af7f438c0c6fdbe4ced98e31594ec9edfe"
+    }
+  ],
+  "all_visible_shadow_cases_pass": true,
+  "disk": {
+    "centroid_xy": [
+      383.5,
+      383.5
+    ],
+    "expected_center": [
+      384.0,
+      384.0
+    ],
+    "offset_px": 0.7071067811865476,
+    "measured_equivalent_radius_deg": 0.309122502018351,
+    "expected_geometric_radius_deg": 0.266,
+    "white_core_pixels": 164,
+    "native_basis_sky_alignment": true,
+    "sha256": "8aabb084f163106bc238b7872d3747f8c190ca1d2e7d44c179262ddb2052b754"
+  }
+}
