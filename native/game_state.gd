@@ -3,6 +3,8 @@ const SAVE_PATH := "user://elyfarm-save.json"
 const SETTINGS_PATH := "user://elyfarm-settings.json"
 var quality: int = 0 # 0 Eco, 1 Balanced, 2 Detail
 var sensitivity: float = 1.0
+var render_quality: int = 0 # A78 render settings, Eco asset geometry remains unchanged
+var adaptive_resolution: bool = false # A78 explicit opt-in, no silent scale reduction
 var resume_requested: bool = false
 
 func _ready() -> void:

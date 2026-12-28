@@ -1,0 +1,28 @@
+{
+  "base_git_commit": "c3243f3db64a65a3355c41f696aab92a3b1e9726",
+  "patch_sha256": "fd3f91b2923e20d3d45ab70357c741bea49dabe68bf7dbb77ea05b6c0d6b253b",
+  "patch_source_paths_verified": 13,
+  "godot_version": "4.8.stable.official.6b1d9928d",
+  "actual_platform": "Linux cloud headless (no GPU/display claims)",
+  "strict_error_count": 0,
+  "new_result": "A78_PLAYABLE_ROUTE_PASS garden 16.8337385603227 road 9.89596054842696",
+  "continue_result": "A78_PLAYABLE_CONTINUE_PASS 10:18",
+  "new_garden_m": 16.8337385603227,
+  "new_road_m": 9.89596054842696,
+  "continue_time": "10:18",
+  "editor_import_pass": true,
+  "new_and_continue_process_exit": 0,
+  "input_route": "native New menu and actual input-driven ground traversal / Continue from isolated QA save",
+  "commands": [
+    "godot --headless --path native --editor --import --quit",
+    "godot --headless --path native res://menu_a78.tscn --quit-after 30000 -- --a78-ground-qa",
+    "godot --headless --path native res://menu_a78.tscn --quit-after 30000 -- --a78-resume-qa"
+  ],
+  "file_sha256": {
+    "editor-import.log": "bb7406daf78ccf2d26156f6c4a09fe918a54363ed25021655a8f033ab2980215",
+    "new.log": "ea50214c3e28facfae9a6ecaeee032b38e4d445114dfffd667a3c965b313c561",
+    "continue.log": "7c193f8e0048e1da64c98e44b435610cbc08ea5b9b2cbcfe4068bd90bf34f74a",
+    "route.json": "ea2f35404970db01d36af1acd7dfdadd850cdb774c274244445b3cf6948c4586",
+    "route-checkpoints.json": "de98d726ac390efadcda3a9e12f180056fe93483cc8217b958c84a934ab3cc01"
+  }
+}

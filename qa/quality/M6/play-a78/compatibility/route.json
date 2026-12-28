@@ -1,0 +1,82 @@
+{
+	"a56_facade": false,
+	"actual_garden_m": 16.8334977854975,
+	"actual_native": true,
+	"actual_road_m": 9.89601773722097,
+	"clock_advanced": 22.9402489142843,
+	"door_closed": true,
+	"fixture_count": 45,
+	"flagstones": {
+		"original_stone_centers_preserved": true,
+		"physical_sloped_colliders": 19,
+		"real_stones": 19,
+		"separate_variants": [
+			{
+				"bounds": "[P: (-0.328596, -0.027, -0.628386), S: (0.657191, 0.099826, 1.214254)]",
+				"physical_closed_volume": true,
+				"triangles": 3888,
+				"variant": 0
+			},
+			{
+				"bounds": "[P: (-0.309483, -0.027, -0.647965), S: (0.642527, 0.100616, 1.319226)]",
+				"physical_closed_volume": true,
+				"triangles": 3888,
+				"variant": 1
+			},
+			{
+				"bounds": "[P: (-0.346975, -0.027, -0.570909), S: (0.69856, 0.098835, 1.232712)]",
+				"physical_closed_volume": true,
+				"triangles": 3888,
+				"variant": 2
+			},
+			{
+				"bounds": "[P: (-0.370612, -0.027, -0.613118), S: (0.704513, 0.099197, 1.221433)]",
+				"physical_closed_volume": true,
+				"triangles": 3888,
+				"variant": 3
+			}
+		]
+	},
+	"micro": {
+		"actual_vertex_displacement": true,
+		"base_clipped_under_patch": false,
+		"coarse_collision_retained": true,
+		"medium_triangles": 12800,
+		"micro_relief_visual_only_under_3cm": true,
+		"near_grid_m": 0.02,
+		"near_triangles": 51200,
+		"texture_samples": "3 baked PBR atlases; extra height fetch only in vertex stage"
+	},
+	"road": {
+		"physical_collision": true,
+		"rectangles": [
+			[
+				5.0,
+				120.0,
+				390.0,
+				6.0
+			],
+			[
+				135.0,
+				60.0,
+				5.0,
+				60.0
+			],
+			[
+				340.0,
+				55.0,
+				6.0,
+				65.0
+			]
+		],
+		"relief_range_m": [
+			0.002,
+			0.037470246822359
+		],
+		"segments": 30,
+		"triangles": 119616
+	},
+	"road_ray_y": 0.0703999176621437,
+	"small_step_count": 0,
+	"stone_ray_y": 0.080999992787838
+}

@@ -1,0 +1,495 @@
+{
+	"actual_native": true,
+	"notes": "A28 original rig, physical gravity unchanged; no claim of full-body IK or certified foot lock.",
+	"physics_hz": 60,
+	"real_player_input": true,
+	"rows": [
+		{
+			"actual_forward_m": 0.0,
+			"actual_min_below_start_m": 0.0,
+			"actual_peak_above_start_m": 0.89178510941565,
+			"airborne_sample_frames": 51,
+			"checkpoints": [
+				{
+					"ankles_relative_y": [
+						0.0876858234405518,
+						0.0875896215438843
+					],
+					"grounded": false,
+					"height": 0.640989303588867,
+					"knee_delta_deg": 0.887352136871846,
+					"state": "Idle",
+					"vy": 2.30149960517883
+				},
+				{
+					"ankles_relative_y": [
+						0.0871728658676147,
+						0.0871681571006775
+					],
+					"grounded": false,
+					"height": 0.888739168643951,
+					"knee_delta_deg": 0.377423687054049,
+					"state": "Idle",
+					"vy": 0.339499682188034
+				},
+				{
+					"ankles_relative_y": [
+						0.0870298147201538,
+						0.0870298743247986
+					],
+					"grounded": false,
+					"height": 0.744089007377625,
+					"knee_delta_deg": 2.38343079625592,
+					"state": "Idle",
+					"vy": -1.62250030040741
+				}
+			],
+			"final_state": "Idle",
+			"kind": "stationary",
+			"landing_motion_frames": 0,
+			"peak_airborne_knee_delta_deg": 3.35707191456371,
+			"state_counts": {
+				"Idle": 101
+			},
+			"tag": "baseline"
+		},
+		{
+			"actual_forward_m": 0.0,
+			"actual_min_below_start_m": 0.0,
+			"actual_peak_above_start_m": 0.89178510941565,
+			"airborne_sample_frames": 51,
+			"checkpoints": [
+				{
+					"ankles_relative_y": [
+						0.147806227207184,
+						0.1456578373909
+					],
+					"grounded": false,
+					"height": 0.640989303588867,
+					"knee_delta_deg": 26.6298881681461,
+					"state": "A77Ascend",
+					"vy": 2.30149960517883
+				},
+				{
+					"ankles_relative_y": [
+						0.232474267482758,
+						0.227382361888886
+					],
+					"grounded": false,
+					"height": 0.888739168643951,
+					"knee_delta_deg": 49.110760849495,
+					"state": "A77Ascend",
+					"vy": 0.339499682188034
+				},
+				{
+					"ankles_relative_y": [
+						0.17387980222702,
+						0.170605480670929
+					],
+					"grounded": false,
+					"height": 0.744089007377625,
+					"knee_delta_deg": 34.4084815478137,
+					"state": "A77Descend",
+					"vy": -1.62250030040741
+				},
+				{
+					"ankles_relative_y": [
+						0.0867706434801221,
+						0.0898612188175321
+					],
+					"grounded": true,
+					"height": 0.000425907783210278,
+					"knee_delta_deg": 26.5484159641789,
+					"state": "A77Land",
+					"vy": 0.0
+				}
+			],
+			"final_state": "Idle",
+			"kind": "stationary",
+			"landing_motion_frames": 13,
+			"peak_airborne_knee_delta_deg": 52.8583558734868,
+			"state_counts": {
+				"A77Apex": 1,
+				"A77Ascend": 25,
+				"A77Descend": 25,
+				"A77Land": 13,
+				"Idle": 37
+			},
+			"tag": "A77"
+		},
+		{
+			"actual_forward_m": 6.12004685401917,
+			"actual_min_below_start_m": -0.00111036654561758,
+			"actual_peak_above_start_m": 0.891842091456056,
+			"airborne_sample_frames": 51,
+			"checkpoints": [
+				{
+					"ankles_relative_y": [
+						0.0867937803268433,
+						0.0871173143386841
+					],
+					"grounded": false,
+					"height": 0.641046285629272,
+					"knee_delta_deg": 3.20161254018598,
+					"state": "Idle",
+					"vy": 2.30149960517883
+				},
+				{
+					"ankles_relative_y": [
+						0.0871682167053223,
+						0.0871731042861938
+					],
+					"grounded": false,
+					"height": 0.888796150684357,
+					"knee_delta_deg": 1.01875601187961,
+					"state": "Idle",
+					"vy": 0.339499682188034
+				},
+				{
+					"ankles_relative_y": [
+						0.0872824788093567,
+						0.0872703790664673
+					],
+					"grounded": false,
+					"height": 0.74414598941803,
+					"knee_delta_deg": 0.66675965168206,
+					"state": "Idle",
+					"vy": -1.62250030040741
+				}
+			],
+			"final_state": "Idle",
+			"kind": "moving",
+			"landing_motion_frames": 0,
+			"peak_airborne_knee_delta_deg": 18.6955203716253,
+			"state_counts": {
+				"Idle": 58,
+				"Jog": 39,
+				"Walk": 4
+			},
+			"tag": "baseline"
+		},
+		{
+			"actual_forward_m": 6.12004685401917,
+			"actual_min_below_start_m": -0.00111036654561758,
+			"actual_peak_above_start_m": 0.891842091456056,
+			"airborne_sample_frames": 51,
+			"checkpoints": [
+				{
+					"ankles_relative_y": [
+						0.136648774147034,
+						0.169718205928802
+					],
+					"grounded": false,
+					"height": 0.641046285629272,
+					"knee_delta_deg": 30.5654790264006,
+					"state": "A77Ascend",
+					"vy": 2.30149960517883
+				},
+				{
+					"ankles_relative_y": [
+						0.224272549152374,
+						0.236028730869293
+					],
+					"grounded": false,
+					"height": 0.888796150684357,
+					"knee_delta_deg": 53.043751113223,
+					"state": "A77Ascend",
+					"vy": 0.339499682188034
+				},
+				{
+					"ankles_relative_y": [
+						0.163735568523407,
+						0.189261317253113
+					],
+					"grounded": false,
+					"height": 0.74414598941803,
+					"knee_delta_deg": 38.3430188493887,
+					"state": "A77Descend",
+					"vy": -1.62250030040741
+				},
+				{
+					"ankles_relative_y": [
+						0.0867706366116181,
+						0.127812532358803
+					],
+					"grounded": true,
+					"height": 0.000839041895233095,
+					"knee_delta_deg": 42.9440118592277,
+					"state": "A77Land",
+					"vy": -0.00000194530002772808
+				}
+			],
+			"final_state": "Idle",
+			"kind": "moving",
+			"landing_motion_frames": 9,
+			"peak_airborne_knee_delta_deg": 56.7910797598372,
+			"state_counts": {
+				"A77Apex": 1,
+				"A77Ascend": 25,
+				"A77Descend": 25,
+				"A77Land": 9,
+				"Idle": 7,
+				"Jog": 30,
+				"Walk": 4
+			},
+			"tag": "A77"
+		},
+		{
+			"actual_forward_m": 2.61125349998474,
+			"actual_min_below_start_m": -0.399816188961267,
+			"actual_peak_above_start_m": 0.000782549381256104,
+			"airborne_sample_frames": 15,
+			"checkpoints": [
+				{
+					"ankles_relative_y": [
+						0.0867937877774239,
+						0.0871172919869423
+					],
+					"grounded": false,
+					"height": 0.1140161678195,
+					"knee_delta_deg": 3.20161254018598,
+					"state": "Idle",
+					"vy": -1.9485000371933
+				}
+			],
+			"final_state": "Idle",
+			"kind": "fall",
+			"landing_motion_frames": 0,
+			"peak_airborne_knee_delta_deg": 20.090507962425,
+			"state_counts": {
+				"Idle": 27,
+				"Walk": 74
+			},
+			"tag": "baseline"
+		},
+		{
+			"actual_forward_m": 2.61125349998474,
+			"actual_min_below_start_m": -0.399816188961267,
+			"actual_peak_above_start_m": 0.000782549381256104,
+			"airborne_sample_frames": 15,
+			"checkpoints": [
+				{
+					"ankles_relative_y": [
+						0.112734742462635,
+						0.102565564215183
+					],
+					"grounded": false,
+					"height": 0.1140161678195,
+					"knee_delta_deg": 18.8669342141305,
+					"state": "A77Descend",
+					"vy": -1.9485000371933
+				},
+				{
+					"ankles_relative_y": [
+						0.0882260812795721,
+						0.0867706550634466
+					],
+					"grounded": true,
+					"height": 0.000833986850921065,
+					"knee_delta_deg": 24.6851864623763,
+					"state": "A77Land",
+					"vy": -0.000250336015596986
+				}
+			],
+			"final_state": "Idle",
+			"kind": "fall",
+			"landing_motion_frames": 9,
+			"peak_airborne_knee_delta_deg": 20.6931440906317,
+			"state_counts": {
+				"A77Descend": 15,
+				"A77Land": 9,
+				"Idle": 12,
+				"Walk": 65
+			},
+			"tag": "A77"
+		},
+		{
+			"actual_forward_m": 0.0,
+			"actual_min_below_start_m": 0.0,
+			"actual_peak_above_start_m": 0.89178510941565,
+			"airborne_sample_frames": 51,
+			"checkpoints": [
+				{
+					"ankles_relative_y": [
+						0.0877635478973389,
+						0.0876573324203491
+					],
+					"grounded": false,
+					"height": 0.640989303588867,
+					"knee_delta_deg": 0.740192562913601,
+					"state": "Idle",
+					"vy": 2.30149960517883
+				},
+				{
+					"ankles_relative_y": [
+						0.0871747732162476,
+						0.0871654152870178
+					],
+					"grounded": false,
+					"height": 0.888739168643951,
+					"knee_delta_deg": 0.681849407188469,
+					"state": "Idle",
+					"vy": 0.339499682188034
+				},
+				{
+					"ankles_relative_y": [
+						0.0869961977005005,
+						0.0869961977005005
+					],
+					"grounded": false,
+					"height": 0.744089007377625,
+					"knee_delta_deg": 2.6817555299555,
+					"state": "Idle",
+					"vy": -1.62250030040741
+				}
+			],
+			"final_state": "Idle",
+			"kind": "touch",
+			"landing_motion_frames": 0,
+			"peak_airborne_knee_delta_deg": 3.50352867272853,
+			"state_counts": {
+				"Idle": 101
+			},
+			"tag": "baseline"
+		},
+		{
+			"actual_forward_m": 0.0,
+			"actual_min_below_start_m": 0.0,
+			"actual_peak_above_start_m": 0.89178510941565,
+			"airborne_sample_frames": 51,
+			"checkpoints": [
+				{
+					"ankles_relative_y": [
+						0.147806227207184,
+						0.1456578373909
+					],
+					"grounded": false,
+					"height": 0.640989303588867,
+					"knee_delta_deg": 26.6298881681461,
+					"state": "A77Ascend",
+					"vy": 2.30149960517883
+				},
+				{
+					"ankles_relative_y": [
+						0.232474267482758,
+						0.227382361888886
+					],
+					"grounded": false,
+					"height": 0.888739168643951,
+					"knee_delta_deg": 49.110760849495,
+					"state": "A77Ascend",
+					"vy": 0.339499682188034
+				},
+				{
+					"ankles_relative_y": [
+						0.17387980222702,
+						0.170605480670929
+					],
+					"grounded": false,
+					"height": 0.744089007377625,
+					"knee_delta_deg": 34.4084815478137,
+					"state": "A77Descend",
+					"vy": -1.62250030040741
+				},
+				{
+					"ankles_relative_y": [
+						0.0867706434801221,
+						0.0898612188175321
+					],
+					"grounded": true,
+					"height": 0.000425907783210278,
+					"knee_delta_deg": 26.5484159641789,
+					"state": "A77Land",
+					"vy": 0.0
+				}
+			],
+			"final_state": "Idle",
+			"kind": "touch",
+			"landing_motion_frames": 13,
+			"peak_airborne_knee_delta_deg": 52.8583558734868,
+			"state_counts": {
+				"A77Apex": 1,
+				"A77Ascend": 25,
+				"A77Descend": 25,
+				"A77Land": 13,
+				"Idle": 37
+			},
+			"tag": "A77"
+		}
+	],
+	"screenshots": [
+		{
+			"actual_height_m": 0.891880810260773,
+			"file": "baseline-stationary-air.png",
+			"state": "Idle",
+			"vy": 0.0124990930780768
+		},
+		{
+			"actual_height_m": 0.891880810260773,
+			"file": "A77-stationary-air.png",
+			"state": "A77Apex",
+			"vy": 0.0124990930780768
+		},
+		{
+			"actual_height_m": 0.000425907783210278,
+			"file": "A77-stationary-landing.png",
+			"state": "A77Land",
+			"vy": 0.0
+		},
+		{
+			"actual_height_m": 0.891937792301178,
+			"file": "baseline-moving-air.png",
+			"state": "Idle",
+			"vy": 0.0124990930780768
+		},
+		{
+			"actual_height_m": 0.891937792301178,
+			"file": "A77-moving-air.png",
+			"state": "A77Apex",
+			"vy": 0.0124990930780768
+		},
+		{
+			"actual_height_m": 0.000826433883048594,
+			"file": "A77-moving-landing.png",
+			"state": "A77Land",
+			"vy": -0.000756480672862381
+		},
+		{
+			"actual_height_m": 0.22756615281105,
+			"file": "baseline-fall-air.png",
+			"state": "Idle",
+			"vy": -1.29450011253357
+		},
+		{
+			"actual_height_m": 0.22756615281105,
+			"file": "A77-fall-air.png",
+			"state": "A77Descend",
+			"vy": -1.29450011253357
+		},
+		{
+			"actual_height_m": 0.000838929205201566,
+			"file": "A77-fall-landing.png",
+			"state": "A77Land",
+			"vy": 0.000296541227726266
+		},
+		{
+			"actual_height_m": 0.891880810260773,
+			"file": "baseline-touch-air.png",
+			"state": "Idle",
+			"vy": 0.0124990930780768
+		},
+		{
+			"actual_height_m": 0.891880810260773,
+			"file": "A77-touch-air.png",
+			"state": "A77Apex",
+			"vy": 0.0124990930780768
+		},
+		{
+			"actual_height_m": 0.000425907783210278,
+			"file": "A77-touch-landing.png",
+			"state": "A77Land",
+			"vy": 0.0
+		}
+	],
+	"touch_callback_path": true
+}

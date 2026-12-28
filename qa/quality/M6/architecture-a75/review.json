@@ -1,0 +1,89 @@
+{
+  "actual_native": true,
+  "fixed_resolution": 0.8,
+  "actual_samples": 15,
+  "pixel_test": {
+    "regions": [
+      [
+        112,
+        101,
+        211,
+        134
+      ],
+      [
+        301,
+        100,
+        375,
+        130
+      ]
+    ],
+    "threshold": "relative RGB luminance > ROI median + 0.15; same crop all images; not a formal perceptual quality metric",
+    "measurements": [
+      {
+        "variant": "baseline",
+        "roi_pixels": 5487,
+        "median_luma": 0.3953,
+        "bright_speck_pixels_above_median_plus_0_15": 325,
+        "high_frequency_positive_residual_gt_0_04": 652,
+        "high_frequency_positive_residual_gt_0_07": 536,
+        "high_frequency_rms": 0.0551
+      },
+      {
+        "variant": "no-grain-ribs-diagnostic",
+        "roi_pixels": 5487,
+        "median_luma": 0.3843,
+        "bright_speck_pixels_above_median_plus_0_15": 34,
+        "high_frequency_positive_residual_gt_0_04": 13,
+        "high_frequency_positive_residual_gt_0_07": 10,
+        "high_frequency_rms": 0.0094
+      },
+      {
+        "variant": "no-metal-normal-diagnostic",
+        "roi_pixels": 5487,
+        "median_luma": 0.395,
+        "bright_speck_pixels_above_median_plus_0_15": 325,
+        "high_frequency_positive_residual_gt_0_04": 653,
+        "high_frequency_positive_residual_gt_0_07": 538,
+        "high_frequency_rms": 0.0551
+      },
+      {
+        "variant": "no-sun-shadow-diagnostic",
+        "roi_pixels": 5487,
+        "median_luma": 0.3927,
+        "bright_speck_pixels_above_median_plus_0_15": 2,
+        "high_frequency_positive_residual_gt_0_04": 412,
+        "high_frequency_positive_residual_gt_0_07": 232,
+        "high_frequency_rms": 0.0251
+      },
+      {
+        "variant": "soft-metal",
+        "roi_pixels": 5487,
+        "median_luma": 0.3801,
+        "bright_speck_pixels_above_median_plus_0_15": 345,
+        "high_frequency_positive_residual_gt_0_04": 671,
+        "high_frequency_positive_residual_gt_0_07": 545,
+        "high_frequency_rms": 0.0575
+      },
+      {
+        "variant": "baseline-repeat",
+        "roi_pixels": 5487,
+        "median_luma": 0.3953,
+        "bright_speck_pixels_above_median_plus_0_15": 325,
+        "high_frequency_positive_residual_gt_0_04": 652,
+        "high_frequency_positive_residual_gt_0_07": 536,
+        "high_frequency_rms": 0.0551
+      }
+    ],
+    "local_residual_method": "5x5 median background on grayscale, pixel residual >0.04 or 0.07; robust to global brightness differences. Shadow-off reduces contrast but leaves clearly visible geometric speckles (412 residual pixels >0.04); only rib hiding nearly eliminates."
+  },
+  "decision": {
+    "grain": "Verified native A75 dynamic projected-width LOD. Near rib geometry unchanged; far subpixel ribs hidden. No facade/material/physical geometry/collision changes. Parent accepted integration.",
+    "packing": "Rejected for now: panoramic colour shift alone not enough to remove roof-edge dots, and close view blocked by crop; no approved PBR change.",
+    "greenhouse": "Rejected: matched frames do not show meaningful improvement.",
+    "metal_smoothing": "Rejected: grain moire unchanged."
+  },
+  "runtime_file": "native/architecture_a75_rib_lod.gd",
+  "dynamic_runtime_validated": true,
+  "dynamic_runtime_evidence": "runtime-lod/transitions.json",
+  "dynamic_runtime_gate": "A75_DYNAMIC_RIB_TRANSITIONS_PASS 4"
+}

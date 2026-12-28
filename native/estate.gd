@@ -40,7 +40,7 @@ func _ready()->void:
 	geometry.quality=GameState.quality
 	add_child(geometry)
 	await geometry.build(update_loading)
-	player=EstatePlayer.new();add_child(player)
+	player=create_player();add_child(player)
 	player.position=Vector3(-81.5,.08,-76.5)
 	player.set_orientation(-.78,-.06)
 	player.surface_resolver=ground_sound_surface
@@ -182,7 +182,7 @@ func make_hud()->void:
 	var middle:=Control.new();middle.size_flags_vertical=Control.SIZE_EXPAND_FILL;middle.mouse_filter=Control.MOUSE_FILTER_IGNORE;rows.add_child(middle)
 	var bottom:=HBoxContainer.new();bottom.mouse_filter=Control.MOUSE_FILTER_IGNORE;rows.add_child(bottom)
 	var hint:=Label.new()
-	hint.text="Left drag: move  •  Right drag: look" if OS.has_feature("mobile") else "WASD · Shift run · Space jump · V POV · M map · Esc pause"
+	hint.text="Left drag: move  •  Right drag: look" if use_mobile_hud() else "WASD · Shift run · Space jump · V POV · M map · Esc pause"
 	hint.add_theme_color_override("font_color",Color("#f4eee0"));hint.add_theme_color_override("font_shadow_color",Color("#15271e"));bottom.add_child(hint)
 	var bspace:=Control.new();bspace.size_flags_horizontal=Control.SIZE_EXPAND_FILL;bspace.mouse_filter=Control.MOUSE_FILTER_IGNORE;bottom.add_child(bspace)
 	interaction_button=ui_button(bottom,"Interact",player.queue_interact)
@@ -194,8 +194,9 @@ func make_hud()->void:
 		ui_button(bottom,"Drop",func():player.queue_inventory_action("drop_equipped"))
 		player.inventory_updated.connect(refresh_inventory_label)
 		refresh_inventory_label()
-	if OS.has_feature("mobile"):
+	if use_mobile_hud():
 		run_button=ui_button(bottom,"Run",func():player.mobile_run=not player.mobile_run;run_button.text="Walk" if player.mobile_run else "Run")
+		if player.has_method("queue_touch_jump"):ui_button(bottom,"Jump",Callable(player,"queue_touch_jump"))
 	var joystick:=JoystickOverlay.new();joystick.player=player;overlay_root.add_child(joystick)
 	make_pause()
 	make_map()
@@ -269,6 +270,10 @@ func apply_quality()->void:
 	geometry.foliage.quality=GameState.quality;geometry.foliage.update_near(true)
 	slow_samples=0
 
+func create_player()->EstatePlayer:return EstatePlayer.new()
+func use_mobile_hud()->bool:return OS.has_feature("mobile")
+func legacy_adaptive_scale_enabled()->bool:return true
+
 func _process(delta:float)->void:
 	if not is_instance_valid(player) or not is_instance_valid(zone_label):return
 	if not lookdev_mode and climate:
@@ -287,7 +292,7 @@ func _process(delta:float)->void:
 		if climate:
 			zone_label.text+="  |  Day %d  %s"%[climate.sample()["day"],climate.time_label()]
 		fps_label.text="%d FPS  ·  %s" % [Engine.get_frames_per_second(),quality_name()]
-	if last_adapt>2.0 and not lookdev_mode:
+	if last_adapt>2.0 and not lookdev_mode and legacy_adaptive_scale_enabled():
 		last_adapt=0
 		if Engine.get_frames_per_second()<24:slow_samples+=1
 		else:slow_samples=0

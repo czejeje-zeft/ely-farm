@@ -1,0 +1,412 @@
+{
+  "offline_not_runtime": true,
+  "native_source": "native\\assets\\generated\\world\\models\\farm.glb",
+  "camera_sample": "qa\\quality\\M6\\forage-a70\\compatibility\\visual.json",
+  "rays": [
+    {
+      "site": "forage-edge",
+      "pixel": [
+        140,
+        108
+      ],
+      "canonical_bounds_hits": [
+        {
+          "canonical_zone": "grain bank",
+          "distance_m": 52.44
+        },
+        {
+          "canonical_zone": "hay barn",
+          "distance_m": 62.5246
+        }
+      ],
+      "original_pre_replacement_farm_triangles": [
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 2,
+          "distance_m": 52.4443,
+          "plan_xyz": [
+            175.0043,
+            2.7411,
+            133.7022
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 39,
+          "distance_m": 52.616,
+          "plan_xyz": [
+            175.1745,
+            2.7444,
+            133.7242
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 40,
+          "distance_m": 62.4039,
+          "plan_xyz": [
+            184.8803,
+            2.9349,
+            134.975
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 26,
+          "distance_m": 62.4551,
+          "plan_xyz": [
+            184.9311,
+            2.9359,
+            134.9816
+          ]
+        }
+      ]
+    },
+    {
+      "site": "forage-edge",
+      "pixel": [
+        280,
+        104
+      ],
+      "canonical_bounds_hits": [
+        {
+          "canonical_zone": "grain bank",
+          "distance_m": 54.3444
+        },
+        {
+          "canonical_zone": "hay barn",
+          "distance_m": 64.7952
+        }
+      ],
+      "original_pre_replacement_farm_triangles": [
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 2,
+          "distance_m": 54.3502,
+          "plan_xyz": [
+            175.0056,
+            3.3131,
+            142.7107
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 38,
+          "distance_m": 54.5282,
+          "plan_xyz": [
+            175.1759,
+            3.3184,
+            142.7621
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 41,
+          "distance_m": 64.6178,
+          "plan_xyz": [
+            184.8302,
+            3.614,
+            145.6787
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 27,
+          "distance_m": 64.7298,
+          "plan_xyz": [
+            184.9375,
+            3.6173,
+            145.7111
+          ]
+        }
+      ]
+    },
+    {
+      "site": "forage-edge",
+      "pixel": [
+        359,
+        102
+      ],
+      "canonical_bounds_hits": [
+        {
+          "canonical_zone": "grain bank",
+          "distance_m": 56.7803
+        }
+      ],
+      "original_pre_replacement_farm_triangles": [
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 3,
+          "distance_m": 56.7857,
+          "plan_xyz": [
+            175.0049,
+            3.7328,
+            149.7167
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 38,
+          "distance_m": 56.972,
+          "plan_xyz": [
+            175.1755,
+            3.7394,
+            149.7912
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 71,
+          "distance_m": 62.0505,
+          "plan_xyz": [
+            179.8266,
+            3.9193,
+            151.8229
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 65,
+          "distance_m": 62.4819,
+          "plan_xyz": [
+            180.2216,
+            3.9346,
+            151.9955
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 58,
+          "distance_m": 62.5062,
+          "plan_xyz": [
+            180.2439,
+            3.9355,
+            152.0052
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 52,
+          "distance_m": 62.6561,
+          "plan_xyz": [
+            180.3812,
+            3.9408,
+            152.0652
+          ]
+        }
+      ]
+    },
+    {
+      "site": "forage-edge",
+      "pixel": [
+        1090,
+        114
+      ],
+      "canonical_bounds_hits": [],
+      "original_pre_replacement_farm_triangles": []
+    },
+    {
+      "site": "forage-panorama",
+      "pixel": [
+        20,
+        220
+      ],
+      "canonical_bounds_hits": [
+        {
+          "canonical_zone": "packing and cold store",
+          "distance_m": 37.1478
+        }
+      ],
+      "original_pre_replacement_farm_triangles": [
+        {
+          "material": "PBR web Grey corrugated steel roof",
+          "triangle": 490,
+          "distance_m": 48.4712,
+          "plan_xyz": [
+            159.7726,
+            5.8459,
+            95.5987
+          ]
+        },
+        {
+          "material": "PBR web Grey corrugated steel roof",
+          "triangle": 493,
+          "distance_m": 48.4712,
+          "plan_xyz": [
+            159.7726,
+            5.8459,
+            95.5987
+          ]
+        }
+      ]
+    },
+    {
+      "site": "forage-panorama",
+      "pixel": [
+        67,
+        205
+      ],
+      "canonical_bounds_hits": [],
+      "original_pre_replacement_farm_triangles": [
+        {
+          "material": "PBR web Grey corrugated steel roof",
+          "triangle": 490,
+          "distance_m": 44.3482,
+          "plan_xyz": [
+            157.1883,
+            6.6449,
+            99.3391
+          ]
+        },
+        {
+          "material": "PBR web Grey corrugated steel roof",
+          "triangle": 493,
+          "distance_m": 44.3482,
+          "plan_xyz": [
+            157.1883,
+            6.6449,
+            99.3391
+          ]
+        }
+      ]
+    },
+    {
+      "site": "forage-panorama",
+      "pixel": [
+        610,
+        278
+      ],
+      "canonical_bounds_hits": [
+        {
+          "canonical_zone": "grain bank",
+          "distance_m": 57.9856
+        },
+        {
+          "canonical_zone": "hay barn",
+          "distance_m": 68.5285
+        }
+      ],
+      "original_pre_replacement_farm_triangles": [
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 3,
+          "distance_m": 57.9913,
+          "plan_xyz": [
+            175.0054,
+            2.3988,
+            141.357
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 39,
+          "distance_m": 58.1714,
+          "plan_xyz": [
+            175.1762,
+            2.4008,
+            141.414
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 41,
+          "distance_m": 68.3853,
+          "plan_xyz": [
+            184.8642,
+            2.515,
+            144.6472
+          ]
+        },
+        {
+          "material": "PBR web Warm galvanized ribbed wall",
+          "triangle": 27,
+          "distance_m": 68.5169,
+          "plan_xyz": [
+            184.989,
+            2.5164,
+            144.6889
+          ]
+        }
+      ]
+    },
+    {
+      "site": "forage-panorama",
+      "pixel": [
+        615,
+        259
+      ],
+      "canonical_bounds_hits": [
+        {
+          "canonical_zone": "grain bank",
+          "distance_m": 58.3325
+        },
+        {
+          "canonical_zone": "hay barn",
+          "distance_m": 68.9384
+        }
+      ],
+      "original_pre_replacement_farm_triangles": [
+        {
+          "material": "PBR web Grey corrugated steel roof",
+          "triangle": 20,
+          "distance_m": 67.5693,
+          "plan_xyz": [
+            183.7091,
+            5.7281,
+            145.1571
+          ]
+        },
+        {
+          "material": "PBR web Grey corrugated steel roof",
+          "triangle": 23,
+          "distance_m": 67.5693,
+          "plan_xyz": [
+            183.7091,
+            5.7281,
+            145.1571
+          ]
+        },
+        {
+          "material": "PBR web Grey corrugated steel roof",
+          "triangle": 72,
+          "distance_m": 82.8717,
+          "plan_xyz": [
+            198.1373,
+            6.6289,
+            150.1751
+          ]
+        },
+        {
+          "material": "PBR web Grey corrugated steel roof",
+          "triangle": 75,
+          "distance_m": 82.8717,
+          "plan_xyz": [
+            198.1373,
+            6.6289,
+            150.1751
+          ]
+        }
+      ]
+    }
+  ],
+  "packing_source_surface_split": [
+    {
+      "source_material": "PBR web Warm galvanized ribbed wall",
+      "total_triangles": 934,
+      "packing_triangles": 68,
+      "outside_triangles_unchanged": 866
+    },
+    {
+      "source_material": "PBR web Grey corrugated steel roof",
+      "total_triangles": 1343,
+      "packing_triangles": 331,
+      "outside_triangles_unchanged": 1012
+    }
+  ],
+  "projected_detail_width_examples": {
+    "scale": 0.8,
+    "grain_wall_rib_33mm_at_54m_px": 0.194,
+    "packing_roof_seam_30mm_at_44m_px": 0.216
+  },
+  "interpretation": "Original GLB not post-replacement world. Grain A19 and forage A20 require runtime triangle trace. Distant white panorama roof intersects original Packing/cold store; greenhouse behind both views. Rib and seam widths project far below one render pixel, hence test aliasing, specular response and overlap independently."
+}

@@ -1,0 +1,141 @@
+{
+	"actors_active": true,
+	"actual_native": true,
+	"all_physical_ribs_retained": 264,
+	"facade": "A55 unchanged",
+	"fixed_scale": 0.8,
+	"records": [
+		{
+			"camera": "(-77.0, 1.720136, 2.0)",
+			"far_expected": true,
+			"file": "01-far.png",
+			"fixed_scale": 0.800000011920929,
+			"geometry_collision_material_changed": false,
+			"output_size": [
+				1280,
+				576
+			],
+			"physical_ribs_retained": 264,
+			"rendered": true,
+			"rib_batches": 2,
+			"site": "01-far",
+			"threshold_hide_px": 1.0,
+			"threshold_show_px": 1.3,
+			"visual_batches": [
+				{
+					"distance_m": 52.1458778381348,
+					"instances": 132,
+					"node": "/root/GrainRibA75RuntimeReview/@Node3D@10/CanonicalGrainFeedBank/GrainWarehouseShell/@MultiMeshInstance3D@4055",
+					"projected_rib_px": 0.200685222894214,
+					"visible": false
+				},
+				{
+					"distance_m": 62.2653617858887,
+					"instances": 132,
+					"node": "/root/GrainRibA75RuntimeReview/@Node3D@10/CanonicalGrainFeedBank/GrainWarehouseShell/@MultiMeshInstance3D@4074",
+					"projected_rib_px": 0.168069482241926,
+					"visible": false
+				}
+			]
+		},
+		{
+			"camera": "(-27.0, 1.720391, 18.3)",
+			"far_expected": false,
+			"file": "02-west-near.png",
+			"fixed_scale": 0.800000011920929,
+			"geometry_collision_material_changed": false,
+			"output_size": [
+				1280,
+				576
+			],
+			"physical_ribs_retained": 264,
+			"rendered": true,
+			"rib_batches": 2,
+			"site": "02-west-near",
+			"threshold_hide_px": 1.0,
+			"threshold_show_px": 1.3,
+			"visual_batches": [
+				{
+					"distance_m": 1.89749908447266,
+					"instances": 132,
+					"node": "/root/GrainRibA75RuntimeReview/@Node3D@10/CanonicalGrainFeedBank/GrainWarehouseShell/@MultiMeshInstance3D@4055",
+					"projected_rib_px": 5.51510522592366,
+					"visible": true
+				},
+				{
+					"distance_m": 12.0574998855591,
+					"instances": 132,
+					"node": "/root/GrainRibA75RuntimeReview/@Node3D@10/CanonicalGrainFeedBank/GrainWarehouseShell/@MultiMeshInstance3D@4074",
+					"projected_rib_px": 0.867916833198068,
+					"visible": false
+				}
+			]
+		},
+		{
+			"camera": "(-13.5, 1.720391, 5.800003)",
+			"far_expected": false,
+			"file": "03-east-near.png",
+			"fixed_scale": 0.800000011920929,
+			"geometry_collision_material_changed": false,
+			"output_size": [
+				1280,
+				576
+			],
+			"physical_ribs_retained": 264,
+			"rendered": true,
+			"rib_batches": 2,
+			"site": "03-east-near",
+			"threshold_hide_px": 1.0,
+			"threshold_show_px": 1.3,
+			"visual_batches": [
+				{
+					"distance_m": 11.6285486221313,
+					"instances": 132,
+					"node": "/root/GrainRibA75RuntimeReview/@Node3D@10/CanonicalGrainFeedBank/GrainWarehouseShell/@MultiMeshInstance3D@4055",
+					"projected_rib_px": 0.899932352438531,
+					"visible": false
+				},
+				{
+					"distance_m": 1.89746415615082,
+					"instances": 132,
+					"node": "/root/GrainRibA75RuntimeReview/@Node3D@10/CanonicalGrainFeedBank/GrainWarehouseShell/@MultiMeshInstance3D@4074",
+					"projected_rib_px": 5.51520674740415,
+					"visible": true
+				}
+			]
+		},
+		{
+			"camera": "(-77.0, 1.720391, 2.0)",
+			"far_expected": true,
+			"file": "04-return-far.png",
+			"fixed_scale": 0.800000011920929,
+			"geometry_collision_material_changed": false,
+			"output_size": [
+				1280,
+				576
+			],
+			"physical_ribs_retained": 264,
+			"rendered": true,
+			"rib_batches": 2,
+			"site": "04-return-far",
+			"threshold_hide_px": 1.0,
+			"threshold_show_px": 1.3,
+			"visual_batches": [
+				{
+					"distance_m": 52.1458778381348,
+					"instances": 132,
+					"node": "/root/GrainRibA75RuntimeReview/@Node3D@10/CanonicalGrainFeedBank/GrainWarehouseShell/@MultiMeshInstance3D@4055",
+					"projected_rib_px": 0.200685222894214,
+					"visible": false
+				},
+				{
+					"distance_m": 62.2653617858887,
+					"instances": 132,
+					"node": "/root/GrainRibA75RuntimeReview/@Node3D@10/CanonicalGrainFeedBank/GrainWarehouseShell/@MultiMeshInstance3D@4074",
+					"projected_rib_px": 0.168069482241926,
+					"visible": false
+				}
+			]
+		}
+	]
+}
