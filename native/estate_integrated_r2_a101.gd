@@ -22,11 +22,12 @@ func create_geometry()->EstateGeometry:return WorldR2.new()
 func create_player()->EstatePlayer:return AvatarBlink.new()
 func create_kitchen_ui()->KitchenUI:return KitchenR2.new()
 func create_needs_ui101()->StationsR2:return StationsR2.new()
+func create_light_adapter101()->LightR2:return LightR2.new()
 func house_layout_valid61()->bool:return home.house.doors.size()==12 and home.house.window_count==17 and home.house.privacy_glazing_count==1
 func apply_palette_and_lighting()->void:
  super.apply_palette_and_lighting()
  var h:EstateHomesteadA30=(geometry as EstateGeometryA30).homestead
- proof_lights=LightR2.new().apply(lights_a55,h)
+ proof_lights=create_light_adapter101().apply(lights_a55,h)
 func sim_qa101()->bool:return "--a101-combined-qa" in OS.get_cmdline_user_args()
 func a33_path()->String:return "user://elyfarm-a101-combined-qa-save.json" if sim_qa101() else "user://elyfarm-a101-combined-save.json"
 func settings_path()->String:return "user://elyfarm-a101-combined-qa-settings.json" if sim_qa101() else "user://elyfarm-a101-combined-settings.json"
