@@ -170,3 +170,7 @@ For M1–M6 visual approval, every relevant category ≥8/10 on intended quality
 - Original separate sepat, gabus, lele, nila and gurame specimens, native multi-angle visual review before integration, revised morphology and audited ~74% lighter LOD. Not hyperreal close-up; candidate only.
 - Actual five separate fish cells, 60 sample fish, 10 physical water gates and permanent fish screens, 1500g feed dispatch and conservation, 13 selected waterfowl independently enter/simulate swimming/return, separate duck and goose ponds. Actual native Continue restored all.
 - M1 visual gate FAIL, M5 partial, no hydraulic/stocking recommendations. Next A53 isolate performance bottlenecks with matched camera/time and actual frame metrics before further graphical changes. Remaining visual tasks include wake, feeder/gate materials, natural foliage and crop coverage, indoor detail, and mobile device qualification.
+
+
+### A53 graphics-first correction (Dec 28, user feedback)
+Freeze new gameplay additions until measurable graphics progress. 35 actual matched-camera native probes show residence contributes ~2213 draw calls, private vehicles ~2005 at garage. Exact spatial/material batches shall preserve geometry, interactive doors and collisions; no hiding real objects as optimization. Compare actual native-resolution MSAA, natural photographic terrain, lighting, foliage, indoor/outdoor views. Do not call graphics hyperreal without visual evidence meeting threshold.

@@ -1,0 +1,232 @@
+{
+  "technical": "PASS 35 actual native matched camera/time frame probes, diagnostic visibility changes only, not playable optimization. Four sites baseline and repeat, full-resolution 2x MSAA, isolated layers and shadows.",
+  "measurement": {
+    "animal-pond": {
+      "baseline": {
+        "median_fps": 27.1451450908005,
+        "p95_frame_ms": 39.443,
+        "draw_calls": 3367,
+        "primitives": 1294831
+      },
+      "without-animals": {
+        "median_fps": 23.5233233751264,
+        "p95_frame_ms": 50.569,
+        "draw_calls": 3367,
+        "primitives": 1294831
+      },
+      "without-grass": {
+        "median_fps": 27.3403324584427,
+        "p95_frame_ms": 44.909,
+        "draw_calls": 3361,
+        "primitives": 1102535
+      },
+      "without-trees": {
+        "median_fps": 25.1559669953713,
+        "p95_frame_ms": 49.296,
+        "draw_calls": 3235,
+        "primitives": 1292751
+      },
+      "without-terrain_shader": {
+        "median_fps": 28.1033077593233,
+        "p95_frame_ms": 43.401,
+        "draw_calls": 3367,
+        "primitives": 1294831
+      },
+      "without-legacy_farm": {
+        "median_fps": 23.8407438312075,
+        "p95_frame_ms": 56.3,
+        "draw_calls": 3325,
+        "primitives": 1258768
+      },
+      "without-shadows": {
+        "median_fps": 30.9750960227977,
+        "p95_frame_ms": 36.144,
+        "draw_calls": 3303,
+        "primitives": 1244003
+      },
+      "baseline-repeat": {
+        "median_fps": 21.0114932868279,
+        "p95_frame_ms": 55.302,
+        "draw_calls": 3367,
+        "primitives": 1294831
+      },
+      "full-resolution-msaa2": {
+        "median_fps": 18.3695212902752,
+        "p95_frame_ms": 61.821,
+        "draw_calls": 3359,
+        "primitives": 1294755
+      }
+    },
+    "courtyard": {
+      "baseline": {
+        "median_fps": 22.7790432801822,
+        "p95_frame_ms": 52.522,
+        "draw_calls": 2572,
+        "primitives": 1247924
+      },
+      "without-grass": {
+        "median_fps": 25.3453301229249,
+        "p95_frame_ms": 87.496,
+        "draw_calls": 2572,
+        "primitives": 1247922
+      },
+      "without-trees": {
+        "median_fps": 26.5907942670248,
+        "p95_frame_ms": 44.642,
+        "draw_calls": 2482,
+        "primitives": 1246540
+      },
+      "without-terrain_shader": {
+        "median_fps": 27.0518855164205,
+        "p95_frame_ms": 41.356,
+        "draw_calls": 2572,
+        "primitives": 1247924
+      },
+      "without-legacy_home": {
+        "median_fps": 31.4534645991256,
+        "p95_frame_ms": 49.82,
+        "draw_calls": 359,
+        "primitives": 149004
+      },
+      "without-shadows": {
+        "median_fps": 30.0932891965092,
+        "p95_frame_ms": 43.062,
+        "draw_calls": 1474,
+        "primitives": 738060
+      },
+      "baseline-repeat": {
+        "median_fps": 27.9228213218664,
+        "p95_frame_ms": 41.876,
+        "draw_calls": 2572,
+        "primitives": 1247924
+      },
+      "full-resolution-msaa2": {
+        "median_fps": 25.4207127967868,
+        "p95_frame_ms": 47.506,
+        "draw_calls": 2571,
+        "primitives": 1246324
+      }
+    },
+    "crop-lane": {
+      "baseline": {
+        "median_fps": 27.8940027894003,
+        "p95_frame_ms": 38.632,
+        "draw_calls": 1826,
+        "primitives": 634172
+      },
+      "without-grass": {
+        "median_fps": 30.2023557837511,
+        "p95_frame_ms": 44.633,
+        "draw_calls": 1823,
+        "primitives": 574544
+      },
+      "without-source_crops": {
+        "median_fps": 30.389594602808,
+        "p95_frame_ms": 40.882,
+        "draw_calls": 1818,
+        "primitives": 625486
+      },
+      "without-legacy_crops": {
+        "median_fps": 30.1959718573542,
+        "p95_frame_ms": 37.97,
+        "draw_calls": 1826,
+        "primitives": 634170
+      },
+      "without-terrain_shader": {
+        "median_fps": 29.8775022408127,
+        "p95_frame_ms": 34.818,
+        "draw_calls": 1826,
+        "primitives": 634170
+      },
+      "without-legacy_farm": {
+        "median_fps": 30.5511426127337,
+        "p95_frame_ms": 40.572,
+        "draw_calls": 1784,
+        "primitives": 598107
+      },
+      "without-shadows": {
+        "median_fps": 29.9204117048651,
+        "p95_frame_ms": 41.044,
+        "draw_calls": 1793,
+        "primitives": 610118
+      },
+      "baseline-repeat": {
+        "median_fps": 30.1786576533076,
+        "p95_frame_ms": 42.077,
+        "draw_calls": 1826,
+        "primitives": 634170
+      },
+      "full-resolution-msaa2": {
+        "median_fps": 30.3720577069096,
+        "p95_frame_ms": 39.642,
+        "draw_calls": 1826,
+        "primitives": 634168
+      }
+    },
+    "garage": {
+      "baseline": {
+        "median_fps": 19.121190102872,
+        "p95_frame_ms": 59.628,
+        "draw_calls": 4306,
+        "primitives": 1546528
+      },
+      "without-vehicle": {
+        "median_fps": 29.9886043303545,
+        "p95_frame_ms": 36.229,
+        "draw_calls": 2301,
+        "primitives": 1003820
+      },
+      "without-grass": {
+        "median_fps": 28.9905490809996,
+        "p95_frame_ms": 52.145,
+        "draw_calls": 4304,
+        "primitives": 1526648
+      },
+      "without-trees": {
+        "median_fps": 25.3813548567223,
+        "p95_frame_ms": 50.929,
+        "draw_calls": 4220,
+        "primitives": 1545224
+      },
+      "without-terrain_shader": {
+        "median_fps": 30.3398058252427,
+        "p95_frame_ms": 42.157,
+        "draw_calls": 4306,
+        "primitives": 1546528
+      },
+      "without-legacy_home": {
+        "median_fps": 30.2279185055317,
+        "p95_frame_ms": 42.054,
+        "draw_calls": 2352,
+        "primitives": 705395
+      },
+      "without-shadows": {
+        "median_fps": 30.0742834801961,
+        "p95_frame_ms": 46.459,
+        "draw_calls": 2670,
+        "primitives": 925082
+      },
+      "baseline-repeat": {
+        "median_fps": 30.1786576533076,
+        "p95_frame_ms": 35.731,
+        "draw_calls": 4306,
+        "primitives": 1529080
+      },
+      "full-resolution-msaa2": {
+        "median_fps": 23.126199671608,
+        "p95_frame_ms": 49.306,
+        "draw_calls": 4306,
+        "primitives": 1529708
+      }
+    }
+  },
+  "findings": [
+    "Courtyard homestead subtree accounts for 2213 of 2572 draw calls and ~1.10M rendered primitives. Hiding it is diagnostic only; preserve geometry via exact spatial/material batching, no removal.",
+    "Garage vehicle subtree accounts for 2005 of 4306 draws and ~543k primitives. Vehicle LOD alone reduced geometry but not draw calls; optimize static parts within each dynamic pivot.",
+    "Native 1x + MSAA2 improved edge clarity in actual renders without destroying all FPS, but animal pond still 18.4fps, and variable baseline repeat results imply thermal/frame variance.",
+    "Scene remains low fidelity; actual texture/material changes required. No layer-off scenario qualifies as final."
+  ],
+  "visual_gate": "FAIL",
+  "performance_gate": "FAIL",
+  "physical_android": false
+}

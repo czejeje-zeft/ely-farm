@@ -153,3 +153,9 @@ qa/quality/M4/fish-a52/**/*.png
 qa/quality/M4/*a52*-local.txt
 qa/quality/M5/aquatic-a52/**/*.png
 qa/quality/M5/aquatic-a52/*-local.txt
+
+# A53 actual native profiler and matched visual capture originals.
+qa/quality/M6/profile-a53/**/*.png
+qa/quality/M6/profile-a53/*-local.txt
+qa/quality/M6/visual-a53/**/*.png
+qa/quality/M6/visual-a53/*-local.txt

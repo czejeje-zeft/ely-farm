@@ -1324,11 +1324,13 @@
     {
       "id": "M6",
       "name": "Visual/audio/UX, performance and device qualification",
-      "status": "NOT_STARTED",
+      "status": "PARTIAL",
       "visual_scores": {},
       "evidence": [
         "qa/quality/M2/cinematic-a39/review.json",
-        "qa/quality/M2/cinematic-a39/forward_plus/metrics.json"
+        "qa/quality/M2/cinematic-a39/forward_plus/metrics.json",
+        "qa/quality/M6/profile-a53/review.json",
+        "qa/quality/M6/profile-a53/wide/profile.json"
       ],
       "required_gameplay_tasks": [
         {
@@ -1360,7 +1362,7 @@
           "review": "A16 wide desktop-at-20:9 proxy actual GUI click, responsive HUD, status and pause/resume. Physical Android controls and complete game UI still unqualified. A17 actual wide desktop control clicks start machine and pause freezes motor rotation; not physical Android. A18 true simultaneous native screen-touch events steer and throttle, actual GUI/POV/pause, wide desktop proxy only. A19 real native GUI transfer, save/load and pause/resume tested on wide desktop proxy."
         }
       ],
-      "review": " A39 real full-world Forward+ visual probe, 36 SSS leaf materials, actual displacement, volumetric fog, SSAO/SSIL/glow, 20 planar updates. 10.4\u201326.4 FPS, final visual and performance gates FAIL; not physical Android or full device qualification."
+      "review": " A39 real full-world Forward+ visual probe, 36 SSS leaf materials, actual displacement, volumetric fog, SSAO/SSIL/glow, 20 planar updates. 10.4\u201326.4 FPS, final visual and performance gates FAIL; not physical Android or full device qualification. A53 actual 35 matched-camera renderer probes. High house and vehicle draw calls identified; full-native AA proof. Diagnostic only, graphics/performance failure remains."
     },
     {
       "id": "M7",
@@ -1387,5 +1389,5 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "A52 5 independent fish specimens (60 actual render views over high/low iterations); native aquatic route and Continue, 5 fish cells/60 samples, 10 sluices, 13 waterfowl agents. Source visuals/performance gates still FAIL. A53 matched native performance profiling and environmental realism next."
+  "last_checkpoint": "A53 prioritizes graphics after user feedback; 35 native matched-camera diagnostics reveal draw calls from residence and garage, AA/resolution evidence; visual and performance gates FAIL."
 }
