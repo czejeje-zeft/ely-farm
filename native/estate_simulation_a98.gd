@@ -17,6 +17,8 @@ func _ready()->void:
  var old_wet:Dictionary=moisture.state()
  simulation_climate=Historical.new();assert(simulation_climate.initialize(old),"verified historical clock/weather bank")
  climate=simulation_climate;climate_director.climate=simulation_climate
+ # A55 has its own periodic sample loop; it must follow the same clock.
+ lights_a55.clock=simulation_climate
  var wet:=WetRate.new();assert(wet.restore(old_wet));wet.sim_clock=simulation_climate;moisture=wet
  climate_director.apply_sample();apply_a55_sample(climate.sample())
  calendar_hud=CalendarHUD.new();calendar_hud.name="RealWIBCalendarS0";add_child(calendar_hud);calendar_hud.install_estate(self)

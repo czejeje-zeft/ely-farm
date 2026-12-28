@@ -5,7 +5,7 @@ class_name EstateGrassA43
 # per-tile frustum culling; far turf stays on the photographic ground layer.
 var geom_batches:Dictionary={}
 var materials:Array[ShaderMaterial]=[]
-var generator:=GrassA24Field.new()
+var generator:GrassA24Field
 var previous_dir:=Vector3.ZERO
 var draw_tick:float=0.
 var vertices_budget:int=0
@@ -14,6 +14,7 @@ func _ready()->void:
  var t:=load("res://assets/generated/world/vegetation-mask.png") as Texture2D;mask=t.get_image()
  if mask.is_compressed():mask.decompress()
  if DisplayServer.get_name()=="headless":return
+ generator=GrassA24Field.new()
  add_child(generator)
  for variant in range(2):
   for lod in range(3):

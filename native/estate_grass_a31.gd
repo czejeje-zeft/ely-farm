@@ -3,10 +3,11 @@ class_name EstateGrassA31
 # Actual source grass blade tiles from independently rendered A24. This is
 # a bounded moving 3D patch, not a forest of alpha-card clumps.
 var bank_meshes:Dictionary={}
-var bank_generator:=GrassA24Field.new()
+var bank_generator:GrassA24Field
 var bank_blade_tiles:int=0
 func _ready()->void:
  if DisplayServer.get_name()!="headless":
+  bank_generator=GrassA24Field.new()
   add_child(bank_generator)
   for variant in range(2):
    for lod in [1,2,3]:
