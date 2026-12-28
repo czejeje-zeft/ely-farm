@@ -4,6 +4,7 @@ class_name CropCellVisualS2
 ## Seedling and stubble are original geometry; young/ripe/dry use original A44 CC0 sources.
 signal harvest_ready(receipt:Dictionary)
 const BASE="res://assets/generated/crop-a44-native/"
+const AtlasCPU=preload("res://crop_atlas_cpu_s2.gd")
 const SITE_A=Vector2(157.823,118.101)
 const SITE_B=Vector2(159.982,117.836)
 const PLOT_ID="maize-159-118-paired-cell"
@@ -56,20 +57,15 @@ func _ready()->void:
  var collider:=CollisionShape3D.new();var shape:=BoxShape3D.new();shape.size=Vector3(.38,.60,.38);collider.shape=shape;collider.position=Vector3(0,.30,0);body.add_child(collider)
  material_green=StandardMaterial3D.new();material_green.albedo_color=Color("#597c28");material_green.roughness=.78;material_green.cull_mode=BaseMaterial3D.CULL_DISABLED
  material_straw=StandardMaterial3D.new();material_straw.albedo_color=Color("#9d8157");material_straw.roughness=.94;material_straw.cull_mode=BaseMaterial3D.CULL_DISABLED
- # Use exact staged source texture if available; source crop is separate asset and not modified.
+ # Exact source atlas palette, decoded once on CPU even if GPU import is
+ # VRAM compressed. Source texture, alpha, UV and geometry stay untouched.
  var leaf=load(BASE+"young-corn-row-lod0_corn_young_color.png") as Texture2D
- if leaf:
-  # The existing texture is an atlas, not a full-leaf UV. Sample its actual
-  # green texels instead of stretching irrelevant atlas regions over new leaves.
-  var img:Image=leaf.get_image();var color_sum:=Vector3.ZERO;var count:int=0
-  if img and not img.is_empty():
-   for y in range(0,img.get_height(),8):
-    for x in range(0,img.get_width(),8):
-     var col:Color=img.get_pixel(x,y)
-     if col.a>.8 and col.g>col.r*1.12 and col.g>col.b*1.2:
-      color_sum+=Vector3(col.r,col.g,col.b);count+=1
-  if count>0:
-   var sampled:Vector3=color_sum/float(count);material_green.albedo_color=Color(sampled.x,sampled.y,sampled.z)
+ var palette:Dictionary=AtlasCPU.sample_texture(leaf)
+ if palette.ok:material_green.albedo_color=palette.color
+ else:
+  # One explicit QA-visible fault; never loop over unreadable pixels or
+  # silently report a successful palette decode in exported release builds.
+  push_error(str(palette.reason))
  sync_visual()
 func selected_phase()->String:
  var q:Dictionary=crop.plots[PLOT_ID]

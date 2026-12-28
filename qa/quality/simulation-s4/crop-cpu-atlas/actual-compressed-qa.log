@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+CROP_ATLAS_CPU_ACTUAL_COMPRESSED_PASS {"actual_count":4254,"actual_imported_compressed":true,"actual_imported_format":19,"actual_opaque":6665,"actual_rgb":"(0.093, 0.2193, 0.0185, 1.0)","formats":[{"color":"(0.093, 0.2193, 0.0185, 1.0)","count":4254,"cpu_format":5,"format":"BC3","opaque":6665,"source_unchanged":true},{"color":"(0.1008, 0.2202, 0.0288, 1.0)","count":4252,"cpu_format":5,"format":"ETC2_RGBA8","opaque":6662,"source_unchanged":true}],"gpu_source_unchanged":true,"source_count":4255,"source_opaque":6665,"source_rgb":"(0.102782, 0.220705, 0.033863)"}

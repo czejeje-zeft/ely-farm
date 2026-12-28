@@ -144,6 +144,13 @@ jobs:
           }
           expected="A106_LEAN_RESOURCES_OK $(python -c 'import json;print(len(json.load(open("tools/a106-lean-resource-manifest.json"))["assets"]))')"
           strict "$RUNNER_TEMP/a106-assets.txt" "$expected" --script res://lean_check_a106.gd --quit-after 8000
+          # Actual source atlas CPU decode regression against BC3, ETC2 and
+          # the imported lean Texture2D, with source GPU bytes unchanged.
+          begin_gate crop_atlas_qa_copy
+          cp native/test_crop_atlas_cpu_s2.gd "$stage/"
+          checkpoint
+          strict "$RUNNER_TEMP/a106-crop-atlas-cpu.txt" 'CROP_ATLAS_CPU_ACTUAL_COMPRESSED_PASS' --script res://test_crop_atlas_cpu_s2.gd --quit-after 3000 -- --require-imported-compressed
+          rm -f "$stage/test_crop_atlas_cpu_s2.gd" "$stage/test_crop_atlas_cpu_s2.gd.uid"
           # Bare startup verifies actual project.godot menu. New/Continue tests
           # below use actual world QA wrapper, not a claim about physical Android.
           begin_gate startup
@@ -250,11 +257,11 @@ jobs:
           p=pathlib.Path("tools/a106-lean-resource-manifest.json")
           m=json.loads(p.read_text())
           source_bytes=sum((pathlib.Path("native")/x).stat().st_size for x in set(sum((m[k] for k in ("assets","scripts","shaders","data","scenes")),[])+["project.godot","export_presets.cfg"]))
-          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True}
+          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True}
           for kind in ("windows","android"):
               (pathlib.Path("candidate-build")/kind/"BUILD-PROVENANCE.json").write_text(json.dumps(stamp,indent=2)+"\n")
           PY
-          for f in a106-assets.txt a106-startup.txt a106-lean-new.txt a106-lean-resume.txt a106-a105-regression-new.txt a106-a105-regression-resume.txt a106-mip-parity.txt a106-mip-strict.txt; do
+          for f in a106-assets.txt a106-startup.txt a106-lean-new.txt a106-lean-resume.txt a106-a105-regression-new.txt a106-a105-regression-resume.txt a106-mip-parity.txt a106-mip-strict.txt a106-crop-atlas-cpu.txt; do
             cp "$RUNNER_TEMP/$f" candidate-build/windows/
             cp "$RUNNER_TEMP/$f" candidate-build/android/
           done

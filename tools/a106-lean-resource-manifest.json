@@ -1067,6 +1067,7 @@
     "climate_director_a30.gd",
     "courtyard_a23_lab.gd",
     "crop_a44_material.gd",
+    "crop_atlas_cpu_s2.gd",
     "crop_cell_playable_s4.gd",
     "crop_cell_visual_s2.gd",
     "crop_field_a47.gd",
@@ -1437,7 +1438,8 @@
   "qa_scripts": [
     "estate_integrated_r4_a105_qa.gd",
     "test_house_mip_import_a103.gd",
-    "estate_integrated_r4_s6_a106_qa.gd"
+    "estate_integrated_r4_s6_a106_qa.gd",
+    "test_crop_atlas_cpu_s2.gd"
   ],
   "strict_gate": {
     "a105_regression": {
@@ -1463,7 +1465,8 @@
       "--a106-s6-resume-qa"
     ],
     "mip_parity": "A103_ACTUAL_IMPORT_PARITY_PASS 11",
-    "visual_release_approved": false
+    "visual_release_approved": false,
+    "crop_atlas_cpu": "CROP_ATLAS_CPU_ACTUAL_COMPRESSED_PASS"
   },
   "source_requirements": [
     "assets/source-house-a15/materials/manifest.json",
