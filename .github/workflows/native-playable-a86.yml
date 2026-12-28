@@ -5,6 +5,13 @@ on:
     paths:
       - '.github/workflows/native-playable-a86.yml'
       - 'native/estate_a86.*'
+      - 'native/estate_vegetation_a73.gd'
+      - 'native/forest_card_a73.gdshader'
+      - 'native/estate_vegetation_a83_baked.gd'
+      - 'native/estate_player_a79.gd'
+      - 'native/assets/grip-a79/**'
+      - 'assets/source-tree-a81-baked/**'
+      - 'tools/stage-native-assets.py'
       - 'native/menu_a86.*'
       - 'native/mobile_quality_a76.gd'
       - 'native/estate.gd'
@@ -43,6 +50,15 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip install Pillow
+          python - <<'PY'
+          from pathlib import Path
+          import json, subprocess
+          m=json.loads(Path("tools/a86-lean-resource-manifest.json").read_text())
+          tracked=set(subprocess.check_output(["git","ls-files","native"],text=True).splitlines())
+          missing=["native/"+p for k in ("assets","scripts","shaders","data","scenes") for p in m[k] if not p.startswith("assets/generated/") and "native/"+p not in tracked]
+          assert not missing, f"Missing non-generated runtime dependencies: {missing}"
+          print("A86_TRACKED_SOURCE_PREFLIGHT_OK")
+          PY
           python tools/stage-native-assets.py
           godot=Godot_v4.8-stable_linux.x86_64
           "$godot" --headless --path native --editor --import --quit
