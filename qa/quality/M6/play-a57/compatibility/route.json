@@ -1,0 +1,23 @@
+{
+	"actual_native": true,
+	"actual_walk_m": 16.7772702518851,
+	"animals_active": true,
+	"clock_minutes": 14.6608191999998,
+	"collision_world_y": 0.0526083186268806,
+	"door_closed": true,
+	"fixture_count": 48,
+	"heightfield": {
+		"canonical_stones": 19,
+		"fringe_count": 69,
+		"height_range_m": [
+			0.001,
+			0.0365726728030712
+		],
+		"opaque": true,
+		"pebble_count": 510,
+		"physical_terrain_collision": true,
+		"stones": 19,
+		"triangles": 54448,
+		"vertices": 27555
+	}
+}

@@ -1,0 +1,170 @@
+{
+	"actual_native": true,
+	"lawn_sites": 1677,
+	"physical_android": false,
+	"physical_heightfield": "31 x 31.5 m private courtyard only",
+	"samples": [
+		{
+			"camera_position": "(-76.0, 1.720136, -81.0)",
+			"file": "courtyard-before.png",
+			"median_draw_calls": 2688,
+			"median_fps": 16.0158877606586,
+			"median_primitives": 1464176,
+			"median_process_ms": 60.691,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 66.446,
+			"site": "courtyard",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-74.0, 1.719966, -82.0)",
+			"file": "path-close-before.png",
+			"median_draw_calls": 1915,
+			"median_fps": 14.9238139298879,
+			"median_primitives": 1592214,
+			"median_process_ms": 61.947,
+			"orientation": "[X: (0.980581, 0.0, -0.196116), Y: (-0.110553, 0.825971, -0.552765), Z: (0.161986, 0.563712, 0.809931)]",
+			"p95_frame_ms": 83.276,
+			"site": "path-close",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-75.3, 1.71834, -78.5)",
+			"file": "grass-bed-before.png",
+			"median_draw_calls": 1726,
+			"median_fps": 13.958487458299,
+			"median_primitives": 2050760,
+			"median_process_ms": 66.56,
+			"orientation": "[X: (0.796163, 0.0, -0.605082), Y: (-0.291985, 0.875866, -0.384192), Z: (0.529971, 0.482554, 0.697332)]",
+			"p95_frame_ms": 84.807,
+			"site": "grass-bed",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-80.0, 1.718346, -2.0)",
+			"file": "crop-lane-before.png",
+			"median_draw_calls": 1803,
+			"median_fps": 24.1522558206937,
+			"median_primitives": 573771,
+			"median_process_ms": 42.355,
+			"orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+			"p95_frame_ms": 47.744,
+			"site": "crop-lane",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-76.0, 1.743047, -81.0)",
+			"file": "courtyard-after.png",
+			"median_draw_calls": 2890,
+			"median_fps": 12.8797928929303,
+			"median_primitives": 2053374,
+			"median_process_ms": 63.166,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 92.368,
+			"site": "courtyard",
+			"terrain": {
+				"fringe_count": 69,
+				"height_range_m": [
+					0.001,
+					0.0365726728030712
+				],
+				"opaque": true,
+				"pebble_count": 510,
+				"physical_terrain_collision": true,
+				"stones": 19,
+				"triangles": 54448,
+				"vertices": 27555
+			},
+			"variant": "after"
+		},
+		{
+			"camera_position": "(-74.0, 1.739531, -82.0)",
+			"file": "path-close-after.png",
+			"median_draw_calls": 2074,
+			"median_fps": 13.6156307440942,
+			"median_primitives": 2460747,
+			"median_process_ms": 76.659,
+			"orientation": "[X: (0.980581, 0.0, -0.196116), Y: (-0.110553, 0.825971, -0.552765), Z: (0.161986, 0.563712, 0.809931)]",
+			"p95_frame_ms": 81.637,
+			"site": "path-close",
+			"terrain": {
+				"fringe_count": 69,
+				"height_range_m": [
+					0.001,
+					0.0365726728030712
+				],
+				"opaque": true,
+				"pebble_count": 510,
+				"physical_terrain_collision": true,
+				"stones": 19,
+				"triangles": 54448,
+				"vertices": 27555
+			},
+			"variant": "after"
+		},
+		{
+			"camera_position": "(-75.3, 1.740117, -78.5)",
+			"file": "grass-bed-after.png",
+			"median_draw_calls": 1862,
+			"median_fps": 11.745222630695,
+			"median_primitives": 3135645,
+			"median_process_ms": 59.162,
+			"orientation": "[X: (0.796163, 0.0, -0.605082), Y: (-0.291985, 0.875866, -0.384192), Z: (0.529971, 0.482554, 0.697332)]",
+			"p95_frame_ms": 119.544,
+			"site": "grass-bed",
+			"terrain": {
+				"fringe_count": 69,
+				"height_range_m": [
+					0.001,
+					0.0365726728030712
+				],
+				"opaque": true,
+				"pebble_count": 510,
+				"physical_terrain_collision": true,
+				"stones": 19,
+				"triangles": 54448,
+				"vertices": 27555
+			},
+			"variant": "after"
+		},
+		{
+			"camera_position": "(-80.0, 1.718346, -2.0)",
+			"file": "crop-lane-after.png",
+			"median_draw_calls": 1803,
+			"median_fps": 31.9744204636291,
+			"median_primitives": 612663,
+			"median_process_ms": 37.117,
+			"orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+			"p95_frame_ms": 40.715,
+			"site": "crop-lane",
+			"terrain": {
+				"fringe_count": 69,
+				"height_range_m": [
+					0.001,
+					0.0365726728030712
+				],
+				"opaque": true,
+				"pebble_count": 510,
+				"physical_terrain_collision": true,
+				"stones": 19,
+				"triangles": 54448,
+				"vertices": 27555
+			},
+			"variant": "after"
+		}
+	],
+	"terrain": {
+		"fringe_count": 69,
+		"height_range_m": [
+			0.001,
+			0.0365726728030712
+		],
+		"opaque": true,
+		"pebble_count": 510,
+		"physical_terrain_collision": true,
+		"stones": 19,
+		"triangles": 54448,
+		"vertices": 27555
+	},
+	"worldwide_material_update": true
+}

@@ -1,0 +1,20 @@
+{
+	"actual_native": true,
+	"capture_count": 6,
+	"grass_sites": 271,
+	"real_collision": true,
+	"source_scan_stones": 10,
+	"terrain": {
+		"fringe_count": 45,
+		"height_range_m": [
+			0.001,
+			0.0350636820004717
+		],
+		"opaque": true,
+		"pebble_count": 134,
+		"physical_terrain_collision": true,
+		"stones": 0,
+		"triangles": 7236,
+		"vertices": 3740
+	}
+}

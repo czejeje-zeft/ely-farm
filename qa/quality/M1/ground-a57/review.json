@@ -1,0 +1,8 @@
+{
+  "four_lab_revisions": true,
+  "actual_rendered_pairs_per_revision": 6,
+  "source": "Existing verified Poly Haven/ambientCG scan textures, varying blade geometry, original scanned rock_09, procedural micro pebbles.",
+  "latest_world_further_revisions": "Path tone tuned between revision 3 and 4; latest world proof under M6/ground-a57/rev2.",
+  "exported_models": 13,
+  "static_export_note": "12 grass variance/LOD mesh files and one actual terrain relief. Static GLB previews do not reproduce runtime wind or layered shader."
+}

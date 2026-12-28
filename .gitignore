@@ -180,3 +180,8 @@ qa/quality/M6/visual-a56/**/*.png
 qa/quality/M6/visual-a56/*-local.txt
 qa/quality/M1/ground-a57/**/*.png
 qa/quality/M1/ground-a57/*-local.txt
+
+qa/quality/M6/ground-a57/**/*.png
+qa/quality/M6/ground-a57/*-local.txt
+qa/quality/M6/play-a57/**/*.png
+qa/quality/M6/play-a57/*-local.txt

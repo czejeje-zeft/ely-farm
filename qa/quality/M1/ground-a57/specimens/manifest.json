@@ -1,0 +1,99 @@
+{
+	"actual_geometry": true,
+	"specimens": [
+		{
+			"blades": 770,
+			"bounds_m": "[P: (-0.313311, 0.0, -0.30228), S: (0.609793, 0.082303, 0.606785)]",
+			"file": "grass-0-lod0.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 9240
+		},
+		{
+			"blades": 300,
+			"bounds_m": "[P: (-0.317057, 0.0, -0.303708), S: (0.620047, 0.090094, 0.577186)]",
+			"file": "grass-0-lod1.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 2400
+		},
+		{
+			"blades": 145,
+			"bounds_m": "[P: (-0.301923, 0.0, -0.290381), S: (0.587207, 0.101159, 0.559456)]",
+			"file": "grass-0-lod2.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 290
+		},
+		{
+			"blades": 770,
+			"bounds_m": "[P: (-0.303405, 0.0, -0.30539), S: (0.591429, 0.082737, 0.604289)]",
+			"file": "grass-1-lod0.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 9240
+		},
+		{
+			"blades": 300,
+			"bounds_m": "[P: (-0.312588, 0.0, -0.307319), S: (0.605186, 0.094321, 0.593854)]",
+			"file": "grass-1-lod1.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 2400
+		},
+		{
+			"blades": 145,
+			"bounds_m": "[P: (-0.303965, 0.0, -0.316767), S: (0.606002, 0.105904, 0.608017)]",
+			"file": "grass-1-lod2.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 290
+		},
+		{
+			"blades": 770,
+			"bounds_m": "[P: (-0.327409, 0.0, -0.271401), S: (0.626471, 0.082413, 0.580554)]",
+			"file": "grass-2-lod0.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 9240
+		},
+		{
+			"blades": 300,
+			"bounds_m": "[P: (-0.267407, 0.0, -0.27495), S: (0.55932, 0.093951, 0.595103)]",
+			"file": "grass-2-lod1.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 2400
+		},
+		{
+			"blades": 145,
+			"bounds_m": "[P: (-0.268968, 0.0, -0.268175), S: (0.551507, 0.10337, 0.569922)]",
+			"file": "grass-2-lod2.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 290
+		},
+		{
+			"blades": 770,
+			"bounds_m": "[P: (-0.294656, 0.0, -0.299625), S: (0.585257, 0.082665, 0.585522)]",
+			"file": "grass-3-lod0.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 9240
+		},
+		{
+			"blades": 300,
+			"bounds_m": "[P: (-0.293722, 0.0, -0.283202), S: (0.593153, 0.094238, 0.576824)]",
+			"file": "grass-3-lod1.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 2400
+		},
+		{
+			"blades": 145,
+			"bounds_m": "[P: (-0.290565, 0.0, -0.274482), S: (0.553658, 0.105811, 0.526675)]",
+			"file": "grass-3-lod2.glb",
+			"runtime_material": "grass_a57_leaf.gdshader wind/lighting; static GLB uses source color and normal preview",
+			"triangles": 290
+		},
+		{
+			"file": "terrain-relief.glb",
+			"height_range_m": [
+				0.001,
+				0.0310299942060231
+			],
+			"runtime_material": "actual multi-layer PBR is courtyard_a57_ground.gdshader; GLB uses one static scan",
+			"triangles": 1458,
+			"vertices": 784
+		}
+	]
+}

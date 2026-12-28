@@ -1,0 +1,67 @@
+{
+  "actual_native_captures_first_world_iteration": 8,
+  "actual_native_captures_final_world_iteration": 8,
+  "real_terrain": {
+    "fringe_count": 69,
+    "height_range_m": [
+      0.001,
+      0.0365726728030712
+    ],
+    "opaque": true,
+    "pebble_count": 510,
+    "physical_terrain_collision": true,
+    "stones": 19,
+    "triangles": 54448,
+    "vertices": 27555
+  },
+  "lawn_sites": 1677,
+  "ground_lab": 4,
+  "rejected_iterations": [
+    "Initial grass too dark and broad; revised geometry narrower and denser.",
+    "First world stone shade looked like floating black decal; revised embed, control mask and natural transition."
+  ],
+  "quality_gate": "FAIL. Better physical close geometry, still grainy vegetation, flat distance ground and slow Intel UHD rendering. Whole-map textured materials updated, true physical relief is courtyard only.",
+  "physical_android": false,
+  "fps": [
+    [
+      "courtyard",
+      "before",
+      16.02
+    ],
+    [
+      "path-close",
+      "before",
+      14.92
+    ],
+    [
+      "grass-bed",
+      "before",
+      13.96
+    ],
+    [
+      "crop-lane",
+      "before",
+      24.15
+    ],
+    [
+      "courtyard",
+      "after",
+      12.88
+    ],
+    [
+      "path-close",
+      "after",
+      13.62
+    ],
+    [
+      "grass-bed",
+      "after",
+      11.75
+    ],
+    [
+      "crop-lane",
+      "after",
+      31.97
+    ]
+  ]
+}
