@@ -1,0 +1,17 @@
+{
+  "actual_native": true,
+  "samples": 11,
+  "road_overlay_fixed": 2,
+  "actual_micro_mesh": {
+    "actual_vertex_displacement": true,
+    "base_clipped_under_patch": true,
+    "coarse_collision_retained": true,
+    "medium_triangles": 28800,
+    "micro_relief_visual_only_under_2cm": true,
+    "near_grid_m": 0.02,
+    "near_triangles": 80000,
+    "texture_samples": "3 baked PBR atlases; extra height fetch only in vertex stage"
+  },
+  "rejected": "First full-world atlas was pale and blurry compared to close lab. Rev2 direct near source detail and darker natural calibration required. Actual 1.5cm clay lab geometry verified; not a final visual pass.",
+  "physical_android": false
+}

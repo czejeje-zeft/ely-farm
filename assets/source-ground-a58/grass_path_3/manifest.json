@@ -1,0 +1,47 @@
+{
+  "source": "https://polyhaven.com/a/grass_path_3",
+  "license": "CC0",
+  "resolution": "2K",
+  "maps": [
+    {
+      "type": "Diffuse",
+      "file": "diffuse.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_path_3/grass_path_3_diff_2k.jpg",
+      "md5": "f4c27b0cacfc087823601d49d02c868b",
+      "sha256": "5b2cdd95e744e90981c9a2d0e172d72495aeb9a00bfe0cfcfdd53c244c487b26",
+      "bytes": 2567895
+    },
+    {
+      "type": "nor_gl",
+      "file": "normal.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_path_3/grass_path_3_nor_gl_2k.jpg",
+      "md5": "e4443750063b6ecdbbae6b60feb09580",
+      "sha256": "c44519f000e9ad573520c393cffd7965bcd907228c42e2813514444222446a06",
+      "bytes": 2328291
+    },
+    {
+      "type": "Rough",
+      "file": "roughness.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_path_3/grass_path_3_rough_2k.jpg",
+      "md5": "1baae3e47138ec1ba7daf6d0b071a3d7",
+      "sha256": "9adb59dad22c51e262da41ce93d01f7056d544d2dca05202d956fcb3524e5d91",
+      "bytes": 2297183
+    },
+    {
+      "type": "Displacement",
+      "file": "displacement.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_path_3/grass_path_3_disp_2k.jpg",
+      "md5": "d0d919abcf3496af6a5135bc36250546",
+      "sha256": "4d6939dcf374fdd57a5a0f10c374172c4b2a8184801b26e74b6539b382e5ebaa",
+      "bytes": 536727
+    },
+    {
+      "type": "AO",
+      "file": "ao.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_path_3/grass_path_3_ao_2k.jpg",
+      "md5": "7a8819ea02c76cd588de5fbc8be17abd",
+      "sha256": "39b3da9aa6a9293047c7eb26ea869a34c9c59d3e0c4d6ddf5655c85351316519",
+      "bytes": 833120
+    }
+  ]
+}

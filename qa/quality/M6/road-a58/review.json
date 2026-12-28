@@ -1,0 +1,44 @@
+{
+  "actual_native": true,
+  "samples": 10,
+  "road": {
+    "physical_collision": true,
+    "rectangles": [
+      [
+        5.0,
+        120.0,
+        390.0,
+        6.0
+      ],
+      [
+        135.0,
+        60.0,
+        5.0,
+        60.0
+      ],
+      [
+        340.0,
+        55.0,
+        6.0,
+        65.0
+      ]
+    ],
+    "relief_range_m": [
+      0.002,
+      0.037470246822359
+    ],
+    "segments": 30,
+    "triangles": 119616
+  },
+  "garden": {
+    "batched_groups": 14,
+    "instanced_originals": 31,
+    "no_geometry_removed": true,
+    "source_meshes": 83,
+    "surface_draws_after": 66,
+    "surface_draws_before": 83,
+    "tuned_leaf_materials": 5
+  },
+  "rejected": "A50 original road planes hid new road except central crown; A58 terrain texture visible as stripe. Garden path shader cost worsened to 7-8 FPS. Both rejected for release. A59 fixes exact overlays and replaces expensive courtyard material.",
+  "physical_android": false
+}

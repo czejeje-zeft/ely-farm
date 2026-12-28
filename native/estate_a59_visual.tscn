@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://estate_a59_visual.gd" id="1"]
+[node name="EstateA59MicroVisual" type="Node3D"]
+script = ExtResource("1")

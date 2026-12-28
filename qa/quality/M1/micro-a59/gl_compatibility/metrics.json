@@ -1,0 +1,31 @@
+{
+	"actual_native": true,
+	"clay_no_texture": true,
+	"mesh_proof": [
+		{
+			"relief_m": 0.0197647065296769,
+			"source": "grass_path_3",
+			"spacing_m": 0.19,
+			"triangles": 200
+		},
+		{
+			"relief_m": 0.028549019927159,
+			"source": "grass_path_3",
+			"spacing_m": 0.015,
+			"triangles": 29282
+		},
+		{
+			"relief_m": 0.0342352944239974,
+			"source": "gravel_road",
+			"spacing_m": 0.19,
+			"triangles": 200
+		},
+		{
+			"relief_m": 0.0411176469549537,
+			"source": "gravel_road",
+			"spacing_m": 0.015,
+			"triangles": 29282
+		}
+	],
+	"renders": 8
+}

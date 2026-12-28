@@ -1,0 +1,39 @@
+{
+  "source": "Existing verified CC0 Grass001/004, Ground037, mud_forest plus Poly Haven Grass Path 3; source texture blend based on exact courtyard bed, pond and path geometry.",
+  "meters": [
+    31,
+    31.5
+  ],
+  "corner": [
+    -17.5,
+    -17.0
+  ],
+  "pixels": [
+    2048,
+    2081
+  ],
+  "maps": [
+    {
+      "file": "albedo.jpg",
+      "bytes": 3090625,
+      "sha256": "3b12ef999f6f00626980f06f43331cd58a25e852e933a1dc58038d3d906fe7f6"
+    },
+    {
+      "file": "arm-height.png",
+      "bytes": 10663262,
+      "sha256": "ff150c0613bed6ec3671101e6c00fc13171f1636082c43c2aaeefdd37f142e2d"
+    },
+    {
+      "file": "height16.png",
+      "bytes": 8301367,
+      "sha256": "89bfae4ff5f4ca3598e73adae816258e707c422760c0b37076515b1ae32b4f60"
+    },
+    {
+      "file": "normal.jpg",
+      "bytes": 5850662,
+      "sha256": "0d7f561ccaed4c45a4781bcb8a45e21ec243bef0d5691d5be5cc2adba1f8ff72"
+    }
+  ],
+  "purpose": "Baked material atlas replaces per-fragment 15+ texture samples. Actual terrain microgeometry independently deforms using height.",
+  "no_baked_shadows": true
+}

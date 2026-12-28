@@ -1,0 +1,47 @@
+{
+  "source": "https://polyhaven.com/a/gravel_road",
+  "license": "CC0",
+  "resolution": "2K",
+  "maps": [
+    {
+      "type": "Diffuse",
+      "file": "diffuse.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_road/gravel_road_diff_2k.jpg",
+      "md5": "5d024d27bc8ffa9decad93e4743de749",
+      "sha256": "6313bb65816f2890a247cb9a5bae003ddef98cf55099d5abaf543a88e0ab3180",
+      "bytes": 2871851
+    },
+    {
+      "type": "nor_gl",
+      "file": "normal.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_road/gravel_road_nor_gl_2k.jpg",
+      "md5": "7c25211b3cf395df072ffad97c6c2550",
+      "sha256": "4fc9dfc7ebfe58e531225dc55b9c89d89c1abb51670e62da086f2a8fa4fb71db",
+      "bytes": 3613956
+    },
+    {
+      "type": "Rough",
+      "file": "roughness.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_road/gravel_road_rough_2k.jpg",
+      "md5": "bbd4f6c7c1b8ceb4c88a41d03e4ba158",
+      "sha256": "e03290bca670efb4bc0276a3e1198a2ea4fee27dac87d553b18f336068a461db",
+      "bytes": 1203380
+    },
+    {
+      "type": "Displacement",
+      "file": "displacement.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_road/gravel_road_disp_2k.jpg",
+      "md5": "32c59027b713715190ca19dc73c9c0fe",
+      "sha256": "636f10f19c36b8f5c8f60355a5899e92c2b8dfa6fb081ef26734853a6b06474a",
+      "bytes": 1122273
+    },
+    {
+      "type": "AO",
+      "file": "ao.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_road/gravel_road_ao_2k.jpg",
+      "md5": "63e95c50d35f747fa2777bcd7db37ede",
+      "sha256": "09fa2cf680b55b7d42ca4b0aef6d6a36bc9346681e6d3767f7d01532c31468e2",
+      "bytes": 1452789
+    }
+  ]
+}

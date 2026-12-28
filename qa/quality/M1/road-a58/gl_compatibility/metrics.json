@@ -1,0 +1,21 @@
+{
+	"actual_native": true,
+	"road": {
+		"physical_collision": true,
+		"rectangles": [
+			[
+				0.0,
+				0.0,
+				6.0,
+				18.0
+			]
+		],
+		"relief_range_m": [
+			0.002,
+			0.0356357019144579
+		],
+		"segments": 1,
+		"triangles": 4266
+	},
+	"samples": 6
+}

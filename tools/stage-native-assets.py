@@ -742,3 +742,19 @@ if (a56_src/'manifest.json').exists():
     for entry in json.loads((a56_src/'manifest.json').read_text(encoding='utf-8'))['files']:
         src=a56_src/entry['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==entry['sha256'];copy_changed(src,a56_dest/src.name)
     copy_changed(a56_src/'manifest.json',a56_dest/'manifest.json')
+# A58 genuine gravel-road and grass-path CC0 PBR maps, official source checksum validated.
+a58_ground=root/'assets/source-ground-a58'
+for group in ['gravel_road','grass_path_3']:
+    a58_src=a58_ground/group
+    if not (a58_src/'manifest.json').exists():continue
+    a58_dest=out/'ground-a58'/group;a58_dest.mkdir(parents=True,exist_ok=True)
+    for entry in json.loads((a58_src/'manifest.json').read_text(encoding='utf-8'))['maps']:
+        src=a58_src/entry['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==entry['sha256'];copy_changed(src,a58_dest/src.name)
+    copy_changed(a58_src/'manifest.json',a58_dest/'manifest.json')
+# A59 baked physical-material atlas; height is separate 16-bit source proof and packed raster for runtime.
+a59_src=root/'assets/source-ground-a59'
+if (a59_src/'manifest.json').exists():
+    a59_dest=out/'ground-a59';a59_dest.mkdir(exist_ok=True)
+    for entry in json.loads((a59_src/'manifest.json').read_text(encoding='utf-8'))['maps']:
+        src=a59_src/entry['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==entry['sha256'];copy_changed(src,a59_dest/src.name)
+    copy_changed(a59_src/'manifest.json',a59_dest/'manifest.json')

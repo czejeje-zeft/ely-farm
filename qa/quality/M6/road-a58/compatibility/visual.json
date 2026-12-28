@@ -1,0 +1,165 @@
+{
+	"actual_native": true,
+	"garden": {
+		"batched_groups": 14,
+		"instanced_originals": 31,
+		"no_geometry_removed": true,
+		"source_meshes": 83,
+		"surface_draws_after": 66,
+		"surface_draws_before": 83,
+		"tuned_leaf_materials": 5
+	},
+	"physical_android": false,
+	"road": {
+		"physical_collision": true,
+		"rectangles": [
+			[
+				5.0,
+				120.0,
+				390.0,
+				6.0
+			],
+			[
+				135.0,
+				60.0,
+				5.0,
+				60.0
+			],
+			[
+				340.0,
+				55.0,
+				6.0,
+				65.0
+			]
+		],
+		"relief_range_m": [
+			0.002,
+			0.037470246822359
+		],
+		"segments": 30,
+		"triangles": 119616
+	},
+	"road_coverage": "three canonical main rectangles, 3030 square meters; remaining road area not physically enhanced yet",
+	"samples": [
+		{
+			"camera_position": "(-80.0, 1.71986, -2.0)",
+			"file": "main-road-before.png",
+			"median_draw_calls": 1803,
+			"median_fps": 21.117986188837,
+			"median_primitives": 612663,
+			"median_process_ms": 69.755,
+			"orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+			"p95_frame_ms": 76.788,
+			"site": "main-road",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-79.0, 1.72, -3.300003)",
+			"file": "main-road-close-before.png",
+			"median_draw_calls": 1727,
+			"median_fps": 22.5917223929152,
+			"median_primitives": 599117,
+			"median_process_ms": 46.381,
+			"orientation": "[X: (-0.391141, 0.0, 0.920331), Y: (0.342055, 0.928367, 0.145374), Z: (-0.854404, 0.371666, -0.363122)]",
+			"p95_frame_ms": 51.037,
+			"site": "main-road-close",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-74.0, 1.739531, -82.0)",
+			"file": "garden-path-before.png",
+			"median_draw_calls": 2074,
+			"median_fps": 11.9883952334141,
+			"median_primitives": 2460747,
+			"median_process_ms": 66.765,
+			"orientation": "[X: (0.980581, 0.0, -0.196116), Y: (-0.110553, 0.825971, -0.552765), Z: (0.161986, 0.563712, 0.809931)]",
+			"p95_frame_ms": 105.323,
+			"site": "garden-path",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-76.0, 1.743047, -81.0)",
+			"file": "courtyard-before.png",
+			"median_draw_calls": 2891,
+			"median_fps": 10.4179689127808,
+			"median_primitives": 2105075,
+			"median_process_ms": 63.942,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 113.544,
+			"site": "courtyard",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-80.0, 1.750664, -2.0)",
+			"file": "main-road-surface-after.png",
+			"median_draw_calls": 1810,
+			"median_fps": 27.1657928336639,
+			"median_primitives": 634731,
+			"median_process_ms": 53.605,
+			"orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+			"p95_frame_ms": 39.667,
+			"site": "main-road",
+			"variant": "surface-after"
+		},
+		{
+			"camera_position": "(-79.0, 1.733672, -3.300003)",
+			"file": "main-road-close-surface-after.png",
+			"median_draw_calls": 1733,
+			"median_fps": 25.7181801815704,
+			"median_primitives": 623081,
+			"median_process_ms": 39.628,
+			"orientation": "[X: (-0.391141, 0.0, 0.920331), Y: (0.342055, 0.928367, 0.145374), Z: (-0.854404, 0.371666, -0.363122)]",
+			"p95_frame_ms": 47.251,
+			"site": "main-road-close",
+			"variant": "surface-after"
+		},
+		{
+			"camera_position": "(-74.0, 1.739531, -82.0)",
+			"file": "garden-path-surface-after.png",
+			"median_draw_calls": 2074,
+			"median_fps": 8.02748611244903,
+			"median_primitives": 2460745,
+			"median_process_ms": 95.889,
+			"orientation": "[X: (0.980581, 0.0, -0.196116), Y: (-0.110553, 0.825971, -0.552765), Z: (0.161986, 0.563712, 0.809931)]",
+			"p95_frame_ms": 140.055,
+			"site": "garden-path",
+			"variant": "surface-after"
+		},
+		{
+			"camera_position": "(-76.0, 1.743047, -81.0)",
+			"file": "courtyard-surface-after.png",
+			"median_draw_calls": 2891,
+			"median_fps": 7.67807372486391,
+			"median_primitives": 2105073,
+			"median_process_ms": 95.687,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 158.821,
+			"site": "courtyard",
+			"variant": "surface-after"
+		},
+		{
+			"camera_position": "(-74.0, 1.739531, -82.0)",
+			"file": "garden-path-plant-batch-after.png",
+			"median_draw_calls": 2066,
+			"median_fps": 7.6542132616899,
+			"median_primitives": 2454754,
+			"median_process_ms": 101.769,
+			"orientation": "[X: (0.980581, 0.0, -0.196116), Y: (-0.110553, 0.825971, -0.552765), Z: (0.161986, 0.563712, 0.809931)]",
+			"p95_frame_ms": 153.175,
+			"site": "garden-path",
+			"variant": "plant-batch-after"
+		},
+		{
+			"camera_position": "(-76.0, 1.743047, -81.0)",
+			"file": "courtyard-plant-batch-after.png",
+			"median_draw_calls": 2884,
+			"median_fps": 8.49256900212314,
+			"median_primitives": 2100086,
+			"median_process_ms": 81.674,
+			"orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+			"p95_frame_ms": 135.63,
+			"site": "courtyard",
+			"variant": "plant-batch-after"
+		}
+	]
+}
