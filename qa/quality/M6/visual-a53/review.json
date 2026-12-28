@@ -1,0 +1,272 @@
+{
+  "technical": "PASS actual 18 matched native screenshots; exact static groups retain source triangles and reduce draw calls. Not approved for runtime integration yet.",
+  "static_batches": [
+    {
+      "root": "Measured shell",
+      "stats": {
+        "merged_surfaces": 67,
+        "merged_triangles": 160832,
+        "original_mesh_instances": 436,
+        "original_surfaces": 436,
+        "original_triangles": 160832,
+        "unbatched_rejected": 26
+      }
+    },
+    {
+      "root": "Functionally arranged furniture",
+      "stats": {
+        "merged_surfaces": 123,
+        "merged_triangles": 521575,
+        "original_mesh_instances": 417,
+        "original_surfaces": 434,
+        "original_triangles": 521575,
+        "unbatched_rejected": 10
+      }
+    },
+    {
+      "root": "Roof _ terrace",
+      "stats": {
+        "merged_surfaces": 27,
+        "merged_triangles": 19106,
+        "original_mesh_instances": 78,
+        "original_surfaces": 78,
+        "original_triangles": 19106,
+        "unbatched_rejected": 4
+      }
+    },
+    {
+      "root": "Canonical private courtyard",
+      "stats": {
+        "merged_surfaces": 102,
+        "merged_triangles": 411336,
+        "original_mesh_instances": 139,
+        "original_surfaces": 139,
+        "original_triangles": 411336,
+        "unbatched_rejected": 1
+      }
+    }
+  ],
+  "native_samples": [
+    {
+      "camera_position": "(-76.0, 1.720136, -81.0)",
+      "file": "courtyard-before.png",
+      "median_draw_calls": 2572,
+      "median_fps": 26.9810862585328,
+      "median_primitives": 1247924,
+      "median_process_ms": 39.373,
+      "orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+      "p95_frame_ms": 47.123,
+      "site": "courtyard",
+      "variant": "before"
+    },
+    {
+      "camera_position": "(-76.9, 1.718437, -77.0)",
+      "file": "porch-lawn-before.png",
+      "median_draw_calls": 3105,
+      "median_fps": 19.3046466284435,
+      "median_primitives": 2021187,
+      "median_process_ms": 144.325,
+      "orientation": "[X: (0.862525, 0.0, 0.506015), Y: (0.079314, 0.987639, -0.135195), Z: (-0.49976, 0.156743, 0.851864)]",
+      "p95_frame_ms": 62.677,
+      "site": "porch-lawn",
+      "variant": "before"
+    },
+    {
+      "camera_position": "(-74.15, 1.83959, -93.1)",
+      "file": "living-room-before.png",
+      "median_draw_calls": 2233,
+      "median_fps": 23.1032252102394,
+      "median_primitives": 1037502,
+      "median_process_ms": 38.848,
+      "orientation": "[X: (-0.59701, 0.0, -0.802234), Y: (-0.205443, 0.966653, 0.152888), Z: (0.775482, 0.256089, -0.577102)]",
+      "p95_frame_ms": 49.961,
+      "site": "living-room",
+      "variant": "before"
+    },
+    {
+      "camera_position": "(-80.0, 1.718346, -2.0)",
+      "file": "crop-lane-before.png",
+      "median_draw_calls": 1826,
+      "median_fps": 25.9336099585062,
+      "median_primitives": 634170,
+      "median_process_ms": 34.751,
+      "orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+      "p95_frame_ms": 43.609,
+      "site": "crop-lane",
+      "variant": "before"
+    },
+    {
+      "camera_position": "(96.0, 1.720391, 88.60001)",
+      "file": "animal-pond-before.png",
+      "median_draw_calls": 3367,
+      "median_fps": 18.4263865855906,
+      "median_primitives": 1294835,
+      "median_process_ms": 52.465,
+      "orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.980799, -0.195019), Z: (0.0, 0.195019, 0.980799)]",
+      "p95_frame_ms": 57.913,
+      "site": "animal-pond",
+      "variant": "before"
+    },
+    {
+      "camera_position": "(-64.0, 1.720391, -64.0)",
+      "file": "garage-before.png",
+      "median_draw_calls": 4306,
+      "median_fps": 20.5246090061984,
+      "median_primitives": 1546528,
+      "median_process_ms": 51.877,
+      "orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.996815, -0.079745), Z: (0.0, 0.079745, 0.996815)]",
+      "p95_frame_ms": 54.614,
+      "site": "garage",
+      "variant": "before"
+    },
+    {
+      "camera_position": "(-76.0, 1.719219, -81.0)",
+      "file": "courtyard-batch-only.png",
+      "median_draw_calls": 1471,
+      "median_fps": 27.2182906913446,
+      "median_primitives": 1373728,
+      "median_process_ms": 45.609,
+      "orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+      "p95_frame_ms": 43.508,
+      "site": "courtyard",
+      "variant": "batch-only"
+    },
+    {
+      "camera_position": "(-76.9, 1.718437, -77.0)",
+      "file": "porch-lawn-batch-only.png",
+      "median_draw_calls": 1759,
+      "median_fps": 24.0731824747232,
+      "median_primitives": 2171113,
+      "median_process_ms": 47.084,
+      "orientation": "[X: (0.862525, 0.0, 0.506015), Y: (0.079314, 0.987639, -0.135195), Z: (-0.49976, 0.156743, 0.851864)]",
+      "p95_frame_ms": 48.791,
+      "site": "porch-lawn",
+      "variant": "batch-only"
+    },
+    {
+      "camera_position": "(-74.15, 1.83959, -93.1)",
+      "file": "living-room-batch-only.png",
+      "median_draw_calls": 2000,
+      "median_fps": 25.3222253171609,
+      "median_primitives": 1204199,
+      "median_process_ms": 40.722,
+      "orientation": "[X: (-0.59701, 0.0, -0.802234), Y: (-0.205443, 0.966653, 0.152888), Z: (0.775482, 0.256089, -0.577102)]",
+      "p95_frame_ms": 43.864,
+      "site": "living-room",
+      "variant": "batch-only"
+    },
+    {
+      "camera_position": "(-80.0, 1.718346, -2.0)",
+      "file": "crop-lane-batch-only.png",
+      "median_draw_calls": 1780,
+      "median_fps": 26.3227165043432,
+      "median_primitives": 989772,
+      "median_process_ms": 35.923,
+      "orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+      "p95_frame_ms": 42.506,
+      "site": "crop-lane",
+      "variant": "batch-only"
+    },
+    {
+      "camera_position": "(96.0, 1.720391, 88.60001)",
+      "file": "animal-pond-batch-only.png",
+      "median_draw_calls": 2599,
+      "median_fps": 24.2365487154629,
+      "median_primitives": 1993391,
+      "median_process_ms": 45.796,
+      "orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.980799, -0.195019), Z: (0.0, 0.195019, 0.980799)]",
+      "p95_frame_ms": 49.598,
+      "site": "animal-pond",
+      "variant": "batch-only"
+    },
+    {
+      "camera_position": "(-64.0, 1.720391, -64.0)",
+      "file": "garage-batch-only.png",
+      "median_draw_calls": 3255,
+      "median_fps": 29.5534474096403,
+      "median_primitives": 1809588,
+      "median_process_ms": 38.572,
+      "orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.996815, -0.079745), Z: (0.0, 0.079745, 0.996815)]",
+      "p95_frame_ms": 41.248,
+      "site": "garage",
+      "variant": "batch-only"
+    },
+    {
+      "camera_position": "(-76.0, 1.719219, -81.0)",
+      "file": "courtyard-visual-after.png",
+      "median_draw_calls": 1495,
+      "median_fps": 23.1427910205971,
+      "median_primitives": 1395530,
+      "median_process_ms": 60.839,
+      "orientation": "[X: (0.928477, 0.0, 0.371391), Y: (0.01057, 0.999595, -0.026426), Z: (-0.37124, 0.028462, 0.928101)]",
+      "p95_frame_ms": 55.214,
+      "site": "courtyard",
+      "variant": "visual-after"
+    },
+    {
+      "camera_position": "(-76.9, 1.718437, -77.0)",
+      "file": "porch-lawn-visual-after.png",
+      "median_draw_calls": 1775,
+      "median_fps": 20.3906855348477,
+      "median_primitives": 2223210,
+      "median_process_ms": 59.607,
+      "orientation": "[X: (0.862525, 0.0, 0.506015), Y: (0.079314, 0.987639, -0.135195), Z: (-0.49976, 0.156743, 0.851864)]",
+      "p95_frame_ms": 63.498,
+      "site": "porch-lawn",
+      "variant": "visual-after"
+    },
+    {
+      "camera_position": "(-74.15, 1.83959, -93.1)",
+      "file": "living-room-visual-after.png",
+      "median_draw_calls": 2013,
+      "median_fps": 29.2954445583712,
+      "median_primitives": 1248741,
+      "median_process_ms": 49.926,
+      "orientation": "[X: (-0.59701, 0.0, -0.802234), Y: (-0.205443, 0.966653, 0.152888), Z: (0.775482, 0.256089, -0.577102)]",
+      "p95_frame_ms": 44.93,
+      "site": "living-room",
+      "variant": "visual-after"
+    },
+    {
+      "camera_position": "(-80.0, 1.718346, -2.0)",
+      "file": "crop-lane-visual-after.png",
+      "median_draw_calls": 1785,
+      "median_fps": 29.194523107465,
+      "median_primitives": 994442,
+      "median_process_ms": 35.996,
+      "orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+      "p95_frame_ms": 43.329,
+      "site": "crop-lane",
+      "variant": "visual-after"
+    },
+    {
+      "camera_position": "(96.0, 1.720391, 88.60001)",
+      "file": "animal-pond-visual-after.png",
+      "median_draw_calls": 2595,
+      "median_fps": 19.8530871550526,
+      "median_primitives": 1994831,
+      "median_process_ms": 50.451,
+      "orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.980799, -0.195019), Z: (0.0, 0.195019, 0.980799)]",
+      "p95_frame_ms": 54.3,
+      "site": "animal-pond",
+      "variant": "visual-after"
+    },
+    {
+      "camera_position": "(-64.0, 1.720391, -64.0)",
+      "file": "garage-visual-after.png",
+      "median_draw_calls": 3599,
+      "median_fps": 25.7805047822836,
+      "median_primitives": 1982063,
+      "median_process_ms": 43.508,
+      "orientation": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.996815, -0.079745), Z: (0.0, 0.079745, 0.996815)]",
+      "p95_frame_ms": 45.914,
+      "site": "garage",
+      "variant": "visual-after"
+    }
+  ],
+  "visual_gate": "FAIL",
+  "performance_gate": "FAIL",
+  "rejection": "AA sharpness visibly improves edges, but first grass retone overly dark/black speckles, distant terrain oversaturated; haze blend creates blue horizon artifact. Garden merge changed stepping-stone shading and group bounding boxes increased rendered primitives. Reject visual shader combination and garden batch. House shell/interior batching is promising and needs fine spatial groups with source-door verification.",
+  "next": "A54 use actual pure-sky licensed HDRI instead of fake forest horizon, original higher fidelity physical grass geometry with separate lab, furniture/source detail; graphics-first, no new gameplay.",
+  "physical_android": false
+}
