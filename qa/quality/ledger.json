@@ -1397,7 +1397,7 @@
     "eco_p95_frame_ms_max": 40,
     "user_acceptance_required_for_release": true
   },
-  "last_checkpoint": "A95R2 release artifacts successful CI 52235080762, delivered; A97 native live aerial map actual 5 positions + independent headless menu New/Save/Continue PASS. A97 build candidate; stable A86 assets and compact HUD preserve. S0 10x clock and S4 deterministic goods ledger actual Godot headless PASS isolated only. S1 historical ERA5 data 43848 rows and standalone GDScript PASS cloud; no game integration yet. M1 visual FAIL.",
+  "last_checkpoint": "A97 live aerial map signed APK/Windows CI delivered. A98 exact integrated actual native+cloud menu/1:10 clock/calendar/historical ERA5/map/Pause/Save/Continue PASS; build candidate, physical Android unverified. S2 actual Godot crop 11 profiles and plot-day/harvest conservation test passed isolated; S3 PlayerNeeds actual Windows/Linux PASS13; S4 goods transfer/reserve/sale/craft/consume actual PASS14 and kitchen station independent headless pass. Not integrated into A98. M1 visual FAIL.",
   "simulation_extension": {
     "roadmap": "SIMULATION-ROADMAP.md",
     "status": "PLANNED_AND_IN_PROGRESS",
@@ -1407,27 +1407,27 @@
       {
         "id": "S0",
         "name": "Clock and calendar",
-        "status": "ISOLATED_NATIVE_HEADLESS_PASS"
+        "status": "A98_WORLD_NATIVE_AND_CLOUD_PASS_PENDING_BUILD"
       },
       {
         "id": "S1",
         "name": "Historical Kalbar weather/wind",
-        "status": "ISOLATED_CLOUD_HEADLESS_PASS"
+        "status": "A98_HISTORICAL_ERA5_WORLD_PASS_PENDING_BUILD"
       },
       {
         "id": "S2",
         "name": "Real crop growth and manual/machine harvest",
-        "status": "PYTHON_REFERENCE_PASS_GODOT_PORT_PENDING"
+        "status": "ISOLATED_GODOT_HEADLESS_PASS"
       },
       {
         "id": "S3",
         "name": "Player needs and eat/shower/sleep",
-        "status": "ISOLATED_NATIVE_HEADLESS_PASS"
+        "status": "ISOLATED_GODOT_WINDOWS_LINUX_PASS"
       },
       {
         "id": "S4",
         "name": "Storage, cooking/bakery and buy/sell Shop",
-        "status": "ISOLATED_GOODS_LEDGER_HEADLESS_PASS"
+        "status": "ISOLATED_LEDGER_AND_STATION_HEADLESS_PASS"
       },
       {
         "id": "S5",
@@ -1442,7 +1442,7 @@
       {
         "id": "S7",
         "name": "Live aerial map, calendar, minimal HUD",
-        "status": "A97_MAP_ACTUAL_NATIVE_AND_HEADLESS_PASS_PENDING_BUILD"
+        "status": "A97_MAP_RELEASE_A98_CALENDAR_ACTUAL_PASS"
       }
     ]
   }

@@ -1,0 +1,263 @@
+{
+	"cases": [
+		{
+			"actual_game_ms": 600000,
+			"case": "actual common S0 clock ratio, receipt replay and pause",
+			"game_minutes_per_real_sec": 0.166666666666667,
+			"real_sec_per_game_day": 8640
+		},
+		{
+			"case": "8h continuous vs 480 one-min steps",
+			"stats": {
+				"absolute_game_minute": 480.0,
+				"active_action": {},
+				"fatigue": 49.0,
+				"hunger": 66.0,
+				"hygiene": 80.6,
+				"nutrition_consumed": {
+					"carb_g": 0.0,
+					"fat_g": 0.0,
+					"kcal": 0.0,
+					"protein_g": 0.0
+				},
+				"raw_stamina_charge": 100.0,
+				"satiety_kcal_equivalent": 476.0,
+				"sprint_speed_multiplier": 0.97327,
+				"stamina": 94.06,
+				"stamina_capacity": 94.06,
+				"walk_speed_multiplier": 0.999
+			}
+		},
+		{
+			"case": "distinct stamina vs long fatigue",
+			"rest": {
+				"absolute_game_minute": 610.0,
+				"active_action": {},
+				"fatigue": 6.16666666666667,
+				"hunger": 23.6428571428571,
+				"hygiene": 94.3833333333333,
+				"nutrition_consumed": {
+					"carb_g": 0.0,
+					"fat_g": 0.0,
+					"kcal": 0.0,
+					"protein_g": 0.0
+				},
+				"raw_stamina_charge": 100.0,
+				"satiety_kcal_equivalent": 1069.0,
+				"sprint_speed_multiplier": 1.0,
+				"stamina": 100.0,
+				"stamina_capacity": 100.0,
+				"walk_speed_multiplier": 1.0
+			},
+			"run": {
+				"absolute_game_minute": 605.0,
+				"active_action": {},
+				"fatigue": 5.79166666666667,
+				"hunger": 23.2142857142857,
+				"hygiene": 94.5,
+				"nutrition_consumed": {
+					"carb_g": 0.0,
+					"fat_g": 0.0,
+					"kcal": 0.0,
+					"protein_g": 0.0
+				},
+				"raw_stamina_charge": 45.0,
+				"satiety_kcal_equivalent": 1075.0,
+				"sprint_speed_multiplier": 0.7525,
+				"stamina": 45.0,
+				"stamina_capacity": 100.0,
+				"walk_speed_multiplier": 1.0
+			}
+		},
+		{
+			"case": "actual ingredient reserve and nutrition once",
+			"recipe": {
+				"carb_g": 62.1,
+				"fat_g": 19.25,
+				"kcal": 505.72,
+				"protein_g": 18.984
+			},
+			"remaining_food_g": {
+				"cabbage_edible_g": 420,
+				"canola_oil_g": 92,
+				"chicken_roasted_g": 700,
+				"egg_boiled_g": 500,
+				"milk_whole_g": 1000,
+				"rice_cooked_g": 800,
+				"sweet_potato_baked_g": 600
+			},
+			"stats": {
+				"absolute_game_minute": 368.0,
+				"active_action": {},
+				"fatigue": 47.6,
+				"hunger": 52.42,
+				"hygiene": 72.6133333333333,
+				"nutrition_consumed": {
+					"carb_g": 62.1,
+					"fat_g": 19.25,
+					"kcal": 505.72,
+					"protein_g": 18.984
+				},
+				"raw_stamina_charge": 100.0,
+				"satiety_kcal_equivalent": 666.12,
+				"sprint_speed_multiplier": 0.9851077,
+				"stamina": 96.6906,
+				"stamina_capacity": 96.6906,
+				"walk_speed_multiplier": 1.0
+			}
+		},
+		{
+			"case": "cancel uneaten food exact refund",
+			"food_g": {
+				"cabbage_edible_g": 420,
+				"canola_oil_g": 92,
+				"chicken_roasted_g": 700,
+				"egg_boiled_g": 500,
+				"milk_whole_g": 1000,
+				"rice_cooked_g": 800,
+				"sweet_potato_baked_g": 600
+			}
+		},
+		{
+			"actual_water_used_l": 21.0,
+			"case": "partial shower exact usage and refund",
+			"hygiene_after": 79.0,
+			"water_left_ml": 79000
+		},
+		{
+			"case": "invalid resource/station/reach/occupancy rejected atomically"
+		},
+		{
+			"actual_calendar": {
+				"day": 2,
+				"game_seconds": 86400,
+				"hour": 6,
+				"minute": 30,
+				"month": 1,
+				"second": 0,
+				"timezone": "WIB (UTC+7)",
+				"weekday": 6,
+				"year": 2027
+			},
+			"actual_days_crossed": 1,
+			"after": {
+				"absolute_game_minute": 1440.0,
+				"active_action": {},
+				"fatigue": 0.0,
+				"hunger": 100.0,
+				"hygiene": 60.6,
+				"nutrition_consumed": {
+					"carb_g": 0.0,
+					"fat_g": 0.0,
+					"kcal": 0.0,
+					"protein_g": 0.0
+				},
+				"raw_stamina_charge": 100.0,
+				"satiety_kcal_equivalent": 0.0,
+				"sprint_speed_multiplier": 0.96175,
+				"stamina": 91.5,
+				"stamina_capacity": 91.5,
+				"walk_speed_multiplier": 0.965
+			},
+			"before": {
+				"absolute_game_minute": 960.0,
+				"active_action": {},
+				"fatigue": 93.0,
+				"hunger": 100.0,
+				"hygiene": 66.2,
+				"nutrition_consumed": {
+					"carb_g": 0.0,
+					"fat_g": 0.0,
+					"kcal": 0.0,
+					"protein_g": 0.0
+				},
+				"raw_stamina_charge": 100.0,
+				"satiety_kcal_equivalent": 0.0,
+				"sprint_speed_multiplier": 0.90172,
+				"stamina": 78.16,
+				"stamina_capacity": 78.16,
+				"walk_speed_multiplier": 0.908
+			},
+			"case": "8h sleep uses shared elapsed clock across midnight",
+			"sentinel_world_elapsed_game_minutes": 480.0
+		},
+		{
+			"case": "pause and backward clock rejection",
+			"clock": 1440.0
+		},
+		{
+			"case": "mid-action validated atomic JSON roundtrip no duplicate debit",
+			"stats": {
+				"absolute_game_minute": 1446.0,
+				"active_action": {},
+				"fatigue": 19.55,
+				"hunger": 44.1285714285714,
+				"hygiene": 100.0,
+				"nutrition_consumed": {
+					"carb_g": 0.0,
+					"fat_g": 0.0,
+					"kcal": 0.0,
+					"protein_g": 0.0
+				},
+				"raw_stamina_charge": 72.0,
+				"satiety_kcal_equivalent": 782.2,
+				"sprint_speed_multiplier": 0.874,
+				"stamina": 72.0,
+				"stamina_capacity": 100.0,
+				"walk_speed_multiplier": 1.0
+			},
+			"water_left_ml": 58000.0
+		},
+		{
+			"case": "station outage refunds unused water and common time continues",
+			"clock": 4.0,
+			"water_left_ml": 86000
+		},
+		{
+			"case": "nonlethal bounds after simulated neglect",
+			"stats": {
+				"absolute_game_minute": 10080.0,
+				"active_action": {},
+				"fatigue": 100.0,
+				"hunger": 100.0,
+				"hygiene": 0.0,
+				"nutrition_consumed": {
+					"carb_g": 0.0,
+					"fat_g": 0.0,
+					"kcal": 0.0,
+					"protein_g": 0.0
+				},
+				"raw_stamina_charge": 0.0,
+				"satiety_kcal_equivalent": 0.0,
+				"sprint_speed_multiplier": 0.55,
+				"stamina": 0.0,
+				"stamina_capacity": 76.55,
+				"walk_speed_multiplier": 0.8975
+			}
+		},
+		{
+			"case": "action boundary and elapsed chunking across day",
+			"stats": {
+				"absolute_game_minute": 1460.0,
+				"active_action": {},
+				"fatigue": 7.91,
+				"hunger": 3.27380952380952,
+				"hygiene": 93.8233333333333,
+				"nutrition_consumed": {
+					"carb_g": 62.1,
+					"fat_g": 19.25,
+					"kcal": 505.72,
+					"protein_g": 18.984
+				},
+				"raw_stamina_charge": 100.0,
+				"satiety_kcal_equivalent": 1354.16666666667,
+				"sprint_speed_multiplier": 1.0,
+				"stamina": 100.0,
+				"stamina_capacity": 100.0,
+				"walk_speed_multiplier": 1.0
+			}
+		}
+	],
+	"production_world_integrated": false,
+	"pure_module_only": true
+}

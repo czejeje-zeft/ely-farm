@@ -1,0 +1,46 @@
+{
+  "native/sim_historical_climate_s1.gd": {
+    "bytes": 7159,
+    "sha256": "1efc946ac54597da691a083e9b35644586e05e5054bb32095fbf7679e6d1904f"
+  },
+  "native/sim_historical_climate_s1_qa.gd": {
+    "bytes": 3501,
+    "sha256": "3909394bd05932ce4cdbe741dfff4f51bb69f86ff2e04e54a5e1870c7505acd0"
+  },
+  "native/assets/climate-s1/contract-qa.json": {
+    "bytes": 3872,
+    "sha256": "e28ab56a72a256b2b5be21b8c7655492cf4e9e3f0219927645cc27450e3df042"
+  },
+  "native/assets/climate-s1/era5-rasau-jaya-2020-2024.le18": {
+    "bytes": 789264,
+    "sha256": "670729451f343a3de9d0e951ddc36d3ae06508ce60818d73650621f36bee6e70"
+  },
+  "native/assets/climate-s1/era5-rasau-jaya-2025-guard.json": {
+    "bytes": 2069,
+    "sha256": "98b8a0b92e21f88d13295377ce6ea7ef4df0dacbdc8c095c09e97abc382c4730"
+  },
+  "native/assets/climate-s1/era5-weather-schema.json": {
+    "bytes": 6971,
+    "sha256": "a9bafc184b0169cf40b56d1855e75aa0c21df3e3712404134fc88c4d2b981cce"
+  },
+  "native/assets/climate-s1/ATTRIBUTION.txt": {
+    "bytes": 4268,
+    "sha256": "f0dc5430c1184e1998489af60446a5f43a82a9541b0fc604687ddabca084f91f"
+  },
+  "INTEGRATION-CONTRACT.txt": {
+    "bytes": 2886,
+    "sha256": "c03e49ae246b9b68ba36c98cf26c89b295d858d5229a27ba56dc50ebb8aa68fa"
+  },
+  "climate_replay_reference.py": {
+    "bytes": 6171,
+    "sha256": "c8fe0db7dc28b650db7bb3b029d1ddfcf4d4483f58f60c6897347e267bc5803c"
+  },
+  "qa/s1-headless.log": {
+    "bytes": 160,
+    "sha256": "72f6690311105a4d659dc149b8740bfd8647f006fe048b3a714454c7944e82ff"
+  },
+  "qa/climate-s1-qa.json": {
+    "bytes": 4690,
+    "sha256": "8d359039e149e9d43068b2e55d18279f6fa964f45f95cada60838a5bd495f987"
+  }
+}

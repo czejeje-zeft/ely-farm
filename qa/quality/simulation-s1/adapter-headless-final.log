@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+S1_ADAPTER_CLOCK_WEATHER_ACTUAL_PASS { "real_minutes_60s": 10, "paused_zero": true, "sleep_hours": 8, "calendar": "Jumat, 01 Jan 2027 | 18:10 WIB", "history_source_year": 2023, "rain_mm": 0.1, "visual_wetness_duplicate_rejected": true, "save_roundtrip": true }

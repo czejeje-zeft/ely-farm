@@ -1,0 +1,30 @@
+{
+  "status": "Godot 4.8 Windows pure headless PASS13 exit0, no full-world integration",
+  "files": [
+    {
+      "path": "native/player_needs_state.gd",
+      "bytes": 16795,
+      "sha256": "5d0f9acbe5c0d921f808eb4bb45a4fde01399aff53f4b94b27c4e7df9699a5d7"
+    },
+    {
+      "path": "native/player_needs_qa.gd",
+      "bytes": 11372,
+      "sha256": "1160b7de2c14d4cb35ac67d93192fbb09971864340f1f6ee6493cda0e9858805"
+    },
+    {
+      "path": "PLAYER-NEEDS-CONTRACT.md",
+      "bytes": 7536,
+      "sha256": "5753734cc76847d4c0bcce912259eeadfeba54388413d357014ff443d5abdbf0"
+    },
+    {
+      "path": "native/sim_world_clock_s0.gd",
+      "bytes": 4089,
+      "sha256": "276d5ff9a3757a9a78e9c808b77cea786c91addfe5ab95179277db9bde8e0963"
+    }
+  ],
+  "qa": "qa/quality/life-sim/player-needs/deterministic-needs.json",
+  "qa_sha256": "81e358f2e8028d1bddfe22528f2a4a34a7e52500e01125ec99346a55f5b06d62",
+  "log": "qa/quality/life-sim-player-needs-windows.txt",
+  "case_count": 13,
+  "production_integration_required": "one shared S0 clock receipt, canonical actual farm stock/water transaction adapter, actual reachable stations/animation/door/UI and atomic save; no independent duplicate ledger or time advance"
+}

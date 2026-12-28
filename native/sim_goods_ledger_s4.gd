@@ -94,8 +94,54 @@ func _move(tx:String,kind:String,from:String,to:String,item:String,qty:int,new_c
  details.merge({"from":from,"to":to,"item_id":item,"qty_base":qty},true)
  return _commit(tx,kind,bank,new_cash,details)
 
+func _private_zone(zone:String)->bool:
+ return bool(zones.get(zone,{}).get("private_station",false))
 func transfer(tx:String,from:String,to:String,item:String,qty:int)->Dictionary:
+ if _private_zone(from) or _private_zone(to):return _fail("station reservation is not public stock")
  return _move(tx,"transfer",from,to,item,qty,cash_idr,{})
+
+func transfer_bundle(tx:String,from:String,to:String,quantities:Dictionary)->Dictionary:
+ # A station reservation is a real transfer into its dedicated storage zone.
+ # All ingredient movements or all refunds succeed together; no partial debit.
+ if _duplicate(tx):return _fail("duplicate transaction or empty id")
+ if not zones.has(from) or not zones.has(to) or from==to or quantities.is_empty():return _fail("invalid bundle")
+ var bank:Dictionary=lots.duplicate(true);var moved:Array=[];var n:int=0
+ var items:Array=quantities.keys();items.sort()
+ for item in items:
+  var raw:float=float(quantities[item])
+  if not is_finite(raw) or floor(raw)!=raw or not _valid_qty(int(raw)):return _fail("invalid bundle quantity")
+  var taken:=_take(bank,from,str(item),int(raw))
+  if not taken.ok:return taken
+  for b in taken.lots:
+   _add(bank,to,str(item),int(b.qty_base),int(b.created_game_s),str(b.source),tx+":"+str(n),int(b.quality))
+   n+=1;moved.append(b)
+ if not _fits(bank,to):return _fail("storage capacity")
+ return _commit(tx,"transfer_bundle",bank,cash_idr,{"from":from,"to":to,"quantities":quantities.duplicate(true),"batches":moved})
+
+func reserve_bundle(tx:String,from_zone:String,reserved_zone:String,items:Dictionary)->Dictionary:
+ if _private_zone(from_zone) or not _private_zone(reserved_zone):return _fail("invalid reservation zones")
+ return transfer_bundle(tx,from_zone,reserved_zone,items)
+func release_bundle(tx:String,reserved_zone:String,to_zone:String,items:Dictionary)->Dictionary:
+ if not _private_zone(reserved_zone) or _private_zone(to_zone):return _fail("invalid reservation refund zones")
+ return transfer_bundle(tx,reserved_zone,to_zone,items)
+func consume_bundle(tx:String,reserved_zone:String,items:Dictionary,reason:String)->Dictionary:
+ if _duplicate(tx):return _fail("duplicate transaction or empty id")
+ if not _private_zone(reserved_zone) or items.is_empty() or reason.is_empty():return _fail("invalid reserved meal")
+ var bank:Dictionary=lots.duplicate(true);var consumed:Array=[];var keys:Array=items.keys();keys.sort()
+ for item in keys:
+  var raw:float=float(items[item])
+  if not is_finite(raw) or floor(raw)!=raw or not _valid_qty(int(raw)):return _fail("invalid bundle quantity")
+  var taken:=_take(bank,reserved_zone,str(item),int(raw))
+  if not taken.ok:return taken
+  consumed.append_array(taken.lots)
+ return _commit(tx,"consume_bundle",bank,cash_idr,{"zone":reserved_zone,"quantities":items.duplicate(true),"reason":reason,"batches":consumed})
+
+func snapshot(include_private:bool=false)->Dictionary:
+ # Public inventory cannot expose station-reserved lots as saleable stock.
+ var totals:Dictionary={}
+ for zone in zones:
+  if include_private or not _private_zone(zone):totals[zone]=stats(zone)
+ return {"cash_idr":cash_idr,"zones":totals,"catalog":catalog.duplicate(true),"revision":transactions.size()}
 
 @warning_ignore("integer_division")
 func _unit_money(price:int,qty:int,basis:int,up:bool)->int:
@@ -104,11 +150,13 @@ func _unit_money(price:int,qty:int,basis:int,up:bool)->int:
  return (numerator+basis-1)/basis if up else numerator/basis
 
 func buy(tx:String,shop_zone:String,destination:String,item:String,qty:int)->Dictionary:
+ if _private_zone(shop_zone) or _private_zone(destination):return _fail("station reservation is not public stock")
  if not catalog.has(item) or not _valid_qty(qty):return _fail("invalid buy item or quantity")
  var d:Dictionary=catalog[item];var cost:int=_unit_money(int(d.buy_idr),qty,int(d.price_basis),true)
  return _move(tx,"buy",shop_zone,destination,item,qty,cash_idr-cost,{"price_basis":int(d.price_basis),"buy_idr":int(d.buy_idr),"total_idr":cost})
 
 func sell(tx:String,from:String,shop_zone:String,item:String,qty:int)->Dictionary:
+ if _private_zone(from) or _private_zone(shop_zone):return _fail("station reservation is not public stock")
  if not catalog.has(item) or not _valid_qty(qty):return _fail("invalid sell item or quantity")
  var d:Dictionary=catalog[item];var income:int=_unit_money(int(d.sell_idr),qty,int(d.price_basis),false)
  return _move(tx,"sell",from,shop_zone,item,qty,cash_idr+income,{"price_basis":int(d.price_basis),"sell_idr":int(d.sell_idr),"total_idr":income})

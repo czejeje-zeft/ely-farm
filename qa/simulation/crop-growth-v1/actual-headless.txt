@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+S2_CROP_ACTUAL_HEADLESS_PASS { "source_profiles": 11, "processed_daily_updates": 1560, "S0_real_ms": 86400000, "S0_sleep_days": 120, "mass_dry_g": 951717, "market_wet_g": 609099, "sale_idr": 8000, "water_nutrient_balances": true, "duplicate_receipt_rejected": true, "save_roundtrip": true, "all_profile_harvested": true }

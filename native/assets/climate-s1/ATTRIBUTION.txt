@@ -1,0 +1,27 @@
+ELY FARM historical weather candidate, generated Dec 28 2026
+==========================================================
+Data is an actual ECMWF ERA5 reanalysis archive, served by Open-Meteo, 2020–2024 inclusive, hourly, with no missing records. No direct weather station observation or site microclimate claim. Representative public Rasau Jaya regional point (-0.25,109.37), returned grid (-0.25,109.25), not personal location. Source records unchanged; binary packing is exact decimal preservation only.
+Sources:
+https://open-meteo.com/en/docs/historical-weather-api
+https://open-meteo.com/en/terms
+https://open-meteo.com/en/pricing
+https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=download
+DOI 10.24381/cds.adbb2d47
+Data credit: "Contains modified Copernicus Climate Change Service information (2020–2024), ECMWF ERA5 reanalysis, delivered by Open-Meteo under CC BY 4.0; packed by ELY Farm. Neither ECMWF nor the European Commission is responsible for any use of the data."
+https://creativecommons.org/licenses/by/4.0/
+Open-Meteo free API is only for non-commercial access. Provider's pricing FAQ permits CC BY 4.0 data distribution incl commercial reuse with attribution; do not use free service for commercial operation. Offline bundle avoids API requests in game. For a commercial fetch workflow, use appropriately authorized source/CDS access or service.
+BMKG Data Online has 2-year limited account portal and hourly requests require separate PTSP; no station data was obtained or claimed.
+https://dataonline.bmkg.go.id/dataonline-home
+https://dataonline.bmkg.go.id/faq/3
+https://kalbar.bmkg.go.id/ptsp/
+Regional normal comparison only, BMKG 1991–2020 Kubu Raya district mean monthly rain mm Jan-Dec: 302,215,254,278,256,209,181,159,189,310,348,344; annual 3045. Official PDF table page 80 (viewer indexed #page=107):
+https://iklim.bmkg.go.id/bmkgadmin/storage/buletin/20220511_BukuNormal_Lengkap_FormatBuku.pdf#page=107
+ERA5 archive is substantially wetter vs district normal; the periods/geography differ; no invented correction or proven calibration. September dry spell variation and Oct-Dec wetter season retained. No snow or four temperate seasons.
+Integration recommendation:
+- 1 real second = 10 game seconds. A game hour takes 360 real seconds, day takes 8640 real seconds (2h24m). Store local UTC+7 calendar date and seconds since midnight (including fraction) with save; pause stops advancement. Use actual Gregorian month lengths/leap years and local date rollover, no device clock dependence.
+- If starting simulation historical Jan 1 2020, map local whole hour to byte offset i*18. For other game years choose documented deterministic historical replay-year policy, preserving seasonal date and handling Feb29 explicitly; never claim replay is actual future weather. At source-end choose explicit repeat or designated recorded weather year rather than extrapolation.
+- Temp/RH/cloud/pressure/wind vector interpolate between hourly rows; wind bearing is SOURCE direction (north=0, east=90 clockwise). With x=east, z=south, TO wind=( -sin(theta)*speed, 0, cos(theta)*speed ). Interpolate vectors rather than degrees across 359/1 wrap; direction irrelevant in calm. Gust is preceding-hour maximum, not sustained wind, use bounded gust envelope as visual simulation only.
+- Rain is preceding-hour total mm, not a probability. The hour starting t uses rain in row t+1 (end-of-hour amount); source last hour cannot look ahead, mark recycled/unknown rather than silent fake zero. Rain accumulation across substeps should sum to this hourly amount. Solar shortwave W/m2 is preceding-hour mean; account for sun angle/occlusion in game visuals.
+- Rain particles/wet ground/wind movement/solar generation are driven from one state and time. Keep puddle/soil response explicitly game model, not actual agronomy. No weather-code thunder or lightning observation included; any lightning is procedural and label accordingly.
+- Raw precipitation and wind are spatial averages at about 25 km grid, so localized downpours/turbulence may differ. State the sources and scope in credits.
+Files: raw exact JSON, compact .le18 binary, JSON schema and tool to re-pack deterministically. No production integration or visual renderer QA.

@@ -1,0 +1,737 @@
+{
+  "schema": 1,
+  "time": "game days, not real days",
+  "profiles": [
+    {
+      "id": "rice_inpari32",
+      "label": "Inpari 32 HDB",
+      "timing_basis": "sow",
+      "mode": "single",
+      "first_day": 120,
+      "first_window": [
+        120,
+        120
+      ],
+      "phases": [
+        [
+          "germination",
+          6
+        ],
+        [
+          "nursery",
+          20
+        ],
+        [
+          "tillering",
+          55
+        ],
+        [
+          "panicle_and_flowering",
+          90
+        ],
+        [
+          "grain_fill",
+          115
+        ],
+        [
+          "harvest",
+          120
+        ]
+      ],
+      "reference_kg_ha": 6300,
+      "reference_moisture": 0.14,
+      "harvest_moisture": 0.23,
+      "residue_dm_per_product_dm": 1,
+      "system": "paddy",
+      "interval": null,
+      "picks": 0,
+      "seed_dm_fraction": 0.01,
+      "product": "rice_grain",
+      "residue": "rice_straw",
+      "propagation": "seed",
+      "source": "https://repository.pertanian.go.id/server/api/core/bitstreams/aa668628-4e26-494b-9263-04f0fb7f52d9/content#page=11",
+      "evidence": "120 HSS; mean 6.30 and potential 8.42 t/ha GKG; stage split informed by IRRI/PhilRice, otherwise calibration",
+      "kc": [
+        0.5,
+        1.1,
+        0.8
+      ],
+      "soil_water_target_fraction": 0.95,
+      "temperature_c": [
+        14,
+        27,
+        39
+      ],
+      "nutrient_kg_per_t_dm": [
+        18,
+        5,
+        18
+      ],
+      "residue_moisture": 0.65,
+      "harvest_method": [
+        "manual",
+        "combine"
+      ],
+      "reference_status": "Source-based reference with provisional field calibration; not local guarantee."
+    },
+    {
+      "id": "maize_lamuru",
+      "label": "Lamuru OPV",
+      "timing_basis": "direct_sow",
+      "mode": "single",
+      "first_day": 95,
+      "first_window": [
+        90,
+        95
+      ],
+      "phases": [
+        [
+          "germination",
+          7
+        ],
+        [
+          "establishment",
+          18
+        ],
+        [
+          "vegetative",
+          48
+        ],
+        [
+          "tassel_silk",
+          57
+        ],
+        [
+          "grain_fill",
+          84
+        ],
+        [
+          "maturity",
+          95
+        ]
+      ],
+      "reference_kg_ha": 5600,
+      "reference_moisture": 0.15,
+      "harvest_moisture": 0.25,
+      "residue_dm_per_product_dm": 1,
+      "system": "field",
+      "interval": null,
+      "picks": 0,
+      "seed_dm_fraction": 0.01,
+      "product": "maize_grain",
+      "residue": "maize_stover",
+      "propagation": "seed",
+      "source": "https://repository.pertanian.go.id/server/api/core/bitstreams/70737522-b5de-4fa5-896a-68145dd4a880/content#page=15",
+      "evidence": "Mean 5.6t/ha 95d PTT; release 90–95 days, 7.6 potential; phase boundaries provisional",
+      "kc": [
+        0.5,
+        1.1,
+        0.8
+      ],
+      "soil_water_target_fraction": 0.65,
+      "temperature_c": [
+        14,
+        27,
+        39
+      ],
+      "nutrient_kg_per_t_dm": [
+        18,
+        5,
+        18
+      ],
+      "residue_moisture": 0.65,
+      "harvest_method": [
+        "manual",
+        "combine"
+      ],
+      "reference_status": "Source-based reference with provisional field calibration; not local guarantee."
+    },
+    {
+      "id": "soy_anjasmoro",
+      "label": "Anjasmoro soybean",
+      "timing_basis": "direct_sow",
+      "mode": "single",
+      "first_day": 88,
+      "first_window": [
+        82,
+        93
+      ],
+      "phases": [
+        [
+          "germination",
+          7
+        ],
+        [
+          "vegetative",
+          35
+        ],
+        [
+          "flowering",
+          39
+        ],
+        [
+          "pod_fill",
+          78
+        ],
+        [
+          "maturity",
+          88
+        ]
+      ],
+      "reference_kg_ha": 2140,
+      "reference_moisture": 0.13,
+      "harvest_moisture": 0.18,
+      "residue_dm_per_product_dm": 0.8,
+      "system": "field",
+      "interval": null,
+      "picks": 0,
+      "seed_dm_fraction": 0.04,
+      "product": "soybean",
+      "residue": "soy_stover",
+      "propagation": "seed",
+      "source": "https://repository.pertanian.go.id/server/api/core/bitstreams/dcef522b-70f0-443f-b8bf-0b4720fc6ada/content#page=87",
+      "evidence": "Yield 2.03–2.25t/ha flowering 35–39d maturity 82–93d",
+      "kc": [
+        0.5,
+        1.1,
+        0.8
+      ],
+      "soil_water_target_fraction": 0.65,
+      "temperature_c": [
+        14,
+        27,
+        39
+      ],
+      "nutrient_kg_per_t_dm": [
+        8,
+        4,
+        12
+      ],
+      "residue_moisture": 0.65,
+      "harvest_method": [
+        "manual",
+        "combine"
+      ],
+      "reference_status": "Source-based reference with provisional field calibration; not local guarantee."
+    },
+    {
+      "id": "odot",
+      "label": "Dwarf elephant grass Odot",
+      "timing_basis": "cutting_plant",
+      "mode": "regrowth",
+      "first_day": 75,
+      "first_window": [
+        70,
+        80
+      ],
+      "phases": [
+        [
+          "rooting",
+          14
+        ],
+        [
+          "vegetative",
+          48
+        ],
+        [
+          "harvestable",
+          75
+        ]
+      ],
+      "reference_kg_ha": 16000,
+      "reference_moisture": 0.8,
+      "harvest_moisture": 0.8,
+      "residue_dm_per_product_dm": 0.1,
+      "system": "field",
+      "interval": 45,
+      "picks": 0,
+      "seed_dm_fraction": 0,
+      "product": "odot_fresh",
+      "residue": "odot_stubble",
+      "propagation": "cutting",
+      "source": "https://bptupdgmengatas.ditjenpkh.pertanian.go.id/artikel/rumput-gajah-odot/",
+      "evidence": "First 70–80d, dry cutting 40–50d; up to 200t fresh annually ceiling, 16t fresh/cut is calibration",
+      "kc": [
+        0.5,
+        1.1,
+        0.8
+      ],
+      "soil_water_target_fraction": 0.65,
+      "temperature_c": [
+        14,
+        27,
+        39
+      ],
+      "nutrient_kg_per_t_dm": [
+        18,
+        5,
+        18
+      ],
+      "residue_moisture": 0.78,
+      "harvest_method": [
+        "manual",
+        "mower"
+      ],
+      "reference_status": "Source-based reference with provisional field calibration; not local guarantee."
+    },
+    {
+      "id": "indigofera",
+      "label": "Indigofera zollingeriana",
+      "timing_basis": "sow",
+      "mode": "regrowth",
+      "first_day": 90,
+      "first_window": [
+        60,
+        90
+      ],
+      "phases": [
+        [
+          "germination",
+          12
+        ],
+        [
+          "establishment",
+          42
+        ],
+        [
+          "leaf_expansion",
+          75
+        ],
+        [
+          "harvestable",
+          90
+        ]
+      ],
+      "reference_kg_ha": 8000,
+      "reference_moisture": 0.75,
+      "harvest_moisture": 0.75,
+      "residue_dm_per_product_dm": 0.15,
+      "system": "field",
+      "interval": 60,
+      "picks": 0,
+      "seed_dm_fraction": 0,
+      "product": "indigofera_fresh",
+      "residue": "indigofera_stubble",
+      "propagation": "seed",
+      "source": "https://bptupdgmengatas.ditjenpkh.pertanian.go.id/artikel/indigofera/",
+      "evidence": "Leaf first cut reported ~60d, 60d interval; 90d establishment and 8t/cut provisional",
+      "kc": [
+        0.5,
+        1.1,
+        0.8
+      ],
+      "soil_water_target_fraction": 0.65,
+      "temperature_c": [
+        14,
+        27,
+        39
+      ],
+      "nutrient_kg_per_t_dm": [
+        8,
+        4,
+        12
+      ],
+      "residue_moisture": 0.78,
+      "harvest_method": [
+        "manual",
+        "mower"
+      ],
+      "reference_status": "Source-based reference with provisional field calibration; not local guarantee."
+    },
+    {
+      "id": "sweet_potato_antin3",
+      "label": "Sweet potato Antin 3",
+      "timing_basis": "cutting_plant",
+      "mode": "single",
+      "first_day": 128,
+      "first_window": [
+        120,
+        135
+      ],
+      "phases": [
+        [
+          "rooting",
+          14
+        ],
+        [
+          "vines",
+          40
+        ],
+        [
+          "root_initiation",
+          48
+        ],
+        [
+          "bulking",
+          112
+        ],
+        [
+          "maturity",
+          128
+        ]
+      ],
+      "reference_kg_ha": 23400,
+      "reference_moisture": 0.687,
+      "harvest_moisture": 0.687,
+      "residue_dm_per_product_dm": 0.6,
+      "system": "field",
+      "interval": null,
+      "picks": 0,
+      "seed_dm_fraction": 0,
+      "product": "sweet_potato",
+      "residue": "sweet_potato_vines",
+      "propagation": "cutting",
+      "source": "https://repository.pertanian.go.id/items/22b63743-ce36-4c2f-b67e-f023c5bfbbc5",
+      "evidence": "23.4t/ha mean, 30.6 potential fresh roots, 4–4.5 months; 31.3% DM official BBPP",
+      "kc": [
+        0.5,
+        1.1,
+        0.8
+      ],
+      "soil_water_target_fraction": 0.65,
+      "temperature_c": [
+        14,
+        27,
+        39
+      ],
+      "nutrient_kg_per_t_dm": [
+        18,
+        5,
+        18
+      ],
+      "residue_moisture": 0.78,
+      "harvest_method": [
+        "manual",
+        "root_digger"
+      ],
+      "reference_status": "Source-based reference with provisional field calibration; not local guarantee."
+    },
+    {
+      "id": "chili_kencana",
+      "label": "Cabai merah Kencana",
+      "timing_basis": "sow_with_nursery",
+      "mode": "picking",
+      "first_day": 122,
+      "first_window": [
+        120,
+        123
+      ],
+      "phases": [
+        [
+          "germination",
+          10
+        ],
+        [
+          "nursery",
+          25
+        ],
+        [
+          "vegetative",
+          60
+        ],
+        [
+          "flowering",
+          85
+        ],
+        [
+          "fruit_fill",
+          122
+        ]
+      ],
+      "reference_kg_ha": 14000,
+      "reference_moisture": 0.86,
+      "harvest_moisture": 0.86,
+      "residue_dm_per_product_dm": 0.25,
+      "system": "field",
+      "interval": 7,
+      "picks": 8,
+      "seed_dm_fraction": 0,
+      "product": "red_chili",
+      "residue": "chili_crop_residue",
+      "propagation": "seed",
+      "source": "https://pustaka.bppsdmp.pertanian.go.id/index-berita/teknologi-budidaya-off-season-cabai-merah",
+      "evidence": "Lowland to highland, rain adaptive 95–98 HST, potential 18–19t/ha; nursery 25d, seasonal 14t/pick schedule calibration",
+      "kc": [
+        0.5,
+        1.1,
+        0.8
+      ],
+      "soil_water_target_fraction": 0.65,
+      "temperature_c": [
+        14,
+        27,
+        39
+      ],
+      "nutrient_kg_per_t_dm": [
+        18,
+        5,
+        18
+      ],
+      "residue_moisture": 0.78,
+      "harvest_method": [
+        "manual"
+      ],
+      "reference_status": "Source-based reference with provisional field calibration; not local guarantee."
+    },
+    {
+      "id": "bean_balitsa3",
+      "label": "Bush bean Balitsa 3",
+      "timing_basis": "direct_sow",
+      "mode": "picking",
+      "first_day": 48,
+      "first_window": [
+        47,
+        48
+      ],
+      "phases": [
+        [
+          "germination",
+          7
+        ],
+        [
+          "vegetative",
+          27
+        ],
+        [
+          "flowering",
+          36
+        ],
+        [
+          "pod_fill",
+          48
+        ]
+      ],
+      "reference_kg_ha": 16000,
+      "reference_moisture": 0.9,
+      "harvest_moisture": 0.9,
+      "residue_dm_per_product_dm": 0.4,
+      "system": "field",
+      "interval": 6,
+      "picks": 5,
+      "seed_dm_fraction": 0,
+      "product": "fresh_buncis",
+      "residue": "bean_vines",
+      "propagation": "seed",
+      "source": "https://repository.pertanian.go.id/server/api/core/bitstreams/9459acf7-766d-432f-9ef7-e2d44ef92f15/content#page=126",
+      "evidence": "Lowland up to 400m, first picking 47–48d, potential 23.8t; per season 16t and 5 picks provisional",
+      "kc": [
+        0.5,
+        1.1,
+        0.8
+      ],
+      "soil_water_target_fraction": 0.65,
+      "temperature_c": [
+        14,
+        27,
+        39
+      ],
+      "nutrient_kg_per_t_dm": [
+        18,
+        5,
+        18
+      ],
+      "residue_moisture": 0.78,
+      "harvest_method": [
+        "manual"
+      ],
+      "reference_status": "Source-based reference with provisional field calibration; not local guarantee."
+    },
+    {
+      "id": "pumpkin",
+      "label": "Labu kuning matang",
+      "timing_basis": "direct_sow",
+      "mode": "single",
+      "first_day": 105,
+      "first_window": [
+        90,
+        120
+      ],
+      "phases": [
+        [
+          "germination",
+          8
+        ],
+        [
+          "vine",
+          38
+        ],
+        [
+          "flowering",
+          57
+        ],
+        [
+          "fruit_fill",
+          95
+        ],
+        [
+          "maturity",
+          105
+        ]
+      ],
+      "reference_kg_ha": 28000,
+      "reference_moisture": 0.9,
+      "harvest_moisture": 0.9,
+      "residue_dm_per_product_dm": 0.25,
+      "system": "field",
+      "interval": null,
+      "picks": 0,
+      "seed_dm_fraction": 0.005,
+      "product": "pumpkin",
+      "residue": "pumpkin_vines",
+      "propagation": "seed",
+      "source": "https://repository.pertanian.go.id/bitstream/handle/123456789/14043/Pedoman%20Pembuatan%20Serbuk%20Labu%20Kuning%20Instan.pdf#page=9",
+      "evidence": "Mature 90–120d, general 20–40t/ha fresh fruit range; cultivar and stage schedule provisional",
+      "kc": [
+        0.5,
+        1.1,
+        0.8
+      ],
+      "soil_water_target_fraction": 0.65,
+      "temperature_c": [
+        14,
+        27,
+        39
+      ],
+      "nutrient_kg_per_t_dm": [
+        18,
+        5,
+        18
+      ],
+      "residue_moisture": 0.78,
+      "harvest_method": [
+        "manual"
+      ],
+      "reference_status": "Source-based reference with provisional field calibration; not local guarantee."
+    },
+    {
+      "id": "tomato_ratna",
+      "label": "Tomat Ratna",
+      "timing_basis": "sow_with_nursery",
+      "mode": "picking",
+      "first_day": 95,
+      "first_window": [
+        90,
+        100
+      ],
+      "phases": [
+        [
+          "germination",
+          8
+        ],
+        [
+          "nursery",
+          25
+        ],
+        [
+          "vegetative",
+          55
+        ],
+        [
+          "flowering",
+          72
+        ],
+        [
+          "fruit_fill",
+          95
+        ]
+      ],
+      "reference_kg_ha": 12000,
+      "reference_moisture": 0.94,
+      "harvest_moisture": 0.94,
+      "residue_dm_per_product_dm": 0.4,
+      "system": "greenhouse",
+      "interval": 8,
+      "picks": 6,
+      "seed_dm_fraction": 0,
+      "product": "tomato",
+      "residue": "tomato_vines",
+      "propagation": "seed",
+      "source": "https://benih.pertanian.go.id/storage/IjXZ8aRoEPhlCWOyg0agkDAF0cLbSn-metadG9tYXQgcmF0bmEucGRm-.pdf#page=1",
+      "evidence": "Fruiting 70–80 after sow, all harvest 130–140; potential 12 (5–20)t/ha; first ripe 95 and pick plan provisional",
+      "kc": [
+        0.5,
+        1.1,
+        0.8
+      ],
+      "soil_water_target_fraction": 0.65,
+      "temperature_c": [
+        14,
+        27,
+        39
+      ],
+      "nutrient_kg_per_t_dm": [
+        18,
+        5,
+        18
+      ],
+      "residue_moisture": 0.78,
+      "harvest_method": [
+        "manual"
+      ],
+      "reference_status": "Source-based reference with provisional field calibration; not local guarantee."
+    },
+    {
+      "id": "lettuce",
+      "label": "Selada daun",
+      "timing_basis": "sow",
+      "mode": "single",
+      "first_day": 35,
+      "first_window": [
+        30,
+        40
+      ],
+      "phases": [
+        [
+          "germination",
+          5
+        ],
+        [
+          "seedling",
+          12
+        ],
+        [
+          "leaf_expansion",
+          30
+        ],
+        [
+          "market_maturity",
+          35
+        ]
+      ],
+      "reference_kg_ha": 12000,
+      "reference_moisture": 0.95,
+      "harvest_moisture": 0.95,
+      "residue_dm_per_product_dm": 0.08,
+      "system": "greenhouse",
+      "interval": null,
+      "picks": 0,
+      "seed_dm_fraction": 0,
+      "product": "lettuce",
+      "residue": "lettuce_roots",
+      "propagation": "seed",
+      "source": "https://jambi.brmp.pertanian.go.id/berita/bsip-jambi-panen-sayuran-hidroponik-hasil-urban-farming",
+      "evidence": "30–40 day harvest reported, yield per planted bed area 12t/ha calibration; substrate model not NFT",
+      "kc": [
+        0.5,
+        1.1,
+        0.8
+      ],
+      "soil_water_target_fraction": 0.65,
+      "temperature_c": [
+        12,
+        20,
+        33
+      ],
+      "nutrient_kg_per_t_dm": [
+        18,
+        5,
+        18
+      ],
+      "residue_moisture": 0.78,
+      "harvest_method": [
+        "manual"
+      ],
+      "reference_status": "Source-based reference with provisional field calibration; not local guarantee."
+    }
+  ]
+}

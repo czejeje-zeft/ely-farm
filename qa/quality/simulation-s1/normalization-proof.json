@@ -1,0 +1,37 @@
+{
+  "native/assets/climate-s1/ATTRIBUTION.txt": {
+    "tested_source_sha256": "f0dc5430c1184e1998489af60446a5f43a82a9541b0fc604687ddabca084f91f",
+    "staged_sha256": "0e06e884a63198a82503a1b03ca18fe215defb760fe33686eae95153b2435734",
+    "change": "trailing whitespace/EOF only; no logic or attribution wording changed"
+  },
+  "native/sim_calendar_hud_s0_qa.gd": {
+    "tested_source_sha256": "e9c2f7e575deb0878f541574fa022d0d64b7f2074f3b40bf7f749d031d86d501",
+    "staged_sha256": "65a9d550def0c96d30bff619df3a23a3e7bf57a9ba9f51c0ad4539034ae60f82",
+    "change": "trailing whitespace/EOF only; no logic or attribution wording changed"
+  },
+  "native/sim_crop_growth_s2.gd": {
+    "tested_source_sha256": "910286f213e1db6a30b575e1b91f5b7c19d6c6200ce6cee7ca0ab787e98a7320",
+    "staged_sha256": "a17309fce607c3c3200d01c7dfcc0d04ed67fcc3c53d21f034c107156b87805e",
+    "change": "trailing whitespace/EOF only; no logic or attribution wording changed"
+  },
+  "native/sim_crop_growth_s2_qa.gd": {
+    "tested_source_sha256": "74ab3881193818523c5c9000494ba767c82b7e35ba26844e99347f729804d9e5",
+    "staged_sha256": "87966a089d2ee9f49d9238e196dc3fccd1c64b755e2e957bb6fdaaf731796bba",
+    "change": "trailing whitespace/EOF only; no logic or attribution wording changed"
+  },
+  "qa/simulation/crop-growth-v1/README.md": {
+    "tested_source_sha256": "cdb288afa17ca1dbeb1b5b958f3edcd7c544a6093c690d7692e00ba4ca1dc746",
+    "staged_sha256": "df900d073967b1ac7e80f75c37dd93c53a7a06b6b48bbf127c9b28fb5500a633",
+    "change": "trailing whitespace/EOF only; no logic or attribution wording changed"
+  },
+  "qa/simulation/crop-growth-v1/crop_growth.py": {
+    "tested_source_sha256": "97e8aa8ba470196e6f99c260f22a2477d290d2d8d43cfce2dd9678202f7f4c4a",
+    "staged_sha256": "bf01c3a3c72d87b3b13f5c644ef20360a10fcc3e14de5687d624c8092a49a0c6",
+    "change": "trailing whitespace/EOF only; no logic or attribution wording changed"
+  },
+  "qa/simulation/crop-growth-v1/test_crop_growth.py": {
+    "tested_source_sha256": "503ff4ff7cb9fa8e94ed6855aabc9fc427693b0c4215e01fbb19f4ce4a912f54",
+    "staged_sha256": "43f007c38957ed90acc920252edb110f230a86117d84ba83be03e691c4b15bc5",
+    "change": "trailing whitespace/EOF only; no logic or attribution wording changed"
+  }
+}

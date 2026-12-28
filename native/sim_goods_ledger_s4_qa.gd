@@ -8,8 +8,9 @@ func _ready()->void:
  "meal":{"unit":"count","mass_mg":300000,"volume_ul":350000,"price_basis":1,"buy_idr":15000,"sell_idr":12000}
  }
  var zones:Dictionary={}
- for z in ["farm","lumbung","kitchen","shop","meal_tray"]:zones[z]={"capacity_mg":20000000,"capacity_ul":30000000}
+ for z in ["farm","lumbung","kitchen","shop","meal_tray","prep_reserved"]:zones[z]={"capacity_mg":20000000,"capacity_ul":30000000}
  zones["tiny"]={"capacity_mg":100,"capacity_ul":100}
+ zones["prep_reserved"]["private_station"]=true
  var l=Ledger.new();assert(l.setup(items,zones,100000))
  assert(l.produce("harvest1","farm","rice",5000,1,"field-fixture").ok)
  assert(not l.produce("harvest1","farm","rice",5000,1,"field-fixture").ok and l.stock("farm","rice")==5000)
@@ -22,12 +23,25 @@ func _ready()->void:
  assert(l.buy("buy2","shop","kitchen","egg",2).ok and l.cash_idr==99000)
  before=l.state();assert(not l.buy("bad-buy","shop","kitchen","rice",9999999).ok and l.state()==before)
  before=l.state();assert(not l.sell("bad-sale","farm","shop","rice",9999).ok and l.state()==before)
- var craft:Dictionary=l.craft("cook1","kitchen","meal_tray",{"id":"fixture-rice-egg","ingredients":{"rice":250,"egg":1},"output_item":"meal","output_qty":1},100)
+ before=l.state();assert(not l.transfer_bundle("bad-bundle","kitchen","prep_reserved",{"rice":250,"egg":99}).ok and l.state()==before)
+ assert(l.transfer_bundle("reserve-meal","kitchen","prep_reserved",{"rice":250,"egg":1}).ok)
+ assert(l.stock("prep_reserved","rice")==250 and l.stock("kitchen","rice")==250)
+ before=l.state();assert(not l.sell("reserved-sale","prep_reserved","shop","rice",10).ok and l.state()==before)
+ assert(not l.snapshot().zones.has("prep_reserved") and l.snapshot(true).zones.has("prep_reserved"))
+ assert(not l.transfer_bundle("reserve-meal","kitchen","prep_reserved",{"rice":250,"egg":1}).ok)
+ assert(l.transfer_bundle("refund-meal","prep_reserved","kitchen",{"rice":250,"egg":1}).ok and l.stock("kitchen","rice")==500)
+ assert(l.transfer_bundle("reserve-meal-2","kitchen","prep_reserved",{"rice":250,"egg":1}).ok)
+ var craft:Dictionary=l.craft("cook1","prep_reserved","meal_tray",{"id":"fixture-rice-egg","ingredients":{"rice":250,"egg":1},"output_item":"meal","output_qty":1},100)
  assert(craft.ok and l.stock("kitchen","rice")==250 and l.stock("kitchen","egg")==1 and l.stock("meal_tray","meal")==1)
  before=l.state();assert(not l.craft("cook1","kitchen","meal_tray",{"id":"fixture-rice-egg","ingredients":{"rice":250,"egg":1},"output_item":"meal","output_qty":1},101).ok and l.state()==before)
- assert(l.consume("eat1","meal_tray","meal",1,"player meal").ok and l.stock("meal_tray","meal")==0)
+ assert(l.reserve_bundle("meal-reserve","meal_tray","prep_reserved",{"meal":1}).ok)
+ before=l.state();assert(not l.consume_bundle("partial-meal","prep_reserved",{"meal":1,"egg":1},"fixture meal").ok and l.state()==before)
+ assert(l.release_bundle("meal-refund","prep_reserved","meal_tray",{"meal":1}).ok)
+ assert(l.reserve_bundle("meal-reserve-2","meal_tray","prep_reserved",{"meal":1}).ok)
+ assert(l.consume_bundle("eat1","prep_reserved",{"meal":1},"player meal").ok and l.stock("prep_reserved","meal")==0)
+ assert(not l.consume_bundle("eat1","prep_reserved",{"meal":1},"player meal").ok)
  assert(l.stock("farm","rice")+l.stock("lumbung","rice")+l.stock("kitchen","rice")+l.stock("shop","rice")==4750)
  var c=Ledger.new();assert(c.setup(items,zones,0) and c.restore(JSON.parse_string(JSON.stringify(l.state()))));assert(c.cash_idr==99000 and c.stock("lumbung","rice")==3000 and c.stock("kitchen","egg")==1)
  var original:Dictionary=c.state();var corrupt:Dictionary=c.state();corrupt.cash_idr=-1;assert(not c.restore(corrupt) and c.state()==original)
- print("S4_GOODS_LEDGER_ACTUAL_PASS ",{"fixture_prices":true,"actual_cash_idr":c.cash_idr,"harvest_stock":5000,"rice_consumed_cooking":250,"remaining_rice":4750,"transactions":c.transactions.size(),"duplicate_prevented":true,"capacity_and_funds_rejected":true,"sale_and_buy_atomic":true,"recipe_and_meal_atomic":true,"save_roundtrip":true})
+ print("S4_GOODS_LEDGER_ACTUAL_PASS ",{"fixture_prices":true,"actual_cash_idr":c.cash_idr,"harvest_stock":5000,"rice_consumed_cooking":250,"remaining_rice":4750,"transactions":c.transactions.size(),"duplicate_prevented":true,"capacity_and_funds_rejected":true,"sale_and_buy_atomic":true,"bundle_reserve_refund_atomic":true,"private_station_not_shop_stock":true,"consume_bundle_atomic":true,"recipe_and_meal_atomic":true,"save_roundtrip":true})
  get_tree().quit()
