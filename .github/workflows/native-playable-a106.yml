@@ -40,37 +40,164 @@ jobs:
           python tools/stage-native-assets.py
           "$godot" --headless --path native --editor --import --quit
           python tools/prepare-playable-a106-lean.py --source native --check-only
-      - name: Stage exact A106 lean runtime and verify native resource load
+      - name: A106 lean source copy and exact imported texture policy
         shell: bash
         run: |
-          set -euo pipefail
+          set -Eeuo pipefail
+          diag="$RUNNER_TEMP/a106-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A106 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
           stage="$RUNNER_TEMP/a106-native"
           godot=Godot_v4.8-stable_linux.x86_64
-          python tools/prepare-playable-a106-lean.py --source native --target "$stage"
-          "$godot" --headless --path "$stage" --editor --import --quit
-          python tools/prepare-playable-a106-lean.py --source native --target "$stage" --tune-imports
-          "$godot" --headless --path "$stage" --editor --import --quit
-          python tools/prepare-playable-a106-lean.py --source native --target "$stage" --verify-import-policy
+          begin_gate source_copy
+          python tools/prepare-playable-a106-lean.py --source native --target "$stage" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate lean_import1
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate tune
+          python tools/prepare-playable-a106-lean.py --source native --target "$stage" --tune-imports 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate lean_import2
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate verify_policy
+          python tools/prepare-playable-a106-lean.py --source native --target "$stage" --verify-import-policy 2>&1 | tee "$gate_log"
+          checkpoint
+      - name: A106 actual mip parity and runtime resources
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          diag="$RUNNER_TEMP/a106-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A106 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          stage="$RUNNER_TEMP/a106-native"
+          godot=Godot_v4.8-stable_linux.x86_64
           # QA-only raw JPEG decoding intentionally warns about export; only
           # the exact known 11 source-path warnings can pass the validator.
+          begin_gate mip_qa_copy
           cp native/test_house_mip_import_a103.gd "$stage/"
-          timeout 180 "$godot" --headless --path "$stage" --script res://test_house_mip_import_a103.gd --quit-after 4000 2>&1 | tee "$RUNNER_TEMP/a106-mip-parity.txt"
-          python tools/validate-a106-mip-parity.py "$RUNNER_TEMP/a106-mip-parity.txt" tools/a106-lean-resource-manifest.json | tee "$RUNNER_TEMP/a106-mip-strict.txt"
+          checkpoint
+          begin_gate mip_parity
+          gate_log="$RUNNER_TEMP/a106-mip-parity.txt"
+          timeout 180 "$godot" --headless --path "$stage" --script res://test_house_mip_import_a103.gd --quit-after 4000 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate mip_strict
+          gate_log="$RUNNER_TEMP/a106-mip-strict.txt"
+          python tools/validate-a106-mip-parity.py "$RUNNER_TEMP/a106-mip-parity.txt" tools/a106-lean-resource-manifest.json 2>&1 | tee "$gate_log"
+          checkpoint
           rm -f "$stage/test_house_mip_import_a103.gd" "$stage/test_house_mip_import_a103.gd.uid"
           strict() {
             local log="$1" marker="$2"; shift 2
+            begin_gate "$(basename "$log" .txt)"
+            gate_log="$log"
             timeout 480 "$godot" --headless --path "$stage" "$@" 2>&1 | tee "$log"
             grep -Fq "$marker" "$log"
-            if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$log"; then exit 1; fi
+            if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$log"; then return 1; fi
+            checkpoint
           }
           expected="A106_LEAN_RESOURCES_OK $(python -c 'import json;print(len(json.load(open("tools/a106-lean-resource-manifest.json"))["assets"]))')"
           strict "$RUNNER_TEMP/a106-assets.txt" "$expected" --script res://lean_check_a106.gd --quit-after 8000
           # Bare startup verifies actual project.godot menu. New/Continue tests
           # below use actual world QA wrapper, not a claim about physical Android.
-          timeout 120 "$godot" --headless --path "$stage" --quit-after 120 2>&1 | tee "$RUNNER_TEMP/a106-startup.txt"
-          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a106-startup.txt"; then exit 1; fi
+          begin_gate startup
+          gate_log="$RUNNER_TEMP/a106-startup.txt"
+          timeout 120 "$godot" --headless --path "$stage" --quit-after 120 2>&1 | tee "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a106-startup.txt"; then false; fi
+          checkpoint
+      - name: A106 actual A105 and A106 New Continue regression
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          diag="$RUNNER_TEMP/a106-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A106 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          stage="$RUNNER_TEMP/a106-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          strict() {
+            local log="$1" marker="$2"; shift 2
+            begin_gate "$(basename "$log" .txt)"
+            gate_log="$log"
+            timeout 480 "$godot" --headless --path "$stage" "$@" 2>&1 | tee "$log"
+            grep -Fq "$marker" "$log"
+            if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$log"; then return 1; fi
+            checkpoint
+          }
+          begin_gate qa_source_copy
           cp native/estate_integrated_r4_a105_qa.gd native/estate_integrated_r4_a105_qa.tscn native/estate_integrated_r4_s6_a106_qa.gd native/estate_integrated_r4_s6_a106_qa.tscn "$stage/"
-          "$godot" --headless --path "$stage" --editor --import --quit
+          checkpoint
+          begin_gate qa_import
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
           # A105 regression verifies real shared meal/needs route and restores its
           # isolated save before the separate A106 S6 utility/world regression.
           export XDG_DATA_HOME="$RUNNER_TEMP/a106-a105-qa-data"
@@ -83,6 +210,39 @@ jobs:
           strict "$RUNNER_TEMP/a106-lean-resume.txt" 'A106_S6_ACTUAL_CONTINUE_PASS' --fixed-fps 60 res://estate_integrated_r4_s6_a106_qa.tscn --quit-after 24000 -- --a106-s6-qa --a106-s6-resume-qa
           unset XDG_DATA_HOME XDG_CONFIG_HOME
           rm -f "$stage/estate_integrated_r4_a105_qa.gd" "$stage/estate_integrated_r4_a105_qa.gd.uid" "$stage/estate_integrated_r4_a105_qa.tscn" "$stage/estate_integrated_r4_s6_a106_qa.gd" "$stage/estate_integrated_r4_s6_a106_qa.gd.uid" "$stage/estate_integrated_r4_s6_a106_qa.tscn"
+      - name: A106 Windows export and build provenance
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          diag="$RUNNER_TEMP/a106-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A106 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          stage="$RUNNER_TEMP/a106-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          begin_gate provenance_and_evidence
           mkdir -p candidate-build/windows candidate-build/android
           # Evidence and exact provenance shared by Windows/Android artifacts.
           python - <<'PY'
@@ -98,10 +258,23 @@ jobs:
             cp "$RUNNER_TEMP/$f" candidate-build/windows/
             cp "$RUNNER_TEMP/$f" candidate-build/android/
           done
-          "$godot" --headless --path "$stage" --export-debug Windows "$PWD/candidate-build/windows/ElyFarm-Estate-A106.exe"
+          checkpoint
+          begin_gate windows_export
+          "$godot" --headless --path "$stage" --export-debug Windows "$PWD/candidate-build/windows/ElyFarm-Estate-A106.exe" 2>&1 | tee "$gate_log"
           test -s candidate-build/windows/ElyFarm-Estate-A106.exe
+          checkpoint
           sha256sum candidate-build/windows/ElyFarm-Estate-A106.exe > candidate-build/windows/SHA256SUMS.txt
           du -h candidate-build/windows/ElyFarm-Estate-A106.exe
+      - name: Preserve concise A106 failing gate evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-A106-Gate-Diagnostics
+          path: |
+            ${{ runner.temp }}/a106-failure-diagnostics/checkpoints.txt
+            ${{ runner.temp }}/a106-failure-diagnostics/failure.txt
+          if-no-files-found: ignore
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
           name: ElyFarm-Estate-A106-Windows-test
