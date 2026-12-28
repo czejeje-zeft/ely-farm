@@ -1,0 +1,5 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+HOUSE_A100_R4_INTERIOR_BUILT doors=12 wallSegments=110 windows=17 furniture=51
+HOUSE_A100_R4_INTERIOR_BUILT doors=12 wallSegments=110 windows=17 furniture=51
+A100_R51_ACTUAL_GEOMETRY_EQUIVALENCE_PASS 50 unchanged furniture 14 exact stations 227 collisions
