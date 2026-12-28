@@ -1,0 +1,312 @@
+{
+	"actual_physics_rays": true,
+	"actual_source_anchors": [
+		{
+			"actual_approach_plan": "(8.22, 10.82)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(0.258203, 0.785, 1.810003)",
+			"actual_source_aabb": "[P: (-0.389998, 0.135, 0.850003), S: (0.618202, 0.9125, 2.4)]",
+			"actual_source_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.099998, 0.135, 2.050003)]",
+			"id": "kitchen-dry",
+			"point_inside_reach": true,
+			"room": "kitchen",
+			"room_rects": [
+				[
+					7.0,
+					9.0,
+					3.7,
+					3.8
+				]
+			],
+			"source_id": "kitchen-counter",
+			"stand_capsule_clear": true,
+			"target_size": "(0.045, 0.28, 0.22)"
+		},
+		{
+			"actual_approach_plan": "(8.22, 11.45)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(0.258203, 1.1025, 2.450003)",
+			"actual_source_aabb": "[P: (-0.389998, 0.135, 0.850003), S: (0.618202, 0.9125, 2.4)]",
+			"actual_source_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.099998, 0.135, 2.050003)]",
+			"id": "kitchen-prep",
+			"point_inside_reach": true,
+			"room": "kitchen",
+			"room_rects": [
+				[
+					7.0,
+					9.0,
+					3.7,
+					3.8
+				]
+			],
+			"source_id": "kitchen-counter",
+			"stand_capsule_clear": true,
+			"target_size": "(0.045, 0.12, 0.24)"
+		},
+		{
+			"actual_approach_plan": "(8.22, 11.95)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(0.258203, 1.1025, 2.930003)",
+			"actual_source_aabb": "[P: (-0.389998, 0.135, 0.850003), S: (0.618202, 0.9125, 2.4)]",
+			"actual_source_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.099998, 0.135, 2.050003)]",
+			"id": "kitchen-output",
+			"point_inside_reach": true,
+			"room": "kitchen",
+			"room_rects": [
+				[
+					7.0,
+					9.0,
+					3.7,
+					3.8
+				]
+			],
+			"source_id": "kitchen-counter",
+			"stand_capsule_clear": true,
+			"target_size": "(0.045, 0.12, 0.24)"
+		},
+		{
+			"actual_approach_plan": "(9.88, 10.25)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(2.599998, 1.415, 0.926706)",
+			"actual_source_aabb": "[P: (2.239998, 0.135, 0.115003), S: (0.72, 1.89, 0.781703)]",
+			"actual_source_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (2.599998, 0.135, 0.480003)]",
+			"id": "kitchen-fridge",
+			"point_inside_reach": true,
+			"room": "kitchen",
+			"room_rects": [
+				[
+					7.0,
+					9.0,
+					3.7,
+					3.8
+				]
+			],
+			"source_id": "kitchen-tall",
+			"stand_capsule_clear": true,
+			"target_size": "(0.2, 0.3, 0.045)"
+		},
+		{
+			"actual_approach_plan": "(9.6, 11.2)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(2.519997, 1.115, 2.92561)",
+			"actual_source_aabb": "[P: (2.256612, 0.135, 2.96061), S: (0.526769, 0.9, 0.67877)]",
+			"actual_source_transform": "[X: (1.048099, 0.0, 0.0), Y: (0.0, 1.048099, 0.0), Z: (0.0, 0.0, 1.048099), O: (2.519997, 0.135, 3.27504)]",
+			"id": "kitchen-stove",
+			"point_inside_reach": true,
+			"room": "kitchen",
+			"room_rects": [
+				[
+					7.0,
+					9.0,
+					3.7,
+					3.8
+				]
+			],
+			"source_id": "kitchen-stove",
+			"stand_capsule_clear": true,
+			"target_size": "(0.33, 0.16, 0.045)"
+		},
+		{
+			"actual_approach_plan": "(11.82, 11.49)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(3.944404, 0.968505, 3.12)",
+			"actual_source_aabb": "[P: (3.450597, 0.135, 2.77), S: (0.458807, 1.45289, 0.7)]",
+			"actual_source_transform": "[X: (-0.0, 0.0, -0.764679), Y: (0.0, 0.764679, 0.0), Z: (0.764679, 0.0, -0.0), O: (3.68, 0.135, 3.118248)]",
+			"id": "bakery-rack",
+			"point_inside_reach": true,
+			"room": "bakery",
+			"room_rects": [
+				[
+					10.7,
+					9.0,
+					4.3,
+					3.8
+				]
+			],
+			"source_id": "bakery-rack",
+			"stand_capsule_clear": true,
+			"target_size": "(0.045, 0.24, 0.4)"
+		},
+		{
+			"actual_approach_plan": "(11.82, 11.49)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(3.944404, 1.64289, 3.12)",
+			"actual_source_aabb": "[P: (3.450597, 0.135, 2.77), S: (0.458807, 1.45289, 0.7)]",
+			"actual_source_transform": "[X: (-0.0, 0.0, -0.764679), Y: (0.0, 0.764679, 0.0), Z: (0.764679, 0.0, -0.0), O: (3.68, 0.135, 3.118248)]",
+			"id": "bakery-output",
+			"point_inside_reach": true,
+			"room": "bakery",
+			"room_rects": [
+				[
+					10.7,
+					9.0,
+					4.3,
+					3.8
+				]
+			],
+			"source_id": "bakery-rack",
+			"stand_capsule_clear": true,
+			"target_size": "(0.045, 0.16, 0.4)"
+		},
+		{
+			"actual_approach_plan": "(12.65, 10.3)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(5.150002, 1.1195, 0.779998)",
+			"actual_source_aabb": "[P: (3.450001, 0.135, 0.094998), S: (3.4, 0.9195, 0.65)]",
+			"actual_source_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (5.150002, 0.135, 0.419998)]",
+			"id": "bakery-prep",
+			"point_inside_reach": true,
+			"room": "bakery",
+			"room_rects": [
+				[
+					10.7,
+					9.0,
+					4.3,
+					3.8
+				]
+			],
+			"source_id": "bakery-bench",
+			"stand_capsule_clear": true,
+			"target_size": "(0.3, 0.14, 0.045)"
+		},
+		{
+			"actual_approach_plan": "(11.98, 10.22)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(3.849998, 1.285, 0.624998)",
+			"actual_source_aabb": "[P: (3.679998, 1.065, 0.249998), S: (0.34, 0.44, 0.34)]",
+			"actual_source_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (3.849998, 1.065, 0.419998)]",
+			"id": "bakery-mixer",
+			"point_inside_reach": true,
+			"room": "bakery",
+			"room_rects": [
+				[
+					10.7,
+					9.0,
+					4.3,
+					3.8
+				]
+			],
+			"source_id": "bakery-mixer",
+			"stand_capsule_clear": true,
+			"target_size": "(0.25, 0.2, 0.045)"
+		},
+		{
+			"actual_approach_plan": "(12.75, 11.45)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(5.25, 1.1345, 3.095)",
+			"actual_source_aabb": "[P: (4.125, 0.135, 3.13), S: (2.25, 0.9195, 0.6)]",
+			"actual_source_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (5.25, 0.135, 3.43)]",
+			"id": "bakery-bench",
+			"point_inside_reach": true,
+			"room": "bakery",
+			"room_rects": [
+				[
+					10.7,
+					9.0,
+					4.3,
+					3.8
+				]
+			],
+			"source_id": "bakery-second-prep",
+			"stand_capsule_clear": true,
+			"target_size": "(0.28, 0.15, 0.045)"
+		},
+		{
+			"actual_approach_plan": "(13.45, 10.55)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(6.471301, 1.125, 1.550003)",
+			"actual_source_aabb": "[P: (6.506301, 0.135, 1.170003), S: (0.838698, 1.35, 0.76)]",
+			"actual_source_transform": "[X: (-0.0, 0.0, 1.0), Y: (0.0, 1.0, 0.0), Z: (-1.0, 0.0, -0.0), O: (6.959999, 0.135, 1.550003)]",
+			"id": "bakery-oven",
+			"point_inside_reach": true,
+			"room": "bakery",
+			"room_rects": [
+				[
+					10.7,
+					9.0,
+					4.3,
+					3.8
+				]
+			],
+			"source_id": "bakery-oven",
+			"stand_capsule_clear": true,
+			"target_size": "(0.045, 0.28, 0.29)"
+		},
+		{
+			"actual_approach_plan": "(4.57, 6.95)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(-2.509999, 0.9225, -2.050003)",
+			"actual_source_aabb": "[P: (-2.474998, 0.135, -2.500003), S: (1.75, 0.7625, 0.9)]",
+			"actual_source_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-1.599998, 0.135, -2.050003)]",
+			"id": "main_table",
+			"point_inside_reach": true,
+			"room": "living",
+			"room_rects": [
+				[
+					0.0,
+					4.5,
+					8.5,
+					4.5
+				],
+				[
+					8.5,
+					4.5,
+					2.9,
+					1.4
+				]
+			],
+			"source_id": "dining-table",
+			"stand_capsule_clear": true,
+			"target_size": "(0.045, 0.08, 0.22)"
+		},
+		{
+			"actual_approach_plan": "(3.31, 2.75)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(-4.190002, 0.801, -6.785)",
+			"actual_source_aabb": "[P: (-4.950003, 0.135, -8.82), S: (1.52, 0.9, 2.0)]",
+			"actual_source_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-4.190002, 0.135, -7.82)]",
+			"id": "main_bed",
+			"point_inside_reach": true,
+			"room": "master",
+			"room_rects": [
+				[
+					1.8,
+					0.0,
+					3.02,
+					2.2
+				],
+				[
+					0.0,
+					2.2,
+					4.82,
+					2.3
+				]
+			],
+			"source_id": "master-bed",
+			"stand_capsule_clear": true,
+			"target_size": "(0.28, 0.18, 0.045)"
+		},
+		{
+			"actual_approach_plan": "(13.48, 7.6)",
+			"actual_player_focus": true,
+			"actual_ray_point_house_local": "(5.947201, 1.285, -0.236)",
+			"actual_source_aabb": "[P: (5.760001, 0.135, -0.88), S: (1.559999, 2.115, 0.76)]",
+			"actual_source_transform": "[X: (-1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (-0.0, 0.0, -1.0), O: (6.540001, 0.135, -0.5)]",
+			"id": "house_shower",
+			"point_inside_reach": true,
+			"room": "bath",
+			"room_rects": [
+				[
+					12.2,
+					6.0,
+					2.8,
+					3.0
+				]
+			],
+			"source_id": "bath-shower",
+			"stand_capsule_clear": true,
+			"target_size": "(0.1, 0.22, 0.055)"
+		}
+	],
+	"no_duplicate_runtime": true
+}

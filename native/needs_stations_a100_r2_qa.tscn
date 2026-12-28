@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://needs_stations_a100_r2_qa.gd" id="1"]
+[node name="NeedsStationsR2ActualRoute" type="Node3D"]
+script=ExtResource("1")

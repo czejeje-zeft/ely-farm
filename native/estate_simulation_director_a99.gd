@@ -14,6 +14,7 @@ func settings_path()->String:return "user://elyfarm-a99-qa-settings.json" if sim
 func control_path()->String:return "user://elyfarm-a99-qa-controls.json" if sim_qa99() else "user://elyfarm-a99-controls.json"
 func create_sim_runtime()->SimRuntime:return SimRuntime.new()
 func create_farm_shop()->SimShop:return SimShop.new()
+func create_kitchen_ui()->KitchenUI:return KitchenUI.new()
 func _ready()->void:
  await super._ready()
  shared_runtime=create_sim_runtime()
@@ -28,7 +29,7 @@ func _ready()->void:
  var delivery:Array[String]=["kitchen-dry","kitchen-fridge","seedbank","tool-store","feedbank"]
  if not farm_shop.install_estate(self,shared_runtime.director.goods,"shop",zones,Callable(self,"can_use_shop99"),categories,false,dispatch,delivery):
   simulation_fault="Shop modal installation failed";push_error(simulation_fault);return
- kitchen_ui=KitchenUI.new();kitchen_ui.name="SharedKitchenStationsS4";home.house.add_child(kitchen_ui)
+ kitchen_ui=create_kitchen_ui();kitchen_ui.name="SharedKitchenStationsS4";home.house.add_child(kitchen_ui)
  var kitchen_proof:Dictionary=kitchen_ui.install(home.house,player,shared_runtime.kitchen,false)
  if not kitchen_proof.get("original_collision_shapes_and_transforms_unchanged",false) or int(kitchen_proof.get("station_count",0))!=11:
   simulation_fault="Kitchen source placement/collision rejected";push_error(simulation_fault);return

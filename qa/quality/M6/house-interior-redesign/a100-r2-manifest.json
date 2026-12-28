@@ -1,0 +1,46 @@
+{
+  "source_sha": {
+    "native/house_a100_interior_builder.gd": "217c994945bc9638e8d8d38de71ff5ff33fe1fbf86d5c8ad74991f6108fdaa2e",
+    "native/estate_pocket_door_a100.gd": "4aaa450aa2895a3b50a66c662b43b821c029db0affb5749b69abf331b260d29a",
+    "native/house_a100_build_qa.gd": "cdaf65a5847ce2eeca797ce732c6cafb6082b50344823917dd8aa9bd1a494bf1",
+    "native/house_a100_build_qa.tscn": "d45d3c335a617549df9f616623554d912afefeb99ac6ddfc647d80548f400b68",
+    "native/house_a100_route_qa.gd": "9c8ea829461150c1cec02f8e4d97ca8f17997e5af69c2c8ab022e85181c05937",
+    "native/house_a100_route_qa.tscn": "f6ba6f906387cf0f857039480d91a744e95eabe8780acf930f9279908ee2edf7",
+    "native/house_station_anchors_a100.gd": "8d1585a43374ab48d4d8e3c695b8916a4dc77ff8329b6ca8bb9b82d08704e373",
+    "native/house_a100_anchor_qa.gd": "2254136194ffad915f612bb34b8194fd43fb9d53fcf392f4faa0947e8ac1850e",
+    "native/house_a100_anchor_qa.tscn": "20831a4918ccc86679c281ef85ae9a4253739692b1e84667bea9ff238ff67595",
+    "native/kitchen_station_visuals_a100.gd": "2ac31dcd59bb01c1be204833a547ae65671af8e16256402769f018fa76fc9023",
+    "native/kitchen_stations_a100.gd": "8d7bcd52f6cbb61eb382e83671a4e91d6c268e695f5733537a60d1837d521df1",
+    "native/estate_homestead_a100_candidate.gd": "e039624c90b42fb49bbed3d5874c98fb1c18585a194311ee4c8837bd221f1a11",
+    "native/estate_geometry_a100_interior_candidate.gd": "e44c8befba6dad2b882ab19f242453de6acbcfa1c02c0a89247fc7a57ff60974",
+    "native/estate_lighting_a100_interior_candidate.gd": "7075c0afe4b087b670c94567fbc9c188d7f26bf1ad3de35660d152fb693a6763",
+    "native/estate_house_a100_native_review.gd": "fb0e0f2f72c03890b51975e80e8bfd13615eae2bf4e0ccf8cbf0129e2afc16fe",
+    "native/estate_house_a100_native_review.tscn": "b4156bd76a0f3bb6605f8572c3cb44ad6ba48f5ed1563a4ad8b7b580638c1cb0",
+    "native/assets/generated/house-interior-a100/house-plan-r2.json": "00e58f1ceda06e5f8a781b940778e8877485867a9decf2c6e27c2bb458cb7283",
+    "native/assets/generated/house-interior-a100/r2-actual-engine-waypoints.json": "7738dea942434ded4ba711dc8d321b8ad276c1575380db2f1487cb65a3b297e9"
+  },
+  "baseline_ref_sha": {
+    "native/house_a15_builder.gd": "b977ee7b46f2d4f6a167c3762db6593aeee001bc46e7261b499432deaea65ad0",
+    "native/house_a23_builder.gd": "a19d9cfab09c4ffc9ffdbfd015feaf6e50257a58efbb035a3c09d9072a3d3ffa",
+    "native/estate_a61.gd": "f1b98baccdc24a6e0fd67e02b39be61e31826a3037cc2b097ecb9dcb13cff328",
+    "native/estate_simulation_a98.gd": "45fdda7fffa7936859d4fc8f7444ced0ebcad59bf9b60e13db27083e35e1daf8",
+    "native/estate_lighting_a55.gd": "9ac1f6af13d5c4aa4e3280444c57d03aa8a6485ed3bba5a7348d8f07c90bfa88",
+    "native/estate_player.gd": "770357b5f96a94a4eed85da32b78902f866f91f966cc3f3e06841cfdaa1daa19",
+    "native/estate_door.gd": "0c27ddc2f9e8106ec39cd2aae57c9d5f5f8f9127438a6a66511d6c771cdea019",
+    "native/kitchen_stations_s4.gd": "bc35584133fab160ee617f459febd67aaab788a7e659922d5f76642bf790b901",
+    "native/kitchen_station_visuals_s4.gd": "12213703ce2a3713bbc27bf6e7d30ef77d11f60e21c3dad7a477c4ebf3056429",
+    "native/sim_estate_runtime_s4.gd": "4a3c8e4e5c024afe2fa0984c8d6e4c25fe6ac2c6a171b843ffd6a3dc1512b0d7",
+    "native/sim_kitchen_jobs_s4.gd": "155c780a6886ba0f161d33d0cd7b321035e4bfeb9ebd840fa2ef9682b8dfe4ab",
+    "native/sim_economy_catalog_s4.gd": "9e9a9e1395b69c805bab9640012e9cb6c12d67def8e1f48d80ebb0fb6a1d4324",
+    "native/sim_goods_ledger_s4.gd": "9a92bb0c946df0598cab42817448623d1f16c1f85cfbed81763db256f9686321",
+    "native/sim_world_clock_s0.gd": "276d5ff9a3757a9a78e9c808b77cea786c91addfe5ab95179277db9bde8e0963"
+  },
+  "headless_pass": [
+    "actual source 51 anchors /220 collision shapes",
+    "actual physical door E 12 + pocket close/reopen, 25 wall rays",
+    "actual continuous room route 18, roof stair ascent,96.997m",
+    "actual source approach/raycast 14"
+  ],
+  "native": "running, no native acceptance claimed yet",
+  "integration_limits": "separate candidate only, production A61 validation seam approved by root. Old save door IDs/position migration still needs policy; exact A55 exterior source preserved."
+}
