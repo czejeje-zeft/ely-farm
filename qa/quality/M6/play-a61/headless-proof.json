@@ -4,5 +4,9 @@
   "native_continue": "A61_PLAYABLE_CONTINUE_PASS 10:25",
   "script_errors": false,
   "headless_has_no_render_proof": true,
-  "physical_android": false
+  "physical_android": false,
+  "initial_headless_new_game": "Marker was printed but a route assertion failed at dry stone edge. Initial CI candidate therefore not accepted.",
+  "fix": "Actual swept low-step collision controller, max 10.5 cm rise, clear upper/lateral sweep and walkable landing.",
+  "fixed_headless_new_game": "A61_PLAYABLE_ROUTE_PASS garden 16.8331074388698 road 9.89601773722097",
+  "fixed_headless_script_errors": false
 }

@@ -6,6 +6,7 @@ on:
       - '.github/workflows/native-playable-a61.yml'
       - 'native/estate_a61.*'
       - 'native/estate_a60.gd'
+      - 'native/estate_player.gd'
       - 'native/micro_surface_a59.gd'
       - 'native/flagstone_a60.gd'
       - 'native/farm_road_a58.gd'

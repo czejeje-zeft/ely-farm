@@ -46,6 +46,7 @@ var sfx:EstateSFX
 var surface_resolver:Callable
 var surface_override:String="dirt"
 var step_distance:float=0.0
+var small_step_count:int=0
 var left_step:bool=false
 
 
@@ -158,10 +159,18 @@ func _physics_process(delta:float)->void:
 	var target:=move*speed
 	velocity.x=move_toward(velocity.x,target.x,delta*22.0)
 	velocity.z=move_toward(velocity.z,target.z,delta*22.0)
-	if is_on_floor():
-		velocity.y=4.1 if Input.is_action_just_pressed("jump") else -.15
+	var grounded_before:=is_on_floor()
+	var jumping:=Input.is_action_just_pressed("jump")
+	if grounded_before:
+		velocity.y=4.1 if jumping else -.15
 	else:velocity.y-=9.81*delta
+	var start_position:=global_position
+	var wanted:=Vector3(velocity.x,0.,velocity.z)*delta
 	move_and_slide()
+	if not jumping and (grounded_before or is_on_floor()) and wanted.length()>.003:
+		var actual:=global_position-start_position;actual.y=0.
+		if actual.dot(wanted.normalized())<wanted.length()*.45:
+			try_small_step(wanted-actual)
 	# The estate boundary, approach road, and river bank are walkable; water is not.
 	position.x=clampf(position.x,-205,224.5)
 	position.z=clampf(position.z,-130,130)
@@ -172,6 +181,27 @@ func _physics_process(delta:float)->void:
 	if is_instance_valid(sfx):update_step_audio(delta)
 	if position.y < -5:
 		position=Vector3(202,0.35,-2);velocity=Vector3.ZERO
+
+
+# Real swept collision step-up: only traverse <=10 cm obstacles with a clear
+# upward sweep, clear forward sweep, and a walkable floor under the new capsule.
+# No teleport through walls, no step during jump or airborne falling.
+func try_small_step(horizontal:Vector3)->void:
+	horizontal.y=0.
+	if horizontal.length()<.002:return
+	var origin:=global_transform
+	var lift:=Vector3.UP*.115
+	if test_move(origin,lift):return
+	var raised:=origin;raised.origin+=lift
+	if test_move(raised,horizontal):return
+	raised.origin+=horizontal
+	var floor_hit:=KinematicCollision3D.new()
+	if not test_move(raised,Vector3.DOWN*.167,floor_hit,.001,false):return
+	if floor_hit.get_normal().y<cos(floor_max_angle):return
+	var target_y:float=raised.origin.y+floor_hit.get_travel().y
+	var rise:float=target_y-origin.origin.y
+	if rise<-.025 or rise>.105:return
+	raised.origin.y=target_y;global_transform=raised;velocity.y=-.15;small_step_count+=1
 
 
 func queue_interact()->void:
