@@ -19,6 +19,9 @@ var moved_m:float=0.
 var visible_count:int=0
 var visible_by_species:Dictionary={}
 var geometry_triangles:Dictionary={}
+var optimized_visuals:bool=false
+var outside_visuals:bool=false
+var out_of_range_fast_frames:int=0
 func build(plan:Array)->void:
  rng.seed=520120;rendered=DisplayServer.get_name()!="headless"
  var manifest:Dictionary=JSON.parse_string(FileAccess.get_file_as_string(BASE+"manifest.json"))
@@ -77,6 +80,18 @@ func step(dt:float)->void:
  assert(valid())
 func update_visuals()->void:
  var cam:=get_viewport().get_camera_3d();if not cam:return
+ if optimized_visuals:
+  var plan_pos:=Vector2(cam.global_position.x+200.,cam.global_position.z+125.);var eligible:=false
+  for c in cells.values():
+   var r:Rect2=c.rect;var closest:=plan_pos.clamp(r.position,r.end)
+   if closest.distance_squared_to(plan_pos)<=14.*14.:eligible=true;break
+  if not eligible:
+   if not outside_visuals:
+    visible_by_species.clear()
+    for id in batches:batches[id].visible_instance_count=0;visible_by_species[id]=0
+   visible_count=0;outside_visuals=true;out_of_range_fast_frames+=1;return
+  outside_visuals=false
+ else:outside_visuals=false
  var indices:Dictionary={};for id in batches:indices[id]=0
  for a in fish:
   var pos:=Vector3(a.position.x-200.,a.depth+.012*sin(float(a.phase)*TAU),a.position.y-125.)

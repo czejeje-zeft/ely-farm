@@ -11,6 +11,7 @@ var last:=Vector3.INF
 var lastdir:=Vector3.ZERO
 var drawn:int=0
 var triangle_count:int=0
+var optimized_visuals:bool=false
 func setup(old:EstateGrassA50)->void:
  previous=old;model=Field.new();model.lawn=false;add_child(model);model.process_mode=Node.PROCESS_MODE_DISABLED
  for v in range(4):
@@ -27,12 +28,13 @@ func refresh(force:bool=false)->void:
  var ix:=floori(c.x/.50);var iz:=floori(c.z/.50)
  for i in range(-32,33):
   for j in range(-32,33):
-   var p:=Vector2((ix+i+.5)*.50,(iz+j+.5)*.50);var d:=p.distance_to(Vector2(c.x,c.z));if d>15.8 or not previous.patch_allowed(p):continue
+   var p:=Vector2((ix+i+.5)*.50,(iz+j+.5)*.50);var d:=p.distance_to(Vector2(c.x,c.z));if d>15.8 or (not optimized_visuals and not previous.patch_allowed(p)):continue
    var world:=Vector3(p.x,.045 if p.x+200.<400. else -.086,p.y);var rnd:=jitter(ix+i,iz+j)
    if d>1.4 and not cam.is_position_in_frustum(world+Vector3.UP*.12):
     var visible_tile:=false;for o in [Vector3(-.35,.1,-.35),Vector3(.35,.1,.35),Vector3(.35,.1,-.35),Vector3(-.35,.1,.35)]:
      if cam.is_position_in_frustum(world+o):visible_tile=true;break
     if not visible_tile:continue
+   if optimized_visuals and not previous.patch_allowed(p):continue
    var lod:int=0 if d<2.0+rnd*.45 else 1 if d<5.1+rnd*.8 else 2
    if d>10.5 and rnd<smoothstep(10.5,15.8,d):continue
    var key:=str(posmod((ix+i)*3+iz+j,4))+":"+str(lod);var mm:MultiMesh=batches[key];var q:int=used[key];if q>=mm.instance_count:continue

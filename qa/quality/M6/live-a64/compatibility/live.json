@@ -1,0 +1,513 @@
+{
+	"actors_simulated": true,
+	"actual_native": true,
+	"facade": "A55 unchanged",
+	"fixed_time_only": true,
+	"physical_android": false,
+	"samples": [
+		{
+			"animal": {
+				"all_walk_distance_m": 78.8326564758634,
+				"culled_visual_only": 206,
+				"far": 0,
+				"far_pose_batch_changes": 0,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 0,
+				"max_wander_m": 1.5494304895401,
+				"moving_now": 52,
+				"near": 0,
+				"near_high": 0,
+				"walk_distance_by_species": {
+					"cow": 10.4030784258619,
+					"dorper": 15.44606745,
+					"duck": 13.9575984,
+					"goose": 9.4801597,
+					"hen": 28.4167191,
+					"turkey": 1.1290334
+				}
+			},
+			"animal_delta_m": 77.3231882758634,
+			"animal_earlyouts": 0,
+			"file": "courtyard-baseline.png",
+			"fish": {
+				"actual_count_by_species": {
+					"gabus": 12,
+					"gurame": 12,
+					"lele": 12,
+					"nila": 12,
+					"sepat": 12
+				},
+				"actual_swim_m": 49.2748137253023,
+				"actual_visible_by_species": {
+					"gabus": 0,
+					"gurame": 0,
+					"lele": 0,
+					"nila": 0,
+					"sepat": 0
+				},
+				"feed_consumed_g": 0,
+				"feed_stock_g": 20000,
+				"mass_conserved": true,
+				"native_lod_triangles_per_species": {
+					"gabus": 3052,
+					"gurame": 3112,
+					"lele": 3212,
+					"nila": 3052,
+					"sepat": 3112
+				},
+				"simulation_count": 60,
+				"visually_drawn": 0
+			},
+			"fish_delta_m": 43.5451842223601,
+			"fish_earlyouts": 0,
+			"grass_drawn": 0,
+			"median_fps": 18.6671644577189,
+			"median_process_ms": 35.998,
+			"p95_frame_ms": 61.883,
+			"site": "courtyard",
+			"variant": "baseline"
+		},
+		{
+			"animal": {
+				"all_walk_distance_m": 133.924552931094,
+				"culled_visual_only": 206,
+				"far": 0,
+				"far_pose_batch_changes": 0,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 0,
+				"max_wander_m": 2.66698837280273,
+				"moving_now": 71,
+				"near": 0,
+				"near_high": 0,
+				"walk_distance_by_species": {
+					"cow": 17.8242180810869,
+					"dorper": 22.7268129,
+					"duck": 26.998839,
+					"goose": 20.1409938,
+					"hen": 44.56767645,
+					"turkey": 1.6660127
+				}
+			},
+			"animal_delta_m": 48.1785869549871,
+			"animal_earlyouts": 29,
+			"file": "courtyard-optimized.png",
+			"fish": {
+				"actual_count_by_species": {
+					"gabus": 12,
+					"gurame": 12,
+					"lele": 12,
+					"nila": 12,
+					"sepat": 12
+				},
+				"actual_swim_m": 96.2577756494296,
+				"actual_visible_by_species": {
+					"gabus": 0,
+					"gurame": 0,
+					"lele": 0,
+					"nila": 0,
+					"sepat": 0
+				},
+				"feed_consumed_g": 0,
+				"feed_stock_g": 20000,
+				"mass_conserved": true,
+				"native_lod_triangles_per_species": {
+					"gabus": 3052,
+					"gurame": 3112,
+					"lele": 3212,
+					"nila": 3052,
+					"sepat": 3112
+				},
+				"simulation_count": 60,
+				"visually_drawn": 0
+			},
+			"fish_delta_m": 40.107406520597,
+			"fish_earlyouts": 29,
+			"grass_drawn": 0,
+			"median_fps": 19.9389867006959,
+			"median_process_ms": 38.431,
+			"p95_frame_ms": 58.196,
+			"site": "courtyard",
+			"variant": "optimized"
+		},
+		{
+			"animal": {
+				"all_walk_distance_m": 225.077607600463,
+				"culled_visual_only": 76,
+				"far": 122,
+				"far_pose_batch_changes": 812,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 8,
+				"max_wander_m": 4.07398223876953,
+				"moving_now": 59,
+				"near": 8,
+				"near_high": 1,
+				"walk_distance_by_species": {
+					"cow": 26.0007156504691,
+					"dorper": 39.3976786500001,
+					"duck": 49.3851478999999,
+					"goose": 33.4758992499999,
+					"hen": 74.2296505500001,
+					"turkey": 2.5885156
+				}
+			},
+			"animal_delta_m": 77.4043501138887,
+			"animal_earlyouts": 29,
+			"file": "animal-pond-baseline.png",
+			"fish": {
+				"actual_count_by_species": {
+					"gabus": 12,
+					"gurame": 12,
+					"lele": 12,
+					"nila": 12,
+					"sepat": 12
+				},
+				"actual_swim_m": 143.240737573555,
+				"actual_visible_by_species": {
+					"gabus": 0,
+					"gurame": 0,
+					"lele": 0,
+					"nila": 0,
+					"sepat": 0
+				},
+				"feed_consumed_g": 0,
+				"feed_stock_g": 20000,
+				"mass_conserved": true,
+				"native_lod_triangles_per_species": {
+					"gabus": 3052,
+					"gurame": 3112,
+					"lele": 3212,
+					"nila": 3052,
+					"sepat": 3112
+				},
+				"simulation_count": 60,
+				"visually_drawn": 0
+			},
+			"fish_delta_m": 40.1074065205948,
+			"fish_earlyouts": 29,
+			"grass_drawn": 285,
+			"median_fps": 20.1560074980348,
+			"median_process_ms": 49.879,
+			"p95_frame_ms": 56.04,
+			"site": "animal-pond",
+			"variant": "baseline"
+		},
+		{
+			"animal": {
+				"all_walk_distance_m": 302.977929736325,
+				"culled_visual_only": 74,
+				"far": 124,
+				"far_pose_batch_changes": 1440,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 8,
+				"max_wander_m": 5.4389762878418,
+				"moving_now": 70,
+				"near": 8,
+				"near_high": 1,
+				"walk_distance_by_species": {
+					"cow": 40.3489431863651,
+					"dorper": 51.0559439500001,
+					"duck": 66.3768518999998,
+					"goose": 47.0393131999999,
+					"hen": 94.8386208,
+					"turkey": 3.3182567
+				}
+			},
+			"animal_delta_m": 67.7890961858633,
+			"animal_earlyouts": 29,
+			"file": "animal-pond-optimized.png",
+			"fish": {
+				"actual_count_by_species": {
+					"gabus": 12,
+					"gurame": 12,
+					"lele": 12,
+					"nila": 12,
+					"sepat": 12
+				},
+				"actual_swim_m": 186.78592179591,
+				"actual_visible_by_species": {
+					"gabus": 0,
+					"gurame": 0,
+					"lele": 0,
+					"nila": 0,
+					"sepat": 0
+				},
+				"feed_consumed_g": 0,
+				"feed_stock_g": 20000,
+				"mass_conserved": true,
+				"native_lod_triangles_per_species": {
+					"gabus": 3052,
+					"gurame": 3112,
+					"lele": 3212,
+					"nila": 3052,
+					"sepat": 3112
+				},
+				"simulation_count": 60,
+				"visually_drawn": 0
+			},
+			"fish_delta_m": 37.8155547194133,
+			"fish_earlyouts": 57,
+			"grass_drawn": 285,
+			"median_fps": 22.6055112236363,
+			"median_process_ms": 43.085,
+			"p95_frame_ms": 64.768,
+			"site": "animal-pond",
+			"variant": "optimized"
+		},
+		{
+			"animal": {
+				"all_walk_distance_m": 368.0327001715,
+				"culled_visual_only": 206,
+				"far": 0,
+				"far_pose_batch_changes": 1564,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 8,
+				"max_wander_m": 6.48727750778198,
+				"moving_now": 61,
+				"near": 0,
+				"near_high": 0,
+				"walk_distance_by_species": {
+					"cow": 44.8873368215933,
+					"dorper": 62.03376575,
+					"duck": 83.4452501999999,
+					"goose": 57.3530421999999,
+					"hen": 116.8298241,
+					"turkey": 3.48348109999999
+				}
+			},
+			"animal_delta_m": 54.3620488093197,
+			"animal_earlyouts": 29,
+			"file": "farm-road-baseline.png",
+			"fish": {
+				"actual_count_by_species": {
+					"gabus": 12,
+					"gurame": 12,
+					"lele": 12,
+					"nila": 12,
+					"sepat": 12
+				},
+				"actual_swim_m": 226.8933283165,
+				"actual_visible_by_species": {
+					"gabus": 0,
+					"gurame": 0,
+					"lele": 0,
+					"nila": 0,
+					"sepat": 0
+				},
+				"feed_consumed_g": 0,
+				"feed_stock_g": 20000,
+				"mass_conserved": true,
+				"native_lod_triangles_per_species": {
+					"gabus": 3052,
+					"gurame": 3112,
+					"lele": 3212,
+					"nila": 3052,
+					"sepat": 3112
+				},
+				"simulation_count": 60,
+				"visually_drawn": 0
+			},
+			"fish_delta_m": 33.2318511170602,
+			"fish_earlyouts": 57,
+			"grass_drawn": 221,
+			"median_fps": 24.5863349150542,
+			"median_process_ms": 36.951,
+			"p95_frame_ms": 44.542,
+			"site": "farm-road",
+			"variant": "baseline"
+		},
+		{
+			"animal": {
+				"all_walk_distance_m": 436.823837755895,
+				"culled_visual_only": 206,
+				"far": 0,
+				"far_pose_batch_changes": 1564,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 8,
+				"max_wander_m": 7.75583267211914,
+				"moving_now": 70,
+				"near": 0,
+				"near_high": 0,
+				"walk_distance_by_species": {
+					"cow": 57.8094175560306,
+					"dorper": 71.1743901,
+					"duck": 97.7167198,
+					"goose": 69.8342899999999,
+					"hen": 135.483744,
+					"turkey": 4.80527629999999
+				}
+			},
+			"animal_delta_m": 55.9089139844027,
+			"animal_earlyouts": 29,
+			"file": "farm-road-optimized.png",
+			"fish": {
+				"actual_count_by_species": {
+					"gabus": 12,
+					"gurame": 12,
+					"lele": 12,
+					"nila": 12,
+					"sepat": 12
+				},
+				"actual_swim_m": 260.125179433562,
+				"actual_visible_by_species": {
+					"gabus": 0,
+					"gurame": 0,
+					"lele": 0,
+					"nila": 0,
+					"sepat": 0
+				},
+				"feed_consumed_g": 0,
+				"feed_stock_g": 20000,
+				"mass_conserved": true,
+				"native_lod_triangles_per_species": {
+					"gabus": 3052,
+					"gurame": 3112,
+					"lele": 3212,
+					"nila": 3052,
+					"sepat": 3112
+				},
+				"simulation_count": 60,
+				"visually_drawn": 0
+			},
+			"fish_delta_m": 26.3562957135321,
+			"fish_earlyouts": 78,
+			"grass_drawn": 221,
+			"median_fps": 30.7012157681444,
+			"median_process_ms": 35.269,
+			"p95_frame_ms": 37.234,
+			"site": "farm-road",
+			"variant": "optimized"
+		},
+		{
+			"animal": {
+				"all_walk_distance_m": 493.847671992481,
+				"culled_visual_only": 206,
+				"far": 0,
+				"far_pose_batch_changes": 1564,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 8,
+				"max_wander_m": 8.64065647125244,
+				"moving_now": 58,
+				"near": 0,
+				"near_high": 0,
+				"walk_distance_by_species": {
+					"cow": 60.4928016926627,
+					"dorper": 81.4717684,
+					"duck": 113.6587349,
+					"goose": 79.2898291499999,
+					"hen": 153.82635015,
+					"turkey": 5.10818769999999
+				}
+			},
+			"animal_delta_m": 45.9431860059085,
+			"animal_earlyouts": 29,
+			"file": "fish-cell-baseline.png",
+			"fish": {
+				"actual_count_by_species": {
+					"gabus": 12,
+					"gurame": 12,
+					"lele": 12,
+					"nila": 12,
+					"sepat": 12
+				},
+				"actual_swim_m": 293.357030550635,
+				"actual_visible_by_species": {
+					"gabus": 0,
+					"gurame": 0,
+					"lele": 0,
+					"nila": 0,
+					"sepat": 0
+				},
+				"feed_consumed_g": 0,
+				"feed_stock_g": 20000,
+				"mass_conserved": true,
+				"native_lod_triangles_per_species": {
+					"gabus": 3052,
+					"gurame": 3112,
+					"lele": 3212,
+					"nila": 3052,
+					"sepat": 3112
+				},
+				"simulation_count": 60,
+				"visually_drawn": 0
+			},
+			"fish_delta_m": 26.3562957135409,
+			"fish_earlyouts": 78,
+			"grass_drawn": 0,
+			"median_fps": 30.1977955609241,
+			"median_process_ms": 200.638,
+			"p95_frame_ms": 38.772,
+			"site": "fish-cell",
+			"variant": "baseline"
+		},
+		{
+			"animal": {
+				"all_walk_distance_m": 556.327577768731,
+				"culled_visual_only": 206,
+				"far": 0,
+				"far_pose_batch_changes": 1564,
+				"far_pose_meshes": 48,
+				"individuals": 206,
+				"max_near": 8,
+				"max_wander_m": 9.91626644134521,
+				"moving_now": 68,
+				"near": 0,
+				"near_high": 0,
+				"walk_distance_by_species": {
+					"cow": 68.7639777688588,
+					"dorper": 90.65775565,
+					"duck": 129.2333136,
+					"goose": 89.0445377999999,
+					"hen": 173.327043449999,
+					"turkey": 5.30094949999999
+				}
+			},
+			"animal_delta_m": 52.3132652681186,
+			"animal_earlyouts": 50,
+			"file": "fish-cell-optimized.png",
+			"fish": {
+				"actual_count_by_species": {
+					"gabus": 12,
+					"gurame": 12,
+					"lele": 12,
+					"nila": 12,
+					"sepat": 12
+				},
+				"actual_swim_m": 326.588881667708,
+				"actual_visible_by_species": {
+					"gabus": 0,
+					"gurame": 0,
+					"lele": 0,
+					"nila": 0,
+					"sepat": 0
+				},
+				"feed_consumed_g": 0,
+				"feed_stock_g": 20000,
+				"mass_conserved": true,
+				"native_lod_triangles_per_species": {
+					"gabus": 3052,
+					"gurame": 3112,
+					"lele": 3212,
+					"nila": 3052,
+					"sepat": 3112
+				},
+				"simulation_count": 60,
+				"visually_drawn": 0
+			},
+			"fish_delta_m": 27.5022216141297,
+			"fish_earlyouts": 78,
+			"grass_drawn": 0,
+			"median_fps": 30.1014418590651,
+			"median_process_ms": 393.338,
+			"p95_frame_ms": 36.253,
+			"site": "fish-cell",
+			"variant": "optimized"
+		}
+	]
+}

@@ -193,3 +193,14 @@ A61 OWNER DESIGN CORRECTION: exact A55 original plaster facade, stone columns an
 A61 native Continue and headless New/Continue verified; actual garden 16.83m, road 9.90m. A57 fixed CI succeeded, superseded by user corrected A61, no old facade release offered. User confirmed lanjutkan 10:29 WIB. A61 lean CI pending.
 
 A62 same A55 facade retained. Actual 16 matched native Eco profiles: courtyard 16.35->24.7 FPS day; 14.49->23.61 night; living 21.1->29.9 day /20.3->30.8 night; garage 19.7->33.4 day. 121 fixture surfaces to 81 preserving 41,784 triangles, redundant daytime artificial lights off, night design preserved. These are stationary visual profiles, not live game FPS. Actual native and headless New/Continue passed including step-up. A62 lean CI pending. M1 still FAIL, physical Android not verified.
+
+
+### A63-A66 checkpoint (2026-12-28)
+- A62 CI success: Android 407943169 bytes, Windows 421877029 bytes (run 52218500064). Native route and strict headless verified; Android physical test remains open.
+- A63 native diagnostic: 51200 near triangles at 2 cm and 12800 medium; original surface clipped, real scan displacement, underlying physical collision unchanged. Clay review confirms relief. Ground still lacks photoreal quality.
+- A64 real simulation online (206 animals, 60 fish), fixed time only: courtyard 18.67 to 19.94 FPS; animal pond 20.16 to 22.61; road 24.59 to 30.70; fish-cell 30.20 to 30.10. Both active movement and fish feed mass checked. Fish-cell sample did not show visible fish; re-entry visual validation pending.
+- A65 native matched road aggregate: 514 closed geometry stones in macro diagnostic, 11-48 mm diameter and matched coarse or micro triangle heights; actual native diagnostic daylight only.
+- A66 integrated A63-A65 on actual A62 game, A55 plaster facade and 45 lamps unchanged; New native route 16.833 m courtyard and 9.896 m road, actual road 530 gravel meshes / 33920 tris. Continue and headless pending at time of checkpoint.
+- Quality gate M1 remains FAIL (not hyperreal); prioritize plant leaf material and realistic daylight samples, then anti-aliasing and mobile actual FPS. M0 pass; M2-M6 partial; M7 not started.
+
+- A66 native Continue passed at 10:24; both strict headless New and Continue passed. An exact out-of-road aggregate early-out was added after the native route; A67 review runs the same code.

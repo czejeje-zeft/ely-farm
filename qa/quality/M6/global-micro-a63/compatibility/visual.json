@@ -1,0 +1,212 @@
+{
+	"actual_native": true,
+	"facade": "A55 unchanged",
+	"global_micro": {
+		"global_patch_active": true,
+		"height_source": "real turf/mud/gravel scan displacement",
+		"medium_triangles": 12800,
+		"near_grid_m": 0.02,
+		"near_triangles": 51200,
+		"old_surface_clipped_not_overlay": true,
+		"physical_base_collision_preserved": true
+	},
+	"note": "Near rendered geometry outside yard replaces ground/road surface via clip, existing physical base collision retained.",
+	"physical_android": false,
+	"samples": [
+		{
+			"camera_position": "(-80.0, 1.750548, -2.0)",
+			"file": "farm-road-eye-before.png",
+			"median_draw_calls": 1802,
+			"median_fps": 24.997500249975,
+			"median_primitives": 634719,
+			"median_process_ms": 47.921,
+			"orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+			"p95_frame_ms": 53.818,
+			"site": "farm-road-eye",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-79.0, 1.733672, -3.300003)",
+			"file": "farm-road-ground-before.png",
+			"median_draw_calls": 1724,
+			"median_fps": 19.941770031508,
+			"median_primitives": 623069,
+			"median_process_ms": 46.076,
+			"orientation": "[X: (-0.391141, 0.0, 0.920331), Y: (0.342055, 0.928367, 0.145374), Z: (-0.854404, 0.371666, -0.363122)]",
+			"p95_frame_ms": 56.676,
+			"site": "farm-road-ground",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-80.0, 1.720391, -6.0)",
+			"file": "crop-soil-ground-before.png",
+			"median_draw_calls": 2446,
+			"median_fps": 20.4771168219515,
+			"median_primitives": 962689,
+			"median_process_ms": 51.634,
+			"orientation": "[X: (0.972387, 0.0, 0.233372), Y: (0.130285, 0.829659, -0.542856), Z: (-0.193619, 0.558271, 0.80675)]",
+			"p95_frame_ms": 58.759,
+			"site": "crop-soil-ground",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-77.0, 1.720391, 2.0)",
+			"file": "forage-field-edge-before.png",
+			"median_draw_calls": 1418,
+			"median_fps": 23.4829983092241,
+			"median_primitives": 1112187,
+			"median_process_ms": 68.026,
+			"orientation": "[X: (-0.83205, 0.0, 0.5547), Y: (0.238832, 0.902562, 0.358248), Z: (-0.500651, 0.43056, -0.750977)]",
+			"p95_frame_ms": 46.541,
+			"site": "forage-field-edge",
+			"variant": "before"
+		},
+		{
+			"camera_position": "(-80.0, 1.750664, -2.0)",
+			"file": "farm-road-eye-micro-after.png",
+			"median_draw_calls": 1804,
+			"median_fps": 23.5787885218457,
+			"median_primitives": 746705,
+			"median_process_ms": 56.914,
+			"micro": {
+				"global_patch_active": true,
+				"height_source": "real turf/mud/gravel scan displacement",
+				"medium_triangles": 12800,
+				"near_grid_m": 0.02,
+				"near_triangles": 51200,
+				"old_surface_clipped_not_overlay": true,
+				"physical_base_collision_preserved": true
+			},
+			"orientation": "[X: (-0.0, 0.0, 1.0), Y: (0.015198, 0.999885, 0.0), Z: (-0.999885, 0.015198, -0.0)]",
+			"p95_frame_ms": 47.21,
+			"site": "farm-road-eye",
+			"variant": "micro-after"
+		},
+		{
+			"camera_position": "(-79.0, 1.733672, -3.300003)",
+			"file": "farm-road-ground-micro-after.png",
+			"median_draw_calls": 1726,
+			"median_fps": 23.5404896421846,
+			"median_primitives": 735053,
+			"median_process_ms": 52.865,
+			"micro": {
+				"global_patch_active": true,
+				"height_source": "real turf/mud/gravel scan displacement",
+				"medium_triangles": 12800,
+				"near_grid_m": 0.02,
+				"near_triangles": 51200,
+				"old_surface_clipped_not_overlay": true,
+				"physical_base_collision_preserved": true
+			},
+			"orientation": "[X: (-0.391141, 0.0, 0.920331), Y: (0.342055, 0.928367, 0.145374), Z: (-0.854404, 0.371666, -0.363122)]",
+			"p95_frame_ms": 53.711,
+			"site": "farm-road-ground",
+			"variant": "micro-after"
+		},
+		{
+			"camera_position": "(-80.0, 1.720391, -6.0)",
+			"file": "crop-soil-ground-micro-after.png",
+			"median_draw_calls": 2448,
+			"median_fps": 24.4492799687049,
+			"median_primitives": 1026689,
+			"median_process_ms": 40.188,
+			"micro": {
+				"global_patch_active": true,
+				"height_source": "real turf/mud/gravel scan displacement",
+				"medium_triangles": 12800,
+				"near_grid_m": 0.02,
+				"near_triangles": 51200,
+				"old_surface_clipped_not_overlay": true,
+				"physical_base_collision_preserved": true
+			},
+			"orientation": "[X: (0.972387, 0.0, 0.233372), Y: (0.130285, 0.829659, -0.542856), Z: (-0.193619, 0.558271, 0.80675)]",
+			"p95_frame_ms": 49.122,
+			"site": "crop-soil-ground",
+			"variant": "micro-after"
+		},
+		{
+			"camera_position": "(-77.0, 1.720391, 2.0)",
+			"file": "forage-field-edge-micro-after.png",
+			"median_draw_calls": 1420,
+			"median_fps": 23.9177230327673,
+			"median_primitives": 1176187,
+			"median_process_ms": 46.166,
+			"micro": {
+				"global_patch_active": true,
+				"height_source": "real turf/mud/gravel scan displacement",
+				"medium_triangles": 12800,
+				"near_grid_m": 0.02,
+				"near_triangles": 51200,
+				"old_surface_clipped_not_overlay": true,
+				"physical_base_collision_preserved": true
+			},
+			"orientation": "[X: (-0.83205, 0.0, 0.5547), Y: (0.238832, 0.902562, 0.358248), Z: (-0.500651, 0.43056, -0.750977)]",
+			"p95_frame_ms": 51.885,
+			"site": "forage-field-edge",
+			"variant": "micro-after"
+		},
+		{
+			"camera_position": "(-79.0, 1.733672, -3.300003)",
+			"file": "farm-road-ground-micro-clay.png",
+			"median_draw_calls": 1726,
+			"median_fps": 25.2162291650907,
+			"median_primitives": 735053,
+			"median_process_ms": 42.583,
+			"micro": {
+				"global_patch_active": true,
+				"height_source": "real turf/mud/gravel scan displacement",
+				"medium_triangles": 12800,
+				"near_grid_m": 0.02,
+				"near_triangles": 51200,
+				"old_surface_clipped_not_overlay": true,
+				"physical_base_collision_preserved": true
+			},
+			"orientation": "[X: (-0.391141, 0.0, 0.920331), Y: (0.342055, 0.928367, 0.145374), Z: (-0.854404, 0.371666, -0.363122)]",
+			"p95_frame_ms": 46.665,
+			"site": "farm-road-ground",
+			"variant": "micro-clay"
+		},
+		{
+			"camera_position": "(-78.5, 0.35, -2.9)",
+			"file": "road-low-diagnostic-micro-pbr.png",
+			"median_draw_calls": 1744,
+			"median_fps": 24.3326763510719,
+			"median_primitives": 741715,
+			"median_process_ms": 28.189,
+			"micro": {
+				"global_patch_active": true,
+				"height_source": "real turf/mud/gravel scan displacement",
+				"medium_triangles": 12800,
+				"near_grid_m": 0.02,
+				"near_triangles": 51200,
+				"old_surface_clipped_not_overlay": true,
+				"physical_base_collision_preserved": true
+			},
+			"orientation": "[X: (-0.316228, 0.0, 0.948683), Y: (0.182525, 0.981317, 0.060842), Z: (-0.930959, 0.192398, -0.31032)]",
+			"p95_frame_ms": 52.52,
+			"site": "road-low-diagnostic",
+			"variant": "micro-pbr"
+		},
+		{
+			"camera_position": "(-78.5, 0.35, -2.9)",
+			"file": "road-low-diagnostic-micro-clay.png",
+			"median_draw_calls": 1750,
+			"median_fps": 29.5586887765659,
+			"median_primitives": 742919,
+			"median_process_ms": 623.246,
+			"micro": {
+				"global_patch_active": true,
+				"height_source": "real turf/mud/gravel scan displacement",
+				"medium_triangles": 12800,
+				"near_grid_m": 0.02,
+				"near_triangles": 51200,
+				"old_surface_clipped_not_overlay": true,
+				"physical_base_collision_preserved": true
+			},
+			"orientation": "[X: (-0.316228, 0.0, 0.948683), Y: (0.182525, 0.981317, 0.060842), Z: (-0.930959, 0.192398, -0.31032)]",
+			"p95_frame_ms": 42.73,
+			"site": "road-low-diagnostic",
+			"variant": "micro-clay"
+		}
+	]
+}

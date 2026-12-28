@@ -1,0 +1,76 @@
+{
+	"actual_native": true,
+	"diagnostic_light": "matched directional grazing daylight",
+	"facade": "A55 unchanged",
+	"physical_android": false,
+	"samples": [
+		{
+			"camera_position": "(-78.5, 1.74118, -2.900002)",
+			"file": "road-eye-before.png",
+			"median_draw_calls": 1792,
+			"median_fps": 17.8088046730303,
+			"median_primitives": 693649,
+			"median_process_ms": 49.254,
+			"orientation": "[X: (-0.141422, 0.0, 0.989949), Y: (0.428986, 0.90123, 0.061284), Z: (-0.892172, 0.433341, -0.127454)]",
+			"p95_frame_ms": 66.221,
+			"site": "road-eye",
+			"variant": "before"
+		},
+		{
+			"actual": {
+				"actual_closed_gravel": 514,
+				"diameter_m": [
+					0.011,
+					0.048
+				],
+				"photo_scan": "rock_01",
+				"surface": "matched coarse or micro triangle barycentric height; embedded closed mesh",
+				"triangles": 32896
+			},
+			"camera_position": "(-78.5, 1.74118, -2.900002)",
+			"file": "road-eye-closed-gravel.png",
+			"median_draw_calls": 1795,
+			"median_fps": 18.1937268029983,
+			"median_primitives": 726545,
+			"median_process_ms": 58.754,
+			"orientation": "[X: (-0.141422, 0.0, 0.989949), Y: (0.428986, 0.90123, 0.061284), Z: (-0.892172, 0.433341, -0.127454)]",
+			"p95_frame_ms": 68.616,
+			"site": "road-eye",
+			"variant": "closed-gravel"
+		},
+		{
+			"camera_position": "(-78.5, 0.25, -2.9)",
+			"file": "road-macro-before.png",
+			"median_draw_calls": 1751,
+			"median_fps": 21.2075583738044,
+			"median_primitives": 694969,
+			"median_process_ms": 43.624,
+			"orientation": "[X: (-0.316228, 0.0, 0.948683), Y: (0.124903, 0.991295, 0.041634), Z: (-0.940425, 0.13166, -0.313475)]",
+			"p95_frame_ms": 53.935,
+			"site": "road-macro",
+			"variant": "before"
+		},
+		{
+			"actual": {
+				"actual_closed_gravel": 514,
+				"diameter_m": [
+					0.011,
+					0.048
+				],
+				"photo_scan": "rock_01",
+				"surface": "matched coarse or micro triangle barycentric height; embedded closed mesh",
+				"triangles": 32896
+			},
+			"camera_position": "(-78.5, 0.25, -2.9)",
+			"file": "road-macro-closed-gravel.png",
+			"median_draw_calls": 1754,
+			"median_fps": 21.5554405932057,
+			"median_primitives": 727865,
+			"median_process_ms": 44.698,
+			"orientation": "[X: (-0.316228, 0.0, 0.948683), Y: (0.124903, 0.991295, 0.041634), Z: (-0.940425, 0.13166, -0.313475)]",
+			"p95_frame_ms": 53.196,
+			"site": "road-macro",
+			"variant": "closed-gravel"
+		}
+	]
+}

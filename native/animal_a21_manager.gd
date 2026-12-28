@@ -36,6 +36,9 @@ var player_ref:Node3D
 # Optional A52 controller; older candidate routes still use the same ordinary wander.
 var aquatic_controller:Node3D
 var rng:=RandomNumberGenerator.new()
+var optimized_visuals:bool=false
+var outside_visuals:bool=false
+var out_of_range_fast_frames:int=0
 func build(is_rendered:bool)->void:
  rendered=is_rendered;rng.seed=192604
  var sites:Array=JSON.parse_string(FileAccess.get_file_as_string("res://assets/generated/world/animal-sites.json"));var counts:Dictionary={}
@@ -75,10 +78,13 @@ func _physics_process(dt:float)->void:
   if refresh:selection_tick=0.
   update_visuals(refresh)
 func step(dt:float)->void:
+ var have_player:=is_instance_valid(player_ref);var player_pos:=Vector2.ZERO
+ if have_player:
+  var local_player:=to_local(player_ref.global_position);player_pos=Vector2(local_player.x,local_player.z)
  for a in agents:
   if is_instance_valid(aquatic_controller) and aquatic_controller.handles(a):aquatic_controller.step_agent(a,dt,self);continue
   a.timer=float(a.timer)-dt;var kind:String=a.species
-  if a.mode=="walk" and is_instance_valid(player_ref) and Vector2(to_local(player_ref.global_position).x,to_local(player_ref.global_position).z).distance_to(a.position)<float(RADIUS[kind])+.55:
+  if a.mode=="walk" and have_player and player_pos.distance_to(a.position)<float(RADIUS[kind])+.55:
    a.mode="idle";a.timer=1.3
   if a.mode=="walk":
    var diff:Vector2=a.goal-a.position;var travel:float=minf(diff.length(),float(SPEED[kind])*dt)
@@ -92,6 +98,19 @@ func step(dt:float)->void:
 func update_visuals(select:bool)->void:
  if not rendered:return
  var point:=current_focus()
+ if optimized_visuals and estate_mode and not focus_override and get_viewport().get_camera_3d():
+  # Exact planar lower bound from current agent positions (not stale homes).
+  var planar:=Vector2(point.x,point.z);var eligible:=false
+  for a in agents:
+   if planar.distance_squared_to(a.position)<=88.*88.:eligible=true;break
+  if not eligible:
+   if not outside_visuals:
+    for id in visual_nodes:visual_nodes[id].node.queue_free()
+    visual_nodes.clear()
+    for mm:MultiMesh in far_batches.values():phase_changes+=mm.visible_instance_count;mm.visible_instance_count=0
+   near_current=0;near_high=0;far_current=0;culled_current=agents.size();outside_visuals=true;out_of_range_fast_frames+=1;return
+  if outside_visuals:select=true;outside_visuals=false
+ elif outside_visuals:select=true;outside_visuals=false
  if select:
   var distances:Array=[]
   for i in range(agents.size()):
