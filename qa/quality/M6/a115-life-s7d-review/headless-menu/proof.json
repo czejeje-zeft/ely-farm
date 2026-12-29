@@ -1,0 +1,228 @@
+{
+	"actual_continue_button": true,
+	"actual_new_button": true,
+	"actual_save_main_menu_button": true,
+	"canonical_goods_state_equal": true,
+	"continue": {
+		"a55_facade_retained": true,
+		"apiary_headless_skip": {
+			"actual_source_replaced": 0,
+			"applied": false,
+			"headless_visual_skip": true
+		},
+		"clock_ms": 36001833,
+		"garden_headless_skip": {
+			"applied": false,
+			"headless_visual_skip": true,
+			"native_proof": false,
+			"native_selected_count": 0,
+			"reason": "headless visual allocations skipped"
+		},
+		"life_source_controls": {
+			"cache_hits": 1108,
+			"exact_mattress_source": {
+				"actor_grounded_bedside_abstraction": true,
+				"actual_berth_world_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-75.0396, 0.937, -97.785)]",
+				"actual_claims": 0,
+				"actual_mattress_local_bounds": "[P: (-0.7372, 0.41, -0.92), S: (1.4744, 0.2, 1.88)]",
+				"actual_mattress_support_y": 0.785000026226044,
+				"actual_refusals": 0,
+				"actual_releases": 0,
+				"berth_lower_face_above_mattress_m": 0.002,
+				"berth_size_m": "(0.55, 0.3, 1.76)",
+				"currently_claimed": false,
+				"exact_source_coarse_bed_shape_preserved": true,
+				"last_reason": "",
+				"visible_lying_body_animation": false
+			},
+			"exact_shower_source": {
+				"active": false,
+				"actual_source_nozzle_local": "(0.5928, 2.044, 0.0)",
+				"actual_source_tray_bounds": "[P: (-0.78, 0.0, -0.38), S: (1.56, 0.055, 0.76)]",
+				"actual_support": {},
+				"actual_tray_top_world": 0.230000019073486,
+				"claims": 0,
+				"no_avatar_nudity": true,
+				"refusals": 0,
+				"releases": 0,
+				"source_glass_unchanged": true,
+				"tray_collider_source_bounds_exact": true,
+				"visible_washing_animation": false
+			},
+			"exact_source_chair": true,
+			"no_active_occupancy": true,
+			"same_clock_ledger": true
+		},
+		"opening_maize_seed": 200,
+		"r61_contact_count": 3,
+		"r61_furniture": 51,
+		"r61_soft_goods": 9,
+		"r61_spines": 206,
+		"resource_gate": {
+			"bays": [
+				{
+					"bay": 1,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				},
+				{
+					"bay": 2,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				},
+				{
+					"bay": 3,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				},
+				{
+					"bay": 4,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				}
+			],
+			"doors": 12,
+			"far_pose_allocations": 0,
+			"lamps": 45,
+			"logical_roster": 206,
+			"native": false,
+			"near_scene_allocations": 0,
+			"obsolete_greenhouse_instances": 0,
+			"retained_shell_triangles": 68,
+			"same_ledger": true,
+			"same_s7_clock": true,
+			"validated_never_instantiated": 8624,
+			"windows": 17,
+			"year1_arrival_blocked": true
+		},
+		"runtime_schema": 4,
+		"shared_kitchen_and_clock": true,
+		"storage_source_controls": {
+			"actual_hay_anchor_unchanged": true,
+			"canonical_readouts": 16,
+			"exact_original_bodies": 29,
+			"new_hay_control": true,
+			"pending_storage_controls": 5,
+			"same_goods_and_clock": true,
+			"source_transforms_match_retired": true
+		}
+	},
+	"native_visual_claimed": false,
+	"new": {
+		"a55_facade_retained": true,
+		"apiary_headless_skip": {
+			"actual_source_replaced": 0,
+			"applied": false,
+			"headless_visual_skip": true
+		},
+		"clock_ms": 36000833,
+		"garden_headless_skip": {
+			"applied": false,
+			"headless_visual_skip": true,
+			"native_proof": false,
+			"native_selected_count": 0,
+			"reason": "headless visual allocations skipped"
+		},
+		"life_source_controls": {
+			"cache_hits": 1108,
+			"exact_mattress_source": {
+				"actor_grounded_bedside_abstraction": true,
+				"actual_berth_world_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-75.0396, 0.937, -97.785)]",
+				"actual_claims": 0,
+				"actual_mattress_local_bounds": "[P: (-0.7372, 0.41, -0.92), S: (1.4744, 0.2, 1.88)]",
+				"actual_mattress_support_y": 0.785000026226044,
+				"actual_refusals": 0,
+				"actual_releases": 0,
+				"berth_lower_face_above_mattress_m": 0.002,
+				"berth_size_m": "(0.55, 0.3, 1.76)",
+				"currently_claimed": false,
+				"exact_source_coarse_bed_shape_preserved": true,
+				"last_reason": "",
+				"visible_lying_body_animation": false
+			},
+			"exact_shower_source": {
+				"active": false,
+				"actual_source_nozzle_local": "(0.5928, 2.044, 0.0)",
+				"actual_source_tray_bounds": "[P: (-0.78, 0.0, -0.38), S: (1.56, 0.055, 0.76)]",
+				"actual_support": {},
+				"actual_tray_top_world": 0.230000019073486,
+				"claims": 0,
+				"no_avatar_nudity": true,
+				"refusals": 0,
+				"releases": 0,
+				"source_glass_unchanged": true,
+				"tray_collider_source_bounds_exact": true,
+				"visible_washing_animation": false
+			},
+			"exact_source_chair": true,
+			"no_active_occupancy": true,
+			"same_clock_ledger": true
+		},
+		"opening_maize_seed": 200,
+		"r61_contact_count": 3,
+		"r61_furniture": 51,
+		"r61_soft_goods": 9,
+		"r61_spines": 206,
+		"resource_gate": {
+			"bays": [
+				{
+					"bay": 1,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				},
+				{
+					"bay": 2,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				},
+				{
+					"bay": 3,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				},
+				{
+					"bay": 4,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				}
+			],
+			"doors": 12,
+			"far_pose_allocations": 0,
+			"lamps": 45,
+			"logical_roster": 206,
+			"native": false,
+			"near_scene_allocations": 0,
+			"obsolete_greenhouse_instances": 0,
+			"retained_shell_triangles": 68,
+			"same_ledger": true,
+			"same_s7_clock": true,
+			"validated_never_instantiated": 8624,
+			"windows": 17,
+			"year1_arrival_blocked": true
+		},
+		"runtime_schema": 4,
+		"shared_kitchen_and_clock": true,
+		"storage_source_controls": {
+			"actual_hay_anchor_unchanged": true,
+			"canonical_readouts": 16,
+			"exact_original_bodies": 29,
+			"new_hay_control": true,
+			"pending_storage_controls": 5,
+			"same_goods_and_clock": true,
+			"source_transforms_match_retired": true
+		}
+	},
+	"position_error_m": 0.0408750027418137,
+	"restored_ms": 36001833,
+	"saved_ms": 36001000,
+	"saved_runtime_schema": 4.0,
+	"saved_schema": 2.0
+}
