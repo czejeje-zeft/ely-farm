@@ -1,0 +1,1192 @@
+{
+  "actual_lean_import_both_platform_byte_parity": true,
+  "actual_blob_stream_uses": {
+    "s3tc": 330,
+    "etc2": 330
+  },
+  "actual_ctex_sizes": {
+    "baseline_s3tc": 30109608,
+    "baseline_etc2": 30109608,
+    "candidate_s3tc": 4548112,
+    "candidate_etc2": 4548112
+  },
+  "canonical_receipts": [
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-b06dd9f8c4168705876c82a419e44066baa0ea9fb893da08b3d02f9acadd1d8c-bfe4b4d2122e.jpg",
+      "encoded_sha256": "b06dd9f8c4168705876c82a419e44066baa0ea9fb893da08b3d02f9acadd1d8c",
+      "role": "color",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "ea962aac4b2a6f15febd77e5cca006bdd4aa65bb68489ce4cf586d29837b2c7f"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "d509bfa7a520d8a36b13dad6661d5043950d32acb705153137ed1bce4918642b"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-9b943ef6044d5c1d3718e5b2cb78b4a4099f9043b3e9dbc2ec0f3899d9ec747d-bfe4b4d2122e.jpg",
+      "encoded_sha256": "9b943ef6044d5c1d3718e5b2cb78b4a4099f9043b3e9dbc2ec0f3899d9ec747d",
+      "role": "normal",
+      "used": 15,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "f4987dfa5d02570859bf4e7098e43fd1823ffa7645c0025bda18bd5f1ca4756e"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "0bd29c7792a3fda76c2ed9d1b4cef46555f5b17a8bc04e0064d7cf98f14e2c08"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-f58efcfbcedbf0ca431a511d993c9f5900947df0cc6da4ce282f4701b182c1c5-bfe4b4d2122e.jpg",
+      "encoded_sha256": "f58efcfbcedbf0ca431a511d993c9f5900947df0cc6da4ce282f4701b182c1c5",
+      "role": "color",
+      "used": 18,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "5edef30cad20862349de8092e71a4a65ad3f5806d906bcd6824636fef91cfd06"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "f63103638cdc31e14584cfff8ad717662c08347ff51fa65effe26d06ac77ad1b"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-515c9a450d33d5072c277770599514f16ee6fadd3ebcfab79e421d8c56e95d49-bfe4b4d2122e.jpg",
+      "encoded_sha256": "515c9a450d33d5072c277770599514f16ee6fadd3ebcfab79e421d8c56e95d49",
+      "role": "normal",
+      "used": 18,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "5c6f366e71089570b0f2d151d1d84d6bd1c4de849b016ed16f77949ca28cfa1c"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "059895c0c8c66bf0888dcb87913d8701d22617e9ab03e402f3f6834d2076ea45"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-dbd707f0161e68162feb7ab053da0b1add45ae3e8a6f81a69970b673bd9d43e5-bfe4b4d2122e.jpg",
+      "encoded_sha256": "dbd707f0161e68162feb7ab053da0b1add45ae3e8a6f81a69970b673bd9d43e5",
+      "role": "color",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 87484,
+          "sha256": "9c68e466fc2591802334829289730d116789ef4a55c9822cba639b0e2199d244"
+        },
+        "etc2": {
+          "size": 87484,
+          "sha256": "d8fe67da3825b521861bf72256825ab87ca4b898c72fd7178cab87127e21a945"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-95b984044acc33cf072837be0ffd871810b50b2f60ed7a4a11a0420bcd5d96f5-bfe4b4d2122e.jpg",
+      "encoded_sha256": "95b984044acc33cf072837be0ffd871810b50b2f60ed7a4a11a0420bcd5d96f5",
+      "role": "normal",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 87484,
+          "sha256": "765b731878c5827b43c58be174dc314f42c2a1ee02730004a7ece776958e7cf2"
+        },
+        "etc2": {
+          "size": 87484,
+          "sha256": "f76c38efa23cad5ef6dc44e1c408c68b69fd978e3615c206c16131b616c92530"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-29c60813f0e836918367d32a6db2804344ebeaf77da75529cad88d094c87d80d-bfe4b4d2122e.jpg",
+      "encoded_sha256": "29c60813f0e836918367d32a6db2804344ebeaf77da75529cad88d094c87d80d",
+      "role": "color",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 174828,
+          "sha256": "29b418c00485feff5c303fe80a42a5a6d5bd9030e6957c24587463db22d90b48"
+        },
+        "etc2": {
+          "size": 174828,
+          "sha256": "2375886bfdb051252bb8013755a00a246860027e1f9bd53f4b16e34ce1b5c2f6"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-5e6a12d244e66122280576d37266e1eec3dff4b1599edf0c725f7c4573e0581e-bfe4b4d2122e.jpg",
+      "encoded_sha256": "5e6a12d244e66122280576d37266e1eec3dff4b1599edf0c725f7c4573e0581e",
+      "role": "color",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "a0a5f07791c5165001a37faddd96fe7b467f750c8a90fbfffb3a892f56a579ef"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "c120fd817a46b3a50a57f41c086c35deb27df1b875f338b6c0dad4192cbbb420"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-8847a257d3a7556e56167ad250f483537d80618823e88200f5bc8a4e0c926037-bfe4b4d2122e.jpg",
+      "encoded_sha256": "8847a257d3a7556e56167ad250f483537d80618823e88200f5bc8a4e0c926037",
+      "role": "normal",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "870fa1a5196f96699ccf4ad720c59b3e3f6ee0571e6fb277d4a6f40f983a511c"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "3a801be6eed2f34558de31ff84f40be71453ae5e97b39616c5c3dafc203b7e6b"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-120b34ca38dc04b4628066cd093d68dae2ff229c86465f1a5fac3acab1e5b213-bfe4b4d2122e.jpg",
+      "encoded_sha256": "120b34ca38dc04b4628066cd093d68dae2ff229c86465f1a5fac3acab1e5b213",
+      "role": "color",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "6cb185bf4f1c16b567b9922e1e61678c76de0a4d8d0139ce8b8b8b76da5d3776"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "d8029b515c8c038365494f4686d86f0e634b751bb9e894f7e73e3a5a9652a4ea"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-c4dcab4ce102b0d840374d922eae8c6456b3ea7fe75b4f435c6231224c1db404-bfe4b4d2122e.jpg",
+      "encoded_sha256": "c4dcab4ce102b0d840374d922eae8c6456b3ea7fe75b4f435c6231224c1db404",
+      "role": "normal",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "ce1affb445e7de53821c91bc1caf0047e9ae2414cd551646aa62912b4e4be91a"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "905d466f0fe8d3aa33578605be2b1743e5ea779ce4157c66575bbcfe4ab1eaa4"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-b063036255164661d8000563f8f2fcf53f82dca9e24af007b54270580debcb00-bfe4b4d2122e.jpg",
+      "encoded_sha256": "b063036255164661d8000563f8f2fcf53f82dca9e24af007b54270580debcb00",
+      "role": "color",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 699116,
+          "sha256": "da09456a5d9f5b2f6ecf4a7927731006aa94a817fcb031af05db9c22be906149"
+        },
+        "etc2": {
+          "size": 699116,
+          "sha256": "55277fff7fe45feba74a753519b0d5a4e4967ec9cd4df04840ed9332a6ee0fef"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-e8a34049385149f9771547f4149937b03a7094be3465c85a6068d399301dcc4d-bfe4b4d2122e.jpg",
+      "encoded_sha256": "e8a34049385149f9771547f4149937b03a7094be3465c85a6068d399301dcc4d",
+      "role": "color",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 174828,
+          "sha256": "d0ee91c0ac4345d678dbfc5b328aca3d38f714d817dcb3fc0652898a0d6eba04"
+        },
+        "etc2": {
+          "size": 174828,
+          "sha256": "8ccbaadc4e00c459f7a81dc9d14ec9c5710f651172377ea8fae759b3c1a5ed28"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-70b63f4e0f9b1a4afe786b4aa10ad992dd88250f885cfb4d844ca4286e733e63-bfe4b4d2122e.jpg",
+      "encoded_sha256": "70b63f4e0f9b1a4afe786b4aa10ad992dd88250f885cfb4d844ca4286e733e63",
+      "role": "normal",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 174828,
+          "sha256": "eebc5719bbdbb642e903a2195c778c766616101fbc916c15ba68bafa8dd4718c"
+        },
+        "etc2": {
+          "size": 174828,
+          "sha256": "d7c53ac8a34854c1b4cb08307f7aa0c6af104af5e824a3ee5e0c2b525b98a855"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-0693097ee450190105de11ea1996ab7b1d50a3b97b99216fa1bdfc1435445cdf-bfe4b4d2122e.png",
+      "encoded_sha256": "0693097ee450190105de11ea1996ab7b1d50a3b97b99216fa1bdfc1435445cdf",
+      "role": "color",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 21924,
+          "sha256": "9be24dc043b35eff40a7f8a2995ed1111602efedced4ad8a349443f73c2a9080"
+        },
+        "etc2": {
+          "size": 21924,
+          "sha256": "b4145ae0dd4c17c14211bc4f898ea311b10ac40e12858ceba31e46189e4dbe58"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-5defe4f64586b254261870e1fb1d5f7008dfb14cedb5705bd2347432a6df848b-bfe4b4d2122e.jpg",
+      "encoded_sha256": "5defe4f64586b254261870e1fb1d5f7008dfb14cedb5705bd2347432a6df848b",
+      "role": "color",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "3f31470de1534af752e5288da31f697313a01705a9a4c879dcf624534f1b902d"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "0b49143e9be98bbe47814e4ec6f1b7e95d0634dfa27835bf0334d157bf103cb5"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-1671ce3d7017c1f9e5f4d36d4bf4c07f946002f3a54d246476f2a4a5bec5b0a2-bfe4b4d2122e.jpg",
+      "encoded_sha256": "1671ce3d7017c1f9e5f4d36d4bf4c07f946002f3a54d246476f2a4a5bec5b0a2",
+      "role": "normal",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "70097ea1dcea50e46fb24627b3b60433aba17b3af5cb1a992f539b6b8f250f38"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "30b3e4a8ac7ae136b09a77263bd05b2d44ad7f174885f5375f36629243ec11b1"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-863db596ab06c66b44d89bf31297c458a9f2ffbdaac874bccd8e9504a039f14b-bfe4b4d2122e.jpg",
+      "encoded_sha256": "863db596ab06c66b44d89bf31297c458a9f2ffbdaac874bccd8e9504a039f14b",
+      "role": "color",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "f9ce31c000c3bd695468d93c692148900c9461a90f010f9dcd5d042caf3f2e60"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "7234551b947589a8ea11a0ba0408e36fcf454ff86ff3544f83e4e71fa5ea9c97"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-6c8696c716b6d37e61e6b428e617710787da525731ddd56ad6c3d5b42a434137-bfe4b4d2122e.jpg",
+      "encoded_sha256": "6c8696c716b6d37e61e6b428e617710787da525731ddd56ad6c3d5b42a434137",
+      "role": "normal",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "42ff1f8444997539f53ae2fcecebd7f5b8ef8bb64792b83e11a965641f7d49aa"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "9ff748cca7a75599e1decc019091a370ff0f2239817bc55059305836bc45938a"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-5f67dd2c74a303450b367bdf05c033eb3de987c69324ddd0d2a8137b54959e72-bfe4b4d2122e.jpg",
+      "encoded_sha256": "5f67dd2c74a303450b367bdf05c033eb3de987c69324ddd0d2a8137b54959e72",
+      "role": "color",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "12153c7e8cabc56068aa55ef363bd52760ff2274bdbdef1c1fad30a090e0071e"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "790f380aa64693c108bf9aeb68ee1b6a6e28d08b4142c0c1c5f44fc592cd144d"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-c20071d8b0defcb59b60bb3b64a17f7027464d7fff5efde8e49059a4a4aa9354-bfe4b4d2122e.jpg",
+      "encoded_sha256": "c20071d8b0defcb59b60bb3b64a17f7027464d7fff5efde8e49059a4a4aa9354",
+      "role": "normal",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "f62260ef4dcb8083e0812f129a71a286eb34efeaab68673bc4a782fdbf06ce02"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "7e3446a75ded032146af0a898cec561fd9449147702d21eca638244984f2b8f3"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-b8e30d310bb5f56b6e082123d682c5298088fecdb4cb8b66bbfb2110ca0f2952-bfe4b4d2122e.jpg",
+      "encoded_sha256": "b8e30d310bb5f56b6e082123d682c5298088fecdb4cb8b66bbfb2110ca0f2952",
+      "role": "color",
+      "used": 12,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "678835ede992439b487aa07ba23c5354b4acc2fee841d55a1afc55ce47ac344f"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "d27093617d36bf8511e84989c513f2036c0d25ee38f1cdc1eccdd685ab30eafc"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-914e1ba4d131120cc7b198a17540ede12629ec56aeabb6e7920e78320b96f83d-bfe4b4d2122e.jpg",
+      "encoded_sha256": "914e1ba4d131120cc7b198a17540ede12629ec56aeabb6e7920e78320b96f83d",
+      "role": "normal",
+      "used": 12,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "a78e1cf7c39ef05e057b86aaac58323eb634f517e9e261bfa2348e3bc425cb97"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "882862f94ac4ed424e27d78fae6731a398d3d557e3e9bb69bf905c66f87219d4"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-842b086c555b7f6f2de4161b1b43bbb6d810cabacf0b1b176ab9b4cc5e1a3b88-bfe4b4d2122e.jpg",
+      "encoded_sha256": "842b086c555b7f6f2de4161b1b43bbb6d810cabacf0b1b176ab9b4cc5e1a3b88",
+      "role": "color",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "c5885d62bb01a95c1f537931dba205d41261d6b436a6d3e0798ae701bb13a65b"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "051f98422729e67f82f04b169f6e8a0ff4c60a0b2e7bea23e5c97e57381c114f"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-31db41b60ab91123376f6881503179863013fc9c9cef2a35fa3ada82af888a80-bfe4b4d2122e.jpg",
+      "encoded_sha256": "31db41b60ab91123376f6881503179863013fc9c9cef2a35fa3ada82af888a80",
+      "role": "normal",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "b56625ee135d80928b5510f9b2ade1f5a9967a5d3133eb77f6daa1f89f044856"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "dc992741d455dd476fc41a5485b1d73b739d3bf3ca4b9166b5f343dec3825133"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-318777e40ef48b7ca0791fc24942775dacc37998808de1c8fdc03ecba3743b8b-bfe4b4d2122e.jpg",
+      "encoded_sha256": "318777e40ef48b7ca0791fc24942775dacc37998808de1c8fdc03ecba3743b8b",
+      "role": "color",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 174828,
+          "sha256": "18e3321446d885fb1f917d4114b80017404b12f618aeab738b0881c49482e489"
+        },
+        "etc2": {
+          "size": 174828,
+          "sha256": "fe11b5f13cebe5a7d008f9c52ac1d52148bea11bdb295ba5310d57e833744659"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-6ea842cbf91a9b49e0e361610e7a2a5002f5678ddb0afb5c9f229b1cfb5882db-bfe4b4d2122e.jpg",
+      "encoded_sha256": "6ea842cbf91a9b49e0e361610e7a2a5002f5678ddb0afb5c9f229b1cfb5882db",
+      "role": "normal",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 174828,
+          "sha256": "2f28a9d90a3253eb9231bba09a3e992f82c8a311621ea5af5774dcf676427135"
+        },
+        "etc2": {
+          "size": 174828,
+          "sha256": "6356464ebde630f85b95c037d565b19052683e5dc285871bc7f9d0ac13d40510"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-31d52570f08dbbcd4e1e81e2190dd98d10ea93881678f9008073f11d190c3466-bfe4b4d2122e.png",
+      "encoded_sha256": "31d52570f08dbbcd4e1e81e2190dd98d10ea93881678f9008073f11d190c3466",
+      "role": "color",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 21924,
+          "sha256": "dfa73f959d27e24a4661a6be7f893c57f72b364e4e1d797d7fc1c7ee10fbfde7"
+        },
+        "etc2": {
+          "size": 21924,
+          "sha256": "5a163fc119e945777502b519b6fe820d1c0793195603081b28df765189040063"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-352c2e797988ca161ccd71707f8136d4253fcbd13c6fecd9c051a83f351751db-bfe4b4d2122e.jpg",
+      "encoded_sha256": "352c2e797988ca161ccd71707f8136d4253fcbd13c6fecd9c051a83f351751db",
+      "role": "color",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "bddc8ec4d786b04b66608e18ddfbec0db71002f275c7104987da0cb3de13b862"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "fa9322ff03dc44f60dfabc4884f8443437fba3f3d0541dac08a9b7eff9a1ea9d"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-efa80b40166e348e382638b9997ef18d230ab9cce5c86f5476b76a0215568738-bfe4b4d2122e.jpg",
+      "encoded_sha256": "efa80b40166e348e382638b9997ef18d230ab9cce5c86f5476b76a0215568738",
+      "role": "normal",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "10cefde6cf76358c11306743d6043e004679c362f1b390bbda1013baa7a53a30"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "36c864665eba165ed483e20db3f3c8db1e5e24b79bb17e0364cd63cf3128fbe8"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-c34aca45371f4833e4dca7b4904374247bb946302f00577e85d2865fa8e01add-bfe4b4d2122e.jpg",
+      "encoded_sha256": "c34aca45371f4833e4dca7b4904374247bb946302f00577e85d2865fa8e01add",
+      "role": "color",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "7d3734a44ba62433dbdcd1ce4cae50a5532a4f6239c15517c8292c41a6e71265"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "14e1c86b0d171ab25d2c26b1e0d2203fb794a836dfcac09e924ca8e62ef52efe"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-76b7844c777876555a8c894f37b60aa2271dafb024dc9b339524847730ec00f4-bfe4b4d2122e.jpg",
+      "encoded_sha256": "76b7844c777876555a8c894f37b60aa2271dafb024dc9b339524847730ec00f4",
+      "role": "normal",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "96079127c35045e9a47b9a795f5b6486799f6dabe14b9e523a9b0f852d066f80"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "a62dd00a9e763c7884cdf602abc7e97c8e8fd91a85c1c4a753926e65475b4ef9"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-7cef7a891df3a1b65751777e7a4a6861dec837e11c3408104c8828cfda290952-bfe4b4d2122e.jpg",
+      "encoded_sha256": "7cef7a891df3a1b65751777e7a4a6861dec837e11c3408104c8828cfda290952",
+      "role": "color",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "9a37e1134d17cc27bf63fa75142897b087b646d0cdc8fe2cb8d6d415dcd47b47"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "1c74fa2d37090f38dc71df79d6fd60a7d88f955754e7192a9a56e3c25ee57f70"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-0120fa6ac0eb7f7b1a21a7b4ab74efcc3f5674f265f5058d2d89088461f4df49-bfe4b4d2122e.jpg",
+      "encoded_sha256": "0120fa6ac0eb7f7b1a21a7b4ab74efcc3f5674f265f5058d2d89088461f4df49",
+      "role": "normal",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "d4043aaba0c60d983cc10dfaedc8007067693d9e0dfef8536fa185cab3bdbb5c"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "5055093f6f191bb1c6e1adc58926ab14f06ac48088ccb5c9368234713cb08bbd"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-2d8eb235578cdb3513ed86be022d1144ca1a9332b13f0fec30ad36a95fca48c4-bfe4b4d2122e.jpg",
+      "encoded_sha256": "2d8eb235578cdb3513ed86be022d1144ca1a9332b13f0fec30ad36a95fca48c4",
+      "role": "color",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "78b0a0068e73304c74a191bb13d045ed35953cd89df1571a635fbb1d9cfdcb1b"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "f710d2b10a8c5ad323e5c1cfa1a13a407d8c58e161ec65f023f6594104e1e610"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-957b8ca0c30805827ca1b614d363c5e4101cc77fa938f1846f3631ce3b683cfa-bfe4b4d2122e.jpg",
+      "encoded_sha256": "957b8ca0c30805827ca1b614d363c5e4101cc77fa938f1846f3631ce3b683cfa",
+      "role": "normal",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "c0bff6563c4793fca5c1a104ca97e455c64d884ca8b7d3540c61f57f39983ef9"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "11c5915f56a2b57579042f72020a061f45805fc08d0df7df2baef9684378f8da"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-3e658ac522a706d7745b1b3f86157b70a9e1134461e038f2afdc0b088787bccb-bfe4b4d2122e.jpg",
+      "encoded_sha256": "3e658ac522a706d7745b1b3f86157b70a9e1134461e038f2afdc0b088787bccb",
+      "role": "color",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "e43eec8de01694164a09a4d65bda58583bae6137491ca5a4bdc64885e4352422"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "d9b0a483c4ea10f3c77a591986b8a2d288599a20bf922959cb80bd7dc99adbfa"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-36f94b026ecb6850ad7cf47eb082bcb70258e367d9737e08f929140c13221d78-bfe4b4d2122e.jpg",
+      "encoded_sha256": "36f94b026ecb6850ad7cf47eb082bcb70258e367d9737e08f929140c13221d78",
+      "role": "normal",
+      "used": 9,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "5bc2a5a1e61f495ce183b59d9c3a4625749604131566d0860b197642ac9bdea0"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "435a4a2786c937415999cff6bdc65be07240942a6b9638d3f1ad4c51414b5906"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-34954f75fdd7920910b1884e120832b0776bd26371a6194510d7b259c85f7ef1-bfe4b4d2122e.jpg",
+      "encoded_sha256": "34954f75fdd7920910b1884e120832b0776bd26371a6194510d7b259c85f7ef1",
+      "role": "color",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 174828,
+          "sha256": "ea10c54ed02d9172046d0b59074d98c4db86dbccbb16fec1e16a5fac15ec93f2"
+        },
+        "etc2": {
+          "size": 174828,
+          "sha256": "9024f3f353d0e03aff6ad288c83cf87a1d448e5c7420bda6972280b64bb775c8"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-076c0a1b8271cfc575a966cf53024fa002930a6ae97338c6e88d62ed7d10b1dd-bfe4b4d2122e.jpg",
+      "encoded_sha256": "076c0a1b8271cfc575a966cf53024fa002930a6ae97338c6e88d62ed7d10b1dd",
+      "role": "normal",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 174828,
+          "sha256": "3946ec8f244db0d4b130f37d31330511cb4c364f31c5cf20ac49548937e6a3fe"
+        },
+        "etc2": {
+          "size": 174828,
+          "sha256": "437bd71d4af4fed21264fcbaa31e681703bfddd72c8716530a879ca7f8e63a7b"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-dad2a3b83fb76f6009b3516e9d03a82959cdfe7bcada91cc7473ca4389e292e0-bfe4b4d2122e.jpg",
+      "encoded_sha256": "dad2a3b83fb76f6009b3516e9d03a82959cdfe7bcada91cc7473ca4389e292e0",
+      "role": "color",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 43756,
+          "sha256": "60940c9c989aed63379646e4a348900f640824dfe095e783cc914c764f26af65"
+        },
+        "etc2": {
+          "size": 43756,
+          "sha256": "8a5c20f0f6a8589ab73fdc12ba0f700a3459191c86defb8f0e347e90df68c991"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-ed96d346b1038d8ca83602ae1cfd2eb769858325d261c3c22333f90cb0bbcacf-bfe4b4d2122e.jpg",
+      "encoded_sha256": "ed96d346b1038d8ca83602ae1cfd2eb769858325d261c3c22333f90cb0bbcacf",
+      "role": "color",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 349596,
+          "sha256": "65572a54dc965e2276bf4f9e027f6e3680fd5ee9468b0d369ca77360bba37b59"
+        },
+        "etc2": {
+          "size": 349596,
+          "sha256": "ebdaa5c8b07623b76a0f6af1f09ff52fa98a24b41edad0dcff1261f7d7193c07"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-d6ac7e0c65a268af09938cafe8e73bcb2cf71ab7239ec5b29642ff23b96b663e-bfe4b4d2122e.jpg",
+      "encoded_sha256": "d6ac7e0c65a268af09938cafe8e73bcb2cf71ab7239ec5b29642ff23b96b663e",
+      "role": "color",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 174828,
+          "sha256": "7503c6d89f1998ecd8abb8e76f10590b4d4fd52447c6cbf44b219cfc7723f6c9"
+        },
+        "etc2": {
+          "size": 174828,
+          "sha256": "7264cf346119689b1abfd48e4937e762a180010e26b709d70c81497ce6c6efc1"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-b31623bc778a5d86e646bc1415c24ef797561483ad04f539d1a176dc9d5366f9-bfe4b4d2122e.jpg",
+      "encoded_sha256": "b31623bc778a5d86e646bc1415c24ef797561483ad04f539d1a176dc9d5366f9",
+      "role": "normal",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 174828,
+          "sha256": "1cca9fc4c6eaa5e4050642bad13da5913ad2fc77d1b986922b1c54c11b94ac98"
+        },
+        "etc2": {
+          "size": 174828,
+          "sha256": "a56b872bd6ab44bea6d67282e54ad6ff30678a9af02c8b299cf81952eaff5778"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-60e7ec4a7d4098638330e1c938f5506d796c446040dc52563f22f81fe30d2c45-bfe4b4d2122e.png",
+      "encoded_sha256": "60e7ec4a7d4098638330e1c938f5506d796c446040dc52563f22f81fe30d2c45",
+      "role": "color",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 1092,
+          "sha256": "672447bace32d3696425230742b01ac1ff09e2b4eccadf379f4a0fbd70b97c13"
+        },
+        "etc2": {
+          "size": 1092,
+          "sha256": "0a8dc8ffcee4528363970a0f848eecdf5598dc34e3cfee05cd909c8a1219ee0c"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-abc531f6eab89be5e7674ea94819a701dfe120fd2632925950b10bd3690016ba-bfe4b4d2122e.jpg",
+      "encoded_sha256": "abc531f6eab89be5e7674ea94819a701dfe120fd2632925950b10bd3690016ba",
+      "role": "color",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 174828,
+          "sha256": "2706eab7b16eb4a79a8a51a36a9be38926903a347cedecc67faa8f1288266139"
+        },
+        "etc2": {
+          "size": 174828,
+          "sha256": "f1ebeb1847df7affb5bd171382582ebbf9e290f9f525d0de2d1def814e700ce9"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/normal-a0615947719ddd011b0753fd4b62faac5d6a7a683bc695eb5619d2eb6b6f06fb-bfe4b4d2122e.jpg",
+      "encoded_sha256": "a0615947719ddd011b0753fd4b62faac5d6a7a683bc695eb5619d2eb6b6f06fb",
+      "role": "normal",
+      "used": 6,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 174828,
+          "sha256": "993f034ac016281216fff0dc5d1e6b778f03d0422560e8c5b8fcfa391c5ae828"
+        },
+        "etc2": {
+          "size": 174828,
+          "sha256": "22de7e8333e4fa242ac3ee6fd3c86fe2a751d1970078f9c9f8346de89d003a04"
+        }
+      }
+    },
+    {
+      "path": "assets/generated/vehicle-texture-canonical-a127/color-bac926662e678cd7460f041589c0b95790d897e2a2c372d8655805125b266141-bfe4b4d2122e.png",
+      "encoded_sha256": "bac926662e678cd7460f041589c0b95790d897e2a2c372d8655805125b266141",
+      "role": "color",
+      "used": 3,
+      "actual_lean_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "platform_streams": {
+        "s3tc": {
+          "size": 87460,
+          "sha256": "bee3948a30a41bb429262b3d681139e0810bd906ccfc9a4f6897f4ec1db1883b"
+        },
+        "etc2": {
+          "size": 87460,
+          "sha256": "de2e542350465ea4b1a5bb34b0a047ead9914e8e83ecdf7fbb7ac2cf1c2b3ee0"
+        }
+      }
+    }
+  ],
+  "actual_both_platform_godot_decoded_pixel_and_mip_equal": true,
+  "decoded_texture_count": 96,
+  "lossless_pack_runtime": {
+    "actual_loaded_models": 18,
+    "actual_texture_slot_uses_equal": 966,
+    "actual_unique_runtime_textures": [
+      330,
+      48
+    ],
+    "all_actual_geometry_material_node_properties_mips_equal_except_path": true,
+    "source_proof_sha256": [
+      "3b58f72a5cdf008443fa04a075f311cd34bbd10cdb6705098b1a5c20ee286a16",
+      "79574b5c318e521c2ae55bdaeb89a86011fba526b4fa2c0b13999a74d4a953e3"
+    ],
+    "model_receipts": [
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/desert-performance-pickup-lod1.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 86,
+        "normalized_all_node_geometry_material_data_sha256": "92f2287dd0832a41835c9f73de4e28bc0958fbc2b167a0df3f6d331d34ec51a2"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/desert-performance-pickup-lod2.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 86,
+        "normalized_all_node_geometry_material_data_sha256": "2fb92b8fd379cd24f87c532570a93bfa22b407351533bf23864e28aa0c8e4107"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/flagship-luxury-saloon-lod1.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 81,
+        "normalized_all_node_geometry_material_data_sha256": "c994a552dd4a8e52fff8e2878a6cb0bc365b095591526a325aebc176238b550d"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/flagship-luxury-saloon-lod2.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 81,
+        "normalized_all_node_geometry_material_data_sha256": "b1d609f734af212d8bab06ba888a3263aaab9e93daf74050ddb26bb3b2139c9b"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/grand-touring-bike-lod1.glb",
+        "actual_nodes": 26,
+        "actual_texture_slot_uses": 27,
+        "normalized_all_node_geometry_material_data_sha256": "a19ef590d6fbcd428d516b1e04941b56d73e01eb97ce7f3f31340c8015673f8c"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/grand-touring-bike-lod2.glb",
+        "actual_nodes": 26,
+        "actual_texture_slot_uses": 27,
+        "normalized_all_node_geometry_material_data_sha256": "5f682d0fe107ab80f6dc8114b00b735286ac32d49798f31d1d6afeb2ba982a62"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/jump-dirt-bike-lod1.glb",
+        "actual_nodes": 16,
+        "actual_texture_slot_uses": 12,
+        "normalized_all_node_geometry_material_data_sha256": "c8235b105156a120e084a9c609a778bd739a7dd286e00a94a159f85e5f43c8ba"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/jump-dirt-bike-lod2.glb",
+        "actual_nodes": 16,
+        "actual_texture_slot_uses": 12,
+        "normalized_all_node_geometry_material_data_sha256": "e208483df7865e14032c6b690d7fed8872a5823e7af2e7af7bc94a959b453aa1"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/luxury-suv-lod1.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 84,
+        "normalized_all_node_geometry_material_data_sha256": "20bbe69ccd1101339dffad7788ee9446e77b48caa6a61009539dee245075fd89"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/luxury-suv-lod2.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 84,
+        "normalized_all_node_geometry_material_data_sha256": "e3774fed0ba59e2b28774e451036e09bd26ae253167937fd9067b98755e09fc5"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/race-sport-bike-lod1.glb",
+        "actual_nodes": 21,
+        "actual_texture_slot_uses": 32,
+        "normalized_all_node_geometry_material_data_sha256": "0e756385dac983aea9f1b2a305a3545c0cb1717f0d88177e1a1df8e8ad5b7622"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/race-sport-bike-lod2.glb",
+        "actual_nodes": 21,
+        "actual_texture_slot_uses": 32,
+        "normalized_all_node_geometry_material_data_sha256": "5c78f70168227a346663b65ad900f32af509fc13c8819ae1e0c52186ff32d80e"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/desert-performance-pickup.glb",
+        "actual_nodes": 14,
+        "actual_texture_slot_uses": 86,
+        "normalized_all_node_geometry_material_data_sha256": "6abbcd9b28b1159becf97bf5cd7101803dc29b602684370b356b27d2d2a48d37"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/flagship-luxury-saloon.glb",
+        "actual_nodes": 14,
+        "actual_texture_slot_uses": 81,
+        "normalized_all_node_geometry_material_data_sha256": "bac3c7126745f4b3824b489bc05395b2e4778f28a951d8fc564629bdff723ce4"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/grand-touring-bike.glb",
+        "actual_nodes": 27,
+        "actual_texture_slot_uses": 27,
+        "normalized_all_node_geometry_material_data_sha256": "6cffa178ac810ad44f512d91457c7f83aae53a33b76da57f8f076d0b9c96197b"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/jump-dirt-bike.glb",
+        "actual_nodes": 17,
+        "actual_texture_slot_uses": 12,
+        "normalized_all_node_geometry_material_data_sha256": "c6ba6e692300975f504f35d4a81678db4d5792e8d73eee6baf23f7c1ecb371a1"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/luxury-suv.glb",
+        "actual_nodes": 14,
+        "actual_texture_slot_uses": 84,
+        "normalized_all_node_geometry_material_data_sha256": "df105a7b89af7ffb23c4e21b23e29a31b863309eb6b7bd5fdf67ff902a79bcb2"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/race-sport-bike.glb",
+        "actual_nodes": 22,
+        "actual_texture_slot_uses": 32,
+        "normalized_all_node_geometry_material_data_sha256": "cdae1ab72f945a3724a390952d9c3e0c17dff17949de7eecf3731a42004fdcde"
+      }
+    ]
+  },
+  "actual_final_lean_desktop_pack_runtime": {
+    "actual_loaded_models": 18,
+    "actual_texture_slot_uses_equal": 966,
+    "actual_unique_runtime_textures": [
+      330,
+      48
+    ],
+    "all_actual_geometry_material_node_properties_mips_equal_except_path": true,
+    "source_proof_sha256": [
+      "cf8f7820d3f66635e851b068ed4b2faad58775022a2ca694152f2ba6be962733",
+      "db2739cb89abcbbf189db9c292ab70ec386a91a640755398dfa1adf4f7eef199"
+    ],
+    "model_receipts": [
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/desert-performance-pickup-lod1.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 86,
+        "normalized_all_node_geometry_material_data_sha256": "a543af527dabfc9889ebb69da8f5dfb27172484b7946e5642ff33bef0f1000b5"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/desert-performance-pickup-lod2.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 86,
+        "normalized_all_node_geometry_material_data_sha256": "96ed1cdbaf30cfacb69903e79dfd3096a7abc5267e29288331e829e54f8510e7"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/flagship-luxury-saloon-lod1.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 81,
+        "normalized_all_node_geometry_material_data_sha256": "68ba88313a97904d4ee6ec67cd06e12bfa204a291f90da4cb2d87eabe46e6f01"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/flagship-luxury-saloon-lod2.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 81,
+        "normalized_all_node_geometry_material_data_sha256": "4650ec4b685488dad63f69c21c1347d5ecb37a5f6a8b10536ba630a54c6ee3f7"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/grand-touring-bike-lod1.glb",
+        "actual_nodes": 26,
+        "actual_texture_slot_uses": 27,
+        "normalized_all_node_geometry_material_data_sha256": "ea37c3565fa943c00c3f7433490e9b636b2ed758ac81604f971dc207b3c5b13a"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/grand-touring-bike-lod2.glb",
+        "actual_nodes": 26,
+        "actual_texture_slot_uses": 27,
+        "normalized_all_node_geometry_material_data_sha256": "6a0af25afd86cf2c2116c33ddfdfa63fb19a1ff76a3204419cee3693e988e60d"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/jump-dirt-bike-lod1.glb",
+        "actual_nodes": 16,
+        "actual_texture_slot_uses": 12,
+        "normalized_all_node_geometry_material_data_sha256": "06d9b5f7330e23b59715d86e2b7393b38add0fedcdcde436ff38ac7aa24ff0a3"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/jump-dirt-bike-lod2.glb",
+        "actual_nodes": 16,
+        "actual_texture_slot_uses": 12,
+        "normalized_all_node_geometry_material_data_sha256": "35a32810415428c6179b8eb72bd37ee1fb792d1d39f2a6651c47ca47795e5685"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/luxury-suv-lod1.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 84,
+        "normalized_all_node_geometry_material_data_sha256": "7beac25a8aac4ede780f45f2723bb783ad16c1beebb3ac8e75f3e5a3baea612c"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/luxury-suv-lod2.glb",
+        "actual_nodes": 13,
+        "actual_texture_slot_uses": 84,
+        "normalized_all_node_geometry_material_data_sha256": "a46d27b1d07ca904f6a43b8eea561295c74e639e97d87233ba6a60cccd33b25c"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/race-sport-bike-lod1.glb",
+        "actual_nodes": 21,
+        "actual_texture_slot_uses": 32,
+        "normalized_all_node_geometry_material_data_sha256": "d1e6476078b433aa210bae8c0d51d585626a9cc8f290084bedd7b22079c6e740"
+      },
+      {
+        "model": "res://assets/generated/vehicle-lod-a51/race-sport-bike-lod2.glb",
+        "actual_nodes": 21,
+        "actual_texture_slot_uses": 32,
+        "normalized_all_node_geometry_material_data_sha256": "1f816e37a75425c403209c61c082de4da2c8e2f41ea9d94b0454fae385e65e4f"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/desert-performance-pickup.glb",
+        "actual_nodes": 14,
+        "actual_texture_slot_uses": 86,
+        "normalized_all_node_geometry_material_data_sha256": "8586e97faad0c6a4d91aebe54d956e4e09efad16b6eef1fac4c7bcc29719b668"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/flagship-luxury-saloon.glb",
+        "actual_nodes": 14,
+        "actual_texture_slot_uses": 81,
+        "normalized_all_node_geometry_material_data_sha256": "2c2735589cfe537562fd4d06829b931238ce969d2502239f636789a39f5d1da3"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/grand-touring-bike.glb",
+        "actual_nodes": 27,
+        "actual_texture_slot_uses": 27,
+        "normalized_all_node_geometry_material_data_sha256": "cb4e8e72e0a731d04b7913d87ce1e91c2318837409cb849fa919793ea9231551"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/jump-dirt-bike.glb",
+        "actual_nodes": 17,
+        "actual_texture_slot_uses": 12,
+        "normalized_all_node_geometry_material_data_sha256": "8878f46ac0633f4f2430e7d200ac568f02229ba1917dca568ea272286b31f0ed"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/luxury-suv.glb",
+        "actual_nodes": 14,
+        "actual_texture_slot_uses": 84,
+        "normalized_all_node_geometry_material_data_sha256": "f5f1dc25cd0f4079a0736f6877fc8a18dcc10f9c056a79a70e6584dbe7f3ec40"
+      },
+      {
+        "model": "res://assets/generated/vehicles-a38/race-sport-bike.glb",
+        "actual_nodes": 22,
+        "actual_texture_slot_uses": 32,
+        "normalized_all_node_geometry_material_data_sha256": "b0b2c6b337f9fbc23ff566bc98c987f85bcf1f70e7ead40249cabe9f4c4233bd"
+      }
+    ]
+  },
+  "actual_lean_pck_exports": {
+    "desktop": {
+      "baseline": {
+        "bytes": 59851328,
+        "sha256": "4bbd17fd42b6323f0d90ed8d3d32078695e4787ae75b77379d021642afe2573d",
+        "platform_texture_stream": "s3tc"
+      },
+      "candidate": {
+        "bytes": 34109348,
+        "sha256": "3478aa022f5ab4573af4e1f653a141b241963f8c2dde66cc90cb2600a0f92090",
+        "platform_texture_stream": "s3tc"
+      },
+      "saving_bytes": 25741980,
+      "saving_fraction": 0.4300987272997518
+    },
+    "android": {
+      "baseline": {
+        "bytes": 59851328,
+        "sha256": "3fbd406e4e2f4a847180130c6d6314c3610b594a6e0104f41e21c12337536dcd",
+        "platform_texture_stream": "etc2"
+      },
+      "candidate": {
+        "bytes": 34109348,
+        "sha256": "f3c086d630bd0b722195ffde21f9283ef9717a2534bfb6899cba5ecdb061b0a6",
+        "platform_texture_stream": "etc2"
+      },
+      "saving_bytes": 25741980,
+      "saving_fraction": 0.4300987272997518
+    }
+  },
+  "physical_android_execution_not_tested": true,
+  "whole_game_package_savings_not_yet_measured": true,
+  "staging_transform_test": {
+    "applied_staged_derivative_only": true,
+    "original_source_files_verified_unchanged": 348,
+    "original_stage_manifest_assets": 348,
+    "new_stage_manifest_assets": 66,
+    "removed_copied_image_paths": 330,
+    "created_canonical_image_paths": 48,
+    "candidate_glbs_exact": {
+      "assets/generated/vehicles-a38/desert-performance-pickup.glb": "0b8df13538d662f0712df6d157daa6a9f66415b1aa31f54556bb0c3ee0c6fc78",
+      "assets/generated/vehicles-a38/flagship-luxury-saloon.glb": "82c0edbe4b9d7b8b6b773d0b784aabb966e86a5e2f7c3e0fe821efcca9eaf5ab",
+      "assets/generated/vehicles-a38/grand-touring-bike.glb": "d8ee2fa18128ee0d8f0cfe16ad8a316889ba450a4647c25510f7dbc79d48d03a",
+      "assets/generated/vehicles-a38/jump-dirt-bike.glb": "de3d08b4fe5f70fe303e0c372cf9942fc7e103d2cf2c43e7182780aa81e11494",
+      "assets/generated/vehicles-a38/luxury-suv.glb": "f2d0ad8ac6736d0ac59413f2e6e35413da670f69f4a8f13c0d7cca324f7c7f58",
+      "assets/generated/vehicles-a38/race-sport-bike.glb": "b2b2e76597f59fb4a781bcb53dcd8efc24b05b1106bd03d6a0d60c67c4e5c64a",
+      "assets/generated/vehicle-lod-a51/desert-performance-pickup-lod1.glb": "9a57be71ed08960a909a30b6ae2b82f07d1a1b745b52423e4567baf478c0ff88",
+      "assets/generated/vehicle-lod-a51/desert-performance-pickup-lod2.glb": "7ff60dceed27bc45f8501bbcf21a68e404d4d668037dc33f1243b9fba44a885d",
+      "assets/generated/vehicle-lod-a51/flagship-luxury-saloon-lod1.glb": "b7655e717717db09675e076bbb8915241fd6e673347eb5fb33b7f84c8956649c",
+      "assets/generated/vehicle-lod-a51/flagship-luxury-saloon-lod2.glb": "1b6be231273b4e4b827f6d967120f6bed1848ae82dbb6664d9b8b5a4990070c9",
+      "assets/generated/vehicle-lod-a51/grand-touring-bike-lod1.glb": "adbd3681317957ab83b4bc26ec2c3b5644424535e85a640c97cf34c5a8b15497",
+      "assets/generated/vehicle-lod-a51/grand-touring-bike-lod2.glb": "060d3d5d58ca80b07641e6c2c02e5ae92bdab47f6ff57523c7cdfc0bfaec9496",
+      "assets/generated/vehicle-lod-a51/jump-dirt-bike-lod1.glb": "817b0c570795be5235e5ab2ffa8eab08736c833267ab40cc2ebc1be0116c7f92",
+      "assets/generated/vehicle-lod-a51/jump-dirt-bike-lod2.glb": "cbf965f86cd146dd03bb4079740f72269dabfd53a2bb6da580c2dedbd4e628a4",
+      "assets/generated/vehicle-lod-a51/luxury-suv-lod1.glb": "9ba76df77e2c5a500411b35a9014b46d3ecb38e9fffb90939ff08727f6558b11",
+      "assets/generated/vehicle-lod-a51/luxury-suv-lod2.glb": "404e2b1295b9e4446d5dcb964b507d49f2b30e4b56539636a6689002b7eafabb",
+      "assets/generated/vehicle-lod-a51/race-sport-bike-lod1.glb": "3bb6e790507408dbb38ce9235ec669c7271265a88e386996df00ae098f79e13d",
+      "assets/generated/vehicle-lod-a51/race-sport-bike-lod2.glb": "04dbead11395ba114c904cf30a2f21687b23bf88b1989a4bfbdad638c9caf60d"
+    },
+    "canonical_images_exact": {
+      "assets/generated/vehicle-texture-canonical-a127/color-b06dd9f8c4168705876c82a419e44066baa0ea9fb893da08b3d02f9acadd1d8c-bfe4b4d2122e.jpg": "b06dd9f8c4168705876c82a419e44066baa0ea9fb893da08b3d02f9acadd1d8c",
+      "assets/generated/vehicle-texture-canonical-a127/normal-9b943ef6044d5c1d3718e5b2cb78b4a4099f9043b3e9dbc2ec0f3899d9ec747d-bfe4b4d2122e.jpg": "9b943ef6044d5c1d3718e5b2cb78b4a4099f9043b3e9dbc2ec0f3899d9ec747d",
+      "assets/generated/vehicle-texture-canonical-a127/color-f58efcfbcedbf0ca431a511d993c9f5900947df0cc6da4ce282f4701b182c1c5-bfe4b4d2122e.jpg": "f58efcfbcedbf0ca431a511d993c9f5900947df0cc6da4ce282f4701b182c1c5",
+      "assets/generated/vehicle-texture-canonical-a127/normal-515c9a450d33d5072c277770599514f16ee6fadd3ebcfab79e421d8c56e95d49-bfe4b4d2122e.jpg": "515c9a450d33d5072c277770599514f16ee6fadd3ebcfab79e421d8c56e95d49",
+      "assets/generated/vehicle-texture-canonical-a127/color-dbd707f0161e68162feb7ab053da0b1add45ae3e8a6f81a69970b673bd9d43e5-bfe4b4d2122e.jpg": "dbd707f0161e68162feb7ab053da0b1add45ae3e8a6f81a69970b673bd9d43e5",
+      "assets/generated/vehicle-texture-canonical-a127/normal-95b984044acc33cf072837be0ffd871810b50b2f60ed7a4a11a0420bcd5d96f5-bfe4b4d2122e.jpg": "95b984044acc33cf072837be0ffd871810b50b2f60ed7a4a11a0420bcd5d96f5",
+      "assets/generated/vehicle-texture-canonical-a127/color-29c60813f0e836918367d32a6db2804344ebeaf77da75529cad88d094c87d80d-bfe4b4d2122e.jpg": "29c60813f0e836918367d32a6db2804344ebeaf77da75529cad88d094c87d80d",
+      "assets/generated/vehicle-texture-canonical-a127/color-5e6a12d244e66122280576d37266e1eec3dff4b1599edf0c725f7c4573e0581e-bfe4b4d2122e.jpg": "5e6a12d244e66122280576d37266e1eec3dff4b1599edf0c725f7c4573e0581e",
+      "assets/generated/vehicle-texture-canonical-a127/normal-8847a257d3a7556e56167ad250f483537d80618823e88200f5bc8a4e0c926037-bfe4b4d2122e.jpg": "8847a257d3a7556e56167ad250f483537d80618823e88200f5bc8a4e0c926037",
+      "assets/generated/vehicle-texture-canonical-a127/color-120b34ca38dc04b4628066cd093d68dae2ff229c86465f1a5fac3acab1e5b213-bfe4b4d2122e.jpg": "120b34ca38dc04b4628066cd093d68dae2ff229c86465f1a5fac3acab1e5b213",
+      "assets/generated/vehicle-texture-canonical-a127/normal-c4dcab4ce102b0d840374d922eae8c6456b3ea7fe75b4f435c6231224c1db404-bfe4b4d2122e.jpg": "c4dcab4ce102b0d840374d922eae8c6456b3ea7fe75b4f435c6231224c1db404",
+      "assets/generated/vehicle-texture-canonical-a127/color-b063036255164661d8000563f8f2fcf53f82dca9e24af007b54270580debcb00-bfe4b4d2122e.jpg": "b063036255164661d8000563f8f2fcf53f82dca9e24af007b54270580debcb00",
+      "assets/generated/vehicle-texture-canonical-a127/color-e8a34049385149f9771547f4149937b03a7094be3465c85a6068d399301dcc4d-bfe4b4d2122e.jpg": "e8a34049385149f9771547f4149937b03a7094be3465c85a6068d399301dcc4d",
+      "assets/generated/vehicle-texture-canonical-a127/normal-70b63f4e0f9b1a4afe786b4aa10ad992dd88250f885cfb4d844ca4286e733e63-bfe4b4d2122e.jpg": "70b63f4e0f9b1a4afe786b4aa10ad992dd88250f885cfb4d844ca4286e733e63",
+      "assets/generated/vehicle-texture-canonical-a127/color-0693097ee450190105de11ea1996ab7b1d50a3b97b99216fa1bdfc1435445cdf-bfe4b4d2122e.png": "0693097ee450190105de11ea1996ab7b1d50a3b97b99216fa1bdfc1435445cdf",
+      "assets/generated/vehicle-texture-canonical-a127/color-5defe4f64586b254261870e1fb1d5f7008dfb14cedb5705bd2347432a6df848b-bfe4b4d2122e.jpg": "5defe4f64586b254261870e1fb1d5f7008dfb14cedb5705bd2347432a6df848b",
+      "assets/generated/vehicle-texture-canonical-a127/normal-1671ce3d7017c1f9e5f4d36d4bf4c07f946002f3a54d246476f2a4a5bec5b0a2-bfe4b4d2122e.jpg": "1671ce3d7017c1f9e5f4d36d4bf4c07f946002f3a54d246476f2a4a5bec5b0a2",
+      "assets/generated/vehicle-texture-canonical-a127/color-863db596ab06c66b44d89bf31297c458a9f2ffbdaac874bccd8e9504a039f14b-bfe4b4d2122e.jpg": "863db596ab06c66b44d89bf31297c458a9f2ffbdaac874bccd8e9504a039f14b",
+      "assets/generated/vehicle-texture-canonical-a127/normal-6c8696c716b6d37e61e6b428e617710787da525731ddd56ad6c3d5b42a434137-bfe4b4d2122e.jpg": "6c8696c716b6d37e61e6b428e617710787da525731ddd56ad6c3d5b42a434137",
+      "assets/generated/vehicle-texture-canonical-a127/color-5f67dd2c74a303450b367bdf05c033eb3de987c69324ddd0d2a8137b54959e72-bfe4b4d2122e.jpg": "5f67dd2c74a303450b367bdf05c033eb3de987c69324ddd0d2a8137b54959e72",
+      "assets/generated/vehicle-texture-canonical-a127/normal-c20071d8b0defcb59b60bb3b64a17f7027464d7fff5efde8e49059a4a4aa9354-bfe4b4d2122e.jpg": "c20071d8b0defcb59b60bb3b64a17f7027464d7fff5efde8e49059a4a4aa9354",
+      "assets/generated/vehicle-texture-canonical-a127/color-b8e30d310bb5f56b6e082123d682c5298088fecdb4cb8b66bbfb2110ca0f2952-bfe4b4d2122e.jpg": "b8e30d310bb5f56b6e082123d682c5298088fecdb4cb8b66bbfb2110ca0f2952",
+      "assets/generated/vehicle-texture-canonical-a127/normal-914e1ba4d131120cc7b198a17540ede12629ec56aeabb6e7920e78320b96f83d-bfe4b4d2122e.jpg": "914e1ba4d131120cc7b198a17540ede12629ec56aeabb6e7920e78320b96f83d",
+      "assets/generated/vehicle-texture-canonical-a127/color-842b086c555b7f6f2de4161b1b43bbb6d810cabacf0b1b176ab9b4cc5e1a3b88-bfe4b4d2122e.jpg": "842b086c555b7f6f2de4161b1b43bbb6d810cabacf0b1b176ab9b4cc5e1a3b88",
+      "assets/generated/vehicle-texture-canonical-a127/normal-31db41b60ab91123376f6881503179863013fc9c9cef2a35fa3ada82af888a80-bfe4b4d2122e.jpg": "31db41b60ab91123376f6881503179863013fc9c9cef2a35fa3ada82af888a80",
+      "assets/generated/vehicle-texture-canonical-a127/color-318777e40ef48b7ca0791fc24942775dacc37998808de1c8fdc03ecba3743b8b-bfe4b4d2122e.jpg": "318777e40ef48b7ca0791fc24942775dacc37998808de1c8fdc03ecba3743b8b",
+      "assets/generated/vehicle-texture-canonical-a127/normal-6ea842cbf91a9b49e0e361610e7a2a5002f5678ddb0afb5c9f229b1cfb5882db-bfe4b4d2122e.jpg": "6ea842cbf91a9b49e0e361610e7a2a5002f5678ddb0afb5c9f229b1cfb5882db",
+      "assets/generated/vehicle-texture-canonical-a127/color-31d52570f08dbbcd4e1e81e2190dd98d10ea93881678f9008073f11d190c3466-bfe4b4d2122e.png": "31d52570f08dbbcd4e1e81e2190dd98d10ea93881678f9008073f11d190c3466",
+      "assets/generated/vehicle-texture-canonical-a127/color-352c2e797988ca161ccd71707f8136d4253fcbd13c6fecd9c051a83f351751db-bfe4b4d2122e.jpg": "352c2e797988ca161ccd71707f8136d4253fcbd13c6fecd9c051a83f351751db",
+      "assets/generated/vehicle-texture-canonical-a127/normal-efa80b40166e348e382638b9997ef18d230ab9cce5c86f5476b76a0215568738-bfe4b4d2122e.jpg": "efa80b40166e348e382638b9997ef18d230ab9cce5c86f5476b76a0215568738",
+      "assets/generated/vehicle-texture-canonical-a127/color-c34aca45371f4833e4dca7b4904374247bb946302f00577e85d2865fa8e01add-bfe4b4d2122e.jpg": "c34aca45371f4833e4dca7b4904374247bb946302f00577e85d2865fa8e01add",
+      "assets/generated/vehicle-texture-canonical-a127/normal-76b7844c777876555a8c894f37b60aa2271dafb024dc9b339524847730ec00f4-bfe4b4d2122e.jpg": "76b7844c777876555a8c894f37b60aa2271dafb024dc9b339524847730ec00f4",
+      "assets/generated/vehicle-texture-canonical-a127/color-7cef7a891df3a1b65751777e7a4a6861dec837e11c3408104c8828cfda290952-bfe4b4d2122e.jpg": "7cef7a891df3a1b65751777e7a4a6861dec837e11c3408104c8828cfda290952",
+      "assets/generated/vehicle-texture-canonical-a127/normal-0120fa6ac0eb7f7b1a21a7b4ab74efcc3f5674f265f5058d2d89088461f4df49-bfe4b4d2122e.jpg": "0120fa6ac0eb7f7b1a21a7b4ab74efcc3f5674f265f5058d2d89088461f4df49",
+      "assets/generated/vehicle-texture-canonical-a127/color-2d8eb235578cdb3513ed86be022d1144ca1a9332b13f0fec30ad36a95fca48c4-bfe4b4d2122e.jpg": "2d8eb235578cdb3513ed86be022d1144ca1a9332b13f0fec30ad36a95fca48c4",
+      "assets/generated/vehicle-texture-canonical-a127/normal-957b8ca0c30805827ca1b614d363c5e4101cc77fa938f1846f3631ce3b683cfa-bfe4b4d2122e.jpg": "957b8ca0c30805827ca1b614d363c5e4101cc77fa938f1846f3631ce3b683cfa",
+      "assets/generated/vehicle-texture-canonical-a127/color-3e658ac522a706d7745b1b3f86157b70a9e1134461e038f2afdc0b088787bccb-bfe4b4d2122e.jpg": "3e658ac522a706d7745b1b3f86157b70a9e1134461e038f2afdc0b088787bccb",
+      "assets/generated/vehicle-texture-canonical-a127/normal-36f94b026ecb6850ad7cf47eb082bcb70258e367d9737e08f929140c13221d78-bfe4b4d2122e.jpg": "36f94b026ecb6850ad7cf47eb082bcb70258e367d9737e08f929140c13221d78",
+      "assets/generated/vehicle-texture-canonical-a127/color-34954f75fdd7920910b1884e120832b0776bd26371a6194510d7b259c85f7ef1-bfe4b4d2122e.jpg": "34954f75fdd7920910b1884e120832b0776bd26371a6194510d7b259c85f7ef1",
+      "assets/generated/vehicle-texture-canonical-a127/normal-076c0a1b8271cfc575a966cf53024fa002930a6ae97338c6e88d62ed7d10b1dd-bfe4b4d2122e.jpg": "076c0a1b8271cfc575a966cf53024fa002930a6ae97338c6e88d62ed7d10b1dd",
+      "assets/generated/vehicle-texture-canonical-a127/color-dad2a3b83fb76f6009b3516e9d03a82959cdfe7bcada91cc7473ca4389e292e0-bfe4b4d2122e.jpg": "dad2a3b83fb76f6009b3516e9d03a82959cdfe7bcada91cc7473ca4389e292e0",
+      "assets/generated/vehicle-texture-canonical-a127/color-ed96d346b1038d8ca83602ae1cfd2eb769858325d261c3c22333f90cb0bbcacf-bfe4b4d2122e.jpg": "ed96d346b1038d8ca83602ae1cfd2eb769858325d261c3c22333f90cb0bbcacf",
+      "assets/generated/vehicle-texture-canonical-a127/color-d6ac7e0c65a268af09938cafe8e73bcb2cf71ab7239ec5b29642ff23b96b663e-bfe4b4d2122e.jpg": "d6ac7e0c65a268af09938cafe8e73bcb2cf71ab7239ec5b29642ff23b96b663e",
+      "assets/generated/vehicle-texture-canonical-a127/normal-b31623bc778a5d86e646bc1415c24ef797561483ad04f539d1a176dc9d5366f9-bfe4b4d2122e.jpg": "b31623bc778a5d86e646bc1415c24ef797561483ad04f539d1a176dc9d5366f9",
+      "assets/generated/vehicle-texture-canonical-a127/color-60e7ec4a7d4098638330e1c938f5506d796c446040dc52563f22f81fe30d2c45-bfe4b4d2122e.png": "60e7ec4a7d4098638330e1c938f5506d796c446040dc52563f22f81fe30d2c45",
+      "assets/generated/vehicle-texture-canonical-a127/color-abc531f6eab89be5e7674ea94819a701dfe120fd2632925950b10bd3690016ba-bfe4b4d2122e.jpg": "abc531f6eab89be5e7674ea94819a701dfe120fd2632925950b10bd3690016ba",
+      "assets/generated/vehicle-texture-canonical-a127/normal-a0615947719ddd011b0753fd4b62faac5d6a7a683bc695eb5619d2eb6b6f06fb-bfe4b4d2122e.jpg": "a0615947719ddd011b0753fd4b62faac5d6a7a683bc695eb5619d2eb6b6f06fb",
+      "assets/generated/vehicle-texture-canonical-a127/color-bac926662e678cd7460f041589c0b95790d897e2a2c372d8655805125b266141-bfe4b4d2122e.png": "bac926662e678cd7460f041589c0b95790d897e2a2c372d8655805125b266141"
+    },
+    "direct_old_reference_scan_passed": true
+  },
+  "geometry_binary_nonimage_views_exact": 3452,
+  "source_asset_originals_untouched": true
+}

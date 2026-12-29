@@ -1,0 +1,303 @@
+{
+  "source_sha256": "ff150c0613bed6ec3671101e6c00fc13171f1636082c43c2aaeefdd37f142e2d",
+  "actual_imported_AB": {
+    "full": {
+      "format": 4,
+      "has_mips": false,
+      "image_sha256": "0d99f06e70b0f34f4fddd7b8b48950705cdd5d08af30b750e500dbe72488c37e",
+      "initially_compressed": false,
+      "path": "res://full.png",
+      "size": [
+        2048,
+        2081
+      ]
+    },
+    "limited": {
+      "format": 4,
+      "has_mips": false,
+      "image_sha256": "6709344ce0b9b900b6d66bbeec4ac88d0bbd72b840789880b9e395a1eab71c79",
+      "initially_compressed": false,
+      "path": "res://limited.png",
+      "size": [
+        2015,
+        2048
+      ]
+    },
+    "rows": [
+      {
+        "full_blue": 0.567703705029292,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.571097328468909,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -6.30999994277954,
+          9.1899995803833
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.530560934799556,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.526937850950457,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -10.5699996948242,
+          4.96999979019165
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.478493127047841,
+        "full_offset_mm": -1.24739863122522,
+        "limited_blue": 0.471712796352246,
+        "limited_offset_mm": -1.64065781156975,
+        "p": [
+          -7.51000022888184,
+          8.25
+        ],
+        "predicted_delta_mm": -0.393259180344531
+      },
+      {
+        "full_blue": 0.51998586437341,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.519067629398543,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -7.17000007629395,
+          7.6100001335144
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.521637405012745,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.521900673034869,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -6.8899998664856,
+          6.98999977111816
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.518231843467493,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.510180897871963,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -8.72999954223633,
+          5.94999980926514
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.498128473463368,
+        "full_offset_mm": -0.108548539124683,
+        "limited_blue": 0.497363629220384,
+        "limited_offset_mm": -0.152909505217714,
+        "p": [
+          -6.48999977111816,
+          9.90999984741211
+        ],
+        "predicted_delta_mm": -0.0443609660930306
+      },
+      {
+        "full_blue": 0.536869215053287,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.539284878146967,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -9.67000007629395,
+          6.01000022888184
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.531248881010195,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.534785950534829,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -7.09000015258789,
+          9.67000007629395
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.489553144102294,
+        "full_offset_mm": -0.605917642066974,
+        "limited_blue": 0.495816342188159,
+        "limited_offset_mm": -0.242652153086768,
+        "p": [
+          -7.3899998664856,
+          8.85000038146973
+        ],
+        "predicted_delta_mm": 0.363265488980206
+      },
+      {
+        "full_blue": 0.572905203152914,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.570196461876212,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -5.1100001335144,
+          8.86999988555908
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.485571579070989,
+        "full_offset_mm": -0.836848413882656,
+        "limited_blue": 0.48383310942063,
+        "limited_offset_mm": -0.937679653603482,
+        "p": [
+          -8.05000019073486,
+          3.82999992370605
+        ],
+        "predicted_delta_mm": -0.100831239720826
+      },
+      {
+        "full_blue": 0.49669094750402,
+        "full_offset_mm": -0.191925044766854,
+        "limited_blue": 0.500286923977993,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -9.10999965667725,
+          6.09000015258789
+        ],
+        "predicted_delta_mm": 0.191925044766854
+      },
+      {
+        "full_blue": 0.498540580084196,
+        "full_offset_mm": -0.0846463551166323,
+        "limited_blue": 0.500316666013886,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -9.71000003814697,
+          6.42999982833862
+        ],
+        "predicted_delta_mm": 0.0846463551166323
+      },
+      {
+        "full_blue": 0.505177587316644,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.508290949456353,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -5.46999979019165,
+          8.48999977111816
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.520016967341819,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.52151408265944,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -1.83000004291534,
+          5.51000022888184
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.521909924545776,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.478047524928632,
+        "limited_offset_mm": -1.27324355413933,
+        "p": [
+          -0.270000010728836,
+          11.1899995803833
+        ],
+        "predicted_delta_mm": -1.27324355413933
+      },
+      {
+        "full_blue": 0.536688067038164,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.532480281992878,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -10.1300001144409,
+          6.26999998092651
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.520937706910016,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.518921871249404,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -0.550000011920929,
+          11.7299995422363
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.530407550783971,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.529131270406651,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -10.4499998092651,
+          4.26999998092651
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.532798083674967,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.538620312739366,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -4.96999979019165,
+          8.48999977111816
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.449707461166865,
+        "full_offset_mm": -2.91696725232184,
+        "limited_blue": 0.459308503743792,
+        "limited_offset_mm": -2.36010678286009,
+        "p": [
+          -7.67000007629395,
+          7.1100001335144
+        ],
+        "predicted_delta_mm": 0.556860469461757
+      },
+      {
+        "full_blue": 0.551852436574682,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.549078994401498,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -9.05000019073486,
+          3.21000003814697
+        ],
+        "predicted_delta_mm": 0.0
+      },
+      {
+        "full_blue": 0.541437510114076,
+        "full_offset_mm": 0.0,
+        "limited_blue": 0.546896902729786,
+        "limited_offset_mm": 0.0,
+        "p": [
+          -0.370000004768372,
+          12.2299995422363
+        ],
+        "predicted_delta_mm": 0.0
+      }
+    ]
+  },
+  "observed_linux_root_deltas_reproduced_max_residual_mm": 4.798e-12,
+  "site_16_observed_delta_mm": -1.27324355413933,
+  "new_policy_exact_path_only": "assets/generated/ground-a59/arm-height.png.import",
+  "original_size_limit": 2048,
+  "narrow_size_limit": 0,
+  "compression_mode_unchanged": 0,
+  "production_root_tolerance_unchanged": true,
+  "actual_root_narrow_import_fixture_pass": true,
+  "actual_full_world_native_garden_acceptance_pending": true,
+  "visual_release_claim": false
+}

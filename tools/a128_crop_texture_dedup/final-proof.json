@@ -1,0 +1,469 @@
+{
+  "actual_final_lean_two_pass_import": true,
+  "actual_godot_loaded_models": 9,
+  "actual_unique_runtime_textures": [
+    12,
+    4
+  ],
+  "actual_texture_slot_uses": 12,
+  "geometry_material_all_properties_mips_equal_except_intentional_texture_path": true,
+  "source_runtime_proofs_sha256": [
+    "b3c708b5c72d1315d6b1cf365ef1c5d357949d85b595ebaa6c9cc02d1053f120",
+    "be877f8fc7bc87cabc4fefae66fd73f649b2e0409a54396b64b22daf38fe426d"
+  ],
+  "actual_model_receipts": [
+    {
+      "model": "res://assets/generated/crop-a16/lettuce-alpha-0-far.glb",
+      "actual_nodes": 2,
+      "texture_slots": 1,
+      "normalized_all_node_geometry_material_sha": "40c61a0fd0dcf30fc70290ad110e82c19abe82cda794c33f891dd0da7dba6b54"
+    },
+    {
+      "model": "res://assets/generated/crop-a16/lettuce-alpha-0-mid.glb",
+      "actual_nodes": 2,
+      "texture_slots": 1,
+      "normalized_all_node_geometry_material_sha": "e5b6a77e31217c0969050089d569fdfbd98ed514bf173d537d27e33e5e28e01b"
+    },
+    {
+      "model": "res://assets/generated/crop-a16/lettuce-alpha-0-near.glb",
+      "actual_nodes": 2,
+      "texture_slots": 1,
+      "normalized_all_node_geometry_material_sha": "fb740727bc1cd7c21d25a245dd5a3311937b336d83bd165cc5183214da037765"
+    },
+    {
+      "model": "res://assets/generated/crop-a16/lettuce-alpha-1-far.glb",
+      "actual_nodes": 2,
+      "texture_slots": 1,
+      "normalized_all_node_geometry_material_sha": "7b8e0f2e6d117e660be7ef98e374b719af5778b5633b346b4d13fd709b1878a5"
+    },
+    {
+      "model": "res://assets/generated/crop-a16/lettuce-alpha-1-mid.glb",
+      "actual_nodes": 2,
+      "texture_slots": 1,
+      "normalized_all_node_geometry_material_sha": "87cf8ee90076e0ce064917db88dc84a417f76bac1ced7cce269ed6803bfe80b9"
+    },
+    {
+      "model": "res://assets/generated/crop-a16/lettuce-alpha-1-near.glb",
+      "actual_nodes": 2,
+      "texture_slots": 1,
+      "normalized_all_node_geometry_material_sha": "98ed4e7ab55835887b8fdd8b6f567911ddeb24976a339c0ae999cfe16f80f665"
+    },
+    {
+      "model": "res://assets/generated/crop-a16/tomato-original-lod0.glb",
+      "actual_nodes": 2,
+      "texture_slots": 2,
+      "normalized_all_node_geometry_material_sha": "63e40f0d89a0e5721f07170f2d6daf944f47332d0f63e46503866c389a079624"
+    },
+    {
+      "model": "res://assets/generated/crop-a16/tomato-original-lod1.glb",
+      "actual_nodes": 2,
+      "texture_slots": 2,
+      "normalized_all_node_geometry_material_sha": "6224a3add8f8dd724dfe03d675d0f2759cd358e216802ae24239b5fccd68b62f"
+    },
+    {
+      "model": "res://assets/generated/crop-a16/tomato-original-lod2.glb",
+      "actual_nodes": 2,
+      "texture_slots": 2,
+      "normalized_all_node_geometry_material_sha": "85a6a9b7e1b45a21fcccc5e1d7975d4d26eda3b1254f831bb586bd5d8315e6df"
+    }
+  ],
+  "source_git_blob_receipts_169a7e0": [
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-0-far.glb",
+      "git_blob": "ffe81b365d5cc2980c4a01c252c61750adbabe2f",
+      "sha256": "44a346ed84c3ca50ae21297b236db54dd9ab235ec0a0c1ddb0a4931d4d6ebf40"
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-0-mid.glb",
+      "git_blob": "7ef2ef73b2901006a6978e26a68f92b8a1aeb976",
+      "sha256": "1c9a40c99cd0062f2ba9b83ea86e7e9820764bbd77e4a5d023265555afdb1015"
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-0-near.glb",
+      "git_blob": "22a108b3a4a58486922f502c13ea0ae778b6f465",
+      "sha256": "3ac7ee543e10485ecb1fe7de0eb2947b7d27228f000802fdd980ec460e39516e"
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-1-far.glb",
+      "git_blob": "1bd13410d9966dbc4fd4e97e6d7c94bfe86b24e4",
+      "sha256": "62b225443aa7de0fc081e687fcf6566894f731be0662288622d1d44b36de1dfb"
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-1-mid.glb",
+      "git_blob": "c1c2a43b4c3abc4d60626eb2e8484c1d3962aeba",
+      "sha256": "d4c457eefeae31ed1af4927523089b4dcbaa160cde3609dd773d8d79cfb19632"
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-1-near.glb",
+      "git_blob": "5e62db9bd699091227d65da6c2848eb8a321d198",
+      "sha256": "fe174486e80b5256ab487a4487e023bef2255a4a22f7c5e942d7025ee38e49d3"
+    },
+    {
+      "path": "assets/source-crop-a16/tomato-original-lod0.glb",
+      "git_blob": "1fcc1b2117e55dae3d8003fef0fdea23be3dd4f6",
+      "sha256": "ae14477127baa3e941ba67c5ea4d67537ec6219346d1ef3df148e917a19624b5"
+    },
+    {
+      "path": "assets/source-crop-a16/tomato-original-lod1.glb",
+      "git_blob": "4ff9713f56100022b62f79c7e1adc780f58130d8",
+      "sha256": "9a2e09660ab04eec8304de10adf9cc6fe4c86ca78a56dbad4ad8cc8c0bf290bf"
+    },
+    {
+      "path": "assets/source-crop-a16/tomato-original-lod2.glb",
+      "git_blob": "29f5d4a031f4dd11879f25e791d71999a720a124",
+      "sha256": "42267827d9cc724fdb3b6aad34bc092e246dc54343b41a7023059e7d867288d1"
+    }
+  ],
+  "actual_both_platform_ctex_receipts": [
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-0-far_0.png",
+      "candidate": "assets/generated/crop-texture-canonical-a128/color-33d313fdcb9057cfc02f93544f7d36b1f599104150aa169266334bc947f3c596-bfe4b4d2122e.png",
+      "role": "color",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 524372,
+          "sha256": "8bd45351cfce5049275a1bc233e22f89cf5cd9b42204171b7e134c0a20d82dee"
+        },
+        "etc2": {
+          "bytes": 524372,
+          "sha256": "b48aec30a81b7929e954422ee691c104196df197e0ceac930eefae7f1b457b5f"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-0-far_1.jpg",
+      "candidate": "assets/generated/crop-texture-canonical-a128/unused-854586b9867cfaa2fa08f064087a93780225f75106e2a543b4abb3fd876f9540-bfe4b4d2122e.jpg",
+      "role": "unused",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 262212,
+          "sha256": "eff0e9acf3ce826bdd1da65b2d111d6c3c2f4d27531d134368c29ed75303d00f"
+        },
+        "etc2": {
+          "bytes": 262212,
+          "sha256": "f42a01897b5a1182ef01a1444c1ce1204164d584d3d42e2952d884f206482276"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-0-mid_0.png",
+      "candidate": "assets/generated/crop-texture-canonical-a128/color-33d313fdcb9057cfc02f93544f7d36b1f599104150aa169266334bc947f3c596-bfe4b4d2122e.png",
+      "role": "color",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 524372,
+          "sha256": "8bd45351cfce5049275a1bc233e22f89cf5cd9b42204171b7e134c0a20d82dee"
+        },
+        "etc2": {
+          "bytes": 524372,
+          "sha256": "b48aec30a81b7929e954422ee691c104196df197e0ceac930eefae7f1b457b5f"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-0-mid_1.jpg",
+      "candidate": "assets/generated/crop-texture-canonical-a128/unused-854586b9867cfaa2fa08f064087a93780225f75106e2a543b4abb3fd876f9540-bfe4b4d2122e.jpg",
+      "role": "unused",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 262212,
+          "sha256": "eff0e9acf3ce826bdd1da65b2d111d6c3c2f4d27531d134368c29ed75303d00f"
+        },
+        "etc2": {
+          "bytes": 262212,
+          "sha256": "f42a01897b5a1182ef01a1444c1ce1204164d584d3d42e2952d884f206482276"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-0-near_0.png",
+      "candidate": "assets/generated/crop-texture-canonical-a128/color-33d313fdcb9057cfc02f93544f7d36b1f599104150aa169266334bc947f3c596-bfe4b4d2122e.png",
+      "role": "color",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 524372,
+          "sha256": "8bd45351cfce5049275a1bc233e22f89cf5cd9b42204171b7e134c0a20d82dee"
+        },
+        "etc2": {
+          "bytes": 524372,
+          "sha256": "b48aec30a81b7929e954422ee691c104196df197e0ceac930eefae7f1b457b5f"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-0-near_1.jpg",
+      "candidate": "assets/generated/crop-texture-canonical-a128/unused-854586b9867cfaa2fa08f064087a93780225f75106e2a543b4abb3fd876f9540-bfe4b4d2122e.jpg",
+      "role": "unused",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 262212,
+          "sha256": "eff0e9acf3ce826bdd1da65b2d111d6c3c2f4d27531d134368c29ed75303d00f"
+        },
+        "etc2": {
+          "bytes": 262212,
+          "sha256": "f42a01897b5a1182ef01a1444c1ce1204164d584d3d42e2952d884f206482276"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-1-far_0.png",
+      "candidate": "assets/generated/crop-texture-canonical-a128/color-49b8686df5746bdef9f60c13833fe1c300fcdbfd1102a2e0b982f911e136b015-bfe4b4d2122e.png",
+      "role": "color",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 524372,
+          "sha256": "c04cd994fcd1e648c25a89f39e4f8472ccc12abdc1697139558b37148d7ae32f"
+        },
+        "etc2": {
+          "bytes": 524372,
+          "sha256": "40986bb555b7a6e88337c0f99c3b2f72d072849ec58633b0373d25e10eedc760"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-1-far_1.jpg",
+      "candidate": "assets/generated/crop-texture-canonical-a128/unused-854586b9867cfaa2fa08f064087a93780225f75106e2a543b4abb3fd876f9540-bfe4b4d2122e.jpg",
+      "role": "unused",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 262212,
+          "sha256": "eff0e9acf3ce826bdd1da65b2d111d6c3c2f4d27531d134368c29ed75303d00f"
+        },
+        "etc2": {
+          "bytes": 262212,
+          "sha256": "f42a01897b5a1182ef01a1444c1ce1204164d584d3d42e2952d884f206482276"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-1-mid_0.png",
+      "candidate": "assets/generated/crop-texture-canonical-a128/color-49b8686df5746bdef9f60c13833fe1c300fcdbfd1102a2e0b982f911e136b015-bfe4b4d2122e.png",
+      "role": "color",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 524372,
+          "sha256": "c04cd994fcd1e648c25a89f39e4f8472ccc12abdc1697139558b37148d7ae32f"
+        },
+        "etc2": {
+          "bytes": 524372,
+          "sha256": "40986bb555b7a6e88337c0f99c3b2f72d072849ec58633b0373d25e10eedc760"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-1-mid_1.jpg",
+      "candidate": "assets/generated/crop-texture-canonical-a128/unused-854586b9867cfaa2fa08f064087a93780225f75106e2a543b4abb3fd876f9540-bfe4b4d2122e.jpg",
+      "role": "unused",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 262212,
+          "sha256": "eff0e9acf3ce826bdd1da65b2d111d6c3c2f4d27531d134368c29ed75303d00f"
+        },
+        "etc2": {
+          "bytes": 262212,
+          "sha256": "f42a01897b5a1182ef01a1444c1ce1204164d584d3d42e2952d884f206482276"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-1-near_0.png",
+      "candidate": "assets/generated/crop-texture-canonical-a128/color-49b8686df5746bdef9f60c13833fe1c300fcdbfd1102a2e0b982f911e136b015-bfe4b4d2122e.png",
+      "role": "color",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 524372,
+          "sha256": "c04cd994fcd1e648c25a89f39e4f8472ccc12abdc1697139558b37148d7ae32f"
+        },
+        "etc2": {
+          "bytes": 524372,
+          "sha256": "40986bb555b7a6e88337c0f99c3b2f72d072849ec58633b0373d25e10eedc760"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/lettuce-alpha-1-near_1.jpg",
+      "candidate": "assets/generated/crop-texture-canonical-a128/unused-854586b9867cfaa2fa08f064087a93780225f75106e2a543b4abb3fd876f9540-bfe4b4d2122e.jpg",
+      "role": "unused",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 262212,
+          "sha256": "eff0e9acf3ce826bdd1da65b2d111d6c3c2f4d27531d134368c29ed75303d00f"
+        },
+        "etc2": {
+          "bytes": 262212,
+          "sha256": "f42a01897b5a1182ef01a1444c1ce1204164d584d3d42e2952d884f206482276"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/tomato-original-lod0_0.png",
+      "candidate": "assets/generated/crop-texture-canonical-a128/color-b0faee84e837beeef9c4880672ecc0af899f5436131aca0af1c35001670469de-bfe4b4d2122e.png",
+      "role": "color",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 262244,
+          "sha256": "26164623d87986c77bcffa1aa09df857d08147773cabb2458c1f7ed6ec8f1319"
+        },
+        "etc2": {
+          "bytes": 262244,
+          "sha256": "0e5f0a32154d063e90e3564af4bea70114be0d3ffb45829b37d491259ec34634"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/tomato-original-lod0_1.jpg",
+      "candidate": "assets/generated/crop-texture-canonical-a128/normal-06e128e67964cb7b0042f5af1874a241ca516414085715b88ac480000f074ac8-bfe4b4d2122e.jpg",
+      "role": "normal",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 131148,
+          "sha256": "e45f5fffa90ca15a95d30f7cbfd8bd392635a43eeadee0f88d8cbaf621a1520d"
+        },
+        "etc2": {
+          "bytes": 131148,
+          "sha256": "7b3d62319681ed8008beec64b7c782dd00f45fbe75a4ee22e3597f1698ca2974"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/tomato-original-lod1_0.png",
+      "candidate": "assets/generated/crop-texture-canonical-a128/color-b0faee84e837beeef9c4880672ecc0af899f5436131aca0af1c35001670469de-bfe4b4d2122e.png",
+      "role": "color",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 262244,
+          "sha256": "26164623d87986c77bcffa1aa09df857d08147773cabb2458c1f7ed6ec8f1319"
+        },
+        "etc2": {
+          "bytes": 262244,
+          "sha256": "0e5f0a32154d063e90e3564af4bea70114be0d3ffb45829b37d491259ec34634"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/tomato-original-lod1_1.jpg",
+      "candidate": "assets/generated/crop-texture-canonical-a128/normal-06e128e67964cb7b0042f5af1874a241ca516414085715b88ac480000f074ac8-bfe4b4d2122e.jpg",
+      "role": "normal",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 131148,
+          "sha256": "e45f5fffa90ca15a95d30f7cbfd8bd392635a43eeadee0f88d8cbaf621a1520d"
+        },
+        "etc2": {
+          "bytes": 131148,
+          "sha256": "7b3d62319681ed8008beec64b7c782dd00f45fbe75a4ee22e3597f1698ca2974"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/tomato-original-lod2_0.png",
+      "candidate": "assets/generated/crop-texture-canonical-a128/color-b0faee84e837beeef9c4880672ecc0af899f5436131aca0af1c35001670469de-bfe4b4d2122e.png",
+      "role": "color",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 262244,
+          "sha256": "26164623d87986c77bcffa1aa09df857d08147773cabb2458c1f7ed6ec8f1319"
+        },
+        "etc2": {
+          "bytes": 262244,
+          "sha256": "0e5f0a32154d063e90e3564af4bea70114be0d3ffb45829b37d491259ec34634"
+        }
+      }
+    },
+    {
+      "baseline": "assets/generated/crop-a16/tomato-original-lod2_1.jpg",
+      "candidate": "assets/generated/crop-texture-canonical-a128/normal-06e128e67964cb7b0042f5af1874a241ca516414085715b88ac480000f074ac8-bfe4b4d2122e.jpg",
+      "role": "normal",
+      "params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 131148,
+          "sha256": "e45f5fffa90ca15a95d30f7cbfd8bd392635a43eeadee0f88d8cbaf621a1520d"
+        },
+        "etc2": {
+          "bytes": 131148,
+          "sha256": "7b3d62319681ed8008beec64b7c782dd00f45fbe75a4ee22e3597f1698ca2974"
+        }
+      }
+    }
+  ],
+  "actual_ctex_sizes": {
+    "baseline_s3tc": 5899680,
+    "baseline_etc2": 5899680,
+    "candidate_s3tc": 1704348,
+    "candidate_etc2": 1704348
+  },
+  "actual_cpu_decoded_texture_pairs": 10,
+  "actual_pack_exports": {
+    "desktop": {
+      "baseline": {
+        "bytes": 8746372,
+        "sha256": "919f04c2c2b422e48435c64d72f253daa5ecdea7ea1ba55ea445babcce86163f"
+      },
+      "candidate": {
+        "bytes": 4544236,
+        "sha256": "b928c7f17f0c31c358c195fba9ca831cae79a972131668d72365e1624d01dc9a"
+      },
+      "saved_bytes": 4202136
+    },
+    "android": {
+      "baseline": {
+        "bytes": 8746372,
+        "sha256": "11f1084ab0ce31836131b141628cc9c798963a87227523f61d1421dca4bcd774"
+      },
+      "candidate": {
+        "bytes": 4544236,
+        "sha256": "abd3b62712c82796962cf0b55b7d894069ea2f619db33d8b2df2acef590a4a6b"
+      },
+      "saved_bytes": 4202136
+    }
+  },
+  "staged_apply_proof": {
+    "applied_staged_derivative_only": true,
+    "original_source_files_verified_unchanged": 27,
+    "original_stage_manifest_assets": 21,
+    "new_stage_manifest_assets": 14,
+    "removed_copied_image_paths": 12,
+    "created_canonical_image_paths": 5,
+    "candidate_glbs_exact": {
+      "assets/generated/crop-a16/lettuce-alpha-0-far.glb": "ee6f2668cc3218a1483f346c820749cf84dfbde676b1ab80bc3284f928bfaa7b",
+      "assets/generated/crop-a16/lettuce-alpha-0-mid.glb": "52e79e71f6a8d8c58ed565d422114c8d5be85437b00414e84970ed37972a5e32",
+      "assets/generated/crop-a16/lettuce-alpha-0-near.glb": "9c33740c27595caeec0daf22277c229fbfa36e13acd80b9008707c8c1eda8b71",
+      "assets/generated/crop-a16/lettuce-alpha-1-far.glb": "4153ef5301e1f83f34780afca9aa3ece0af74a1f4735c1e40a63e490a9cd3cbc",
+      "assets/generated/crop-a16/lettuce-alpha-1-mid.glb": "41a1afac701777c84ceb8e21845fb54d553b83e509067628df0a50ddf10c43b2",
+      "assets/generated/crop-a16/lettuce-alpha-1-near.glb": "04ea832912c3a3d5f19d3a721f8b01f792104607b8fd84041add469c69f81e5f",
+      "assets/generated/crop-a16/tomato-original-lod0.glb": "6e0541362df6eacb3f34050b5ecdbac9b28c4e80f62eab6cb3c7ee27ce5d436a",
+      "assets/generated/crop-a16/tomato-original-lod1.glb": "9369191da0c2c00a94d1cfe0ff6b04488deaca84a6dd282f2580a0e3a005e018",
+      "assets/generated/crop-a16/tomato-original-lod2.glb": "95c2620dbbe141e8e432cd4177f78f680d19062f2a45fcd29aaedef6cf6b0e6b"
+    },
+    "canonical_images_exact": {
+      "assets/generated/crop-texture-canonical-a128/color-33d313fdcb9057cfc02f93544f7d36b1f599104150aa169266334bc947f3c596-bfe4b4d2122e.png": "33d313fdcb9057cfc02f93544f7d36b1f599104150aa169266334bc947f3c596",
+      "assets/generated/crop-texture-canonical-a128/unused-854586b9867cfaa2fa08f064087a93780225f75106e2a543b4abb3fd876f9540-bfe4b4d2122e.jpg": "854586b9867cfaa2fa08f064087a93780225f75106e2a543b4abb3fd876f9540",
+      "assets/generated/crop-texture-canonical-a128/color-49b8686df5746bdef9f60c13833fe1c300fcdbfd1102a2e0b982f911e136b015-bfe4b4d2122e.png": "49b8686df5746bdef9f60c13833fe1c300fcdbfd1102a2e0b982f911e136b015",
+      "assets/generated/crop-texture-canonical-a128/color-b0faee84e837beeef9c4880672ecc0af899f5436131aca0af1c35001670469de-bfe4b4d2122e.png": "b0faee84e837beeef9c4880672ecc0af899f5436131aca0af1c35001670469de",
+      "assets/generated/crop-texture-canonical-a128/normal-06e128e67964cb7b0042f5af1874a241ca516414085715b88ac480000f074ac8-bfe4b4d2122e.jpg": "06e128e67964cb7b0042f5af1874a241ca516414085715b88ac480000f074ac8"
+    },
+    "direct_old_reference_scan_passed": true
+  },
+  "strict_empty_stderr_files": 11,
+  "actual_physical_android_run": false,
+  "whole_game_size_saving_unmeasured": true,
+  "source_assets_unchanged": true
+}

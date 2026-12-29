@@ -113,13 +113,15 @@ func set_enabled(on:bool)->void:
    for c in old.candidates:old.set_card_visible(c,false)
   else:
    for card in old.cards:card.hide()
-  for k in old.active:
-   var item:Node3D=old.active[k];old_active_visibility[k]=item.visible;item.hide()
+  if old.lazy_legacy_near_enabled:old.retire_near()
+  else:
+   for k in old.active:
+    var item:Node3D=old.active[k];old_active_visibility[k]=item.visible;item.hide()
   refresh(true)
  else:
   for k in active.keys():remove_near(k)
   for card in old.cards:card.show()
-  old.player=old_player;old.set_process(true)
+  old.defer_near_to_successor=false;old.player=old_player;old.set_process(true)
   if retain_noncanonical_legacy:
    for c in old.candidates:old.set_card_visible(c,true)
   old.update_near(true)

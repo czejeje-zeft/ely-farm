@@ -1,0 +1,18 @@
+{
+  "windows": {
+    "platform": "s3tc",
+    "canonical_payloads": 5,
+    "verified_exported_bytes": 1704348,
+    "old_raw_and_remap_paths_absent": true,
+    "old_duplicate_ctex_absent": true,
+    "canonical_payload_sha_exact": true
+  },
+  "android": {
+    "platform": "etc2",
+    "canonical_payloads": 5,
+    "verified_exported_bytes": 1704348,
+    "old_raw_and_remap_paths_absent": true,
+    "old_duplicate_ctex_absent": true,
+    "canonical_payload_sha_exact": true
+  }
+}

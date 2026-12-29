@@ -10,6 +10,8 @@ var lawn_pbr_a125r2:LawnPbrA125R2
 var lawn_pbr_proof_a125r2:Dictionary={}
 func use_lawn_pbr_a125r2()->bool:return true
 func use_prebuilt_road_a128()->bool:return true
+# Current native estate only; older QA and default headless retain their original path.
+func defer_legacy_canopy_near()->bool:return DisplayServer.get_name()!="headless"
 const EstateGrassMaskA124=preload("res://estate_grass_mask_only_a124.gd")
 func use_mask_only_a124()->bool:return true
 func create_grass()->EstateGrass:
@@ -61,6 +63,11 @@ func _ready()->void:
     lawn_pbr_proof_a125r2["applied"]=false
     print("A125R2_LAWN_FALLBACK ",lawn_pbr_proof_a125r2.get("reason","unknown"))
   print("A125R2_LAWN_RUNTIME_GATE ",JSON.stringify(lawn_pbr_proof_a125r2))
+  if defer_legacy_canopy_near():
+   var tree_receipt:Dictionary=trees86.proof()
+   assert(geometry.foliage.lazy_legacy_near_enabled and geometry.foliage.near_tree==null and geometry.foliage.active.is_empty())
+   assert(tree_receipt.all_exact_tree_sites==1130 and tree_receipt.retained_legacy_background_sites==1087 and trees86.source_count==43)
+   print("A129_LEGACY_NEAR_ACTUAL_DEFAULT_RETIRED ",JSON.stringify({"legacy_near_pack":false,"legacy_near_actors":0,"all_sites":1130,"background_sites":1087,"canonical_sites":43}))
   if not android_back_s10.activate():push_error("Android Back activation rejected");return
 func apply_a55_sample(s:Dictionary)->void:
  super.apply_a55_sample(s)

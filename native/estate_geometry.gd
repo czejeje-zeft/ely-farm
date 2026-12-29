@@ -12,6 +12,7 @@ var quality:int=0
 var crop_batches:Array[MultiMeshInstance3D]=[]
 var source_counts:Dictionary={}
 var foliage:EstateFoliage
+var defer_legacy_near_build_a129:bool=false
 var static_parts:Array[Node3D]=[]
 var courtyard_relief:ShaderMaterial
 var world_environment:Environment
@@ -457,7 +458,7 @@ func batch_model(n:String,sites:Array)->void:
 	model.free()
 
 func build_trees()->void:
-	foliage=EstateFoliage.new();foliage.quality=quality
+	foliage=EstateFoliage.new();foliage.quality=quality;foliage.lazy_legacy_near_enabled=defer_legacy_near_build_a129
 	add_child(foliage)
 	foliage.build(plan["points"])
 	for p in plan["points"]:

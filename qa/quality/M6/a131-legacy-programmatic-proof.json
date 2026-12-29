@@ -1,0 +1,1025 @@
+{
+  "stage": "actual isolated Godot programmatic property instead of CLI; not full estate",
+  "source_sites": 1130,
+  "exact_active_signatures": true,
+  "exact_a122_material_signature": true,
+  "baseline": {
+    "a122": {
+      "actual_material_slots": 4,
+      "families": {
+        "a31": 2,
+        "a73": 2,
+        "belt": 0,
+        "courtyard": 0
+      },
+      "geometry_changed": false,
+      "house_changed": false,
+      "latest": {
+        "actual_ambient_color": "000000ff",
+        "actual_ambient_energy": 0.370000004768372,
+        "actual_cloud_fraction": 0.135,
+        "actual_primary_energy": 1.0,
+        "legacy_day_light": 0.1,
+        "night_emission_zero": true,
+        "solar_elevation_deg": -40.0,
+        "source_day_weight": 0.0,
+        "weather_radiance_ratio": 0.989415310566646
+      },
+      "sky_changed": false
+    },
+    "active_signatures": [
+      [
+        [
+          0,
+          "eco",
+          130846,
+          "[X: (0.295026, 0.0, -0.955489), Y: (0.0, 1.0, 0.0), Z: (0.955489, 0.0, 0.295026), O: (-178.0, 0.04, -103.0)]",
+          [
+            [
+              [
+                12577,
+                66000,
+                "res://assets/generated/tree-a26/a26-shared-08df798e0cadae17359d-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                151940,
+                227910,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                32692,
+                98628,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          "mid",
+          71840,
+          "[X: (0.295026, 0.0, -0.955489), Y: (0.0, 1.0, 0.0), Z: (0.955489, 0.0, 0.295026), O: (-178.0, 0.04, -103.0)]",
+          [
+            [
+              [
+                4154,
+                18600,
+                "res://assets/generated/tree-a26/a26-shared-08df798e0cadae17359d-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                114832,
+                172248,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                8840,
+                24672,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          "mid",
+          53903,
+          "[X: (-0.028212, 0.0, 0.999602), Y: (0.0, 1.0, 0.0), Z: (-0.999602, 0.0, -0.028212), O: (-178.0, 0.04, -70.0)]",
+          [
+            [
+              [
+                4018,
+                18597,
+                "res://assets/generated/tree-a26/a26-shared-2ca2706adc5bde6bc46f-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                77432,
+                116148,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                10547,
+                26964,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          "mid",
+          71840,
+          "[X: (0.295026, 0.0, -0.955489), Y: (0.0, 1.0, 0.0), Z: (0.955489, 0.0, 0.295026), O: (-178.0, 0.04, -103.0)]",
+          [
+            [
+              [
+                4154,
+                18600,
+                "res://assets/generated/tree-a26/a26-shared-08df798e0cadae17359d-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                114832,
+                172248,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                8840,
+                24672,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          "mid",
+          53903,
+          "[X: (-0.028212, 0.0, 0.999602), Y: (0.0, 1.0, 0.0), Z: (-0.999602, 0.0, -0.028212), O: (-178.0, 0.04, -70.0)]",
+          [
+            [
+              [
+                4018,
+                18597,
+                "res://assets/generated/tree-a26/a26-shared-2ca2706adc5bde6bc46f-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                77432,
+                116148,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                10547,
+                26964,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          1,
+          "eco",
+          108520,
+          "[X: (-0.028212, 0.0, 0.999602), Y: (0.0, 1.0, 0.0), Z: (-0.999602, 0.0, -0.028212), O: (-178.0, 0.04, -70.0)]",
+          [
+            [
+              [
+                12438,
+                65997,
+                "res://assets/generated/tree-a26/a26-shared-2ca2706adc5bde6bc46f-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                102452,
+                153678,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                32036,
+                105885,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          "eco",
+          130846,
+          "[X: (0.295026, 0.0, -0.955489), Y: (0.0, 1.0, 0.0), Z: (0.955489, 0.0, 0.295026), O: (-178.0, 0.04, -103.0)]",
+          [
+            [
+              [
+                12577,
+                66000,
+                "res://assets/generated/tree-a26/a26-shared-08df798e0cadae17359d-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                151940,
+                227910,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                32692,
+                98628,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          "eco",
+          130846,
+          "[X: (0.295026, 0.0, -0.955489), Y: (0.0, 1.0, 0.0), Z: (0.955489, 0.0, 0.295026), O: (-178.0, 0.04, -103.0)]",
+          [
+            [
+              [
+                12577,
+                66000,
+                "res://assets/generated/tree-a26/a26-shared-08df798e0cadae17359d-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                151940,
+                227910,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                32692,
+                98628,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "actual_godot_mesh_resources": true,
+    "baseline": true,
+    "canonical": {
+      "actual_shadow_triangles": 0,
+      "all_exact_tree_sites": 1130,
+      "baked_source_only": true,
+      "canonical_source_tree_sites": 43,
+      "canonical_tree_records": 43,
+      "decorative_plants_unchanged": true,
+      "legacy_tree_sites": 1130,
+      "near_actual_trees": 1,
+      "near_actual_triangles": 71840,
+      "new_card_batches": 22,
+      "new_card_triangles": 4434,
+      "old_card_triangles": 4520,
+      "prewarm_ms": 1681.214,
+      "prewarmed_packed_scenes": 4,
+      "retained_legacy_background_sites": 1087,
+      "runtime_mesh_edits": 0,
+      "source": "Poly Haven CC0 island_tree_01 and island_tree_02 generic canopy; no claim of specific farm species",
+      "switches": [
+        {
+          "candidate": 0,
+          "elapsed_ms": 4.007,
+          "event": "add",
+          "mode": "eco",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.022,
+          "event": "remove",
+          "mode": "eco",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.135,
+          "event": "add",
+          "mode": "mid",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 1,
+          "elapsed_ms": 0.652,
+          "event": "add",
+          "mode": "mid",
+          "source": "island_tree_02"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.741,
+          "event": "remove",
+          "mode": "mid",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 1,
+          "elapsed_ms": 0.023,
+          "event": "remove",
+          "mode": "mid",
+          "source": "island_tree_02"
+        },
+        {
+          "candidate": 1,
+          "elapsed_ms": 0.144,
+          "event": "add",
+          "mode": "eco",
+          "source": "island_tree_02"
+        },
+        {
+          "candidate": 1,
+          "elapsed_ms": 0.027,
+          "event": "remove",
+          "mode": "eco",
+          "source": "island_tree_02"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.102,
+          "event": "add",
+          "mode": "eco",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.02,
+          "event": "remove",
+          "mode": "eco",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.104,
+          "event": "add",
+          "mode": "mid",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.03,
+          "event": "remove",
+          "mode": "mid",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.103,
+          "event": "add",
+          "mode": "mid",
+          "source": "island_tree_01"
+        }
+      ]
+    },
+    "renderer": "headless resource fixture; no pixels or Windows claims",
+    "source_sites": 1130,
+    "stages": [
+      {
+        "canonical_active": 0,
+        "canonical_triangles": 0,
+        "godot_static": 46553952,
+        "legacy_active": 0,
+        "legacy_cached": false,
+        "legacy_pack": false,
+        "rss_bytes": 0,
+        "tag": "init",
+        "ticks_us": 229996
+      },
+      {
+        "canonical_active": 0,
+        "canonical_triangles": 0,
+        "godot_static": 107729304,
+        "legacy_active": 0,
+        "legacy_cached": true,
+        "legacy_pack": true,
+        "rss_bytes": 0,
+        "tag": "legacy-built",
+        "ticks_us": 874915
+      },
+      {
+        "canonical_active": 0,
+        "canonical_triangles": 0,
+        "godot_static": 107737288,
+        "legacy_active": 1,
+        "legacy_cached": true,
+        "legacy_pack": true,
+        "rss_bytes": 0,
+        "tag": "legacy-own-near",
+        "ticks_us": 875113
+      },
+      {
+        "canonical_active": 1,
+        "canonical_triangles": 130846,
+        "godot_static": 321821176,
+        "legacy_active": 1,
+        "legacy_cached": true,
+        "legacy_pack": true,
+        "rss_bytes": 0,
+        "tag": "canonical-installed",
+        "ticks_us": 2821093
+      },
+      {
+        "canonical_active": 1,
+        "canonical_triangles": 130846,
+        "godot_static": 321933708,
+        "legacy_active": 1,
+        "legacy_cached": true,
+        "legacy_pack": true,
+        "rss_bytes": 0,
+        "tag": "canonical-route",
+        "ticks_us": 2900665
+      },
+      {
+        "canonical_active": 0,
+        "canonical_triangles": 130846,
+        "godot_static": 321928544,
+        "legacy_active": 1,
+        "legacy_cached": true,
+        "legacy_pack": true,
+        "rss_bytes": 0,
+        "tag": "fallback-near",
+        "ticks_us": 2913953
+      },
+      {
+        "canonical_active": 1,
+        "canonical_triangles": 71840,
+        "godot_static": 321937108,
+        "legacy_active": 1,
+        "legacy_cached": true,
+        "legacy_pack": true,
+        "rss_bytes": 0,
+        "tag": "retired-again",
+        "ticks_us": 2927003
+      },
+      {
+        "canonical_active": 0,
+        "canonical_triangles": 71840,
+        "godot_static": 321932024,
+        "legacy_active": 1,
+        "legacy_cached": true,
+        "legacy_pack": true,
+        "rss_bytes": 0,
+        "tag": "fallback-again",
+        "ticks_us": 2941141
+      },
+      {
+        "canonical_active": 1,
+        "canonical_triangles": 71840,
+        "godot_static": 321940660,
+        "legacy_active": 1,
+        "legacy_cached": true,
+        "legacy_pack": true,
+        "rss_bytes": 0,
+        "tag": "end",
+        "ticks_us": 2954502
+      }
+    ]
+  },
+  "programmatic": {
+    "a122": {
+      "actual_material_slots": 4,
+      "families": {
+        "a31": 2,
+        "a73": 2,
+        "belt": 0,
+        "courtyard": 0
+      },
+      "geometry_changed": false,
+      "house_changed": false,
+      "latest": {
+        "actual_ambient_color": "000000ff",
+        "actual_ambient_energy": 0.370000004768372,
+        "actual_cloud_fraction": 0.135,
+        "actual_primary_energy": 1.0,
+        "legacy_day_light": 0.1,
+        "night_emission_zero": true,
+        "solar_elevation_deg": -40.0,
+        "source_day_weight": 0.0,
+        "weather_radiance_ratio": 0.989415310566646
+      },
+      "sky_changed": false
+    },
+    "active_signatures": [
+      [
+        [
+          0,
+          "eco",
+          130846,
+          "[X: (0.295026, 0.0, -0.955489), Y: (0.0, 1.0, 0.0), Z: (0.955489, 0.0, 0.295026), O: (-178.0, 0.04, -103.0)]",
+          [
+            [
+              [
+                12577,
+                66000,
+                "res://assets/generated/tree-a26/a26-shared-08df798e0cadae17359d-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                151940,
+                227910,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                32692,
+                98628,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          "mid",
+          71840,
+          "[X: (0.295026, 0.0, -0.955489), Y: (0.0, 1.0, 0.0), Z: (0.955489, 0.0, 0.295026), O: (-178.0, 0.04, -103.0)]",
+          [
+            [
+              [
+                4154,
+                18600,
+                "res://assets/generated/tree-a26/a26-shared-08df798e0cadae17359d-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                114832,
+                172248,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                8840,
+                24672,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          "mid",
+          53903,
+          "[X: (-0.028212, 0.0, 0.999602), Y: (0.0, 1.0, 0.0), Z: (-0.999602, 0.0, -0.028212), O: (-178.0, 0.04, -70.0)]",
+          [
+            [
+              [
+                4018,
+                18597,
+                "res://assets/generated/tree-a26/a26-shared-2ca2706adc5bde6bc46f-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                77432,
+                116148,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                10547,
+                26964,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          "mid",
+          71840,
+          "[X: (0.295026, 0.0, -0.955489), Y: (0.0, 1.0, 0.0), Z: (0.955489, 0.0, 0.295026), O: (-178.0, 0.04, -103.0)]",
+          [
+            [
+              [
+                4154,
+                18600,
+                "res://assets/generated/tree-a26/a26-shared-08df798e0cadae17359d-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                114832,
+                172248,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                8840,
+                24672,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          "mid",
+          53903,
+          "[X: (-0.028212, 0.0, 0.999602), Y: (0.0, 1.0, 0.0), Z: (-0.999602, 0.0, -0.028212), O: (-178.0, 0.04, -70.0)]",
+          [
+            [
+              [
+                4018,
+                18597,
+                "res://assets/generated/tree-a26/a26-shared-2ca2706adc5bde6bc46f-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                77432,
+                116148,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                10547,
+                26964,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          1,
+          "eco",
+          108520,
+          "[X: (-0.028212, 0.0, 0.999602), Y: (0.0, 1.0, 0.0), Z: (-0.999602, 0.0, -0.028212), O: (-178.0, 0.04, -70.0)]",
+          [
+            [
+              [
+                12438,
+                65997,
+                "res://assets/generated/tree-a26/a26-shared-2ca2706adc5bde6bc46f-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                102452,
+                153678,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ],
+              [
+                32036,
+                105885,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (-0.080456, 0.0, 2.850748), Y: (0.0, 4.406589, 0.0), Z: (-2.944117, 0.0, -0.083091), O: (-178.0287, 0.114964, -69.93827)]"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          "eco",
+          130846,
+          "[X: (0.295026, 0.0, -0.955489), Y: (0.0, 1.0, 0.0), Z: (0.955489, 0.0, 0.295026), O: (-178.0, 0.04, -103.0)]",
+          [
+            [
+              [
+                12577,
+                66000,
+                "res://assets/generated/tree-a26/a26-shared-08df798e0cadae17359d-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                151940,
+                227910,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                32692,
+                98628,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          "eco",
+          130846,
+          "[X: (0.295026, 0.0, -0.955489), Y: (0.0, 1.0, 0.0), Z: (0.955489, 0.0, 0.295026), O: (-178.0, 0.04, -103.0)]",
+          [
+            [
+              [
+                12577,
+                66000,
+                "res://assets/generated/tree-a26/a26-shared-08df798e0cadae17359d-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                151940,
+                227910,
+                "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+                0.340000003576279,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ],
+              [
+                32692,
+                98628,
+                "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+                0.5,
+                "[X: (0.743688, 0.0, -2.408557), Y: (0.0, 2.983865, 0.0), Z: (2.377478, 0.0, 0.734092), O: (-177.8445, 0.100656, -102.9564)]"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "actual_godot_mesh_resources": true,
+    "baseline": false,
+    "canonical": {
+      "actual_shadow_triangles": 0,
+      "all_exact_tree_sites": 1130,
+      "baked_source_only": true,
+      "canonical_source_tree_sites": 43,
+      "canonical_tree_records": 43,
+      "decorative_plants_unchanged": true,
+      "legacy_tree_sites": 1130,
+      "near_actual_trees": 1,
+      "near_actual_triangles": 71840,
+      "new_card_batches": 22,
+      "new_card_triangles": 4434,
+      "old_card_triangles": 4520,
+      "prewarm_ms": 1691.758,
+      "prewarmed_packed_scenes": 4,
+      "retained_legacy_background_sites": 1087,
+      "runtime_mesh_edits": 0,
+      "source": "Poly Haven CC0 island_tree_01 and island_tree_02 generic canopy; no claim of specific farm species",
+      "switches": [
+        {
+          "candidate": 0,
+          "elapsed_ms": 1.222,
+          "event": "add",
+          "mode": "eco",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.022,
+          "event": "remove",
+          "mode": "eco",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.146,
+          "event": "add",
+          "mode": "mid",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 1,
+          "elapsed_ms": 0.048,
+          "event": "add",
+          "mode": "mid",
+          "source": "island_tree_02"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.026,
+          "event": "remove",
+          "mode": "mid",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 1,
+          "elapsed_ms": 0.004,
+          "event": "remove",
+          "mode": "mid",
+          "source": "island_tree_02"
+        },
+        {
+          "candidate": 1,
+          "elapsed_ms": 0.799,
+          "event": "add",
+          "mode": "eco",
+          "source": "island_tree_02"
+        },
+        {
+          "candidate": 1,
+          "elapsed_ms": 0.197,
+          "event": "remove",
+          "mode": "eco",
+          "source": "island_tree_02"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.132,
+          "event": "add",
+          "mode": "eco",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.02,
+          "event": "remove",
+          "mode": "eco",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.275,
+          "event": "add",
+          "mode": "mid",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.026,
+          "event": "remove",
+          "mode": "mid",
+          "source": "island_tree_01"
+        },
+        {
+          "candidate": 0,
+          "elapsed_ms": 0.093,
+          "event": "add",
+          "mode": "mid",
+          "source": "island_tree_01"
+        }
+      ]
+    },
+    "renderer": "headless resource fixture; no pixels or Windows claims",
+    "source_sites": 1130,
+    "stages": [
+      {
+        "canonical_active": 0,
+        "canonical_triangles": 0,
+        "godot_static": 46554104,
+        "legacy_active": 0,
+        "legacy_cached": false,
+        "legacy_pack": false,
+        "rss_bytes": 0,
+        "tag": "init",
+        "ticks_us": 247744
+      },
+      {
+        "canonical_active": 0,
+        "canonical_triangles": 0,
+        "godot_static": 60260544,
+        "legacy_active": 0,
+        "legacy_cached": false,
+        "legacy_pack": false,
+        "rss_bytes": 0,
+        "tag": "legacy-built",
+        "ticks_us": 329612
+      },
+      {
+        "canonical_active": 0,
+        "canonical_triangles": 0,
+        "godot_static": 60261524,
+        "legacy_active": 0,
+        "legacy_cached": false,
+        "legacy_pack": false,
+        "rss_bytes": 0,
+        "tag": "legacy-own-near",
+        "ticks_us": 329659
+      },
+      {
+        "canonical_active": 1,
+        "canonical_triangles": 130846,
+        "godot_static": 274349548,
+        "legacy_active": 0,
+        "legacy_cached": false,
+        "legacy_pack": false,
+        "rss_bytes": 0,
+        "tag": "canonical-installed",
+        "ticks_us": 2117109
+      },
+      {
+        "canonical_active": 1,
+        "canonical_triangles": 130846,
+        "godot_static": 274462080,
+        "legacy_active": 0,
+        "legacy_cached": false,
+        "legacy_pack": false,
+        "rss_bytes": 0,
+        "tag": "canonical-route",
+        "ticks_us": 2193982
+      },
+      {
+        "canonical_active": 0,
+        "canonical_triangles": 130846,
+        "godot_static": 321928356,
+        "legacy_active": 1,
+        "legacy_cached": true,
+        "legacy_pack": true,
+        "rss_bytes": 0,
+        "tag": "fallback-near",
+        "ticks_us": 2566321
+      },
+      {
+        "canonical_active": 1,
+        "canonical_triangles": 71840,
+        "godot_static": 274466932,
+        "legacy_active": 0,
+        "legacy_cached": false,
+        "legacy_pack": false,
+        "rss_bytes": 0,
+        "tag": "retired-again",
+        "ticks_us": 2579920
+      },
+      {
+        "canonical_active": 0,
+        "canonical_triangles": 71840,
+        "godot_static": 321931836,
+        "legacy_active": 1,
+        "legacy_cached": true,
+        "legacy_pack": true,
+        "rss_bytes": 0,
+        "tag": "fallback-again",
+        "ticks_us": 2951154
+      },
+      {
+        "canonical_active": 1,
+        "canonical_triangles": 71840,
+        "godot_static": 274470484,
+        "legacy_active": 0,
+        "legacy_cached": false,
+        "legacy_pack": false,
+        "rss_bytes": 0,
+        "tag": "end",
+        "ticks_us": 2964708
+      }
+    ]
+  },
+  "source_files": {
+    "estate.gd": "799a1af409464c768b494e2c862d2855ebb715ec99a231b05376789b42edcd4f",
+    "test_a131_exact_arm_height_import.gd": "6169c5708d12a9f3caca59a3f3f9613242ef9b09fee9b6da49b4042d1c53dca1",
+    "estate_foliage.gd": "7b14022171a6bdda0006c14159f1460bdb270ac895ce9ce39a106e5279190f23",
+    "estate_vegetation_a73.gd": "5bc199f2e09360cf7ebb40d4e6acb549676ac8eb1289c32dec2f1a733d4578d5",
+    "estate_geometry.gd": "bdf4a74e97a5131f6eeea768c616075e9362c79894466bd9adce31cbb218859b",
+    "estate_integrated_a115_life_s7d_review.gd": "e260adff4e3e41da627073dfdabe78a56d6fc4f54d91258f7f9d449d0fcb24e1",
+    "estate_a86.gd": "c2c33e84556576bf89f2d785b68fcc059b348546fd28f625aa8535c57c860d6e"
+  },
+  "previous_source_cli_proof": "A129 exact isolated A/B/C; ancestor unchanged legacy source assets",
+  "full_native_pending": true
+}

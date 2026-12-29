@@ -38,6 +38,7 @@ func _ready()->void:
 	make_loading()
 	geometry=create_geometry()
 	geometry.quality=GameState.quality
+	geometry.defer_legacy_near_build_a129=defer_legacy_canopy_near()
 	add_child(geometry)
 	await geometry.build(update_loading)
 	player=create_player();add_child(player)
@@ -65,7 +66,7 @@ func _ready()->void:
 	climate_director.setup(geometry,player,climate,GameState.quality,enable_candidate_climate(args))
 	grass=create_grass();grass.player=player;grass.quality=GameState.quality;add_child(grass)
 	climate_director.grass_layer=grass
-	geometry.foliage.player=player;geometry.foliage.update_near(true)
+	geometry.foliage.player=player;geometry.foliage.defer_near_to_successor=defer_legacy_canopy_near();geometry.foliage.update_near(true)
 	make_hud()
 	player.pause_requested.connect(toggle_pause)
 	player.map_requested.connect(toggle_map)
@@ -127,6 +128,8 @@ func _ready()->void:
 		await courtyard_lookdev()
 
 # Extension hooks: production baseline behavior remains default.
+func defer_legacy_canopy_near()->bool:return false
+
 func create_geometry()->EstateGeometry:
 	return EstateGeometry.new()
 func create_grass()->EstateGrass:
@@ -666,3 +669,4 @@ func ground_sound_surface(pos:Vector3)->String:
 	if x>416 and x<422:return "gravel" # access-road Foley stand-in pending asphalt
 	if is_instance_valid(grass) and grass.vegetated(pos.x,pos.z):return "grass"
 	return "dirt"
+

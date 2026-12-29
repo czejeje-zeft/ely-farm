@@ -1,0 +1,75 @@
+{
+  "scope": "optional QA only AFTER exports; not approved production assets",
+  "files": {
+    "native/estate_combined_visual_a129_qa.gd": {
+      "sha256": "b240c8143516814008042a573abb4b92221739e82fc792cfc1ffbb93982d1328",
+      "bytes": 28932
+    },
+    "native/estate_combined_visual_a129_qa.tscn": {
+      "sha256": "1bce54e995194ac200c8676088e9083e18e692b6c8dde7a20bc70c77ee7cc481",
+      "bytes": 197
+    },
+    "native/combined_damp_bed_a126_adapter.gd": {
+      "sha256": "a892af66e0b6545f56bcdc1751249c16b8f991781e27fb5e06901a36b2becf16",
+      "bytes": 6421
+    },
+    "native/tree_private_mango_a126.gd": {
+      "sha256": "80476e206236088c070b7160297752d8ff511702080ad9ba47d4293fbcb489f2",
+      "bytes": 9399
+    },
+    "native/interior_ambient_a123_candidate.gd": {
+      "sha256": "ccccb26bc8383da22400e8637353ba3c7c3fb1eefc26c2081a311feceeace70a",
+      "bytes": 7435
+    },
+    "native/assets/generated/tree-a126/mango_a126_mid.glb": {
+      "sha256": "c5b305ebffb5ae9a38dd7b31163c33361406a58742b8524f31d455f6ba6b11f2",
+      "bytes": 4969556
+    },
+    "native/assets/generated/tree-a126/mango_a126_shadow.glb": {
+      "sha256": "03cea392d9e93ae91f0b396bc94d2605b1bf9b6af5d1eda529d1026187c9a917",
+      "bytes": 3589696
+    },
+    "native/assets/generated/tree-a126/mango_a126_near.glb": {
+      "sha256": "a3dbb586304a1e65e8f5d9088616f36c8d8182c686891b8c3a9b00479539c603",
+      "bytes": 6301268
+    },
+    "native/assets/generated/tree-a126/mango_a126-card-0.png": {
+      "sha256": "df60e49850056348b2add0da9a30242ceca4e8dc07f530a89bbea14178c6a70a",
+      "bytes": 426166
+    },
+    "native/assets/generated/tree-a126/mango_a126-card-2.png": {
+      "sha256": "2756aca43d20cc0074893ebc6802e4d862e7a4007516a8b267803013892edf51",
+      "bytes": 418415
+    },
+    "native/assets/generated/tree-a126/mango_a126-card-3.png": {
+      "sha256": "706f0107555a97aa12308e0d61786e2010ea208ec54353daf74db65d8279a702",
+      "bytes": 412742
+    },
+    "native/assets/generated/tree-a126/mango_a126-card-1.png": {
+      "sha256": "bee891f974b8bb0126a1c76bdccbc8a58e2e2b4d8e6f53422b3bd8edc469d42f",
+      "bytes": 415093
+    },
+    "native/ground_litter_a126_binding.gd": {
+      "sha256": "2575cc5fdbaafd7fd10fc97bb623f0b5af08c2839097f5bf472be70b41e41482",
+      "bytes": 3071
+    },
+    "native/courtyard_a126_litter_candidate.gdshader": {
+      "sha256": "2a6a89be290ae59dd741d68f13e2f6277d82af472d89b6b75bee5049b2c72c03",
+      "bytes": 11488
+    },
+    "native/assets/ground-a126/litter-diffuse.bin": {
+      "sha256": "c598c555f13cd5328409fd5e2a45496a26e319e52299e3959042f1449c2f1b06",
+      "bytes": 1206953
+    },
+    "native/assets/ground-a126/litter-pbr.bin": {
+      "sha256": "f957259bdc28a36e2bd5725fe02c95613fb19537ece2481af966e0aa56363bb7",
+      "bytes": 3364475
+    },
+    "native/assets/ground-a126/litter-height.bin": {
+      "sha256": "01791a0dd19203df2ba00cbaea1f503e6d23a2ce69834a273124807cf7c64c6e",
+      "bytes": 584832
+    }
+  },
+  "attribution": "Mango Tree by stealth86, original Sketchfab model 4b186052228d43d8b3fbb63213677de8, CC BY 4.0; optimized derivative restores cutouts, removes decorative fruit and reduces triangles. Poly Haven brown_mud_leaves_01 by Rob Tuytel, CC0. Existing original source positions retained.",
+  "combined_QA_original_helper_source_preserved_except_actual_memory_census": true
+}

@@ -7,6 +7,10 @@ var player:EstatePlayer
 var groups:Dictionary={}
 var candidates:Array[Dictionary]=[]
 var near_tree:PackedScene
+var lazy_legacy_near_enabled:bool=false
+var defer_near_to_successor:bool=false
+var near_resource_loads:int=0
+var near_resource_failures:int=0
 var active:Dictionary={}
 var elapsed:float=0.0
 var last_position:=Vector3.INF
@@ -86,7 +90,9 @@ func build(points:Array)->void:
 		m.cull_mode=BaseMaterial3D.CULL_DISABLED;m.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED
 		m.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 		card_mats.append(m)
-	near_tree=load(BASE+"tree-near.glb")
+	# Historical scenes keep exact original eager behavior unless opt-in.
+	lazy_legacy_near_enabled=lazy_legacy_near_enabled or "--lazy-legacy-foliage" in OS.get_cmdline_user_args()
+	if not lazy_legacy_near_enabled:near_tree=load(BASE+"tree-near.glb")
 	var fern:=load_packed("fern");var flower:=load_packed("flower2")
 	var shrubs:Array[Transform3D]=[];var blossoms:Array[Transform3D]=[]
 	var rng:=RandomNumberGenerator.new();rng.seed=62419
@@ -154,7 +160,21 @@ func set_card_visible(entry:Dictionary,visible:bool)->void:
 		if not visible:t=Transform3D(Basis.IDENTITY.scaled(Vector3.ONE*.0001),t.origin+Vector3.DOWN*2)
 		obj.multimesh.set_instance_transform(int(entry["idx"])+i,t)
 
+func ensure_near_resource()->bool:
+	if near_tree!=null:return true
+	near_tree=load(BASE+"tree-near.glb") as PackedScene if ResourceLoader.exists(BASE+"tree-near.glb") else null
+	if near_tree==null:near_resource_failures+=1;return false
+	near_resource_loads+=1;return true
+
+func retire_near()->void:
+	defer_near_to_successor=true
+	for id in active.keys():
+		var n:Node3D=active[id]
+		if is_instance_valid(n):n.hide();n.queue_free()
+	active.clear();near_tree=null;last_position=Vector3.INF
+
 func update_near(force:bool=false)->void:
+	if defer_near_to_successor:return
 	if not is_instance_valid(player):return
 	if not force and player.position.distance_to(last_position)<1.6:return
 	last_position=player.position
@@ -174,8 +194,12 @@ func update_near(force:bool=false)->void:
 			active[id].queue_free();active.erase(id)
 	for id in chosen:
 		if active.has(id):continue
-		var c:Dictionary=candidates[id];set_card_visible(c,false)
+		var c:Dictionary=candidates[id]
+		# Never hide the card if fallback hydration fails.
+		if not ensure_near_resource():set_card_visible(c,true);continue
 		var obj:=Node3D.new();var model:=near_tree.instantiate() as Node3D
+		if model==null:set_card_visible(c,true);obj.free();continue
+		set_card_visible(c,false)
 		obj.add_child(model)
 		var mesh_node:MeshInstance3D=model as MeshInstance3D
 		if mesh_node==null:
@@ -190,6 +214,7 @@ func update_near(force:bool=false)->void:
 		obj.position=c["position"];obj.rotation.y=c["rot"]
 		mesh_node.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_ON if quality>=2 else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		add_child(obj);active[id]=obj
+	if lazy_legacy_near_enabled and active.is_empty():near_tree=null
 
 func _process(delta:float)->void:
 	elapsed+=delta
@@ -201,3 +226,4 @@ func set_climate_lighting(light:float)->void:
 	for i in range(card_mats.size()):
 		var base:Color=card_base_colors[i]
 		card_mats[i].albedo_color=Color(base.r*light,base.g*light,base.b*light,base.a)
+

@@ -13,6 +13,8 @@ func a33_path()->String:
 func settings_path()->String:
  return "user://elyfarm-a86-qa-settings.json" if qa86 or resume86 or grip86 else "user://elyfarm-a86-settings.json"
 func create_player()->EstatePlayer:return Player86.new()
+# A83 installs immediately after inherited startup. Do not reserve legacy near geometry first.
+func defer_legacy_canopy_near()->bool:return DisplayServer.get_name()!="headless" and "--lazy-legacy-foliage" in OS.get_cmdline_user_args()
 func _ready()->void:
  qa86="--a86-ground-qa" in OS.get_cmdline_user_args();resume86="--a86-resume-qa" in OS.get_cmdline_user_args();grip86="--a86-grip-qa" in OS.get_cmdline_user_args();await super._ready()
  trees86=Trees86.new();trees86.name="BakedSourceCanopyA83";geometry.add_child(trees86);trees86.install(geometry.foliage);trees86.climate(climate.sample())
@@ -45,3 +47,4 @@ func apply_a55_sample(s:Dictionary)->void:
  if is_instance_valid(trees86):trees86.climate(s)
 func save_and_menu()->void:
  if write_a30_save():save_quality78();Input.mouse_mode=Input.MOUSE_MODE_VISIBLE;get_tree().change_scene_to_file("res://menu_a86.tscn")
+

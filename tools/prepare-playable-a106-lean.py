@@ -37,6 +37,14 @@ def tune_generic(root):
         old=p.read_text(encoding='utf-8');s=old
         if 'importer="texture"' not in s:continue
         size_limit=2048
+        # Preserve one exact approved terrain height atlas. Its non-square 2048x2081
+        # source was resized by the generic cap, reproducing all 24 native garden
+        # root deltas (site16 -1.27324 mm) to floating point precision.
+        # No change to other texture size/compression policies or root tolerance.
+        if p.relative_to(root).as_posix()=='assets/generated/ground-a59/arm-height.png.import':
+            source=p.with_suffix('')
+            assert source.is_file() and hashlib.sha256(source.read_bytes()).hexdigest()=='ff150c0613bed6ec3671101e6c00fc13171f1636082c43c2aaeefdd37f142e2d'
+            size_limit=0
         if 'animals-a21' in p.parts:
             if '-lod2' in p.name:size_limit=512
             elif '-lod1' in p.name:size_limit=1024
