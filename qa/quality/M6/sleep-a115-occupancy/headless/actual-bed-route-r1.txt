@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+HOUSE_A100_R4_INTERIOR_BUILT doors=12 wallSegments=110 windows=17 furniture=51
+HUMAN_CONTROLLER_READY
+A94_STABLE_SOURCE_AUTHORED_BLINK_READY res://assets/avatar-a94-stable/farmer-a28-blink-eco.glb
+A115_ACTUAL_PHYSICAL_BED_SLEEP_OCCUPANCY_PASS 4 travel 0.43607116211206

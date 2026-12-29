@@ -1,0 +1,162 @@
+{
+  "base": "6f99b0cd3104a8e8ac895be204ffe1f9e02ac7c3",
+  "scope": "candidate source only; prior isolated sleep/shower and S7D tests passed; new composed life+S7D full estate New/Continue NOT RUN; do not promote or change main project scene",
+  "files": [
+    {
+      "path": "native/sim_feed_preservation_s7.gd",
+      "sha256": "250a2b82d756ded8fefd82ee00e1aca1a3686e62f723e80083ae36b7b1837a4e",
+      "operation": "replace",
+      "source": "ELY-FARM-S7D-maize-grain-source-proof.zip"
+    },
+    {
+      "path": "native/feed_preservation_bindings_s7.gd",
+      "sha256": "f5e3afe15df7e8d10924f3241fad7ccc5ba2f9334071727a01490bc11353ed38",
+      "operation": "replace",
+      "source": "ELY-FARM-S7D-maize-grain-source-proof.zip"
+    },
+    {
+      "path": "native/feed_preservation_grain_port_s7d.gd",
+      "sha256": "be813ae2a0874e1e65b5cf77ea30f0ba8d06f0301c83e8410e450c869ac04dd0",
+      "operation": "add",
+      "source": "ELY-FARM-S7D-maize-grain-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-life-s7d-review/isolated-qa_grain_new.log",
+      "sha256": "a3d4b68c44e1535c555dcebf5ba3219574206885ec42587ec3dbb5c4e7007413",
+      "operation": "add",
+      "source": "ELY-FARM-S7D-maize-grain-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-life-s7d-review/isolated-qa_grain_continue.log",
+      "sha256": "928fa9912d967d0b0ff51cf22463f33abadf8fb5cdc2c918d5bdb50b09f60652",
+      "operation": "add",
+      "source": "ELY-FARM-S7D-maize-grain-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-life-s7d-review/isolated-qa_grain_final.log",
+      "sha256": "ec3dbc0c7bf0a19319c3df8f6ddf834cad3d95f6b813c776394d0ce137de6ced",
+      "operation": "add",
+      "source": "ELY-FARM-S7D-maize-grain-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-life-s7d-review/isolated-qa_compat_s7c_s7d.log",
+      "sha256": "185795a5d389fd998737c02d7fd8822da9adbda11f5329f3b2274902854905eb",
+      "operation": "add",
+      "source": "ELY-FARM-S7D-maize-grain-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-life-s7d-review/isolated-README_S7D.md",
+      "sha256": "683289fac17c495cd6a7590f5a799554b4a1c5c0a7853bcd059cad9cc1a8fd56",
+      "operation": "add",
+      "source": "ELY-FARM-S7D-maize-grain-source-proof.zip"
+    },
+    {
+      "path": "native/sleep_bed_occupancy_a115.gd",
+      "sha256": "0371e0ded4008f321fdea4c38381b5ab4431d450f1efa8a986da6ccd4749f353",
+      "operation": "add",
+      "source": "A115-sleep-occupancy-source-proof.zip"
+    },
+    {
+      "path": "native/needs_stations_a115_sleep_occupancy.gd",
+      "sha256": "6f132a3cf6c230db8e18cc21493ae65787281a3d6a2061304deb99b33bd4fcfa",
+      "operation": "add",
+      "source": "A115-sleep-occupancy-source-proof.zip"
+    },
+    {
+      "path": "native/sleep_bed_a115_actual_qa.gd",
+      "sha256": "426801ff82748cd9b36940b4f432083fd9f376173355d24316bab5f9cac718cb",
+      "operation": "add",
+      "source": "A115-sleep-occupancy-source-proof.zip"
+    },
+    {
+      "path": "native/sleep_bed_a115_actual_qa.tscn",
+      "sha256": "b8d2f7a2bff10396da6f9bafaea17d77236ef5181dff199afa438318cbddf906",
+      "operation": "add",
+      "source": "A115-sleep-occupancy-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/sleep-a115-occupancy/headless/actual-bed-route.json",
+      "sha256": "5d92630440bd30bfb22536c619dff39de563682f20e398d7f6d54ab2558af98b",
+      "operation": "add",
+      "source": "A115-sleep-occupancy-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/sleep-a115-occupancy/headless/actual-bed-route-r1.txt",
+      "sha256": "fbb3a0c6617213ba940b9f96b58cea1a92b79035292d31747fbb0049d7e32dce",
+      "operation": "add",
+      "source": "A115-sleep-occupancy-source-proof.zip"
+    },
+    {
+      "path": "native/shower_fixture_a115_physical.gd",
+      "sha256": "d546531940bdafdc7800561be773158fd3cdbc85be58fd1e3579d7adad95e4c4",
+      "operation": "add",
+      "source": "A115-shower-occupancy-source-proof.zip"
+    },
+    {
+      "path": "native/needs_stations_a115_shower_occupancy.gd",
+      "sha256": "78d99bf2c93f26ea34c5066ae89281c710ad23c53a1bd0e8a4fd3d4065c3ade2",
+      "operation": "add",
+      "source": "A115-shower-occupancy-source-proof.zip"
+    },
+    {
+      "path": "native/shower_fixture_a115_actual_qa.gd",
+      "sha256": "821d1524ccc155d551741decab7d280ecb4a646d94fb05dca6e92986690a1a81",
+      "operation": "add",
+      "source": "A115-shower-occupancy-source-proof.zip"
+    },
+    {
+      "path": "native/shower_fixture_a115_actual_qa.tscn",
+      "sha256": "06725658ce5d83d66a35f0b25f9e179eb2dc291ce779f83fba3b1cfbdb549fed",
+      "operation": "add",
+      "source": "A115-shower-occupancy-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/shower-a115-physical/headless/actual-shower-route.json",
+      "sha256": "5cf8e3f3b24d24c4825cd07b6e6086eb3cacc5f3ba3af710925ca7b00726ecf8",
+      "operation": "add",
+      "source": "A115-shower-occupancy-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/shower-a115-physical/headless/actual-shower-route-r1.txt",
+      "sha256": "b8cfef24bd3b01ad81d3bd7bae5d35f7155a643cee8bdefb2a44f1c0b0ad6f1b",
+      "operation": "add",
+      "source": "A115-shower-occupancy-source-proof.zip"
+    },
+    {
+      "path": "native/menu_integrated_a115_life_s7d_review.gd",
+      "sha256": "e484f3030c338488423029147f6134a94bf239fcdd1f1c9117d6b1c398317269",
+      "operation": "add",
+      "source": "root isolated review world/menu/QA source"
+    },
+    {
+      "path": "native/estate_integrated_a115_life_s7d_world_qa.tscn",
+      "sha256": "7d72c0bcdc0b934f80d3a3fa4ec002bc61564ed56a33c7e50586b37a67469ba4",
+      "operation": "add",
+      "source": "root isolated review world/menu/QA source"
+    },
+    {
+      "path": "native/menu_integrated_a115_life_s7d_review.tscn",
+      "sha256": "5cc9524df7de1211080e05140518d23c837140a6bc7d96268061fb7a44623941",
+      "operation": "add",
+      "source": "root isolated review world/menu/QA source"
+    },
+    {
+      "path": "native/estate_integrated_a115_life_s7d_world_qa.gd",
+      "sha256": "672a1dcafa4239b0125f765bf887625adba46afae314b9c95107c0f4387b54b0",
+      "operation": "add",
+      "source": "root isolated review world/menu/QA source"
+    },
+    {
+      "path": "native/estate_integrated_a115_life_s7d_review.tscn",
+      "sha256": "63ecbfc43b464a84641b8d8e6810ef88cea07c35f5599e87f33b6c09051a12a0",
+      "operation": "add",
+      "source": "root isolated review world/menu/QA source"
+    },
+    {
+      "path": "native/estate_integrated_a115_life_s7d_review.gd",
+      "sha256": "d9d69ffaa98e17f46f8a89fe17add82fece91089723f27aa5fefa4fac2157d26",
+      "operation": "add",
+      "source": "root isolated review world/menu/QA source"
+    }
+  ]
+}

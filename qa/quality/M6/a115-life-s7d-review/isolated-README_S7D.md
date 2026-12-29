@@ -1,0 +1,23 @@
+# S7D – Source-backed maize grain drying into existing bin
+
+Base S7C candidate source sim_feed_preservation_s7.gd SHA b9ee99b2efaefc33047dff6f1c37b4eaf58a976661450342cf2f9619bc000d0b, binding SHA 12576aa6cc1f4f6a3360890a987b0dd1ce47f7aad5dd59d0c348a8b509093e95; root reports 6f99b0c separate source branch, not touched here. Same shared ledger/clock/runtime v4. No Windows writes, no push, no full repo clone.
+
+## Apply seam after S7C
+Replace native/sim_feed_preservation_s7.gd and native/feed_preservation_bindings_s7.gd with candidate/native counterparts. Add native/feed_preservation_grain_port_s7d.gd. Retain S7B bunker port and S7C hay port. No runtime/schema/zone/crop/asset changes. Original proof key physical_source_controls remains scoped to 27 silage control bodies; new grain_physical_source_controls has 2 exact maize-1 source controls; total_reused_source_controls=29. One additional source-anchored hay control unchanged. 16 labels, 5 unrelated storage readouts pending (all other grain bins). Old A107/A111/A112 count remains 27 after S7B expectation patch; if S7C/A115 QA checks other_storage_ports_pending, change from 6 to 5 only after S7D applied. Actual full estate New/Continue still required.
+
+## Physical workflow
+1 Actual calibrated maize crop harvest to canonical field crate. Equip physical bucket record, use source field logistics to collect within carried volume/mass capacity, use existing maize-2 dispatch source port to unload. Grain raw lot is in canonical farm dispatch and original harvest source event persists. 
+2 Original retired maize-1 IN source port now starts bounded 200kg abstract drying. Mixed/unverified grain input rejected; merchant material cannot qualify even if dry metadata fabricated. Retains exact original source body ID, transforms, source panel/geometry, no new geometry. Original maize-2 dispatch and all hay/silage source controls unchanged. 
+3 Shared PROCESS_ZONE reserves raw grain, mutually excludes first silage bin and hay/grain jobs. Exact finite electricity debit, 2 game days shared clock. 
+4 Original maize-1 OUT checks or finishes; exact dry grain replaces raw reservation into existing private grain-maize-1 bin. Repeat OUT is inspection only, no invented withdrawal or stock. Subsequent distinct receipted dried batches may accumulate within existing mass/volume. No milling to flour/meal in this milestone; no actual nutritional formulation or veterinary claim.
+
+## Provisional game calibration
+Original S5R2 maize-dry values: 2 days, 2% dry matter loss, 85% DM, 60Wh/kg, 650kg/m³ bulk density. Actual calibrated maize grain harvest metadata required; 15–35% moisture input game window. These are simulation parameters, not real agricultural storage/moisture safety advice. Outputs assay_required, complete_ration=false, not saleable/purchasable/public transfer. Qualified complete ration zero; Year1 arrival remains explicitly blocked. 
+
+## Executed proof (Godot 4.8 cloud headless)
+Three separate processes New/Continue/final actual JSON. Exact source climate and crop, original grain add_bin geometry & old maize-1 IN/OUT control bodies reused, original maize-2 canonical CropLogisticsLegacyPortA99 dispatch binding retained, actual physics-ray EstatePlayer interaction handler. Field crate original source logic (actual CropLogisticsStationS4 toggle and fallback collider), no visual mesh: actual crate GLB absent in Git checkpoint, explicitly uses source-default no-render collider fixture, not a fabricated replacement asset. Bucket data record equipped; staged actor approach, no full locomotion or Android claims. Other unused grain label fixtures only. 
+Input 5,777g wet / 4,333g DM and 347Wh -> 4,995g wet / 4,246g DM after two shared game days, 87g DM loss +695g water removed. Used volume 7,687,305µL (0.007687305m³), one receipted ingredient only. Capacity failure temporary test reduced actual bin capacity then restored exact; finite battery depletion via real utility event tests atomic rollback. Shared processor exclusion, early/duplicate completion, unverified input and unreceipted output rejected. Exact zone capacities unchanged. Old exact S7C previously generated JSON with 2 hay receipts loads in fresh S7D runtime, 8,488g DM retained, zero grain and no ration. All 3 route modes and compatibility PASS, no engine errors.
+
+## Replay
+Complete minimal fixture included, original sources and climate SHA retained. Run fixture/run_s7d_qa.sh (isolated XDG_DATA_HOME for New/Continue; separate final). Last compatibility replay uses prior isolated S7C test JSON, not any user save. No full estate visual, physical Android or milling claim.
+

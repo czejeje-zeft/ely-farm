@@ -1,0 +1,48 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual New in fresh process
+PASS actual inventory accepts one physical bucket record
+PASS actual canonical dispatch source binding
+PASS source warehouse logistics crate fixture
+PASS install actual body bindings for 9 source bunkers
+PASS 27 silage source controls / 16 storage readouts / 5 pending
+PASS all 27 exact collider IDs and transforms retained
+PASS one actual dry hay station at preserved source anchor
+PASS source hay in body unchanged
+PASS source hay out body unchanged
+PASS hay dry button materializes at exact physical stand offset
+PASS two actual maize-1 source controls / 29 total reused
+PASS exact original maize-1 in body identity and transform
+PASS exact original maize-1 out body identity and transform
+PASS existing canonical maize-2 dispatch unchanged
+PASS exact original capacity schema
+PASS actual source maize crop sow
+PASS clock 180.0d
+PASS actual crop harvest to field crate
+PASS actual raw field stock, no dispatch stock yet
+PASS actual ray targets @Node3D@491
+PASS actual field crate into carried capacity
+PASS actual ray targets @Node3D@490
+PASS actual canonical dispatch unload
+PASS source movement conserved through carried ledger
+PASS actual harvested grain DM and provenance
+PASS test injected unverified grain
+PASS actual ray targets CanonicalMaizeDry1_in
+PASS unverified dry-marked input cannot start
+PASS remove injected test material exactly
+PASS actual ray targets CanonicalMaizeDry1_in
+PASS actual grain bin capacity failure atomic
+PASS actual utility deplete
+PASS actual ray targets CanonicalMaizeDry1_in
+PASS insufficient energy rolls grain reservation back
+PASS clock 1.0d
+PASS actual ray targets CanonicalMaizeDry1_in
+PASS actual source IN dries with finite electricity
+PASS shared raw working reserve, not dry output
+PASS shared processor excludes concurrent hay and bin1
+PASS actual ray targets CanonicalMaizeDry1_out
+PASS early actual OUT and direct completion reject unchanged
+PASS uncured grain not counted, arrival locked
+PASS runtime version4 save schema
+PASS actual JSON saved and re-read
+S7D_GRAIN_NEW PASS transported_trips=1

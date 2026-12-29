@@ -1,0 +1,34 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual source JSON restored into fresh process
+PASS actual inventory accepts one physical bucket record
+PASS actual canonical dispatch source binding
+PASS source warehouse logistics crate fixture
+PASS install actual body bindings for 9 source bunkers
+PASS 27 silage source controls / 16 storage readouts / 5 pending
+PASS all 27 exact collider IDs and transforms retained
+PASS one actual dry hay station at preserved source anchor
+PASS source hay in body unchanged
+PASS source hay out body unchanged
+PASS hay dry button materializes at exact physical stand offset
+PASS two actual maize-1 source controls / 29 total reused
+PASS exact original maize-1 in body identity and transform
+PASS exact original maize-1 out body identity and transform
+PASS existing canonical maize-2 dispatch unchanged
+PASS exact original capacity schema
+PASS active grain drying and source receipt restored
+PASS exact shared raw reservation restored
+PASS actual ray targets CanonicalMaizeDry1_out
+PASS actual OUT early after restart rejects
+PASS clock 2.0d
+PASS actual ray targets CanonicalMaizeDry1_out
+PASS exact calibrated dry grain wet/dry/electricity receipt
+PASS dry grain stored in exact maize-1 canonical bin
+PASS actual ray targets CanonicalMaizeDry1_out
+PASS repeat OUT inspection only
+PASS dry grain one counted ingredient, not complete ration
+PASS exact capacities and utility balance
+PASS no merchant or public private grain move
+PASS runtime version4 save schema
+PASS actual JSON saved and re-read
+S7D_GRAIN_CONTINUE PASS output={"assay_required":true,"complete_ration":false,"destination":"grain-maize-1","dry_loss_g":87,"drying_ms":172800000,"event_id":"s7d-grain:32:15661800000","game_calibrated_moisture":0.249956724943742,"input_dm_g":4333.0,"input_wet_g":5777.0,"ok":true,"output_dm_g":4246.0,"output_item":"maize-dry:maize_grain","output_wet_g":4995.0,"processing_power_wh":347,"source_events":["harvest:grain:deposit"],"water_removed_g":695} report={"active_batches":0,"by_form":{"forage-hay":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0},"forage-silage":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0},"maize-dry":{"known_dry_g":4246,"used_volume_ul":7687305,"wet_g":4995},"paddy-dry":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0}},"qualified_complete_ration_g":0,"ready_for_arrival":false,"reason":"species complete formulation, nutrient/quality assessment and operational processing throughput not yet verified","source_backed_hay_bank":true,"source_backed_maize_bin":"grain-maize-1","source_backed_silage_bunkers":9,"stored_ingredient_dry_g":4246,"unqualified_storage_entries":0}

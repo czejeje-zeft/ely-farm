@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+S7D_PRIOR_S7C_JSON_PASS {"active_batches":0,"by_form":{"forage-hay":{"known_dry_g":8488,"used_volume_ul":106100000,"wet_g":10610},"forage-silage":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0},"maize-dry":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0},"paddy-dry":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0}},"qualified_complete_ration_g":0,"ready_for_arrival":false,"reason":"species complete formulation, nutrient/quality assessment and operational processing throughput not yet verified","source_backed_hay_bank":true,"source_backed_maize_bin":"grain-maize-1","source_backed_silage_bunkers":9,"stored_ingredient_dry_g":8488,"unqualified_storage_entries":0}

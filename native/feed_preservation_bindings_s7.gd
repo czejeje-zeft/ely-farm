@@ -2,6 +2,7 @@ extends Node3D
 class_name FeedPreservationBindingsS7
 ## Nine actual source bunker paths, all sixteen measured storage readouts.
 ## Existing crop seed/dispatch/feed receiving and dairy ration ports retained.
+const GrainPort=preload("res://feed_preservation_grain_port_s7d.gd")
 const HayPort=preload("res://feed_preservation_hay_port_s7c.gd")
 const Port=preload("res://feed_preservation_bunker_port_s7.gd")
 const Sim=preload("res://sim_feed_preservation_s7.gd")
@@ -11,6 +12,8 @@ var forage:ForageA20Builder
 var bunker:ForageA20Bunker
 var active_bunkers:Dictionary={}
 var hay_port:HayPort
+var grain_ports:Dictionary={}
+var grain_source_proof:Array=[]
 var ports:Dictionary={}
 var source_proof:Array=[]
 var labels:Dictionary={}
@@ -39,6 +42,14 @@ func install(g:FeedBankA19Builder,f:ForageA20Builder,p:EstatePlayer,processor:Si
  var source_transform:Transform3D=hay_source.global_transform
  add_child(hay_port);hay_port.global_transform=source_transform*Transform3D(Basis.IDENTITY,HayPort.OFFSET)
  if not hay_source.global_transform.is_equal_approx(source_transform):return false
+ # Actual retired maize-1 source controls, distinct from maize-2 seed and
+ # dispatch. Reuse existing colliders at exact original world transforms.
+ for role in ["in","out"]:
+  var old:FeedBankA19Port=g.ports.get("maize-1-"+role);var port=GrainPort.new();port.name="CanonicalMaizeDry1_"+role
+  if not port.setup(old,role,sim,p,guard):return false
+  var before:Transform3D=port.original_transform;var body_id:int=port.body.get_instance_id();port.position=old.global_position;add_child(port);port.global_transform=old.global_transform;port.body.global_transform=before
+  assert(port.body.get_parent()==port and port.body.get_instance_id()==body_id and port.body.global_transform.is_equal_approx(before))
+  grain_ports[role]=port;grain_source_proof.append({"role":role,"destination":Sim.GRAIN_BANK,"body_id":body_id,"source_transform":str(before),"source_path":str(old.get_path())});port.refresh()
  # Real bin heading labels, never the retired fake 20t value.
  for type in ["rice","maize"]:
   for n in range(1,4):
@@ -61,10 +72,18 @@ func refresh()->void:
  last_revision=sim.goods.transactions.size();last_minute=floori(float(sim.clock.game_ms)/60000.)
  for id in labels:
   var l:Label3D=labels[id]
-  l.text=stats_text(id)+("\nSOURCE PORT PENDING" if not active_bunkers.has(id) and id!=Sim.HAY_BANK else "")
+  l.text=stats_text(id)+("\nSOURCE PORT PENDING" if not active_bunkers.has(id) and not id in [Sim.HAY_BANK,Sim.GRAIN_BANK] else "")
  for destination in active_bunkers:
   refresh_bunker(destination,active_bunkers[destination])
  refresh_hay()
+ refresh_grain()
+func refresh_grain()->void:
+ var tx:String=sim.active_tx(Sim.GRAIN_BANK);var status:String="DRY MAIZE / INGREDIENT ONLY"
+ if not tx.is_empty():
+  var j:Dictionary=sim.jobs[tx];var left:float=maxf(0.,float(int(j.due_ms)-sim.clock.game_ms)/86400000.)
+  status="PROCESS %.2f kg / %.2f d"%[float(j.qty)/1000.,left] if left>0. else "DRYING COMPLETE / STORE"
+ labels[Sim.GRAIN_BANK].text=stats_text(Sim.GRAIN_BANK)+"\n"+status
+ for port in grain_ports.values():port.refresh()
 func refresh_hay()->void:
  if not is_instance_valid(hay_port):return
  var tx:String=sim.active_tx(Sim.HAY_BANK);var status:String="DRY HAY / INGREDIENT ONLY"
@@ -99,5 +118,5 @@ func refresh_bunker(destination:String,selected:ForageA20Bunker)->void:
 func _process(_dt:float)->void:
  if is_instance_valid(bunker) and (last_revision!=sim.goods.transactions.size() or last_minute!=floori(float(sim.clock.game_ms)/60000.)):refresh()
 func proof()->Dictionary:
- return {"physical_source_controls":source_proof.duplicate(true),"canonical_readout_labels":labels.size(),"actual_bunker_source":"silage-1","actual_bunker_sources":active_bunkers.keys(),"other_storage_ports_pending":6,"source_hay_bank":hay_port.proof(),"additional_physical_hay_controls":1,"canonical_volume_scaled_pile":true,"legacy_bunker_ledger_not_used":true}
+ return {"physical_source_controls":source_proof.duplicate(true),"canonical_readout_labels":labels.size(),"actual_bunker_source":"silage-1","actual_bunker_sources":active_bunkers.keys(),"other_storage_ports_pending":5,"grain_physical_source_controls":grain_source_proof.duplicate(true),"total_reused_source_controls":source_proof.size()+grain_source_proof.size(),"source_hay_bank":hay_port.proof(),"additional_physical_hay_controls":1,"canonical_volume_scaled_pile":true,"legacy_bunker_ledger_not_used":true}
 

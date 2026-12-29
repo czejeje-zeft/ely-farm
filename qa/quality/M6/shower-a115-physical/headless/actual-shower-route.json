@@ -1,0 +1,56 @@
+{
+	"actor_teleport_after_setup": false,
+	"actual_continuous_walk_m": 1.78864277596585,
+	"actual_original_glass_unchanged": true,
+	"actual_source_fixture": {
+		"active": false,
+		"actual_source_nozzle_local": "(0.5928, 2.044, 0.0)",
+		"actual_source_tray_bounds": "[P: (-0.78, 0.0, -0.38), S: (1.56, 0.055, 0.76)]",
+		"actual_support": {},
+		"actual_tray_top_world": 0.230000019073486,
+		"claims": 2,
+		"no_avatar_nudity": true,
+		"refusals": 1,
+		"releases": 2,
+		"source_glass_unchanged": true,
+		"tray_collider_source_bounds_exact": true,
+		"visible_washing_animation": false
+	},
+	"events": [
+		{
+			"actual_outside_valve_reachable_but_shower_refused": true,
+			"no_water_reserved": true
+		},
+		{
+			"actual_floor_contact": {
+				"actual_source_tray_support": true,
+				"contact_world": "(-64.38414, 0.23, -90.54133)",
+				"feet_to_tray_m": 0.00010247528553009,
+				"surface_normal_y": 1.0
+			},
+			"actual_grounded_tray_walk": true,
+			"actual_plan": "(13.61586, 8.458672)",
+			"actual_step_rise_m": 0.0700697898864746
+		},
+		{
+			"actual_consumed_ml": 21136,
+			"actual_partial_shower_cancel": true,
+			"actual_pose_preserved": true,
+			"actual_refunded_ml": 20864,
+			"hygiene_after": 99.9998335,
+			"hygiene_before": 94.9780417499996,
+			"remaining_tank_ml": 62864
+		},
+		{
+			"actual_full_shower_complete": true,
+			"consumed_ml": 42000,
+			"elapsed_game_ms": 360000,
+			"hygiene": 99.9998335,
+			"remaining_tank_ml": 20864
+		}
+	],
+	"production_integrated": false,
+	"qa_initial_water_ml": 84000,
+	"same_clock_and_ledger": true,
+	"visible_washing_animation": false
+}

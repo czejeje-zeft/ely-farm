@@ -1,0 +1,77 @@
+{
+	"actual_continuous_walk_m": 0.436071162112057,
+	"actual_needs": {
+		"absolute_game_minute": 1081.21943333333,
+		"active_action": {},
+		"fatigue": 0.002291666666675,
+		"hunger": 56.9537554761907,
+		"hygiene": 89.3813569166666,
+		"nutrition_consumed": {
+			"carb_g": 0.0,
+			"fat_g": 0.0,
+			"kcal": 0.0,
+			"protein_g": 0.0
+		},
+		"raw_stamina_charge": 100.0,
+		"satiety_kcal_equivalent": 602.64742333333,
+		"sprint_speed_multiplier": 0.994680377060714,
+		"stamina": 98.8178615690476,
+		"stamina_capacity": 98.8178615690476,
+		"walk_speed_multiplier": 1.0
+	},
+	"actual_source_bed": {
+		"actor_grounded_bedside_abstraction": true,
+		"actual_berth_world_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-75.0396, 0.937, -97.785)]",
+		"actual_claims": 2,
+		"actual_mattress_local_bounds": "[P: (-0.7372, 0.41, -0.92), S: (1.4744, 0.2, 1.88)]",
+		"actual_mattress_support_y": 0.785000026226044,
+		"actual_refusals": 1,
+		"actual_releases": 2,
+		"berth_lower_face_above_mattress_m": 0.002,
+		"berth_size_m": "(0.55, 0.3, 1.76)",
+		"currently_claimed": false,
+		"exact_source_coarse_bed_shape_preserved": true,
+		"last_reason": "",
+		"visible_lying_body_animation": false
+	},
+	"canonical_same_ledger_and_clock": true,
+	"events": [
+		{
+			"actual_E_station": "main_bed",
+			"actual_plan": "(3.368576, 2.794762)",
+			"source_furniture": "master-bed",
+			"source_point": "(-4.190002, 0.801, -6.785)",
+			"source_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-4.190002, 0.135, -7.82)]"
+		},
+		{
+			"actual_mattress_obstruction_refused": true,
+			"no_canonical_sleep_action": true,
+			"no_fade": true
+		},
+		{
+			"actual_elapsed_game_minutes": 1.01945000000001,
+			"actual_partial_sleep_canceled": true,
+			"exact_bedside_pose": true,
+			"released_occupancy": true
+		},
+		{
+			"actual_full_sleep_advance_ms": 28799999,
+			"canonical_calendar": {
+				"day": 1,
+				"game_seconds": 64871,
+				"hour": 18,
+				"minute": 1,
+				"month": 1,
+				"second": 11,
+				"timezone": "WIB (UTC+7)",
+				"weekday": 5,
+				"year": 2027
+			},
+			"released_occupancy": true
+		}
+	],
+	"exact_actor_bedside_restore": true,
+	"not_lying_animation": true,
+	"original_bed_shape_preserved": true,
+	"production_integrated": false
+}
