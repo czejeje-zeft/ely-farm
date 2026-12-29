@@ -1,0 +1,74 @@
+{
+	"actual_continue_button": true,
+	"canonical_goods_values_equal_ignoring_only_json_numeric_type": true,
+	"continue": {
+		"a55_facade_retained": true,
+		"apiary_headless_skip": {
+			"actual_source_replaced": 0,
+			"applied": false,
+			"headless_visual_skip": true
+		},
+		"clock_ms": 36005564,
+		"garden_headless_skip": {
+			"applied": false,
+			"headless_visual_skip": true,
+			"native_proof": false,
+			"native_selected_count": 0,
+			"reason": "headless visual allocations skipped"
+		},
+		"opening_maize_seed": 200,
+		"r61_contact_count": 3,
+		"r61_furniture": 51,
+		"r61_soft_goods": 9,
+		"r61_spines": 206,
+		"resource_gate": {
+			"bays": [
+				{
+					"bay": 1,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				},
+				{
+					"bay": 2,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				},
+				{
+					"bay": 3,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				},
+				{
+					"bay": 4,
+					"colliders": 26,
+					"plant_batches": 0,
+					"plants": 0
+				}
+			],
+			"doors": 12,
+			"far_pose_allocations": 0,
+			"lamps": 45,
+			"logical_roster": 206,
+			"native": false,
+			"near_scene_allocations": 0,
+			"obsolete_greenhouse_instances": 0,
+			"retained_shell_triangles": 68,
+			"same_ledger": true,
+			"same_s7_clock": true,
+			"validated_never_instantiated": 8624,
+			"windows": 17,
+			"year1_arrival_blocked": true
+		},
+		"runtime_schema": 4,
+		"shared_kitchen_and_clock": true
+	},
+	"native_visual_claimed": false,
+	"position_error_m": 0.0000728517770767212,
+	"restored_ms": 36005564,
+	"saved_ms": 36002897,
+	"saved_runtime_schema": 4.0,
+	"saved_schema": 2.0
+}

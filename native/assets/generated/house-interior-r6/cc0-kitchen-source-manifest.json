@@ -1,0 +1,113 @@
+[
+  {
+    "asset": "pot_enamel_01",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pot_enamel_01",
+    "source_file": {
+      "include": {
+        "textures/pot_enamel_01_arm_1k.jpg": {
+          "size": 497109,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_arm_1k.jpg",
+          "md5": "be7b3e6c51ac6cbead2496bd0db41d00"
+        },
+        "textures/pot_enamel_01_diff_1k.jpg": {
+          "size": 538938,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_diff_1k.jpg",
+          "md5": "e530e70fc13aef9c595162b293b049a0"
+        },
+        "textures/pot_enamel_01_nor_gl_1k.jpg": {
+          "size": 434214,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_nor_gl_1k.jpg",
+          "md5": "8fc58dc6caa2036f83fed505acd66534"
+        },
+        "pot_enamel_01.bin": {
+          "size": 270448,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pot_enamel_01/pot_enamel_01.bin",
+          "md5": "d8845287663697c274192b8ba35cb7a1"
+        }
+      },
+      "size": 4018,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/pot_enamel_01/pot_enamel_01_1k.gltf",
+      "md5": "84ddd8d2e210d11788dbcb1670b0e530"
+    },
+    "runtime_file": "pot_enamel_01-exact.glb",
+    "sha256": "42d931ccf58e5de1ff3055c9773de5f8f9ccd9b4cf09f3849a98fa819b7d1e36",
+    "bytes": 1743200,
+    "triangles": 11416,
+    "packing": "original glTF + source buffers + source images, no geometry/UV/material edits"
+  },
+  {
+    "asset": "wooden_cutting_board",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/wooden_cutting_board",
+    "source_file": {
+      "include": {
+        "textures/wooden_cutting_board_arm_1k.jpg": {
+          "size": 401619,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_cutting_board/wooden_cutting_board_arm_1k.jpg",
+          "md5": "b391b4029d163e0bde43096d7b39013d"
+        },
+        "textures/wooden_cutting_board_diff_1k.jpg": {
+          "size": 788732,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_cutting_board/wooden_cutting_board_diff_1k.jpg",
+          "md5": "11be431e04b3a108eb74d3dd0559a9a4"
+        },
+        "textures/wooden_cutting_board_nor_gl_1k.jpg": {
+          "size": 677881,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_cutting_board/wooden_cutting_board_nor_gl_1k.jpg",
+          "md5": "c57c50618d604c9a742847f4333f3058"
+        },
+        "wooden_cutting_board.bin": {
+          "size": 94688,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_cutting_board/wooden_cutting_board.bin",
+          "md5": "ce582ea49488bb7def153bdf37082016"
+        }
+      },
+      "size": 2852,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_cutting_board/wooden_cutting_board_1k.gltf",
+      "md5": "557750a30841a91f5d9a8f734bd9ee20"
+    },
+    "runtime_file": "wooden_cutting_board-exact.glb",
+    "sha256": "b8e0fbece1cbbc37125ab2820298ddc2b50dca5a5a3f61d9776cd8b86a2809f7",
+    "bytes": 1964736,
+    "triangles": 3520,
+    "packing": "original glTF + source buffers + source images, no geometry/UV/material edits"
+  },
+  {
+    "asset": "wooden_bowl_01",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/wooden_bowl_01",
+    "source_file": {
+      "include": {
+        "textures/wooden_bowl_01_diff_1k.jpg": {
+          "size": 450565,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_01/wooden_bowl_01_diff_1k.jpg",
+          "md5": "64626044995a55e0525dbf8ad1388914"
+        },
+        "wooden_bowl_01.bin": {
+          "size": 321052,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_bowl_01/wooden_bowl_01.bin",
+          "md5": "ab8f522a5b859d901de1eed742f275bd"
+        },
+        "textures/wooden_bowl_01_nor_gl_1k.jpg": {
+          "size": 597196,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_01/wooden_bowl_01_nor_gl_1k.jpg",
+          "md5": "ba2691b4cc8cfdbbd8ff5c5ae9bfadbc"
+        },
+        "textures/wooden_bowl_01_arm_1k.jpg": {
+          "size": 451613,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_01/wooden_bowl_01_arm_1k.jpg",
+          "md5": "3bdbd9a9f73108f6a6b6c9a248aa1eb9"
+        }
+      },
+      "size": 2811,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bowl_01/wooden_bowl_01_1k.gltf",
+      "md5": "d4fa6acadbae81c8f66f346381b11582"
+    },
+    "runtime_file": "wooden_bowl_01-exact.glb",
+    "sha256": "bed92e3f2c4d9ba5cf31b0c314f5c05be98304b66f4aeb0d50aea33089141434",
+    "bytes": 1822228,
+    "triangles": 14122,
+    "packing": "original glTF + source buffers + source images, no geometry/UV/material edits"
+  }
+]

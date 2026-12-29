@@ -1,0 +1,10 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+HOUSE_A100_R4_INTERIOR_BUILT doors=12 wallSegments=110 windows=17 furniture=51
+HUMAN_CONTROLLER_READY
+A94_STABLE_SOURCE_AUTHORED_BLINK_READY res://assets/avatar-a94-stable/farmer-a28-blink-eco.glb
+A112R5_PAIR_SHAPE_BLOCK ActualBlockedChairReturnTest delta (0.0, 0.0, -0.138458)
+A112R5_PAIR_SHAPE_BLOCK ActualBlockedChairReturnTest delta (0.0, 0.0, -0.138458)
+A112R5_PREFLIGHT clear_chair false actor_block true collider ActualBlockedChairReturnTest:<StaticBody3D#234478377379> normal (0.0, 0.0, 1.0)
+A112_STAND_DIAGNOSTIC { "state": "idle", "actual_movement_m": 1.88104014482815, "actual_max_physics_movement_m": 0.01508890464902, "actual_nonfloor_slide_collisions": 0, "actual_source_advance_ticks": 561, "duplicate_source_advance_ticks": 0, "actual_chair_exception_only": true, "actual_actor_world_position": "(-72.59999, 0.159045, -92.86997)", "actual_ready_position": "(-72.6, 0.18, -93.34999)", "actual_approach_position": "(-72.6, 0.18, -92.86533)", "last_blocked_reason": "", "paired_scoot": { "actual_offset_m": -0.00000762939453, "actual_motion_ticks": 290, "actual_pair_error_max_m": 0.0, "actual_nonfloor_collision_count": 0, "actual_source_foot_IK_max_error_m": 0.00029687758069, "actual_source_foot_IK_p95_m": 0.00011282163177, "actual_weighted_sole_min_gap_m": 0.00066250562668, "actual_lifted_foot_samples": 252, "last_blocked": "paired physical chair/actor path obstructed" } } actual_reach true chair_clear true action false ui false head (0.0, 1.68, 0.0) current clip Idle
+A115_R61_R5_ACTUAL_PAIRED_SEATED_MEAL_PASS 8 travel 1.89984101243317

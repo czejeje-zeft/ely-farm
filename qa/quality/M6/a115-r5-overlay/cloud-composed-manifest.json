@@ -1,0 +1,146 @@
+{
+  "base": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79",
+  "a115": "02ff6cec6dd6e55b3cc72adc6305642cb277f289",
+  "source_join_tree": "f2f43e117258ac5b27250e9cdc6412158977b91b",
+  "scope": "isolated candidate, not release; exact R61/cache/R5 verified headless seam, no combined native visual or Android proof",
+  "files": [
+    {
+      "path": "native/avatar_a90_sole_profile.gd",
+      "sha256": "79ddac101fb95f6a03d1f68f9f781d7266cf6bc73e2625f5fa7973119a31cadb",
+      "status": "identical",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/chair_source_ownership_a112.gd",
+      "sha256": "6a2b1a181990009fa9c7e5eed9b20eab72389a5983ad4b88204b5315f9b8d1e7",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/estate_geometry_a115_r5_seating_overlay.gd",
+      "sha256": "eb71b3464f38d4e43518ccd4e969ea4000713ab488abc2f367e6fae27706b14b",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/estate_homestead_a115_r61_seating_overlay.gd",
+      "sha256": "5f22df75f67b6938607d2beb81ef7e88c3b848a7aa744c1602f86c13ce1e35bc",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/estate_integrated_a115_r5_seating_overlay.gd",
+      "sha256": "b689b080df36736293c8f743bc78e99d61f0c5144d7de0c02d5d5f7e0cfbaac4",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/estate_integrated_a115_r5_seating_overlay.tscn",
+      "sha256": "dd8b98d360d5f2a1fbe5b14076216bdc952cc8f7aafc4b371a9e498f3482eaf0",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/estate_integrated_a115_r5_seating_overlay_qa.gd",
+      "sha256": "e0e8676b0321f6039eb0eac3a01845fda920a48bfad86ece4772c5202e217afa",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/estate_integrated_a115_r5_seating_overlay_qa.tscn",
+      "sha256": "3b8e6fd6d75e1b2954188d4811a37a8990f6b67ffd81fc3cfd01ca2a79db3fb3",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/house_a115_r61_seating_overlay.gd",
+      "sha256": "2ffc41608579b836ee1008c0c6c8de25221ed4a0ecff0c2247ff3e5d1bbbbb67",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/house_visual_prototype_cache_a115.gd",
+      "sha256": "4e7331dbf9df769afede72e0b3532effc68ecda6bd4a993eb0ec2ef03a495bfd",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/menu_integrated_a115_r5_seating_overlay.gd",
+      "sha256": "05edc41ed686b18257d2d43162330700ef9cec58e1ff43575870391b1feda525",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/menu_integrated_a115_r5_seating_overlay.tscn",
+      "sha256": "1622f25a524c6fa485b95306b2150b2ac36c2691e422bc904f6b5be288727809",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/needs_seating_a115_r61_r5_qa.gd",
+      "sha256": "bc7ef6d6196b6221672f4aee3562e7f57f03f2430d2bb05f4d40ce03394b4941",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/needs_seating_a115_r61_r5_qa.tscn",
+      "sha256": "a8cb5334798168b1d6ee2b3c3b80c1a0bcb8239d43b20a0b632468902d51a947",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/needs_stations_a112_r5_scoot.gd",
+      "sha256": "ec3e999cc413e298339fdd70deb28985096f5bb31b57fb3b72d2696810429681",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/needs_stations_a115_r5_recovery.gd",
+      "sha256": "30901363faa7afa66180486eec02226139de693b3a1e1c9ebbfb04a3e866bd7c",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/seating_motion_a112.gd",
+      "sha256": "a3299da8d3b07bfd319db6649cd1e460376d98945bc3e5fcf6adbfe9ba3b12fd",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/seating_motion_a112_r5_scoot.gd",
+      "sha256": "6141fded35fbcf5d2db70a0bb73fd764f923c930a10c2d591f2b626c65a4236c",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-r5-overlay/world-seam-headless.txt",
+      "sha256": "7d345db5a412b0b59cb79fc5f78501467dc5b0ce5c57030b24a59477b0acfc3e",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-r5-overlay/world-seam.json",
+      "sha256": "b6bf4f71ff0bc08c55a8a0fd83b7bb30ba4f2271056090896eec0864093812f2",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/seating-a115-r61-r5/headless/actual-paired-obstruction-route.txt",
+      "sha256": "1261238ad7ffe0447f51ff0c133fcdd25a4be36e03842ea31607faea81b279c5",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/seating-a115-r61-r5/headless/actual-seating-route.json",
+      "sha256": "6f8c1cf9de9df52b7461ae06c02dd73b756078baf20f682e96445717adf80c42",
+      "status": "added",
+      "source": "A115-R61-cache-R5-verified-seam-source-proof.zip"
+    },
+    {
+      "path": "native/assets/avatar-source-seating-r2/farmer-stable-seating-r2-eco.glb",
+      "sha256": "a191852dee408e8dec91a28f8168b8201dbde45ea4bd9a157ff0f14c95bce192",
+      "status": "added",
+      "source": "A112-R5-exact-source-and-route.zip"
+    }
+  ]
+}

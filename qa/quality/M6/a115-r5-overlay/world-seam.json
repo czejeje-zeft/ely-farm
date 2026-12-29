@@ -1,0 +1,73 @@
+{
+	"exact_cache_metrics": {
+		"bevel_hits": 1004,
+		"bevel_misses": 981,
+		"enabled": true,
+		"hits": 1108,
+		"misses": 1264,
+		"unique_cached_meshes": 1264,
+		"visual_box_calls": 2372,
+		"visual_box_cpu_ms": 1632.034
+	},
+	"exact_source_chair": {
+		"actual_shape_size": "(0.3831, 0.86, 0.509321)",
+		"actual_source_asset": "dining_chair_02.glb",
+		"actual_source_id": "dining-seat-0",
+		"actual_source_scale": "(0.883593, 0.883593, 0.883593)",
+		"dynamic_ancestor": "/root/A115R5OverlayWorldQA/@Node3D@10/Estate_home/@Node3D@147/Functionally arranged furniture/MovableDiningSeat0",
+		"ok": true,
+		"original_empty_body_disabled": true,
+		"same_original_shape_and_visual": true,
+		"shape_global_unchanged": true,
+		"visual_global_unchanged": true
+	},
+	"production_integrated": false,
+	"r61_contacts": 3,
+	"r61_soft_goods": 9,
+	"r61_spines": 206,
+	"resource_gate": {
+		"bays": [
+			{
+				"bay": 1,
+				"colliders": 26,
+				"plant_batches": 0,
+				"plants": 0
+			},
+			{
+				"bay": 2,
+				"colliders": 26,
+				"plant_batches": 0,
+				"plants": 0
+			},
+			{
+				"bay": 3,
+				"colliders": 26,
+				"plant_batches": 0,
+				"plants": 0
+			},
+			{
+				"bay": 4,
+				"colliders": 26,
+				"plant_batches": 0,
+				"plants": 0
+			}
+		],
+		"doors": 12,
+		"far_pose_allocations": 0,
+		"lamps": 45,
+		"logical_roster": 206,
+		"native": false,
+		"near_scene_allocations": 0,
+		"obsolete_greenhouse_instances": 0,
+		"retained_shell_triangles": 68,
+		"same_ledger": true,
+		"same_s7_clock": true,
+		"validated_never_instantiated": 8624,
+		"windows": 17,
+		"year1_arrival_blocked": true
+	},
+	"route_is_separate_r61_specimen": true,
+	"same_ledger_and_clock": true,
+	"same_save_schema": true,
+	"world_save": "user://elyfarm-a115-r5-seating-overlay-save.json"
+}

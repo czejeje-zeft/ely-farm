@@ -1,0 +1,6 @@
+SCRIPT ERROR: Assertion failed.
+   at: Runner.run (res://estate_integrated_a115_menu_qa.gd:67)
+   GDScript backtrace (most recent call first):
+       [0] run (res://estate_integrated_a115_menu_qa.gd:67)
+       [1] wait_scene (res://estate_integrated_a115_menu_qa.gd:22)
+       [2] frames (res://estate_integrated_a115_menu_qa.gd:14)

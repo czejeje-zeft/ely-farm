@@ -1,0 +1,482 @@
+{
+  "base": "c98fbc98d9eaf5017449cb0bb0567d13b787cef7",
+  "goal": "Isolated A115 source candidate, not shipping",
+  "visual_status": "Native source gates previously reached but 180s timeout before screenshot; no combined native render accepted",
+  "headless_status": "First actual New + Save Main Menu passed; initial Continue strict Dictionary equality assertion retained. Same real persisted save Continue passed EXIT0 zero stderr with exact recursive numeric-value normalization. No actual native pixels or Android claim.",
+  "headless_archive_sha256": "01de379acfb6e4e355c84014e7efbcb8506db8191980e6498a16ef2263bf4c31",
+  "scene": "native/estate_integrated_a115_combined_candidate.tscn",
+  "menu": "native/menu_integrated_a115_combined_candidate.tscn",
+  "unchanged": "project.godot; existing A113R2 CI/lean manifests and engine setup; avatar; all earlier source files",
+  "required_baseline_generated": [
+    "assets/generated/tools-a13/metal_toolbox-mid.glb + its textures",
+    "assets/generated/workshop-a17/models/adjustable_wrench.glb + textures",
+    "assets/generated/workshop-a17/models/cross_pein_hammer.glb + textures; staged by existing A113R2 baseline tools and tracked source GLBs"
+  ],
+  "manifest_self_note": "This manifest cannot self-hash; external index receipt covers its exact blob.",
+  "entries": [
+    {
+      "path": "native/farm_apiary_a111.gd",
+      "bytes": 5937,
+      "sha256": "0ee9eb274bfd280ba2deef7917fa8c34558c3d6d3caa42fa9ab585cb3547854a",
+      "git_blob": "3a389bac20991b69bb4028a37dc1e7c407b6d4fa",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/farm_apiary_a114.gd",
+      "bytes": 5107,
+      "sha256": "1a095394f4799fd0fb6133d140a682342f618f713e0a3db9117c23b7241cd8c9",
+      "git_blob": "a5e6fc8c2840369a0154fc11d9357d0e537703e4",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/farm_apiary_a114_world_batch.gd",
+      "bytes": 4285,
+      "sha256": "42724d125db1098c455eeb8cccd473d07d3c836c64343b1267460e8982fe5184",
+      "git_blob": "63568ddcf737be66e72741a9e5939c0767da602c",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/estate_geometry_a114_verified_apiary_candidate.gd",
+      "bytes": 3432,
+      "sha256": "8c694a1c719a9f6745339803d423ee8a280a5119be06620925f7488cc5115b56",
+      "git_blob": "d38c35f20ef67a55d76e514ac05ee967f8b02a57",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/estate_integrated_a114_apiary_candidate.gd",
+      "bytes": 1282,
+      "sha256": "bea674a7a0d65dbb2d38c91757305f649c84d05783d2efd73564d98de13fa61b",
+      "git_blob": "1fdbfd905cddd73d7acb77d147fba6d3eebe2343",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/estate_integrated_a114_apiary_candidate.tscn",
+      "bytes": 208,
+      "sha256": "1568a3e89b125bec942dc31aef5ebb80d1151e650c0e400b012772cdf498f427",
+      "git_blob": "90c988783d8b0584c7c9cdadbb1e7da96ff550bc",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/menu_integrated_a114_apiary_candidate.gd",
+      "bytes": 1007,
+      "sha256": "30d835dbec6dea61ee291d6c0d4884cde4367073d67853e1677dac1ce0b32954",
+      "git_blob": "aab3b4b120c0d71f2f129a39e087e1b0bb8245bf",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/menu_integrated_a114_apiary_candidate.tscn",
+      "bytes": 312,
+      "sha256": "631570ced16c3cc338a92392e72b4fcf0a0b2c79780f09579262dadedbc7079e",
+      "git_blob": "18909380142cf07e0e278c23732103e58bc77eab",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/estate_homestead_a113r2_r61_candidate.gd",
+      "bytes": 497,
+      "sha256": "ec1543c6ebcf0c5c64837cf55f7d3b4e7309115f6582436f1eb9a577f67765f8",
+      "git_blob": "332d3c529d09433935fcf6fec7c2981ed31a89cb",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/house_a112_interior_r6_candidate.gd",
+      "bytes": 8289,
+      "sha256": "4c2e9ef0d5cc2804a5a69299d2e1813c4b24407d5e4e34107ae2f5779b7d79a0",
+      "git_blob": "18afd7366d68f762eb04c996ee0aa470117e6e01",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/house_a112_interior_r61_candidate.gd",
+      "bytes": 1740,
+      "sha256": "14377e4a3a17d557a196abbcdee0bfe81bbb843872377b54b37ea6282583c115",
+      "git_blob": "c31e1eeba407d0f1c1bd21a3755751f7f22db300",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/kitchen_source_fit_a112_r6.gd",
+      "bytes": 3634,
+      "sha256": "4b0c424b87f8b069b9656a265a2cbacbd6b2f554de6cc7e0eecad7bf85498058",
+      "git_blob": "affdf0c485744a4f669abf74800fc7e11bf7edb7",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/kitchen_source_fit_a112_r61.gd",
+      "bytes": 2447,
+      "sha256": "044202947e16799d0ba5503562532b0c058a0a33802bf730ae8d2ea2ac7909e1",
+      "git_blob": "920aa2e65ec92d47725d9fed468b1ad4827d8555",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/kitchen_stations_a112_r61_candidate.gd",
+      "bytes": 375,
+      "sha256": "f19a75ecc69dfd4d05c3ed7cf30f26c97a545f60baf608641616e5ca9acd45c7",
+      "git_blob": "0d923341861cf839b6452442d07c5c4f8e01359f",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/estate_geometry_a115_combined_candidate.gd",
+      "bytes": 383,
+      "sha256": "b64ede33c86ac9752b8cf39f72cbb690359738f7ebe0faac793bf3ae9313c087",
+      "git_blob": "e11ec0242d1aa4b77949c5910ec68b5bf2f12ad8",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/estate_integrated_a115_combined_candidate.gd",
+      "bytes": 1914,
+      "sha256": "943ffba82e4b0a1330b9ab13202fd5bb5bee159d32b1c3d899a0c7908322cd2f",
+      "git_blob": "25b64d5b3310a16a7e199c2ba0cfe60e355ff33b",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/estate_integrated_a115_combined_candidate.tscn",
+      "bytes": 212,
+      "sha256": "bc5e320970d71ee46064fbf0a9326d7eb30432e8e7cdcfc3c3ced38b36cc340e",
+      "git_blob": "1da7804357883b57e31dc756afc7011f018a3ff8",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/menu_integrated_a115_combined_candidate.gd",
+      "bytes": 1009,
+      "sha256": "d26e6f7040af8c7dd7189ee70826bbc34a8ae2cfba37f7fe8bd75750655551c7",
+      "git_blob": "94020c07b94ac5e51f9c04b80e67467271f29b7c",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/menu_integrated_a115_combined_candidate.tscn",
+      "bytes": 316,
+      "sha256": "195f33986b9d5544e49ec6d75295b39a2a5c7760611253679206f628f24e42dc",
+      "git_blob": "55b3fe00432541be3bdda20a059274f01bd71e38",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/estate_integrated_a115_combined_candidate_qa.gd",
+      "bytes": 8553,
+      "sha256": "6990e8aee71a7762be582adbf4d360d4ff61f3d63f82242f93108258db5668fe",
+      "git_blob": "fa33fdd83aa1e9840b2317c8f3e3ec7a31b0c3c0",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/estate_integrated_a115_combined_candidate_qa.tscn",
+      "bytes": 216,
+      "sha256": "b8c293ad19d6a9e15dee4f9f2000ab7f49be3aed451a1a1a3c7844cc5b2336db",
+      "git_blob": "66857e752ada592d4a9d95fb4d7760582a887572",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/estate_integrated_a115_menu_qa.gd",
+      "bytes": 8768,
+      "sha256": "e90c97136b45278d2c00a07aacdb3be4134e5219a0d4b8664a671b9c7216acda",
+      "git_blob": "372d0888f62b0b4becbaee28eda7d4e64a4a565b",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/estate_integrated_a115_menu_qa.tscn",
+      "bytes": 178,
+      "sha256": "38ea6731d8055523be433f12a5bcbd84732ea46fc4cea7b963cc5c0935665210",
+      "git_blob": "258669516aa4074b2d6d3758a3b9db33a949c963",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/farm-living-a114/wood_planks_grey/Diffuse.jpg",
+      "bytes": 228279,
+      "sha256": "d758be23e8fe7bfbd73bc4ab257cfd59406e1835f6557c12a67cd4fdb15de0d8",
+      "git_blob": "b99aaa2779674f6d9c24f1f977344705a64bbbb4",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/farm-living-a114/wood_planks_grey/nor_gl.jpg",
+      "bytes": 157419,
+      "sha256": "5e570e57d688b016b217b9e8e0592f9a8b3364406e22bf6cd775da990452bdb6",
+      "git_blob": "e85f944681853a4db3ad7a42feb7bc723ed671c7",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/farm-living-a114/wood_planks_grey/Rough.jpg",
+      "bytes": 186804,
+      "sha256": "ef640502cec94bd2b6500e252891a778a7a721be16b5536d4efc9fe4d99b12aa",
+      "git_blob": "dafb0b7965111911eaf5081bb33b12e9bc50107c",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/farm-living-a114/corrugated_iron_02/Diffuse.jpg",
+      "bytes": 568492,
+      "sha256": "7a7b43099d015c1b08ebb175da5965caeae44b86de65a727b3fffa20a7c69a93",
+      "git_blob": "268392f953e9c17d4cfa686d1f229069f14b0a9a",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/farm-living-a114/corrugated_iron_02/nor_gl.jpg",
+      "bytes": 489773,
+      "sha256": "9743c93668689c36a67e9c4dc8d6a0870fe91202f82dcdaf70ddc330c12f9ecb",
+      "git_blob": "a766ac040c58542b1efb28c281ff68bbdf3c5ba6",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/farm-living-a114/corrugated_iron_02/Rough.jpg",
+      "bytes": 793854,
+      "sha256": "56ec8d8b04bac56b5d85ee2f35256b7b00d8c7a0ef13e6791cdabc5c05ed2f4b",
+      "git_blob": "420ef0e80b570c793ed02cbcbe53f0760aa887ef",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/farm-living-a114/corrugated_iron_02/Metal.jpg",
+      "bytes": 137627,
+      "sha256": "1fa893891c41df69b2ef1864b0640c9ffa23aa7b33cb98800fd2b97217afd8dc",
+      "git_blob": "092896a3b0ee0a504f21a883d26ddab5c0b7df8e",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-materials/wood_floor_deck/diffuse.jpg",
+      "bytes": 3804436,
+      "sha256": "1b55c67104cf6398ab976ee7fe4f0d0831c8c9808c13ab286dfc1cf0e4fcf2d0",
+      "git_blob": "bb3846eb56ddfcd1c5346e08642732f3f8a616b9",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-materials/wood_floor_deck/nor_gl.jpg",
+      "bytes": 3121998,
+      "sha256": "6d452c7511ca6797e9bb6809a1ae054d7448725b966d7d2f85ff139648ddd7ec",
+      "git_blob": "f76c1e8a7305f1101b39fc835615eae26323aa47",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/tree-a89-r3/ketapang-bark.jpg",
+      "bytes": 36434,
+      "sha256": "f1b669c616ccc6f0f8a5cfbcae0bbf97898086c29f2679aa148d796858445450",
+      "git_blob": "66f167ec8ae9ae49580dbe1d71646b0c9f552187",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/tree-a89-r3/ketapang-bark-normal.png",
+      "bytes": 161952,
+      "sha256": "c3f91697682530efd9623222effa3c154abfd9f2e8b1f6bfea32f80b1cc052bf",
+      "git_blob": "09593d34f663353aced006bd6dda8a9ea26d4c24",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/tree-a89-r3/CREDITS.md",
+      "bytes": 3985,
+      "sha256": "57a09cc7affb4a541abe3bf4988e066ba5866e83e046e8460dcbeeee4df49db9",
+      "git_blob": "5985e54f3aae2c99f9cd53944c3c87d216430f68",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/book-spines-r6-provenance.json",
+      "bytes": 1767,
+      "sha256": "5c674dcc360b1e37e508f58a2e9a0e003a7a76b44132a5a630d867a6865a4996",
+      "git_blob": "1bfa5faf6727749805f4a87f629a89999dd15788",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/book-spines-r6.jpg",
+      "bytes": 327328,
+      "sha256": "e39ae6c7baedd25a9d49940c3eb348f97362124265a02082caff2002e3348ead",
+      "git_blob": "f7fa8641e9926a90352d8f5d56813f372ddf6c33",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/cc0-kitchen-source-manifest.json",
+      "bytes": 5042,
+      "sha256": "5641c32fd486d29b28c1a57e473dc3ab817e96cd37da56b6ec8de2b805b0d063",
+      "git_blob": "1caeab7ce64ebccdcf37251a59cb4200cb51d62f",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/pot_enamel_01-exact_pot_enamel_01_diff.jpg",
+      "bytes": 538938,
+      "sha256": "b8b15e6cbdeebc49034f06418f5daf097fd954a4df1e63f1efbc85c96dec2c7d",
+      "git_blob": "e4fcdf664ce61fc515b00da8d79494a4d0e13f42",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/pot_enamel_01-exact_pot_enamel_01_metal-pot_enamel_01_rough.jpg",
+      "bytes": 497109,
+      "sha256": "e8ab66b9a9f3e136d78dc393d30a9436b53570a4aaea26d5ae46913752bf15fe",
+      "git_blob": "8e780bf551d601cc29cb0cced623abe02372cec8",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/pot_enamel_01-exact_pot_enamel_01_nor_gl.jpg",
+      "bytes": 434214,
+      "sha256": "e489edcf2014fa96c3dfca2c966a5b3bb8c0d02e88c9adeea96465d44662f56e",
+      "git_blob": "1da3807985c1a56128ae82882c3d78795fe37fdd",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/pot_enamel_01-exact.glb",
+      "bytes": 1743200,
+      "sha256": "42d931ccf58e5de1ff3055c9773de5f8f9ccd9b4cf09f3849a98fa819b7d1e36",
+      "git_blob": "aca7347fa3ef8f382c546bff64b61587d4120c9b",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/wooden_bowl_01-exact_wooden_bowl_01_diff.jpg",
+      "bytes": 450565,
+      "sha256": "7c33269d85411cf905d5bb53d95bd148c174b26a3cfb86ee58a26735123098b1",
+      "git_blob": "6d28d08e074dfdae6f7b8ddb7813ba1c24787d8b",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/wooden_bowl_01-exact_wooden_bowl_01_nor_gl.jpg",
+      "bytes": 597196,
+      "sha256": "f25955450f21c80e8db34b4621ceec3778199f73c8d5c3350367640cac8cc214",
+      "git_blob": "593cbcf404ae45be7d9a1953815c2b996a8377a8",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/wooden_bowl_01-exact_wooden_bowl_01_rough.jpg",
+      "bytes": 451613,
+      "sha256": "206e84e320ebc4eb538a1509d3a59cfce5feb96596f7cae3700382d1a0790c81",
+      "git_blob": "471071e291c644d1f2c33271846531beda32a2b8",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/wooden_bowl_01-exact.glb",
+      "bytes": 1822228,
+      "sha256": "bed92e3f2c4d9ba5cf31b0c314f5c05be98304b66f4aeb0d50aea33089141434",
+      "git_blob": "f6dc52c57be127aaef4694d8cc08782a704bc596",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/wooden_cutting_board-exact_wooden_cutting_board_diff.jpg",
+      "bytes": 788732,
+      "sha256": "79274fb86cc7f62363e4448b4597f06933d640a79c746ff6f823d2e4e27ad143",
+      "git_blob": "906ce1030aa5cba137ebeb5cb1c8524046e9d8fc",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/wooden_cutting_board-exact_wooden_cutting_board_nor_gl.jpg",
+      "bytes": 677881,
+      "sha256": "b123d7ca0d0be01a31686240c925e85a1d2499172586f119482924b06b0b0c93",
+      "git_blob": "c73b7b428bb18dca4fd7a4f822f90dba03e51a74",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/wooden_cutting_board-exact_wooden_cutting_board_rough.jpg",
+      "bytes": 401619,
+      "sha256": "f35dec51ff94e279a9d43a4ee64b75235cc3d6701107ae22a1eea797e3d236d3",
+      "git_blob": "9c9354976920b8ca6af6aad9c167435a54f342dd",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "native/assets/generated/house-interior-r6/wooden_cutting_board-exact.glb",
+      "bytes": 1964736,
+      "sha256": "b8e0fbece1cbbc37125ab2820298ddc2b50dca5a5a3f61d9776cd8b86a2809f7",
+      "git_blob": "6b2ba3d2fdd0dcfde36adfef97d4d53ac8a05237",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "qa/quality/M6/a115-combined/overlay-source-provenance.json",
+      "bytes": 3935,
+      "sha256": "4faf7268a641d291a18c1a7b2546f59626873d521711cfd0d48f43d2118f5f8f",
+      "git_blob": "561536d6a295fbcfa2337131fcb639f99eff8859",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "qa/quality/M6/a115-combined/headless-menu/first-attempt-menu-qa.gd",
+      "bytes": 6138,
+      "sha256": "3a684bc8368b02a98f9b8458cdf469f4b6065ff738a6c405f882eed5dc46565f",
+      "git_blob": "7d43e145627830c0c383a892c7a3c70e6beb4027",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "qa/quality/M6/a115-combined/headless-menu/first-attempt-stdout.log",
+      "bytes": 39698,
+      "sha256": "aacfda457b69024017f8b8424c70bce4b89d341e5971be8ae129f0bf551229c7",
+      "git_blob": "f54c1209d776de806bbda9178b9a1f9375d4bda6",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "qa/quality/M6/a115-combined/headless-menu/first-attempt-stderr.log",
+      "bytes": 339,
+      "sha256": "249de8102b3f0e65bb15ca7d9ac09557978568f16a22d7b68c29cba31013a311",
+      "git_blob": "41d0cf45bafab093168d6b7f44e3c4b3a715865d",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "qa/quality/M6/a115-combined/headless-menu/resume-proof.json",
+      "bytes": 1619,
+      "sha256": "d47676dd5f2486246b906b2c96beb043e735c8ce2be37e922b6ead6beb9dbe79",
+      "git_blob": "59a055d947a2b0737a7f00af9bcf6e1a1917c923",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "qa/quality/M6/a115-combined/headless-menu/resume-stdout.log",
+      "bytes": 19883,
+      "sha256": "fa858d69b8688a7e9fe9f4ae1a3395990a75e0495b27fda725e26d38920ace89",
+      "git_blob": "6981c0c3b2db1b7610a15ed83dd14737a669a974",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "qa/quality/M6/a115-combined/headless-menu/resume-stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "status": "ADD",
+      "baseline_blob": null
+    },
+    {
+      "path": "qa/quality/M6/a115-combined/headless-menu/qa-save-receipt.json",
+      "bytes": 229669,
+      "sha256": "e46341e88222f2237b24a8b263d687a9b538659f08fc34a63c04b647f2cd6d4e",
+      "git_blob": "a4765a0d439049b44307d32fb091eec86278ee75",
+      "status": "ADD",
+      "baseline_blob": null
+    }
+  ]
+}
