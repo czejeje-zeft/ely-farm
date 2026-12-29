@@ -1,0 +1,695 @@
+{
+  "base_commit": "169a7e07019f2db555a4e62c5a0580a031c73551",
+  "status": "isolated overlay source only; not native default or accepted",
+  "sources": {
+    "native/combine_a115_plot_registry.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "138a84993973019ffc5af6c92ca7912cca01890f29c42b451c9c759ef18e12b2",
+      "kind": "product"
+    },
+    "native/combine_field_candidate_r3.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "25117c9a4cf7dc593e54d0ce1051708b9b030d7bd06c2aa6b5b6b621f5ef2155",
+      "kind": "product"
+    },
+    "native/crop_cell_registry_playable_s8.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "585dbf95279b3cbd02dd54764a6cd26803edbfb389407f25c9419e1f37e0f546",
+      "kind": "product"
+    },
+    "native/crop_edge_placement_s10.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "349800f431c7d06392bf86db86de22d36e45ff8b02a0006f407e54a036a0c992",
+      "kind": "product"
+    },
+    "native/crop_logistics_bindings_a99.gd": {
+      "base_git_blob": "d17eb2e8cb526f0a6270ebcf60417fd8386a40db",
+      "base_sha256": "d97348ee5b599a236e717de80c7eef8c19fb14a75577951aff42dca66b727f1a",
+      "final_sha256": "5ff42d14ca1482b89e93766ca4fe78c570ab63c956bffa63f715f8f87eadc66d",
+      "kind": "product"
+    },
+    "native/crop_registry_interaction_s8.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "8b5abd1d9aee8ba7b38c2e1e51998092b895c5df714fd08faf2f08ea01ec849b",
+      "kind": "product"
+    },
+    "native/crop_row_ownership_s9.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "6a2f8b2532b94406c61e0bad66e43c6e72ad391bf4cb812cebd8b34ee66939e0",
+      "kind": "product"
+    },
+    "native/estate_a30.gd": {
+      "base_git_blob": "9e7117ebe05cae527cde985da9e684bac74ba945",
+      "base_sha256": "5695e5de2619735357b4e30bcddbf82d597967a61d476a3865f78911df1e2ebb",
+      "final_sha256": "aa6607cd301f2098bb0a43628e51f44f3a1bcb764d2a9f6cb0e92ffa0e039039",
+      "kind": "product"
+    },
+    "native/estate_crop_simulation_a100.gd": {
+      "base_git_blob": "4f094be4c66c5877cf7dbacda94f7f3f97fd6163",
+      "base_sha256": "8129b20bb46e71007370d0563c55f29a3050ce7207679fe340b2247fe914cb33",
+      "final_sha256": "e79cae0203f19524b0534b7df8b4e0a1bfb6b927a5ae5e6fccbbf0ce359c7b8c",
+      "kind": "product"
+    },
+    "native/estate_integrated_a124_farm_life_review.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "e8f28f7c2eeb4503412c77bb967ebeb3df0289d4b64cb4bbd02d17c6a99894db",
+      "kind": "product"
+    },
+    "native/estate_integrated_a124_farm_life_review.tscn": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "ce52cdb381f50a26e87acd9e4bc2f04fa573d5b8d3888f4f3f69180168a5f3fe",
+      "kind": "product"
+    },
+    "native/machinery_articulation_a111_r2.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "5f00fcfb53f9a399e609f6381ddbb1b9dcfd293196c8a573f01008fa4c1059d2",
+      "kind": "product"
+    },
+    "native/machinery_cab_glass_a111_r2.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "2aad6a167cb13798eaa4b647c97180896b05604ec49c49a139b655a087225871",
+      "kind": "product"
+    },
+    "native/menu_integrated_a124_farm_life_review.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "2806e97a0c18fb6301c5bf8a7c5984ec7b7c950e81b315cffaf9087a169e62c5",
+      "kind": "product"
+    },
+    "native/menu_integrated_a124_farm_life_review.tscn": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "a2547a94ce5f1aa500f19e9e0d841d8a7d4b7bfe078e0fd09a35e95fc596c9cf",
+      "kind": "product"
+    },
+    "native/purchased_tool_pickup_s8.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "919e5d84408aa726f52015ba0ffebf3167a4b0b28a1f49813428ef9a45d88b5a",
+      "kind": "product"
+    },
+    "native/purchased_tool_world_binding_s8.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "8750895153d97e54766037121adfef848dc42495d8a53455f54f5918009e4f9c",
+      "kind": "product"
+    },
+    "native/rice_bank_ports_s13.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "12981d020e91042e2b5b3d7631ca80db49e7ec5135abcc568299f0661bf2b0d6",
+      "kind": "product"
+    },
+    "native/rice_clock_handoff_s12.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "b2c9a9a9e6df75be639486ffebb49c9b542b3f2b66ef6ec53e95a2fba6b06560",
+      "kind": "product"
+    },
+    "native/rice_field_binding_s12.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "a7fc0eb285f76167f6851f954e26f13060a1dec0ef648b746822a24675d3fd8d",
+      "kind": "product"
+    },
+    "native/rice_manual_source_s11.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "e683d08ac32908c7f577d42a14e0712b6ccf21052036c5613e9023fc9682a152",
+      "kind": "product"
+    },
+    "native/rice_plot_interaction_s12.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "13fe162e4790721cc309e1d9969d71a9379f3b6df6545ba8030b8b893e9a4c1c",
+      "kind": "product"
+    },
+    "native/rice_source_visual_s11.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "5293b1237c5d7a8c401ec1392a206e8d3fd6e0a892ce41f61a876a7e666c314d",
+      "kind": "product"
+    },
+    "native/rice_split_port_s11.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "9e9a502f8f6e8036ea0bfc8d196b462a3418145261f3b16d24d06a173102491d",
+      "kind": "product"
+    },
+    "native/rice_swath_authority_s11.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "a8303e71f68992b3a940988d430044d70832711c37f4cae4abd6aba68574bc29",
+      "kind": "product"
+    },
+    "native/rice_swath_proof_s11.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "6773a62023f04df6bfea4514c32f9a5b075dbea82f3387cbeb12e843b7880b6b",
+      "kind": "product"
+    },
+    "native/sim_crop_growth_s2.gd": {
+      "base_git_blob": "bf0fdd6171510c48b70d5a6b8bbbaf817042e7f7",
+      "base_sha256": "2b8802b4d9e2d26741ea30bcabdcf875100da67e0a666ea4bbb3f4cf16052ab5",
+      "final_sha256": "9c714defdae22eb2e24bf3db58efe5e21ade16fb4c1c0269cd1f173b1c5c98ee",
+      "kind": "product"
+    },
+    "native/sim_crop_ledger_director_s2.gd": {
+      "base_git_blob": "f8d21b3d6f04330ad4cf4a8dbab582f56421c235",
+      "base_sha256": "6a6c553e0546046d71573db08c320084a856b10900c5224e45e564bcfd4da4d5",
+      "final_sha256": "aa7820d9b04532ace212f30adcbe50bf0c7e2bf22126dba78521ba10c81a0218",
+      "kind": "product"
+    },
+    "native/sim_crop_plot_registry_s8.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "cc41805b397d8e7f91c9ea5a5e4a65b8f622d4b0c78e14bc3e3a01907f3da175",
+      "kind": "product"
+    },
+    "native/sim_estate_runtime_s8_tool_candidate.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "4f9969709be600dbf8849459cbbd077e86a76da74b7b5de5758675234582fe38",
+      "kind": "product"
+    },
+    "native/sim_goods_shop_hud_s8_tools.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "94bac4cb11f559ac687d65276f21376652e006da949101953bec0b57f7eb4574",
+      "kind": "product"
+    },
+    "native/sim_mechanized_swath_candidate.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "ec45d974bc2f10fdcdd9f3c08da57ba9ce11088cf581c1e9e37c64cba0b9b16d",
+      "kind": "product"
+    },
+    "native/sim_rice_runtime_s11.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "8b785c516997d74fd44edb3d24d0e80eea56815454a8c75fd383744fc42877d7",
+      "kind": "product"
+    },
+    "native/sim_world_climate_adapter_s1.gd": {
+      "base_git_blob": "7cf7aae875c73d9f5c80e6558bcbe51fcb4e0748",
+      "base_sha256": "aa0a0c24edf171b98496e88ec851ad5ed481515d10984dffe00440139961e5bf",
+      "final_sha256": "f81d73494838da6af0bcee1624f6773d34bb6306cc1ccfc21dc49638fe006951",
+      "kind": "product"
+    },
+    "native/tool_custody_s8.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "0d2fd15983963b9b4a31d85e21d41c6b857c4ae66afb78ece1bfeb6d41bac708",
+      "kind": "product"
+    },
+    "native/tool_inventory_base_projection_s8.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "3b63bcd3d0f254f917e28db7769ba9a178001a113e5e8b8aab5f65600ea40e6c",
+      "kind": "product"
+    },
+    "native/tool_store_panel_s8.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "03465186b9cc4f248f61d77fbd8a24efc015ac53cdbb3fc404232e092f492ac5",
+      "kind": "product"
+    },
+    "native/tool_store_port_s8.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "f09300e0217f0607d6391cea3391b197ab6ffbeeed0bd723c14240f566a9411e",
+      "kind": "product"
+    },
+    "native/workshop_tool_store_binding_s8.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "eba9a54856e9a6c034dc2b1878f85ec0d51a7feaf29b5443d63f56498487ef39",
+      "kind": "product"
+    },
+    "native/estate_crop_simulation_a100_qa.gd": {
+      "base_git_blob": "7428f21bddd25be3ffb5429b4ba552ac783826b1",
+      "base_sha256": "d69a35e10a2fdd7e9acc1db5ba42cb200fefda5915854d7920a49734c968af65",
+      "final_sha256": "30c45f274389ee0848e1cb4a8f8de9112b1bab20c96fa2f78648758d54ab5583",
+      "kind": "gates"
+    },
+    "native/estate_integrated_a107_s7_qa.gd": {
+      "base_git_blob": "799ce4e189dbf4c2daffd122d98a39c17c7e2896",
+      "base_sha256": "390c09a7008d21569b2776a14317cdca456ef6dc85642b0002ec2c5538c3c4f7",
+      "final_sha256": "52801f6229817bde56bfcefe58c62be0151a2e937639d7889c64be8b36a1272e",
+      "kind": "gates"
+    },
+    "native/estate_integrated_a115_life_s7d_menu_qa.gd": {
+      "base_git_blob": "d6254c26781d7f043f28d86d59a70bdf7b4b2068",
+      "base_sha256": "a798aeffa3de712ecd171cdadb99870d7bd8f6c06db25ed224df269b538e10e5",
+      "final_sha256": "d58f6b7cc6f350bc654b6eed87408968f9dfd9bbc3e4e5de33da55d7faf948df",
+      "kind": "gates"
+    },
+    "native/estate_integrated_a115_life_s7d_world_qa.gd": {
+      "base_git_blob": "ce91c639635c6c9bac558d47f3a3b3f629512e2d",
+      "base_sha256": "672a1dcafa4239b0125f765bf887625adba46afae314b9c95107c0f4387b54b0",
+      "final_sha256": "ae4afa13f4e91ecaefd904e33e9a8188fe53372d4a7165fa2637b77c1c135062",
+      "kind": "gates"
+    },
+    "native/estate_integrated_a115_r5_s7c_route_qa.gd": {
+      "base_git_blob": "a3e314beb156eb2213f028b31b9a387df60b792e",
+      "base_sha256": "b098d045323b158b8c4aca5fb44898e294681f103aeaa6c0eaeff9ede895e196",
+      "final_sha256": "dc31b5c0a967765de946f58738d0072902c1f8d6ff6f0b5420a77bb3abe10f2b",
+      "kind": "gates"
+    },
+    "native/estate_integrated_a124_farm_life_menu_qa.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "334a35b55293d5079b628e76b7f8275413d366cc7c0e449cb58865ae94cca98e",
+      "kind": "gates"
+    },
+    "native/estate_integrated_a124_farm_life_menu_qa.tscn": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "915dd8a10c17957ed740b65e2954427d0f63802d21a81e62f0423c55dbb45f61",
+      "kind": "gates"
+    },
+    "native/sim_kitchen_jobs_s4.gd": {
+      "base_git_blob": "0f485edfb89d0e19d755e6e134a9e0e8a24b8ecc",
+      "base_sha256": "14412cd74851a3668657b838e85946a00ba1c5386fa05b53fe801d1e8a38f4b7",
+      "final_sha256": "2c4f61cd0d71bf393252a2d89e02dd1325db9a5b25d12b42b4fbd0fa1135d821",
+      "kind": "product"
+    },
+    "native/sim_economy_catalog_s4.gd": {
+      "base_git_blob": "d57d47e069d37f196b628153566f423370ec6d0e",
+      "base_sha256": "f1fbea5f19c1bd9c8e5a1cc2f3a04f47299fff31011285db0e8bc0b841d20b67",
+      "final_sha256": "35efbded7bf43a5a179b62d4f0613d4c4855e7daf321f4a7957548e5446a13c4",
+      "kind": "product"
+    },
+    "native/sim_prepared_nutrition_s4.gd": {
+      "base_git_blob": "2d3c0df714a682414bcfb8d4860c274193f258c0",
+      "base_sha256": "6e9c3b6c2fb1b89edc1368b2a2f4b95f6a3a5b86e2c2d59ac6d0b6a37dc32c55",
+      "final_sha256": "0cc8cd050a0c644f6cd155730e4dd85f60bd5194d4e111da5a44c83b757b08cd",
+      "kind": "product"
+    },
+    "native/needs_stations_s5.gd": {
+      "base_git_blob": "fd2c969557a54f2b341c5bff59cd7e4602ae1f30",
+      "base_sha256": "684bea06378869de4367ed082b064f59bcdee233994c4ba671f11eb8a196d579",
+      "final_sha256": "b7d4e1dc893bdb3b6e84836b60aceea485286eae5def756611d9c6afdaeb7819",
+      "kind": "product"
+    },
+    "native/kitchen_stations_s4.gd": {
+      "base_git_blob": "319503bf0710063dfe1274bd3b4718ff27707a9d",
+      "base_sha256": "62b396a29ac437d07bb6233a6d4f145740a598b5b1f611a7c22aaf1d9c866f45",
+      "final_sha256": "de89f738603cf23303f1cf0bea1facdc378b338470c0c28e63611e8e9aa1b53d",
+      "kind": "product"
+    },
+    "native/farm_import_attestation_s14.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "kind": "product",
+      "final_sha256": "b95fabc379ca7cf559abfa6a2acdc88cee2b5da072a0a9b0b40e6fb7500cddf1"
+    },
+    "native/assets/farm-import-attestation/receipt.json": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "kind": "data",
+      "final_sha256": "5f03c205cfb42d45395de6a1e5035538eb8078a938a53f7c9511bf4a36101675"
+    },
+    "native/assets/rooted-edge/corn-row-rooted-edge.glb": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "74abf76cae1c6a5f66b53b89be5cadcbf2c97bf80f2250e6aeb76e435a9f3110",
+      "kind": "asset"
+    },
+    "native/assets/rooted-edge/corn-row-rooted-edge_corn_mature_color.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "717e8342d4a81c735f27ce078451e363e859d575dcefeb6b5e385ff79b4ba7cf",
+      "kind": "asset"
+    },
+    "native/assets/rooted-edge/corn-row-rooted-edge_corn_mature_normal.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "51f635267bbbe7f3eff14655cf22e4ff99c89461fba4e6d67381ce849b3c8d47",
+      "kind": "asset"
+    },
+    "native/assets/rooted-edge/dry-corn-row-rooted-edge.glb": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "ade3b630a9a89d2fde0ab2d5e8f26fd4af93a28f223fc6e4b382df85f21d071b",
+      "kind": "asset"
+    },
+    "native/assets/rooted-edge/dry-corn-row-rooted-edge_corn_dry_color.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "e3ea4a54cf5954698edfbcbb234a49828c3103488bb7893eafb798f1a50afff5",
+      "kind": "asset"
+    },
+    "native/assets/rooted-edge/dry-corn-row-rooted-edge_corn_dry_normal.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "64a2c561ae9178378a08713fbe5dc4ac58ed93bbdf6afb0e1a848a21c53d11e9",
+      "kind": "asset"
+    },
+    "native/assets/rooted-edge/forage-rooted-edge-manifest.json": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "27f6c1f1b9f47fbaf152961b0c4612ec6f7b49f5719e90daf45c2823aa4ba2c8",
+      "kind": "data"
+    },
+    "native/assets/rooted-edge/meadow-grass-rooted-edge.glb": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "5fd6ab7cc361806f68dc6a8d8274c0c5ad37ca6ec47ae0668a3b6ab9a7d67013",
+      "kind": "asset"
+    },
+    "native/assets/rooted-edge/meadow-grass-rooted-edge_grass_color_1024.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "a9cc90c09bb965c136a43ce46a45ea5ec99c879cf9c806de83568b1fa1efdc3c",
+      "kind": "asset"
+    },
+    "native/assets/rooted-edge/meadow-grass-rooted-edge_grass_normal.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "64c819a5c8054ece774b7db977efd2aa7ed8eb8339dcd711276253895a852ecc",
+      "kind": "asset"
+    },
+    "native/assets/rooted-edge/rooted-edge-manifest.json": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "fc325bbaa255636e928d440a82c24bcb537bb1c9d22ff72d941b1703605bf54e",
+      "kind": "data"
+    },
+    "native/assets/rooted-edge/young-corn-row-rooted-edge.glb": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "55350656813e020790e3c84be811be31424c1d52ab7afe4a5f1a03a6efcaf002",
+      "kind": "asset"
+    },
+    "native/assets/rooted-edge/young-corn-row-rooted-edge_corn_young_color.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "08ddfc17ec0ff0a05bf613ad2a7a1e2b6d61841716bfec9720f996d8739dfd38",
+      "kind": "asset"
+    },
+    "native/assets/rooted-edge/young-corn-row-rooted-edge_corn_young_normal.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "0181e08f55ddaa87a1356af62630be3ef1428762cadf3d3f155f46af3785a540",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/manifest.json": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "1a0fad990d912ac5ac0a58057739ae6ef9d49b6292dcabeaa324f558ccd5e576",
+      "kind": "data"
+    },
+    "native/assets/rice-source/rice-heading-near.glb": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "2dbe40c63090330a4797997b1267cebaff277a2c900006cd0ef6b6fedc861977",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-heading-near_0.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "8fe14cc1f0bf9fc9a194ce44c28b1a374d53dce82cacc0272380b0f53f8a08dc",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-heading-near_1.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "d053c64dbe37f8857809d4456a0b8639e3e2b844a7db78653a88230b06b9d1c0",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-heading-near_2.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "db59d8c87ef48457f8783a32eed144d259fbfddb2dd0a5a34c0eee5a92d67194",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-heading-near_3.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "18576866f4648c420374e5a898ba167cebebdda244a53dbf8a84462ccbbacea7",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-maturity-near.glb": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "653d56eda9a1a9bd06b15d3eb88bdf2759f8b9bbc65f4c05accc3ab345b00c5f",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-maturity-near_0.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "8fe14cc1f0bf9fc9a194ce44c28b1a374d53dce82cacc0272380b0f53f8a08dc",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-maturity-near_1.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "d053c64dbe37f8857809d4456a0b8639e3e2b844a7db78653a88230b06b9d1c0",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-maturity-near_2.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "db59d8c87ef48457f8783a32eed144d259fbfddb2dd0a5a34c0eee5a92d67194",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-maturity-near_3.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "18576866f4648c420374e5a898ba167cebebdda244a53dbf8a84462ccbbacea7",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-seedling-near.glb": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "73e644740f0050b008268b27f8b2978b9cd00af8dee9709ac017d0940b0eb0ac",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-seedling-near_0.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "8fe14cc1f0bf9fc9a194ce44c28b1a374d53dce82cacc0272380b0f53f8a08dc",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-seedling-near_1.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "d053c64dbe37f8857809d4456a0b8639e3e2b844a7db78653a88230b06b9d1c0",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-seedling-near_2.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "db59d8c87ef48457f8783a32eed144d259fbfddb2dd0a5a34c0eee5a92d67194",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-seedling-near_3.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "18576866f4648c420374e5a898ba167cebebdda244a53dbf8a84462ccbbacea7",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-tillering-near.glb": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "8e7890a9b798d29f5a35aeaf37e2a38a4b109f0c2e0b8a4277ef2d03b5a176ef",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-tillering-near_0.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "8fe14cc1f0bf9fc9a194ce44c28b1a374d53dce82cacc0272380b0f53f8a08dc",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-tillering-near_1.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "d053c64dbe37f8857809d4456a0b8639e3e2b844a7db78653a88230b06b9d1c0",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-tillering-near_2.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "db59d8c87ef48457f8783a32eed144d259fbfddb2dd0a5a34c0eee5a92d67194",
+      "kind": "asset"
+    },
+    "native/assets/rice-source/rice-tillering-near_3.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "18576866f4648c420374e5a898ba167cebebdda244a53dbf8a84462ccbbacea7",
+      "kind": "asset"
+    },
+    "native/assets/machinery/combine-harvester-lod0.glb": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "7fb5e84f802dddf2f7b4917384b2857a4fb531c80cfbe0e8ed112c997d043515",
+      "kind": "asset"
+    },
+    "native/assets/machinery/textures/0fc80344595572d575a1cac8e8064eb2408ea2723a20db0b77ebed892036c209.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "ccf01bf33d41207349da48301401b8cc27f5c0b526253174d30b43ca44d967a6",
+      "kind": "asset"
+    },
+    "native/assets/machinery/textures/28b80b413aaca7def9eaf6e5649eaba29f07559ef1b39f5d1447bb599d1ed62f.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "f1838c6f5a00dfd6bf503ce87a0e5a6a59462cf22b44f7334cd2fa54fc5b8471",
+      "kind": "asset"
+    },
+    "native/assets/machinery/textures/8064d052857ecc1d0d390f6e3228a8dc12e689fe79cbd0b50cae17b988cc45cc.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "d7cedbd62e8019c8b7fbec8f243307bbb8527a77dc0a271eb0088461c0c966a7",
+      "kind": "asset"
+    },
+    "native/assets/machinery/textures/86656281e1f3488c12f62f53a62c083a32bb292ede92e65cd7bc45ec1789d4ab.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "2b5b243dda7557f8d5e484058ac85fdc8d435a277b2175bba5c61b315d184319",
+      "kind": "asset"
+    },
+    "native/assets/machinery/textures/c69b96b3d7f385210bd4c7038675bded50896be396027e0a9e171913786f5063.png": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "bbb7e93db4bb8762df73931cd27b6096414585dcd80707c86c9c3cba7081b45f",
+      "kind": "asset"
+    },
+    "native/estate_integrated_a112_lunar_candidate_qa.gd": {
+      "base_git_blob": "8ed2d7b57100ae06ad526dc4bd979fdce001386b",
+      "base_sha256": "b0fd0546f734dfd794cc849b8c7179a325f93ca2a9700c82f262f66097269271",
+      "final_sha256": "ed4084e111077af66b7f3badd22d11cc0feac54abfcfbfb2a1d6a5ed72e4928e",
+      "kind": "qa"
+    },
+    "native/estate_integrated_a124_farm_life_s14_route_qa.gd": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "09df594b273c4240326f58395c6c2215aad12fe4df77fb7dff6601c440355ebe",
+      "kind": "qa"
+    },
+    "native/estate_integrated_a124_farm_life_s14_route_qa.tscn": {
+      "base_git_blob": null,
+      "base_sha256": null,
+      "final_sha256": "3fcb9edd5cec313591c18e62028d6cbb0b12221877c8d625bea8e07326be13d0",
+      "kind": "qa"
+    }
+  },
+  "runtime_scripts_add": [
+    "combine_a115_plot_registry.gd",
+    "combine_field_candidate_r3.gd",
+    "crop_cell_registry_playable_s8.gd",
+    "crop_edge_placement_s10.gd",
+    "crop_registry_interaction_s8.gd",
+    "crop_row_ownership_s9.gd",
+    "estate_integrated_a124_farm_life_review.gd",
+    "machinery_articulation_a111_r2.gd",
+    "machinery_cab_glass_a111_r2.gd",
+    "menu_integrated_a124_farm_life_review.gd",
+    "purchased_tool_pickup_s8.gd",
+    "purchased_tool_world_binding_s8.gd",
+    "rice_bank_ports_s13.gd",
+    "rice_clock_handoff_s12.gd",
+    "rice_field_binding_s12.gd",
+    "rice_manual_source_s11.gd",
+    "rice_plot_interaction_s12.gd",
+    "rice_source_visual_s11.gd",
+    "rice_split_port_s11.gd",
+    "rice_swath_authority_s11.gd",
+    "rice_swath_proof_s11.gd",
+    "sim_crop_plot_registry_s8.gd",
+    "sim_estate_runtime_s8_tool_candidate.gd",
+    "sim_goods_shop_hud_s8_tools.gd",
+    "sim_mechanized_swath_candidate.gd",
+    "sim_rice_runtime_s11.gd",
+    "tool_custody_s8.gd",
+    "tool_inventory_base_projection_s8.gd",
+    "tool_store_panel_s8.gd",
+    "tool_store_port_s8.gd",
+    "workshop_tool_store_binding_s8.gd",
+    "farm_import_attestation_s14.gd"
+  ],
+  "runtime_scenes_add": [
+    "estate_integrated_a124_farm_life_review.tscn",
+    "menu_integrated_a124_farm_life_review.tscn"
+  ],
+  "qa_scripts_add": [
+    "estate_integrated_a124_farm_life_menu_qa.gd",
+    "estate_integrated_a124_farm_life_s14_route_qa.gd"
+  ],
+  "qa_scenes_add": [
+    "estate_integrated_a124_farm_life_menu_qa.tscn",
+    "estate_integrated_a124_farm_life_s14_route_qa.tscn"
+  ],
+  "assets_add": [
+    "assets/rooted-edge/corn-row-rooted-edge.glb",
+    "assets/rooted-edge/corn-row-rooted-edge_corn_mature_color.png",
+    "assets/rooted-edge/corn-row-rooted-edge_corn_mature_normal.png",
+    "assets/rooted-edge/dry-corn-row-rooted-edge.glb",
+    "assets/rooted-edge/dry-corn-row-rooted-edge_corn_dry_color.png",
+    "assets/rooted-edge/dry-corn-row-rooted-edge_corn_dry_normal.png",
+    "assets/rooted-edge/meadow-grass-rooted-edge.glb",
+    "assets/rooted-edge/meadow-grass-rooted-edge_grass_color_1024.png",
+    "assets/rooted-edge/meadow-grass-rooted-edge_grass_normal.png",
+    "assets/rooted-edge/young-corn-row-rooted-edge.glb",
+    "assets/rooted-edge/young-corn-row-rooted-edge_corn_young_color.png",
+    "assets/rooted-edge/young-corn-row-rooted-edge_corn_young_normal.png",
+    "assets/rice-source/rice-heading-near.glb",
+    "assets/rice-source/rice-heading-near_0.png",
+    "assets/rice-source/rice-heading-near_1.png",
+    "assets/rice-source/rice-heading-near_2.png",
+    "assets/rice-source/rice-heading-near_3.png",
+    "assets/rice-source/rice-maturity-near.glb",
+    "assets/rice-source/rice-maturity-near_0.png",
+    "assets/rice-source/rice-maturity-near_1.png",
+    "assets/rice-source/rice-maturity-near_2.png",
+    "assets/rice-source/rice-maturity-near_3.png",
+    "assets/rice-source/rice-seedling-near.glb",
+    "assets/rice-source/rice-seedling-near_0.png",
+    "assets/rice-source/rice-seedling-near_1.png",
+    "assets/rice-source/rice-seedling-near_2.png",
+    "assets/rice-source/rice-seedling-near_3.png",
+    "assets/rice-source/rice-tillering-near.glb",
+    "assets/rice-source/rice-tillering-near_0.png",
+    "assets/rice-source/rice-tillering-near_1.png",
+    "assets/rice-source/rice-tillering-near_2.png",
+    "assets/rice-source/rice-tillering-near_3.png",
+    "assets/machinery/combine-harvester-lod0.glb",
+    "assets/machinery/textures/0fc80344595572d575a1cac8e8064eb2408ea2723a20db0b77ebed892036c209.png",
+    "assets/machinery/textures/28b80b413aaca7def9eaf6e5649eaba29f07559ef1b39f5d1447bb599d1ed62f.png",
+    "assets/machinery/textures/8064d052857ecc1d0d390f6e3228a8dc12e689fe79cbd0b50cae17b988cc45cc.png",
+    "assets/machinery/textures/86656281e1f3488c12f62f53a62c083a32bb292ede92e65cd7bc45ec1789d4ab.png",
+    "assets/machinery/textures/c69b96b3d7f385210bd4c7038675bded50896be396027e0a9e171913786f5063.png"
+  ],
+  "data_add": [
+    "assets/rooted-edge/forage-rooted-edge-manifest.json",
+    "assets/rooted-edge/rooted-edge-manifest.json",
+    "assets/rice-source/manifest.json",
+    "assets/farm-import-attestation/receipt.json"
+  ],
+  "source_requirements_add": [
+    "assets/source-tools-a13/watering_can_metal_01-mid.glb",
+    "assets/source-tools-a13/wooden_bucket_01-mid.glb"
+  ],
+  "default_startup_unchanged": "menu_integrated_a115_life_s7d_review.tscn",
+  "default_runtime_world_unchanged": "estate_integrated_a115_life_s7d_review.tscn",
+  "strict_marker": "A124_FARM_LIFE_ACTUAL_MENU_NEW_CONTINUE_PASS",
+  "raw_glb_export_duplication_required": false,
+  "native_mount_or_unload_enabled": false,
+  "source_requirement_git_blobs": {
+    "assets/source-tools-a13/watering_can_metal_01-mid.glb": "c5dc256cab3972630dd0c0f764dfc007e830b95c",
+    "assets/source-tools-a13/wooden_bucket_01-mid.glb": "b28ba13cc1b4a2cc516b6f80441b07c3c688f2e8"
+  },
+  "actual_s14_FULL_ESTATE_QA_marker": "A124_S14_ACTUAL_FARM_KITCHEN_MENU_NEW_CONTINUE_SALE_PASS",
+  "actual_s14_FULL_ESTATE_QA_executed": false
+}

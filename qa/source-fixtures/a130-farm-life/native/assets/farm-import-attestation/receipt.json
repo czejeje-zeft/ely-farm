@@ -1,0 +1,42 @@
+{
+	"res://assets/machinery/combine-harvester-lod0.glb": {
+		"fingerprint": "f797d32967ae50a6c376c469029a2d2990ef5ec45e0a68d5760058338e379f2b",
+		"material_slots": 31,
+		"meshes": 19,
+		"nodes": 36,
+		"raw_sha": "7fb5e84f802dddf2f7b4917384b2857a4fb531c80cfbe0e8ed112c997d043515",
+		"triangles": 45836
+	},
+	"res://assets/rice-source/rice-heading-near.glb": {
+		"fingerprint": "d8902e9a698f03651d8ed94d972b076639257529660ccd4d8f497c5ca2a68d81",
+		"material_slots": 3,
+		"meshes": 1,
+		"nodes": 2,
+		"raw_sha": "2dbe40c63090330a4797997b1267cebaff277a2c900006cd0ef6b6fedc861977",
+		"triangles": 58230
+	},
+	"res://assets/rice-source/rice-maturity-near.glb": {
+		"fingerprint": "303c65f715aa641ee9db28e3e2a2b2fb24a998dc2c770f281d3e2e2b83e912ff",
+		"material_slots": 3,
+		"meshes": 1,
+		"nodes": 2,
+		"raw_sha": "653d56eda9a1a9bd06b15d3eb88bdf2759f8b9bbc65f4c05accc3ab345b00c5f",
+		"triangles": 61826
+	},
+	"res://assets/rice-source/rice-seedling-near.glb": {
+		"fingerprint": "07f8c39296dba444646c60133657f04c5909eb2416a944d5da6c17d239e145ac",
+		"material_slots": 2,
+		"meshes": 1,
+		"nodes": 2,
+		"raw_sha": "73e644740f0050b008268b27f8b2978b9cd00af8dee9709ac017d0940b0eb0ac",
+		"triangles": 1006
+	},
+	"res://assets/rice-source/rice-tillering-near.glb": {
+		"fingerprint": "6390fc395e0c28abd0b342d4a93d5ca717539a5bce5374d20c5479766dfea7cc",
+		"material_slots": 2,
+		"meshes": 1,
+		"nodes": 2,
+		"raw_sha": "8e7890a9b798d29f5a35aeaf37e2a38a4b109f0c2e0b8a4277ef2d03b5a176ef",
+		"triangles": 9026
+	}
+}

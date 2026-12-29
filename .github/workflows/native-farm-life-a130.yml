@@ -1,0 +1,110 @@
+name: A130 isolated actual Farm and Life source review
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Official exact Godot 4.8
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot"
+          cd "$RUNNER_TEMP/godot"
+          curl -fL --retry 2 https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+      - name: Verified baseline full source
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/a130-proof";mkdir -p "$out"
+          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --tracked-preflight
+          python -m pip install Pillow
+          python tools/stage-native-assets.py
+          godot=Godot_v4.8-stable_linux.x86_64
+          timeout 420 "$godot" --headless --path native --editor --import --quit >"$out/source-import.log" 2>&1
+          python tools/stage-native-assets.py
+          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --check-only
+      - name: Exact derived stage overlay and actual import
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          stage="$RUNNER_TEMP/a125-native-joint"
+          out="$RUNNER_TEMP/a130-proof";overlay=qa/source-fixtures/a130-farm-life
+          godot=Godot_v4.8-stable_linux.x86_64
+          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --target "$stage"
+          python "$overlay/stage_joint.py" --source native --stage "$stage" --overlay "$overlay" --receipt "$out/stage-proof.json"
+          # Actual inherited default QA not modified. Overlay versions of historical QA remain in stage.
+          cp native/a55_default_facade_qa.gd "$stage/"
+          cp native/estate_integrated_a112_lunar_candidate_qa.tscn "$stage/"
+          timeout 420 "$godot" --headless --path "$stage" --editor --import --quit >"$out/import1.log" 2>&1
+          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --target "$stage" --tune-imports
+          python tools/validate-a112-lunar-import.py "$stage"
+          timeout 420 "$godot" --headless --path "$stage" --editor --import --quit >"$out/import2.log" 2>&1
+          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --target "$stage" --verify-import-policy
+          python tools/validate-a112-lunar-import.py "$stage" --verify
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' "$out/import1.log" "$out/import2.log";then false;fi
+      - name: Actual default and historical regression before candidate
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          stage="$RUNNER_TEMP/a125-native-joint";out="$RUNNER_TEMP/a130-proof"
+          godot=Godot_v4.8-stable_linux.x86_64
+          strict() {
+            local name="$1" marker="$2";shift 2
+            export XDG_DATA_HOME="$RUNNER_TEMP/a130-$name-data"
+            export XDG_CONFIG_HOME="$RUNNER_TEMP/a130-$name-config"
+            timeout 600 "$godot" --headless --path "$stage" --resolution 1280x576 --fixed-fps 60 --max-fps 60 "$@" 2>&1 | tee "$out/$name.log"
+            grep -Fq "$marker" "$out/$name.log"
+            if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$out/$name.log";then false;fi
+          }
+          strict resources 'A125_LEAN_RESOURCES_OK 1119' --script res://lean_check_a125.gd --quit-after 8000
+          strict default 'A55_DEFAULT_ACTUAL_MENU_FACADE_PASS' --quit-after 24000 -- --verify-default-startup --a55-default-facade-qa
+          grep -Fq 'A125R2_DEFAULT_HEADLESS_NEW_CONTINUE_PASS' "$out/default.log"
+          test "$(grep -Fc 'A128_ACTUAL_DEFAULT_ROAD_GATE true' "$out/default.log")" -eq 2
+          # New/Continue shared profile is necessary for this legacy route pair.
+          export XDG_DATA_HOME="$RUNNER_TEMP/a130-a112-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a130-a112-config"
+          timeout 600 "$godot" --headless --path "$stage" --resolution 1280x576 --fixed-fps 60 --max-fps 60 res://estate_integrated_a112_lunar_candidate_qa.tscn --quit-after 24000 -- --a112-combined-qa 2>&1 | tee "$out/a112-new.log"
+          grep -Fq 'A112_COMBINED_ACTUAL_NEW_PASS' "$out/a112-new.log"
+          timeout 600 "$godot" --headless --path "$stage" --resolution 1280x576 --fixed-fps 60 --max-fps 60 res://estate_integrated_a112_lunar_candidate_qa.tscn --quit-after 24000 -- --a112-combined-qa --a112-resume-qa 2>&1 | tee "$out/a112-continue.log"
+          grep -Fq 'A112_COMBINED_ACTUAL_CONTINUE_PASS' "$out/a112-continue.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$out/a112-new.log" "$out/a112-continue.log";then false;fi
+      - name: Actual joint Farm Life menu New Continue
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          stage="$RUNNER_TEMP/a125-native-joint";out="$RUNNER_TEMP/a130-proof"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a130-joint-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a130-joint-config"
+          timeout 600 Godot_v4.8-stable_linux.x86_64 --headless --path "$stage" --resolution 1280x576 --fixed-fps 60 --max-fps 60 res://estate_integrated_a124_farm_life_menu_qa.tscn --quit-after 48000 -- --a124-farm-life-menu-qa 2>&1 | tee "$out/joint.log"
+          grep -Fq 'A124_FARM_LIFE_ACTUAL_MENU_NEW_CONTINUE_PASS' "$out/joint.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$out/joint.log";then false;fi
+          cp -a "$RUNNER_TEMP/qa/quality/M6/a124-farm-life-review" "$out/joint-proof"
+      - name: Actual S14 field kitchen cooking save Continue and sale
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          stage="$RUNNER_TEMP/a125-native-joint";out="$RUNNER_TEMP/a130-proof"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a130-s14-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a130-s14-config"
+          timeout 750 Godot_v4.8-stable_linux.x86_64 --headless --path "$stage" --resolution 1280x576 --fixed-fps 60 --max-fps 60 res://estate_integrated_a124_farm_life_s14_route_qa.tscn --quit-after 60000 -- --a124-farm-life-s14-route-qa 2>&1 | tee "$out/s14.log"
+          grep -Fq 'A124_S14_ACTUAL_FARM_KITCHEN_MENU_NEW_CONTINUE_SALE_PASS' "$out/s14.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$out/s14.log";then false;fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ElyFarm-A130-Actual-Isolated-Farm-Life-Proof
+          path: |
+            ${{ runner.temp }}/a130-proof/
+            ${{ runner.temp }}/qa/quality/M6/a124-farm-life-review/
+            ${{ runner.temp }}/qa/quality/M6/a124-s14-maize-route/
+          if-no-files-found: ignore
+          retention-days: 7

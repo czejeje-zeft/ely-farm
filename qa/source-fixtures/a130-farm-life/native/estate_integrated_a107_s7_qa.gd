@@ -1,0 +1,96 @@
+extends "res://estate_integrated_a107_s7_candidate.gd"
+## Actual A106 inherited field + one existing bunker. New saves sealed job;
+## Continue restores it, advances 21 historical days, completes once by E.
+var route:Array=[]
+func a33_path()->String:return "user://elyfarm-a107-s7-qa.json"
+func _ready()->void:
+ GameState.resume_requested="--a107-s7-resume" in OS.get_cmdline_user_args()
+ await super._ready()
+ assert(simulation_fault.is_empty() and is_instance_valid(preservation_bindings))
+ call_deferred("review_resume" if GameState.resume_requested else "review_new")
+func tap_at(target:EstateInteractable,approach:Vector3,height:float)->void:
+ player.global_position=approach;player.velocity=Vector3.ZERO
+ await wait_ticks(5);await aim_a30(target.global_position+Vector3.UP*height)
+ assert(player.hit_interactable()==target,"actual ray failed "+str(target.name)+" actual "+str(player.hit_interactable()))
+ await tap_a30("interact");route.append({"target":str(target.name),"message":target.last_message})
+func bunker_tap(role:String)->void:
+ var port:EstateInteractable=preservation_bindings.ports[role]
+ var at:Vector3=port.global_position+Vector3(0,-1.20,1.25)
+ await tap_at(port,at,0.)
+func apply_qa_receipt(explicit_sleep:bool)->void:
+ var r:Dictionary=simulation_climate.last_receipt
+ var x:Dictionary=shared_runtime.consume_receipt(r);assert(x.ok)
+ var jobs:Array[Dictionary]=[];jobs.assign(x.get("kitchen_receipts",[]));kitchen_ui.apply_job_receipts(jobs)
+ farm_bindings.consume_receipt(r,explicit_sleep);assert(feed_needs_receipt101(r))
+ farm_services.sync_after_shared_receipt()
+ moisture.advance(float(r.elapsed_game_ms)/60000.,float(simulation_climate.sample().rain));climate_director.apply_sample();apply_a55_sample(simulation_climate.sample())
+func review_new()->void:
+ var r:RuntimeS7=shared_runtime as RuntimeS7;var p:SimFeedPreservationS7=r.preservation;var g=r.director.goods;var c=farm_bindings.cell;var st:Dictionary=farm_bindings.stations
+ assert(p.goods==g and p.clock==simulation_climate.clock and p.utility==r.utility and not r.livestock_arrived and not r.arrival_readiness().ready)
+ assert(p.jobs.is_empty() and p.receipts.is_empty() and g.stock("feedbank","maize_stover")==0 and p.reserve_report().stored_ingredient_dry_g==0)
+ assert(preservation_bindings.proof().physical_source_controls.size()==27 and preservation_bindings.labels.size()==16)
+ var old:Dictionary=grain.ledger.state();var old_crop:Dictionary=farm_bindings.proof()
+ await bunker_tap("in");assert(not preservation_bindings.ports["in"].last_result.ok)
+ var approach:=geometry.v(158.9025,119.97,.12)
+ await tap_at(field_spade,geometry.v(165.,122.5,.12),field_spade.bounds.size.y*.5)
+ await tap_a30("equip_toggle");assert(player.inventory.equipped=="field-spade")
+ player.global_position=grain.to_global(Vector3(0,.04,11.05));player.velocity=Vector3.ZERO
+ if not grain.shutter.opened:
+  await actual_bank_interact(grain.shutter,0.,-.04,330);assert(grain.shutter.opened)
+ await bank_go(0.,8.6,"actual grain entry")
+ await bank_go(0.,3.03,"actual central aisle")
+ await bank_go(.9,-2.03,"actual maize seed source port")
+ await tap_at(st.seedbank,grain.to_global(Vector3(.9,.17,-2.03)),0.)
+ assert(g.stock("house-carried","maize_grain_seed")==20)
+ await tap_at(c,approach,.30);assert(c.phase_name=="sown")
+ explicit_crop_sleep=true;simulation_climate.advance_minutes(1440.*180.);apply_qa_receipt(true);explicit_crop_sleep=false
+ assert(c.phase_name=="mature" and r.director.crops.stage(c.active_cycle_id())=="harvestable")
+ await tap_at(home.tool_bucket,home_target(1.72,11.05),home.tool_bucket.bounds.size.y*.53)
+ await tap_a30("equip_next");if player.inventory.equipped!="wooden-bucket":await tap_a30("equip_next")
+ assert(player.inventory.equipped=="wooden-bucket")
+ await tap_at(c,approach,.30);assert(c.work_active)
+ for i in range(24):
+  simulation_climate.advance(1.);apply_qa_receipt(false);await get_tree().physics_frame
+ assert(c.phase_name=="harvested" and c.harvested_receipt.ok)
+ var grain_g:int=g.stock(c.FIELD_ZONE,"maize_grain");var stover_g:int=g.stock(c.FIELD_ZONE,"maize_stover")
+ assert(stover_g>0 and grain_g>0)
+ await tap_at(st["field-crate"],geometry.v(162.2,122.3,.12),st["field-crate"].interaction_height)
+ await tap_at(st.dispatch,grain.to_global(Vector3(.9,.17,-1.07)),0.)
+ assert(g.stock("farm","maize_grain")==grain_g)
+ var trips:int=0
+ while g.stock(c.FIELD_ZONE,"maize_stover")>0 and trips<10:
+  await tap_at(st["field-crate"],geometry.v(162.2,122.3,.12),st["field-crate"].interaction_height)
+  assert(g.stock("house-carried","maize_stover")>0)
+  await tap_at(st.feedbank,forage.to_global(Vector3(-.85,.04,10.15)),0.)
+  trips+=1
+ assert(trips>1 and g.stock("feedbank","maize_stover")==stover_g)
+ var input:Dictionary=p.inspect_input();assert(input.ok and int(input.wet_g)==stover_g and int(input.dry_g)>0)
+ await bunker_tap("in")
+ assert(p.jobs.size()==1 and g.stock("feedbank","maize_stover")==0 and g.stock(p.PROCESS_ZONE,"maize_stover")==stover_g)
+ await bunker_tap("in");assert(not preservation_bindings.ports["in"].last_result.ok and p.jobs.size()==1)
+ await bunker_tap("out");assert(not preservation_bindings.ports.out.last_result.ok)
+ var energy:int=r.utility.energy_used_wh
+ await bunker_tap("seal")
+ assert(p.jobs.values()[0].phase=="curing" and p.jobs.values()[0].power_wh==r.utility.energy_used_wh-energy)
+ await bunker_tap("out");assert(not preservation_bindings.ports.out.last_result.ok and p.receipts.is_empty())
+ await bunker_tap("seal");assert(not preservation_bindings.ports.seal.last_result.ok)
+ assert(grain.ledger.state()==old and farm_bindings.proof().canonical_reused_ports==old_crop.canonical_reused_ports)
+ assert(r.state().version==4 and write_a30_save())
+ print("A107_S7_ACTUAL_NEW_PASS ",JSON.stringify({"actual_field":true,"harvest_receipts":r.director.crops.receipts.size(),"actual_stover_wet_g":stover_g,"actual_stover_dm_g":input.dry_g,"receipt_source_events":input.source_events,"trips":trips,"actual_inputs":route.size(),"actual_bunker_source":preservation_bindings.proof(),"sealed_job":p.jobs.values()[0],"legacy_unchanged":true,"year1_locked":true,"save_v4":true,"staged_cross_estate_approaches":true}))
+ get_tree().quit()
+func review_resume()->void:
+ await wait_ticks(10)
+ var r:RuntimeS7=shared_runtime as RuntimeS7;var p:SimFeedPreservationS7=r.preservation;var g=r.director.goods
+ assert(loaded.farm_runtime_s4.version==4 and p.jobs.size()==1 and p.receipts.is_empty() and farm_bindings.cell.phase_name=="harvested")
+ var tx:String=str(p.jobs.keys()[0]);var job:Dictionary=p.jobs[tx].duplicate(true)
+ assert(job.phase=="curing" and g.stock(p.PROCESS_ZONE,"maize_stover")==int(job.qty) and g.stock("silage-1","forage-silage:maize_stover")==0)
+ assert(not r.livestock_arrived and not r.arrival_readiness().ready)
+ await bunker_tap("out");assert(not preservation_bindings.ports.out.last_result.ok)
+ explicit_crop_sleep=true;simulation_climate.advance_minutes(1440.*21.);apply_qa_receipt(true);explicit_crop_sleep=false
+ await bunker_tap("out");assert(p.jobs.is_empty() and p.receipts.size()==1 and p.receipts.has(tx))
+ var out:Dictionary=p.receipts[tx];assert(out.input_wet_g==out.output_wet_g+out.dry_loss_g+out.water_removed_g and out.input_dm_g==out.output_dm_g+out.dry_loss_g and g.stock(p.PROCESS_ZONE,"maize_stover")==0)
+ assert(g.stock("silage-1","forage-silage:maize_stover")==int(out.output_wet_g) and p.reserve_report().stored_ingredient_dry_g==int(out.output_dm_g))
+ var receipt_count:int=g.transactions.size();await bunker_tap("out");assert(p.receipts.size()==1 and g.transactions.size()==receipt_count)
+ assert(not p.reserve_report().ready_for_arrival and not r.request_arrival("premature",true,true).ok and write_a30_save())
+ print("A107_S7_ACTUAL_CONTINUE_PASS ",JSON.stringify({"actual_curing_21_days":true,"source_harvest_receipt_restored":true,"actual_finish_E":true,"output":out,"one_preservation_receipt":true,"duplicate_no_change":true,"reserve_report":p.reserve_report(),"save_v4":true,"year1_locked":true,"not_complete_ration":true}))
+ get_tree().quit()

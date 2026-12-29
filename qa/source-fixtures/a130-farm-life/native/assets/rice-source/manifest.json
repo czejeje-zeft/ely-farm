@@ -1,0 +1,456 @@
+{
+  "license": "MIT Rice Atlas adaptation; textures CC BY4.0 Douglas Paul Perkins and CC BY3.0 CSIRO",
+  "source_generator_sha": "31c9ede8a3347c42e705b49904b2b08773c7afdd24a4a1b5caf017e489b3b19e",
+  "calibration": "Inpari32 nominal mature height 0.97m, mean 118 spikelets; not a cultivar scan",
+  "scale_uniform": 0.7793437630228649,
+  "photo_textures": {
+    "leaf": {
+      "source": "rice-plant-photo.jpg",
+      "crop_xyxy": [
+        690,
+        725,
+        703,
+        835
+      ],
+      "mean_rgb": [
+        72.9398193359375,
+        147.78729248046875,
+        53.563079833984375
+      ],
+      "detail_std": 0.008389724418520927,
+      "derived_normal_not_scan": true
+    },
+    "grain": {
+      "source": "rice-panicle-photo.jpg",
+      "crop_xyxy": [
+        456,
+        842,
+        478,
+        882
+      ],
+      "mean_rgb": [
+        122.88702392578125,
+        160.56207275390625,
+        38.37060546875
+      ],
+      "detail_std": 0.045028895139694214,
+      "derived_normal_not_scan": true
+    }
+  },
+  "assets": [
+    {
+      "file": "rice-seedling-near.glb",
+      "sha256": "73e644740f0050b008268b27f8b2978b9cd00af8dee9709ac017d0940b0eb0ac",
+      "size_bytes": 80880,
+      "triangles": 1006,
+      "bounds_m": [
+        [
+          -0.09893974661827087,
+          0.0,
+          -0.004382422659546137
+        ],
+        [
+          0.09667936712503433,
+          0.13538628816604614,
+          0.03833822160959244
+        ]
+      ],
+      "primitives": 2,
+      "stage": "seedling",
+      "lod": "near",
+      "grains_per_panicle": {},
+      "omitted_root_cutaway": 15
+    },
+    {
+      "file": "rice-seedling-mid.glb",
+      "sha256": "14d142f0b1970ea21980f8a55c2377940a14a54df1b3110fa6cf4235067b6d29",
+      "size_bytes": 54768,
+      "triangles": 356,
+      "bounds_m": [
+        [
+          -0.1010744571685791,
+          0.0,
+          -0.004114935174584389
+        ],
+        [
+          0.0981479361653328,
+          0.1315176635980606,
+          0.03939363360404968
+        ]
+      ],
+      "primitives": 2,
+      "stage": "seedling",
+      "lod": "mid",
+      "grains_per_panicle": {},
+      "omitted_root_cutaway": 15
+    },
+    {
+      "file": "rice-tillering-near.glb",
+      "sha256": "8e7890a9b798d29f5a35aeaf37e2a38a4b109f0c2e0b8a4277ef2d03b5a176ef",
+      "size_bytes": 420712,
+      "triangles": 9026,
+      "bounds_m": [
+        [
+          -0.22345630824565887,
+          0.0,
+          -0.21448303759098053
+        ],
+        [
+          0.24034428596496582,
+          0.34353306889533997,
+          0.2481895089149475
+        ]
+      ],
+      "primitives": 2,
+      "stage": "tillering",
+      "lod": "near",
+      "grains_per_panicle": {},
+      "omitted_root_cutaway": 30
+    },
+    {
+      "file": "rice-tillering-mid.glb",
+      "sha256": "f4497729004ff9fd8f4b029a5dbb843b96d3f6330f48316ef17f81ab4b723a63",
+      "size_bytes": 187096,
+      "triangles": 3188,
+      "bounds_m": [
+        [
+          -0.22204723954200745,
+          0.0,
+          -0.21312519907951355
+        ],
+        [
+          0.2402469366788864,
+          0.337057888507843,
+          0.24949243664741516
+        ]
+      ],
+      "primitives": 2,
+      "stage": "tillering",
+      "lod": "mid",
+      "grains_per_panicle": {},
+      "omitted_root_cutaway": 30
+    },
+    {
+      "file": "rice-heading-near.glb",
+      "sha256": "2dbe40c63090330a4797997b1267cebaff277a2c900006cd0ef6b6fedc861977",
+      "size_bytes": 2992948,
+      "triangles": 58230,
+      "bounds_m": [
+        [
+          -0.42292097210884094,
+          0.0,
+          -0.42104455828666687
+        ],
+        [
+          0.33048564195632935,
+          0.9611541628837585,
+          0.41608041524887085
+        ]
+      ],
+      "primitives": 3,
+      "stage": "heading",
+      "lod": "near",
+      "grains_per_panicle": {
+        "Main culm": 113,
+        "Tiller 2": 110,
+        "Tiller 3": 120,
+        "Tiller 4": 117,
+        "Tiller 5": 132,
+        "Tiller 6": 133,
+        "Tiller 7": 122,
+        "Tiller 8": 99
+      },
+      "omitted_root_cutaway": 44
+    },
+    {
+      "file": "rice-heading-mid.glb",
+      "sha256": "0f26fc9a440f9296c899ce3dc8cf946053b88c0e0d7bacf4b247278c26e5f490",
+      "size_bytes": 1224496,
+      "triangles": 20190,
+      "bounds_m": [
+        [
+          -0.4202893376350403,
+          0.0,
+          -0.4187158942222595
+        ],
+        [
+          0.3296031355857849,
+          0.9608007669448853,
+          0.4126344323158264
+        ]
+      ],
+      "primitives": 3,
+      "stage": "heading",
+      "lod": "mid",
+      "grains_per_panicle": {
+        "Main culm": 113,
+        "Tiller 2": 110,
+        "Tiller 3": 120,
+        "Tiller 4": 117,
+        "Tiller 5": 132,
+        "Tiller 6": 133,
+        "Tiller 7": 122,
+        "Tiller 8": 99
+      },
+      "omitted_root_cutaway": 44
+    },
+    {
+      "file": "rice-maturity-near.glb",
+      "sha256": "653d56eda9a1a9bd06b15d3eb88bdf2759f8b9bbc65f4c05accc3ab345b00c5f",
+      "size_bytes": 3154240,
+      "triangles": 61826,
+      "bounds_m": [
+        [
+          -0.41999340057373047,
+          0.0,
+          -0.4142851233482361
+        ],
+        [
+          0.33313170075416565,
+          0.9700000286102295,
+          0.3992300033569336
+        ]
+      ],
+      "primitives": 3,
+      "stage": "maturity",
+      "lod": "near",
+      "grains_per_panicle": {
+        "Main culm": 113,
+        "Tiller 2": 110,
+        "Tiller 3": 133,
+        "Tiller 4": 125,
+        "Tiller 5": 131,
+        "Tiller 6": 124,
+        "Tiller 7": 137,
+        "Tiller 8": 107
+      },
+      "omitted_root_cutaway": 44
+    },
+    {
+      "file": "rice-maturity-mid.glb",
+      "sha256": "6d41fc4414ec8a6d90a39119544be0b70b3336859ef3eeaaedd0904b4095d6cc",
+      "size_bytes": 1306000,
+      "triangles": 21944,
+      "bounds_m": [
+        [
+          -0.4186643362045288,
+          0.0,
+          -0.4142851233482361
+        ],
+        [
+          0.3319210112094879,
+          0.9700563549995422,
+          0.39340487122535706
+        ]
+      ],
+      "primitives": 3,
+      "stage": "maturity",
+      "lod": "mid",
+      "grains_per_panicle": {
+        "Main culm": 113,
+        "Tiller 2": 110,
+        "Tiller 3": 133,
+        "Tiller 4": 125,
+        "Tiller 5": 131,
+        "Tiller 6": 124,
+        "Tiller 7": 137,
+        "Tiller 8": 107
+      },
+      "omitted_root_cutaway": 44
+    },
+    {
+      "file": "rice-seedling-far.glb",
+      "stage": "seedling",
+      "lod": "far",
+      "sha256": "25a8e5918f88129afb66c291341cf3f096478ee0c0fdb0ac28a91375dc7bdf1f",
+      "size_bytes": 73032,
+      "triangles": 6,
+      "primitives": 1,
+      "capture": "actual unlit source projection; distant-only alpha impostor",
+      "frame_m": 0.2216250324249268,
+      "height_m": 0.13538628816604614,
+      "alpha_metrics": [
+        {
+          "angle": 0,
+          "alpha_gt_32": 0.021965874565972224,
+          "alpha_gt_89": 0.019877115885416668
+        },
+        {
+          "angle": 60,
+          "alpha_gt_32": 0.021457248263888888,
+          "alpha_gt_89": 0.01763916015625
+        },
+        {
+          "angle": 120,
+          "alpha_gt_32": 0.02508544921875,
+          "alpha_gt_89": 0.021579318576388888
+        }
+      ]
+    },
+    {
+      "file": "rice-tillering-far.glb",
+      "stage": "tillering",
+      "lod": "far",
+      "sha256": "8d419ba851e63b9c72c67da454b26af11b8982d3fc04b0a797f84db52a9151b4",
+      "size_bytes": 185720,
+      "triangles": 6,
+      "primitives": 1,
+      "capture": "actual unlit source projection; distant-only alpha impostor",
+      "frame_m": 0.5559444999694825,
+      "height_m": 0.34353306889533997,
+      "alpha_metrics": [
+        {
+          "angle": 0,
+          "alpha_gt_32": 0.07695176866319445,
+          "alpha_gt_89": 0.06464301215277778
+        },
+        {
+          "angle": 60,
+          "alpha_gt_32": 0.08998616536458333,
+          "alpha_gt_89": 0.0727199978298611
+        },
+        {
+          "angle": 120,
+          "alpha_gt_32": 0.09000651041666667,
+          "alpha_gt_89": 0.0746188693576389
+        }
+      ]
+    },
+    {
+      "file": "rice-heading-far.glb",
+      "stage": "heading",
+      "lod": "far",
+      "sha256": "fdb92e4c4d7ad6bb648492c1d65aa16ab8e303f33d5ec2f8f448f53529073f35",
+      "size_bytes": 265548,
+      "triangles": 6,
+      "primitives": 1,
+      "capture": "actual unlit source projection; distant-only alpha impostor",
+      "frame_m": 1.0764926624298097,
+      "height_m": 0.9611541628837585,
+      "alpha_metrics": [
+        {
+          "angle": 0,
+          "alpha_gt_32": 0.11619737413194445,
+          "alpha_gt_89": 0.08776177300347222
+        },
+        {
+          "angle": 60,
+          "alpha_gt_32": 0.11393229166666667,
+          "alpha_gt_89": 0.0848659939236111
+        },
+        {
+          "angle": 120,
+          "alpha_gt_32": 0.12339952256944445,
+          "alpha_gt_89": 0.09294297960069445
+        }
+      ]
+    },
+    {
+      "file": "rice-maturity-far.glb",
+      "stage": "maturity",
+      "lod": "far",
+      "sha256": "9cfaf199dbe81fcfbaf1f709de5060451b9dd62c18b7d281d31b051235bbbf2c",
+      "size_bytes": 271268,
+      "triangles": 6,
+      "primitives": 1,
+      "capture": "actual unlit source projection; distant-only alpha impostor",
+      "frame_m": 1.086400032043457,
+      "height_m": 0.9700000286102295,
+      "alpha_metrics": [
+        {
+          "angle": 0,
+          "alpha_gt_32": 0.11765543619791667,
+          "alpha_gt_89": 0.09009467230902778
+        },
+        {
+          "angle": 60,
+          "alpha_gt_32": 0.1194118923611111,
+          "alpha_gt_89": 0.09061686197916667
+        },
+        {
+          "angle": 120,
+          "alpha_gt_32": 0.1263970269097222,
+          "alpha_gt_89": 0.09625922309027778
+        }
+      ]
+    },
+    {
+      "file": "rice-seedling-medium.glb",
+      "stage": "seedling",
+      "lod": "medium",
+      "sha256": "ea019b964326f3268f6aa641ba7f4d20158aef26d7e53a67731e5c3d7f65fcd3",
+      "size_bytes": 30480,
+      "source_sha256": "14d142f0b1970ea21980f8a55c2377940a14a54df1b3110fa6cf4235067b6d29",
+      "triangles": 231,
+      "source_triangles": 356,
+      "retains_vertex_color_uv_normal": true,
+      "source_grain_count_reference_only": {},
+      "visual_gate": "unreviewed until actual render"
+    },
+    {
+      "file": "rice-tillering-medium.glb",
+      "stage": "tillering",
+      "lod": "medium",
+      "sha256": "8092f3c6aa00fe08c93332751c0e318a28e386a44ea0e3aea18e8eb420e138e7",
+      "size_bytes": 114452,
+      "source_sha256": "f4497729004ff9fd8f4b029a5dbb843b96d3f6330f48316ef17f81ab4b723a63",
+      "triangles": 2072,
+      "source_triangles": 3188,
+      "retains_vertex_color_uv_normal": true,
+      "source_grain_count_reference_only": {},
+      "visual_gate": "unreviewed until actual render"
+    },
+    {
+      "file": "rice-heading-medium.glb",
+      "stage": "heading",
+      "lod": "medium",
+      "sha256": "76f86e4a093ba0a254202c8334119400230e22912ecf730800696bb1a9a99d04",
+      "size_bytes": 779784,
+      "source_sha256": "0f26fc9a440f9296c899ce3dc8cf946053b88c0e0d7bacf4b247278c26e5f490",
+      "triangles": 7672,
+      "source_triangles": 20190,
+      "retains_vertex_color_uv_normal": true,
+      "source_grain_count_reference_only": {
+        "Main culm": 113,
+        "Tiller 2": 110,
+        "Tiller 3": 120,
+        "Tiller 4": 117,
+        "Tiller 5": 132,
+        "Tiller 6": 133,
+        "Tiller 7": 122,
+        "Tiller 8": 99
+      },
+      "visual_gate": "unreviewed until actual render"
+    },
+    {
+      "file": "rice-maturity-medium.glb",
+      "stage": "maturity",
+      "lod": "medium",
+      "sha256": "51999b139dda9b175c81e50ea72d8694fdf93f5bb3549768421a75e67e1dae86",
+      "size_bytes": 819860,
+      "source_sha256": "6d41fc4414ec8a6d90a39119544be0b70b3336859ef3eeaaedd0904b4095d6cc",
+      "triangles": 8338,
+      "source_triangles": 21944,
+      "retains_vertex_color_uv_normal": true,
+      "source_grain_count_reference_only": {
+        "Main culm": 113,
+        "Tiller 2": 110,
+        "Tiller 3": 133,
+        "Tiller 4": 125,
+        "Tiller 5": 131,
+        "Tiller 6": 124,
+        "Tiller 7": 137,
+        "Tiller 8": 107
+      },
+      "visual_gate": "actual Blender 48-hill same-camera review; native Godot pending"
+    }
+  ],
+  "native_verified": false,
+  "actual_blender_review": [
+    "review/rice-mature-full.png",
+    "review/rice-panicle-macro.png",
+    "review/rice-48-hill-field.png",
+    "review/rice-48-hill-medium.png",
+    "review/rice-far-8m.png"
+  ]
+}
