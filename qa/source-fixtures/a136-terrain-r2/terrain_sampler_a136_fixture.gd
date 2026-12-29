@@ -31,11 +31,6 @@ func _ready()->void:
  out=OS.get_environment("ELY_A136_OUT");if out.is_empty():out="user://a136-sampler-fixture"
  DirAccess.make_dir_recursive_absolute(out)
  await capture("a125-original-probe-on")
- var proof:=b.prepare([mat])
- var receipt:=FileAccess.open(out.path_join("packing-source-receipt.json"),FileAccess.WRITE)
- receipt.store_string(JSON.stringify(proof,"\t"));receipt.close()
- if proof.ok:
-  b.set_mode("packed");await capture("a136-packed-probe-on");b.set_mode("original");assert(b.restored())
  var original_mask:=probe.reflection_mask;probe.reflection_mask=0;await capture("a125-original-probe-mask-zero");probe.reflection_mask=original_mask
  var original_shader:=mat.shader;var original:=b.params(mat)
  mat.shader=load(B.A74_PATH)
@@ -45,6 +40,15 @@ func _ready()->void:
  mat.shader=original_shader
  for u in mat.shader.get_shader_uniform_list():
   if original.has(u.name) and original[u.name]!=null:mat.set_shader_parameter(u.name,original[u.name])
+ var proof:=b.prepare([mat])
+ var receipt:=FileAccess.open(out.path_join("packing-source-receipt.json"),FileAccess.WRITE)
+ receipt.store_string(JSON.stringify(proof,"\t"));receipt.close()
+ if proof.ok:
+  var gpu:=await b.prove_gpu(self);proof["gpu_texel_proof"]=gpu;proof.ok=gpu.ok
+  if gpu.ok:
+   b.set_mode("packed");await capture("a136-packed-probe-on")
+   probe.reflection_mask=0;await capture("a136-packed-probe-mask-zero");probe.reflection_mask=original_mask
+   b.set_mode("original");assert(b.restored())
  await capture("a125-original-restored")
  var f:=FileAccess.open(out.path_join("proof.json"),FileAccess.WRITE);f.store_string(JSON.stringify({"actual_native":true,"fixture_not_world":true,"actual_gpu":RenderingServer.get_video_adapter_name(),"renderer":RenderingServer.get_current_rendering_method(),"source_count":b.inspect(mat).count,"packing":proof,"shots":shots,"probe_mask_restored":probe.reflection_mask==original_mask},"\t"));f.close()
  print("A136_NATIVE_FIXTURE_CAPTURED ",shots," packing=",proof.ok);get_tree().quit(0 if proof.ok else 7)

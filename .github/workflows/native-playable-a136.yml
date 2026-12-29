@@ -659,13 +659,27 @@ jobs:
             units=$(grep -E "GL_MAX_TEXTURE_IMAGE_UNITS[[:space:]]*=" "$out/tiny/glxinfo.txt" | grep -Eo "[0-9]+$" | sort -n | head -1)
             if [ -z "$units" ] || [ "$units" -lt 32 ]; then printf "Insufficient or unverified texture units: %s\n" "$units" > "$out/tiny/device.txt"; exit 8; fi
             printf "GL_MAX_TEXTURE_IMAGE_UNITS=%s\n" "$units" | tee "$out/tiny/device.txt"
-            ELY_A136_OUT="$out/tiny" timeout 120 "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1024x576 res://terrain_sampler_a136_fixture.tscn 2>&1 | tee "$out/tiny/native.log"
+            ELY_A136_OUT="$out/tiny" timeout 240 "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1024x576 res://terrain_sampler_a136_fixture.tscn 2>&1 | tee "$out/tiny/native.log"
           ' || tiny_rc=$?
           printf "exit=%s\n" "${tiny_rc:-0}" > "$out/tiny/EXIT.txt"
           tiny_ok=false
           if [ "${tiny_rc:-0}" -eq 0 ] && grep -Fq 'A136_NATIVE_FIXTURE_CAPTURED' "$out/tiny/native.log" && ! grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/tiny/native.log"; then
+            python -c 'import json,sys; p=json.load(open(sys.argv[1])); assert p["packing"]["ok"] is True and p["packing"]["gpu_texel_proof"]["all_mips_texel_exact"] is True' "$out/tiny/proof.json"
+            python - "$out/tiny" <<'PY2'
+          import json,pathlib,sys
+          from PIL import Image,ImageChops,ImageStat
+          p=pathlib.Path(sys.argv[1])
+          pairs={"probe_on":("a125-original-probe-on","a136-packed-probe-on"),"probe_mask_zero":("a125-original-probe-mask-zero","a136-packed-probe-mask-zero"),"restored":("a125-original-probe-on","a125-original-restored")}
+          rows={}
+          for tag,(a,b) in pairs.items():
+              original=Image.open(p/(a+".png")).convert("RGB");candidate=Image.open(p/(b+".png")).convert("RGB")
+              assert original.size==candidate.size
+              diff=ImageChops.difference(original,candidate)
+              rows[tag]={"size":list(original.size),"absolute_rgb_mean":ImageStat.Stat(diff).mean,"absolute_rgb_max":[x[1] for x in diff.getextrema()],"pixel_diff_bounds":diff.getbbox()}
+          (p/"actual-screenshot-pixel-diffs.json").write_text(json.dumps(rows,indent=2)+"\n")
+          PY2
             tiny_ok=true
-            printf 'PASS: actual isolated native terrain fixture only; not FarmLife\n' > "$out/tiny/STATUS.txt"
+            printf 'PASS: actual isolated native terrain all-mip parity fixture only; not FarmLife\n' > "$out/tiny/STATUS.txt"
           else
             printf 'REJECTED: tiny native fixture; partial captures are diagnostic only\n' > "$out/tiny/STATUS.txt"
           fi
@@ -684,7 +698,8 @@ jobs:
           printf "exit=%s\n" "${estate_rc:-0}" > "$out/estate/EXIT.txt"
           estate_ok=false
           if [ "${estate_rc:-0}" -eq 0 ] && grep -Fq 'A136_ACTUAL_DIAGNOSTIC_CAPTURED' "$out/estate/native.log" && ! grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/estate/native.log"; then
-            estate_ok=true;printf 'PASS: actual FarmLife native diagnostic\n' > "$out/estate/STATUS.txt"
+            python -c 'import json,sys; p=json.load(open(sys.argv[1])); assert p["packing"]["ok"] is True and p["packing"]["gpu_texel_proof"]["all_mips_texel_exact"] is True' "$out/estate/proof.json"
+            estate_ok=true;printf 'PASS: actual FarmLife native all-mip parity diagnostic\n' > "$out/estate/STATUS.txt"
           else
             printf 'REJECTED: estate diagnostic; partial captures are diagnostic only\n' > "$out/estate/STATUS.txt"
           fi
@@ -694,6 +709,107 @@ jobs:
         with:
           name: ElyFarm-A136-Optional-Actual-Terrain-Diagnostic
           path: ${{ runner.temp }}/a136-terrain-diagnostic/
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Optional actual sky A134 diagnostic (independent tiny fixture)
+        if: always()
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          stage="$RUNNER_TEMP/a136-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          fixture=qa/source-fixtures/a136-sky-a134
+          out="$RUNNER_TEMP/a136-sky-a134"
+          mkdir -p "$out/tiny" "$out/estate"
+          tiny_owned=false
+          estate_owned=false
+          cleanup_sky() {
+            rc=$?
+            if [ "$tiny_owned" = true ]; then rm -f "$stage"/sky_a134_tiny_qa.{gd,gd.uid,tscn,tscn.uid} "$stage"/sky_a134_ab_probe.{gd,gd.uid} "$stage"/climate_sky_a134_photo_display_candidate.{gdshader,gdshader.uid}; fi
+            if [ "$estate_owned" = true ]; then rm -f "$stage"/estate_a134_sky_ab_qa.{gd,gd.uid,tscn,tscn.uid}; fi
+            printf "exit=%s\n" "$rc" > "$out/EXIT.txt"
+            exit "$rc"
+          }
+          trap cleanup_sky EXIT
+          skip_all() {
+            printf 'SKIPPED: %s\n' "$1" | tee "$out/tiny/STATUS.txt" "$out/estate/STATUS.txt"
+            printf 'skipped=true\n' > "$out/tiny/EXIT.txt"
+            printf 'skipped=true\n' > "$out/estate/EXIT.txt"
+          }
+          if ! command -v "$godot" >/dev/null || ! command -v xvfb-run >/dev/null; then
+            skip_all "Godot or Xvfb unavailable"; exit 0
+          fi
+          if ! test -s "$stage/project.godot" || ! test -s "$stage/a136-runtime-manifest.json" || ! test -d "$stage/.godot/imported"; then
+            skip_all "Complete staged project/imports unavailable"; exit 0
+          fi
+          if ! grep -Fxq 'PASS verify_policy' "$RUNNER_TEMP/a112-failure-diagnostics/checkpoints.txt" || ! grep -Fq 'A136_LEAN_RESOURCES_OK 815' "$RUNNER_TEMP/a112-assets.txt"; then
+            skip_all "Mandatory stage import policy/resource gates did not pass"; exit 0
+          fi
+          if ! python - "$stage" "$fixture" > "$out/tiny/dependency-check.log" 2>&1 <<'PY2'
+          import hashlib,json,pathlib,re,sys
+          stage,fixture=map(pathlib.Path,sys.argv[1:])
+          m=json.loads((stage/"a136-runtime-manifest.json").read_text())
+          assert len(m["assets"])==815 and m["startup"]=="menu_integrated_a124_farm_life_review.tscn"
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          original="climate_sky_a121r2_photo_candidate.gdshader"
+          candidate="climate_sky_a134_photo_display_candidate.gdshader"
+          assert original in m["shaders"] and sha(stage/original)=="3e31234660d948271526e01f79a9eec137bf0d7d14b8ec8907728e6f29e99e1f"
+          assert sha(fixture/candidate)=="06f51e614277f90625153b26729bf1b381a1265a799463b26215fb4a608a8af0" and not (stage/candidate).exists()
+          for name in ("sky_a134_tiny_qa.gd","sky_a134_tiny_qa.tscn","sky_a134_ab_probe.gd","quantify_ab.py"):
+              assert (fixture/name).is_file() and not (stage/name).exists(),name
+          for name in ("assets/generated/world/sky.hdr","assets/generated/lighting/overcast_soil.hdr","assets/generated/sky-a121r2/qwantani_noon_diffuse_repaired.hdr","assets/generated/sky-a121r2/kloofendal_48d_partly_cloudy_puresky.hdr"):
+              f=stage/name;assert name in m["assets"] and f.is_file(),name
+              imp=pathlib.Path(str(f)+".import");assert imp.is_file(),str(imp)
+              paths=re.findall(r'(?m)^path(?:\.[^=]+)?="res://([^"]+)"$',imp.read_text())
+              assert paths and all((stage/x).is_file() and (stage/x).stat().st_size>0 for x in paths),name
+          print("A136_SKY_A134_TINY_ACTUAL_DEPENDENCIES_READY 4")
+          PY2
+          then
+            skip_all "Exact tiny sky shader or four imported HDR dependencies unavailable"; exit 0
+          fi
+          if ! python -c 'import numpy,PIL' >/dev/null 2>&1; then python -m pip install numpy Pillow; fi
+          export XDG_DATA_HOME="$RUNNER_TEMP/a136-sky-tiny-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a136-sky-tiny-config"
+          tiny_owned=true
+          cp "$fixture"/sky_a134_tiny_qa.{gd,tscn} "$fixture/sky_a134_ab_probe.gd" "$fixture/climate_sky_a134_photo_display_candidate.gdshader" "$stage/"
+          "$godot" --headless --path "$stage" --editor --import --quit > "$out/tiny/import.log" 2>&1
+          LIBGL_ALWAYS_SOFTWARE=1 ELY_A134_OUT="$out/tiny" timeout 180 xvfb-run -a -s '-screen 0 1280x720x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x720 res://sky_a134_tiny_qa.tscn 2>&1 | tee "$out/tiny/native.log" || tiny_rc=$?
+          printf "exit=%s\n" "${tiny_rc:-0}" > "$out/tiny/EXIT.txt"
+          tiny_ok=false
+          if [ "${tiny_rc:-0}" -eq 0 ] && grep -Fq 'A134_TINY_NATIVE_AB_CAPTURED 4' "$out/tiny/native.log" && ! grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/tiny/native.log"; then
+            if python "$fixture/quantify_ab.py" "$out/tiny" > "$out/tiny/metrics.log" 2>&1 && python -c 'import json,sys; p=json.load(open(sys.argv[1])); assert p["actual_world"] is False and p["synthetic_uniforms"] is True and len(p["rows"])==4' "$out/tiny/proof.json"; then
+              tiny_ok=true;printf 'CAPTURED: actual tiny native raster, synthetic uniforms; visual quality not yet accepted\n' > "$out/tiny/STATUS.txt"
+            fi
+          fi
+          if [ "$tiny_ok" != true ]; then printf 'REJECTED: tiny native sky A/B; partial captures are diagnostic only\n' > "$out/tiny/STATUS.txt"; fi
+          if [ "$tiny_ok" != true ] || ! grep -Fq 'A136_FARM_IMPORT_ATTESTATION_PASS 5' "$RUNNER_TEMP/a136-farm-import.txt" || ! grep -Fq 'A136_FARMLIFE_DEFAULT_HEADLESS_NEW_CONTINUE_PASS' "$RUNNER_TEMP/a55-default-route.txt" || ! grep -Fq 'A124_FARM_LIFE_ACTUAL_MENU_NEW_CONTINUE_PASS' "$RUNNER_TEMP/a136-joint.txt" || ! grep -Fq 'A124_S14_ACTUAL_FARM_KITCHEN_MENU_NEW_CONTINUE_SALE_PASS' "$RUNNER_TEMP/a136-s14.txt"; then
+            printf 'SKIPPED: independent sky or FarmLife mandatory gates unavailable; no estate evidence\n' > "$out/estate/STATUS.txt"
+            printf 'skipped=true\n' > "$out/estate/EXIT.txt"
+            test "$tiny_ok" = true; exit 0
+          fi
+          export XDG_DATA_HOME="$RUNNER_TEMP/a136-sky-estate-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a136-sky-estate-config"
+          test ! -e "$stage/estate_a134_sky_ab_qa.gd" && test ! -e "$stage/estate_a134_sky_ab_qa.tscn"
+          estate_owned=true
+          cp "$fixture"/estate_a134_sky_ab_qa.{gd,tscn} "$stage/"
+          "$godot" --headless --path "$stage" --editor --import --quit > "$out/estate/import.log" 2>&1
+          LIBGL_ALWAYS_SOFTWARE=1 ELY_A134_OUT="$out/estate" timeout 420 xvfb-run -a -s '-screen 0 1280x720x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x720 res://estate_a134_sky_ab_qa.tscn 2>&1 | tee "$out/estate/native.log" || estate_rc=$?
+          printf "exit=%s\n" "${estate_rc:-0}" > "$out/estate/EXIT.txt"
+          estate_ok=false
+          if [ "${estate_rc:-0}" -eq 0 ] && grep -Fq 'A134_ACTUAL_WORLD_SKY_AB_CAPTURED 4' "$out/estate/native.log" && ! grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/estate/native.log"; then
+            if python "$fixture/quantify_ab.py" "$out/estate" > "$out/estate/metrics.log" 2>&1 && python -c 'import json,sys; p=json.load(open(sys.argv[1])); assert p["actual_world"] is True and p["qa_only"] is True and p["sky_shader_restored"] is True and p["facade_preserved"] is True and p["lamps_preserved"]==45 and len(p["rows"])==4' "$out/estate/proof.json"; then
+              estate_ok=true;printf 'CAPTURED: actual FarmLife sky A/B; visual quality not yet accepted\n' > "$out/estate/STATUS.txt"
+            fi
+          fi
+          if [ "$estate_ok" != true ]; then printf 'REJECTED: estate sky A/B; partial captures are diagnostic only\n' > "$out/estate/STATUS.txt"; fi
+          # Remove temporary QA only; source and export packages were never changed.
+          test "$tiny_ok" = true && test "$estate_ok" = true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ElyFarm-A136-Optional-Actual-Sky-A134-Diagnostic
+          path: ${{ runner.temp }}/a136-sky-a134/
           if-no-files-found: ignore
           retention-days: 7
       - name: Optional actual rendered aerial map after exports
