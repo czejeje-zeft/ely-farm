@@ -1,0 +1,8 @@
+{
+  "source": "actual R4 CI terrain/tiny/proof.json",
+  "renderer": "gl_compatibility",
+  "gpu": "llvmpipe (LLVM 22.1.2, 256 bits)",
+  "source_file_sha256": "dde17dac162d14400e7a1998e9b733f3a72dbcdd152e4b5bbb4745ac4eb0f11d",
+  "source_section": "packing.evidence[0].actual",
+  "not_world_proof": true
+}

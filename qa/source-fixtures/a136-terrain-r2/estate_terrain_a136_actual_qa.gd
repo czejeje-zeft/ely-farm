@@ -51,8 +51,8 @@ func run136()->void:
  assert(probe!=null)
  var mask:=probe.reflection_mask;var probe_pose:=probe.global_transform
  var ray_proof:Array=[]
- for norm in [Vector2(.39,.83),Vector2(.55,.79),Vector2(.78,.83),Vector2(.01,.857)]:
-  var screen:=norm*Vector2(get_viewport().size);var origin:=cam.project_ray_origin(screen);var d:=cam.project_ray_normal(screen);var at:=origin+d*((.04-origin.y)/d.y);ray_proof.append({"normalized_screen":str(norm),"world_on_relief_plane":str(at),"plan":str(Vector2(at.x+200.,at.z+125.)),"inside_source_tile":Rect2(108.,16.,38.,50.).has_point(Vector2(at.x+200.,at.z+125.))})
+ for norm:Vector2 in [Vector2(.39,.83),Vector2(.55,.79),Vector2(.78,.83),Vector2(.01,.857)]:
+  var screen:Vector2=norm*Vector2(get_viewport().size);var origin:Vector3=cam.project_ray_origin(screen);var d:Vector3=cam.project_ray_normal(screen);var at:Vector3=origin+d*((.04-origin.y)/d.y);ray_proof.append({"normalized_screen":str(norm),"world_on_relief_plane":str(at),"plan":str(Vector2(at.x+200.,at.z+125.)),"inside_source_tile":Rect2(108.,16.,38.,50.).has_point(Vector2(at.x+200.,at.z+125.))})
  out136=OS.get_environment("ELY_A136_OUT");if out136.is_empty():out136=ProjectSettings.globalize_path("res://../qa/quality/M6/terrain-a136")
  DirAccess.make_dir_recursive_absolute(out136)
  await shot136("01-original-a125")
@@ -61,16 +61,21 @@ func run136()->void:
  var marker:=StandardMaterial3D.new();marker.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED;marker.albedo_color=Color(1.,0.,1.);tile.material_override=marker;await shot136("02-owner-magenta-diagnostic");tile.material_override=original_material
  probe.reflection_mask=0;await shot136("03-a125-probe-mask-zero");probe.reflection_mask=mask
  exact_a74(mats,old,true);await shot136("04-a74-original-probe-on");exact_a74(mats,old,false)
- var packed:=binder.prepare(mats)
- var pack_receipt:=FileAccess.open(out136.path_join("packing-source-receipt.json"),FileAccess.WRITE)
- pack_receipt.store_string(JSON.stringify(packed,"\t"));pack_receipt.close()
- if packed.ok:
-  var gpu:=await binder.prove_gpu(self);packed["gpu_texel_proof"]=gpu;packed.ok=gpu.ok
-  if gpu.ok:
-   binder.set_mode("packed");await shot136("05-packed-a125-probe-on")
-   probe.reflection_mask=0;await shot136("05b-packed-a125-probe-mask-zero");probe.reflection_mask=mask
-   binder.set_mode("original");assert(binder.restored())
+ var probe_only:bool="--probe-only" in OS.get_cmdline_user_args()
+ var packed:Dictionary={"ok":false,"skipped":true,"reason":"R4 packed probe-on remained invisible; original diagnostic only"}
+ if not probe_only:
+  packed=binder.prepare(mats)
+  var pack_receipt:=FileAccess.open(out136.path_join("packing-source-receipt.json"),FileAccess.WRITE)
+  pack_receipt.store_string(JSON.stringify(packed,"\t"));pack_receipt.close()
+  if packed.ok:
+   var gpu:=await binder.prove_gpu(self);packed["gpu_texel_proof"]=gpu;packed.ok=gpu.ok
+   if gpu.ok:
+    binder.set_mode("packed");await shot136("05-packed-a125-probe-on")
+    probe.reflection_mask=0;await shot136("05b-packed-a125-probe-mask-zero");probe.reflection_mask=mask
+    binder.set_mode("original");assert(binder.restored())
  await shot136("06-original-restored")
  assert(tile.mesh==geom_before and tile.global_transform.is_equal_approx(pose) and tile.material_override==original_material and probe.reflection_mask==mask and probe.global_transform.is_equal_approx(probe_pose) and home.house.facade_a55_proof().all_wall_surfaces_exact_material and lights_a55.fixture_count==45)
  var f:=FileAccess.open(out136.path_join("proof.json"),FileAccess.WRITE);f.store_string(JSON.stringify({"actual_native":true,"source_tile":str(tile.get_path()),"source_tile_bounds":str(tile.global_transform*tile.get_aabb()),"source_materials":owner_proof,"ray_attribution":ray_proof,"actual_probe":str(probe.get_path()),"probe_mask_restored":true,"exact_geometry_restored":true,"facade_preserved":true,"gpu":RenderingServer.get_video_adapter_name(),"renderer":RenderingServer.get_current_rendering_method(),"packing":packed,"shots":shots136},"\t"));f.close()
+ if probe_only:
+  print("A136_ACTUAL_PROBE_DIAGNOSTIC_CAPTURED ",shots136.size()," packed_visual_not_accepted");get_tree().quit(0);return
  print("A136_ACTUAL_DIAGNOSTIC_CAPTURED ",shots136.size()," packing=",packed.ok);get_tree().quit(0 if packed.ok else 7)

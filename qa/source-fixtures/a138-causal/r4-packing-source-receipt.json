@@ -1,0 +1,440 @@
+{
+	"evidence": [
+		{
+			"actual": {
+				"count": 27,
+				"path": "res://estate_a125r2_lawn_pbr_candidate.gdshader",
+				"sha256": "f4e3780f22b81b6ebdc594d93af21d516f31a2150539bb278f26611297ddbcc7",
+				"textures": [
+					{
+						"image": {
+							"bytes": 1747672,
+							"format": 17,
+							"mips": 11,
+							"path": "res://assets/generated/world/ground-real.jpg",
+							"sha256": "4b1dd9e7c153129a619a8c9c769fb6c2ad81690d06a26d273b06dd9f952973ea",
+							"size": "(2048, 1280)"
+						},
+						"name": "ground_macro",
+						"qualifiers": "filter_linear_mipmap,source_color"
+					},
+					{
+						"image": {
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/pasture-a22/Grass001-color.jpg",
+							"sha256": "f199d501d5fb7db50c602dfbe3c88b1a86a6382ba749da36f3ddec46f94af600",
+							"size": "(1024, 1024)"
+						},
+						"name": "grass_detail",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+					},
+					{
+						"image": {
+							"bytes": 1398128,
+							"format": 21,
+							"mips": 10,
+							"path": "res://assets/generated/pasture-a22/Grass001-normalgl.jpg",
+							"sha256": "cf258aae7c38e9605a7e4742b9a2599045fb16793948d73a9fb09051209ede1b",
+							"size": "(1024, 1024)"
+						},
+						"name": "grass_normal",
+						"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/pasture-a22/Grass001-ambientocclusion.jpg",
+							"sha256": "d64299e30b753d7de029c483793ccea4d16961edddf14d1e9c9a7b0f9ce48ce1",
+							"size": "(1024, 1024)"
+						},
+						"name": "grass_ao",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/pasture-a22/Grass001-roughness.jpg",
+							"sha256": "dd9ade11b0bcd7d73f7e5149fc26197c5a9ebda5bdf128802b15c34d890a9838",
+							"size": "(1024, 1024)"
+						},
+						"name": "grass_rough",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 2796216,
+							"format": 17,
+							"mips": 11,
+							"path": "res://assets/generated/ground-a58/gravel_road/diffuse.jpg",
+							"sha256": "3dcc8ce6302eaf04be4b94a4a92ce41eeda9df5fa3795cd672a7afa91f6be8e5",
+							"size": "(2048, 2048)"
+						},
+						"name": "road_color",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+					},
+					{
+						"image": {
+							"bytes": 2796216,
+							"format": 17,
+							"mips": 11,
+							"path": "res://assets/generated/ground-a58/gravel_road/normal.jpg",
+							"sha256": "0e132afced4f815252fc5696ae796de9ee3e7cb2f0a9e708e9ff67e2ba896983",
+							"size": "(2048, 2048)"
+						},
+						"name": "road_normal",
+						"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 2796216,
+							"format": 17,
+							"mips": 11,
+							"path": "res://assets/generated/ground-a58/gravel_road/roughness.jpg",
+							"sha256": "bee576c708357263148dd297bbe4ebc0fbd48eddda78bf32f6137563567d2b85",
+							"size": "(2048, 2048)"
+						},
+						"name": "road_rough",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 2796216,
+							"format": 17,
+							"mips": 11,
+							"path": "res://assets/generated/ground-a58/gravel_road/ao.jpg",
+							"sha256": "efc8d4eb1f57ea3158023c66e5e2cfc7bf330a1ccd2d43c23a5613391ceea7fa",
+							"size": "(2048, 2048)"
+						},
+						"name": "road_ao",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 4194304,
+							"format": 0,
+							"mips": 0,
+							"path": "res://assets/generated/ground-a58/gravel_road/displacement.jpg",
+							"sha256": "f6b76e85b32c7da6cd46645ddd1e73a095e3403581ba2123e3da4793bec5ce6d",
+							"size": "(2048, 2048)"
+						},
+						"name": "road_height",
+						"qualifiers": "filter_linear_mipmap,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/terrain-scans/mud_forest/diffuse.jpg",
+							"sha256": "c75cfbb6e9f8cc151135e64534037baf1aaf63dc59e3a7b9cefd6a03283a66ff",
+							"size": "(1024, 1024)"
+						},
+						"name": "earth_detail",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+					},
+					{
+						"image": {
+							"bytes": 1398128,
+							"format": 21,
+							"mips": 10,
+							"path": "res://assets/generated/terrain-scans/mud_forest/nor_gl.jpg",
+							"sha256": "b336ab8e93b64610bee1c2097d713c71c01affd576a12cc4c7e3cb076e0bae36",
+							"size": "(1024, 1024)"
+						},
+						"name": "earth_normal",
+						"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/terrain-scans/mud_forest/rough.jpg",
+							"sha256": "80cf8f4d41f57d1d0fbf91f04bc64ce4ea7459d065c0dd2f027e0983c4524d40",
+							"size": "(1024, 1024)"
+						},
+						"name": "earth_rough",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/terrain-scans/sparse_grass/diffuse.jpg",
+							"sha256": "999c4c7e39a22fc7e97da32d6055eda70f05796c30151328179dbdf6ad9bd5c7",
+							"size": "(1024, 1024)"
+						},
+						"name": "sparse_detail",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+					},
+					{
+						"image": {
+							"bytes": 1398128,
+							"format": 21,
+							"mips": 10,
+							"path": "res://assets/generated/terrain-scans/sparse_grass/nor_gl.jpg",
+							"sha256": "dcfdf20e34698091213237fc9a2350d8187d0dff8b5176322a39695ecd55e82f",
+							"size": "(1024, 1024)"
+						},
+						"name": "sparse_normal",
+						"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/terrain-scans/leafy_grass/diffuse.jpg",
+							"sha256": "ed9088691abd07d2684640a0958273ed35bd0f46f6321370a23e265f0a69567f",
+							"size": "(1024, 1024)"
+						},
+						"name": "leafy_detail",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+					},
+					{
+						"image": {
+							"bytes": 1067536,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/world/canopy-shade.png",
+							"sha256": "79c79463052485b6e67b8c6f1d3989120ec3d08b12a933498304a41a656945f2",
+							"size": "(1600, 1000)"
+						},
+						"name": "shade_map",
+						"qualifiers": "filter_linear_mipmap"
+					},
+					{
+						"image": {
+							"bytes": 1067536,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/world/bed-material-mask.png",
+							"sha256": "4a608eb52281e8fb549976a2afd620843ceed462d5845e9bd87bacb56178393c",
+							"size": "(1600, 1000)"
+						},
+						"name": "bed_mask",
+						"qualifiers": "filter_linear_mipmap"
+					},
+					{
+						"image": {
+							"bytes": 1067536,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/ground-a54/cultivated-mask.png",
+							"sha256": "dc7f313b91d3fd6f51a550bec4f1e3d5dfefe4eef9017cbef5d3e3eeccad0300",
+							"size": "(1600, 1000)"
+						},
+						"name": "cultivated_mask",
+						"qualifiers": "filter_linear_mipmap"
+					},
+					{
+						"image": {
+							"bytes": 1067536,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/world/ground-contact.png",
+							"sha256": "1727607eec17fd9538e30d0e35c6a02c33e43d02ebd22db98dc7e7707c99040b",
+							"size": "(1600, 1000)"
+						},
+						"name": "contact_map",
+						"qualifiers": "filter_linear_mipmap"
+					},
+					{
+						"image": {
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/courtyard-ground/Ground037/diffuse.jpg",
+							"sha256": "665851d79fd4c5c9f3ef89a226784184ab7a92fd069d367ffa121734bf68fcb1",
+							"size": "(1024, 1024)"
+						},
+						"name": "moss_detail",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+					},
+					{
+						"image": {
+							"bytes": 1398128,
+							"format": 21,
+							"mips": 10,
+							"path": "res://assets/generated/courtyard-ground/Ground037/nor_gl.jpg",
+							"sha256": "d257ea85d978a5f6f4703e98a636ba11fe43150adcafa10b60a07c3e208f4a37",
+							"size": "(1024, 1024)"
+						},
+						"name": "moss_normal",
+						"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"path": "res://assets/generated/courtyard-ground/Ground037/rough.jpg",
+							"sha256": "c70dc14939c956fc013320c135cd5fe5f7cc2572949d2ab34300f57aab1b947f",
+							"size": "(1024, 1024)"
+						},
+						"name": "moss_rough",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 1398101,
+							"format": 0,
+							"mips": 10,
+							"path": "res://assets/generated/pasture-a22/Grass001-displacement.jpg",
+							"sha256": "0f4da7be32e3b75486bfe5a902da0c9b2856be22713486efa7bfa91cf93cf21b",
+							"size": "(1024, 1024)"
+						},
+						"name": "grass_height",
+						"qualifiers": "filter_linear_mipmap,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 4194303,
+							"format": 4,
+							"mips": 10,
+							"path": "res://assets/generated/terrain-scans/mud_forest/displacement.jpg",
+							"sha256": "e4a53eb7db006470b8cc01887b2573ffe9f18854a92424927ba4887d6bff18a8",
+							"size": "(1024, 1024)"
+						},
+						"name": "earth_height",
+						"qualifiers": "filter_linear_mipmap,repeat_enable"
+					},
+					{
+						"image": {
+							"bytes": 204800,
+							"format": 3,
+							"mips": 0,
+							"path": "",
+							"sha256": "31245abb2a1e002282eb17712996ac3f0ff3af8909ec51590dffc50f84144b34",
+							"size": "(320, 320)"
+						},
+						"name": "lawn_coverage125",
+						"qualifiers": "filter_linear,repeat_disable"
+					},
+					{
+						"image": {
+							"bytes": 5592404,
+							"format": 5,
+							"mips": 10,
+							"path": "",
+							"sha256": "2329fbe2d8180e71fb62601fbec3cdec84831d90acc40ba4d1f1c5e042d3de20",
+							"size": "(1024, 1024)"
+						},
+						"name": "lawn_pbr125",
+						"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+					}
+				]
+			},
+			"candidate_sha256": "2d4558ae6630fc33d22f61852257a10c36c9d614b1dd4abbf978f288739c4849",
+			"groups": [
+				{
+					"array": "a136_layers_0",
+					"native_gpu_texel_proof_required": true,
+					"source_upload_bytes_exact": true,
+					"sources": [
+						{
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"name": "grass_detail",
+							"path": "res://assets/generated/pasture-a22/Grass001-color.jpg",
+							"sha256": "f199d501d5fb7db50c602dfbe3c88b1a86a6382ba749da36f3ddec46f94af600",
+							"size": "(1024, 1024)"
+						},
+						{
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"name": "earth_detail",
+							"path": "res://assets/generated/terrain-scans/mud_forest/diffuse.jpg",
+							"sha256": "c75cfbb6e9f8cc151135e64534037baf1aaf63dc59e3a7b9cefd6a03283a66ff",
+							"size": "(1024, 1024)"
+						},
+						{
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"name": "sparse_detail",
+							"path": "res://assets/generated/terrain-scans/sparse_grass/diffuse.jpg",
+							"sha256": "999c4c7e39a22fc7e97da32d6055eda70f05796c30151328179dbdf6ad9bd5c7",
+							"size": "(1024, 1024)"
+						},
+						{
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"name": "leafy_detail",
+							"path": "res://assets/generated/terrain-scans/leafy_grass/diffuse.jpg",
+							"sha256": "ed9088691abd07d2684640a0958273ed35bd0f46f6321370a23e265f0a69567f",
+							"size": "(1024, 1024)"
+						},
+						{
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"name": "moss_detail",
+							"path": "res://assets/generated/courtyard-ground/Ground037/diffuse.jpg",
+							"sha256": "665851d79fd4c5c9f3ef89a226784184ab7a92fd069d367ffa121734bf68fcb1",
+							"size": "(1024, 1024)"
+						}
+					]
+				},
+				{
+					"array": "a136_layers_1",
+					"native_gpu_texel_proof_required": true,
+					"source_upload_bytes_exact": true,
+					"sources": [
+						{
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"name": "grass_ao",
+							"path": "res://assets/generated/pasture-a22/Grass001-ambientocclusion.jpg",
+							"sha256": "d64299e30b753d7de029c483793ccea4d16961edddf14d1e9c9a7b0f9ce48ce1",
+							"size": "(1024, 1024)"
+						},
+						{
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"name": "grass_rough",
+							"path": "res://assets/generated/pasture-a22/Grass001-roughness.jpg",
+							"sha256": "dd9ade11b0bcd7d73f7e5149fc26197c5a9ebda5bdf128802b15c34d890a9838",
+							"size": "(1024, 1024)"
+						},
+						{
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"name": "earth_rough",
+							"path": "res://assets/generated/terrain-scans/mud_forest/rough.jpg",
+							"sha256": "80cf8f4d41f57d1d0fbf91f04bc64ce4ea7459d065c0dd2f027e0983c4524d40",
+							"size": "(1024, 1024)"
+						},
+						{
+							"bytes": 699064,
+							"format": 17,
+							"mips": 10,
+							"name": "moss_rough",
+							"path": "res://assets/generated/courtyard-ground/Ground037/rough.jpg",
+							"sha256": "c70dc14939c956fc013320c135cd5fe5f7cc2572949d2ab34300f57aab1b947f",
+							"size": "(1024, 1024)"
+						}
+					]
+				}
+			],
+			"packed_count": 20
+		}
+	],
+	"native_gpu_texel_proof_required": true,
+	"ok": true,
+	"owners": 1,
+	"unique_arrays": 2
+}

@@ -119,7 +119,6 @@ class Runner extends Node:
   assert(DisplayServer.get_name()!="headless" and "--s16-actual-native-map-qa" in OS.get_cmdline_user_args(),"Actual renderer only; not a headless pixel claim")
   assert(not FileAccess.file_exists(SAVE),"Fresh isolated QA APPDATA required")
   assert(ProjectSettings.get_setting("application/run/main_scene")=="res://menu_integrated_a124_farm_life_review.tscn")
-  assert(ProjectSettings.get_setting("application/run/main_scene")=="res://menu_integrated_a115_life_s7d_review.tscn")
   get_window().size=Vector2i(1280,720);await frames(3)
   GameState.resume_requested=false;GameState.quality=0;GameState.render_quality=0;GameState.adaptive_resolution=false
   get_tree().change_scene_to_file(WORLD);var w:=await world_ready()
