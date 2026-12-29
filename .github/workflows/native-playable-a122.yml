@@ -88,6 +88,9 @@ jobs:
           begin_gate a133_exact_staged_avatar_derivative
           python tools/a133_avatar_texture_dedup/apply_staged.py --source native --stage "$stage" --expected tools/a133_avatar_texture_dedup/expected-avatar-derivative.json --params tools/a133_avatar_texture_dedup/initial-texture-params.txt --receipt "$RUNNER_TEMP/a133-stage-proof.json" 2>&1 | tee "$gate_log"
           checkpoint
+          begin_gate a136_r4_farm_import_order_reset
+          python tools/a136-farm-import-order-reset.py --source native --stage "$stage" --overlay-manifest qa/source-fixtures/a130-farm-life/overlay-manifest.json --receipt "$RUNNER_TEMP/a136-r4-import-reset-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
           begin_gate lean_import1
           "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
           checkpoint
@@ -448,7 +451,7 @@ jobs:
           for kind in ("windows","android"):
               (pathlib.Path("candidate-build")/kind/"BUILD-PROVENANCE.json").write_text(json.dumps(stamp,indent=2)+"\n")
           PY
-          for f in a112-assets.txt a112-startup.txt a112-a106-regression-new.txt a112-a106-regression-resume.txt a112-lean-new.txt a112-lean-resume.txt a112-production-menu.txt a112-a105-regression-new.txt a112-a105-regression-resume.txt a112-mip-parity.txt a112-mip-strict.txt a112-crop-atlas-cpu.txt a112-weather-default.txt a112-weather-explicit.txt a113-world-sfx-default.txt a113-world-sfx-explicit.txt a113-world-sfx-borrowed.txt a113-resource-new.txt a113r2-new.txt a113r2-resume.txt a113r2-production-menu.txt a115life-menu.txt a55-default-route.txt a124-input-back.txt a124-vehicle-lazy.txt a124-input-fixture.txt a124-back-fixture.txt a125-raw-lawn.txt a127-stage-runtime.txt a127-stage-proof.json a127-full-stage-parity.json a128-stage-runtime.txt a128-stage-proof.json a128-full-stage-parity.json a131-arm-height.txt a133-stage-runtime.txt a133-stage-proof.json a133-full-stage-parity.json a135-map-desktop.txt a135-map-mobile.txt a135-map-projection.txt a136-farm-import.txt a136-joint.txt a136-joint-proof.json a136-s14.txt a136-s14-proof.json; do
+          for f in a112-assets.txt a112-startup.txt a112-a106-regression-new.txt a112-a106-regression-resume.txt a112-lean-new.txt a112-lean-resume.txt a112-production-menu.txt a112-a105-regression-new.txt a112-a105-regression-resume.txt a112-mip-parity.txt a112-mip-strict.txt a112-crop-atlas-cpu.txt a112-weather-default.txt a112-weather-explicit.txt a113-world-sfx-default.txt a113-world-sfx-explicit.txt a113-world-sfx-borrowed.txt a113-resource-new.txt a113r2-new.txt a113r2-resume.txt a113r2-production-menu.txt a115life-menu.txt a55-default-route.txt a124-input-back.txt a124-vehicle-lazy.txt a124-input-fixture.txt a124-back-fixture.txt a125-raw-lawn.txt a127-stage-runtime.txt a127-stage-proof.json a127-full-stage-parity.json a128-stage-runtime.txt a128-stage-proof.json a128-full-stage-parity.json a131-arm-height.txt a133-stage-runtime.txt a133-stage-proof.json a133-full-stage-parity.json a135-map-desktop.txt a135-map-mobile.txt a135-map-projection.txt a136-r4-import-reset-proof.json a136-farm-import.txt a136-joint.txt a136-joint-proof.json a136-s14.txt a136-s14-proof.json; do
             cp "$RUNNER_TEMP/$f" candidate-build/windows/
             cp "$RUNNER_TEMP/$f" candidate-build/android/
           done
@@ -472,6 +475,8 @@ jobs:
           path: |
             ${{ runner.temp }}/a112-failure-diagnostics/checkpoints.txt
             ${{ runner.temp }}/a112-failure-diagnostics/failure.txt
+            ${{ runner.temp }}/a136-farm-import.txt
+            ${{ runner.temp }}/a136-r4-import-reset-proof.json
           if-no-files-found: ignore
           retention-days: 7
       - uses: actions/upload-artifact@v4
@@ -530,7 +535,8 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
-      - name: Optional actual terrain sampler diagnostic after exports
+      - name: Optional actual terrain sampler diagnostic (independent tiny fixture)
+        if: always()
         continue-on-error: true
         shell: bash
         run: |
@@ -539,34 +545,94 @@ jobs:
           godot=Godot_v4.8-stable_linux.x86_64
           out="$RUNNER_TEMP/a136-terrain-diagnostic"
           mkdir -p "$out/tiny" "$out/estate"
+          trap 'rc=$?; printf "exit=%s\n" "$rc" > "$out/EXIT.txt"; exit "$rc"' EXIT
+          skip_all() {
+            printf 'SKIPPED: %s\n' "$1" | tee "$out/tiny/STATUS.txt" "$out/estate/STATUS.txt"
+            printf 'skipped=true\n' > "$out/tiny/EXIT.txt"
+            printf 'skipped=true\n' > "$out/estate/EXIT.txt"
+          }
+          # The independent fixture may execute after mandatory farm/gameplay
+          # failure, but only on the previously attested exact imported stage.
+          # A missing/partial stage is not a test pass and is never reconstructed.
+          if ! command -v "$godot" >/dev/null || ! command -v xvfb-run >/dev/null; then
+            skip_all "Godot or Xvfb unavailable"; exit 0
+          fi
+          if ! test -s "$stage/project.godot" || ! test -s "$stage/a136-runtime-manifest.json" || ! test -d "$stage/.godot/imported"; then
+            skip_all "Complete staged project/imports unavailable"; exit 0
+          fi
+          if ! grep -Fxq 'PASS verify_policy' "$RUNNER_TEMP/a112-failure-diagnostics/checkpoints.txt" || ! grep -Fq 'A136_LEAN_RESOURCES_OK 815' "$RUNNER_TEMP/a112-assets.txt"; then
+            skip_all "Mandatory stage import policy/resource gates did not pass"; exit 0
+          fi
+          fixture=qa/source-fixtures/a136-terrain-r2
+          if ! python - "$stage" "$fixture" > "$out/tiny/dependency-check.log" 2>&1 <<'PY2'
+          import hashlib,json,pathlib,re,sys
+          stage,fixture=map(pathlib.Path,sys.argv[1:])
+          m=json.loads((stage/"a136-runtime-manifest.json").read_text())
+          assert len(m["assets"])==815 and m["startup"]=="menu_integrated_a124_farm_life_review.tscn"
+          for name in ("terrain_sampler_a136.gd","terrain_sampler_a136_fixture.gd","terrain_sampler_a136_fixture.tscn"):
+              assert (fixture/name).is_file(),name
+          src=(fixture/"terrain_sampler_a136_fixture.gd").read_text()
+          maps=json.loads(re.search(r'var maps=(\{[^\n]+\})',src).group(1))
+          assert len(maps)==25, len(maps)
+          for rel in maps.values():
+              name="assets/generated/"+rel
+              f=stage/name
+              assert name in m["assets"] and f.is_file(),name
+              imp=pathlib.Path(str(f)+".import")
+              assert imp.is_file(),str(imp)
+              paths=re.findall(r'(?m)^path(?:\.[^=]+)?="res://([^"]+)"$',imp.read_text())
+              assert paths and all((stage/x).is_file() and (stage/x).stat().st_size>0 for x in paths),name
+          for rel in ("estate_a125r2_lawn_pbr_candidate.gdshader","estate_terrain_a74.gdshader"):
+              assert rel in m["shaders"] and (stage/rel).is_file(),rel
+          raw=stage/"assets/landscape-a125/lawn_a125_normal_rough_ao.bin"
+          assert raw.stat().st_size==3457658 and hashlib.sha256(raw.read_bytes()).hexdigest()=="4617709e1d09f6cb11ca6b33b13d2d1680004a588cd66d2cd4f5d1bf1c6a9f58"
+          print("A136_TINY_ACTUAL_STAGE_DEPENDENCIES_READY",len(maps))
+          PY2
+          then
+            skip_all "Exact tiny terrain shader/imported texture/raw dependencies unavailable"; exit 0
+          fi
           if ! command -v glxinfo >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq mesa-utils; fi
           export XDG_DATA_HOME="$RUNNER_TEMP/a136-terrain-tiny-data"
           export XDG_CONFIG_HOME="$RUNNER_TEMP/a136-terrain-tiny-config"
-          cp qa/source-fixtures/a136-terrain-r2/terrain_sampler_a136{.gd,_fixture.gd,_fixture.tscn} "$stage/"
+          cp "$fixture"/terrain_sampler_a136{.gd,_fixture.gd,_fixture.tscn} "$stage/"
           "$godot" --headless --path "$stage" --editor --import --quit > "$out/tiny/import.log" 2>&1
           export stage godot out
           LIBGL_ALWAYS_SOFTWARE=1 xvfb-run -a -s '-screen 0 1024x576x24' bash -c '
             set -o pipefail
             glxinfo -l > "$out/tiny/glxinfo.txt"
             units=$(grep -E "GL_MAX_TEXTURE_IMAGE_UNITS[[:space:]]*=" "$out/tiny/glxinfo.txt" | grep -Eo "[0-9]+$" | sort -n | head -1)
-            if [ -z "$units" ] || [ "$units" -lt 32 ]; then printf "Insufficient or unverified texture units: %s\n" "$units" > "$out/tiny/EXIT.txt"; exit 8; fi
+            if [ -z "$units" ] || [ "$units" -lt 32 ]; then printf "Insufficient or unverified texture units: %s\n" "$units" > "$out/tiny/device.txt"; exit 8; fi
             printf "GL_MAX_TEXTURE_IMAGE_UNITS=%s\n" "$units" | tee "$out/tiny/device.txt"
             ELY_A136_OUT="$out/tiny" timeout 120 "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1024x576 res://terrain_sampler_a136_fixture.tscn 2>&1 | tee "$out/tiny/native.log"
           ' || tiny_rc=$?
           printf "exit=%s\n" "${tiny_rc:-0}" > "$out/tiny/EXIT.txt"
-          if [ "${tiny_rc:-0}" -eq 8 ]; then exit 8; fi
-          # Even a rejected pack may leave useful exact gray-owner/probe evidence;
-          # never enable this QA candidate in the shipped packages.
+          tiny_ok=false
+          if [ "${tiny_rc:-0}" -eq 0 ] && grep -Fq 'A136_NATIVE_FIXTURE_CAPTURED' "$out/tiny/native.log" && ! grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/tiny/native.log"; then
+            tiny_ok=true
+            printf 'PASS: actual isolated native terrain fixture only; not FarmLife\n' > "$out/tiny/STATUS.txt"
+          else
+            printf 'REJECTED: tiny native fixture; partial captures are diagnostic only\n' > "$out/tiny/STATUS.txt"
+          fi
+          # The estate diagnostic is a separate gate. Never substitute A115,
+          # bypass the farm fingerprint, or claim world evidence when blocked.
+          if [ "${tiny_rc:-0}" -eq 8 ] || ! grep -Fq 'A136_FARM_IMPORT_ATTESTATION_PASS 5' "$RUNNER_TEMP/a136-farm-import.txt" || ! grep -Fq 'A136_FARMLIFE_DEFAULT_HEADLESS_NEW_CONTINUE_PASS' "$RUNNER_TEMP/a55-default-route.txt" || ! grep -Fq 'A124_FARM_LIFE_ACTUAL_MENU_NEW_CONTINUE_PASS' "$RUNNER_TEMP/a136-joint.txt" || ! grep -Fq 'A124_S14_ACTUAL_FARM_KITCHEN_MENU_NEW_CONTINUE_SALE_PASS' "$RUNNER_TEMP/a136-s14.txt"; then
+            printf 'SKIPPED: FarmLife attestation/gameplay gates unavailable or native device unverified; no estate evidence\n' > "$out/estate/STATUS.txt"
+            printf 'skipped=true\n' > "$out/estate/EXIT.txt"
+            if [ "$tiny_ok" = true ]; then exit 0; else exit 1; fi
+          fi
           export XDG_DATA_HOME="$RUNNER_TEMP/a136-terrain-estate-data"
           export XDG_CONFIG_HOME="$RUNNER_TEMP/a136-terrain-estate-config"
-          cp qa/source-fixtures/a136-terrain-r2/estate_terrain_a136_actual_qa.{gd,tscn} "$stage/"
+          cp "$fixture"/estate_terrain_a136_actual_qa.{gd,tscn} "$stage/"
           "$godot" --headless --path "$stage" --editor --import --quit > "$out/estate/import.log" 2>&1
           LIBGL_ALWAYS_SOFTWARE=1 ELY_A136_OUT="$out/estate" timeout 600 xvfb-run -a -s '-screen 0 1280x700x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x700 --max-fps 30 res://estate_terrain_a136_actual_qa.tscn 2>&1 | tee "$out/estate/native.log" || estate_rc=$?
           printf "exit=%s\n" "${estate_rc:-0}" > "$out/estate/EXIT.txt"
-          test "${tiny_rc:-0}" -eq 0 && test "${estate_rc:-0}" -eq 0
-          grep -Fq 'A136_NATIVE_FIXTURE_CAPTURED' "$out/tiny/native.log"
-          grep -Fq 'A136_ACTUAL_DIAGNOSTIC_CAPTURED' "$out/estate/native.log"
-          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/tiny/native.log" "$out/estate/native.log";then false;fi
+          estate_ok=false
+          if [ "${estate_rc:-0}" -eq 0 ] && grep -Fq 'A136_ACTUAL_DIAGNOSTIC_CAPTURED' "$out/estate/native.log" && ! grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/estate/native.log"; then
+            estate_ok=true;printf 'PASS: actual FarmLife native diagnostic\n' > "$out/estate/STATUS.txt"
+          else
+            printf 'REJECTED: estate diagnostic; partial captures are diagnostic only\n' > "$out/estate/STATUS.txt"
+          fi
+          test "$tiny_ok" = true && test "$estate_ok" = true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
