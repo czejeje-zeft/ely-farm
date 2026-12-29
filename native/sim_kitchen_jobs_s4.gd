@@ -29,16 +29,21 @@ const RESERVE:Dictionary={"kitchen-stove":"kitchen-reserve-stove","bakery-mixer"
 func item(unit:String,mass:int,volume:int,basis:int,buy:int,sell:int)->Dictionary:
  return {"unit":unit,"mass_mg":mass,"volume_ul":volume,"price_basis":basis,"buy_idr":buy,"sell_idr":sell}
 func catalog()->Dictionary:
- return {"rice-raw":item("g",1000,1300,1000,14000,8500),"water-potable":item("ml",1000,1000,1000,2000,0),"egg":item("count",50000,52000,1,2500,1700),"oil":item("ml",920,1000,1000,18000,10000),"salt":item("g",1000,880,1000,12000,6000),"flour":item("g",1000,1700,1000,14000,8000),"milk":item("ml",1030,1000,1000,18000,12000),"butter":item("g",1000,1100,1000,110000,60000),"sugar":item("g",1000,1200,1000,16000,9000),"yeast":item("g",1000,1500,100,12000,6000),"cooked-rice":item("g",1000,1300,250,5000,2500),"omelette":item("g",1000,1100,100,9000,5000),"mixed-dough":item("g",1000,1250,500,20000,8000),"proofed-dough":item("g",1000,2000,500,22000,9000),"bread-roll":item("count",75000,175000,1,5000,3000)}
+ return {"rice-raw":item("g",1000,1300,1000,14000,8500),"water-potable":item("ml",1000,1000,1000,2000,0),"egg":item("count",50000,52000,1,2500,1700),"oil":item("ml",920,1000,1000,18000,10000),"salt":item("g",1000,880,1000,12000,6000),"flour":item("g",1000,1700,1000,14000,8000),"milk":item("ml",1030,1000,1000,18000,12000),"butter":item("g",1000,1100,1000,110000,60000),"sugar":item("g",1000,1200,1000,16000,9000),"yeast":item("g",1000,1500,100,12000,6000),"cooked-rice":item("g",1000,1300,250,5000,2500),"omelette":item("g",1000,1100,100,9000,5000),"mixed-dough":item("g",1000,1250,500,20000,8000),"proofed-dough":item("g",1000,2000,500,22000,9000),"bread-roll":item("count",75000,175000,1,5000,3000),"cooked-maize":item("g",1000,1200,500,9000,4000)}
 func recipe(id:String,station:String,ins:String,outs:String,ingredients:Dictionary,product:String,qty:int,seconds:int,wh:int,title:String)->Dictionary:
  return {"id":id,"station":station,"input_zone":ins,"output_zone":outs,"ingredients":ingredients,"output_item":product,"output_qty":qty,"duration_game_s":seconds,"energy_wh":wh,"title":title}
 func get_recipes()->Dictionary:
- return {
+ var out:Dictionary={
  "rice-pot":recipe("rice-pot","kitchen-stove","kitchen-prep","kitchen-output",{"rice-raw":150,"water-potable":225},"cooked-rice",350,1200,200,"Cook rice (350 g)"),
  "omelette-pan":recipe("omelette-pan","kitchen-stove","kitchen-prep","kitchen-output",{"egg":2,"oil":10,"salt":1},"omelette",100,360,60,"Cook omelette (100 g)"),
  "mix-roll-dough":recipe("mix-roll-dough","bakery-mixer","bakery-prep","bakery-prep",{"flour":250,"milk":150,"butter":40,"sugar":25,"egg":1,"yeast":5,"salt":3},"mixed-dough",525,480,20,"Mix bread roll dough (525 g)"),
  "proof-roll-dough":recipe("proof-roll-dough","bakery-bench","bakery-prep","bakery-prep",{"mixed-dough":525},"proofed-dough",525,3600,0,"Proof dough (1 game hour)"),
  "bake-rolls":recipe("bake-rolls","bakery-oven","bakery-prep","bakery-output",{"proofed-dough":525},"bread-roll",6,2100,350,"Preheat + bake 6 rolls")}
+ # Whole grain from harvested field crate; no fictitious flour or milling.
+ # Game-calibrated soaking/simmer effort, not a real food safety recipe.
+ if ledger!=null and ledger.catalog.has("maize_grain"):
+  out["whole-maize-pot"]=recipe("whole-maize-pot","kitchen-stove","kitchen-prep","kitchen-output",{"maize_grain":150,"water-potable":450,"salt":1},"cooked-maize",500,7200,650,"Simmer whole maize (500 g)")
+ return out
 func setup(goods:SimGoodsLedgerS4,world_clock:SimWorldClockS0,initial_energy_wh:int=-1)->bool:
  # Attach the existing canonical ledger without setup/produce/stock seeding.
  if not goods or not world_clock or initial_energy_wh < -1:return false
@@ -81,7 +86,8 @@ func prospective_fits(r:Dictionary)->bool:
    var d:Dictionary=ledger.catalog[id];mg-=int(r.ingredients[id])*int(d.mass_mg);ul-=int(r.ingredients[id])*int(d.volume_ul)
  var out:Dictionary=ledger.catalog[r.output_item];mg+=int(r.output_qty)*int(out.mass_mg);ul+=int(r.output_qty)*int(out.volume_ul)
  return mg<=int(s.capacity_mg) and ul<=int(s.capacity_ul)
-func start(station:String,recipe_id:String)->Dictionary:
+func availability(station:String,recipe_id:String)->Dictionary:
+ # Read-only, same guard used by real reservation and presentation.
  if jobs.has(station):return fail("Appliance already has a job or blocked return")
  if not recipes.has(recipe_id) or not RESERVE.has(station):return fail("Unknown recipe")
  var r:Dictionary=recipes[recipe_id]
@@ -90,8 +96,14 @@ func start(station:String,recipe_id:String)->Dictionary:
  var reserve:String=RESERVE[station]
  if not ledger.stats(reserve).quantities.is_empty():return fail("Private reserve must be returned before new job")
  for id in r.ingredients:
-  if ledger.stock(r.input_zone,id)<int(r.ingredients[id]):return fail("Not enough "+id+" in "+r.input_zone)
+  if ledger.stock(r.input_zone,id)<int(r.ingredients[id]):return fail("Missing %d %s in %s" % [int(r.ingredients[id])-ledger.stock(r.input_zone,id),id,r.input_zone])
  if not prospective_fits(r):return fail("Output storage lacks mass/volume capacity")
+ return {"ok":true,"reason":"","recipe_id":recipe_id}
+func start(station:String,recipe_id:String)->Dictionary:
+ var check:=availability(station,recipe_id)
+ if not check.ok:return check
+ var r:Dictionary=recipes[recipe_id]
+ var reserve:String=RESERVE[station]
  # Actual atomic reservation: source prep decreases, private station reserve
  # owns the exact original ingredient lots and cannot be sold/transferred by UI.
  var reserve_tx:=tx("reserve");var moved:=ledger.reserve_bundle(reserve_tx,r.input_zone,reserve,r.ingredients)

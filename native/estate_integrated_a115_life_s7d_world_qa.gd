@@ -11,6 +11,7 @@ func _ready()->void:
  await super._ready()
  assert(simulation_fault.is_empty() and needs_ready and is_instance_valid(preservation_bindings))
  var gate:Dictionary=ResourceGate113.validate(self)
+ assert(farm_bindings.registry_s8!=null and farm_bindings.registry_s8.validate_history() and farm_bindings.cell.binding_ok)
  var seat:Dictionary=home.house.get("seat_source_proof");assert(seat.ok and seat.same_original_shape_and_visual and seat.shape_global_unchanged and seat.visual_global_unchanged)
  var cache:Dictionary=home.house.call("metrics");assert(cache.enabled and cache.hits>0)
  var p:Dictionary=preservation_bindings.proof()

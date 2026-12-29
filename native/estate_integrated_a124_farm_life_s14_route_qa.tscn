@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://estate_integrated_a124_farm_life_s14_route_qa.gd" id="1"]
+[node name="ActualS14FarmKitchenQA" type="Node"]
+script = ExtResource("1")

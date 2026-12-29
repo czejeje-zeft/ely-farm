@@ -95,7 +95,7 @@ func refresh_actions()->void:
  close_button.disabled=false
  var kind:String=definitions[active_station].kind
  if kind=="table":
-  for item in ["cooked-rice","omelette","bread-roll"]:
+  for item in preload("res://sim_prepared_nutrition_s4.gd").EDIBLE_PREPARED:
    var stock:int=bridge.goods.stock("house-carried",item);if stock<=0:continue
    var row:=HBoxContainer.new();actions.add_child(row);var label:=Label.new();label.text=item+" ("+bridge.goods.catalog[item].unit+")";label.size_flags_horizontal=Control.SIZE_EXPAND_FILL;row.add_child(label)
    var q:=SpinBox.new();q.min_value=0;q.max_value=mini(stock,1500 if item!="bread-roll" else 20);q.step=1;q.value=0;q.custom_minimum_size.x=100;row.add_child(q);quantities[item]=q

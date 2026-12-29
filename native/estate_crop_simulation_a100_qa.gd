@@ -63,7 +63,7 @@ func review_full()->void:
  last_feed_hour=floori(simulation_climate.absolute_minute/60.)
  assert(shared_runtime.consume_receipt(simulation_climate.last_receipt).ok)
  farm_bindings.consume_receipt(simulation_climate.last_receipt,true);explicit_crop_sleep=false
- assert(c.phase_name=="mature" and shared_runtime.director.crops.stage(c.PLOT_ID)=="harvestable")
+ assert(c.phase_name=="mature" and shared_runtime.director.crops.stage(c.active_cycle_id())=="harvestable")
  # Actual existing source bucket on house tool rack, unique item pickup.
  await tap_at(home.tool_bucket,home_target(1.72,11.05),home.tool_bucket.bounds.size.y*.53)
  assert(player.inventory.items["wooden-bucket"].location=="inventory")

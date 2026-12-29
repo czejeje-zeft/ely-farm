@@ -23,7 +23,8 @@ func _ready()->void:
  await super._ready()
  if not simulation_fault.is_empty():return
  farm_bindings=CropBindings.new();farm_bindings.name="RealFarmPortsA100";add_child(farm_bindings)
- if not farm_bindings.install(geometry,shared_runtime,player):
+ var legacy_work:Dictionary=loaded.get("crop_work_s4",{}) if not loaded.is_empty() else {"version":1,"worked_seconds":0.}
+ if not farm_bindings.install(geometry,shared_runtime,player,legacy_work):
   simulation_fault="Canonical crop/source port binding failed";push_error(simulation_fault);return
  # Keep animal structures/physical collision and source visual motion;
  # retire only legacy fake feed/water transaction targeting at this stage.
@@ -34,17 +35,8 @@ func _ready()->void:
    if body.is_in_group("estate_interactable"):body.remove_from_group("estate_interactable")
   for label in port.find_children("*","Label3D",true,false):
    label.text="LIVESTOCK / S5 PENDING"
- var work:Dictionary=loaded.get("crop_work_s4",{})
- if not loaded.is_empty() and int(work.get("version",0))!=1:
-  simulation_fault="Canonical crop work state missing";push_error(simulation_fault);return
- if not work.is_empty():
-  var seconds:float=float(work.get("worked_seconds",-1.))
-  if not is_finite(seconds) or seconds<0. or seconds>240.0001:
-   simulation_fault="Invalid saved crop work";push_error(simulation_fault);return
-  farm_bindings.cell.worked_seconds=seconds
-  # Real work pauses on unload, no offline gain; resume with actual E.
-  farm_bindings.cell.work_active=false
- farm_bindings.cell.last_work_receipt_ms=simulation_climate.clock.game_ms
+ # Registry migration adopted legacy work once; live work starts paused.
+ farm_bindings.cell.worked_seconds=farm_bindings.cell.registry_control.work_seconds();farm_bindings.cell.work_active=false
  print("A100_CANONICAL_CROP_READY ",farm_bindings.proof())
 func _process(dt:float)->void:
  super._process(dt)
@@ -56,11 +48,12 @@ func _process(dt:float)->void:
   var g=shared_runtime.director.goods
   bank_hud.text="Stock | Seed %.2f kg | Dispatch %.2f kg | Feed %.2f kg"%[float(g.stock("seedbank","maize_grain_seed"))/1000.,float(g.stock("farm","maize_grain"))/1000.,float(g.stock("feedbank","maize_stover"))/1000.]
 func state_a30()->Dictionary:
+ if is_instance_valid(farm_bindings) and not farm_bindings.cell.flush_registered_work():return {}
  var d:Dictionary=super.state_a30()
  if is_instance_valid(farm_bindings):d["crop_work_s4"]={"version":1,"worked_seconds":clampf(farm_bindings.cell.worked_seconds,0.,240.)}
  return d
 func write_a30_save()->bool:
- if not is_instance_valid(farm_bindings) or not simulation_fault.is_empty():return false
+ if not is_instance_valid(farm_bindings) or not simulation_fault.is_empty() or not farm_bindings.cell.flush_registered_work():return false
  return super.write_a30_save()
 func save_and_menu()->void:
  if write_a30_save():

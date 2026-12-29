@@ -11,6 +11,18 @@ var accumulated_rain_mm:float=0.
 var source_ready:bool=false
 # Optional visual-only transform; no new preload or change to old clock.
 var visual_sample_transform:Callable=Callable()
+# Opt-in exclusive physics handoff; normal A124 frame clock untouched unless
+# an actual commissioned field controller claims the same adapter instance.
+var physics_owner:WeakRef
+func claim_physics_clock(owner:Node)->bool:
+ if not is_instance_valid(owner) or (physics_owner!=null and is_instance_valid(physics_owner.get_ref())):return false
+ physics_owner=weakref(owner);return true
+func release_physics_clock(owner:Node)->bool:
+ if physics_owner==null or physics_owner.get_ref()!=owner:return false
+ physics_owner=null;return true
+func advance_owned(owner:Node,real_seconds:float)->bool:
+ if physics_owner==null or physics_owner.get_ref()!=owner or not Engine.is_in_physics_frame() or not is_finite(real_seconds) or real_seconds<=0. or real_seconds>.1:return false
+ _advance_real(real_seconds);return true
 const NOMINAL_START={"year":2027,"month":1,"day":1,"hour":0,"minute":0,"second":0}
 func initialize(legacy:Dictionary)->bool:
  source_ready=history.initialize()
@@ -28,11 +40,16 @@ func _record(before:float,r:Dictionary)->void:
  accumulated_rain_mm+=mm
  _sync()
 func advance(real_seconds:float)->void:
+ if physics_owner!=null and is_instance_valid(physics_owner.get_ref()):return
+ _advance_real(real_seconds)
+func _advance_real(real_seconds:float)->void:
  clock.set_paused(not running)
  var before:=precise_local_unix()
  var r:Dictionary=clock.advance_real_seconds(real_seconds)
  _record(before,r)
 func advance_minutes(minutes:float)->void:
+ # Explicit sleep/time jump excluded while an active machine owns real ticks.
+ if physics_owner!=null and is_instance_valid(physics_owner.get_ref()):return
  if not is_finite(minutes) or minutes<0.:return
  var before:=precise_local_unix()
  var r:Dictionary=clock.advance_game_seconds(minutes*60.)

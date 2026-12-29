@@ -104,7 +104,7 @@ func add_option(name:String)->OptionButton:
 func source_id(o:OptionButton)->String:return str(o.get_item_metadata(o.selected)) if is_instance_valid(o) and o.selected>=0 else ""
 func job_signature()->String:
  var d:Dictionary=model.jobs.get(active_station,{})
- return str(d.get("tx",""))+":"+str(d.get("status","idle"))
+ return str(d.get("tx",""))+":"+str(d.get("status","idle"))+(":"+str(model.ledger.transactions.size())+":"+str(model.fixture_energy_wh)+":"+str(model.reserved_wh) if str(definitions.get(active_station,{}).get("zone","")).is_empty() else "")
 func rebuild_modal()->void:
  last_job_signature=job_signature();clear_body();var d:Dictionary=definitions[active_station]
  if not str(d.zone).is_empty():
@@ -121,7 +121,9 @@ func rebuild_modal()->void:
    var gui:Array[String]=[]
    for id in r.ingredients:gui.append("%s %d %s (%d available)"%[str(id).replace("-"," "),int(r.ingredients[id]),str(model.ledger.catalog[id].unit),model.ledger.stock(r.input_zone,id)])
    add_text("%s\nNeeds: %s\nTime %.1f game min  |  %d Wh fixture energy"%[r.title,", ".join(gui),float(r.duration_game_s)/60.,int(r.energy_wh)])
-   var b:=Button.new();b.name="Recipe_"+str(r.id);b.text=r.title;b.custom_minimum_size=Vector2(0,54);b.disabled=bool(progress.running);body.add_child(b);recipe_buttons[r.id]=b;b.pressed.connect(func():start_recipe(r.id))
+   var readiness:Dictionary=model.availability(active_station,r.id)
+   var b:=Button.new();b.name="Recipe_"+str(r.id);b.text=r.title if readiness.ok else r.title+" · unavailable";b.custom_minimum_size=Vector2(0,54);b.disabled=not readiness.ok;body.add_child(b);recipe_buttons[r.id]=b;b.pressed.connect(func():start_recipe(r.id))
+   if not readiness.ok:add_text(str(readiness.reason))
   if recipes.is_empty():add_text("No compatible recipes")
   if progress.running:
    if str(progress.status)=="finish-blocked":

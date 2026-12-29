@@ -2,7 +2,9 @@ extends Node3D
 class_name CropLogisticsBindingsA99
 ## Candidate-only retirement of legacy sample warehouses. Preserve canonical
 ## shell, built equipment, doors and original selected port geometry exactly.
-const Cell=preload("res://crop_cell_playable_s4.gd")
+const Cell=preload("res://crop_cell_registry_playable_s8.gd")
+const RegistryS8=preload("res://sim_crop_plot_registry_s8.gd")
+var registry_s8:RegistryS8
 const Station=preload("res://crop_logistics_station_s4.gd")
 const Reused=preload("res://crop_logistics_legacy_port_a99.gd")
 var cell
@@ -14,13 +16,21 @@ var player:EstatePlayer
 var grain:FeedBankA19Builder
 var forage:ForageA20Builder
 var previous_legacy:Dictionary={}
-func install(geometry:EstateGeometryA47,shared,actor:EstatePlayer)->bool:
+func install(geometry:EstateGeometryA47,shared,actor:EstatePlayer,legacy_work:Dictionary={"version":1,"worked_seconds":0.})->bool:
  runtime=shared;player=actor;grain=(geometry as EstateGeometryA35).grain;forage=(geometry as EstateGeometryA37).forage
  if not is_instance_valid(grain) or not is_instance_valid(forage) or not runtime.ready:return false
  assert(grain.ledger==forage.stock.ledger)
  previous_legacy=grain.ledger.state().duplicate(true)
+ registry_s8=runtime.director.physical_registry
+ if registry_s8==null:
+  registry_s8=RegistryS8.new()
+  if not registry_s8.setup(runtime.director):return false
+ if not registry_s8.migrate_legacy(legacy_work):return false
+ runtime.director.physical_registry=registry_s8
  cell=Cell.new();cell.name="ExactMaizeCellS4";if not cell.setup_playable(geometry.source_crops,runtime,player):return false
+ if not cell.configure_registry(registry_s8):return false
  geometry.add_child(cell)
+ if not cell.binding_ok:return false
  var map:Dictionary={"maize-2-out":"seedbank","maize-2-in":"dispatch","hay-in":"feedbank"}
  for key in grain.ports:
   if not retire_port(grain.ports[key],str(key),str(map.get(key,""))):return false

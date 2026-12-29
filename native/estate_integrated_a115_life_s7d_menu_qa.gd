@@ -36,6 +36,7 @@ class Runner extends Node:
   return null
  func world_check(w:Node)->Dictionary:
   assert(w.simulation_fault.is_empty() and w.needs_ready)
+  assert(w.farm_bindings.registry_s8!=null and w.farm_bindings.registry_s8.validate_history() and w.farm_bindings.cell.binding_ok and w.farm_bindings.registry_s8.director==w.shared_runtime.director)
   var gate:Dictionary=Gate.validate(w)
   var g:Dictionary=w.get("garden_proof113r2");var h:Dictionary=w.geometry.get("apiary_proof114")
   assert(w.garden113r2==null and g.headless_visual_skip and not g.applied and not g.native_proof and g.native_selected_count==0)
@@ -106,9 +107,10 @@ class Runner extends Node:
   assert(not FileAccess.file_exists(SAVE),"Existing review save present; refuse destructive New smoke")
   GameState.resume_requested=false
   var configured:=str(ProjectSettings.get_setting("application/run/main_scene"))
-  assert(configured==MENU,"Default main scene regressed: "+configured)
-  get_tree().change_scene_to_file(configured);var menu:=await wait_scene(configured);assert(menu.continue_game.disabled)
-  receipts["configured_main_scene"]=configured
+  var historical:bool="--a136-historical-a115" in OS.get_cmdline_user_args()
+  assert(configured==("res://menu_integrated_a124_farm_life_review.tscn" if historical else MENU),"Unexpected configured main scene: "+configured)
+  get_tree().change_scene_to_file(MENU);var menu:=await wait_scene(MENU);assert(menu.continue_game.disabled)
+  receipts["configured_main_scene"]=configured;receipts["actual_historical_menu"]=MENU;receipts["historical_explicit"]=historical
   await click(menu.new_game);var world:=await wait_scene(WORLD);assert(not GameState.resume_requested)
   receipts["new"]=world_check(world);print("A115_LIFE_S7D_REAL_NEW_VERIFIED")
   var pos:Vector3=world.player.global_position

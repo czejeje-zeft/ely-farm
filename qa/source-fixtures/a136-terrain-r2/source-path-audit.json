@@ -1,0 +1,149 @@
+{
+  "actual_manifest_sha256": "16f1c3fc90cd2c5c5b4df8fedbe23a7c3a5c5dd161c4c34ad598e32b7a710831",
+  "all_26_file_backed_texture_paths_in_manifest": true,
+  "fixture_sampler_count": 27,
+  "rows": [
+    {
+      "sampler": "ground_macro",
+      "staged_path": "assets/generated/world/ground-real.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "grass_detail",
+      "staged_path": "assets/generated/pasture-a22/Grass001-color.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "grass_normal",
+      "staged_path": "assets/generated/pasture-a22/Grass001-normalgl.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "grass_ao",
+      "staged_path": "assets/generated/pasture-a22/Grass001-ambientocclusion.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "grass_rough",
+      "staged_path": "assets/generated/pasture-a22/Grass001-roughness.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "road_color",
+      "staged_path": "assets/generated/ground-a58/gravel_road/diffuse.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "road_normal",
+      "staged_path": "assets/generated/ground-a58/gravel_road/normal.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "road_rough",
+      "staged_path": "assets/generated/ground-a58/gravel_road/roughness.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "road_ao",
+      "staged_path": "assets/generated/ground-a58/gravel_road/ao.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "road_height",
+      "staged_path": "assets/generated/ground-a58/gravel_road/displacement.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "earth_detail",
+      "staged_path": "assets/generated/terrain-scans/mud_forest/diffuse.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "earth_normal",
+      "staged_path": "assets/generated/terrain-scans/mud_forest/nor_gl.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "earth_rough",
+      "staged_path": "assets/generated/terrain-scans/mud_forest/rough.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "sparse_detail",
+      "staged_path": "assets/generated/terrain-scans/sparse_grass/diffuse.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "sparse_normal",
+      "staged_path": "assets/generated/terrain-scans/sparse_grass/nor_gl.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "leafy_detail",
+      "staged_path": "assets/generated/terrain-scans/leafy_grass/diffuse.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "shade_map",
+      "staged_path": "assets/generated/world/canopy-shade.png",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "bed_mask",
+      "staged_path": "assets/generated/world/bed-material-mask.png",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "cultivated_mask",
+      "staged_path": "assets/generated/ground-a54/cultivated-mask.png",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "contact_map",
+      "staged_path": "assets/generated/world/ground-contact.png",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "moss_detail",
+      "staged_path": "assets/generated/courtyard-ground/Ground037/diffuse.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "moss_normal",
+      "staged_path": "assets/generated/courtyard-ground/Ground037/nor_gl.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "moss_rough",
+      "staged_path": "assets/generated/courtyard-ground/Ground037/rough.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "grass_height",
+      "staged_path": "assets/generated/pasture-a22/Grass001-displacement.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "earth_height",
+      "staged_path": "assets/generated/terrain-scans/mud_forest/displacement.jpg",
+      "manifest_group": "assets"
+    },
+    {
+      "sampler": "lawn_pbr125",
+      "staged_path": "assets/landscape-a125/lawn_a125_normal_rough_ao.bin",
+      "manifest_group": "data",
+      "manifest_bytes": 3457658,
+      "sha256": "4617709e1d09f6cb11ca6b33b13d2d1680004a588cd66d2cd4f5d1bf1c6a9f58"
+    },
+    {
+      "sampler": "lawn_coverage125",
+      "source": "synthetic fixture RG8 allowed/density, NOT actual world coverage; actual wrapper uses canonical material"
+    }
+  ],
+  "world_base": "estate_integrated_a124_farm_life_review.gd",
+  "source_ready_requirements": [
+    "source_ready8",
+    "source_ready12"
+  ],
+  "actual default QA already calls staged_view, gm66.refresh, climate weather, trees86.refresh, facade checks": "verified source reference"
+}

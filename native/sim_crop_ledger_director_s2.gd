@@ -10,6 +10,8 @@ var crops:Crop=Crop.new()
 var goods:Ledger=Ledger.new()
 var last_game_ms:int=0
 var events:Dictionary={}
+var physical_registry # optional source gated S8 lane, canonical events own lifecycle
+var registry_operation:bool=false
 func setup(actual_climate:Climate,items:Dictionary,zones:Dictionary,cash:int)->bool:
  if actual_climate==null or not actual_climate.source_ready or not crops.setup() or not goods.setup(items,zones,cash):return false
  climate=actual_climate;last_game_ms=climate.clock.game_ms;events={};return true
@@ -35,13 +37,24 @@ func process_clock(r:Dictionary,irrigation_days:Dictionary={})->Dictionary:
     hours.append({"rain_mm":rain_mm,"temp_c":m.temperature_c,"solar_w_m2":m.solar_wm2,"relative_humidity_pct":m.relative_humidity_pct,"wind_m_s":m.wind_speed_mps})
    weather[stamp]=hours
  var before:=crops.state()
- var applied:=crops.process_receipt(r,weather,irrigation_days)
+ var inputs:=irrigation_days.duplicate(true)
+ if physical_registry!=null:
+  # Authenticated debits in the same canonical goods store, not free water.
+  for day in inputs:
+   for uid in inputs[day]:
+    if physical_registry.belongs(str(uid)):return _fail("registered irrigation requires goods ledger debit")
+  var charged:Dictionary=physical_registry.irrigation_for_receipt(r)
+  for day in charged:
+   if not inputs.has(day):inputs[day]={}
+   inputs[day].merge(charged[day],true)
+ var applied:=crops.process_receipt(r,weather,inputs)
  if not applied.ok:
   assert(crops.restore(before));return applied
  last_game_ms=to_ms
  return applied
 func sow(tx:String,plot_id:String,crop_id:String,area_m2:float,seed_zone:String,seed_item:String,seed_qty:int,nutrients:Array,greenhouse:bool=false)->Dictionary:
  # Trusted actual field interaction must establish plot/seed/tool reach before this action.
+ if physical_registry!=null and physical_registry.owns_id(plot_id) and not registry_operation:return _fail("registered plot requires registry action")
  if tx.is_empty() or events.has(tx):return _fail("duplicate sow event")
  var before_goods:=goods.state();var old_crop:=crops.state()
  var debit:=goods.consume(tx+":seed",seed_zone,seed_item,seed_qty,"real crop sowing fixture")
@@ -51,6 +64,7 @@ func sow(tx:String,plot_id:String,crop_id:String,area_m2:float,seed_zone:String,
  return _public_event(tx,"sow",{"plot":plot_id,"crop":crop_id,"area_m2":area_m2,"seed_qty_base":seed_qty,"seed_item":seed_item})
 func harvest(tx:String,plot_id:String,method:String,work_seconds:float,capacity_m2_per_h:float,destination:String,reserve_seed:bool)->Dictionary:
  # Actual tool/plot adapter supplies measured labour and reach; not a UI free harvest.
+ if physical_registry!=null and physical_registry.owns_id(plot_id) and not registry_operation:return _fail("registered plot requires registry action")
  if tx.is_empty() or events.has(tx):return _fail("duplicate harvest event")
  var before_crop:=crops.state();var before_goods:=goods.state()
  var h:=crops.harvest(plot_id,tx+":crop",method,work_seconds,capacity_m2_per_h,reserve_seed)

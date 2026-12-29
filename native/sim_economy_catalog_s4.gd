@@ -31,7 +31,7 @@ static func catalog()->Dictionary:
  var out:Dictionary=k.catalog()
  for id in out:
   var d:Dictionary=out[id];d["label"]=str(id).replace("-"," ").capitalize();d["category"]="Kitchen"
-  if id in ["mixed-dough","proofed-dough","cooked-rice","omelette","bread-roll"]:d["buy_allowed"]=false
+  if id in ["mixed-dough","proofed-dough","cooked-rice","omelette","bread-roll","cooked-maize"]:d["buy_allowed"]=false
   if id in ["mixed-dough","proofed-dough","water-potable"]:d["sale_allowed"]=false
  var c=Crop.new();assert(c.setup())
  var prices:Dictionary={"rice_grain":6500,"maize_grain":5000,"soybean":9000,"odot_fresh":700,"indigofera_fresh":1600,"sweet_potato":5000,"red_chili":25000,"fresh_buncis":9000,"pumpkin":6000,"tomato":7000,"lettuce":10000}

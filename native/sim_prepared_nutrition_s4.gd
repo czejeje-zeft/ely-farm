@@ -4,6 +4,7 @@ extends RefCounted
 # USDA FoodData Central SR Legacy representative nutrient values /100g edible.
 # Physical grams from exact S4 catalog mass_mg/base unit; no second stock.
 const RAW:Dictionary={
+ "maize_grain":{"kcal":365.,"protein_g":9.4,"carb_g":74.3,"fat_g":4.7},
  "rice-raw":{"kcal":365.,"protein_g":7.13,"carb_g":80.,"fat_g":.66},
  "egg":{"kcal":143.,"protein_g":12.6,"carb_g":.72,"fat_g":9.51},
  "oil":{"kcal":884.,"protein_g":0.,"carb_g":0.,"fat_g":100.},
@@ -15,7 +16,7 @@ const RAW:Dictionary={
  "salt":{"kcal":0.,"protein_g":0.,"carb_g":0.,"fat_g":0.},
  "water-potable":{"kcal":0.,"protein_g":0.,"carb_g":0.,"fat_g":0.}
 }
-const EDIBLE_PREPARED:Array[String]=["cooked-rice","omelette","bread-roll"]
+const EDIBLE_PREPARED:Array[String]=["cooked-rice","omelette","bread-roll","cooked-maize"]
 static func empty_total()->Dictionary:return {"kcal":0.,"protein_g":0.,"carb_g":0.,"fat_g":0.}
 static func add_scaled(total:Dictionary,other:Dictionary,scale:float=1.)->void:
  for key in total:total[key]+=float(other[key])*scale
@@ -28,7 +29,13 @@ static func batch_nutrition(goods:SimGoodsLedgerS4,batch:Dictionary,depth:int=0,
  if not goods.catalog.has(item) or not int_ok(qty) or lot.is_empty() or seen.has(lot):return fail("invalid nutrient batch or lineage cycle")
  var catalog:Dictionary=goods.catalog[item];var grams:float=float(int(qty))*float(catalog.mass_mg)/1000.
  if RAW.has(item):
-  var raw:=empty_total();add_scaled(raw,RAW[item],grams/100.);return {"ok":true,"nutrition":raw,"grams":grams,"actual_source_item":item,"lot_id":lot}
+  # Crop receipt includes exact dry matter when known. Nutrient model is
+  # illustrative dry-grain composition at 86% DM; preserve actual wet mass.
+  var edible_basis:float=grams
+  if item=="maize_grain" and batch.has("dry_g"):
+   if not int_ok(batch.dry_g,0,int(qty)):return fail("invalid crop dry mass")
+   edible_basis=float(batch.dry_g)/.86
+  var raw:=empty_total();add_scaled(raw,RAW[item],edible_basis/100.);return {"ok":true,"nutrition":raw,"grams":grams,"actual_source_item":item,"lot_id":lot}
  # Prepared source must trace to an actual committed craft. Every transfer
  # (including reserve/refund) retains the corresponding moved batch receipt.
  var split:int=lot.rfind(":");if split<1:return fail("invalid prepared lot transaction id")

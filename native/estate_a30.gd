@@ -28,6 +28,7 @@ func configure_candidate_player()->void:
  if not player.sfx:player.sfx=EstateSFX.new();player.add_child(player.sfx)
  candidate_inventory=EstateInventory.new();home.setup_tools(candidate_inventory,self);candidate_tools={"watering-can":home.tool_can,"wooden-bucket":home.tool_bucket};player.configure_inventory(candidate_inventory);player.interaction_enabled=true
  player.position=home.to_global(home.house.at(3.35,18.2,.17));player.set_orientation(0.,-.06)
+func candidate_inventory_for_base_restore(data:Dictionary)->Dictionary:return data
 func candidate_saved_state()->Dictionary:
  if not GameState.resume_requested:return {}
  var d:=GameState.read_json(save_path)
@@ -35,7 +36,7 @@ func candidate_saved_state()->Dictionary:
  var inv:=EstateInventory.new();var clock:=WorldClimate.new();var wet:=SurfaceMoistureA29.new()
  for id in candidate_inventory.items:
   var item:Dictionary=candidate_inventory.items[id];inv.register_item(id,item.kind,candidate_inventory.world_position(id))
- if not inv.restore(d.get("inventory",{})) or not clock.restore(d.get("climate",{})) or not wet.restore(d.get("surface_moisture",{})):return {}
+ if not inv.restore(candidate_inventory_for_base_restore(d.get("inventory",{}))) or not clock.restore(d.get("climate",{})) or not wet.restore(d.get("surface_moisture",{})):return {}
  if d.doors.size()!=home.house.doors.size():return {}
  for id in home.house.doors:
   if not d.doors.has(id) or d.doors[id].get("version",0)!=1:return {}
@@ -47,7 +48,7 @@ func _ready()->void:
  await super._ready()
  if loaded.is_empty():climate.absolute_minute=600.;climate_director.apply_sample()
  if not loaded.is_empty():
-  assert(candidate_inventory.restore(loaded.inventory) and moisture.restore(loaded.surface_moisture))
+  assert(candidate_inventory.restore(candidate_inventory_for_base_restore(loaded.inventory)) and moisture.restore(loaded.surface_moisture))
   for id in home.house.doors:assert(home.house.doors[id].restore(loaded.doors[id]))
   player.set_pov(bool(loaded.third_person));player.velocity=Vector3.ZERO
  home.setup_reflection(get_viewport().get_camera_3d());home.apply_wet(moisture,get_viewport().get_camera_3d())

@@ -44,19 +44,23 @@ func process_receipt(receipt:Dictionary,weather_days:Dictionary,irrigation_days:
  var from_day:int=floori(float(receipt.from_local_unix)/86400.);var to_day:int=floori(float(receipt.to_local_unix)/86400.)
  if to_day<from_day:return {"ok":false,"reason":"clock backwards"}
  var updated:Array=[]
+ var daily:Dictionary={}
  # Validate complete required weather before touching state. Dictionary day keys integer.
  for stamp in range(from_day,to_day):
   for id in plots:
    var q:Dictionary=plots[id]
    if stamp<=int(q.last_day):continue
-   if not weather_days.has(stamp) or aggregate_hours(weather_days[stamp]).is_empty():return {"ok":false,"reason":"missing authoritative hours","day":stamp}
+   if not daily.has(stamp):
+    if not weather_days.has(stamp):return {"ok":false,"reason":"missing authoritative hours","day":stamp}
+    daily[stamp]=aggregate_hours(weather_days[stamp])
+    if daily[stamp].is_empty():return {"ok":false,"reason":"missing authoritative hours","day":stamp}
  # Exactly completed local days; event replay ignored via last_day.
  for stamp in range(from_day,to_day):
   for id in plots:
    var q:Dictionary=plots[id]
    if stamp<=int(q.last_day):continue
    if stamp!=int(q.last_day)+1:return {"ok":false,"reason":"nonsequential day"}
-   var w:Dictionary=aggregate_hours(weather_days[stamp])
+   var w:Dictionary=daily[stamp]
    var irrigation:float=float(irrigation_days.get(stamp,{}).get(id,0.0))
    var r:Dictionary=step_day(q,stamp,w,irrigation)
    if r.is_empty():return {"ok":false,"reason":"invalid day"}

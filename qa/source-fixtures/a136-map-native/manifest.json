@@ -1,0 +1,25 @@
+{
+  "exact_base": "2b4a665908996d5a99cf7d51795ecfe52f1edd4b",
+  "source_changes": [
+    {
+      "path": "native/estate_live_aerial_map_a97.gd",
+      "base_sha256": "26a3d56568b5b3b7a433b0a54d3c147098eda85fe93df67398b0ec3ac53c71b8",
+      "target_sha256": "f407a90c57d9fedbf8649d192d1f8d3b9abf160add0ec71126d274fd43020319"
+    },
+    {
+      "path": "native/estate_a136_live_map_s16_native_qa.gd",
+      "base_sha256": null,
+      "target_sha256": "420bfb8609246bd091480912daf0a2268c880759fa2f6e8101143c1c3240ab67"
+    },
+    {
+      "path": "native/estate_a136_live_map_s16_native_qa.tscn",
+      "base_sha256": null,
+      "target_sha256": "42c5fed61c880a7569b63250cb7331d2371780c2e74a380d5aeae36742b33097"
+    }
+  ],
+  "actual_native_render_pending": true,
+  "physical_android_pending": true,
+  "qa_guard_change_only": true,
+  "scope": "FarmLife A136 actual native rendered route pending",
+  "actual_full_world_native_executed": false
+}

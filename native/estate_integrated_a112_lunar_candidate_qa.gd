@@ -56,7 +56,7 @@ func review_new()->void:
  assert(g.stock("house-carried","maize_grain_seed")==20)
  await tap_at(c,approach,.30);assert(c.phase_name=="sown")
  explicit_crop_sleep=true;simulation_climate.advance_minutes(1440.*180.);apply_qa_receipt(true);explicit_crop_sleep=false
- assert(c.phase_name=="mature" and r.director.crops.stage(c.PLOT_ID)=="harvestable")
+ assert(c.phase_name=="mature" and r.director.crops.stage(c.active_cycle_id())=="harvestable")
  await tap_at(home.tool_bucket,home_target(1.72,11.05),home.tool_bucket.bounds.size.y*.53)
  await tap_a30("equip_next");if player.inventory.equipped!="wooden-bucket":await tap_a30("equip_next")
  assert(player.inventory.equipped=="wooden-bucket")
