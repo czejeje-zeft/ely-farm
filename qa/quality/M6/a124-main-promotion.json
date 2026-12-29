@@ -1,0 +1,16 @@
+{
+  "runtime_source_commit": "70464f9a11fea82194dfd3a7b10b67c80bd21d55",
+  "review_workflow_run": 52453081375,
+  "review_workflow_conclusion": "success",
+  "windows_artifact": 18116399637,
+  "android_artifact": 18116477634,
+  "actual_windows_headless_new_save_continue": true,
+  "runtime_unchanged": true,
+  "native_full_estate_fps_verified": false,
+  "physical_android": false,
+  "visual_release_accepted": false,
+  "archived_workflow": {
+    "path": ".github/workflows/native-playable-a122.yml",
+    "pinned_source": "26d44cb4b6a0ff9399d82118bace7865f4328a06"
+  }
+}
