@@ -1,6 +1,6 @@
 {
   "base_commit": "169a7e07019f2db555a4e62c5a0580a031c73551",
-  "status": "R3 isolated grounded collision datum and fail-closed QA; native default unchanged; full estate pending",
+  "status": "R4 isolated final save QA exact writer/parser comparison, actual A130R3 full-world New/Continue and S14 reach final save verified; R4 full estate pending",
   "sources": {
     "native/combine_a115_plot_registry.gd": {
       "base_git_blob": null,
@@ -581,9 +581,10 @@
     "native/estate_integrated_a124_farm_life_s14_route_qa.gd": {
       "base_git_blob": null,
       "base_sha256": null,
-      "final_sha256": "d994166bd22c772364e822f433f81b6495d3b287ad03b3b2c4240f60d0d8818a",
+      "final_sha256": "e960a2aaa5f08758662d2cd02d2db6deeb22547729a7676c503545afa39291cc",
       "kind": "qa",
-      "prior_overlay_sha256": "09df594b273c4240326f58395c6c2215aad12fe4df77fb7dff6601c440355ebe"
+      "prior_overlay_sha256": "09df594b273c4240326f58395c6c2215aad12fe4df77fb7dff6601c440355ebe",
+      "prior_r3_overlay_sha256": "d994166bd22c772364e822f433f81b6495d3b287ad03b3b2c4240f60d0d8818a"
     },
     "native/estate_integrated_a124_farm_life_s14_route_qa.tscn": {
       "base_git_blob": null,
@@ -708,5 +709,13 @@
     "actual_blocker_rejected": true,
     "legacy_fixture_pass": true,
     "actual_full_estate_pending": true
+  },
+  "r4_final_save_qa": {
+    "actual_old_assert_failed_at_final_save": true,
+    "source_isolated_exact_serializer_mismatch_reproduction": true,
+    "writer_normalized_all_keys_exact": true,
+    "negative_tamper_rejections": 6,
+    "no_epsilon": true,
+    "actual_final_full_estate_pending": true
   }
 }

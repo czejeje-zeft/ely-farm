@@ -1,4 +1,4 @@
-name: A130 R3 grounded actual Farm and Life source review
+name: A130 R4 exact save actual Farm and Life source review
 on:
   workflow_dispatch:
 permissions:
@@ -110,10 +110,20 @@ jobs:
           timeout 750 Godot_v4.8-stable_linux.x86_64 --headless --path "$stage" --resolution 1280x576 --fixed-fps 60 --max-fps 60 res://estate_integrated_a124_farm_life_s14_route_qa.tscn --quit-after 60000 -- --a124-farm-life-s14-route-qa 2>&1 | tee "$out/s14.log"
           grep -Fq 'A124_S14_ACTUAL_FARM_KITCHEN_MENU_NEW_CONTINUE_SALE_PASS' "$out/s14.log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$out/s14.log";then false;fi
+      - name: Preserve actual isolated final save diagnostic
+        if: always()
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/a130-proof";mkdir -p "$out"
+          if [ -d "$RUNNER_TEMP/a130-s14-data" ]; then
+            save=$(find "$RUNNER_TEMP/a130-s14-data" -type f -name elyfarm-a124-farm-life-review-save.json -print -quit)
+            if [ -n "$save" ]; then cp "$save" "$out/s14-isolated-save.json"; fi
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ElyFarm-A130R3-Actual-Isolated-Farm-Life-Proof
+          name: ElyFarm-A130R4-Actual-Isolated-Farm-Life-Proof
           path: |
             ${{ runner.temp }}/a130-proof/
             ${{ runner.temp }}/qa/quality/M6/a124-farm-life-review/

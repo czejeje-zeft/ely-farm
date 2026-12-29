@@ -146,6 +146,25 @@ class S14Runner extends Base.Runner:
   advance_qa_minutes(w,60.)
   assert(k.jobs.has("kitchen-stove") and g.stock("kitchen-output","cooked-maize")==0)
   return {"job":j,"water_purchase":water,"salt_purchase":salt,"grain_transfer":grain,"elapsed_half_game_minutes":60}
+ func compare_final_save_s19(live_goods:Dictionary,live_inventory:Dictionary,disk:Dictionary)->Dictionary:
+  # The actual EstateA30 writer uses JSON.stringify(state_a30(),"\t").
+  # Compare EVERY key, receipt, lot, count and cash value to its exact
+  # writer/parser round-trip, never via an epsilon or subset comparison.
+  # Separately preserve the raw first mismatch as a diagnostic rather than
+  # pretending Godot's default float serialization is bitwise lossless.
+  if disk.get("version",0)!=2 or not disk.get("farm_runtime_s4") is Dictionary or disk.farm_runtime_s4.get("version",0)!=5 or not disk.get("inventory") is Dictionary or disk.inventory.get("version",0)!=2:
+   return {"ok":false,"reason":"Unexpected final save schema: outer="+str(disk.get("version","absent"))+", runtime="+str(disk.get("farm_runtime_s4","absent") if not disk.get("farm_runtime_s4") is Dictionary else disk.farm_runtime_s4.get("version","absent"))+", inventory="+str(disk.get("inventory","absent") if not disk.get("inventory") is Dictionary else disk.inventory.get("version","absent"))}
+  if not disk.farm_runtime_s4.get("director") is Dictionary or not disk.farm_runtime_s4.director.get("goods") is Dictionary:
+   return {"ok":false,"reason":"Final save missing director goods"}
+  var final_goods:Dictionary=disk.farm_runtime_s4.director.goods
+  var canonical_expected:Variant=JSON.parse_string(JSON.stringify({"goods":live_goods,"inventory":live_inventory},"\t"))
+  if not canonical_expected is Dictionary:return {"ok":false,"reason":"Could not encode actual expected save ledger"}
+  var why:=mismatch(canonical_expected.goods,final_goods,"final sale save")
+  if why.is_empty():why=mismatch(canonical_expected.inventory,disk.inventory,"final tool return save")
+  var raw:=mismatch(live_goods,final_goods,"raw live-vs-disk goods")
+  if raw.is_empty():raw=mismatch(live_inventory,disk.inventory,"raw live-vs-disk inventory")
+  var proof:Dictionary={"ok":why.is_empty(),"reason":why,"raw_first_mismatch":raw,"writer_normalized_exact":why.is_empty(),"transaction_count_expected":live_goods.get("transactions",{}).size(),"transaction_count_saved":final_goods.get("transactions",{}).size(),"cash_expected":live_goods.get("cash_idr",-1),"cash_saved":final_goods.get("cash_idr",-1),"schema":[disk.version,disk.farm_runtime_s4.version,disk.inventory.version]}
+  print("S14_FINAL_SAVE_COMPARE ",JSON.stringify(proof));return proof
  func run()->void:
   assert(DisplayServer.get_name()=="headless" and "--a124-farm-life-s14-route-qa" in OS.get_cmdline_user_args())
   # Headless driver may start at 64x64 despite --resolution. Set actual
@@ -215,11 +234,27 @@ class S14Runner extends Base.Runner:
   get_tree().root.propagate_notification(NOTIFICATION_WM_GO_BACK_REQUEST);await frames(4);assert(w.android_back_s10.last_route=="tool-store" and not w.store_ui8.root.visible and w.player.input_available())
   assert(custody.valid() and custody.records[first].location=="storage" and custody.records[second].location=="storage" and w.player.inventory.equipped=="wooden-bucket" and g.cash_idr==before_cash)
   assert(g.stock("tool-store","spade")==2 and g.stock("tool-issued","spade")==0)
-  var final_goods:Dictionary=g.state();await key(KEY_ESCAPE);assert(w.pause_ui.visible)
+  var final_goods:Dictionary=g.state();var final_inventory:Dictionary=custody.state()
+  await key(KEY_ESCAPE)
+  if not w.pause_ui.visible:qa_abort("s14_final_pause","Actual Escape did not open pause");return
+  # No active cook, queued farm work, livestock arrival or water treatment
+  # remains. Any ledger/inventory mutation between actual return and pause
+  # is a failure, rather than captured as a new expected value.
+  var live_change:=mismatch(final_goods,g.state(),"sale-to-pause goods")
+  if live_change.is_empty():live_change=mismatch(final_inventory,custody.state(),"return-to-pause inventory")
+  if not live_change.is_empty():qa_abort("s14_unexpected_live_mutation",live_change);return
+  var expected:Dictionary=w.state_a30()
+  if expected.is_empty() or not expected.get("farm_runtime_s4") is Dictionary or not expected.farm_runtime_s4.get("director") is Dictionary or not expected.farm_runtime_s4.director.get("goods") is Dictionary:
+   qa_abort("s14_final_snapshot","Actual paused state_a30 did not provide canonical goods");return
+  var snapshot_change:=mismatch(final_goods,expected.farm_runtime_s4.director.goods,"paused world goods")
+  if snapshot_change.is_empty():snapshot_change=mismatch(final_inventory,expected.get("inventory",{}),"paused world inventory")
+  if not snapshot_change.is_empty():qa_abort("s14_snapshot_mutation",snapshot_change);return
   await click(find_button(w.pause_ui,"Save & Main Menu"));menu=await wait_scene(MENU)
   if not is_instance_valid(menu):return
   var final_save:Dictionary=GameState.read_json(SAVE)
-  assert(final_save.version==2 and final_save.farm_runtime_s4.version==5 and final_save.inventory.version==2 and mismatch(final_goods,final_save.farm_runtime_s4.director.goods,"final sale save").is_empty())
+  var compared:=compare_final_save_s19(final_goods,final_inventory,final_save)
+  if not compared.ok:qa_abort("s14_final_save",str(compared.reason));return
+  receipts["final_save_comparison"]=compared
   receipts.merge({"actual_route":route_s14,"actual_full_estate_physical_inputs":true,"staged_cross_estate_approaches":true,"mid_cook_actual_save_continue":true,"exact_crop_recipe_sale_receipts":true,"year1_locked":true,"tool_return_post_continue":true,"full_meal_animation_claimed":false,"native_visual_claimed":false,"physical_android_claimed":false})
   var out:=ProjectSettings.globalize_path("res://../qa/quality/M6/a124-s14-maize-route");DirAccess.make_dir_recursive_absolute(out);var f:=FileAccess.open(out.path_join("proof.json"),FileAccess.WRITE);assert(f);f.store_string(JSON.stringify(receipts,"\t"));f.close()
   print("A124_S14_ACTUAL_FARM_KITCHEN_MENU_NEW_CONTINUE_SALE_PASS");get_tree().quit(0)
