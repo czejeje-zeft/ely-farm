@@ -46,6 +46,7 @@ class Runner extends Node:
   assert(r.version==4 and r.shared_game_ms==w.simulation_climate.clock.game_ms and not r.livestock_arrived and r.arrival_event.is_empty())
   var seed:int=w.shared_runtime.director.goods.stock("seedbank","maize_grain_seed");assert(seed==200)
   assert(w.a33_path()==SAVE and not w.use_a56_facade())
+  assert(w.tree_light_a122==null and w.tree_light_proof_a122.headless_visual_skip and not w.tree_light_proof_a122.applied and w.tree_light_proof_a122.actual_material_slots==0)
   var facade:Dictionary=w.home.house.facade_a55_proof()
   assert(facade.solid_wall_meshes==108 and facade.white_gable_panels==4 and facade.all_wall_surfaces_exact_material and facade.original_wood_trim_door_roof_retained)
   assert(str(facade.plaster_texture).ends_with("/white_plaster_02/clean-plaster.jpg"))

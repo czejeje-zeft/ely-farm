@@ -1,0 +1,122 @@
+{
+  "scope": "Exact full-game A121R2 A/B QA source, with A122 binding; actual native EXIT0 PASS5. Runtime source is candidate, enable using dedicated production class. No rendering or Windows in this packaging step.",
+  "payload": {
+    "native/climate_director_a121r2_photo_candidate.gd": {
+      "sha256": "d77862dea7cf604519357bca3334cbc8ea3a49a2e3aa8c8daaac718bf21c664e",
+      "bytes": 477
+    },
+    "native/lunar_binding_a121r2_photo_candidate.gd": {
+      "sha256": "f792eabaaf28c80c122cbb0c164ee3f1a3703778b025cb812bc80e500db8c537",
+      "bytes": 5692
+    },
+    "native/climate_sky_a121r2_photo_candidate.gdshader": {
+      "sha256": "3e31234660d948271526e01f79a9eec137bf0d7d14b8ec8907728e6f29e99e1f",
+      "bytes": 4560
+    },
+    "native/assets/generated/sky-a121r2/qwantani_noon_diffuse_repaired.hdr": {
+      "sha256": "83823110b04bd1b5c201400bd84a20cd0b77cb9964ffc72c83be40215b3b6009",
+      "bytes": 8458291
+    },
+    "native/assets/generated/sky-a121r2/kloofendal_48d_partly_cloudy_puresky.hdr": {
+      "sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198",
+      "bytes": 5451493
+    },
+    "native/assets/generated/sky-a121r2/manifest.json": {
+      "sha256": "5d12441a63800b8d5df633ce76c977104a7b0fc21ce70cd01206890ff6e42ded",
+      "bytes": 3288
+    },
+    "native/tree_light_a122_candidate.gd": {
+      "sha256": "54afdf51006e848fec60a0f05850213cbe3a1ed1164aada1d27d1e0a9f437cb9",
+      "bytes": 5940
+    },
+    "native/forest_card_a31_a122.gdshader": {
+      "sha256": "e569fd099761ad81b9b6d54091934de1f35cd00496394b74f60a863f226ba1d8",
+      "bytes": 1237
+    },
+    "native/forest_card_a73_a122.gdshader": {
+      "sha256": "840082c09241691d952b3a4add4744626c6990c856544d6f5f249176f9189f1d",
+      "bytes": 2591
+    },
+    "native/forest_standard_card_a122.gdshader": {
+      "sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+      "bytes": 1680
+    },
+    "native/estate_a121r2_facade_photo_weather_qa.gd": {
+      "sha256": "ced5bc59274fb1f783d4542ffcc47ee85f806477c9f04f6582d5b0dc1e375242",
+      "bytes": 8159
+    },
+    "native/estate_a121r2_facade_photo_weather_qa.tscn": {
+      "sha256": "ee4139cb281de67b77bc5d0c093d854b354b6cd7d0b926544a333cd539a7c711",
+      "bytes": 206
+    },
+    "proof/actual_native_proof.json": {
+      "sha256": "3f77ae3a345afec669ecb884c329a448197df94198954b6064ca1c15925cc421",
+      "bytes": 20655
+    },
+    "proof/fixture-r2.log": {
+      "sha256": "824f28993ef594f9511f338833c6c24dfef214118dbea6d315e53fcf17a11388",
+      "bytes": 113
+    },
+    "proof/fixture-import-r2.log": {
+      "sha256": "c62ee9db05532d6c80f9aa4543c7fd49dcd7c2d72e98f380dfb75c7138fe9865",
+      "bytes": 1646
+    },
+    "proof/fixture/proof.json": {
+      "sha256": "5927e376b615c1e2c3975647f42c4f78f0134e890227483db11ed98d1d6c526c",
+      "bytes": 2103
+    },
+    "proof/clear-repair-proof.json": {
+      "sha256": "92b3ac49cd17a34098e29e291491d99d581d720621ffe93d746e82339f8ddc30",
+      "bytes": 575
+    },
+    "proof/inspect_hdr.py": {
+      "sha256": "ff779206a04d671f096a4e8d8609d62486eec98282d30df53bd3b4f13d472618",
+      "bytes": 2877
+    },
+    "proof/repair_clear.py": {
+      "sha256": "68b3b5dd5eea9d5d8dce56b3cea19c1e8ab9d38ec75de0153aa929190dd3cbf0",
+      "bytes": 2157
+    }
+  },
+  "required_existing_source_references": {
+    "climate_sky_a110_lunar_candidate.gdshader": "a6679165f2f1181dafdfd502fd36ce2a4d55198a76725a0e89aca13ba78cdefa",
+    "lunar_binding_a110r21_candidate.gd": "f46c4caedee42fe91012606f2246e311fe05348ca9acb03d555deb35e2b8ad43",
+    "solar_position_a109.gd": "966f7ed357f1643999ddc39e521c452eca440034118f3ee38c0b43c07beafb2d",
+    "lunar_binding_a110_candidate.gd": "208412f412df1dcfcd9fd9d85bd35bab89ccc62ba70131ce8957620e646d2c35",
+    "sim_historical_climate_s1.gd": "1efc946ac54597da691a083e9b35644586e05e5054bb32095fbf7679e6d1904f",
+    "lunar_disk_a110r21_candidate.gdshader": "6765aec4d385db0f159d519ac4800a2403e2dfd4862961972608af8ebb96d90c",
+    "climate_sky_a109_solar_candidate.gdshader": "304697d4c61e10165d4f6b30fc4d0d94ff768caac7f703162f42783609023f4c",
+    "solar_binding_a109_candidate.gd": "f1a926e376705ad13e61bc204f9069c4c47389ab6a523d9659efefb27df965b0",
+    "lunar_position_a110.gd": "eb9c43d2cc925347a4d4da712b6b250a05900d05d36c43adda40fb0a59b52b32",
+    "climate_sky_a110r21_celestial_candidate.gdshader": "9c9d0e6de0fae91573e2a0597683c49ac12f66f764cbfa0dc30cdb034fbafbfd"
+  },
+  "native_screenshot_library": {
+    "clear-A121R2-photo.png": {
+      "library_id": "libfile_fde3_f-1260b0dd6bc08191a0d05d1ceef2cd66_8b63caf20ef8819198f754f8ee8ce250",
+      "sha256": "bebc3197a15b395482bc4e39e165c490c6d826c66865357950fd28111b55cb69",
+      "bytes": 3538069
+    },
+    "overcast-A121R2-photo.png": {
+      "library_id": "libfile_fde3_f-732df3e60af88191b5b529218dd2a673_8b63caf20ef8819198f754f8ee8ce250",
+      "sha256": "63bab2756b6d9761e9b4a03d2c4994b993098faf5cf1add2df9a393c448877c3",
+      "bytes": 3004767
+    },
+    "night-A121R2-photo.png": {
+      "library_id": "libfile_fde3_f-8000dfd721fc8191967aace3fa454272_8b63caf20ef8819198f754f8ee8ce250",
+      "sha256": "db87ae01fa0fe17e0f3e6e8e1f60f7dcba341c59eeb19df3861eba2d9b0a0b8b",
+      "bytes": 1000163
+    }
+  },
+  "native_proof_library": "libfile_fde3_f-0b352c9b3498819196134d11a893a225_8b63caf20ef8819198f754f8ee8ce250",
+  "native_baseline_captures_not_in_library": [
+    "clear-A115-before.png",
+    "overcast-A115-before.png"
+  ],
+  "source_original_reference_archive": "libfile_fde3_f-4c5391e54d5081919bcf723ba8b8273f_8b63caf20ef8819198f754f8ee8ce250",
+  "candidate_approval": "narrow sky and far-tree response accepted, not whole game photoreal",
+  "a122_source_actual_archive": {
+    "library_id": "libfile_fde3_f-20247a87db3c8191bbf58ea3bffae460_8b63caf20ef8819198f754f8ee8ce250",
+    "sha256": "25ead68cc5b52e72a76ce716bd16c9dc99be5e8357ee2bede7fecfc668dbb74b",
+    "all_four_runtime_files_byte_exact_with_actual_archive": true
+  }
+}

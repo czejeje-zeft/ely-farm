@@ -1,6 +1,14 @@
 extends "res://estate_integrated_a115_r5_seating_overlay.gd"
 ## Combined review only: A115 R61 house, cache, R5 chair recovery, source bed and shower, S7D canonical ports.
 const LifeNeeds=preload("res://needs_stations_a115_shower_occupancy.gd")
+const TreeLightA122=preload("res://tree_light_a122_candidate.gd")
+const Director121=preload("res://climate_director_a121r2_photo_candidate.gd")
+var tree_light_a122:Node
+var tree_light_proof_a122:Dictionary={}
+func use_tree_light_a122()->bool:return true
+func create_climate_director()->ClimateDirector:
+ if DisplayServer.get_name()=="headless":return super.create_climate_director()
+ var d:=Director121.new();d.home=home;return d
 func create_needs_ui101()->StationsR2:return LifeNeeds.new()
 func a33_path()->String:return "user://elyfarm-a115-life-s7d-review-save.json"
 func settings_path()->String:return "user://elyfarm-a115-life-s7d-review-settings.json"
@@ -13,3 +21,18 @@ func _ready()->void:
  if simulation_fault.is_empty():
   assert(not is_instance_valid(finish57) and lights_a55.fixture_count==45)
   print("A55_EXACT_FACADE_SOURCE_GATE ",JSON.stringify(home.house.facade_a55_proof()))
+  if not use_tree_light_a122():
+   tree_light_proof_a122={"qa_manual_binding":true,"applied":false}
+  elif DisplayServer.get_name()=="headless":
+   tree_light_proof_a122={"headless_visual_skip":true,"applied":false,"actual_material_slots":0}
+  else:
+   tree_light_a122=TreeLightA122.new();tree_light_a122.name="FarTreePhysicalLightA122";add_child(tree_light_a122)
+   tree_light_proof_a122=tree_light_a122.install(self)
+   tree_light_proof_a122["applied"]=true
+   assert(tree_light_proof_a122.actual_material_slots==44,"A122 exact runtime material source count")
+  print("A122_TREE_LIGHT_RUNTIME_GATE ",JSON.stringify(tree_light_proof_a122))
+  if DisplayServer.get_name()!="headless" and use_tree_light_a122():assert(climate_director.get("celestial_binding110").get("photo_enabled"),"A121R2 actual sky binding not enabled")
+func apply_a55_sample(s:Dictionary)->void:
+ super.apply_a55_sample(s)
+ if is_instance_valid(tree_light_a122):
+  tree_light_a122.apply(s,geometry.sun,geometry.world_environment)

@@ -1,0 +1,22 @@
+{
+  "original_sha256": "d070d48c8e802c92027b0f7b1965b5bd820b0d25afca225503abfec67e00ad07",
+  "repaired_sha256": "83823110b04bd1b5c201400bd84a20cd0b77cb9964ffc72c83be40215b3b6009",
+  "repaired_size_bytes": 8458291,
+  "outside_angular_cap_max_abs_rgb": 0.0,
+  "outside_angular_cap_p99_abs_rgb": 0.0,
+  "diffuse_peak_inside_24_linear_rgb": 0.515625,
+  "diffuse_peak_entire_sky_linear_rgb": 0.765625,
+  "source_fit_degree": 3,
+  "source_fit_degrees": [
+    19,
+    95
+  ],
+  "blend_degrees": [
+    12,
+    24
+  ],
+  "source_peak_uv": [
+    0.600341796875,
+    0.22314453125
+  ]
+}

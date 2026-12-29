@@ -1,0 +1,654 @@
+{
+	"actual_native": true,
+	"facade_unchanged": true,
+	"geometry_unchanged": true,
+	"native_visual_acceptance_pending": true,
+	"same_camera": true,
+	"same_weather_source": true,
+	"views": [
+		{
+			"actual_ambient_energy": 0.104999996721745,
+			"actual_primary_energy": 0.0,
+			"binding": {},
+			"camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"clock": 1811278800.0,
+			"cloud": 0.98,
+			"draws": 2176,
+			"id": "before-night",
+			"size": [
+				1920,
+				1050
+			],
+			"solar_wm2": 0.0,
+			"sources": {
+				"A73_materials": 2,
+				"belt_batches": 32,
+				"belt_count": 850,
+				"canonical_tree_records": 43,
+				"legacyA31_shaders": 2,
+				"near_active": 2,
+				"private": [
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-83.3, -0.07, -93.2)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-1.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.983844, 0.0, -0.17903), Y: (0.0, 1.0, 0.0), Z: (0.17903, 0.0, 0.983844), O: (-84.3, -0.07, -80.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.803046, 0.0, 0.595917), Y: (0.0, 1.0, 0.0), Z: (-0.595917, 0.0, -0.803046), O: (-81.3, -0.07, -72.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.817819, 0.0, 0.575475), Y: (0.0, 1.0, 0.0), Z: (-0.575475, 0.0, 0.817819), O: (-58.0, -0.07, -88.5)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.289765, 0.0, -0.957098), Y: (0.0, 1.0, 0.0), Z: (0.957098, 0.0, 0.289765), O: (-74.0, -0.07, -105.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 1,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.999682, 0.0, 0.025219), Y: (0.0, 1.0, 0.0), Z: (-0.025219, 0.0, -0.999682), O: (-87.2, -0.07, -79.5)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-2.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.337656, 0.0, 0.941269), Y: (0.0, 1.0, 0.0), Z: (-0.941269, 0.0, 0.337656), O: (-78.0, -0.07, -75.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-candidates/broadleaf-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.787762, 0.0, -0.61598), Y: (0.0, 1.0, 0.0), Z: (0.61598, 0.0, 0.787762), O: (-59.9, 0.052, -102.0)]"
+					}
+				]
+			}
+		},
+		{
+			"actual_ambient_energy": 0.104999996721745,
+			"actual_primary_energy": 0.0,
+			"binding": {
+				"actual_material_slots": 44,
+				"families": {
+					"a31": 2,
+					"a73": 2,
+					"belt": 32,
+					"courtyard": 8
+				},
+				"geometry_changed": false,
+				"house_changed": false,
+				"latest": {
+					"actual_ambient_color": "8192b7ff",
+					"actual_ambient_energy": 0.104999996721745,
+					"actual_cloud_fraction": 0.98,
+					"actual_primary_energy": 0.0,
+					"legacy_day_light": 0.1,
+					"night_emission_zero": true,
+					"solar_elevation_deg": -45.9164371186288,
+					"source_day_weight": 0.0,
+					"weather_radiance_ratio": 0.0271168407077762
+				},
+				"sky_changed": false
+			},
+			"camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"clock": 1811278800.0,
+			"cloud": 0.98,
+			"draws": 2178,
+			"id": "after-night",
+			"size": [
+				1920,
+				1050
+			],
+			"solar_wm2": 0.0,
+			"sources": {
+				"A73_materials": 2,
+				"belt_batches": 32,
+				"belt_count": 850,
+				"canonical_tree_records": 43,
+				"legacyA31_shaders": 2,
+				"near_active": 2,
+				"private": [
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-83.3, -0.07, -93.2)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-1.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.983844, 0.0, -0.17903), Y: (0.0, 1.0, 0.0), Z: (0.17903, 0.0, 0.983844), O: (-84.3, -0.07, -80.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.803046, 0.0, 0.595917), Y: (0.0, 1.0, 0.0), Z: (-0.595917, 0.0, -0.803046), O: (-81.3, -0.07, -72.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.817819, 0.0, 0.575475), Y: (0.0, 1.0, 0.0), Z: (-0.575475, 0.0, 0.817819), O: (-58.0, -0.07, -88.5)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.289765, 0.0, -0.957098), Y: (0.0, 1.0, 0.0), Z: (0.957098, 0.0, 0.289765), O: (-74.0, -0.07, -105.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 1,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.999682, 0.0, 0.025219), Y: (0.0, 1.0, 0.0), Z: (-0.025219, 0.0, -0.999682), O: (-87.2, -0.07, -79.5)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-2.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.337656, 0.0, 0.941269), Y: (0.0, 1.0, 0.0), Z: (-0.941269, 0.0, 0.337656), O: (-78.0, -0.07, -75.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-candidates/broadleaf-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.787762, 0.0, -0.61598), Y: (0.0, 1.0, 0.0), Z: (0.61598, 0.0, 0.787762), O: (-59.9, 0.052, -102.0)]"
+					}
+				]
+			}
+		},
+		{
+			"actual_ambient_energy": 0.370000004768372,
+			"actual_primary_energy": 0.622542321681976,
+			"binding": {
+				"actual_material_slots": 44,
+				"families": {
+					"a31": 2,
+					"a73": 2,
+					"belt": 32,
+					"courtyard": 8
+				},
+				"geometry_changed": false,
+				"house_changed": false,
+				"latest": {
+					"actual_ambient_color": "e6e6e5ff",
+					"actual_ambient_energy": 0.370000004768372,
+					"actual_cloud_fraction": 0.135,
+					"actual_primary_energy": 0.622542321681976,
+					"legacy_day_light": 1.0,
+					"night_emission_zero": false,
+					"solar_elevation_deg": 68.8179428749004,
+					"source_day_weight": 1.0,
+					"weather_radiance_ratio": 0.975583138575191
+				},
+				"sky_changed": false
+			},
+			"camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"clock": 1811244600.0,
+			"cloud": 0.135,
+			"draws": 1626,
+			"id": "after-clear",
+			"size": [
+				1920,
+				1050
+			],
+			"solar_wm2": 794.0,
+			"sources": {
+				"A73_materials": 2,
+				"belt_batches": 32,
+				"belt_count": 850,
+				"canonical_tree_records": 43,
+				"legacyA31_shaders": 2,
+				"near_active": 2,
+				"private": [
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-83.3, -0.07, -93.2)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-1.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.983844, 0.0, -0.17903), Y: (0.0, 1.0, 0.0), Z: (0.17903, 0.0, 0.983844), O: (-84.3, -0.07, -80.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.803046, 0.0, 0.595917), Y: (0.0, 1.0, 0.0), Z: (-0.595917, 0.0, -0.803046), O: (-81.3, -0.07, -72.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.817819, 0.0, 0.575475), Y: (0.0, 1.0, 0.0), Z: (-0.575475, 0.0, 0.817819), O: (-58.0, -0.07, -88.5)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.289765, 0.0, -0.957098), Y: (0.0, 1.0, 0.0), Z: (0.957098, 0.0, 0.289765), O: (-74.0, -0.07, -105.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 1,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.999682, 0.0, 0.025219), Y: (0.0, 1.0, 0.0), Z: (-0.025219, 0.0, -0.999682), O: (-87.2, -0.07, -79.5)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-2.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.337656, 0.0, 0.941269), Y: (0.0, 1.0, 0.0), Z: (-0.941269, 0.0, 0.337656), O: (-78.0, -0.07, -75.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-candidates/broadleaf-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.787762, 0.0, -0.61598), Y: (0.0, 1.0, 0.0), Z: (0.61598, 0.0, 0.787762), O: (-59.9, 0.052, -102.0)]"
+					}
+				]
+			}
+		},
+		{
+			"actual_ambient_energy": 0.370000004768372,
+			"actual_primary_energy": 0.0213188417255878,
+			"binding": {
+				"actual_material_slots": 44,
+				"families": {
+					"a31": 2,
+					"a73": 2,
+					"belt": 32,
+					"courtyard": 8
+				},
+				"geometry_changed": false,
+				"house_changed": false,
+				"latest": {
+					"actual_ambient_color": "e6e6e5ff",
+					"actual_ambient_energy": 0.370000004768372,
+					"actual_cloud_fraction": 0.975,
+					"actual_primary_energy": 0.0213188417255878,
+					"legacy_day_light": 1.0,
+					"night_emission_zero": false,
+					"solar_elevation_deg": 72.2049442826805,
+					"source_day_weight": 1.0,
+					"weather_radiance_ratio": 0.281226127172366
+				},
+				"sky_changed": false
+			},
+			"camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"clock": 1809948600.0,
+			"cloud": 0.975,
+			"draws": 1610,
+			"id": "after-overcast",
+			"size": [
+				1920,
+				1050
+			],
+			"solar_wm2": 515.0,
+			"sources": {
+				"A73_materials": 2,
+				"belt_batches": 32,
+				"belt_count": 850,
+				"canonical_tree_records": 43,
+				"legacyA31_shaders": 2,
+				"near_active": 2,
+				"private": [
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-83.3, -0.07, -93.2)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-1.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.983844, 0.0, -0.17903), Y: (0.0, 1.0, 0.0), Z: (0.17903, 0.0, 0.983844), O: (-84.3, -0.07, -80.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.803046, 0.0, 0.595917), Y: (0.0, 1.0, 0.0), Z: (-0.595917, 0.0, -0.803046), O: (-81.3, -0.07, -72.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.817819, 0.0, 0.575475), Y: (0.0, 1.0, 0.0), Z: (-0.575475, 0.0, 0.817819), O: (-58.0, -0.07, -88.5)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.289765, 0.0, -0.957098), Y: (0.0, 1.0, 0.0), Z: (0.957098, 0.0, 0.289765), O: (-74.0, -0.07, -105.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 1,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.999682, 0.0, 0.025219), Y: (0.0, 1.0, 0.0), Z: (-0.025219, 0.0, -0.999682), O: (-87.2, -0.07, -79.5)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-2.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.337656, 0.0, 0.941269), Y: (0.0, 1.0, 0.0), Z: (-0.941269, 0.0, 0.337656), O: (-78.0, -0.07, -75.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "res://forest_standard_card_a122.gdshader",
+						"source": "res://assets/generated/tree-candidates/broadleaf-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.787762, 0.0, -0.61598), Y: (0.0, 1.0, 0.0), Z: (0.61598, 0.0, 0.787762), O: (-59.9, 0.052, -102.0)]"
+					}
+				]
+			}
+		},
+		{
+			"actual_ambient_energy": 0.370000004768372,
+			"actual_primary_energy": 0.622542321681976,
+			"binding": {
+				"actual_material_slots": 44,
+				"families": {
+					"a31": 2,
+					"a73": 2,
+					"belt": 32,
+					"courtyard": 8
+				},
+				"geometry_changed": false,
+				"house_changed": false,
+				"latest": {
+					"actual_ambient_color": "e6e6e5ff",
+					"actual_ambient_energy": 0.370000004768372,
+					"actual_cloud_fraction": 0.975,
+					"actual_primary_energy": 0.0213188417255878,
+					"legacy_day_light": 1.0,
+					"night_emission_zero": false,
+					"solar_elevation_deg": 72.2049442826805,
+					"source_day_weight": 1.0,
+					"weather_radiance_ratio": 0.281226127172366
+				},
+				"sky_changed": false
+			},
+			"camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"clock": 1811244600.0,
+			"cloud": 0.135,
+			"draws": 1622,
+			"id": "before-clear",
+			"size": [
+				1920,
+				1050
+			],
+			"solar_wm2": 794.0,
+			"sources": {
+				"A73_materials": 2,
+				"belt_batches": 32,
+				"belt_count": 850,
+				"canonical_tree_records": 43,
+				"legacyA31_shaders": 2,
+				"near_active": 2,
+				"private": [
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-83.3, -0.07, -93.2)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-1.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.983844, 0.0, -0.17903), Y: (0.0, 1.0, 0.0), Z: (0.17903, 0.0, 0.983844), O: (-84.3, -0.07, -80.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.803046, 0.0, 0.595917), Y: (0.0, 1.0, 0.0), Z: (-0.595917, 0.0, -0.803046), O: (-81.3, -0.07, -72.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.817819, 0.0, 0.575475), Y: (0.0, 1.0, 0.0), Z: (-0.575475, 0.0, 0.817819), O: (-58.0, -0.07, -88.5)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.289765, 0.0, -0.957098), Y: (0.0, 1.0, 0.0), Z: (0.957098, 0.0, 0.289765), O: (-74.0, -0.07, -105.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 1,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.999682, 0.0, 0.025219), Y: (0.0, 1.0, 0.0), Z: (-0.025219, 0.0, -0.999682), O: (-87.2, -0.07, -79.5)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-2.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.337656, 0.0, 0.941269), Y: (0.0, 1.0, 0.0), Z: (-0.941269, 0.0, 0.337656), O: (-78.0, -0.07, -75.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-candidates/broadleaf-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.787762, 0.0, -0.61598), Y: (0.0, 1.0, 0.0), Z: (0.61598, 0.0, 0.787762), O: (-59.9, 0.052, -102.0)]"
+					}
+				]
+			}
+		},
+		{
+			"actual_ambient_energy": 0.370000004768372,
+			"actual_primary_energy": 0.0213188417255878,
+			"binding": {
+				"actual_material_slots": 44,
+				"families": {
+					"a31": 2,
+					"a73": 2,
+					"belt": 32,
+					"courtyard": 8
+				},
+				"geometry_changed": false,
+				"house_changed": false,
+				"latest": {
+					"actual_ambient_color": "e6e6e5ff",
+					"actual_ambient_energy": 0.370000004768372,
+					"actual_cloud_fraction": 0.975,
+					"actual_primary_energy": 0.0213188417255878,
+					"legacy_day_light": 1.0,
+					"night_emission_zero": false,
+					"solar_elevation_deg": 72.2049442826805,
+					"source_day_weight": 1.0,
+					"weather_radiance_ratio": 0.281226127172366
+				},
+				"sky_changed": false
+			},
+			"camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"clock": 1809948600.0,
+			"cloud": 0.975,
+			"draws": 1606,
+			"id": "before-overcast",
+			"size": [
+				1920,
+				1050
+			],
+			"solar_wm2": 515.0,
+			"sources": {
+				"A73_materials": 2,
+				"belt_batches": 32,
+				"belt_count": 850,
+				"canonical_tree_records": 43,
+				"legacyA31_shaders": 2,
+				"near_active": 2,
+				"private": [
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-83.3, -0.07, -93.2)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-1.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.983844, 0.0, -0.17903), Y: (0.0, 1.0, 0.0), Z: (0.17903, 0.0, 0.983844), O: (-84.3, -0.07, -80.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.803046, 0.0, 0.595917), Y: (0.0, 1.0, 0.0), Z: (-0.595917, 0.0, -0.803046), O: (-81.3, -0.07, -72.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.817819, 0.0, 0.575475), Y: (0.0, 1.0, 0.0), Z: (-0.575475, 0.0, 0.817819), O: (-58.0, -0.07, -88.5)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.289765, 0.0, -0.957098), Y: (0.0, 1.0, 0.0), Z: (0.957098, 0.0, 0.289765), O: (-74.0, -0.07, -105.8)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 1,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_01-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (-0.999682, 0.0, 0.025219), Y: (0.0, 1.0, 0.0), Z: (-0.025219, 0.0, -0.999682), O: (-87.2, -0.07, -79.5)]"
+					},
+					{
+						"far_visible": false,
+						"lod": 0,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-a26/island_tree_02-card-2.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.337656, 0.0, 0.941269), Y: (0.0, 1.0, 0.0), Z: (-0.941269, 0.0, 0.337656), O: (-78.0, -0.07, -75.0)]"
+					},
+					{
+						"far_visible": true,
+						"lod": 2,
+						"override_shader": "StandardMaterial3D",
+						"source": "res://assets/generated/tree-candidates/broadleaf-card-3.png",
+						"source_tint": "b7c2b0ff",
+						"world": "[X: (0.787762, 0.0, -0.61598), Y: (0.0, 1.0, 0.0), Z: (0.61598, 0.0, 0.787762), O: (-59.9, 0.052, -102.0)]"
+					}
+				]
+			}
+		}
+	]
+}

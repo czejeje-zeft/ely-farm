@@ -1,0 +1,182 @@
+{
+  "near_bark_control": {
+    "roi": [
+      97,
+      565,
+      135,
+      600
+    ],
+    "values": {
+      "before-clear": 0.06539604199425864,
+      "after-clear": 0.0653944507572573,
+      "before-overcast": 0.02900164464413152,
+      "after-overcast": 0.02899736205484778,
+      "before-night": 3.179942913283161e-05,
+      "after-night": 3.1943115716108606e-05,
+      "clear_after_before": 0.9999756676864103,
+      "before_overcast_clear": 0.4434770631329291,
+      "after_overcast_clear": 0.443422365645142,
+      "night_after_before": 1.0045185271306851
+    }
+  },
+  "mid_tree_bark": {
+    "roi": [
+      570,
+      526,
+      591,
+      553
+    ],
+    "values": {
+      "before-clear": 0.13274477590080647,
+      "after-clear": 0.12926593096753078,
+      "before-overcast": 0.13280802131101146,
+      "after-overcast": 0.03289732601196711,
+      "before-night": 0.0,
+      "after-night": 0.00030180002561792994,
+      "clear_after_before": 0.9737929804795086,
+      "before_overcast_clear": 1.0004764436850777,
+      "after_overcast_clear": 0.25449339795673087,
+      "night_after_before": 301800.02561792993
+    }
+  },
+  "mid_crown": {
+    "roi": [
+      535,
+      444,
+      615,
+      475
+    ],
+    "values": {
+      "before-clear": 0.10231725906561624,
+      "after-clear": 0.09953181058616431,
+      "before-overcast": 0.10232750917238756,
+      "after-overcast": 0.023466200391687467,
+      "before-night": 0.0,
+      "after-night": 2.2630580245680614e-05,
+      "clear_after_before": 0.9727763575286392,
+      "before_overcast_clear": 1.0001001796457891,
+      "after_overcast_clear": 0.235765834595894,
+      "night_after_before": 22630.580245680612
+    }
+  },
+  "offending_tree_bark": {
+    "roi": [
+      851,
+      547,
+      880,
+      577
+    ],
+    "values": {
+      "before-clear": 0.0710775239546629,
+      "after-clear": 0.06942662157865818,
+      "before-overcast": 0.06406483204389551,
+      "after-overcast": 0.01727361542229989,
+      "before-night": 0.05937642578012879,
+      "after-night": 3.0493646517359304e-06,
+      "clear_after_before": 0.9767732148765095,
+      "before_overcast_clear": 0.9013374197553582,
+      "after_overcast_clear": 0.2488039174242322,
+      "night_after_before": 5.1356487219822614e-05
+    }
+  },
+  "offending_tree_crown": {
+    "roi": [
+      811,
+      442,
+      925,
+      480
+    ],
+    "values": {
+      "before-clear": 0.05061518197747441,
+      "after-clear": 0.049249568948974545,
+      "before-overcast": 0.05062451125092594,
+      "after-overcast": 0.012630880284333849,
+      "before-night": 0.046634518794591344,
+      "after-night": 3.5077966076613575e-07,
+      "clear_after_before": 0.9730196953730679,
+      "before_overcast_clear": 1.0001843176906027,
+      "after_overcast_clear": 0.2564668189770389,
+      "night_after_before": 7.521888717479788e-06
+    }
+  },
+  "background_foliage": {
+    "roi": [
+      385,
+      526,
+      465,
+      550
+    ],
+    "values": {
+      "before-clear": 0.03535756874333,
+      "after-clear": 0.03523688761531865,
+      "before-overcast": 0.03468522268890693,
+      "after-overcast": 0.03335683739678272,
+      "before-night": 2.939500748699893e-06,
+      "after-night": 2.826436947327951e-06,
+      "clear_after_before": 0.996586837491927,
+      "before_overcast_clear": 0.9809843810443019,
+      "after_overcast_clear": 0.9466453950456563,
+      "night_after_before": 0.9615363930688063
+    }
+  },
+  "house_wall_control": {
+    "roi": [
+      1520,
+      474,
+      1550,
+      505
+    ],
+    "values": {
+      "before-clear": 0.15109859945969248,
+      "after-clear": 0.15109859945969248,
+      "before-overcast": 0.15826256620108575,
+      "after-overcast": 0.15826256620108575,
+      "before-night": 0.050426972110010994,
+      "after-night": 0.050426972110010994,
+      "clear_after_before": 1.0,
+      "before_overcast_clear": 1.0474125290837282,
+      "after_overcast_clear": 1.0474125290837282,
+      "night_after_before": 1.0
+    }
+  },
+  "lamp_control": {
+    "roi": [
+      1150,
+      865,
+      1170,
+      875
+    ],
+    "values": {
+      "before-clear": 0.3192511735731335,
+      "after-clear": 0.3192511735731335,
+      "before-overcast": 0.32282720231915424,
+      "after-overcast": 0.32282720231915424,
+      "before-night": 0.9404514163283988,
+      "after-night": 0.9404514163283988,
+      "clear_after_before": 1.0,
+      "before_overcast_clear": 1.0112013018025807,
+      "after_overcast_clear": 1.0112013018025807,
+      "night_after_before": 1.0
+    }
+  },
+  "lawn_control": {
+    "roi": [
+      320,
+      760,
+      390,
+      800
+    ],
+    "values": {
+      "before-clear": 0.1108967765673346,
+      "after-clear": 0.11084946233523098,
+      "before-overcast": 0.021564051040262044,
+      "after-overcast": 0.02149168430873203,
+      "before-night": 0.0,
+      "after-night": 0.0,
+      "clear_after_before": 0.9995733488964407,
+      "before_overcast_clear": 0.1944515585371296,
+      "after_overcast_clear": 0.19388171900858547,
+      "night_after_before": 0.0
+    }
+  }
+}

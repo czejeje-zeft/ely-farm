@@ -1,0 +1,93 @@
+{
+  "scope": "Two exact CC0 photographic source HDRs, source-only. No game-native pixel acceptance. No cloud mask cutouts.",
+  "donors": [
+    {
+      "id": "qwantani_noon_puresky",
+      "authors": {
+        "Greg Zaal": "Photography",
+        "Jarod Guest": "Processing"
+      },
+      "license": "CC0",
+      "asset_url": "https://polyhaven.com/a/qwantani_noon_puresky",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/qwantani_noon_puresky_2k.hdr",
+      "md5": "a316dccf04a17de5581240ed172790f0",
+      "sha256": "d070d48c8e802c92027b0f7b1965b5bd820b0d25afca225503abfec67e00ad07",
+      "bytes": 4184949,
+      "source_stats": {
+        "peak_uv": [
+          0.600341796875,
+          0.22314453125
+        ],
+        "peak_linear_luma": 135094.0672,
+        "blue_med": 0.1069341796875,
+        "neutral_heuristic": 0.03298128791,
+        "annulus_10_14_p75_luma": 0.340953125
+      }
+    },
+    {
+      "id": "kloofendal_48d_partly_cloudy_puresky",
+      "authors": {
+        "Greg Zaal": "Original",
+        "Jarod Guest": "Sky edits"
+      },
+      "license": "CC0",
+      "asset_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_48d_partly_cloudy_puresky_2k.hdr",
+      "md5": "2eba3a4d7eeb23cbfbeca364c97e7980",
+      "sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198",
+      "bytes": 5451493,
+      "source_stats": {
+        "peak_uv": [
+          0.594970703125,
+          0.23388671875
+        ],
+        "peak_linear_luma": 72558.7968,
+        "blue_med": 0.208262890625,
+        "neutral_heuristic": 0.10846744386,
+        "annulus_10_14_p75_luma": 0.8636359375
+      }
+    }
+  ],
+  "reference": [
+    "https://raw.githubusercontent.com/godotengine/godot/4.8/drivers/gles3/shaders/sky.glsl",
+    "https://polyhaven.com/a/qwantani_noon_puresky",
+    "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky"
+  ],
+  "clear_exposure_alignment": 1.9475801959076022,
+  "photo_blend_anchors": [
+    0,
+    0.135,
+    0.65,
+    0.975
+  ],
+  "note": "Cloud fraction drives continuous photographic donor weights; donor heuristic coverage not observed ERA5 cloud distribution. Calibrated source exposure from blue pixels outside 15deg solar glare. Existing A54 overcast and medium source retained. Only measured actual HDR source diffuse glare regions repaired; true solar disk stays astronomical. Source alpha masks absent.",
+  "clear_repair": {
+    "original_sha256": "d070d48c8e802c92027b0f7b1965b5bd820b0d25afca225503abfec67e00ad07",
+    "repaired_sha256": "83823110b04bd1b5c201400bd84a20cd0b77cb9964ffc72c83be40215b3b6009",
+    "repaired_size_bytes": 8458291,
+    "outside_angular_cap_max_abs_rgb": 0.0,
+    "outside_angular_cap_p99_abs_rgb": 0.0,
+    "diffuse_peak_inside_24_linear_rgb": 0.515625,
+    "diffuse_peak_entire_sky_linear_rgb": 0.765625,
+    "source_fit_degree": 3,
+    "source_fit_degrees": [
+      19,
+      95
+    ],
+    "blend_degrees": [
+      12,
+      24
+    ],
+    "source_peak_uv": [
+      0.600341796875,
+      0.22314453125
+    ]
+  },
+  "sparse_repair": {
+    "source": "same source HDR azimuth +0.1201171875 at same elevation",
+    "angular_blend_deg": [
+      7,
+      18
+    ]
+  }
+}

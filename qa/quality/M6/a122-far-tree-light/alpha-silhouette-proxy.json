@@ -1,0 +1,26 @@
+{
+  "offending_upper_crown": {
+    "box": [
+      740,
+      360,
+      1010,
+      475
+    ],
+    "before_green_mask_px": 17495,
+    "after_green_mask_px": 17507,
+    "intersection_over_union": 0.9939614902586306,
+    "note": "Color-classified shape proxy, not ground-truth alpha"
+  },
+  "mid_upper_crown": {
+    "box": [
+      460,
+      370,
+      705,
+      469
+    ],
+    "before_green_mask_px": 9787,
+    "after_green_mask_px": 9813,
+    "intersection_over_union": 0.9856144260966467,
+    "note": "Color-classified shape proxy, not ground-truth alpha"
+  }
+}

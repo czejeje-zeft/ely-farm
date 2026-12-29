@@ -1,0 +1,916 @@
+{
+	"a122_tree_binding": {
+		"actual_material_slots": 44,
+		"families": {
+			"a31": 2,
+			"a73": 2,
+			"belt": 32,
+			"courtyard": 8
+		},
+		"geometry_changed": false,
+		"house_changed": false,
+		"latest": {
+			"actual_ambient_color": "8192b7ff",
+			"actual_ambient_energy": 0.104999996721745,
+			"actual_cloud_fraction": 0.98,
+			"actual_primary_energy": 0.0,
+			"legacy_day_light": 0.1,
+			"night_emission_zero": true,
+			"solar_elevation_deg": -45.9164371186288,
+			"source_day_weight": 0.0,
+			"weather_radiance_ratio": 0.0271168407077762
+		},
+		"sky_changed": false
+	},
+	"actual_a115_world": true,
+	"actual_facade_a55_proof": {
+		"all_wall_surfaces_exact_material": true,
+		"original_wood_trim_door_roof_retained": true,
+		"plaster_color": "e9e1d6ff",
+		"plaster_texture": "res://assets/generated/house-a15/materials/white_plaster_02/clean-plaster.jpg",
+		"solid_wall_meshes": 108,
+		"white_gable_panels": 4
+	},
+	"actual_samples": [
+		{
+			"actual_camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"era5_cloud_cover_pct": 13.5,
+			"era5_ghi_wm2": 794.0,
+			"file": "clear-A115-before.png",
+			"frame_intervals_ms": [
+				68.358,
+				91.536,
+				109.972,
+				117.967,
+				118.253,
+				133.834,
+				156.994,
+				230.36
+			],
+			"lighting": {
+				"ambient": 0.370000004768372,
+				"daylight": 68.8179428749004,
+				"energy": 0.622542321681976,
+				"fixture_count": 45,
+				"fixture_metrics": {
+					"active_energy": 0.744923979043961,
+					"active_shadows": 1,
+					"daylight": 1.0,
+					"fixture_count": 45,
+					"groups": {
+						"access": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bath": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bed2": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bed3": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bedside": {
+							"active": 0,
+							"sources": 3,
+							"total_energy": 0.0
+						},
+						"daylight": {
+							"active": 3,
+							"sources": 3,
+							"total_energy": 0.744923979043961
+						},
+						"ensuite": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"food": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"hall": {
+							"active": 0,
+							"sources": 8,
+							"total_energy": 0.0
+						},
+						"laundry": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"library": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"living": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"master": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"office": {
+							"active": 0,
+							"sources": 3,
+							"total_energy": 0.0
+						},
+						"outside": {
+							"active": 0,
+							"sources": 14,
+							"total_energy": 0.0
+						},
+						"pendant": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"service": {
+							"active": 0,
+							"sources": 6,
+							"total_energy": 0.0
+						},
+						"stairs": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"work": {
+							"active": 0,
+							"sources": 8,
+							"total_energy": 0.0
+						}
+					},
+					"sources": 75,
+					"time": "11:30",
+					"visible_local_sources": 3
+				},
+				"moon_direction": "(-0.794052, -0.475876, 0.378183)",
+				"moon_visible": false,
+				"primary_body": "sun",
+				"sun_direction": "(0.039038, 0.932437, -0.359218)"
+			},
+			"median_interval_ms": 118.11,
+			"msaa": 2,
+			"nominal_clock": "Selasa, 25 Mei 2027 | 11:30 WIB",
+			"photo_weather_calibration": {},
+			"render_scale": 1.0,
+			"resolution": "(1920, 1050)",
+			"source_local_unix": 1685012400
+		},
+		{
+			"actual_camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"era5_cloud_cover_pct": 13.5,
+			"era5_ghi_wm2": 794.0,
+			"file": "clear-A121R2-photo.png",
+			"frame_intervals_ms": [
+				114.54,
+				116.595,
+				120.594,
+				121.965,
+				123.449,
+				124.773,
+				127.191,
+				130.726
+			],
+			"lighting": {
+				"ambient": 0.370000004768372,
+				"daylight": 68.8179428749004,
+				"energy": 0.622542321681976,
+				"fixture_count": 45,
+				"fixture_metrics": {
+					"active_energy": 0.744923979043961,
+					"active_shadows": 1,
+					"daylight": 1.0,
+					"fixture_count": 45,
+					"groups": {
+						"access": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bath": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bed2": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bed3": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bedside": {
+							"active": 0,
+							"sources": 3,
+							"total_energy": 0.0
+						},
+						"daylight": {
+							"active": 3,
+							"sources": 3,
+							"total_energy": 0.744923979043961
+						},
+						"ensuite": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"food": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"hall": {
+							"active": 0,
+							"sources": 8,
+							"total_energy": 0.0
+						},
+						"laundry": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"library": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"living": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"master": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"office": {
+							"active": 0,
+							"sources": 3,
+							"total_energy": 0.0
+						},
+						"outside": {
+							"active": 0,
+							"sources": 14,
+							"total_energy": 0.0
+						},
+						"pendant": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"service": {
+							"active": 0,
+							"sources": 6,
+							"total_energy": 0.0
+						},
+						"stairs": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"work": {
+							"active": 0,
+							"sources": 8,
+							"total_energy": 0.0
+						}
+					},
+					"sources": 75,
+					"time": "11:30",
+					"visible_local_sources": 3
+				},
+				"moon_direction": "(-0.794052, -0.475876, 0.378183)",
+				"moon_visible": false,
+				"primary_body": "sun",
+				"sun_direction": "(0.039038, 0.932437, -0.359218)"
+			},
+			"median_interval_ms": 122.707,
+			"msaa": 2,
+			"nominal_clock": "Selasa, 25 Mei 2027 | 11:30 WIB",
+			"photo_weather_calibration": {
+				"azimuth_uv": 0.0,
+				"cloud_fraction": 0.135,
+				"east_wind_proxy_mps": -1.28934383392334,
+				"ghi_wm2": 794.0,
+				"haurwitz_reference_wm2": 961.040818092678,
+				"ratio": 0.826187592714122,
+				"solar_anchor_u": 0.0172283407516067,
+				"south_wind_mps": -2.70407676696777,
+				"visual_only": true
+			},
+			"render_scale": 1.0,
+			"resolution": "(1920, 1050)",
+			"source_local_unix": 1685012400
+		},
+		{
+			"actual_camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"era5_cloud_cover_pct": 97.5,
+			"era5_ghi_wm2": 515.0,
+			"file": "overcast-A115-before.png",
+			"frame_intervals_ms": [
+				126.626,
+				129.393,
+				142.302,
+				145.343,
+				150.49,
+				152.614,
+				153.82,
+				168.562
+			],
+			"lighting": {
+				"ambient": 0.370000004768372,
+				"daylight": 72.2049442826805,
+				"energy": 0.0213188417255878,
+				"fixture_count": 45,
+				"fixture_metrics": {
+					"active_energy": 0.914940029382706,
+					"active_shadows": 1,
+					"daylight": 1.0,
+					"fixture_count": 45,
+					"groups": {
+						"access": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bath": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bed2": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bed3": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bedside": {
+							"active": 0,
+							"sources": 3,
+							"total_energy": 0.0
+						},
+						"daylight": {
+							"active": 3,
+							"sources": 3,
+							"total_energy": 0.914940029382706
+						},
+						"ensuite": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"food": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"hall": {
+							"active": 0,
+							"sources": 8,
+							"total_energy": 0.0
+						},
+						"laundry": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"library": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"living": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"master": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"office": {
+							"active": 0,
+							"sources": 3,
+							"total_energy": 0.0
+						},
+						"outside": {
+							"active": 0,
+							"sources": 14,
+							"total_energy": 0.0
+						},
+						"pendant": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"service": {
+							"active": 0,
+							"sources": 6,
+							"total_energy": 0.0
+						},
+						"stairs": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"work": {
+							"active": 0,
+							"sources": 8,
+							"total_energy": 0.0
+						}
+					},
+					"sources": 75,
+					"time": "11:30",
+					"visible_local_sources": 3
+				},
+				"moon_direction": "(0.750307, 0.488521, -0.445406)",
+				"moon_visible": true,
+				"primary_body": "sun",
+				"sun_direction": "(0.038208, 0.952156, -0.303215)"
+			},
+			"median_interval_ms": 147.9165,
+			"msaa": 2,
+			"nominal_clock": "Senin, 10 Mei 2027 | 11:30 WIB",
+			"photo_weather_calibration": {},
+			"render_scale": 1.0,
+			"resolution": "(1920, 1050)",
+			"source_local_unix": 1683716400
+		},
+		{
+			"actual_camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"era5_cloud_cover_pct": 97.5,
+			"era5_ghi_wm2": 515.0,
+			"file": "overcast-A121R2-photo.png",
+			"frame_intervals_ms": [
+				121.373,
+				123.808,
+				130.733,
+				131.632,
+				132.953,
+				133.832,
+				156.717,
+				158.615
+			],
+			"lighting": {
+				"ambient": 0.370000004768372,
+				"daylight": 72.2049442826805,
+				"energy": 0.0213188417255878,
+				"fixture_count": 45,
+				"fixture_metrics": {
+					"active_energy": 0.914940029382706,
+					"active_shadows": 1,
+					"daylight": 1.0,
+					"fixture_count": 45,
+					"groups": {
+						"access": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bath": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bed2": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bed3": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"bedside": {
+							"active": 0,
+							"sources": 3,
+							"total_energy": 0.0
+						},
+						"daylight": {
+							"active": 3,
+							"sources": 3,
+							"total_energy": 0.914940029382706
+						},
+						"ensuite": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"food": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"hall": {
+							"active": 0,
+							"sources": 8,
+							"total_energy": 0.0
+						},
+						"laundry": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"library": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"living": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"master": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"office": {
+							"active": 0,
+							"sources": 3,
+							"total_energy": 0.0
+						},
+						"outside": {
+							"active": 0,
+							"sources": 14,
+							"total_energy": 0.0
+						},
+						"pendant": {
+							"active": 0,
+							"sources": 4,
+							"total_energy": 0.0
+						},
+						"service": {
+							"active": 0,
+							"sources": 6,
+							"total_energy": 0.0
+						},
+						"stairs": {
+							"active": 0,
+							"sources": 2,
+							"total_energy": 0.0
+						},
+						"work": {
+							"active": 0,
+							"sources": 8,
+							"total_energy": 0.0
+						}
+					},
+					"sources": 75,
+					"time": "11:30",
+					"visible_local_sources": 3
+				},
+				"moon_direction": "(0.750307, 0.488521, -0.445406)",
+				"moon_visible": true,
+				"primary_body": "sun",
+				"sun_direction": "(0.038208, 0.952156, -0.303215)"
+			},
+			"median_interval_ms": 132.2925,
+			"msaa": 2,
+			"nominal_clock": "Senin, 10 Mei 2027 | 11:30 WIB",
+			"photo_weather_calibration": {
+				"azimuth_uv": 0.0,
+				"cloud_fraction": 0.975,
+				"east_wind_proxy_mps": -1.70053625106812,
+				"ghi_wm2": 515.0,
+				"haurwitz_reference_wm2": 982.651309208517,
+				"ratio": 0.524092315528293,
+				"solar_anchor_u": 0.0199498490098742,
+				"south_wind_mps": -0.294183820486069,
+				"visual_only": true
+			},
+			"render_scale": 1.0,
+			"resolution": "(1920, 1050)",
+			"source_local_unix": 1683716400
+		},
+		{
+			"actual_camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"era5_cloud_cover_pct": 98.0,
+			"era5_ghi_wm2": 0.0,
+			"file": "night-A121R2-photo.png",
+			"frame_intervals_ms": [
+				141.683,
+				158.591,
+				161.806,
+				162.547,
+				163.442,
+				164.288,
+				164.736,
+				165.417
+			],
+			"lighting": {
+				"ambient": 0.104999996721745,
+				"daylight": -45.9164371186288,
+				"energy": 0.0,
+				"fixture_count": 45,
+				"fixture_metrics": {
+					"active_energy": 33.8433295097202,
+					"active_shadows": 1,
+					"daylight": 0.0,
+					"fixture_count": 45,
+					"groups": {
+						"access": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.693574994802475
+						},
+						"bath": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 1.10254254937172
+						},
+						"bed2": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.846064388751984
+						},
+						"bed3": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.842496793717146
+						},
+						"bedside": {
+							"active": 3,
+							"sources": 3,
+							"total_energy": 0.399000003933907
+						},
+						"daylight": {
+							"active": 0,
+							"sources": 3,
+							"total_energy": 0.0
+						},
+						"ensuite": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.985429964959621
+						},
+						"food": {
+							"active": 4,
+							"sources": 4,
+							"total_energy": 2.62527877092361
+						},
+						"hall": {
+							"active": 8,
+							"sources": 8,
+							"total_energy": 2.31439341977239
+						},
+						"laundry": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.830800011754036
+						},
+						"library": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 1.11045774817467
+						},
+						"living": {
+							"active": 4,
+							"sources": 4,
+							"total_energy": 2.19021029770374
+						},
+						"master": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.909317508339882
+						},
+						"office": {
+							"active": 3,
+							"sources": 3,
+							"total_energy": 1.18806929700077
+						},
+						"outside": {
+							"active": 14,
+							"sources": 14,
+							"total_energy": 5.35400003194809
+						},
+						"pendant": {
+							"active": 4,
+							"sources": 4,
+							"total_energy": 2.87519586086273
+						},
+						"service": {
+							"active": 3,
+							"sources": 6,
+							"total_energy": 2.13079996407032
+						},
+						"stairs": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.829651653766632
+						},
+						"work": {
+							"active": 8,
+							"sources": 8,
+							"total_energy": 6.61604624986649
+						}
+					},
+					"sources": 75,
+					"time": "21:00",
+					"visible_local_sources": 69
+				},
+				"moon_direction": "(0.911779, -0.203806, 0.356542)",
+				"moon_visible": false,
+				"primary_body": "moon",
+				"sun_direction": "(0.911779, -0.203806, 0.356542)"
+			},
+			"median_interval_ms": 162.9945,
+			"msaa": 2,
+			"nominal_clock": "Selasa, 25 Mei 2027 | 21:00 WIB",
+			"photo_weather_calibration": {
+				"azimuth_uv": 0.0,
+				"cloud_fraction": 0.98,
+				"east_wind_proxy_mps": -0.183898612856865,
+				"ghi_wm2": 0.0,
+				"haurwitz_reference_wm2": 0.0,
+				"ratio": 1.0,
+				"solar_anchor_u": 0.834749390092583,
+				"south_wind_mps": -2.101970911026,
+				"visual_only": true
+			},
+			"render_scale": 1.0,
+			"resolution": "(1920, 1050)",
+			"source_local_unix": 1685048400
+		}
+	],
+	"isolated_visual_frozen_no_save_or_resume": true,
+	"parity": [
+		{
+			"actual_pair_same_celestial_and_fixture_state": true,
+			"calibrated": {
+				"azimuth_uv": 0.0,
+				"cloud_fraction": 0.135,
+				"east_wind_proxy_mps": -1.28934383392334,
+				"ghi_wm2": 794.0,
+				"haurwitz_reference_wm2": 961.040818092678,
+				"ratio": 0.826187592714122,
+				"solar_anchor_u": 0.0172283407516067,
+				"south_wind_mps": -2.70407676696777,
+				"visual_only": true
+			},
+			"day": 25
+		},
+		{
+			"actual_pair_same_celestial_and_fixture_state": true,
+			"calibrated": {
+				"azimuth_uv": 0.0,
+				"cloud_fraction": 0.975,
+				"east_wind_proxy_mps": -1.70053625106812,
+				"ghi_wm2": 515.0,
+				"haurwitz_reference_wm2": 982.651309208517,
+				"ratio": 0.524092315528293,
+				"solar_anchor_u": 0.0199498490098742,
+				"south_wind_mps": -0.294183820486069,
+				"visual_only": true
+			},
+			"day": 10
+		},
+		{
+			"actual_night": {
+				"ambient": 0.104999996721745,
+				"daylight": -45.9164371186288,
+				"energy": 0.0,
+				"fixture_count": 45,
+				"fixture_metrics": {
+					"active_energy": 33.8433295097202,
+					"active_shadows": 1,
+					"daylight": 0.0,
+					"fixture_count": 45,
+					"groups": {
+						"access": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.693574994802475
+						},
+						"bath": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 1.10254254937172
+						},
+						"bed2": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.846064388751984
+						},
+						"bed3": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.842496793717146
+						},
+						"bedside": {
+							"active": 3,
+							"sources": 3,
+							"total_energy": 0.399000003933907
+						},
+						"daylight": {
+							"active": 0,
+							"sources": 3,
+							"total_energy": 0.0
+						},
+						"ensuite": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.985429964959621
+						},
+						"food": {
+							"active": 4,
+							"sources": 4,
+							"total_energy": 2.62527877092361
+						},
+						"hall": {
+							"active": 8,
+							"sources": 8,
+							"total_energy": 2.31439341977239
+						},
+						"laundry": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.830800011754036
+						},
+						"library": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 1.11045774817467
+						},
+						"living": {
+							"active": 4,
+							"sources": 4,
+							"total_energy": 2.19021029770374
+						},
+						"master": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.909317508339882
+						},
+						"office": {
+							"active": 3,
+							"sources": 3,
+							"total_energy": 1.18806929700077
+						},
+						"outside": {
+							"active": 14,
+							"sources": 14,
+							"total_energy": 5.35400003194809
+						},
+						"pendant": {
+							"active": 4,
+							"sources": 4,
+							"total_energy": 2.87519586086273
+						},
+						"service": {
+							"active": 3,
+							"sources": 6,
+							"total_energy": 2.13079996407032
+						},
+						"stairs": {
+							"active": 2,
+							"sources": 2,
+							"total_energy": 0.829651653766632
+						},
+						"work": {
+							"active": 8,
+							"sources": 8,
+							"total_energy": 6.61604624986649
+						}
+					},
+					"sources": 75,
+					"time": "21:00",
+					"visible_local_sources": 69
+				},
+				"moon_direction": "(0.911779, -0.203806, 0.356542)",
+				"moon_visible": false,
+				"primary_body": "moon",
+				"sun_direction": "(0.911779, -0.203806, 0.356542)"
+			},
+			"night_same_celestial_and_fixture_state": true
+		}
+	],
+	"photo_cloud_weights_not_measured_local_camera_coverage": true,
+	"production_visual_approved": false,
+	"source_geometry_facade_and_ledger_unchanged": true
+}

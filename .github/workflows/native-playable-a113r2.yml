@@ -1,4 +1,4 @@
-name: A115 Life S7D facade review (candidate dispatch)
+name: A122 light and photographic sky native review (candidate dispatch)
 on:
   workflow_dispatch:
 permissions:
@@ -32,14 +32,14 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python tools/prepare-playable-a106-lean.py --manifest tools/a115life-lean-resource-manifest.json --source native --tracked-preflight
+          python tools/prepare-playable-a106-lean.py --manifest tools/a122-lean-resource-manifest.json --source native --tracked-preflight
           python -m pip install Pillow
           python tools/stage-native-assets.py
           godot=Godot_v4.8-stable_linux.x86_64
           "$godot" --headless --path native --editor --import --quit
           python tools/stage-native-assets.py
           "$godot" --headless --path native --editor --import --quit
-          python tools/prepare-playable-a106-lean.py --manifest tools/a115life-lean-resource-manifest.json --source native --check-only
+          python tools/prepare-playable-a106-lean.py --manifest tools/a122-lean-resource-manifest.json --source native --check-only
       - name: A112 lean source copy and exact imported texture policy
         shell: bash
         run: |
@@ -70,27 +70,27 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a115-native"
+          stage="$RUNNER_TEMP/a122-native"
           godot=Godot_v4.8-stable_linux.x86_64
           begin_gate source_copy
           python tools/test-startup-selection.py | tee "$gate_log"
           # Prevent an old editor entry from passing a manifest-only export rewrite.
-          python -c 'import json,pathlib,re; m=json.load(open("tools/a115life-lean-resource-manifest.json")); p=pathlib.Path("native/project.godot").read_text(); assert re.findall(r"(?m)^run/main_scene=(.*)$",p)==[chr(34)+"res://"+m["startup"]+chr(34)], "Source default main scene regressed"; print("A115_SOURCE_DEFAULT_STARTUP_OK",m["startup"])' | tee "$gate_log"
-          python tools/prepare-playable-a106-lean.py --manifest tools/a115life-lean-resource-manifest.json --source native --target "$stage" 2>&1 | tee "$gate_log"
+          python -c 'import json,pathlib,re; m=json.load(open("tools/a122-lean-resource-manifest.json")); p=pathlib.Path("native/project.godot").read_text(); assert re.findall(r"(?m)^run/main_scene=(.*)$",p)==[chr(34)+"res://"+m["startup"]+chr(34)], "Source default main scene regressed"; print("A115_SOURCE_DEFAULT_STARTUP_OK",m["startup"])' | tee "$gate_log"
+          python tools/prepare-playable-a106-lean.py --manifest tools/a122-lean-resource-manifest.json --source native --target "$stage" 2>&1 | tee "$gate_log"
           python tools/validate-a112-lunar-import.py "$stage" 2>&1 | tee -a "$gate_log"
           checkpoint
           begin_gate lean_import1
           "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
           checkpoint
           begin_gate tune
-          python tools/prepare-playable-a106-lean.py --manifest tools/a115life-lean-resource-manifest.json --source native --target "$stage" --tune-imports 2>&1 | tee "$gate_log"
+          python tools/prepare-playable-a106-lean.py --manifest tools/a122-lean-resource-manifest.json --source native --target "$stage" --tune-imports 2>&1 | tee "$gate_log"
           python tools/validate-a112-lunar-import.py "$stage" 2>&1 | tee -a "$gate_log"
           checkpoint
           begin_gate lean_import2
           "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
           checkpoint
           begin_gate verify_policy
-          python tools/prepare-playable-a106-lean.py --manifest tools/a115life-lean-resource-manifest.json --source native --target "$stage" --verify-import-policy 2>&1 | tee "$gate_log"
+          python tools/prepare-playable-a106-lean.py --manifest tools/a122-lean-resource-manifest.json --source native --target "$stage" --verify-import-policy 2>&1 | tee "$gate_log"
           python tools/validate-a112-lunar-import.py "$stage" --verify 2>&1 | tee -a "$gate_log"
           checkpoint
       - name: A112 actual mip parity and runtime resources
@@ -123,7 +123,7 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a115-native"
+          stage="$RUNNER_TEMP/a122-native"
           godot=Godot_v4.8-stable_linux.x86_64
           # QA-only raw JPEG decoding intentionally warns about export; only
           # the exact known 11 source-path warnings can pass the validator.
@@ -136,7 +136,7 @@ jobs:
           checkpoint
           begin_gate mip_strict
           gate_log="$RUNNER_TEMP/a112-mip-strict.txt"
-          python tools/validate-a106-mip-parity.py "$RUNNER_TEMP/a112-mip-parity.txt" tools/a115life-lean-resource-manifest.json 2>&1 | tee "$gate_log"
+          python tools/validate-a106-mip-parity.py "$RUNNER_TEMP/a112-mip-parity.txt" tools/a122-lean-resource-manifest.json 2>&1 | tee "$gate_log"
           checkpoint
           rm -f "$stage/test_house_mip_import_a103.gd" "$stage/test_house_mip_import_a103.gd.uid"
           strict() {
@@ -148,8 +148,8 @@ jobs:
             if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$log"; then return 1; fi
             checkpoint
           }
-          expected="A115_LEAN_RESOURCES_OK $(python -c 'import json;print(len(json.load(open("tools/a115life-lean-resource-manifest.json"))["assets"]))')"
-          strict "$RUNNER_TEMP/a112-assets.txt" "$expected" --script res://lean_check_a115.gd --quit-after 8000
+          expected="A122_LEAN_RESOURCES_OK $(python -c 'import json;print(len(json.load(open("tools/a122-lean-resource-manifest.json"))["assets"]))')"
+          strict "$RUNNER_TEMP/a112-assets.txt" "$expected" --script res://lean_check_a122.gd --quit-after 8000
           # Actual source atlas CPU decode regression against BC3, ETC2 and
           # the imported lean Texture2D, with source GPU bytes unchanged.
           begin_gate crop_atlas_qa_copy
@@ -207,7 +207,7 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a115-native"
+          stage="$RUNNER_TEMP/a122-native"
           godot=Godot_v4.8-stable_linux.x86_64
           strict() {
             local log="$1" marker="$2"; shift 2
@@ -308,17 +308,17 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a115-native"
+          stage="$RUNNER_TEMP/a122-native"
           godot=Godot_v4.8-stable_linux.x86_64
           begin_gate provenance_and_evidence
           mkdir -p candidate-build/windows candidate-build/android
           # Evidence and exact provenance shared by Windows/Android artifacts.
           python - <<'PY'
           import hashlib,json,os,pathlib,subprocess
-          p=pathlib.Path("tools/a115life-lean-resource-manifest.json")
+          p=pathlib.Path("tools/a122-lean-resource-manifest.json")
           m=json.loads(p.read_text())
           source_bytes=sum((pathlib.Path("native")/x).stat().st_size for x in set(sum((m[k] for k in ("assets","scripts","shaders","data","scenes")),[])+["project.godot","export_presets.cfg"]))
-          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"weather_audio_default_and_explicit_headless_ownership":True,"world_sfx_default_explicit_borrowed_headless_ownership":True,"native_audio_pcm_verified":False,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True,"actual_lean_a112_combined_new_continue_headless":True,"actual_a112_production_menu_continue":True,"actual_a113_resource_new":True,"actual_a113r2_combined_new_continue_headless":True,"actual_a113r2_production_menu_continue":True,"actual_a115life_production_menu_new_save_continue":True,"actual_default_menu_a55_materials_new_continue":True,"lunar_exact_import_policy":True}
+          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"weather_audio_default_and_explicit_headless_ownership":True,"world_sfx_default_explicit_borrowed_headless_ownership":True,"native_audio_pcm_verified":False,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True,"actual_lean_a112_combined_new_continue_headless":True,"actual_a112_production_menu_continue":True,"actual_a113_resource_new":True,"actual_a113r2_combined_new_continue_headless":True,"actual_a113r2_production_menu_continue":True,"actual_a115life_production_menu_new_save_continue":True,"actual_default_menu_a55_materials_new_continue":True,"a122_headless_default_binding_skip_verified":True,"a122_actual_native_matched_views_source_proof":True,"a121r2_actual_native_sky_source_proof":True,"lunar_exact_import_policy":True}
           for kind in ("windows","android"):
               (pathlib.Path("candidate-build")/kind/"BUILD-PROVENANCE.json").write_text(json.dumps(stamp,indent=2)+"\n")
           PY
@@ -328,16 +328,16 @@ jobs:
           done
           checkpoint
           begin_gate windows_export
-          "$godot" --headless --path "$stage" --export-debug Windows "$PWD/candidate-build/windows/ElyFarm-Estate-A115-Life-S7D.exe" 2>&1 | tee "$gate_log"
-          test -s candidate-build/windows/ElyFarm-Estate-A115-Life-S7D.exe
+          "$godot" --headless --path "$stage" --export-debug Windows "$PWD/candidate-build/windows/ElyFarm-Estate-A122-Light-Sky.exe" 2>&1 | tee "$gate_log"
+          test -s candidate-build/windows/ElyFarm-Estate-A122-Light-Sky.exe
           checkpoint
-          sha256sum candidate-build/windows/ElyFarm-Estate-A115-Life-S7D.exe > candidate-build/windows/SHA256SUMS.txt
-          du -h candidate-build/windows/ElyFarm-Estate-A115-Life-S7D.exe
+          sha256sum candidate-build/windows/ElyFarm-Estate-A122-Light-Sky.exe > candidate-build/windows/SHA256SUMS.txt
+          du -h candidate-build/windows/ElyFarm-Estate-A122-Light-Sky.exe
       - name: Preserve concise A112 failing gate evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ElyFarm-A115-Life-S7D-Gate-Diagnostics
+          name: ElyFarm-A122-Light-Sky-Gate-Diagnostics
           path: |
             ${{ runner.temp }}/a112-failure-diagnostics/checkpoints.txt
             ${{ runner.temp }}/a112-failure-diagnostics/failure.txt
@@ -345,7 +345,7 @@ jobs:
           retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
-          name: ElyFarm-Estate-A115-Life-S7D-Windows-test
+          name: ElyFarm-Estate-A122-Light-Sky-Windows-test
           path: candidate-build/windows/
           if-no-files-found: error
           retention-days: 7
@@ -380,17 +380,17 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          Godot_v4.8-stable_linux.x86_64 --headless --path "$RUNNER_TEMP/a115-native" --export-debug Android "$PWD/candidate-build/android/ElyFarm-Estate-A115-Life-S7D.apk"
-          test -s candidate-build/android/ElyFarm-Estate-A115-Life-S7D.apk
-          "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --verbose candidate-build/android/ElyFarm-Estate-A115-Life-S7D.apk
-          "$ANDROID_HOME/build-tools/36.1.0/aapt" dump badging candidate-build/android/ElyFarm-Estate-A115-Life-S7D.apk | tee "$RUNNER_TEMP/a112-package.txt"
-          grep -q "package: name='id.elyfarm.estate.a115'" "$RUNNER_TEMP/a112-package.txt"
-          unzip -l candidate-build/android/ElyFarm-Estate-A115-Life-S7D.apk | grep 'lib/arm64-v8a/libgodot_android.so'
-          sha256sum candidate-build/android/ElyFarm-Estate-A115-Life-S7D.apk > candidate-build/android/SHA256SUMS.txt
-          du -h candidate-build/android/ElyFarm-Estate-A115-Life-S7D.apk
+          Godot_v4.8-stable_linux.x86_64 --headless --path "$RUNNER_TEMP/a122-native" --export-debug Android "$PWD/candidate-build/android/ElyFarm-Estate-A122-Light-Sky.apk"
+          test -s candidate-build/android/ElyFarm-Estate-A122-Light-Sky.apk
+          "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --verbose candidate-build/android/ElyFarm-Estate-A122-Light-Sky.apk
+          "$ANDROID_HOME/build-tools/36.1.0/aapt" dump badging candidate-build/android/ElyFarm-Estate-A122-Light-Sky.apk | tee "$RUNNER_TEMP/a112-package.txt"
+          grep -q "package: name='id.elyfarm.estate.a122'" "$RUNNER_TEMP/a112-package.txt"
+          unzip -l candidate-build/android/ElyFarm-Estate-A122-Light-Sky.apk | grep 'lib/arm64-v8a/libgodot_android.so'
+          sha256sum candidate-build/android/ElyFarm-Estate-A122-Light-Sky.apk > candidate-build/android/SHA256SUMS.txt
+          du -h candidate-build/android/ElyFarm-Estate-A122-Light-Sky.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: ElyFarm-Estate-A115-Life-S7D-Android-test
+          name: ElyFarm-Estate-A122-Light-Sky-Android-test
           path: candidate-build/android/
           if-no-files-found: error
           retention-days: 7

@@ -727,6 +727,16 @@ if (a54_sky/'manifest.json').exists():
     for entry in json.loads((a54_sky/'manifest.json').read_text(encoding='utf-8')).values():
         src=a54_sky/entry['file'];assert hashlib.sha256(src.read_bytes()).hexdigest()==entry['sha256'];copy_changed(src,a54_target/src.name)
     copy_changed(a54_sky/'manifest.json',a54_target/'manifest.json')
+# A121R2 CC0 pure skies: exact repaired/candidate HDR bytes, source provenance.
+sky121=root/'assets/source-sky-a121r2'
+if (sky121/'manifest.json').exists():
+    target121=out/'sky-a121r2';target121.mkdir(exist_ok=True)
+    expected121={
+      'qwantani_noon_diffuse_repaired.hdr':'83823110b04bd1b5c201400bd84a20cd0b77cb9964ffc72c83be40215b3b6009',
+      'kloofendal_48d_partly_cloudy_puresky.hdr':'5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198'}
+    for name,digest in expected121.items():
+        src=sky121/name;assert hashlib.sha256(src.read_bytes()).hexdigest()==digest;copy_changed(src,target121/name)
+    copy_changed(sky121/'manifest.json',target121/'manifest.json')
 for group in ['sofa-a54','ground-a54']:
     a54_src=root/('assets/source-'+group)
     if not (a54_src/'manifest.json').exists():continue

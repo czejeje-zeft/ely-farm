@@ -1,0 +1,69 @@
+{
+  "limits": "Visual approval narrow tree lighting only; no physical Android/performance FPS guarantee. Clear silhouette proxy is color mask only; background mixed crop foliage not solved.",
+  "actual_run_exit": 0,
+  "source_files": [
+    {
+      "file": "tree_light_a122_candidate.gd",
+      "size": 5940,
+      "sha256": "54AFDF51006E848FEC60A0F05850213CBE3A1ED1164AADA1D27D1E0A9F437CB9"
+    },
+    {
+      "file": "forest_card_a31_a122.gdshader",
+      "size": 1237,
+      "sha256": "E569FD099761AD81B9B6D54091934DE1F35CD00496394B74F60A863F226BA1D8"
+    },
+    {
+      "file": "forest_card_a73_a122.gdshader",
+      "size": 2591,
+      "sha256": "840082C09241691D952B3A4ADD4744626C6990C856544D6F5F249176F9189F1D"
+    },
+    {
+      "file": "forest_standard_card_a122.gdshader",
+      "size": 1680,
+      "sha256": "BD172280BEFCE1A7A2E8C290AC57B0E7D931A4C3B49CB05D0D899EACD7492D41"
+    },
+    {
+      "file": "estate_a122_tree_light_qa.gd",
+      "size": 6044,
+      "sha256": "433F387D639C2BF812113A0F6281597C074BBF4857AE0545835E94B20227F5A1"
+    },
+    {
+      "file": "estate_a122_tree_light_qa.tscn",
+      "size": 180,
+      "sha256": "133EA4331280622A95AE5E3D1B044DF7FF359D4D381F2009AEDF56839372E770"
+    }
+  ],
+  "stderr_bytes": 0,
+  "raw_images": [
+    {
+      "file": "after-clear.png",
+      "size": 3481943,
+      "sha256": "5C7EA5B8A0CC839860E0023EEB90685B7B14F94DB01BBAF4099905AF09D43F36"
+    },
+    {
+      "file": "after-night.png",
+      "size": 1000242,
+      "sha256": "4882017D212A0D6BA5039BFB3BC7F8BABBCE6E64DE5A903CE4D8CFAD57DC9299"
+    },
+    {
+      "file": "after-overcast.png",
+      "size": 2948376,
+      "sha256": "50ACC7802547FB20C0920DC2BDBBA9388F5AA66B14172795F8CA47046D4A6F7A"
+    },
+    {
+      "file": "before-clear.png",
+      "size": 3482749,
+      "sha256": "B2389B464619025D49C58D65AAA4B72CD179C15E018814A90D5F4FBF6E78D25E"
+    },
+    {
+      "file": "before-night.png",
+      "size": 1056059,
+      "sha256": "BFAC3BEF32852E6ACB44ED667A5B1394491C95C7DE6BB77010268E14F1552170"
+    },
+    {
+      "file": "before-overcast.png",
+      "size": 2977300,
+      "sha256": "6EBA25A1DE23A03E10EB7E567C4B74E2B2B644F15057E24408E991DFB8326663"
+    }
+  ]
+}

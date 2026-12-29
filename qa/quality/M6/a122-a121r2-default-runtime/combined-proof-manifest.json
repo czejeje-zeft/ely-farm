@@ -1,0 +1,98 @@
+{
+  "source_archive_sha256": "5cbf50f01837a6efb4c2fd126ec7a6b96224f99e43a97c358efc2c1b37463ca0",
+  "exact_source": [
+    {
+      "size": 1237,
+      "file": "forest_card_a31_a122.gdshader",
+      "sha256": "e569fd099761ad81b9b6d54091934de1f35cd00496394b74f60a863f226ba1d8"
+    },
+    {
+      "size": 4560,
+      "file": "climate_sky_a121r2_photo_candidate.gdshader",
+      "sha256": "3e31234660d948271526e01f79a9eec137bf0d7d14b8ec8907728e6f29e99e1f"
+    },
+    {
+      "size": 1680,
+      "file": "forest_standard_card_a122.gdshader",
+      "sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41"
+    },
+    {
+      "size": 517,
+      "file": "climate_director_a121r2_photo_candidate.gd",
+      "sha256": "96ea4c1773f324325dec093492b9fcae97b0e7d7b97f489bf063d717b897f844"
+    },
+    {
+      "size": 2591,
+      "file": "forest_card_a73_a122.gdshader",
+      "sha256": "840082c09241691d952b3a4add4744626c6990c856544d6f5f249176f9189f1d"
+    },
+    {
+      "size": 12096,
+      "file": "estate_integrated_a115_life_s7d_menu_qa.gd",
+      "sha256": "a798aeffa3de712ecd171cdadb99870d7bd8f6c06db25ed224df269b538e10e5"
+    },
+    {
+      "size": 5692,
+      "file": "lunar_binding_a121r2_photo_candidate.gd",
+      "sha256": "f792eabaaf28c80c122cbb0c164ee3f1a3703778b025cb812bc80e500db8c537"
+    },
+    {
+      "size": 5940,
+      "file": "tree_light_a122_candidate.gd",
+      "sha256": "54afdf51006e848fec60a0f05850213cbe3a1ed1164aada1d27d1e0a9f437cb9"
+    },
+    {
+      "size": 2423,
+      "file": "estate_integrated_a115_life_s7d_review.gd",
+      "sha256": "f2e54fc30eae8c4ade479638cda17018d28455f9605ad66636cdc044feaa0c91"
+    },
+    {
+      "size": 9970,
+      "file": "a55_default_facade_qa.gd",
+      "sha256": "81ee4e35b2e776918557ffea118edaf71f4e04e04df1220432a1b6c5ae2037a1"
+    }
+  ],
+  "privacy": "Sanitized logs replace private Windows user directory; original raw logs retained locally; exact source/asset hashes unchanged.",
+  "source_assets": {
+    "kloofendal_sparse_hdr": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198",
+    "qwantani_noon_diffuse_repaired_hdr": "83823110b04bd1b5c201400bd84a20cd0b77cb9964ffc72c83be40215b3b6009"
+  },
+  "headless_actual_default_new_save_continue": {
+    "tree_headless_visual_skip": true,
+    "stderr_bytes": 0,
+    "exit": 0,
+    "canonical_goods_state_equal": true
+  },
+  "native_actual_default_partial": {
+    "stderr_bytes": 0,
+    "actual_photo_enabled_gate_passed_before_capture": true,
+    "night_capture": false,
+    "images": [
+      {
+        "name": "runtime-A122-A121R2-clear.png",
+        "library_file_id": "libfile_fde3_f-41ead334d4608191ad5095ad0f41d852_8b63caf20ef8819198f754f8ee8ce250",
+        "size": 3578739,
+        "sha256": "d7373608219647f9982fd23c8287dbcfae48db09c538738fd3e51fe6a5a5949c"
+      },
+      {
+        "name": "runtime-A122-A121R2-overcast.png",
+        "library_file_id": "libfile_fde3_f-4bc99d13ac048191a3e1de52d43c2c1b_8b63caf20ef8819198f754f8ee8ce250",
+        "size": 3086278,
+        "sha256": "daf83fd156e9f3d93c8d64aba02d67f5af1bd46267443a26e656a7236ed4ed07"
+      }
+    ],
+    "white_facade": true,
+    "actual_new_pass": true,
+    "terminated_own_qa": true,
+    "families": {
+      "courtyard": 8,
+      "belt": 32,
+      "a73": 2,
+      "a31": 2
+    },
+    "tree_slots": 44,
+    "watchdog_s": 240,
+    "final_native_pass": false,
+    "reason": "Watchdog after actual clear and overcast images; no fatal runtime error emitted, slow Windows post-ready render; no complete native default presentation or performance claim."
+  }
+}

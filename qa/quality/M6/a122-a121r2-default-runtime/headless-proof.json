@@ -1,0 +1,22 @@
+{
+	"actual_default_menu": "res://menu_integrated_a115_life_s7d_review.tscn",
+	"canonical_goods_state_equal": true,
+	"continue": {
+		"all_wall_surfaces_exact_material": true,
+		"original_wood_trim_door_roof_retained": true,
+		"plaster_color": "e9e1d6ff",
+		"plaster_texture": "res://assets/generated/house-a15/materials/white_plaster_02/clean-plaster.jpg",
+		"solid_wall_meshes": 108,
+		"white_gable_panels": 4
+	},
+	"native": false,
+	"new": {
+		"all_wall_surfaces_exact_material": true,
+		"original_wood_trim_door_roof_retained": true,
+		"plaster_color": "e9e1d6ff",
+		"plaster_texture": "res://assets/generated/house-a15/materials/white_plaster_02/clean-plaster.jpg",
+		"solid_wall_meshes": 108,
+		"white_gable_panels": 4
+	},
+	"views": []
+}
