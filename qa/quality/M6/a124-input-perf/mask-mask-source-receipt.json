@@ -1,0 +1,14 @@
+{
+  "git_commit": "26d44cb4b6a0ff9399d82118bace7865f4328a06",
+  "source": {
+    "dist/ground-real.jpg": "0a4963611054183472ce10244484dfaeca1f504806678c33d0653a47a852a6a6",
+    "dist/crops-v4.js": "e70514b38e5e08c71ea15a366669c982da55916be3c8d066fe6d43be7ab7318b",
+    "dist/data.js": "541ce95dbfa58a8d112de72471a72a18a44ff8cd129f40a6326f3da1b392149b"
+  },
+  "generated_mask_sha256": "f96ad7739edbfdf869d555cf32bfea7b4f344a0d5df144787972aa2fee5f7882",
+  "actual_mask_size": [
+    1600,
+    1000
+  ],
+  "exact_mask_stage_excerpt_sha256": "661d23d350b89818800116add8f656603e00f3a626d5d7a9ae42210c6cafecad"
+}

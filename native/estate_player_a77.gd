@@ -22,17 +22,16 @@ var touch_jump_requested: bool = false
 # A mobile HUD button can call this without holding a keyboard key or
 # accidentally leaving the jump action pressed. Existing Space path is unchanged.
 func queue_touch_jump() -> void:
- if control_enabled:
+ if input_available():
   touch_jump_requested = true
 
-func set_control(enabled:bool) -> void:
- super.set_control(enabled)
- if not enabled:
-  touch_jump_requested = false
+func clear_transient_input(release_actions:bool=false) -> void:
+ super.clear_transient_input(release_actions)
+ touch_jump_requested = false
 
 func _physics_process(delta:float) -> void:
- var synthesize: bool = touch_jump_requested and control_enabled and not Input.is_action_pressed("jump")
- touch_jump_requested = false
+ var synthesize: bool = touch_jump_requested and input_available() and raw_input_edge_available() and not Input.is_action_pressed("jump")
+ if not input_available() or raw_input_edge_available():touch_jump_requested = false
  if synthesize:
   Input.action_press("jump")
  super._physics_process(delta)

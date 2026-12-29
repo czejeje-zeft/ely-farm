@@ -3,12 +3,9 @@ extends "res://mobile_touch_router_a84.gd"
 var world:Node
 func set_world(node:Node)->void:world=node
 func playable()->bool:
- if not is_instance_valid(actor):return false
- if actor.control_enabled:return true
- if not is_instance_valid(world) or world.pause_ui.visible or world.map_ui.visible:return false
- # Vehicle mount intentionally disables the on-foot player; top gameplay UI
- # must still be available. Hidden foot tool controls are rejected by target_at().
- return world.tractor.has_driver() or world.active_car()!=null or world.active_bike()!=null
+ if not is_instance_valid(actor) or not actor.application_input_available():return false
+ if not is_instance_valid(world):return actor.input_available()
+ return GameplayInputGateS9.world_available(world,actor)
 func register_button(b:Button)->void:
  if not buttons.has(b):buttons.append(b)
  if router_enabled and not originals.has(b.get_instance_id()):
@@ -17,7 +14,8 @@ func register_button(b:Button)->void:
 
 func _process(_dt:float)->void:
  # A gameplay pause before finger release cancels any action; its release remains claimed.
- if is_instance_valid(actor) and not playable():
+ if is_instance_valid(actor):
+  var allowed:=playable()
   for id in claims.keys():
    var c:Dictionary=claims[id]
-   if c.valid:set_visual(c.button,false);c.valid=false;claims[id]=c
+   if c.valid and (not allowed or int(c.get("epoch",-1))!=actor.input_epoch):set_visual(c.button,false);c.valid=false;claims[id]=c

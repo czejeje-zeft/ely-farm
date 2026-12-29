@@ -1,0 +1,81 @@
+{
+	"actual_headless": true,
+	"actual_leaf_texture_sources": true,
+	"camera_rows": [
+		{
+			"active_tiles": 0,
+			"camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"exact_mesh_and_material_transforms_equal": true,
+			"optimized": false,
+			"triangles": 0
+		},
+		{
+			"active_tiles": 0,
+			"camera": "[X: (-0.529999, 0.0, 0.847998), Y: (0.0, 1.0, 0.0), Z: (-0.847998, 0.0, -0.529999), O: (-50.0, 1.76, -34.0)]",
+			"exact_mesh_and_material_transforms_equal": true,
+			"optimized": false,
+			"triangles": 0
+		},
+		{
+			"active_tiles": 447,
+			"camera": "[X: (0.371391, 0.0, 0.928477), Y: (0.0, 1.0, 0.0), Z: (-0.928477, 0.0, 0.371391), O: (203.0, 1.76, -17.0)]",
+			"exact_mesh_and_material_transforms_equal": true,
+			"optimized": false,
+			"triangles": 496928
+		},
+		{
+			"active_tiles": 0,
+			"camera": "[X: (-0.83205, 0.0, 0.5547), Y: (0.0, 1.0, 0.0), Z: (-0.5547, 0.0, -0.83205), O: (-198.0, 1.76, -119.0)]",
+			"exact_mesh_and_material_transforms_equal": true,
+			"optimized": false,
+			"triangles": 0
+		},
+		{
+			"active_tiles": 136,
+			"camera": "[X: (0.857493, 0.0, 0.514496), Y: (0.0, 1.0, 0.0), Z: (-0.514496, 0.0, 0.857493), O: (221.0, 1.76, -10.0)]",
+			"exact_mesh_and_material_transforms_equal": true,
+			"optimized": false,
+			"triangles": 78896
+		},
+		{
+			"active_tiles": 0,
+			"camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+			"exact_mesh_and_material_transforms_equal": true,
+			"optimized": true,
+			"triangles": 0
+		},
+		{
+			"active_tiles": 0,
+			"camera": "[X: (-0.529999, 0.0, 0.847998), Y: (0.0, 1.0, 0.0), Z: (-0.847998, 0.0, -0.529999), O: (-50.0, 1.76, -34.0)]",
+			"exact_mesh_and_material_transforms_equal": true,
+			"optimized": true,
+			"triangles": 0
+		},
+		{
+			"active_tiles": 447,
+			"camera": "[X: (0.371391, 0.0, 0.928477), Y: (0.0, 1.0, 0.0), Z: (-0.928477, 0.0, 0.371391), O: (203.0, 1.76, -17.0)]",
+			"exact_mesh_and_material_transforms_equal": true,
+			"optimized": true,
+			"triangles": 496928
+		},
+		{
+			"active_tiles": 0,
+			"camera": "[X: (-0.83205, 0.0, 0.5547), Y: (0.0, 1.0, 0.0), Z: (-0.5547, 0.0, -0.83205), O: (-198.0, 1.76, -119.0)]",
+			"exact_mesh_and_material_transforms_equal": true,
+			"optimized": true,
+			"triangles": 0
+		},
+		{
+			"active_tiles": 136,
+			"camera": "[X: (0.857493, 0.0, 0.514496), Y: (0.0, 1.0, 0.0), Z: (-0.514496, 0.0, 0.857493), O: (221.0, 1.76, -10.0)]",
+			"exact_mesh_and_material_transforms_equal": true,
+			"optimized": true,
+			"triangles": 78896
+		}
+	],
+	"geometry_transforms_identical": true,
+	"identical_12_batches": true,
+	"native_raster_or_perf_claim": false,
+	"original_a54_stream_source": true,
+	"source_mask_parity": true
+}

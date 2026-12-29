@@ -20,7 +20,7 @@ func configure(p:EstatePlayer,controls:Array[Button],force_qa:bool=false)->void:
   originals[b.get_instance_id()]={"mouse_filter":b.mouse_filter,"modulate":b.modulate}
   b.mouse_filter=Control.MOUSE_FILTER_IGNORE
 func playable()->bool:
- return is_instance_valid(actor) and actor.control_enabled
+ return is_instance_valid(actor) and actor.input_available()
 func target_at(position:Vector2)->Button:
  if not playable():return null
  for b in buttons:
@@ -48,7 +48,7 @@ func _input(event:InputEvent)->void:
    if not b:return
    # A duplicated finger over an already-held action is claimed but cannot repeat it.
    var valid:bool=not touch_claimed(b)
-   claims[event.index]={"button":b,"valid":valid}
+   claims[event.index]={"button":b,"valid":valid,"epoch":actor.input_epoch}
    if valid:set_visual(b,true)
    handled_presses+=1
    get_viewport().set_input_as_handled()
@@ -57,7 +57,7 @@ func _input(event:InputEvent)->void:
    var b:Button=c.button
    if c.valid:set_visual(b,false)
    # Cancel outside target, on focus/control loss, disabled UI or OS cancellation.
-   if c.valid and not event.canceled and playable() and is_instance_valid(b) and b.is_visible_in_tree() and not b.disabled and b.get_global_rect().has_point(event.position):
+   if c.valid and int(c.get("epoch",-1))==actor.input_epoch and not event.canceled and playable() and is_instance_valid(b) and b.is_visible_in_tree() and not b.disabled and b.get_global_rect().has_point(event.position):
     emitted_actions+=1;b.pressed.emit()
    else:cancelled_actions+=1
    handled_releases+=1;get_viewport().set_input_as_handled()

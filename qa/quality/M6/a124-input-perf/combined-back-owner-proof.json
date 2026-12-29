@@ -1,0 +1,21 @@
+{
+	"active_needs_and_seating_transition_no_fallthrough": true,
+	"actual_baseline_pending_input_cleared": true,
+	"actual_shop_calendar_life_close": true,
+	"actual_shortcut_auto_pause_and_capture": true,
+	"before_runtime_ready_no_action": true,
+	"blocked": 8,
+	"changed_popup_guard": true,
+	"dispatches": 22,
+	"duplicate_notification_one_dispatch": true,
+	"duplicate_notifications": 1,
+	"mounted_control_preserved_in_fixture": true,
+	"no_accidental_app_exit": true,
+	"no_back_router_orphans": true,
+	"one_normal_pause_resume": true,
+	"physical_android": false,
+	"popup_closed_without_station_or_job_change": true,
+	"quit_on_go_back_false": true,
+	"same_ledger_needs_clock": true,
+	"scope": "Actual Godot OS notification propagation, real original Shop/Calendar/Life/shortcuts controls, actual native PopupMenu, baseline player transients; needs/kitchen job and mounted ownership fixture doubles; no physical Android/full estate"
+}

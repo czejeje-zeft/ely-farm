@@ -13,6 +13,10 @@ var yaw:float=0.0
 var pitch:float=-0.08
 var third_person:bool=false
 var control_enabled:bool=true
+var application_focused:bool=true
+var application_paused:bool=false
+var input_epoch:int=0
+var raw_edge_block_until_physics:int=-1
 var mobile_run:bool=false
 var touch_move_id:int=-1
 var touch_look_id:int=-1
@@ -114,19 +118,55 @@ func set_orientation(y:float,p:float)->void:
 	yaw=y;pitch=clampf(p,-1.35,1.35)
 	rotation.y=yaw;head.rotation.x=pitch
 
+func application_input_available()->bool:
+	return application_focused and not application_paused
+
+func input_available()->bool:
+	return control_enabled and application_input_available()
+
+func raw_input_edge_available()->bool:
+	return Engine.get_physics_frames()>raw_edge_block_until_physics
+
+func clear_transient_input(release_actions:bool=false)->void:
+	input_epoch+=1
+	touch_move_id=-1;touch_look_id=-1;touch_origin=Vector2.ZERO;touch_move=Vector2.ZERO
+	pending_interact=false;pending_inventory_action=""
+	if release_actions:
+		# Godot can retain is_action_just_pressed for a released action until
+		# the next physics tick. Suppress only raw edges, not fresh queued UI actions.
+		raw_edge_block_until_physics=Engine.get_physics_frames()+1
+		for action in ["forward","back","left","right","run","jump","interact","equip_toggle","equip_next","drop_equipped","vehicle_view","vehicle_engine","estate_map_a89"]:
+			if InputMap.has_action(action):Input.action_release(action)
+
+func _notification(what:int)->void:
+	var prior:=application_input_available()
+	match what:
+		NOTIFICATION_APPLICATION_FOCUS_OUT:application_focused=false
+		NOTIFICATION_APPLICATION_FOCUS_IN:application_focused=true
+		NOTIFICATION_APPLICATION_PAUSED:application_paused=true
+		NOTIFICATION_APPLICATION_RESUMED:application_paused=false
+		_:return
+	# Neither notification alone can enable input while the other blocks it.
+	# Do not alter control_enabled, vehicles, simulation clock or open modals.
+	if not application_input_available() or prior!=application_input_available():
+		clear_transient_input(true)
+		velocity.x=0.;velocity.z=0.
+		set_focus_interactable(null)
+
 func set_control(enabled:bool)->void:
+	var changed:=control_enabled!=enabled
 	control_enabled=enabled
 	if is_instance_valid(human_animator):human_animator.active=enabled
-	touch_move_id=-1;touch_look_id=-1;touch_move=Vector2.ZERO
+	clear_transient_input(changed)
 	if not enabled:
 		Input.mouse_mode=Input.MOUSE_MODE_VISIBLE
-		set_focus_interactable(null);pending_interact=false
+		set_focus_interactable(null)
 
 func look(delta:Vector2)->void:
 	set_orientation(yaw-delta.x*.003*GameState.sensitivity,pitch-delta.y*.003*GameState.sensitivity)
 
 func _unhandled_input(event:InputEvent)->void:
-	if not control_enabled:return
+	if not input_available():return
 	if event is InputEventKey and event.pressed and not event.echo:
 		match event.physical_keycode:
 			KEY_ESCAPE:pause_requested.emit()
@@ -149,7 +189,7 @@ func _unhandled_input(event:InputEvent)->void:
 		elif event.index==touch_look_id:look(event.relative*.85)
 
 func _physics_process(delta:float)->void:
-	if not control_enabled:return
+	if not input_available():return
 	var inputs:=Input.get_vector("left","right","forward","back")
 	if touch_move.length()>.08:inputs=touch_move
 	var move:=transform.basis*Vector3(inputs.x,0,inputs.y)
@@ -160,7 +200,7 @@ func _physics_process(delta:float)->void:
 	velocity.x=move_toward(velocity.x,target.x,delta*22.0)
 	velocity.z=move_toward(velocity.z,target.z,delta*22.0)
 	var grounded_before:=is_on_floor()
-	var jumping:=Input.is_action_just_pressed("jump")
+	var jumping:=raw_input_edge_available() and Input.is_action_just_pressed("jump")
 	if grounded_before:
 		velocity.y=4.1 if jumping else -.15
 	else:velocity.y-=9.81*delta
@@ -205,7 +245,7 @@ func try_small_step(horizontal:Vector3)->void:
 
 
 func queue_interact()->void:
-	if control_enabled:pending_interact=true
+	if input_available():pending_interact=true
 
 func hit_interactable()->EstateInteractable:
 	if not interaction_enabled:return null
@@ -226,8 +266,9 @@ func set_focus_interactable(target:EstateInteractable)->void:
 		last_prompt=prompt;interaction_focus_changed.emit(prompt)
 
 func update_interaction()->void:
+	if not input_available():return
 	set_focus_interactable(hit_interactable())
-	if pending_interact or Input.is_action_just_pressed("interact"):
+	if pending_interact or (raw_input_edge_available() and Input.is_action_just_pressed("interact")):
 		pending_interact=false
 		var target:=focused_interactable
 		if is_instance_valid(target):
@@ -315,12 +356,13 @@ func configure_inventory(inv:EstateInventory)->void:
 	sync_equipped_visual()
 
 func queue_inventory_action(action:String)->void:
-	if control_enabled and action in ["equip_toggle","drop_equipped","equip_next"]:pending_inventory_action=action
+	if input_available() and action in ["equip_toggle","drop_equipped","equip_next"]:pending_inventory_action=action
 
 func update_inventory_actions()->void:
+	if not input_available():return
 	var action:=pending_inventory_action;pending_inventory_action=""
 	for a in ["equip_toggle","drop_equipped","equip_next"]:
-		if Input.is_action_just_pressed(a):action=a
+		if raw_input_edge_available() and Input.is_action_just_pressed(a):action=a
 	match action:
 		"equip_toggle":
 			if not inventory.equipped.is_empty():inventory.unequip()

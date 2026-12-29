@@ -1,0 +1,68 @@
+{
+	"a84_and_a89_actual_router_claim_tests": true,
+	"aspect_receipts": [
+		{
+			"all_safe": true,
+			"context_total_lines": 2,
+			"context_visible_lines": 2,
+			"expanded_no_action_overlap": true,
+			"fraction": 0.0523663762655992,
+			"viewport": [
+				1280,
+				576
+			]
+		},
+		{
+			"all_safe": true,
+			"context_total_lines": 2,
+			"context_visible_lines": 2,
+			"expanded_no_action_overlap": true,
+			"fraction": 0.0755434782608696,
+			"viewport": [
+				960,
+				540
+			]
+		},
+		{
+			"all_safe": true,
+			"context_total_lines": 3,
+			"context_visible_lines": 3,
+			"expanded_no_action_overlap": true,
+			"fraction": 0.177526578626085,
+			"viewport": [
+				720,
+				360
+			]
+		}
+	],
+	"blocked_modal_owner_paths": [
+		"shop",
+		"kitchen",
+		"needs",
+		"calendar",
+		"life",
+		"bag",
+		"map",
+		"pause",
+		"store"
+	],
+	"both_focus_pause_orderings": true,
+	"combined_back_epoch_and_queue_cleared": true,
+	"combined_back_focus_deferred_no_replay": true,
+	"combined_shop_close_resumes_hud": true,
+	"context_total_lines": 2,
+	"context_visible_lines": 2,
+	"fresh_touch_and_keyboard_equivalent_action": true,
+	"fresh_ui_equip_and_deferred_jump_after_transition": true,
+	"full_context": "Tool store: issue or return purchased equipment and inspect available storage",
+	"hitbox_px": 64,
+	"mounted_control_preserved": true,
+	"no_back_router_orphans": true,
+	"paint_icon_px": 40,
+	"physical_android": false,
+	"same_frame_epoch_cancels_actual_touch_claim": true,
+	"same_frame_raw_keyboard_edge_cleared": true,
+	"scope": "actual Godot player/A77, A89 router, HUD and shortcut sources in tiny fixture, synthetic touch/lifecycle, modal owner stubs, no estate or Android proof",
+	"stale_inventory_interaction_jump_cleared": true,
+	"world_clock_or_vehicle_pause_claimed": false
+}

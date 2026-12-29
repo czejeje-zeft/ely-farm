@@ -1,0 +1,99 @@
+{
+  "candidate": {
+    "samples": [
+      {
+        "wall_s": 2.32668414499949,
+        "user_cpu_s": 1.5706129999999998,
+        "system_cpu_s": 0.670161,
+        "peak_rss_kib": 259648,
+        "baseline": false,
+        "cached_low_scenes": 0,
+        "construction_ms": 1576,
+        "current_rss_kib": -1,
+        "low_nodes": 0,
+        "six_high_source": 6
+      },
+      {
+        "wall_s": 1.5150968280004236,
+        "user_cpu_s": 1.254927,
+        "system_cpu_s": 0.199626,
+        "peak_rss_kib": 259692,
+        "baseline": false,
+        "cached_low_scenes": 0,
+        "construction_ms": 1048,
+        "current_rss_kib": -1,
+        "low_nodes": 0,
+        "six_high_source": 6
+      },
+      {
+        "wall_s": 1.2999261670001943,
+        "user_cpu_s": 1.026359,
+        "system_cpu_s": 0.27289199999999997,
+        "peak_rss_kib": 259728,
+        "baseline": false,
+        "cached_low_scenes": 0,
+        "construction_ms": 969,
+        "current_rss_kib": -1,
+        "low_nodes": 0,
+        "six_high_source": 6
+      }
+    ],
+    "median": {
+      "wall_s": 1.5150968280004236,
+      "user_cpu_s": 1.254927,
+      "system_cpu_s": 0.27289199999999997,
+      "peak_rss_kib": 259692,
+      "construction_ms": 1048,
+      "low_nodes": 0
+    }
+  },
+  "baseline": {
+    "samples": [
+      {
+        "wall_s": 2.842011860999264,
+        "user_cpu_s": 2.015201,
+        "system_cpu_s": 0.8228679999999999,
+        "peak_rss_kib": 397420,
+        "baseline": true,
+        "cached_low_scenes": 0,
+        "construction_ms": 2399,
+        "current_rss_kib": -1,
+        "low_nodes": 12,
+        "six_high_source": 6
+      },
+      {
+        "wall_s": 2.8162098689999766,
+        "user_cpu_s": 2.232959,
+        "system_cpu_s": 0.489676,
+        "peak_rss_kib": 397568,
+        "baseline": true,
+        "cached_low_scenes": 0,
+        "construction_ms": 2295,
+        "current_rss_kib": -1,
+        "low_nodes": 12,
+        "six_high_source": 6
+      },
+      {
+        "wall_s": 2.5381351329997415,
+        "user_cpu_s": 1.8979110000000001,
+        "system_cpu_s": 0.581383,
+        "peak_rss_kib": 397600,
+        "baseline": true,
+        "cached_low_scenes": 0,
+        "construction_ms": 2139,
+        "current_rss_kib": -1,
+        "low_nodes": 12,
+        "six_high_source": 6
+      }
+    ],
+    "median": {
+      "wall_s": 2.8162098689999766,
+      "user_cpu_s": 2.015201,
+      "system_cpu_s": 0.581383,
+      "peak_rss_kib": 397568,
+      "construction_ms": 2295,
+      "low_nodes": 12
+    }
+  },
+  "scope": "Final exact candidate. Cloud headless isolated six real vehicles startup only; fresh sequential processes, not GPU/VRAM/native FPS/full estate. Linux child ru_maxrss whole-process peak, OS cache uncontrolled."
+}

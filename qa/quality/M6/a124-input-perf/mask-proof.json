@@ -1,0 +1,20 @@
+{
+	"actual_godot_headless": true,
+	"allowed_grid_samples": 124733,
+	"candidate": {
+		"children": 0,
+		"generator": false,
+		"legacy_capacity_skipped": 4600,
+		"legacy_materials": 0,
+		"legacy_multimeshes": 0,
+		"mask": "(1600, 1000)"
+	},
+	"graphical_buffer_allocation_measured": false,
+	"grid_samples": 535200,
+	"mask_equal_bytes": true,
+	"original_class_chain_source": true,
+	"real_mask_source": true,
+	"runtime_headless_ms": 4932.541,
+	"unused_dependencies_are_fixture_stubs": true,
+	"whole_estate_pixel_parity": false
+}

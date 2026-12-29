@@ -72,7 +72,7 @@ func title(text:String)->void:
 func line(text:String)->Label:
  var l:=Label.new();l.text=text;l.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART;l.custom_minimum_size.x=640.;l.add_theme_font_size_override("font_size",17);modal_body.add_child(l);return l
 func show_modal(kind:String)->void:
- if not is_instance_valid(menu_panel):return
+ if not is_instance_valid(menu_panel) or not actor.application_input_available() or GameplayInputGateS9.external_modal(estate):return
  if menu_panel.visible and panel_kind==kind:close_modal();return
  if menu_panel.visible:close_modal()
  if estate.map_ui.visible:estate.toggle_map()
@@ -80,6 +80,7 @@ func show_modal(kind:String)->void:
  if auto_paused:estate.toggle_pause()
  panel_kind=kind;clear_body();apply_safe();menu_panel.show();release_actions();Input.mouse_mode=Input.MOUSE_MODE_VISIBLE
 func open_controls()->void:
+ if not actor.application_input_available() or GameplayInputGateS9.external_modal(estate):return
  show_modal("controls")
  if not menu_panel.visible:return
  title("CONTROLS / SHORTCUTS")
@@ -97,6 +98,7 @@ func open_controls()->void:
 func begin_capture(action:String)->void:
  capture_action=action;feedback.text="Press a new physical key for "+str(profile.LABELS[action])+". Esc cancels."
 func open_inventory()->void:
+ if not actor.application_input_available() or GameplayInputGateS9.external_modal(estate):return
  if not actor.control_enabled and not estate.pause_ui.visible and not menu_panel.visible:
   return
  if estate.tractor.has_driver() or estate.active_car()!=null or estate.active_bike()!=null:
@@ -158,7 +160,7 @@ func _process(_dt:float)->void:
  sync_vehicle_labels()
 func consume()->void:get_viewport().set_input_as_handled()
 func _input(event:InputEvent)->void:
- if not is_instance_valid(estate) or not event is InputEventKey or not event.pressed or event.echo:return
+ if not is_instance_valid(estate) or not actor.application_input_available() or GameplayInputGateS9.external_modal(estate) or not event is InputEventKey or not event.pressed or event.echo:return
  var key:int=event.physical_keycode if event.physical_keycode!=KEY_NONE else event.keycode
  if is_instance_valid(menu_panel) and menu_panel.visible:
   if not capture_action.is_empty():

@@ -3,8 +3,8 @@ class_name ImmersiveHudA95R2
 ## UI-only revision. The old HUD is retained, hidden: original callback nodes,
 ## inventory ownership, shortcuts and actor/vehicle input are unchanged.
 const Insets=preload("res://mobile_quality_a76.gd")
-const HIT:=76.0
-const ICON:=46
+const HIT:=64.0
+const ICON:=40
 const PATHS={
  "map":'<path d="M13 15 21 12 29 16 37 13 37 34 29 37 21 33 13 36Z M21 12V33 M29 16V37"/>',
  "view":'<path d="M10 24 Q23 10 38 24 Q23 38 10 24Z"/><circle cx="24" cy="24" r="5"/>',
@@ -42,9 +42,9 @@ class Guide extends Control:
  var prior:Vector2=Vector2.INF
  var prior_move:Vector2=Vector2.INF
  var prior_active:bool=false
- const RADIUS:=54.0
+ const RADIUS:=44.0
  func _ready()->void:mouse_filter=MOUSE_FILTER_IGNORE;set_anchors_and_offsets_preset(PRESET_FULL_RECT)
- func base()->Vector2:return Vector2(float(edges.get("left",16))+68.,size.y-float(edges.get("bottom",16))-68.)
+ func base()->Vector2:return Vector2(float(edges.get("left",16))+56.,size.y-float(edges.get("bottom",16))-56.)
  func center()->Vector2:return actor.touch_origin if actor.touch_move_id!=-1 else base()
  func _process(_dt:float)->void:
   if not is_instance_valid(actor):return
@@ -52,11 +52,11 @@ class Guide extends Control:
   if prior!=p or prior_move!=actor.touch_move or prior_active!=active:
    prior=p;prior_move=actor.touch_move;prior_active=active;queue_redraw()
  func _draw()->void:
-  if not is_instance_valid(actor) or not actor.control_enabled:return
-  var active:=actor.touch_move_id!=-1;var p:=center();var q:=p+actor.touch_move*52.
+  if not is_instance_valid(actor) or not actor.input_available():return
+  var active:=actor.touch_move_id!=-1;var p:=center();var q:=p+actor.touch_move*42.
   draw_circle(p,RADIUS,Color(.035,.085,.06,.16 if not active else .29))
   draw_arc(p,RADIUS,0.,TAU,48,Color(.92,.96,.92,.46 if not active else .76),2.,true)
-  draw_circle(q,19.,Color(.88,.94,.88,.36 if not active else .68))
+  draw_circle(q,16.,Color(.88,.94,.88,.36 if not active else .68))
 func find_button(root_node:Node,text:String)->Button:
  for b in root_node.find_children("*","Button",true,false):
   if b.text==text:return b
@@ -77,8 +77,11 @@ func icon_button(key:String,desc:String,cb:Callable)->Button:
 func make_label(text:String,fsize:int=16)->Label:
  var l:=Label.new();l.text=text;l.add_theme_font_size_override("font_size",fsize);l.add_theme_color_override("font_color",Color(.93,.97,.94,.93));l.add_theme_color_override("font_outline_color",Color(.045,.075,.055,.88));l.add_theme_constant_override("outline_size",4);l.mouse_filter=Control.MOUSE_FILTER_IGNORE;return l
 func source_action(key:String)->void:
- var original:Button=source_buttons[key]
- if is_instance_valid(original):original.pressed.emit()
+ if not GameplayInputGateS9.world_available(estate,actor):return
+ if key not in ["map","view","pause"] and not GameplayInputGateS9.walking_available(estate,actor):return
+ if key=="interact" and (current_prompt.is_empty() or not estate.interaction_button.visible):return
+ var original:Button=source_buttons.get(key)
+ if is_instance_valid(original) and not original.disabled:original.pressed.emit()
 func install(world:Node)->void:
  estate=world;actor=estate.player;enabled_mobile=estate.use_mobile_hud();process_priority=350
  old_margin=ancestor_margin(estate.inventory_label);assert(old_margin)
@@ -99,7 +102,7 @@ func install(world:Node)->void:
   icon_button("jump","Jump",func():source_action("jump"))
   icon_button("tools","Tools / Bag",toggle_tools)
   icon_button("interact","Contextual action",func():source_action("interact"))
-  context_prompt=make_label("",15);context_prompt.clip_text=true;context_prompt.text_overrun_behavior=TextServer.OVERRUN_TRIM_ELLIPSIS;root.add_child(context_prompt);context_prompt.hide()
+  context_prompt=make_label("",15);context_prompt.clip_text=false;context_prompt.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART;root.add_child(context_prompt);context_prompt.hide()
   build_tools()
   if is_instance_valid(estate.router84):
    for b in icons.values():estate.router84.call("register_button",b)
@@ -122,16 +125,17 @@ func build_tools()->void:
  tool_label=make_label("",16);box.add_child(tool_label)
  var grid:=GridContainer.new();grid.columns=2;grid.mouse_filter=Control.MOUSE_FILTER_IGNORE;grid.add_theme_constant_override("h_separation",6);grid.add_theme_constant_override("v_separation",6);box.add_child(grid)
  for key in ["equip","next","drop","bag"]:
-  var b:=Button.new();b.text=str(key).capitalize();b.custom_minimum_size=Vector2(118,62);b.focus_mode=Control.FOCUS_NONE;b.add_theme_font_size_override("font_size",19)
+  var b:=Button.new();b.text=str(key).capitalize();b.custom_minimum_size=Vector2(94,48);b.focus_mode=Control.FOCUS_NONE;b.add_theme_font_size_override("font_size",16)
   b.pressed.connect(func():activate_tool(key));grid.add_child(b);tool_buttons[key]=b
  tool_panel.hide()
 func activate_tool(key:String)->void:
- if not expanded:return
+ if not expanded or not GameplayInputGateS9.walking_available(estate,actor):return
  expanded_time=0.
  if key=="bag":close_tools();source_action("bag");return
  source_action(key)
  if key=="equip" or key=="drop":close_tools()
 func toggle_tools()->void:
+ if not GameplayInputGateS9.walking_available(estate,actor):return
  if expanded:close_tools()
  else:
   expanded=true;expanded_time=0.;tool_panel.show();update_tool_label()
@@ -141,7 +145,7 @@ func close_tools()->void:
 func update_tool_label()->void:
  if not is_instance_valid(tool_label):return
  var inv:EstateInventory=estate.candidate_inventory
- var item:String="Empty hand" if inv.equipped.is_empty() else inv.equipped.replace("-"," ").capitalize()
+ var item:String="Empty hand" if inv.equipped.is_empty() else str(inv.items.get(inv.equipped,{}).get("kind",inv.equipped)).trim_suffix("_01").replace("_"," ").capitalize()
  tool_label.text="%s  |  %d/%d"%[item,inv.slots().size(),inv.CAPACITY]
 func layout()->void:
  if not is_instance_valid(root):return
@@ -152,24 +156,32 @@ func layout()->void:
   joy.edges=safe.duplicate();joy.queue_redraw()
   for i in range(3):
    var id:String=["map","view","pause"][i];icons[id].position=Vector2(x1-(3-i)*HIT,y0);icons[id].size=Vector2(HIT,HIT)
-  icons.run.position=Vector2(x0+137.,y1-HIT);icons.jump.position=Vector2(x1-HIT,y1-HIT);icons.tools.position=Vector2(x1-HIT,y1-2*HIT);icons.interact.position=Vector2(x1-2*HIT,y1-HIT)
-  context_prompt.position=Vector2(x1-260.,y1-HIT-22.);context_prompt.size=Vector2(175.,22.);context_prompt.horizontal_alignment=HORIZONTAL_ALIGNMENT_RIGHT
-  tool_panel.position=Vector2(x1-271.,y1-2*HIT-175.);tool_panel.size=Vector2(253.,168.)
+  icons.run.position=Vector2(x0+116.,y1-HIT);icons.jump.position=Vector2(x1-HIT,y1-HIT);icons.tools.position=Vector2(x1-HIT,y1-2*HIT);icons.interact.position=Vector2(x1-2*HIT,y1-HIT)
+  layout_context()
+  tool_panel.size=Vector2(212.,142.);tool_panel.position=Vector2(x1-HIT-tool_panel.size.x-6.,maxf(y0+HIT+6.,y1-2*HIT-tool_panel.size.y-6.))
  else:
   desktop_hint.position=Vector2(x0+4.,y1-24.)
   desktop_prompt.position=Vector2(view.size.x*.5-240.,y1-75.);desktop_prompt.size=Vector2(480.,25.);desktop_prompt.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
  toast.position=Vector2(view.size.x*.5-230.,y0+8.);toast.size=Vector2(460.,26.)
  last_signature=str(view)+str(safe)
-func mounted()->bool:return estate.tractor.has_driver() or estate.active_car()!=null or estate.active_bike()!=null
+func layout_context()->void:
+ if not is_instance_valid(context_prompt):return
+ var view:=get_viewport().get_visible_rect()
+ var x1:float=view.end.x-safe.right;var y1:float=view.end.y-safe.bottom
+ var width:float=minf(320.,maxf(150.,(view.size.x-float(safe.left)-float(safe.right))*.42))
+ var height:float=maxf(22.,context_prompt.get_theme_font("font").get_multiline_string_size(current_prompt,HORIZONTAL_ALIGNMENT_LEFT,width,context_prompt.get_theme_font_size("font_size")).y+8.)
+ context_prompt.size=Vector2(width,height);context_prompt.position=Vector2(x1-HIT-width-6.,maxf(float(safe.top)+HIT+6.,y1-HIT-height-5.));context_prompt.horizontal_alignment=HORIZONTAL_ALIGNMENT_RIGHT
+func mounted()->bool:return GameplayInputGateS9.mounted(estate)
 func update_visibility()->void:
- var modal:bool=estate.pause_ui.visible or estate.map_ui.visible or estate.shortcuts89.menu_panel.visible
- root.visible=not modal
- var walking:bool=actor.control_enabled and not mounted()
+ var modal:bool=GameplayInputGateS9.any_modal(estate)
+ root.visible=GameplayInputGateS9.world_available(estate,actor)
+ var walking:bool=GameplayInputGateS9.walking_available(estate,actor)
  if enabled_mobile:
   for key in ["run","jump","tools"]:icons[key].visible=walking
   joy.visible=walking
   icons.interact.visible=walking and estate.interaction_button.visible and not current_prompt.is_empty()
-  context_prompt.visible=icons.interact.visible;context_prompt.text=current_prompt.left(30)
+  context_prompt.visible=icons.interact.visible and not expanded
+  if context_prompt.text!=current_prompt:context_prompt.text=current_prompt;layout_context()
   if not walking or modal:close_tools()
  else:
   desktop_hint.visible=walking
@@ -198,7 +210,7 @@ func painted_regions()->Array:
  if enabled_mobile:
   for b in icon_rects:
    if b.is_visible_in_tree():out.append(Rect2(b.get_global_rect().get_center()-Vector2(ICON,ICON)*.5,Vector2(ICON,ICON)))
-  if joy.visible:out.append(Rect2(joy.center()-Vector2(54,54),Vector2(108,108)))
+  if joy.visible:out.append(Rect2(joy.center()-Vector2(44,44),Vector2(88,88)))
   if context_prompt.visible:out.append(context_prompt.get_global_rect())
   if expanded:out.append(tool_panel.get_global_rect())
  else:
