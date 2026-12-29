@@ -1,18 +1,6 @@
-name: A30 lean native estate candidate
+name: Archived A30 lean native estate candidate (manual only)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/native-playable-a30.yml'
-      - 'native/estate_a30.*'
-      - 'native/estate_geometry_a30.gd'
-      - 'native/estate_grass_a30.gd'
-      - 'native/estate_homestead_a30.gd'
-      - 'native/climate_director_a30.gd'
-      - 'native/menu_a30.*'
-      - 'native/courtyard_a30_ground.gdshader'
-      - 'tools/prepare-playable-a30-lean.py'
-      - 'tools/a30-lean-resource-manifest.json'
 permissions:
   contents: read
 jobs:
@@ -21,6 +9,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: e8aa186fecd7d1f005c06d24ddbaafcf71e70e79
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

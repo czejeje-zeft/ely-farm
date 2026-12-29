@@ -2,7 +2,7 @@
 
 ## Current native preview
 
-Run `ElyFarm.cmd` on Windows, or open `native/project.godot` in Godot 4.8 and press F5 (Run Project, not F6/Run Current Scene). The configured entry is the A115 Life S7D review menu. New/Continue use the same current review world and its separate save; historical test saves and scenes are not the current game. Android and Windows packaged reviews use the manifest-selected entry. The visual goal and physical Android performance are not yet accepted. `ElyFarm-GameplayPreview.cmd` delegates to the same current launch; other preview launchers explicitly open historical asset labs.
+Run `ElyFarm.cmd` on Windows, or open `native/project.godot` in Godot 4.8 and press F5 (Run Project, not F6/Run Current Scene). The configured entry is the existing A115 Life S7D menu with A122 far-tree lighting and A121R2 photographic sky. The A122 build was tested by exact review-branch CI; default graphical clear/overcast were captured but the laptop watchdog stopped before the default night capture. Separate matched native clear/overcast/night visual QA verifies the narrow sky/tree correction, not overall photorealism. The current build workflow is native-playable-a122.yml; older native workflows are manual-only and pinned to historical snapshots. New/Continue use the same current review world and its separate save; historical test saves and scenes are not the current game. Android and Windows packaged reviews use the manifest-selected entry. The visual goal and physical Android performance are not yet accepted. `ElyFarm-GameplayPreview.cmd` delegates to the same current launch; other preview launchers explicitly open historical asset labs.
 
 ## Archived Three.js masterplan viewer
 

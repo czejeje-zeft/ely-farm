@@ -1,16 +1,6 @@
-name: A66 lean native estate candidate
+name: Archived A66 lean native estate candidate (manual only)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/native-playable-a66.yml'
-      - 'native/estate_a66.*'
-      - 'native/global_micro_a63.gd'
-      - 'native/estate_terrain_a63.gdshader'
-      - 'native/road_aggregate_a65.gd'
-      - 'native/menu_a66.*'
-      - 'tools/prepare-playable-a66-lean.py'
-      - 'tools/a66-lean-resource-manifest.json'
 permissions:
   contents: read
 jobs:
@@ -19,6 +9,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: e8aa186fecd7d1f005c06d24ddbaafcf71e70e79
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

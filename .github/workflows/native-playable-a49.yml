@@ -1,18 +1,6 @@
-name: A49 lean native estate candidate
+name: Archived A49 lean native estate candidate (manual only)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/native-playable-a49.yml'
-      - 'native/estate_a49.*'
-      - 'native/estate_geometry_a49.gd'
-      - 'native/estate_grass_a49.gd'
-      - 'native/garage_a49_builder.gd'
-      - 'native/garage_door_a49.gd'
-      - 'native/vehicle_panel_a49.gd'
-      - 'native/menu_a49.*'
-      - 'tools/prepare-playable-a49-lean.py'
-      - 'tools/a49-lean-resource-manifest.json'
 permissions:
   contents: read
 jobs:
@@ -21,6 +9,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: e8aa186fecd7d1f005c06d24ddbaafcf71e70e79
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

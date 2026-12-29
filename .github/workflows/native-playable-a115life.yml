@@ -1,4 +1,4 @@
-name: A115 Life S7D lean native estate review (manual QA only)
+name: Archived A115 Life S7D lean native estate review (manual QA only) (manual only)
 on:
   workflow_dispatch:
 permissions:
@@ -9,6 +9,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: 9c73b81045a0fb9190151440cca5e0fa204af39e
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

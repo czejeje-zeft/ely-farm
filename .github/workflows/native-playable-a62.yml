@@ -1,20 +1,6 @@
-name: A62 lean native estate candidate
+name: Archived A62 lean native estate candidate (manual only)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/native-playable-a62.yml'
-      - 'native/estate_a62.*'
-      - 'native/estate_a60.gd'
-      - 'native/estate_lighting_a55.gd'
-      - 'native/estate_player.gd'
-      - 'native/micro_surface_a59.gd'
-      - 'native/flagstone_a60.gd'
-      - 'native/farm_road_a58.gd'
-      - 'native/courtyard_a59_baked.gdshader'
-      - 'native/menu_a62.*'
-      - 'tools/prepare-playable-a62-lean.py'
-      - 'tools/a62-lean-resource-manifest.json'
 permissions:
   contents: read
 jobs:
@@ -23,6 +9,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: e8aa186fecd7d1f005c06d24ddbaafcf71e70e79
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

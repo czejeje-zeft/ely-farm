@@ -1,0 +1,109 @@
+{
+  "runtime_source_commit": "26d44cb4b6a0ff9399d82118bace7865f4328a06",
+  "review_workflow_run": 52450393075,
+  "verified_native_default_headless": true,
+  "verified_native_default_clear_overcast": true,
+  "native_default_night_complete": false,
+  "physical_android": false,
+  "final_visual_accepted": false,
+  "promoted_runtime_unchanged": true,
+  "archived_workflows": [
+    {
+      "path": ".github/workflows/native-playable-a106.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a112.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a113r2.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a115life.yml",
+      "pinned_source": "9c73b81045a0fb9190151440cca5e0fa204af39e"
+    },
+    {
+      "path": ".github/workflows/native-playable-a27.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a28.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a29.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a30.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a37.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a42.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a49.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a51.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a52.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a55.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a57.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a61.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a62.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a66.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a71.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a78.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a86.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a95r2.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a97.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    },
+    {
+      "path": ".github/workflows/native-playable-a98.yml",
+      "pinned_source": "e8aa186fecd7d1f005c06d24ddbaafcf71e70e79"
+    }
+  ],
+  "historical_reexecution_verified": false
+}

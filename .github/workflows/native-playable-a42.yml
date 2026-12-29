@@ -1,18 +1,6 @@
-name: A42 lean native estate candidate
+name: Archived A42 lean native estate candidate (manual only)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/native-playable-a42.yml'
-      - 'native/estate_a42.*'
-      - 'native/estate_geometry_a42.gd'
-      - 'native/animal_a21_manager.gd'
-      - 'native/animal_a42_*.gd'
-      - 'native/forage_a20_builder.gd'
-      - 'native/forage_a20_state.gd'
-      - 'native/menu_a42.*'
-      - 'tools/prepare-playable-a42-lean.py'
-      - 'tools/a42-lean-resource-manifest.json'
 permissions:
   contents: read
 jobs:
@@ -21,6 +9,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: e8aa186fecd7d1f005c06d24ddbaafcf71e70e79
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

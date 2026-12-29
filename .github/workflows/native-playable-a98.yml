@@ -1,36 +1,6 @@
-name: A98 lean native estate candidate
+name: Archived A98 lean native estate candidate (manual only)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/native-playable-a98.yml'
-      - 'native/estate_simulation_a98*'
-      - 'native/estate_vegetation_a73.gd'
-      - 'native/forest_card_a73.gdshader'
-      - 'native/estate_vegetation_a83_baked.gd'
-      - 'native/estate_player_a79.gd'
-      - 'native/assets/grip-a79/**'
-      - 'assets/source-tree-a81-baked/**'
-      - 'tools/stage-native-assets.py'
-      - 'native/menu_simulation_a98.*'
-      - 'native/immersive_hud_a95r2.gd'
-      - 'native/sim_world_clock_s0.gd'
-      - 'native/sim_historical_climate_s1.gd'
-      - 'native/sim_world_climate_adapter_s1.gd'
-      - 'native/sim_calendar_hud_s0.gd'
-      - 'native/assets/climate-s1/**'
-      - 'native/estate_a95.gd'
-      - 'native/menu_a95.gd'
-      - 'native/*a89*controls*'
-      - 'native/estate_bindings_a89.gd'
-      - 'native/estate_shortcuts_a89.gd'
-      - 'native/mobile_touch_router_a89.gd'
-      - 'native/mobile_hud_a84r2.gd'
-      - 'native/mobile_quality_a76.gd'
-      - 'native/estate.gd'
-      - 'native/game_state.gd'
-      - 'tools/prepare-playable-a98-lean.py'
-      - 'tools/a98-lean-resource-manifest.json'
 permissions:
   contents: read
 jobs:
@@ -39,6 +9,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: e8aa186fecd7d1f005c06d24ddbaafcf71e70e79
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
