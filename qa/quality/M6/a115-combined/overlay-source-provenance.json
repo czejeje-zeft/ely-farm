@@ -1,0 +1,78 @@
+{
+  "description": "Only accepted A114 apiary source material maps; excludes independent unfinished plant/produce candidates.",
+  "accepted_source_archive_sha256": "a1ebee9d0282e832345d2ff20caec6ccb3547c95097fab0a7b6ee1db5fadb837",
+  "source_assets": {
+    "wood_planks_grey": {
+      "author": "Rob Tuytel",
+      "license": "CC0 1.0",
+      "source": "https://polyhaven.com/a/wood_planks_grey",
+      "role": "hive material",
+      "files": [
+        {
+          "path": "wood_planks_grey/Diffuse.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_diff_1k.jpg",
+          "bytes": 228279,
+          "md5": "f2b4a70fed329c13850917c5f2d1498c",
+          "sha256": "d758be23e8fe7bfbd73bc4ab257cfd59406e1835f6557c12a67cd4fdb15de0d8"
+        },
+        {
+          "path": "wood_planks_grey/nor_gl.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_nor_gl_1k.jpg",
+          "bytes": 157419,
+          "md5": "fe633ea606ac22b732d4204a7fa52b03",
+          "sha256": "5e570e57d688b016b217b9e8e0592f9a8b3364406e22bf6cd775da990452bdb6"
+        },
+        {
+          "path": "wood_planks_grey/Rough.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_rough_1k.jpg",
+          "bytes": 186804,
+          "md5": "eb620bf4c075153d9272de00f1bf7633",
+          "sha256": "ef640502cec94bd2b6500e252891a778a7a721be16b5536d4efc9fe4d99b12aa"
+        }
+      ]
+    },
+    "corrugated_iron_02": {
+      "author": "Jenelle van Heerden & Sergej Majboroda",
+      "license": "CC0 1.0",
+      "source": "https://polyhaven.com/a/corrugated_iron_02",
+      "role": "hive material",
+      "files": [
+        {
+          "path": "corrugated_iron_02/Diffuse.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron_02/corrugated_iron_02_diff_1k.jpg",
+          "bytes": 568492,
+          "md5": "0437ba7acc3a60e9a00245580ae7e10b",
+          "sha256": "7a7b43099d015c1b08ebb175da5965caeae44b86de65a727b3fffa20a7c69a93"
+        },
+        {
+          "path": "corrugated_iron_02/nor_gl.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron_02/corrugated_iron_02_nor_gl_1k.jpg",
+          "bytes": 489773,
+          "md5": "e3a9b41f29a5dee9f0835bddb440efbd",
+          "sha256": "9743c93668689c36a67e9c4dc8d6a0870fe91202f82dcdaf70ddc330c12f9ecb"
+        },
+        {
+          "path": "corrugated_iron_02/Rough.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron_02/corrugated_iron_02_rough_1k.jpg",
+          "bytes": 793854,
+          "md5": "b9805d0c5bb683b03ba14c0b4217e2a4",
+          "sha256": "56ec8d8b04bac56b5d85ee2f35256b7b00d8c7a0ef13e6791cdabc5c05ed2f4b"
+        },
+        {
+          "path": "corrugated_iron_02/Metal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron_02/corrugated_iron_02_metal_1k.jpg",
+          "bytes": 137627,
+          "md5": "0badc8053820d83d9696250243418405",
+          "sha256": "1fa893891c41df69b2ef1864b0640c9ffa23aa7b33cb98800fd2b97217afd8dc"
+        }
+      ]
+    }
+  },
+  "bark": {
+    "credits": "native/assets/generated/tree-a89-r3/CREDITS.md",
+    "albedo_sha256": "f1b669c616ccc6f0f8a5cfbcae0bbf97898086c29f2679aa148d796858445450",
+    "normal_sha256": "c3f91697682530efd9623222effa3c154abfd9f2e8b1f6bfea32f80b1cc052bf"
+  },
+  "house_r61": "Exact donor archive source; see native/assets/generated/house-interior-r6/cc0-kitchen-source-manifest.json and book-spines-r6-provenance.json.",
+  "base_wood_maps": "Identical Git blobs already tracked under assets/source-house-materials/wood_floor_deck; materialized at exact native path for clean candidate use, no novel asset source."
+}
