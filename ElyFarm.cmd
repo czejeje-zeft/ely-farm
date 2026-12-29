@@ -5,5 +5,6 @@ if not exist "%ENGINE%" (
   pause
   exit /b 1
 )
+echo Current ELY FARM native review - not visual release approved.
 "%ENGINE%" --path "%~dp0native"
 

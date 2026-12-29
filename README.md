@@ -1,8 +1,14 @@
-# Ely Farm — 10-hectare estate, V5 integration candidate
+# ELY FARM — native estate simulation
+
+## Current native preview
+
+Run `ElyFarm.cmd` on Windows, or open `native/project.godot` in Godot 4.8 and press F5 (Run Project, not F6/Run Current Scene). The configured entry is the A115 Life S7D review menu. New/Continue use the same current review world and its separate save; historical test saves and scenes are not the current game. Android and Windows packaged reviews use the manifest-selected entry. The visual goal and physical Android performance are not yet accepted. `ElyFarm-GameplayPreview.cmd` delegates to the same current launch; other preview launchers explicitly open historical asset labs.
+
+## Archived Three.js masterplan viewer
 
 A standalone Three.js WebGL masterplan recovered from the existing Verun Estate V5 source. The original 400 × 250 m plot, 6.3173 ha planting area, land-use data, 171 plant/hive sites, 206 animals, road and 20 m river remain unchanged. No update has been published to the original hosted Site.
 
-## Run locally
+### Run archived viewer locally
 ```sh
 python -m http.server 8000 --directory dist
 ```

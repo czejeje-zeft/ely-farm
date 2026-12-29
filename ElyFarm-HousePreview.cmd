@@ -5,5 +5,5 @@ if not exist "%ENGINE%" (
  pause
  exit /b 1
 )
-echo Independent residence candidate - not visually accepted.
+echo HISTORICAL A15 residence lab - not the current estate.
 "%ENGINE%" --path "%~dp0native" res://house_a15_lab.tscn -- --house-play --avatar-play

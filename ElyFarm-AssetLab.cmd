@@ -5,5 +5,6 @@ if not exist "%ENGINE%" (
   pause
   exit /b 1
 )
-"%ENGINE%" --path "%~dp0native"
+echo HISTORICAL standalone asset lab - not the current estate.
+"%ENGINE%" --path "%~dp0native" res://main.tscn
 

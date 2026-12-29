@@ -63,6 +63,21 @@ def replace_once(text,old,new):
     if text.count(old)!=1:raise ValueError('Unexpected original text occurrence: '+old)
     return text.replace(old,new)
 
+def select_startup_scene(text,startup):
+    # An editor default is allowed to advance; a manifest explicitly selects
+    # its version for isolated historical/release QA. Never silently invent an entry.
+    if not re.fullmatch(r"[A-Za-z0-9_/-]+\.tscn",startup) or Path(startup).is_absolute():
+        raise ValueError("Invalid manifest startup scene: "+startup)
+    application=re.search(r'(?ms)^\[application\][ \t]*\n(.*?)(?=^\[|\Z)',text)
+    if not application:
+        raise ValueError("Missing [application] section")
+    body=application.group(1)
+    pattern=r'(?m)^run/main_scene="res://[A-Za-z0-9_/-]+\.tscn"[ \t]*$'
+    new,n=re.subn(pattern,lambda _: 'run/main_scene="res://'+startup+'"',body)
+    if n!=1 or len(re.findall(r'(?m)^run/main_scene\s*=',text))!=1:
+        raise ValueError("Expected exactly one valid application main scene")
+    return text[:application.start(1)]+new+text[application.end(1):]
+
 def main():
     arg=argparse.ArgumentParser()
     arg.add_argument('--source',type=Path,default=Path('native'))
@@ -101,7 +116,8 @@ def main():
             meta=Path(str(x)+suffix)
             if meta.is_file():shutil.copy2(meta,Path(str(y)+suffix))
     path=dst/'project.godot';s=path.read_text(encoding='utf-8')
-    s=replace_once(s,'run/main_scene="res://menu.tscn"','run/main_scene="res://'+info['startup']+'"')
+    s=select_startup_scene(s,info['startup'])
+    assert s.count('run/main_scene="res://'+info['startup']+'"')==1 and (dst/info['startup']).is_file(), 'Staged main scene mismatch'
     s=re.sub(r'(?m)^config/name=.*$', 'config/name="'+identity['application_name']+' (Test)"',s);path.write_text(s,encoding='utf-8')
     path=dst/'export_presets.cfg';s=path.read_text(encoding='utf-8')
     s,n=re.subn(r'(?m)^include_filter=.*$', 'include_filter="*.json,*.bin,*.le18,*.txt"',s);assert n==2

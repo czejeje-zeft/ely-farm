@@ -1,5 +1,5 @@
 {
-  "method": "A115 Life S7D review: verified R61 interior and cache, source apiary, physical chair/bed/shower functional gates, nine silage + hay + maize-drying controls. Actual combined menu New/Save/Continue native-Windows headless PASS; no visual release or physical Android acceptance.",
+  "method": "A115 Life S7D review: verified R61 interior and cache, source apiary, physical chair/bed/shower functional gates, nine silage + hay + maize-drying controls. Actual combined menu New/Save/Continue native-Windows headless PASS; no visual release or physical Android acceptance. Default editor route and A55 role regression gate added, visual release still not accepted.",
   "assets": [
     "assets/avatar-a94-stable/farmer-a28-blink-detail.glb",
     "assets/avatar-a94-stable/farmer-a28-blink-detail_brown_eye.jpg",
@@ -1583,6 +1583,7 @@
     "sleep_bed_a115_actual_qa.tscn"
   ],
   "qa_scripts": [
+    "a55_default_facade_qa.gd",
     "estate_garden_a112_r2_world_qa.gd",
     "estate_integrated_a107_s7_qa.gd",
     "estate_integrated_a111_candidate_qa.gd",
@@ -1655,7 +1656,14 @@
     "a113_resource_new": "A113_ACTUAL_INHERITED_ROUTE_RESOURCE_GATE",
     "production_menu_qa_args": [
       "--a115-life-s7d-menu-qa"
-    ]
+    ],
+    "a55_wall_roles": {
+      "solid_wall_meshes": 108,
+      "white_gable_panels": 4,
+      "plaster": "white_plaster_02/clean-plaster.jpg",
+      "wood_trim_door_roof_retained": true,
+      "default_startup": "menu_integrated_a115_life_s7d_review.tscn"
+    }
   },
   "source_requirements": [
     ".github/workflows/native-playable-a112.yml",

@@ -46,9 +46,12 @@ class Runner extends Node:
   assert(r.version==4 and r.shared_game_ms==w.simulation_climate.clock.game_ms and not r.livestock_arrived and r.arrival_event.is_empty())
   var seed:int=w.shared_runtime.director.goods.stock("seedbank","maize_grain_seed");assert(seed==200)
   assert(w.a33_path()==SAVE and not w.use_a56_facade())
+  var facade:Dictionary=w.home.house.facade_a55_proof()
+  assert(facade.solid_wall_meshes==108 and facade.white_gable_panels==4 and facade.all_wall_surfaces_exact_material and facade.original_wood_trim_door_roof_retained)
+  assert(str(facade.plaster_texture).ends_with("/white_plaster_02/clean-plaster.jpg"))
   var storage:Dictionary=source_controls(w)
   var life:Dictionary=life_sources(w)
-  return {"resource_gate":gate,"apiary_headless_skip":h,"garden_headless_skip":g,"r61_furniture":51,"r61_spines":206,"r61_soft_goods":9,"r61_contact_count":3,"runtime_schema":r.version,"clock_ms":r.shared_game_ms,"opening_maize_seed":seed,"shared_kitchen_and_clock":true,"a55_facade_retained":true,"storage_source_controls":storage,"life_source_controls":life}
+  return {"resource_gate":gate,"apiary_headless_skip":h,"garden_headless_skip":g,"r61_furniture":51,"r61_spines":206,"r61_soft_goods":9,"r61_contact_count":3,"runtime_schema":r.version,"clock_ms":r.shared_game_ms,"opening_maize_seed":seed,"shared_kitchen_and_clock":true,"a55_facade_retained":true,"a55_facade_material_roles":facade,"storage_source_controls":storage,"life_source_controls":life}
  func source_controls(w:Node)->Dictionary:
   var bindings:Node=w.preservation_bindings;var p:Dictionary=bindings.proof()
   assert(p.physical_source_controls.size()==27 and p.grain_physical_source_controls.size()==2 and p.total_reused_source_controls==29 and p.other_storage_ports_pending==5 and p.additional_physical_hay_controls==1)
@@ -101,7 +104,10 @@ class Runner extends Node:
   assert(DisplayServer.get_name()=="headless" and "--a115-life-s7d-menu-qa" in OS.get_cmdline_user_args())
   assert(not FileAccess.file_exists(SAVE),"Existing review save present; refuse destructive New smoke")
   GameState.resume_requested=false
-  get_tree().change_scene_to_file(MENU);var menu:=await wait_scene(MENU);assert(menu.continue_game.disabled)
+  var configured:=str(ProjectSettings.get_setting("application/run/main_scene"))
+  assert(configured==MENU,"Default main scene regressed: "+configured)
+  get_tree().change_scene_to_file(configured);var menu:=await wait_scene(configured);assert(menu.continue_game.disabled)
+  receipts["configured_main_scene"]=configured
   await click(menu.new_game);var world:=await wait_scene(WORLD);assert(not GameState.resume_requested)
   receipts["new"]=world_check(world);print("A115_LIFE_S7D_REAL_NEW_VERIFIED")
   var pos:Vector3=world.player.global_position

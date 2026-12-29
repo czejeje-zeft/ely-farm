@@ -73,6 +73,9 @@ jobs:
           stage="$RUNNER_TEMP/a115-native"
           godot=Godot_v4.8-stable_linux.x86_64
           begin_gate source_copy
+          python tools/test-startup-selection.py | tee "$gate_log"
+          # Prevent an old editor entry from passing a manifest-only export rewrite.
+          python -c 'import json,pathlib,re; m=json.load(open("tools/a115life-lean-resource-manifest.json")); p=pathlib.Path("native/project.godot").read_text(); assert re.findall(r"(?m)^run/main_scene=(.*)$",p)==[chr(34)+"res://"+m["startup"]+chr(34)], "Source default main scene regressed"; print("A115_SOURCE_DEFAULT_STARTUP_OK",m["startup"])' | tee "$gate_log"
           python tools/prepare-playable-a106-lean.py --manifest tools/a115life-lean-resource-manifest.json --source native --target "$stage" 2>&1 | tee "$gate_log"
           python tools/validate-a112-lunar-import.py "$stage" 2>&1 | tee -a "$gate_log"
           checkpoint
@@ -170,7 +173,8 @@ jobs:
           rm -f "$stage/test_world_sfx_lifecycle.gd" "$stage/test_world_sfx_lifecycle.gd.uid"
           begin_gate startup
           gate_log="$RUNNER_TEMP/a112-startup.txt"
-          timeout 120 "$godot" --headless --path "$stage" --quit-after 120 2>&1 | tee "$gate_log"
+          timeout 120 "$godot" --headless --path "$stage" --quit-after 120 -- --verify-default-startup 2>&1 | tee "$gate_log"
+          grep -Fq 'A55_DEFAULT_PROJECT_MENU_REAL res://menu_integrated_a115_life_s7d_review.tscn' "$gate_log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a112-startup.txt"; then false; fi
           checkpoint
       - name: A112 actual A105, A106 and A112 New Continue regression
@@ -263,6 +267,15 @@ jobs:
           export XDG_CONFIG_HOME="$RUNNER_TEMP/a115life-menu-qa-config"
           strict "$RUNNER_TEMP/a115life-menu.txt" 'A115_LIFE_S7D_ACTUAL_MENU_NEW_CONTINUE_PASS' --fixed-fps 60 res://estate_integrated_a115_life_s7d_menu_qa.tscn --quit-after 6000 -- --a115-life-s7d-menu-qa
           rm -f "$stage/estate_integrated_a115_life_s7d_menu_qa.gd" "$stage/estate_integrated_a115_life_s7d_menu_qa.gd.uid" "$stage/estate_integrated_a115_life_s7d_menu_qa.tscn"
+          # Execute actual configured default, never an explicit menu or world scene.
+          begin_gate a55_default_route_qa_copy
+          cp native/a55_default_facade_qa.gd "$stage/"
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          export XDG_DATA_HOME="$RUNNER_TEMP/a55-default-route-qa-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a55-default-route-qa-config"
+          strict "$RUNNER_TEMP/a55-default-route.txt" 'A55_DEFAULT_ACTUAL_MENU_FACADE_PASS' --fixed-fps 60 --quit-after 24000 -- --verify-default-startup --a55-default-facade-qa
+          rm -f "$stage/a55_default_facade_qa.gd" "$stage/a55_default_facade_qa.gd.uid"
           unset XDG_DATA_HOME XDG_CONFIG_HOME
           rm -f "$stage/estate_integrated_r4_a105_qa.gd" "$stage/estate_integrated_r4_a105_qa.gd.uid" "$stage/estate_integrated_r4_a105_qa.tscn" "$stage/estate_integrated_r4_s6_a106_qa.gd" "$stage/estate_integrated_r4_s6_a106_qa.gd.uid" "$stage/estate_integrated_r4_s6_a106_qa.tscn"
       - name: A112 Windows export and build provenance
@@ -305,11 +318,11 @@ jobs:
           p=pathlib.Path("tools/a115life-lean-resource-manifest.json")
           m=json.loads(p.read_text())
           source_bytes=sum((pathlib.Path("native")/x).stat().st_size for x in set(sum((m[k] for k in ("assets","scripts","shaders","data","scenes")),[])+["project.godot","export_presets.cfg"]))
-          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"weather_audio_default_and_explicit_headless_ownership":True,"world_sfx_default_explicit_borrowed_headless_ownership":True,"native_audio_pcm_verified":False,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True,"actual_lean_a112_combined_new_continue_headless":True,"actual_a112_production_menu_continue":True,"actual_a113_resource_new":True,"actual_a113r2_combined_new_continue_headless":True,"actual_a113r2_production_menu_continue":True,"actual_a115life_production_menu_new_save_continue":True,"lunar_exact_import_policy":True}
+          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"weather_audio_default_and_explicit_headless_ownership":True,"world_sfx_default_explicit_borrowed_headless_ownership":True,"native_audio_pcm_verified":False,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True,"actual_lean_a112_combined_new_continue_headless":True,"actual_a112_production_menu_continue":True,"actual_a113_resource_new":True,"actual_a113r2_combined_new_continue_headless":True,"actual_a113r2_production_menu_continue":True,"actual_a115life_production_menu_new_save_continue":True,"actual_default_menu_a55_materials_new_continue":True,"lunar_exact_import_policy":True}
           for kind in ("windows","android"):
               (pathlib.Path("candidate-build")/kind/"BUILD-PROVENANCE.json").write_text(json.dumps(stamp,indent=2)+"\n")
           PY
-          for f in a112-assets.txt a112-startup.txt a112-a106-regression-new.txt a112-a106-regression-resume.txt a112-lean-new.txt a112-lean-resume.txt a112-production-menu.txt a112-a105-regression-new.txt a112-a105-regression-resume.txt a112-mip-parity.txt a112-mip-strict.txt a112-crop-atlas-cpu.txt a112-weather-default.txt a112-weather-explicit.txt a113-world-sfx-default.txt a113-world-sfx-explicit.txt a113-world-sfx-borrowed.txt a113-resource-new.txt a113r2-new.txt a113r2-resume.txt a113r2-production-menu.txt a115life-menu.txt; do
+          for f in a112-assets.txt a112-startup.txt a112-a106-regression-new.txt a112-a106-regression-resume.txt a112-lean-new.txt a112-lean-resume.txt a112-production-menu.txt a112-a105-regression-new.txt a112-a105-regression-resume.txt a112-mip-parity.txt a112-mip-strict.txt a112-crop-atlas-cpu.txt a112-weather-default.txt a112-weather-explicit.txt a113-world-sfx-default.txt a113-world-sfx-explicit.txt a113-world-sfx-borrowed.txt a113-resource-new.txt a113r2-new.txt a113r2-resume.txt a113r2-production-menu.txt a115life-menu.txt a55-default-route.txt; do
             cp "$RUNNER_TEMP/$f" candidate-build/windows/
             cp "$RUNNER_TEMP/$f" candidate-build/android/
           done

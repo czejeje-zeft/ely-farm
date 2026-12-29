@@ -1,0 +1,45 @@
+{
+  "native_visual": {
+    "actual": true,
+    "resolution": "1920x1050",
+    "after_production_batch": true,
+    "images": [
+      {
+        "size": 3196005,
+        "sha256": "3E8373B658E04A257C0FE903B7B2BBA3FC999D6C71BA8599638249E6EAA83492",
+        "file": "courtyard-after-gables.png"
+      },
+      {
+        "size": 3191089,
+        "sha256": "17B653017DBEE19F49A827A57CAD059430A82494242F610683A4EF5CDC9497C9",
+        "file": "courtyard-before-gables.png"
+      },
+      {
+        "size": 3562346,
+        "sha256": "9B7F1DE203E5734F0244D84C2E905E970C9303A149AC906F34A892807512CDFE",
+        "file": "reverse-after-gables.png"
+      },
+      {
+        "size": 3547429,
+        "sha256": "5F49A648C23C68736C6A5595C1ECEDAAD6E0A512529E8B6606571815AB558F3A",
+        "file": "reverse-before-gables.png"
+      },
+      {
+        "size": 3562901,
+        "sha256": "411C2ADDAF6DC559FF145F6C56997A14274B6ED920FE6C31538E4AF3CF35CA50",
+        "file": "reverse-production-batched.png"
+      }
+    ],
+    "run_exit": -1,
+    "reason": "Stopped after test-only historical clock staging triggered receipt chain when simulation was re-enabled; all five actual images already emitted. No native Save/Continue claim.",
+    "date": "2027-05-25 11:30",
+    "msaa": "4x"
+  },
+  "source_sha": "3A9A8CD4B88499CAEB89089A49E6407D068A2E333DA1605BCEA7349B4C395A87",
+  "clean_headless": {
+    "exit": 0,
+    "goods_exact": true,
+    "stderr_bytes": 0,
+    "actual_default_route": true
+  }
+}
