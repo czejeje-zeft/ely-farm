@@ -5,6 +5,11 @@ var android_back_s10:AndroidBackS10
 const LifeNeeds=preload("res://needs_stations_a115_shower_occupancy.gd")
 const TreeLightA122=preload("res://tree_light_a122_candidate.gd")
 const Director121=preload("res://climate_director_a121r2_photo_candidate.gd")
+const LawnPbrA125R2=preload("res://lawn_pbr_a125r2_binding.gd")
+var lawn_pbr_a125r2:LawnPbrA125R2
+var lawn_pbr_proof_a125r2:Dictionary={}
+func use_lawn_pbr_a125r2()->bool:return true
+func use_prebuilt_road_a128()->bool:return true
 const EstateGrassMaskA124=preload("res://estate_grass_mask_only_a124.gd")
 func use_mask_only_a124()->bool:return true
 func create_grass()->EstateGrass:
@@ -44,6 +49,18 @@ func _ready()->void:
   if use_mask_only_a124():
    assert(grass.get_script()==EstateGrassMaskA124 and grass.obsolete_visual_receipt().legacy_multimeshes==0 and grass.obsolete_visual_receipt().legacy_materials==0)
    print("A124_MASK_ONLY_RUNTIME_GATE ",JSON.stringify(grass.obsolete_visual_receipt()))
+  if DisplayServer.get_name()=="headless" or not use_lawn_pbr_a125r2():
+   lawn_pbr_proof_a125r2={"applied":false,"headless_visual_skip":DisplayServer.get_name()=="headless"}
+  else:
+   lawn_pbr_a125r2=LawnPbrA125R2.new()
+   lawn_pbr_proof_a125r2=lawn_pbr_a125r2.setup(self)
+   if lawn_pbr_proof_a125r2.ok:
+    lawn_pbr_a125r2.set_enabled(true)
+    lawn_pbr_proof_a125r2["applied"]=true
+   else:
+    lawn_pbr_proof_a125r2["applied"]=false
+    print("A125R2_LAWN_FALLBACK ",lawn_pbr_proof_a125r2.get("reason","unknown"))
+  print("A125R2_LAWN_RUNTIME_GATE ",JSON.stringify(lawn_pbr_proof_a125r2))
   if not android_back_s10.activate():push_error("Android Back activation rejected");return
 func apply_a55_sample(s:Dictionary)->void:
  super.apply_a55_sample(s)

@@ -1,0 +1,122 @@
+{
+  "status": "review candidate, default full native regression pending",
+  "parent": "70464f9a11fea82194dfd3a7b10b67c80bd21d55",
+  "a125_r2_actual_windows_same_camera_source": {
+    "actual_native": true,
+    "same_camera": true,
+    "same_collision": true,
+    "same_facade": true,
+    "same_geometry": true,
+    "source": {
+      "added_draws": 0,
+      "added_triangles": 0,
+      "collision_changed": false,
+      "coverage": {
+        "added_geometry": 0,
+        "bake_ms": 2197.759,
+        "court_pixels": 6527,
+        "exact_court_site_count": 1677,
+        "mask_bytes": 204800,
+        "overlap_pixels": 0,
+        "region_m": [
+          80.0,
+          80.0
+        ],
+        "source_grid_spacing_m": 0.25,
+        "source_samples": 102400,
+        "world_pixels": 20455
+      },
+      "exact_owned_materials": 7,
+      "house_changed": false,
+      "isolated_fixture": false,
+      "new_material_resources": 0,
+      "new_textures": 2,
+      "ok": true,
+      "paths": {
+        "courtyard": [
+          "res://courtyard_a74_ground.gdshader",
+          "res://courtyard_a74_ground.gdshader",
+          "res://courtyard_a74_ground.gdshader"
+        ],
+        "geometry": [
+          "res://estate_terrain_a74.gdshader",
+          "res://estate_terrain_a74.gdshader"
+        ],
+        "world": [
+          "res://estate_terrain_a74.gdshader",
+          "res://estate_terrain_a74.gdshader",
+          "res://estate_terrain_a74.gdshader",
+          "res://estate_terrain_a74.gdshader"
+        ]
+      },
+      "scan_paths": [
+        "res://assets/generated/pasture-a22/Grass001-color.jpg",
+        "res://assets/generated/pasture-a22/Grass001-color.jpg",
+        "res://assets/generated/pasture-a22/Grass001-color.jpg",
+        "res://assets/generated/pasture-a22/Grass001-color.jpg",
+        "res://assets/generated/pasture-a22/Grass001-color.jpg",
+        "res://assets/generated/pasture-a22/Grass001-color.jpg",
+        "res://assets/generated/pasture-a22/Grass001-color.jpg"
+      ]
+    },
+    "source_restored": true,
+    "views": [
+      {
+        "actual_size": [
+          1280,
+          720
+        ],
+        "camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+        "clock": 1811244600.0,
+        "draws": 1556,
+        "id": "before-pbr",
+        "median_frame_ms": 77.653,
+        "msaa": 1,
+        "p95_frame_ms": 83.482,
+        "primitives": 2942228,
+        "scale": 1.0
+      },
+      {
+        "actual_size": [
+          1280,
+          720
+        ],
+        "camera": "[X: (0.928477, 0.0, -0.371391), Y: (0.0, 1.0, 0.0), Z: (0.371391, 0.0, 0.928477), O: (-74.7, 1.76, -77.6)]",
+        "clock": 1811244600.0,
+        "draws": 1556,
+        "id": "after-pbr",
+        "median_frame_ms": 69.967,
+        "msaa": 1,
+        "p95_frame_ms": 75.525,
+        "primitives": 2942228,
+        "scale": 1.0
+      }
+    ],
+    "visual_acceptance_pending": true
+  },
+  "guard_fixture_actual_headless": {
+    "source_owner_count": 7,
+    "raw_exact_sha": "4617709e1d09f6cb11ca6b33b13d2d1680004a588cd66d2cd4f5d1bf1c6a9f58",
+    "corrupt_raw_fallback": true,
+    "duplicate_owner_fallback": true,
+    "coverage_fixture_parity": true,
+    "raw_bin_exported_pck_exact": true
+  },
+  "a128_road_source": {
+    "geometry_triangles": 119616,
+    "segments": 30,
+    "collision_ray_count": 24,
+    "actual_source_arrays_and_faces_exact": true,
+    "independent_mesh_worlds": true,
+    "noncanonical_fallback": true,
+    "actual_exported_pck_runtime": true,
+    "isolated_constructor_ms_median_original": 749.683,
+    "isolated_constructor_ms_median_candidate": 319.802,
+    "isolated_peak_rss_kib_original": 139176,
+    "isolated_peak_rss_kib_candidate": 118216,
+    "whole_estate_performance_claim": false
+  },
+  "modeled_asset_approval_scope": "far-lawn transition only; not overall visual acceptance",
+  "physical_android": false,
+  "actual_a125_default_review_pending": true
+}

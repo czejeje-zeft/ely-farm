@@ -1,4 +1,4 @@
-name: A124 input and performance native review (candidate dispatch)
+name: A125 surface and menu native review (candidate dispatch)
 on:
   workflow_dispatch:
 permissions:
@@ -32,14 +32,14 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python tools/prepare-playable-a106-lean.py --manifest tools/a124-lean-resource-manifest.json --source native --tracked-preflight
+          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --tracked-preflight
           python -m pip install Pillow
           python tools/stage-native-assets.py
           godot=Godot_v4.8-stable_linux.x86_64
           "$godot" --headless --path native --editor --import --quit
           python tools/stage-native-assets.py
           "$godot" --headless --path native --editor --import --quit
-          python tools/prepare-playable-a106-lean.py --manifest tools/a124-lean-resource-manifest.json --source native --check-only
+          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --check-only
       - name: A112 lean source copy and exact imported texture policy
         shell: bash
         run: |
@@ -70,27 +70,27 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a124-native"
+          stage="$RUNNER_TEMP/a125-native"
           godot=Godot_v4.8-stable_linux.x86_64
           begin_gate source_copy
           python tools/test-startup-selection.py | tee "$gate_log"
           # Prevent an old editor entry from passing a manifest-only export rewrite.
-          python -c 'import json,pathlib,re; m=json.load(open("tools/a124-lean-resource-manifest.json")); p=pathlib.Path("native/project.godot").read_text(); assert re.findall(r"(?m)^run/main_scene=(.*)$",p)==[chr(34)+"res://"+m["startup"]+chr(34)], "Source default main scene regressed"; print("A115_SOURCE_DEFAULT_STARTUP_OK",m["startup"])' | tee "$gate_log"
-          python tools/prepare-playable-a106-lean.py --manifest tools/a124-lean-resource-manifest.json --source native --target "$stage" 2>&1 | tee "$gate_log"
+          python -c 'import json,pathlib,re; m=json.load(open("tools/a125-lean-resource-manifest.json")); p=pathlib.Path("native/project.godot").read_text(); assert re.findall(r"(?m)^run/main_scene=(.*)$",p)==[chr(34)+"res://"+m["startup"]+chr(34)], "Source default main scene regressed"; print("A115_SOURCE_DEFAULT_STARTUP_OK",m["startup"])' | tee "$gate_log"
+          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --target "$stage" 2>&1 | tee "$gate_log"
           python tools/validate-a112-lunar-import.py "$stage" 2>&1 | tee -a "$gate_log"
           checkpoint
           begin_gate lean_import1
           "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
           checkpoint
           begin_gate tune
-          python tools/prepare-playable-a106-lean.py --manifest tools/a124-lean-resource-manifest.json --source native --target "$stage" --tune-imports 2>&1 | tee "$gate_log"
+          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --target "$stage" --tune-imports 2>&1 | tee "$gate_log"
           python tools/validate-a112-lunar-import.py "$stage" 2>&1 | tee -a "$gate_log"
           checkpoint
           begin_gate lean_import2
           "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
           checkpoint
           begin_gate verify_policy
-          python tools/prepare-playable-a106-lean.py --manifest tools/a124-lean-resource-manifest.json --source native --target "$stage" --verify-import-policy 2>&1 | tee "$gate_log"
+          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --target "$stage" --verify-import-policy 2>&1 | tee "$gate_log"
           python tools/validate-a112-lunar-import.py "$stage" --verify 2>&1 | tee -a "$gate_log"
           checkpoint
       - name: A112 actual mip parity and runtime resources
@@ -123,7 +123,7 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a124-native"
+          stage="$RUNNER_TEMP/a125-native"
           godot=Godot_v4.8-stable_linux.x86_64
           # QA-only raw JPEG decoding intentionally warns about export; only
           # the exact known 11 source-path warnings can pass the validator.
@@ -136,7 +136,7 @@ jobs:
           checkpoint
           begin_gate mip_strict
           gate_log="$RUNNER_TEMP/a112-mip-strict.txt"
-          python tools/validate-a106-mip-parity.py "$RUNNER_TEMP/a112-mip-parity.txt" tools/a124-lean-resource-manifest.json 2>&1 | tee "$gate_log"
+          python tools/validate-a106-mip-parity.py "$RUNNER_TEMP/a112-mip-parity.txt" tools/a125-lean-resource-manifest.json 2>&1 | tee "$gate_log"
           checkpoint
           rm -f "$stage/test_house_mip_import_a103.gd" "$stage/test_house_mip_import_a103.gd.uid"
           strict() {
@@ -162,8 +162,11 @@ jobs:
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a124-input-fixture.txt" "$RUNNER_TEMP/a124-back-fixture.txt"; then false; fi
           unset XDG_DATA_HOME XDG_CONFIG_HOME
           checkpoint
-          expected="A124_LEAN_RESOURCES_OK $(python -c 'import json;print(len(json.load(open("tools/a124-lean-resource-manifest.json"))["assets"]))')"
-          strict "$RUNNER_TEMP/a112-assets.txt" "$expected" --script res://lean_check_a124.gd --quit-after 8000
+          expected="A125_LEAN_RESOURCES_OK $(python -c 'import json;print(len(json.load(open("tools/a125-lean-resource-manifest.json"))["assets"]))')"
+          strict "$RUNNER_TEMP/a112-assets.txt" "$expected" --script res://lean_check_a125.gd --quit-after 8000
+          cp native/test_a125_raw_lawn_bin.gd "$stage/"
+          strict "$RUNNER_TEMP/a125-raw-lawn.txt" 'A125_RAW_LAWN_BIN_EXACT_PASS' --script res://test_a125_raw_lawn_bin.gd --quit-after 2000
+          rm -f "$stage/test_a125_raw_lawn_bin.gd" "$stage/test_a125_raw_lawn_bin.gd.uid"
           # Actual source atlas CPU decode regression against BC3, ETC2 and
           # the imported lean Texture2D, with source GPU bytes unchanged.
           begin_gate crop_atlas_qa_copy
@@ -221,7 +224,7 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a124-native"
+          stage="$RUNNER_TEMP/a125-native"
           godot=Godot_v4.8-stable_linux.x86_64
           strict() {
             local log="$1" marker="$2"; shift 2
@@ -289,6 +292,9 @@ jobs:
           export XDG_DATA_HOME="$RUNNER_TEMP/a55-default-route-qa-data"
           export XDG_CONFIG_HOME="$RUNNER_TEMP/a55-default-route-qa-config"
           strict "$RUNNER_TEMP/a55-default-route.txt" 'A55_DEFAULT_ACTUAL_MENU_FACADE_PASS' --fixed-fps 60 --quit-after 24000 -- --verify-default-startup --a55-default-facade-qa
+          grep -Fq 'A125_ACTUAL_MENU_SYSTEM_BACK_PASS' "$RUNNER_TEMP/a55-default-route.txt"
+          grep -Fq 'A125R2_DEFAULT_HEADLESS_NEW_CONTINUE_PASS' "$RUNNER_TEMP/a55-default-route.txt"
+          grep -Fq 'A128_ACTUAL_DEFAULT_ROAD_GATE true' "$RUNNER_TEMP/a55-default-route.txt"
           rm -f "$stage/a55_default_facade_qa.gd" "$stage/a55_default_facade_qa.gd.uid"
           begin_gate a124_actual_input_back_copy
           cp native/estate_integrated_a122_input_back_menu_qa.gd native/estate_integrated_a122_input_back_menu_qa.tscn "$stage/"
@@ -309,6 +315,36 @@ jobs:
           rm -f "$stage/qa_vehicle_lazy_a51.gd" "$stage/qa_vehicle_lazy_a51.gd.uid" "$stage/qa_vehicle_lazy_a51.tscn" "$stage/vehicle_lod_a51_baseline.gd" "$stage/vehicle_lod_a51_baseline.gd.uid"
           unset XDG_DATA_HOME XDG_CONFIG_HOME
           rm -f "$stage/estate_integrated_r4_a105_qa.gd" "$stage/estate_integrated_r4_a105_qa.gd.uid" "$stage/estate_integrated_r4_a105_qa.tscn" "$stage/estate_integrated_r4_s6_a106_qa.gd" "$stage/estate_integrated_r4_s6_a106_qa.gd.uid" "$stage/estate_integrated_r4_s6_a106_qa.tscn"
+      - name: A125 actual graphical default on Linux software renderer
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          stage="$RUNNER_TEMP/a125-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          cp native/a55_default_facade_qa.gd "$stage/"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a125-graphic-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a125-graphic-config"
+          mkdir -p "$RUNNER_TEMP/a125-visual-proof"
+          "$godot" --headless --path "$stage" --editor --import --quit
+          command -v xvfb-run
+          # Actual real game, not a source-only model render. Software renderer only,
+          # never evidence of phone/laptop performance.
+          LIBGL_ALWAYS_SOFTWARE=1 timeout 480 xvfb-run -a -s '-screen 0 1280x720x24' "$godot" --path "$stage" --rendering-method gl_compatibility --resolution 1280x720 --max-fps 30 --quit-after 12000 -- --verify-default-startup --a55-default-facade-qa --a125-runtime-presentation 2>&1 | tee "$RUNNER_TEMP/a125-visual-proof/native.log"
+          grep -Fq 'A125R2_ACTUAL_DEFAULT_NATIVE_PASS' "$RUNNER_TEMP/a125-visual-proof/native.log"
+          grep -Fq 'A55_DEFAULT_NATIVE_VISUAL_ONLY_PASS' "$RUNNER_TEMP/a125-visual-proof/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a125-visual-proof/native.log"; then false; fi
+          cp "$RUNNER_TEMP/qa/quality/M6/a55-default-facade-review/"runtime-A125R2-*.png "$RUNNER_TEMP/a125-visual-proof/"
+          cp "$RUNNER_TEMP/qa/quality/M6/a55-default-facade-review/native-visual-proof.json" "$RUNNER_TEMP/a125-visual-proof/"
+          rm -f "$stage/a55_default_facade_qa.gd" "$stage/a55_default_facade_qa.gd.uid"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ElyFarm-A125-Actual-Linux-Visual-Proof
+          path: |
+            ${{ runner.temp }}/a125-visual-proof/
+            ${{ runner.temp }}/qa/quality/M6/a55-default-facade-review/runtime-A125R2-*.png
+          retention-days: 7
+          if-no-files-found: ignore
       - name: A112 Windows export and build provenance
         shell: bash
         run: |
@@ -339,36 +375,38 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a124-native"
+          stage="$RUNNER_TEMP/a125-native"
           godot=Godot_v4.8-stable_linux.x86_64
           begin_gate provenance_and_evidence
           mkdir -p candidate-build/windows candidate-build/android
           # Evidence and exact provenance shared by Windows/Android artifacts.
           python - <<'PY'
           import hashlib,json,os,pathlib,subprocess
-          p=pathlib.Path("tools/a124-lean-resource-manifest.json")
+          p=pathlib.Path("tools/a125-lean-resource-manifest.json")
           m=json.loads(p.read_text())
           source_bytes=sum((pathlib.Path("native")/x).stat().st_size for x in set(sum((m[k] for k in ("assets","scripts","shaders","data","scenes")),[])+["project.godot","export_presets.cfg"]))
-          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"weather_audio_default_and_explicit_headless_ownership":True,"world_sfx_default_explicit_borrowed_headless_ownership":True,"native_audio_pcm_verified":False,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True,"actual_lean_a112_combined_new_continue_headless":True,"actual_a112_production_menu_continue":True,"actual_a113_resource_new":True,"actual_a113r2_combined_new_continue_headless":True,"actual_a113r2_production_menu_continue":True,"actual_a115life_production_menu_new_save_continue":True,"actual_default_menu_a55_materials_new_continue":True,"a124_actual_input_back_new_continue":True,"a124_actual_vehicle_lazy_isolated_source":True,"a124_actual_input_fixture":True,"a122_headless_default_binding_skip_verified":True,"a122_actual_native_matched_views_source_proof":True,"a121r2_actual_native_sky_source_proof":True,"lunar_exact_import_policy":True}
+          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"weather_audio_default_and_explicit_headless_ownership":True,"world_sfx_default_explicit_borrowed_headless_ownership":True,"native_audio_pcm_verified":False,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True,"actual_lean_a112_combined_new_continue_headless":True,"actual_a112_production_menu_continue":True,"actual_a113_resource_new":True,"actual_a113r2_combined_new_continue_headless":True,"actual_a113r2_production_menu_continue":True,"actual_a115life_production_menu_new_save_continue":True,"actual_default_menu_a55_materials_new_continue":True,"a124_actual_input_back_new_continue":True,"a124_actual_vehicle_lazy_isolated_source":True,"a124_actual_input_fixture":True,"a122_headless_default_binding_skip_verified":True,"a122_actual_native_matched_views_source_proof":True,"a121r2_actual_native_sky_source_proof":True,"lunar_exact_import_policy":True,"a125_actual_raw_lawn_data":True,"a125_default_new_continue_headless":True,"a125_actual_linux_software_renderer_default":True,"a125_menu_back_actual_default":True,"a128_default_canonical_road_bake_headless":True}
           for kind in ("windows","android"):
               (pathlib.Path("candidate-build")/kind/"BUILD-PROVENANCE.json").write_text(json.dumps(stamp,indent=2)+"\n")
           PY
-          for f in a112-assets.txt a112-startup.txt a112-a106-regression-new.txt a112-a106-regression-resume.txt a112-lean-new.txt a112-lean-resume.txt a112-production-menu.txt a112-a105-regression-new.txt a112-a105-regression-resume.txt a112-mip-parity.txt a112-mip-strict.txt a112-crop-atlas-cpu.txt a112-weather-default.txt a112-weather-explicit.txt a113-world-sfx-default.txt a113-world-sfx-explicit.txt a113-world-sfx-borrowed.txt a113-resource-new.txt a113r2-new.txt a113r2-resume.txt a113r2-production-menu.txt a115life-menu.txt a55-default-route.txt a124-input-back.txt a124-vehicle-lazy.txt a124-input-fixture.txt a124-back-fixture.txt; do
+          for f in a112-assets.txt a112-startup.txt a112-a106-regression-new.txt a112-a106-regression-resume.txt a112-lean-new.txt a112-lean-resume.txt a112-production-menu.txt a112-a105-regression-new.txt a112-a105-regression-resume.txt a112-mip-parity.txt a112-mip-strict.txt a112-crop-atlas-cpu.txt a112-weather-default.txt a112-weather-explicit.txt a113-world-sfx-default.txt a113-world-sfx-explicit.txt a113-world-sfx-borrowed.txt a113-resource-new.txt a113r2-new.txt a113r2-resume.txt a113r2-production-menu.txt a115life-menu.txt a55-default-route.txt a124-input-back.txt a124-vehicle-lazy.txt a124-input-fixture.txt a124-back-fixture.txt a125-raw-lawn.txt; do
             cp "$RUNNER_TEMP/$f" candidate-build/windows/
             cp "$RUNNER_TEMP/$f" candidate-build/android/
           done
           checkpoint
           begin_gate windows_export
-          "$godot" --headless --path "$stage" --export-debug Windows "$PWD/candidate-build/windows/ElyFarm-Estate-A124-Input-Performance.exe" 2>&1 | tee "$gate_log"
-          test -s candidate-build/windows/ElyFarm-Estate-A124-Input-Performance.exe
+          "$godot" --headless --path "$stage" --export-debug Windows "$PWD/candidate-build/windows/ElyFarm-Estate-A125-Surface-Menu.exe" 2>&1 | tee "$gate_log"
+          test -s candidate-build/windows/ElyFarm-Estate-A125-Surface-Menu.exe
           checkpoint
-          sha256sum candidate-build/windows/ElyFarm-Estate-A124-Input-Performance.exe > candidate-build/windows/SHA256SUMS.txt
-          du -h candidate-build/windows/ElyFarm-Estate-A124-Input-Performance.exe
+          sha256sum candidate-build/windows/ElyFarm-Estate-A125-Surface-Menu.exe > candidate-build/windows/SHA256SUMS.txt
+          du -h candidate-build/windows/ElyFarm-Estate-A125-Surface-Menu.exe
+          python tools/a125-package-census.py --stage "$stage" --manifest tools/a125-lean-resource-manifest.json --windows candidate-build/windows/ElyFarm-Estate-A125-Surface-Menu.exe --output candidate-build/windows/PACKAGE-CENSUS.json --require-raw
+          cp candidate-build/windows/PACKAGE-CENSUS.json candidate-build/android/WINDOWS-STAGE-CENSUS.json
       - name: Preserve concise A112 failing gate evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ElyFarm-A124-Input-Performance-Gate-Diagnostics
+          name: ElyFarm-A125-Surface-Menu-Gate-Diagnostics
           path: |
             ${{ runner.temp }}/a112-failure-diagnostics/checkpoints.txt
             ${{ runner.temp }}/a112-failure-diagnostics/failure.txt
@@ -376,7 +414,7 @@ jobs:
           retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
-          name: ElyFarm-Estate-A124-Input-Performance-Windows-test
+          name: ElyFarm-Estate-A125-Surface-Menu-Windows-test
           path: candidate-build/windows/
           if-no-files-found: error
           retention-days: 7
@@ -411,17 +449,18 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          Godot_v4.8-stable_linux.x86_64 --headless --path "$RUNNER_TEMP/a124-native" --export-debug Android "$PWD/candidate-build/android/ElyFarm-Estate-A124-Input-Performance.apk"
-          test -s candidate-build/android/ElyFarm-Estate-A124-Input-Performance.apk
-          "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --verbose candidate-build/android/ElyFarm-Estate-A124-Input-Performance.apk
-          "$ANDROID_HOME/build-tools/36.1.0/aapt" dump badging candidate-build/android/ElyFarm-Estate-A124-Input-Performance.apk | tee "$RUNNER_TEMP/a112-package.txt"
-          grep -q "package: name='id.elyfarm.estate.a124'" "$RUNNER_TEMP/a112-package.txt"
-          unzip -l candidate-build/android/ElyFarm-Estate-A124-Input-Performance.apk | grep 'lib/arm64-v8a/libgodot_android.so'
-          sha256sum candidate-build/android/ElyFarm-Estate-A124-Input-Performance.apk > candidate-build/android/SHA256SUMS.txt
-          du -h candidate-build/android/ElyFarm-Estate-A124-Input-Performance.apk
+          Godot_v4.8-stable_linux.x86_64 --headless --path "$RUNNER_TEMP/a125-native" --export-debug Android "$PWD/candidate-build/android/ElyFarm-Estate-A125-Surface-Menu.apk"
+          test -s candidate-build/android/ElyFarm-Estate-A125-Surface-Menu.apk
+          "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --verbose candidate-build/android/ElyFarm-Estate-A125-Surface-Menu.apk
+          "$ANDROID_HOME/build-tools/36.1.0/aapt" dump badging candidate-build/android/ElyFarm-Estate-A125-Surface-Menu.apk | tee "$RUNNER_TEMP/a112-package.txt"
+          grep -q "package: name='id.elyfarm.estate.a125'" "$RUNNER_TEMP/a112-package.txt"
+          unzip -l candidate-build/android/ElyFarm-Estate-A125-Surface-Menu.apk | grep 'lib/arm64-v8a/libgodot_android.so'
+          sha256sum candidate-build/android/ElyFarm-Estate-A125-Surface-Menu.apk > candidate-build/android/SHA256SUMS.txt
+          du -h candidate-build/android/ElyFarm-Estate-A125-Surface-Menu.apk
+          python tools/a125-package-census.py --android candidate-build/android/ElyFarm-Estate-A125-Surface-Menu.apk --output candidate-build/android/PACKAGE-CENSUS.json --require-raw
       - uses: actions/upload-artifact@v4
         with:
-          name: ElyFarm-Estate-A124-Input-Performance-Android-test
+          name: ElyFarm-Estate-A125-Surface-Menu-Android-test
           path: candidate-build/android/
           if-no-files-found: error
           retention-days: 7

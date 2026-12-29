@@ -12,7 +12,7 @@ func wait_scene(path:String)->Node:
   var s:=get_tree().current_scene
   if is_instance_valid(s) and s.scene_file_path==path:
    if path==MENU:await frames(8);return s
-   if is_instance_valid(s.get("preservation_bindings")) and bool(s.get("needs_ready")) and not s.get("garden_proof113r2").is_empty():await frames(8);return s
+   if is_instance_valid(s.get("preservation_bindings")) and bool(s.get("needs_ready")) and not s.get("garden_proof113r2").is_empty() and not s.get("lawn_pbr_proof_a125r2").is_empty():await frames(8);return s
   await get_tree().process_frame
  assert(false,"expected default scene not ready");return null
 func click(b:Button)->void:
@@ -92,18 +92,81 @@ func runtime_visual_review(w:Node,out:String)->void:
  assert(w.home.house.facade_a55_proof().all_wall_surfaces_exact_material and w.lights_a55.fixture_count==45)
  print("A122_A121R2_ACTUAL_DEFAULT_PRESENTATION_PASS")
  # Never resume the historical test-only clock.
+func menu_back_button(menu:Node,caption:String)->Button:
+ for b in menu.find_children("*","Button",true,false):
+  if b.text==caption and b.is_visible_in_tree():return b
+ return null
+func a125_menu_back_gate(menu:Node)->void:
+ assert(is_instance_valid(menu.menu_back) and get_tree().get_nodes_in_group("ely_menu_back_router_s10").size()==1 and get_tree().get_nodes_in_group("ely_android_back_router_s10").is_empty())
+ var settings:=menu_back_button(menu,"Settings");assert(settings)
+ await click(settings);assert(menu.settings.visible and not menu.actions.visible)
+ menu.menu_back.notification(NOTIFICATION_WM_GO_BACK_REQUEST);await frames(5)
+ assert(menu.actions.visible and not menu.settings.visible)
+ var credits:=menu_back_button(menu,"Credits");assert(credits)
+ await click(credits);assert(is_instance_valid(menu.credits_panel) and menu.credits_panel.visible)
+ menu.menu_back.notification(NOTIFICATION_WM_GO_BACK_REQUEST);await frames(5)
+ assert(menu.actions.visible and not is_instance_valid(menu.credits_panel))
+ menu.menu_back.notification(NOTIFICATION_WM_GO_BACK_REQUEST);await frames(5)
+ assert(menu.menu_back.confirmation_open() and not menu.actions.visible)
+ menu.menu_back.notification(NOTIFICATION_WM_GO_BACK_REQUEST);await frames(5)
+ assert(not menu.menu_back.confirmation_open() and menu.actions.visible and menu.menu_back.exits==0)
+ print("A125_ACTUAL_MENU_SYSTEM_BACK_PASS")
+func a125_gate(w:Node)->void:
+ assert(w.home.house.facade_a55_proof().all_wall_surfaces_exact_material and w.lights_a55.fixture_count==45)
+ assert(get_tree().get_nodes_in_group("ely_menu_back_router_s10").is_empty() and get_tree().get_nodes_in_group("ely_android_back_router_s10").size()==1)
+ assert(w.road60.segments==30 and w.road60.triangles==119616 and w.road60.chunks.size()==30)
+ assert(w.road60.used_prebuilt_a128 or not w.road60.prebuilt_fallback_a128.is_empty())
+ var p:Dictionary=w.lawn_pbr_proof_a125r2
+ if DisplayServer.get_name()=="headless":
+  assert(p.headless_visual_skip and not p.applied and w.lawn_pbr_a125r2==null)
+ else:
+  assert(p.ok and p.applied and p.exact_owned_materials==7 and p.coverage.exact_court_site_count==1677 and p.coverage.court_pixels==6527 and p.coverage.world_pixels==20455 and p.coverage.overlap_pixels==0)
+  assert(w.tree_light_proof_a122.applied and w.tree_light_proof_a122.actual_material_slots==44)
+  for m in w.lawn_pbr_a125r2.targets:
+   assert(m.shader.resource_path.ends_with("a125r2_lawn_pbr_candidate.gdshader") and m.get_shader_parameter("lawn_enabled125"))
+func a128_actual_road_gate(w:Node)->void:
+ await get_tree().physics_frame
+ await get_tree().physics_frame
+ for point in [Vector2(120.,123.),Vector2(137.5,90.),Vector2(343.,88.)]:
+  var origin:Vector3=w.geometry.v(point.x,point.y,2.)
+  var query:=PhysicsRayQueryParameters3D.create(origin,origin-Vector3.UP*4.)
+  query.exclude=[w.player.get_rid()]
+  var hit:Dictionary=w.get_world_3d().direct_space_state.intersect_ray(query)
+  assert(not hit.is_empty() and hit.collider.get_parent().name.begins_with("PhysicalRuttedFarmLane"),"canonical road collision missing")
+ print("A128_ACTUAL_DEFAULT_ROAD_GATE ",w.road60.used_prebuilt_a128," ",w.road60.proof())
+func a125_native_review(w:Node,out:String)->void:
+ a125_gate(w)
+ w.lookdev_mode=true;w.simulation_climate.running=false;w.set_process(false);w.set_physics_process(false)
+ w.climate_director.process_mode=Node.PROCESS_MODE_DISABLED;w.lights_a55.process_mode=Node.PROCESS_MODE_DISABLED;w.player.set_pov(false);w.player.set_control(false)
+ get_window().mode=Window.MODE_WINDOWED;get_window().size=Vector2i(1280,720)
+ get_viewport().scaling_3d_scale=1.;get_viewport().msaa_3d=Viewport.MSAA_2X
+ await w.staged_view(Vector2(125.3,47.4),w.geometry.v(123.3,42.4,1.76))
+ w.lawn_a54.refresh(true);w.stream_a54.refresh(true);w.micro60.refresh(true);w.gm66.refresh(true);w.gravel66.refresh(true);w.trees86.refresh(true)
+ for site in [{"id":"clear","hour":11,"minute":30},{"id":"night","hour":21,"minute":0}]:
+  var t:=float(Time.get_unix_time_from_datetime_dict({"year":2027,"month":5,"day":25,"hour":site.hour,"minute":site.minute,"second":0}))
+  var st:Dictionary=w.simulation_climate.clock.state();st.elapsed_game_ms=int((t-float(st.start_local_unix))*1000.);st.fractional_game_ms=0.;st.paused=true
+  assert(w.simulation_climate.clock.restore(st));w.simulation_climate._sync();w.climate_director.apply_sample();w.geometry.update_weather_appearance(w.simulation_climate.sample());w.apply_a55_sample(w.simulation_climate.sample())
+  a125_gate(w)
+  if site.id=="night":assert(w.tree_light_a122.proof().latest.night_emission_zero)
+  await shot(w,out,"runtime-A125R2-"+site.id)
+  rows[-1]["lawn_binding"]=w.lawn_pbr_proof_a125r2
+ print("A125R2_ACTUAL_DEFAULT_NATIVE_PASS")
 func run()->void:
  assert(ProjectSettings.get_setting("application/run/main_scene")==MENU)
  assert(not FileAccess.file_exists(SAVE),"QA requires isolated clean user data")
  var out:=ProjectSettings.globalize_path("res://../qa/quality/M6/a55-default-facade-review"+("-headless" if DisplayServer.get_name()=="headless" else ""));DirAccess.make_dir_recursive_absolute(out)
  var menu:=await wait_scene(MENU);assert(menu.continue_game.disabled)
+ await a125_menu_back_gate(menu)
  print("A55_DEFAULT_PROJECT_MENU_REAL ",menu.scene_file_path," ",OS.get_user_data_dir())
  await click(menu.new_game);var w:=await wait_scene(WORLD);assert(not GameState.resume_requested)
+ a125_gate(w)
+ await a128_actual_road_gate(w)
  report["new"]=w.home.house.facade_a55_proof();assert(w.lights_a55.fixture_count==45 and not w.use_a56_facade())
  if DisplayServer.get_name()=="headless":assert(w.tree_light_a122==null and w.tree_light_proof_a122.headless_visual_skip and not w.tree_light_proof_a122.applied)
  print("A55_DEFAULT_ACTUAL_NEW_PASS")
  if DisplayServer.get_name()!="headless":
-  if "--a122-runtime-presentation" in OS.get_cmdline_user_args():await runtime_visual_review(w,out)
+  if "--a125-runtime-presentation" in OS.get_cmdline_user_args():await a125_native_review(w,out)
+  elif "--a122-runtime-presentation" in OS.get_cmdline_user_args():await runtime_visual_review(w,out)
   else:await native_review(w,out)
   report["native"]=true;report["views"]=rows;report["native_clock_staged_visual_only"]=true
   var f:=FileAccess.open(out.path_join("native-visual-proof.json"),FileAccess.WRITE);f.store_string(JSON.stringify(report,"\t"));f.close()
@@ -116,6 +179,8 @@ func run()->void:
  var saved:Dictionary=GameState.read_json(SAVE);assert(saved.version==2 and saved.farm_runtime_s4.version==4)
  print("A55_DEFAULT_ACTUAL_SAVE_PASS")
  await click(menu.continue_game);w=await wait_scene(WORLD);assert(GameState.resume_requested)
+ a125_gate(w)
+ await a128_actual_road_gate(w)
  report["continue"]=w.home.house.facade_a55_proof();assert(report["new"]==report.continue)
  assert(w.tree_light_a122==null and w.tree_light_proof_a122.headless_visual_skip and not w.tree_light_proof_a122.applied)
  assert(w.shared_runtime.state().version==4)
@@ -123,4 +188,5 @@ func run()->void:
  report["canonical_goods_state_equal"]=true
  report["actual_default_menu"]=MENU;report["native"]=DisplayServer.get_name()!="headless";report["views"]=rows
  var f:=FileAccess.open(out.path_join("proof.json"),FileAccess.WRITE);f.store_string(JSON.stringify(report,"\t"));f.close()
+ print("A125R2_DEFAULT_HEADLESS_NEW_CONTINUE_PASS")
  print("A55_DEFAULT_ACTUAL_MENU_FACADE_PASS");get_tree().quit(0)

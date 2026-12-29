@@ -10,11 +10,12 @@ var garden60:Node3D
 var qa60:bool=false
 var resume60:bool=false
 func qa_label60()->String:return "A60"
+func use_prebuilt_road_a128()->bool:return false
 func a33_path()->String:return "user://elyfarm-a60-qa-save.json" if qa60 or resume60 else "user://elyfarm-a60-save.json"
 func _ready()->void:
  qa60="--a60-ground-qa" in OS.get_cmdline_user_args();resume60="--a60-resume-qa" in OS.get_cmdline_user_args();await super._ready();var h:EstateHomesteadA30=(geometry as EstateGeometryA30).homestead
  micro60=Micro60.new();h.garden.add_child(micro60);micro60.install(ground57,GameState.quality);stone60=Stone60.new();h.garden.add_child(stone60);stone60.replace_path(h);garden60=Garden60.new();h.garden.add_child(garden60);garden60.tune_and_batch(h.garden)
- road60=Road60.new();geometry.add_child(road60);for m in geometry.terrain_materials:road60.configure_material(m,"res://estate_terrain_a58.gdshader","road_","gravel_road")
+ road60=Road60.new();road60.use_prebuilt_a128=use_prebuilt_road_a128();geometry.add_child(road60);for m in geometry.terrain_materials:road60.configure_material(m,"res://estate_terrain_a58.gdshader","road_","gravel_road")
  assert(road60.remove_old_overlays(geometry)==2);road60.build(geometry.terrain_materials[0]);assert(not lookdev_mode)
  out_a30=ProjectSettings.globalize_path("res://../qa/quality/M6/play-a60/"+("headless" if DisplayServer.get_name()=="headless" else "compatibility"));DirAccess.make_dir_recursive_absolute(out_a30)
  for l in overlay_root.find_children("*","Label",true,false):

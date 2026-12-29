@@ -9,6 +9,46 @@ var min_height:float=1.
 var max_height:float=-1.
 var chunks:Array[MeshInstance3D]=[]
 var actual_roads:Array=[]
+# Opt-in A128 exact canonical bake; only the registered original displacement image.
+const BAKED_A128="res://assets/roads-a128/canonical-road.scn"
+const HEIGHT_SHA_A128="f6b76e85b32c7da6cd46645ddd1e73a095e3403581ba2123e3da4793bec5ce6d"
+var use_prebuilt_a128:bool=false
+var used_prebuilt_a128:bool=false
+var prebuilt_fallback_a128:String=""
+func reject_prebuilt_a128(reason:String)->bool:
+ prebuilt_fallback_a128=reason;print("A128_FALLBACK ",reason);return false
+func try_prebuilt_a128(material:Material,collider:bool,roads:Array,origin:Vector2)->bool:
+ if not collider or roads!=ROADS or origin!=Vector2(200.,125.) or not segments==0 or not chunks.is_empty():return reject_prebuilt_a128("noncanonical road request")
+ if height_map.get_width()!=2048 or height_map.get_height()!=2048 or height_map.get_format()!=Image.FORMAT_L8:return reject_prebuilt_a128("imported height dimensions or format")
+ var digest:=HashingContext.new();digest.start(HashingContext.HASH_SHA256);digest.update(height_map.get_data().slice(0,2048*2048))
+ if digest.finish().hex_encode()!=HEIGHT_SHA_A128:return reject_prebuilt_a128("imported height pixels differ")
+ if not ResourceLoader.exists(BAKED_A128,"PackedScene"):return reject_prebuilt_a128("bake not available")
+ var scene:=load(BAKED_A128) as PackedScene
+ if scene==null:return reject_prebuilt_a128("bake load failed")
+ var root:=scene.instantiate() as Node3D
+ if not root or root.get_child_count()!=30:
+  if root:root.free()
+  return reject_prebuilt_a128("bake root shape differs")
+ for i in range(root.get_child_count()):
+  var node:=root.get_child(i) as MeshInstance3D
+  if not node or node.name!="PhysicalRuttedFarmLane%02d"%i or not node.mesh is ArrayMesh or node.get_child_count()!=1:
+   root.free();return reject_prebuilt_a128("bake mesh or collision contract differs")
+  var body:=node.get_child(0) as StaticBody3D
+  if not body or body.get_child_count()!=1 or not body.get_child(0) is CollisionShape3D or not body.get_child(0).shape is ConcavePolygonShape3D:
+   root.free();return reject_prebuilt_a128("bake mesh or collision contract differs")
+ for node in root.get_children():
+  clear_prebuilt_owner_a128(node)
+  root.remove_child(node);add_child(node)
+  node.mesh.surface_set_material(0,material);chunks.append(node)
+ root.free()
+ segments=30;triangles=119616;min_height=.002;max_height=.037470246822359
+ for r:Rect2 in ROADS:actual_roads.append([r.position.x,r.position.y,r.size.x,r.size.y])
+ used_prebuilt_a128=true
+ print("A128_CANONICAL_ROAD_BAKE_USED ",segments," ",triangles)
+ return true
+func clear_prebuilt_owner_a128(n:Node)->void:
+ n.owner=null
+ for child in n.get_children():clear_prebuilt_owner_a128(child)
 func load_height()->void:
  var t:Texture2D=load(BASE+"gravel_road/displacement.jpg");assert(t);height_map=t.get_image();if height_map.is_compressed():height_map.decompress()
 func actual_height(wx:float,wz:float,road:Rect2)->float:
@@ -24,7 +64,9 @@ func mesh_segment(rect:Rect2,full:Rect2,material:Material,offset:Vector2)->Array
    var a:=z*(nx+1)+x;var b:=a+1;var c:=a+nx+1;var d:=c+1;for j in [a,b,c,b,d,c]:idx[k]=j;k+=1
  var arr:Array=[];arr.resize(Mesh.ARRAY_MAX);arr[Mesh.ARRAY_VERTEX]=v;arr[Mesh.ARRAY_NORMAL]=normal;arr[Mesh.ARRAY_TEX_UV]=uv;arr[Mesh.ARRAY_TANGENT]=tangents;arr[Mesh.ARRAY_INDEX]=idx;var mesh:=ArrayMesh.new();mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES,arr);mesh.surface_set_material(0,material);triangles+=nx*nz*2;return mesh
 func build(material:Material,collider:bool=true,roads:Array=ROADS,origin:Vector2=Vector2(200.,125.))->void:
- load_height();for r:Rect2 in roads:
+ load_height()
+ if use_prebuilt_a128 and try_prebuilt_a128(material,collider,roads,origin):return
+ for r:Rect2 in roads:
   actual_roads.append([r.position.x,r.position.y,r.size.x,r.size.y])
   var hor:bool=r.size.x>r.size.y;var length:float=r.size.x if hor else r.size.y;var n:=ceili(length/18.);var step:float=length/n
   for i in range(n):
