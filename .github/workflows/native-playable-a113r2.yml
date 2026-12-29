@@ -70,7 +70,7 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a112-native"
+          stage="$RUNNER_TEMP/a113-native"
           godot=Godot_v4.8-stable_linux.x86_64
           begin_gate source_copy
           python tools/prepare-playable-a106-lean.py --manifest tools/a113r2-lean-resource-manifest.json --source native --target "$stage" 2>&1 | tee "$gate_log"
@@ -120,7 +120,7 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a112-native"
+          stage="$RUNNER_TEMP/a113-native"
           godot=Godot_v4.8-stable_linux.x86_64
           # QA-only raw JPEG decoding intentionally warns about export; only
           # the exact known 11 source-path warnings can pass the validator.
@@ -197,7 +197,7 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a112-native"
+          stage="$RUNNER_TEMP/a113-native"
           godot=Godot_v4.8-stable_linux.x86_64
           strict() {
             local log="$1" marker="$2"; shift 2
@@ -279,7 +279,7 @@ jobs:
             gate_log="$diag/$gate.log"
             printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
           }
-          stage="$RUNNER_TEMP/a112-native"
+          stage="$RUNNER_TEMP/a113-native"
           godot=Godot_v4.8-stable_linux.x86_64
           begin_gate provenance_and_evidence
           mkdir -p candidate-build/windows candidate-build/android
@@ -351,7 +351,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          Godot_v4.8-stable_linux.x86_64 --headless --path "$RUNNER_TEMP/a112-native" --export-debug Android "$PWD/candidate-build/android/ElyFarm-Estate-A113R2.apk"
+          Godot_v4.8-stable_linux.x86_64 --headless --path "$RUNNER_TEMP/a113-native" --export-debug Android "$PWD/candidate-build/android/ElyFarm-Estate-A113R2.apk"
           test -s candidate-build/android/ElyFarm-Estate-A113R2.apk
           "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --verbose candidate-build/android/ElyFarm-Estate-A113R2.apk
           "$ANDROID_HOME/build-tools/36.1.0/aapt" dump badging candidate-build/android/ElyFarm-Estate-A113R2.apk | tee "$RUNNER_TEMP/a112-package.txt"
