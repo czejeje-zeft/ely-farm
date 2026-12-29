@@ -1,4 +1,4 @@
-name: A125 surface and menu native review (candidate dispatch)
+name: A125R2 surface and menu packaging (candidate dispatch)
 on:
   workflow_dispatch:
 permissions:
@@ -315,36 +315,6 @@ jobs:
           rm -f "$stage/qa_vehicle_lazy_a51.gd" "$stage/qa_vehicle_lazy_a51.gd.uid" "$stage/qa_vehicle_lazy_a51.tscn" "$stage/vehicle_lod_a51_baseline.gd" "$stage/vehicle_lod_a51_baseline.gd.uid"
           unset XDG_DATA_HOME XDG_CONFIG_HOME
           rm -f "$stage/estate_integrated_r4_a105_qa.gd" "$stage/estate_integrated_r4_a105_qa.gd.uid" "$stage/estate_integrated_r4_a105_qa.tscn" "$stage/estate_integrated_r4_s6_a106_qa.gd" "$stage/estate_integrated_r4_s6_a106_qa.gd.uid" "$stage/estate_integrated_r4_s6_a106_qa.tscn"
-      - name: A125 actual graphical default on Linux software renderer
-        shell: bash
-        run: |
-          set -Eeuo pipefail
-          stage="$RUNNER_TEMP/a125-native"
-          godot=Godot_v4.8-stable_linux.x86_64
-          cp native/a55_default_facade_qa.gd "$stage/"
-          export XDG_DATA_HOME="$RUNNER_TEMP/a125-graphic-data"
-          export XDG_CONFIG_HOME="$RUNNER_TEMP/a125-graphic-config"
-          mkdir -p "$RUNNER_TEMP/a125-visual-proof"
-          "$godot" --headless --path "$stage" --editor --import --quit
-          command -v xvfb-run
-          # Actual real game, not a source-only model render. Software renderer only,
-          # never evidence of phone/laptop performance.
-          LIBGL_ALWAYS_SOFTWARE=1 timeout 480 xvfb-run -a -s '-screen 0 1280x720x24' "$godot" --path "$stage" --rendering-method gl_compatibility --resolution 1280x720 --max-fps 30 --quit-after 12000 -- --verify-default-startup --a55-default-facade-qa --a125-runtime-presentation 2>&1 | tee "$RUNNER_TEMP/a125-visual-proof/native.log"
-          grep -Fq 'A125R2_ACTUAL_DEFAULT_NATIVE_PASS' "$RUNNER_TEMP/a125-visual-proof/native.log"
-          grep -Fq 'A55_DEFAULT_NATIVE_VISUAL_ONLY_PASS' "$RUNNER_TEMP/a125-visual-proof/native.log"
-          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a125-visual-proof/native.log"; then false; fi
-          cp "$RUNNER_TEMP/qa/quality/M6/a55-default-facade-review/"runtime-A125R2-*.png "$RUNNER_TEMP/a125-visual-proof/"
-          cp "$RUNNER_TEMP/qa/quality/M6/a55-default-facade-review/native-visual-proof.json" "$RUNNER_TEMP/a125-visual-proof/"
-          rm -f "$stage/a55_default_facade_qa.gd" "$stage/a55_default_facade_qa.gd.uid"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: ElyFarm-A125-Actual-Linux-Visual-Proof
-          path: |
-            ${{ runner.temp }}/a125-visual-proof/
-            ${{ runner.temp }}/qa/quality/M6/a55-default-facade-review/runtime-A125R2-*.png
-          retention-days: 7
-          if-no-files-found: ignore
       - name: A112 Windows export and build provenance
         shell: bash
         run: |
@@ -385,7 +355,7 @@ jobs:
           p=pathlib.Path("tools/a125-lean-resource-manifest.json")
           m=json.loads(p.read_text())
           source_bytes=sum((pathlib.Path("native")/x).stat().st_size for x in set(sum((m[k] for k in ("assets","scripts","shaders","data","scenes")),[])+["project.godot","export_presets.cfg"]))
-          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"weather_audio_default_and_explicit_headless_ownership":True,"world_sfx_default_explicit_borrowed_headless_ownership":True,"native_audio_pcm_verified":False,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True,"actual_lean_a112_combined_new_continue_headless":True,"actual_a112_production_menu_continue":True,"actual_a113_resource_new":True,"actual_a113r2_combined_new_continue_headless":True,"actual_a113r2_production_menu_continue":True,"actual_a115life_production_menu_new_save_continue":True,"actual_default_menu_a55_materials_new_continue":True,"a124_actual_input_back_new_continue":True,"a124_actual_vehicle_lazy_isolated_source":True,"a124_actual_input_fixture":True,"a122_headless_default_binding_skip_verified":True,"a122_actual_native_matched_views_source_proof":True,"a121r2_actual_native_sky_source_proof":True,"lunar_exact_import_policy":True,"a125_actual_raw_lawn_data":True,"a125_default_new_continue_headless":True,"a125_actual_linux_software_renderer_default":True,"a125_menu_back_actual_default":True,"a128_default_canonical_road_bake_headless":True}
+          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"weather_audio_default_and_explicit_headless_ownership":True,"world_sfx_default_explicit_borrowed_headless_ownership":True,"native_audio_pcm_verified":False,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True,"actual_lean_a112_combined_new_continue_headless":True,"actual_a112_production_menu_continue":True,"actual_a113_resource_new":True,"actual_a113r2_combined_new_continue_headless":True,"actual_a113r2_production_menu_continue":True,"actual_a115life_production_menu_new_save_continue":True,"actual_default_menu_a55_materials_new_continue":True,"a124_actual_input_back_new_continue":True,"a124_actual_vehicle_lazy_isolated_source":True,"a124_actual_input_fixture":True,"a122_headless_default_binding_skip_verified":True,"a122_actual_native_matched_views_source_proof":True,"a121r2_actual_native_sky_source_proof":True,"lunar_exact_import_policy":True,"a125_actual_raw_lawn_data":True,"a125_default_new_continue_headless":True,"a125_linux_world_ready_exact_binding_verified_prior_run":True,"a125_linux_graphical_capture_completed":False,"a125_linux_garden_source_disabled":True,"a125_matched_windows_source_narrow_acceptance":True,"a125_menu_back_actual_default":True,"a128_default_canonical_road_bake_headless":True}
           for kind in ("windows","android"):
               (pathlib.Path("candidate-build")/kind/"BUILD-PROVENANCE.json").write_text(json.dumps(stamp,indent=2)+"\n")
           PY

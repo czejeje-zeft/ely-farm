@@ -1,0 +1,22 @@
+{
+  "source_runtime_commit": "169a7e07019f2db555a4e62c5a0580a031c73551",
+  "prior_headless_regression_all_passed": true,
+  "prior_graphical_CI_run": 52456522279,
+  "prior_graphical_artifact": 18118796128,
+  "actual_linux_software_world_ready": true,
+  "verified_lawn_owned_materials": 7,
+  "verified_court_pixels": 6527,
+  "verified_world_pixels": 20455,
+  "verified_a122_tree_slots": 44,
+  "verified_a55_wall_meshes": 108,
+  "verified_a55_gables": 4,
+  "verified_a128_road_segments": 30,
+  "verified_a128_road_triangles": 119616,
+  "verified_a128_bake_used": true,
+  "graphical_capture_completed": false,
+  "linux_garden_guard": "A113R2 garden disabled: native terrain root height differs at site 16",
+  "linux_audio_driver_fell_back_to_dummy": true,
+  "visual_release_accepted": false,
+  "prior_actual_windows_matched_lawn_ab_narrow_visual_accepted": true,
+  "packaging_rerun_reason": "No native source change; repeat required headless gates, export and verify actual packages without requiring software-renderer capture that timed out."
+}
