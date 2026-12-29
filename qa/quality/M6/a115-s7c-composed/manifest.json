@@ -1,0 +1,108 @@
+{
+  "base": "e4323613342d1b9292a48fe4fc2b04e252cf1e18",
+  "scope": "isolated composed S7C+R5 candidate source; S7B/S7C fixture passes archived; new full A115 combined route NOT RUN; no real nutrition or arrival readiness claim",
+  "files": [
+    {
+      "path": "native/feed_preservation_bunker_port_s7.gd",
+      "sha256": "c69a7dc102a6c6e04e79a52e6bf14c3b211234b861b47167095e1bc74fe5133c",
+      "operation": "replace",
+      "source": "ELY-FARM-S7B-nine-bunkers-source-proof.zip"
+    },
+    {
+      "path": "native/sim_feed_preservation_s7.gd",
+      "sha256": "b9ee99b2efaefc33047dff6f1c37b4eaf58a976661450342cf2f9619bc000d0b",
+      "operation": "replace",
+      "source": "ELY-FARM-S7C-dry-hay-source-proof.zip"
+    },
+    {
+      "path": "native/feed_preservation_bindings_s7.gd",
+      "sha256": "12576aa6cc1f4f6a3360890a987b0dd1ce47f7aad5dd59d0c348a8b509093e95",
+      "operation": "replace",
+      "source": "ELY-FARM-S7C-dry-hay-source-proof.zip"
+    },
+    {
+      "path": "native/feed_preservation_hay_port_s7c.gd",
+      "sha256": "ef09620abf0c9f11f8df0f0378189465150ecf01858e2bd193988d375f4a7678",
+      "operation": "add",
+      "source": "ELY-FARM-S7C-dry-hay-source-proof.zip"
+    },
+    {
+      "path": "native/estate_integrated_a107_s7_qa.gd",
+      "sha256": "390c09a7008d21569b2776a14317cdca456ef6dc85642b0002ec2c5538c3c4f7",
+      "operation": "replace",
+      "source": "exact S7B expectation patch"
+    },
+    {
+      "path": "native/estate_integrated_a111_candidate_qa.gd",
+      "sha256": "f816e0001a5a06d500ab93d156412756308dc272c71617b51db7df3cc0e9d4cc",
+      "operation": "replace",
+      "source": "exact S7B expectation patch"
+    },
+    {
+      "path": "native/estate_integrated_a112_lunar_candidate_qa.gd",
+      "sha256": "b0fd0546f734dfd794cc849b8c7179a325f93ca2a9700c82f262f66097269271",
+      "operation": "replace",
+      "source": "exact S7B expectation patch"
+    },
+    {
+      "path": "native/estate_integrated_a115_r5_s7c_route_qa.gd",
+      "sha256": "b098d045323b158b8c4aca5fb44898e294681f103aeaa6c0eaeff9ede895e196",
+      "operation": "add",
+      "source": "adapted unexecuted combined route from S7B"
+    },
+    {
+      "path": "native/estate_integrated_a115_r5_s7c_route_qa.tscn",
+      "sha256": "1b2422e0069f5eede6f4940741db4620f03de8994eb6539a5ba3c7a31d62338c",
+      "operation": "add",
+      "source": "adapted unexecuted combined scene"
+    },
+    {
+      "path": "qa/quality/M6/a115-s7c-composed/isolated-qa_ninth.log",
+      "sha256": "14ed9c549b80282029031cc87b81dc45eeb2fb10da81739ce014949efa54c34b",
+      "operation": "add",
+      "source": "ELY-FARM-S7B-nine-bunkers-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-s7c-composed/isolated-qa_ports_ninth.log",
+      "sha256": "9a8f1f7a6d80f22f51ea08afb9b06294ef3f9acc1d830f5cf8dd46b639d263e9",
+      "operation": "add",
+      "source": "ELY-FARM-S7B-nine-bunkers-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-s7c-composed/isolated-README_S7B.md",
+      "sha256": "1b0f7995f1299eb6b4e90eb95619f58fcbd79325bdc8707b160d1d864906fc70",
+      "operation": "add",
+      "source": "ELY-FARM-S7B-nine-bunkers-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-s7c-composed/isolated-qa_hay_new.log",
+      "sha256": "7d514d1219903e8d87273ebc43d5f77370d24edb9b52698c610085eddb04f86d",
+      "operation": "add",
+      "source": "ELY-FARM-S7C-dry-hay-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-s7c-composed/isolated-qa_hay_continue.log",
+      "sha256": "a599e37e30a36f6bf354fde78124bb10dd85b03ada8af5ad6d2fa56b45987524",
+      "operation": "add",
+      "source": "ELY-FARM-S7C-dry-hay-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-s7c-composed/isolated-qa_hay_final.log",
+      "sha256": "be4b97e111c9d4c377078d35d9cbb808e629e75056732182106c0e081394367c",
+      "operation": "add",
+      "source": "ELY-FARM-S7C-dry-hay-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-s7c-composed/isolated-qa_s7b_regression.log",
+      "sha256": "9ae849c0b15ac0dd9e6fb76804824f2fd9be1e3db50246d80ca5836397e37b93",
+      "operation": "add",
+      "source": "ELY-FARM-S7C-dry-hay-source-proof.zip"
+    },
+    {
+      "path": "qa/quality/M6/a115-s7c-composed/isolated-README_S7C.md",
+      "sha256": "962296408bdae70511d17a6909828b4030ca9043446851913126140561c93ff1",
+      "operation": "add",
+      "source": "ELY-FARM-S7C-dry-hay-source-proof.zip"
+    }
+  ]
+}

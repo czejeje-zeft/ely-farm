@@ -1,0 +1,33 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual source JSON restored into fresh process
+PASS install actual body bindings for 9 source bunkers
+PASS 27 physical source controls / 16 storage readouts / 6 pending
+PASS all 27 exact collider IDs and transforms retained
+PASS one actual dry hay station at preserved source anchor
+PASS source hay in body unchanged
+PASS source hay out body unchanged
+PASS hay dry button materializes at exact physical stand offset
+PASS exact original zone capacities
+PASS active drying and source provenance restored
+PASS exact shared input and second receiving stock restored
+PASS actual ray targets dry hay station
+PASS early cure still rejected after restart
+PASS clock 3.0d
+PASS actual ray targets dry hay station
+PASS exact wet/dry mass and calibrated hay drying receipt
+PASS actual dry hay output only in canonical physical bank
+PASS duplicate finish no side effects
+PASS actual ray targets dry hay station
+PASS existing stored hay included in volume capacity check
+PASS actual ray targets dry hay station
+PASS new drying keeps existing cured hay stock unchanged
+PASS clock 3.0d
+PASS actual ray targets dry hay station
+PASS exact wet/dry mass and calibrated hay drying receipt
+PASS two distinct receipted dry hay lots accumulate, not counted twice
+PASS no arrival, exact capacities, utility balanced
+PASS preserved hay not merchant/public stock
+PASS runtime version4 save schema
+PASS actual JSON saved and re-read
+S7C_HAY_CONTINUE PASS first={"assay_required":true,"complete_ration":false,"destination":"dry-bale-bank","dry_loss_g":224,"drying_ms":259200000,"event_id":"s7c-hay:32:15661800000","game_calibrated_moisture":0.650007833307222,"input_dm_g":4468.0,"input_wet_g":12766.0,"ok":true,"output_dm_g":4244.0,"output_item":"forage-hay:maize_stover","output_wet_g":5305.0,"processing_power_wh":128,"source_events":["harvest:first:deposit"],"water_removed_g":7237} second={"assay_required":true,"complete_ration":false,"destination":"dry-bale-bank","dry_loss_g":224,"drying_ms":259200000,"event_id":"s7c-hay:37:15921000000","game_calibrated_moisture":0.650007833307222,"input_dm_g":4468,"input_wet_g":12766,"ok":true,"output_dm_g":4244,"output_item":"forage-hay:maize_stover","output_wet_g":5305,"processing_power_wh":128,"source_events":["harvest:second:deposit"],"water_removed_g":7237} report={"active_batches":0,"by_form":{"forage-hay":{"known_dry_g":8488,"used_volume_ul":106100000,"wet_g":10610},"forage-silage":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0},"maize-dry":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0},"paddy-dry":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0}},"qualified_complete_ration_g":0,"ready_for_arrival":false,"reason":"species complete formulation, nutrient/quality assessment and operational processing throughput not yet verified","source_backed_hay_bank":true,"source_backed_silage_bunkers":9,"stored_ingredient_dry_g":8488,"unqualified_storage_entries":0}

@@ -38,7 +38,7 @@ func review_new()->void:
  var r:RuntimeS7=shared_runtime as RuntimeS7;var p:SimFeedPreservationS7=r.preservation;var g=r.director.goods;var c=farm_bindings.cell;var st:Dictionary=farm_bindings.stations
  assert(p.goods==g and p.clock==simulation_climate.clock and p.utility==r.utility and not r.livestock_arrived and not r.arrival_readiness().ready)
  assert(p.jobs.is_empty() and p.receipts.is_empty() and g.stock("feedbank","maize_stover")==0 and p.reserve_report().stored_ingredient_dry_g==0)
- assert(preservation_bindings.proof().physical_source_controls.size()==3 and preservation_bindings.labels.size()==16)
+ assert(preservation_bindings.proof().physical_source_controls.size()==27 and preservation_bindings.labels.size()==16)
  var old:Dictionary=grain.ledger.state();var old_crop:Dictionary=farm_bindings.proof()
  await bunker_tap("in");assert(not preservation_bindings.ports["in"].last_result.ok)
  var approach:=geometry.v(158.9025,119.97,.12)

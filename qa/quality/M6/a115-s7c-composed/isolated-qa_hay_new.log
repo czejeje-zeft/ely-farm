@@ -1,0 +1,35 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual New in fresh process
+PASS install actual body bindings for 9 source bunkers
+PASS 27 physical source controls / 16 storage readouts / 6 pending
+PASS all 27 exact collider IDs and transforms retained
+PASS one actual dry hay station at preserved source anchor
+PASS source hay in body unchanged
+PASS source hay out body unchanged
+PASS hay dry button materializes at exact physical stand offset
+PASS exact original zone capacities
+PASS actual source crop sow first
+PASS actual source crop sow second
+PASS clock 180.0d
+PASS actual first stover harvest to dispatch
+PASS actual canonical ledger transfer of harvested stover to receiving
+PASS measured source dry mass and provenance
+PASS actual ray targets dry hay station
+PASS capacity failure atomic (temporary reduced test capacity)
+PASS deplete finite battery using actual utility event
+PASS actual ray targets dry hay station
+PASS insufficient electricity atomically rolls reserved stock back
+PASS clock 1.0d
+PASS actual ray targets dry hay station
+PASS actual hay processing start and finite electricity debit
+PASS raw reserve in shared bay only; dry storage still empty
+PASS actual second source for shared-bay exclusion
+PASS second harvested lot remains receiving
+PASS shared 200kg bay prevents overlapping bin1 load
+PASS actual ray targets dry hay station
+PASS premature physical and internal completion reject without stock movement
+PASS uncured ingredient and arrival blocked
+PASS runtime version4 save schema
+PASS actual JSON saved and re-read
+S7C_HAY_NEW PASS

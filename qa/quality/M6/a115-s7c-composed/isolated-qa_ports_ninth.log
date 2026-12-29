@@ -1,0 +1,23 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS canonical runtime New
+PASS install actual body bindings for 9 source bunkers
+PASS 27 physical source controls / 16 storage readouts / 7 pending
+PASS all 27 exact collider IDs and transforms retained
+PASS no new capacity/zones from all physical bindings
+PASS source crop sow
+PASS clock 180.0d
+PASS source crop harvest
+PASS actual actor too far rejects even when hit position is near
+PASS active menu guard rejects
+PASS actual ninth source port load at 1m
+PASS physical target ninth only
+PASS actual ninth source port seal at 1m
+PASS canonical ninth cover visual state
+PASS actual ninth out early rejects
+PASS clock 21.0d
+PASS actual ninth source port cures and deposits to its own zone
+PASS actual ninth out after cure inspection only
+PASS unchanged actual capacities and closed arrival
+PORT_PROOF {"assay_required":true,"complete_ration":false,"destination":"silage-9","dry_loss_g":358,"event_id":"s7:30:15575400000","game_calibrated_moisture":0.650007833307222,"input_dm_g":4468,"input_wet_g":12766,"ok":true,"output_dm_g":4110,"output_item":"forage-silage:maize_stover","output_wet_g":11742,"sealed_curing_ms":1814400000,"source_events":["harvest:deposit"],"water_removed_g":666} proof_control_count=27
+S7B_PORT_QA PASS

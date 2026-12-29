@@ -1,0 +1,43 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS exact ERA5 asset SHA and climate initialized
+PASS canonical production runtime v4 New
+PASS single canonical goods, clock, utility
+PASS actual maize sow first
+PASS actual maize sow ninth
+PASS authoritative shared-clock receipt 180.0 days
+PASS actual crop matured
+PASS actual first maize harvest
+PASS legacy bunker 1 load
+PASS legacy bunker 1 seal
+PASS authoritative shared-clock receipt 1.0 days
+PASS second actual crop harvest
+PASS capacity failure atomic (test reduced actual capacity temporarily)
+PASS unknown physical bin rejected
+PASS ninth bin actual harvested material transfer
+PASS ninth finite electricity
+PASS simultaneous separately timed bins use same clock
+PASS duplicate seal and premature cure no side effects
+PASS reload exact climate
+PASS Continue with two curing bins in actual runtime
+PASS restored raw reserve and independent jobs
+PASS duplicate physical destination tamper rejected
+PASS authoritative shared-clock receipt 20.0 days
+PASS first bin cured at own deadline
+PASS ninth is still 1 day early
+PASS authoritative shared-clock receipt 1.0 days
+PASS ninth cured at own deadline
+PASS exact wet and dry conservation
+PASS same real storage zone replaces raw with cured
+PASS utility mass/energy balance
+PASS duplicate finish atomic
+PASS preserved stock counted once and Year1 arrival blocked
+PASS preserved ingredients cannot be bought
+PASS private storage cannot be exposed to public inventory
+PASS altered source receipt rejected
+PASS reload final climate
+PASS Continue after both cures
+PASS restore rejects output lot without preservation receipt
+PASS unreceipted stock excluded even before restore
+PROOF ninth={"assay_required":true,"complete_ration":false,"destination":"silage-9","dry_loss_g":358,"event_id":"ninth-job","game_calibrated_moisture":0.650007833307222,"input_dm_g":4468,"input_wet_g":12766,"ok":true,"output_dm_g":4110,"output_item":"forage-silage:maize_stover","output_wet_g":11742,"processing_power_wh":192,"sealed_curing_ms":1814400000,"source_events":["harvest:ninth:deposit"],"water_removed_g":666} power_wh=192 first={"assay_required":true,"complete_ration":false,"destination":"silage-1","dry_loss_g":358,"event_id":"first-job","game_calibrated_moisture":0.650007833307222,"input_dm_g":4468,"input_wet_g":12766,"ok":true,"output_dm_g":4110,"output_item":"forage-silage:maize_stover","output_wet_g":11742,"processing_power_wh":192,"sealed_curing_ms":1814400000,"source_events":["harvest:first:deposit"],"water_removed_g":666} report={"active_batches":0,"by_form":{"forage-hay":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0},"forage-silage":{"known_dry_g":8220,"used_volume_ul":41120484,"wet_g":23484},"maize-dry":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0},"paddy-dry":{"known_dry_g":0,"used_volume_ul":0,"wet_g":0}},"qualified_complete_ration_g":0,"ready_for_arrival":false,"reason":"species complete formulation, nutrient/quality assessment and operational processing throughput not yet verified","source_backed_hay_bank":true,"source_backed_silage_bunkers":9,"stored_ingredient_dry_g":8220,"unqualified_storage_entries":0}
+S7B_QA PASS
