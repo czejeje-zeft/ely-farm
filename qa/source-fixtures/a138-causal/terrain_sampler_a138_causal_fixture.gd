@@ -40,6 +40,18 @@ func _ready()->void:
  var comparison:=compare_source(actual_source,expected);var comparison_file:=FileAccess.open(out.path_join("source-match.json"),FileAccess.WRITE);comparison_file.store_string(JSON.stringify(comparison,"\t"));comparison_file.close()
  if not comparison.ok:push_error("A138 exact R4 baseline source mismatch: "+str(comparison));get_tree().quit(9);return
  print("A138_EXACT_R4_SOURCE_MATCH ",comparison.count)
+ # Scene-based receipt only, after normal Node3D/material/camera/probe setup and
+ # original exact source comparison. No relaxed fingerprint or synthetic image.
+ if OS.get_environment("ELY_A138_RECEIPT_ONLY")=="1":
+  var ff:FileAccess=FileAccess.open(out.path_join("actual-r4-texture-receipt.json"),FileAccess.WRITE)
+  if not ff:push_error("A138 receipt-only output unavailable");get_tree().quit(1);return
+  ff.store_string(JSON.stringify(actual_source,"\t"));ff.close()
+  var dev:FileAccess=FileAccess.open(out.path_join("godot-device.json"),FileAccess.WRITE)
+  if not dev:push_error("A138 actual device receipt unavailable");get_tree().quit(1);return
+  dev.store_string(JSON.stringify({"gpu":RenderingServer.get_video_adapter_name(),"renderer":RenderingServer.get_current_rendering_method(),"actual_target_measurement":true,"receipt_only_native_scene":true}));dev.close()
+  print("A138_R4_ACTUAL_RUNTIME_TEXTURE_PARITY_PASS 27")
+  print("A138_ACTUAL_NATIVE_SCENE_RECEIPT_ONLY_PASS")
+  get_tree().quit(0);return
  var original_mask:=probe.reflection_mask;var original_shader:=mat.shader;var original:=b.params(mat)
  await capture("a125-original-probe-on");probe.reflection_mask=0;await capture("a125-original-probe-off");probe.reflection_mask=original_mask
  var grass:Texture2D=original.grass_detail

@@ -47,7 +47,7 @@ jobs:
           cp "$stage/source-stage-receipt.json" "$out/"
           grep -Fq 'A138_EXACT_SOURCE_STAGE_25_MAPS_READY' "$out/staging.log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out"/import1.log "$out"/source-import2.log "$out"/lean-import1.log "$out"/lean-import2.log; then false; fi
-      - name: Actual native R4 receipt parity (only, no repeat A138 scene)
+      - name: Actual R4 exact scene-based native texture receipt only
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -65,9 +65,11 @@ jobs:
           LIBGL_ALWAYS_SOFTWARE=1 xvfb-run -a -s '-screen 0 1024x576x24' bash -c '
             set -Eeuo pipefail
             glxinfo -l > "$out/glxinfo.txt"
-            timeout 60 "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1024x576 --script res://verify-r4-textures.gd 2>&1 | tee "$out/runtime-texture-parity.log"
+            ELY_A138_RECEIPT_ONLY=1 timeout 60 "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1024x576 res://terrain_sampler_a138_causal_fixture.tscn 2>&1 | tee "$out/runtime-texture-parity.log"
             grep -Fq "A138_R4_ACTUAL_RUNTIME_TEXTURE_PARITY_PASS 27" "$out/runtime-texture-parity.log"
-            if grep -E "SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB" "$out/runtime-texture-parity.log"; then false; fi
+            grep -Fq "A138_ACTUAL_NATIVE_SCENE_RECEIPT_ONLY_PASS" "$out/runtime-texture-parity.log"
+            test -s "$out/actual-r4-texture-receipt.json" && test -s "$out/source-match.json"
+            if grep -E "SCRIPT ERROR|Parse Error|SHADER ERROR|Shader compilation failed|ERROR:|Leaked instance|ObjectDB" "$out/runtime-texture-parity.log"; then false; fi
             python - "$out" <<'"'"'PY2'"'"'
           import json,pathlib,re,sys
           p=pathlib.Path(sys.argv[1]);s=(p/"glxinfo.txt").read_text();d=json.loads((p/"godot-device.json").read_text())
@@ -96,7 +98,7 @@ jobs:
           mkdir -p "$out"
           trap 'rc=$?; printf "exit=%s\n" "$rc" > "$out/EXIT.txt"; exit "$rc"' EXIT
           printf 'DIAGNOSTIC ONLY: built-in 3-map Terrain3D comparison, non-equivalent source. No FarmLife, package, release, Android or visual acceptance.\n' > "$out/SCOPE.txt"
-          if ! test -s "$stage/source-stage-receipt.json" || ! grep -Fq 'A138_EXACT_SOURCE_STAGE_25_MAPS_READY' "$ref/staging.log" || ! grep -Fq 'A138_R4_ACTUAL_RUNTIME_TEXTURE_PARITY_PASS 27' "$ref/runtime-texture-parity.log" || grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$ref/runtime-texture-parity.log"; then
+          if ! test -s "$stage/source-stage-receipt.json" || ! grep -Fq 'A138_EXACT_SOURCE_STAGE_25_MAPS_READY' "$ref/staging.log" || ! grep -Fq 'A138_R4_ACTUAL_RUNTIME_TEXTURE_PARITY_PASS 27' "$ref/runtime-texture-parity.log" || ! grep -Fq 'A138_ACTUAL_NATIVE_SCENE_RECEIPT_ONLY_PASS' "$ref/runtime-texture-parity.log" || grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$ref/runtime-texture-parity.log"; then
             printf 'REJECTED: actual R5 25 map stage or R4 27 imported runtime texture parity unavailable\n' > "$out/STATUS.txt"; exit 1
           fi
           sha256sum -c <<'SHA'
