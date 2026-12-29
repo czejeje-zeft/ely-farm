@@ -1521,7 +1521,8 @@
     "test_a113_production_menu_continue.gd",
     "test_a113r2_production_menu_continue.gd",
     "test_crop_atlas_cpu_s2.gd",
-    "test_house_mip_import_a103.gd"
+    "test_house_mip_import_a103.gd",
+    "test_weather_audio_lifecycle.gd"
   ],
   "strict_gate": {
     "a105_regression": {
@@ -1566,6 +1567,7 @@
   },
   "source_requirements": [
     ".github/workflows/native-playable-a112.yml",
+    ".github/workflows/native-playable-a113r2.yml",
     "assets/source-house-a15/materials/manifest.json",
     "assets/source-tools-a13/manifest.json",
     "assets/source-tools-a13/rusted_spade_01-mid.glb",
@@ -1629,7 +1631,7 @@
     "assets/generated/house-a15/furniture/old_bed_frame.glb": "Plan metadata for custom built bed, not loaded by A100 furnish.",
     "assets/generated/house-a15/furniture/wooden_bookshelf_worn.glb": "Plan metadata for custom built shelf, not loaded by A100 furnish."
   },
-  "parent_manifest_sha256": "cd53e34b722b29e534cdc80ad3bf71214e91b1bf426feb3438e5d44f34eaf94c",
+  "parent_manifest_sha256": "92d328cf97901ce80a23aaaf4854eb91952f2581e98c34587e1bc2d100a2a77d",
   "qa_reference_data": [
     "assets/generated/house-interior-a100/r4-actual-engine-waypoints.json"
   ],

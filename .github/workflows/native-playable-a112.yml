@@ -156,6 +156,12 @@ jobs:
           rm -f "$stage/test_crop_atlas_cpu_s2.gd" "$stage/test_crop_atlas_cpu_s2.gd.uid"
           # Bare startup verifies actual project.godot menu. New/Continue tests
           # below use actual world QA wrapper, not a claim about physical Android.
+          begin_gate weather_audio_qa_copy
+          cp native/test_weather_audio_lifecycle.gd "$stage/"
+          checkpoint
+          strict "$RUNNER_TEMP/a112-weather-default.txt" 'WEATHER_AUDIO_LIFECYCLE_PASS explicit=false' --script res://test_weather_audio_lifecycle.gd --quit-after 3000
+          strict "$RUNNER_TEMP/a112-weather-explicit.txt" 'WEATHER_AUDIO_LIFECYCLE_PASS explicit=true' --script res://test_weather_audio_lifecycle.gd --quit-after 3000 -- --headless-weather-audio-qa
+          rm -f "$stage/test_weather_audio_lifecycle.gd" "$stage/test_weather_audio_lifecycle.gd.uid"
           begin_gate startup
           gate_log="$RUNNER_TEMP/a112-startup.txt"
           timeout 120 "$godot" --headless --path "$stage" --quit-after 120 2>&1 | tee "$gate_log"
@@ -266,11 +272,11 @@ jobs:
           p=pathlib.Path("tools/a112-lean-resource-manifest.json")
           m=json.loads(p.read_text())
           source_bytes=sum((pathlib.Path("native")/x).stat().st_size for x in set(sum((m[k] for k in ("assets","scripts","shaders","data","scenes")),[])+["project.godot","export_presets.cfg"]))
-          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True,"actual_lean_a112_combined_new_continue_headless":True,"actual_a112_production_menu_continue":True,"lunar_exact_import_policy":True}
+          stamp={"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"weather_audio_default_and_explicit_headless_ownership":True,"native_audio_pcm_verified":False,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True,"actual_lean_a112_combined_new_continue_headless":True,"actual_a112_production_menu_continue":True,"lunar_exact_import_policy":True}
           for kind in ("windows","android"):
               (pathlib.Path("candidate-build")/kind/"BUILD-PROVENANCE.json").write_text(json.dumps(stamp,indent=2)+"\n")
           PY
-          for f in a112-assets.txt a112-startup.txt a112-a106-regression-new.txt a112-a106-regression-resume.txt a112-lean-new.txt a112-lean-resume.txt a112-production-menu.txt a112-a105-regression-new.txt a112-a105-regression-resume.txt a112-mip-parity.txt a112-mip-strict.txt a112-crop-atlas-cpu.txt; do
+          for f in a112-assets.txt a112-startup.txt a112-a106-regression-new.txt a112-a106-regression-resume.txt a112-lean-new.txt a112-lean-resume.txt a112-production-menu.txt a112-a105-regression-new.txt a112-a105-regression-resume.txt a112-mip-parity.txt a112-mip-strict.txt a112-crop-atlas-cpu.txt a112-weather-default.txt a112-weather-explicit.txt; do
             cp "$RUNNER_TEMP/$f" candidate-build/windows/
             cp "$RUNNER_TEMP/$f" candidate-build/android/
           done

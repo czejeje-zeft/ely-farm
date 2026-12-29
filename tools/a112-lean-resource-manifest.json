@@ -1490,7 +1490,8 @@
     "test_a111_production_menu_continue.gd",
     "test_a112_production_menu_continue.gd",
     "test_crop_atlas_cpu_s2.gd",
-    "test_house_mip_import_a103.gd"
+    "test_house_mip_import_a103.gd",
+    "test_weather_audio_lifecycle.gd"
   ],
   "strict_gate": {
     "a105_regression": {
@@ -1596,7 +1597,7 @@
     "assets/generated/house-a15/furniture/old_bed_frame.glb": "Plan metadata for custom built bed, not loaded by A100 furnish.",
     "assets/generated/house-a15/furniture/wooden_bookshelf_worn.glb": "Plan metadata for custom built shelf, not loaded by A100 furnish."
   },
-  "parent_manifest_sha256": "9c03048635291a7216e487618db1a2077b27f2610f2500b4516a92bf812d4bb6",
+  "parent_manifest_sha256": "118cb2d990331939f0d9a96d9a051be6dbd94c7d9690efeb6dbdaf19d7f22f57",
   "qa_reference_data": [
     "assets/generated/house-interior-a100/r4-actual-engine-waypoints.json"
   ],

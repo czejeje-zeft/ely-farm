@@ -16,6 +16,7 @@ var foliage:EstateFoliage
 var practical_lights:Array[OmniLight3D]=[]
 var rain_audio:AudioStreamPlayer
 var weather_capture:AudioEffectCapture
+var weather_bus_owned:bool=false
 var audio_target_db:float=-80.0
 var elapsed:float=0.0
 
@@ -113,19 +114,40 @@ func build_practical_lights(world:EstateGeometry)->void:
 		light.shadow_enabled=false;add_child(light);practical_lights.append(light)
 
 func build_weather_audio()->void:
+	if DisplayServer.get_name()=="headless" and not "--headless-weather-audio-qa" in OS.get_cmdline_user_args():return
+	if is_instance_valid(rain_audio):return
 	var path:="res://assets/generated/audio-candidate/forest-rain-loop.ogg"
 	if not ResourceLoader.exists(path):return
 	var bus:=AudioServer.get_bus_index("Weather")
 	if bus<0:
 		AudioServer.add_bus();bus=AudioServer.bus_count-1
-		AudioServer.set_bus_name(bus,"Weather")
+		AudioServer.set_bus_name(bus,"Weather");weather_bus_owned=true
 	weather_capture=AudioEffectCapture.new();weather_capture.buffer_length=4.0
 	AudioServer.add_bus_effect(bus,weather_capture)
-	var stream:=load(path) as AudioStreamOggVorbis
+	var stream:=ResourceLoader.load(path,"AudioStreamOggVorbis",ResourceLoader.CACHE_MODE_IGNORE) as AudioStreamOggVorbis
+	if stream==null:
+		release_weather_audio();return
 	stream.loop=true
 	rain_audio=AudioStreamPlayer.new()
 	rain_audio.bus="Weather";rain_audio.stream=stream;rain_audio.volume_db=-80.0
 	add_child(rain_audio);rain_audio.play()
+
+func release_weather_audio()->void:
+	if is_instance_valid(rain_audio):
+		rain_audio.stop()
+		rain_audio.stream=null
+	var bus:=AudioServer.get_bus_index("Weather")
+	if bus>=0 and weather_capture:
+		for i in range(AudioServer.get_bus_effect_count(bus)-1,-1,-1):
+			if AudioServer.get_bus_effect(bus,i)==weather_capture:
+				AudioServer.remove_bus_effect(bus,i)
+	weather_capture=null
+	if bus>=0 and weather_bus_owned and AudioServer.get_bus_effect_count(bus)==0:
+		AudioServer.remove_bus(bus)
+	weather_bus_owned=false
+
+func _exit_tree()->void:
+	release_weather_audio()
 
 func audio_evidence()->Dictionary:
 	if not weather_capture:return {"capture_available":false}

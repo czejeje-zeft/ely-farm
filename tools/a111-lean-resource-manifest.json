@@ -1474,7 +1474,8 @@
     "estate_integrated_r4_s6_a106_qa.gd",
     "test_a111_production_menu_continue.gd",
     "test_crop_atlas_cpu_s2.gd",
-    "test_house_mip_import_a103.gd"
+    "test_house_mip_import_a103.gd",
+    "test_weather_audio_lifecycle.gd"
   ],
   "strict_gate": {
     "a105_regression": {
