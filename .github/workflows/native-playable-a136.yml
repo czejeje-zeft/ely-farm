@@ -236,6 +236,56 @@ jobs:
           checkpoint
           # Actual source atlas CPU decode regression against BC3, ETC2 and
           # the imported lean Texture2D, with source GPU bytes unchanged.
+          # Exact raw-development source first; never accept modified imported tangents.
+          fixture=qa/source-fixtures/a136r3-combine
+          cp "$fixture"/*.gd "$fixture"/*.tscn "$stage/"
+          cp native/qa_farm_import_attestation_a136.gd "$stage/"
+          begin_gate a136r3_source_five
+          timeout 180 "$godot" --headless --path "$stage" --script res://qa_farm_import_attestation_a136.gd 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_FARM_IMPORT_ATTESTATION_PASS 5' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          checkpoint
+          begin_gate a136r3_exact_combine_bake
+          timeout 180 "$godot" --headless --path "$stage" --script res://bake-combine-a136r3.gd 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_COMBINE_EXACT_RAW_BAKE_RELOAD_PASS' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          checkpoint
+          begin_gate a136r3_platform_textures
+          timeout 180 "$godot" --headless --path "$stage" --script res://platform-combine-textures-a136r3.gd 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_PLATFORM_SOURCE_TEXTURES_PASS 2 5' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          checkpoint
+          begin_gate a136r3_finalize_stage
+          python tools/finalize-a136r3-combine-stage.py --source native --stage "$stage" 2>&1 | tee "$gate_log"
+          grep -Fq 'A136R3_STAGE_CANONICAL_COMBINE_FINALIZED 815 ' "$gate_log"
+          python - "$stage" <<'PY2'
+          import json,pathlib,sys
+          p=pathlib.Path(sys.argv[1])
+          m=json.loads((p/"a136-runtime-manifest.json").read_text())
+          old=json.load(open("tools/a136-lean-resource-manifest.json"))
+          raw="assets/machinery/combine-harvester-lod0.glb"
+          scene="assets/machinery/combine-harvester-exact-a136.scn"
+          receipts={"assets/farm-import-attestation/combine-exact-a136.json","assets/farm-import-attestation/combine-exact-a136-platforms.json"}
+          assert len(m["assets"])==815 and len(m["data"])==len(old["data"])+2
+          assert receipts.issubset(m["data"]) and scene in m["assets"] and raw not in m["assets"]
+          assert not (p/raw).exists() and not (p/(raw+".import")).exists()
+          cfg=(p/"export_presets.cfg").read_text()
+          assert cfg.count('include_filter="*.json,*.bin,*.le18,*.txt"')==2 and cfg.count('export_filter="all_resources"')==2
+          PY2
+          cp "$stage/assets/farm-import-attestation/combine-exact-a136.json" "$diag/"
+          cp "$stage/assets/farm-import-attestation/combine-exact-a136-platforms.json" "$diag/"
+          rm -f "$stage/bake-combine-a136r3.gd" "$stage/bake-combine-a136r3.gd.uid" "$stage/platform-combine-textures-a136r3.gd" "$stage/platform-combine-textures-a136r3.gd.uid" "$stage/qa_farm_import_attestation_a136.gd" "$stage/qa_farm_import_attestation_a136.gd.uid"
+          checkpoint
+          begin_gate a136r3_canonical_reimport
+          timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate a136r3_exact_canonical_reload
+          timeout 180 "$godot" --headless --path "$stage" res://verify-canonical-combine-a136r3.tscn 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_CANONICAL_PCK_EXACT_PASS s3tc' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          rm -f "$stage/verify-canonical-combine-a136r3.gd" "$stage/verify-canonical-combine-a136r3.gd.uid" "$stage/verify-canonical-combine-a136r3.tscn" "$stage/verify-canonical-combine-a136r3.tscn.uid"
+          checkpoint
+          strict "$RUNNER_TEMP/a136r3-canonical-assets.txt" "A136_LEAN_RESOURCES_OK 815" --script res://lean_check_a136.gd --quit-after 8000
           begin_gate farm_import_attestation
           cp native/qa_farm_import_attestation_a136.gd "$stage/"
           "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
@@ -466,6 +516,7 @@ jobs:
           python tools/a133-package-texture-attestation.py --stage "$stage" --vehicle tools/a127_vehicle_texture_dedup/final-proof.json --crop tools/a128_crop_texture_dedup/final-proof.json --avatar tools/a133_avatar_texture_dedup/final-proof.json --windows candidate-build/windows/ElyFarm-Estate-A136-FarmLife.exe --output candidate-build/windows/TEXTURE-PACKAGE-ATTESTATION.json
           python tools/a131-package-arm-attestation.py --stage "$stage" --windows candidate-build/windows/ElyFarm-Estate-A136-FarmLife.exe --output candidate-build/windows/ARM-PACKAGE-ATTESTATION.json
           python tools/a136-package-farm-attestation.py --stage "$stage" --windows candidate-build/windows/ElyFarm-Estate-A136-FarmLife.exe --output candidate-build/windows/FARM-PACKAGE-ATTESTATION.json
+          python tools/a136r3-package-combine-attestation.py --stage "$stage" --windows candidate-build/windows/ElyFarm-Estate-A136-FarmLife.exe --output candidate-build/windows/COMBINE-PACKAGE-ATTESTATION.json
           cp candidate-build/windows/PACKAGE-CENSUS.json candidate-build/android/WINDOWS-STAGE-CENSUS.json
       - name: Preserve concise A112 failing gate evidence
         if: always()
@@ -477,6 +528,10 @@ jobs:
             ${{ runner.temp }}/a112-failure-diagnostics/failure.txt
             ${{ runner.temp }}/a136-farm-import.txt
             ${{ runner.temp }}/a136-r4-import-reset-proof.json
+            ${{ runner.temp }}/a112-failure-diagnostics/a136r3_*.log
+            ${{ runner.temp }}/a136r3-canonical-assets.txt
+            ${{ runner.temp }}/a112-failure-diagnostics/combine-exact-a136.json
+            ${{ runner.temp }}/a112-failure-diagnostics/combine-exact-a136-platforms.json
           if-no-files-found: ignore
           retention-days: 7
       - uses: actions/upload-artifact@v4
@@ -528,6 +583,7 @@ jobs:
           python tools/a133-package-texture-attestation.py --stage "$RUNNER_TEMP/a136-native" --vehicle tools/a127_vehicle_texture_dedup/final-proof.json --crop tools/a128_crop_texture_dedup/final-proof.json --avatar tools/a133_avatar_texture_dedup/final-proof.json --android candidate-build/android/ElyFarm-Estate-A136-FarmLife.apk --output candidate-build/android/TEXTURE-PACKAGE-ATTESTATION.json
           python tools/a131-package-arm-attestation.py --stage "$RUNNER_TEMP/a136-native" --android candidate-build/android/ElyFarm-Estate-A136-FarmLife.apk --output candidate-build/android/ARM-PACKAGE-ATTESTATION.json
           python tools/a136-package-farm-attestation.py --stage "$RUNNER_TEMP/a136-native" --android candidate-build/android/ElyFarm-Estate-A136-FarmLife.apk --output candidate-build/android/FARM-PACKAGE-ATTESTATION.json
+          python tools/a136r3-package-combine-attestation.py --stage "$RUNNER_TEMP/a136-native" --android candidate-build/android/ElyFarm-Estate-A136-FarmLife.apk --output candidate-build/android/COMBINE-PACKAGE-ATTESTATION.json
       - uses: actions/upload-artifact@v4
         with:
           name: ElyFarm-Estate-A136-FarmLife-Android-test

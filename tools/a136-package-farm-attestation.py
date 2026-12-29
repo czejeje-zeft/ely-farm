@@ -22,12 +22,17 @@ def stage_receipt(stage):
  assert {k.removeprefix("res://") for k in source}==expected
  rows={}
  for k,record in source.items():
-  path=k.removeprefix("res://");assert fsha(stage/path)==record["raw_sha"]
+  path=k.removeprefix("res://")
+  if path=="assets/machinery/combine-harvester-lod0.glb":
+   assert not (stage/path).exists() and not (stage/(path+".import")).exists()
+   continue # separately exact-attested canonical scene, receipts and textures
+  assert fsha(stage/path)==record["raw_sha"]
   imp=(stage/(path+".import")).read_text()
   assert re.search(r'^importer="scene"$',imp,re.M) and re.search(r'^type="PackedScene"$',imp,re.M)
   remap=one_path(imp);data=stage/remap
   assert data.is_file() and data.stat().st_size>0
   rows[path]={"payload":remap,"payload_sha":fsha(data),"payload_bytes":data.stat().st_size,"source_sha":record["raw_sha"],"fingerprint":record["fingerprint"]}
+ assert len(rows)==4
  return rows
 def check(index,read,rows):
  assert RECEIPT in index and sha(read(RECEIPT))==RECEIPT_SHA,"Farm import receipt missing or changed"

@@ -3,6 +3,11 @@ const Attest=preload("res://farm_import_attestation_s14.gd")
 ## Diagnostic only, never a replacement for the unchanged exact source_ok.
 func diagnose(path:String,expected_sha:String,receipt:Dictionary)->Dictionary:
  var report:Dictionary={"source":path,"expected_raw_sha":expected_sha,"raw_exists":FileAccess.file_exists(path),"actual_raw_sha":FileAccess.get_sha256(path) if FileAccess.file_exists(path) else "absent","expected":receipt.get(path,{}),"actual":{},"different_keys":[]}
+ if path==Attest.COMBINE_SOURCE and not FileAccess.file_exists(path):
+  path=Attest.COMBINE_BAKED
+  report["canonical_scene"]=path
+  report["canonical_sha"]=FileAccess.get_sha256(path) if FileAccess.file_exists(path) else "absent"
+  report["expected"]={"fingerprint":Attest.COMBINE_RAW_FINGERPRINT,"nodes":36,"meshes":19,"triangles":45836,"material_slots":31}
  if not ResourceLoader.exists(path,"PackedScene"):report["reason"]="PackedScene missing";return report
  var pack:=ResourceLoader.load(path,"PackedScene") as PackedScene
  if not pack:report["reason"]="PackedScene load rejected";return report

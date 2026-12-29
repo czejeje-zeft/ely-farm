@@ -10,6 +10,15 @@ const SOURCES={
  "res://assets/rice-source/rice-tillering-near.glb":"8e7890a9b798d29f5a35aeaf37e2a38a4b109f0c2e0b8a4277ef2d03b5a176ef",
  "res://assets/machinery/combine-harvester-lod0.glb":"7fb5e84f802dddf2f7b4917384b2857a4fb531c80cfbe0e8ed112c997d043515"
 }
+const COMBINE_SOURCE="res://assets/machinery/combine-harvester-lod0.glb"
+const COMBINE_BAKED="res://assets/machinery/combine-harvester-exact-a136.scn"
+const COMBINE_RECEIPT="res://assets/farm-import-attestation/combine-exact-a136.json"
+const COMBINE_RAW_FINGERPRINT="9f6e187144cd219942fec9c82715b04651c932856e4ff801c1f1c837b33b26a7"
+const COMBINE_TEXTURE_SHA={"res://assets/machinery/textures/0fc80344595572d575a1cac8e8064eb2408ea2723a20db0b77ebed892036c209.png": "ccf01bf33d41207349da48301401b8cc27f5c0b526253174d30b43ca44d967a6",
+ "res://assets/machinery/textures/28b80b413aaca7def9eaf6e5649eaba29f07559ef1b39f5d1447bb599d1ed62f.png": "f1838c6f5a00dfd6bf503ce87a0e5a6a59462cf22b44f7334cd2fa54fc5b8471",
+ "res://assets/machinery/textures/8064d052857ecc1d0d390f6e3228a8dc12e689fe79cbd0b50cae17b988cc45cc.png": "d7cedbd62e8019c8b7fbec8f243307bbb8527a77dc0a271eb0088461c0c966a7",
+ "res://assets/machinery/textures/86656281e1f3488c12f62f53a62c083a32bb292ede92e65cd7bc45ec1789d4ab.png": "2b5b243dda7557f8d5e484058ac85fdc8d435a277b2175bba5c61b315d184319",
+ "res://assets/machinery/textures/c69b96b3d7f385210bd4c7038675bded50896be396027e0a9e171913786f5063.png": "bbb7e93db4bb8762df73931cd27b6096414585dcd80707c86c9c3cba7081b45f"}
 static func hash_data(v:Variant)->String:
  var h:=HashingContext.new();h.start(HashingContext.HASH_SHA256);h.update(var_to_bytes(v));return h.finish().hex_encode()
 static func tex_record(t:Texture2D)->Array:
@@ -47,12 +56,24 @@ static func read_receipt()->Dictionary:
  return r if r is Dictionary else {}
 static func source_ok(path:String,expected:String)->bool:
  if not SOURCES.has(path) or SOURCES[path]!=expected:return false
+ if path==COMBINE_SOURCE and FileAccess.file_exists(path):
+  # The exact approved raw-development route uses GLTFDocument, not the
+  # editor's different LOD/quantized tangent basis.
+  if FileAccess.get_sha256(path)!=expected:return false
+  for p in COMBINE_TEXTURE_SHA:
+   if FileAccess.get_sha256(p)!=COMBINE_TEXTURE_SHA[p]:return false
+  var d:=GLTFDocument.new();var s:=GLTFState.new()
+  if d.append_from_file(path,s)!=OK:return false
+  var raw:=d.generate_scene(s) as Node3D
+  if not raw:return false
+  var ok:=combine_geometry_ok(receipt_for(raw));raw.free();return ok
  if FileAccess.file_exists(path) and FileAccess.get_sha256(path)!=expected:return false
  var verified:=verified_import(path,expected,read_receipt())
  if not verified:return false
  verified.free();return true
 static func verified_import(path:String,expected:String,receipt:Dictionary)->Node3D:
  if not SOURCES.has(path) or SOURCES[path]!=expected or not receipt.has(path):return null
+ if path==COMBINE_SOURCE:return verified_baked_combine()
  var item:Dictionary=receipt[path]
  if item.get("raw_sha")!=expected or not ResourceLoader.exists(path,"PackedScene"):return null
  var pack:=load(path) as PackedScene
@@ -63,4 +84,30 @@ static func verified_import(path:String,expected:String,receipt:Dictionary)->Nod
  for key in actual:
   if actual[key]!=item.get(key):
    n.free();return null
+ return n
+
+static func combine_geometry_ok(v:Dictionary)->bool:
+ return v.get("fingerprint")==COMBINE_RAW_FINGERPRINT and v.get("nodes")==36 and v.get("meshes")==19 and v.get("material_slots")==31 and v.get("triangles")==45836
+static func verified_baked_combine()->Node3D:
+ # Stage-only canonical source-derived PackedScene; never fall back to the
+ # editor-imported GLB with altered tangent basis.
+ if FileAccess.file_exists(COMBINE_SOURCE) or ResourceLoader.exists(COMBINE_SOURCE):return null
+ if not FileAccess.file_exists(COMBINE_RECEIPT):return null
+ var r:Variant=JSON.parse_string(FileAccess.get_file_as_string(COMBINE_RECEIPT))
+ if not r is Dictionary or r.get("raw_sha")!=SOURCES[COMBINE_SOURCE] or r.get("baked_scene")!=COMBINE_BAKED or r.get("source_texture_sha")!=COMBINE_TEXTURE_SHA:return null
+ if not r.get("source_fingerprint") is Dictionary or not combine_geometry_ok(r.source_fingerprint):return null
+ if not FileAccess.file_exists(COMBINE_BAKED) or FileAccess.get_sha256(COMBINE_BAKED)!=r.get("baked_source_sha") or not ResourceLoader.exists(COMBINE_BAKED,"PackedScene"):return null
+ var deps:=ResourceLoader.get_dependencies(COMBINE_BAKED)
+ if deps.size()!=5:return null
+ var paths:Dictionary={}
+ for dep in deps:
+  var p:=dep.get_slice("::",dep.get_slice_count("::")-1)
+  if not COMBINE_TEXTURE_SHA.has(p) or paths.has(p):return null
+  paths[p]=true
+ var pack:=load(COMBINE_BAKED) as PackedScene
+ if not pack:return null
+ var n:=pack.instantiate() as Node3D
+ if not n:return null
+ if not combine_geometry_ok(receipt_for(n)):
+  n.free();return null
  return n
