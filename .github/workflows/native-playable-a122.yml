@@ -1,4 +1,4 @@
-name: A130 R4 exact save actual Farm and Life source review
+name: A135 navigation and avatar texture-memory review (manual QA only)
 on:
   workflow_dispatch:
 permissions:
@@ -9,124 +9,544 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - name: Official exact Godot 4.8
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Official Godot 4.8 and export templates
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/godot"
+          mkdir -p "$RUNNER_TEMP/godot" "$HOME/.local/share/godot/export_templates/4.8.stable"
           cd "$RUNNER_TEMP/godot"
-          curl -fL --retry 2 https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip -o godot.zip
+          release=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
+          curl -fL --retry 2 "$release/Godot_v4.8-stable_linux.x86_64.zip" -o godot.zip
           echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
           unzip -q godot.zip
           chmod +x Godot_v4.8-stable_linux.x86_64
           echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
-      - name: Restore exact A125 baseline paths for this isolated QA job
+          curl -fL --retry 2 "$release/Godot_v4.8-stable_export_templates.tpz" -o templates.tpz
+          echo 'b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78  templates.tpz' | sha256sum -c
+          unzip -j templates.tpz 'templates/version.txt' 'templates/windows_debug_x86_64.exe' 'templates/android_debug.apk' -d "$HOME/.local/share/godot/export_templates/4.8.stable"
+      - name: Verify committed source and materialize full native source assets
         shell: bash
         run: |
-          set -Eeuo pipefail
-          base=169a7e07019f2db555a4e62c5a0580a031c73551
-          git fetch --no-tags --depth=1 origin "$base"
-          test "$(git rev-parse FETCH_HEAD)" = "$base"
-          # CI workspace only. Keep the revisioned A130 overlay and workflow while
-          # restoring exact previously tested A125 runtime and staging policy.
-          git restore --source="$base" --worktree -- native tools/prepare-playable-a106-lean.py
-          git diff --quiet "$base" -- native tools/prepare-playable-a106-lean.py
-          echo "A130R3_BASELINE_NATIVE_TREE_EXACT $base"
-      - name: Verified baseline full source
-        shell: bash
-        run: |
-          set -Eeuo pipefail
-          out="$RUNNER_TEMP/a130-proof";mkdir -p "$out"
-          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --tracked-preflight
+          set -euo pipefail
+          python tools/prepare-playable-a106-lean.py --manifest tools/a135-lean-resource-manifest.json --source native --tracked-preflight
           python -m pip install Pillow
           python tools/stage-native-assets.py
           godot=Godot_v4.8-stable_linux.x86_64
-          timeout 420 "$godot" --headless --path native --editor --import --quit >"$out/source-import.log" 2>&1
+          "$godot" --headless --path native --editor --import --quit
           python tools/stage-native-assets.py
-          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --check-only
-      - name: Exact derived stage overlay and actual import
+          "$godot" --headless --path native --editor --import --quit
+          python tools/prepare-playable-a106-lean.py --manifest tools/a135-lean-resource-manifest.json --source native --check-only
+      - name: A112 lean source copy and exact imported texture policy
         shell: bash
         run: |
           set -Eeuo pipefail
-          stage="$RUNNER_TEMP/a125-native-joint"
-          out="$RUNNER_TEMP/a130-proof";overlay=qa/source-fixtures/a130-farm-life
+          diag="$RUNNER_TEMP/a112-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A112 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          stage="$RUNNER_TEMP/a135-native"
           godot=Godot_v4.8-stable_linux.x86_64
-          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --target "$stage"
-          python "$overlay/stage_joint.py" --source native --stage "$stage" --overlay "$overlay" --receipt "$out/stage-proof.json"
-          # Actual inherited default QA not modified. Overlay versions of historical QA remain in stage.
-          cp native/a55_default_facade_qa.gd "$stage/"
-          cp native/estate_integrated_a112_lunar_candidate_qa.tscn "$stage/"
-          timeout 420 "$godot" --headless --path "$stage" --editor --import --quit >"$out/import1.log" 2>&1
-          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --target "$stage" --tune-imports
-          python tools/validate-a112-lunar-import.py "$stage"
-          timeout 420 "$godot" --headless --path "$stage" --editor --import --quit >"$out/import2.log" 2>&1
-          python tools/prepare-playable-a106-lean.py --manifest tools/a125-lean-resource-manifest.json --source native --target "$stage" --verify-import-policy
-          python tools/validate-a112-lunar-import.py "$stage" --verify
-          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' "$out/import1.log" "$out/import2.log";then false;fi
-      - name: Actual default and historical regression before candidate
+          begin_gate source_copy
+          python tools/test-startup-selection.py | tee "$gate_log"
+          # Prevent an old editor entry from passing a manifest-only export rewrite.
+          python -c 'import json,pathlib,re; m=json.load(open("tools/a135-lean-resource-manifest.json")); p=pathlib.Path("native/project.godot").read_text(); assert re.findall(r"(?m)^run/main_scene=(.*)$",p)==[chr(34)+"res://"+m["startup"]+chr(34)], "Source default main scene regressed"; print("A115_SOURCE_DEFAULT_STARTUP_OK",m["startup"])' | tee "$gate_log"
+          python tools/prepare-playable-a106-lean.py --manifest tools/a135-lean-resource-manifest.json --source native --target "$stage" 2>&1 | tee "$gate_log"
+          python tools/validate-a112-lunar-import.py "$stage" 2>&1 | tee -a "$gate_log"
+          checkpoint
+          begin_gate a127_exact_staged_vehicle_derivative
+          python tools/a127_vehicle_texture_dedup/apply_staged.py --source native --stage "$stage" --expected tools/a127_vehicle_texture_dedup/expected-vehicle-derivative.json --params tools/a127_vehicle_texture_dedup/initial-texture-params.txt --receipt "$RUNNER_TEMP/a127-stage-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate a128_exact_staged_crop_derivative
+          python tools/a128_crop_texture_dedup/apply_staged.py --source native --stage "$stage" --expected tools/a128_crop_texture_dedup/expected-crop-derivative.json --params tools/a128_crop_texture_dedup/initial-texture-params.txt --receipt "$RUNNER_TEMP/a128-stage-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate a133_exact_staged_avatar_derivative
+          python tools/a133_avatar_texture_dedup/apply_staged.py --source native --stage "$stage" --expected tools/a133_avatar_texture_dedup/expected-avatar-derivative.json --params tools/a133_avatar_texture_dedup/initial-texture-params.txt --receipt "$RUNNER_TEMP/a133-stage-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate lean_import1
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate tune
+          python tools/prepare-playable-a106-lean.py --manifest tools/a135-lean-resource-manifest.json --source native --target "$stage" --tune-imports 2>&1 | tee "$gate_log"
+          python tools/validate-a112-lunar-import.py "$stage" 2>&1 | tee -a "$gate_log"
+          checkpoint
+          begin_gate lean_import2
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate verify_policy
+          python tools/prepare-playable-a106-lean.py --manifest tools/a135-lean-resource-manifest.json --source native --target "$stage" --verify-import-policy 2>&1 | tee "$gate_log"
+          python tools/validate-a112-lunar-import.py "$stage" --verify 2>&1 | tee -a "$gate_log"
+          checkpoint
+      - name: A112 actual mip parity and runtime resources
         shell: bash
         run: |
           set -Eeuo pipefail
-          stage="$RUNNER_TEMP/a125-native-joint";out="$RUNNER_TEMP/a130-proof"
+          diag="$RUNNER_TEMP/a112-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A112 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          stage="$RUNNER_TEMP/a135-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          # QA-only raw JPEG decoding intentionally warns about export; only
+          # the exact known 11 source-path warnings can pass the validator.
+          begin_gate mip_qa_copy
+          cp native/test_house_mip_import_a103.gd "$stage/"
+          checkpoint
+          begin_gate mip_parity
+          gate_log="$RUNNER_TEMP/a112-mip-parity.txt"
+          timeout 180 "$godot" --headless --path "$stage" --script res://test_house_mip_import_a103.gd --quit-after 4000 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate mip_strict
+          gate_log="$RUNNER_TEMP/a112-mip-strict.txt"
+          python tools/validate-a106-mip-parity.py "$RUNNER_TEMP/a112-mip-parity.txt" tools/a135-lean-resource-manifest.json 2>&1 | tee "$gate_log"
+          checkpoint
+          rm -f "$stage/test_house_mip_import_a103.gd" "$stage/test_house_mip_import_a103.gd.uid"
+          strict() {
+            local log="$1" marker="$2"; shift 2
+            begin_gate "$(basename "$log" .txt)"
+            gate_log="$log"
+            timeout 480 "$godot" --headless --verbose --path "$stage" "$@" 2>&1 | tee "$log"
+            grep -Fq "$marker" "$log"
+            if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$log"; then return 1; fi
+            checkpoint
+          }
+          begin_gate a124_isolated_input_fixture
+          fixture="$RUNNER_TEMP/a124-input-fixture"
+          cp -a qa/source-fixtures/a124-input-back "$fixture"
+          for f in estate_player.gd estate_player_a77.gd estate_shortcuts_a89.gd immersive_hud_a95r2.gd mobile_touch_router_a84.gd mobile_touch_router_a89.gd gameplay_input_gate_s9.gd android_back_router_s10.gd; do cp "native/$f" "$fixture/$f"; done
+          export XDG_DATA_HOME="$RUNNER_TEMP/a124-input-fixture-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a124-input-fixture-config"
+          "$godot" --headless --path "$fixture" --editor --import --quit 2>&1 | tee "$gate_log"
+          timeout 120 "$godot" --headless --path "$fixture" --resolution 1280x576 --quit-after 600 res://qa_input_fixture_s9.tscn 2>&1 | tee "$RUNNER_TEMP/a124-input-fixture.txt"
+          grep -Fq 'A122_S9_S10_ACTUAL_COMBINED_INPUT_BACK_PASS' "$RUNNER_TEMP/a124-input-fixture.txt"
+          timeout 120 "$godot" --headless --path "$fixture" --resolution 1280x576 --quit-after 600 res://qa_android_back_s10.tscn 2>&1 | tee "$RUNNER_TEMP/a124-back-fixture.txt"
+          grep -Fq 'A122_S9_S10_ACTUAL_OWNER_BACK_PASS' "$RUNNER_TEMP/a124-back-fixture.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a124-input-fixture.txt" "$RUNNER_TEMP/a124-back-fixture.txt"; then false; fi
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          checkpoint
+          expected="A135_LEAN_RESOURCES_OK $(python -c 'import json,sys;print(len(json.load(open(sys.argv[1]))["assets"]))' "$stage/a135-runtime-manifest.json")"
+          strict "$RUNNER_TEMP/a112-assets.txt" "$expected" --script res://lean_check_a135.gd --quit-after 8000
+          cp native/test_a125_raw_lawn_bin.gd "$stage/"
+          strict "$RUNNER_TEMP/a125-raw-lawn.txt" 'A125_RAW_LAWN_BIN_EXACT_PASS' --script res://test_a125_raw_lawn_bin.gd --quit-after 2000
+          rm -f "$stage/test_a125_raw_lawn_bin.gd" "$stage/test_a125_raw_lawn_bin.gd.uid"
+          cp native/test_a131_exact_arm_height_import.gd "$stage/"
+          strict "$RUNNER_TEMP/a131-arm-height.txt" 'A131_EXACT_ARM_HEIGHT_NATIVE_IMPORT_PASS 2048x2081' --script res://test_a131_exact_arm_height_import.gd --quit-after 2000
+          rm -f "$stage/test_a131_exact_arm_height_import.gd" "$stage/test_a131_exact_arm_height_import.gd.uid"
+          begin_gate a127_vehicle_actual_imported_parity
+          cp tools/a127_vehicle_texture_dedup/qa.gd "$stage/a127_vehicle_stage_qa.gd"
+          cp tools/a127_vehicle_texture_dedup/qa.tscn "$stage/a127_vehicle_stage_qa.tscn"
+          cp tools/a127_vehicle_texture_dedup/models.json "$stage/a127_vehicle_stage_models.json"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a127-vehicle-stage-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a127-vehicle-stage-config"
+          strict "$RUNNER_TEMP/a127-stage-runtime.txt" 'A127_ACTUAL_IMPORT_PARITY_PROOF 18 models 48 distinct runtime textures' res://a127_vehicle_stage_qa.tscn --quit-after 3000
+          actual=$(find "$XDG_DATA_HOME" -type f -name a127-actual-import-proof.json -print -quit)
+          test -n "$actual" && test -s "$actual"
+          python tools/a127_vehicle_texture_dedup/verify_stage.py --stage "$stage" --actual "$actual" --expected tools/a127_vehicle_texture_dedup/final-proof.json --output "$RUNNER_TEMP/a127-full-stage-parity.json" 2>&1 | tee -a "$gate_log"
+          rm -f "$stage/a127_vehicle_stage_qa.gd" "$stage/a127_vehicle_stage_qa.gd.uid" "$stage/a127_vehicle_stage_qa.tscn" "$stage/a127_vehicle_stage_models.json"
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          begin_gate a128_crop_actual_imported_parity
+          cp tools/a128_crop_texture_dedup/qa.gd "$stage/a128_crop_stage_qa.gd"
+          cp tools/a128_crop_texture_dedup/qa.tscn "$stage/a128_crop_stage_qa.tscn"
+          cp tools/a128_crop_texture_dedup/models.json "$stage/a128_crop_stage_models.json"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a128-crop-stage-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a128-crop-stage-config"
+          strict "$RUNNER_TEMP/a128-stage-runtime.txt" 'A128_ACTUAL_IMPORT_PARITY_PROOF 9 models 4 distinct runtime textures' res://a128_crop_stage_qa.tscn --quit-after 3000
+          actual=$(find "$XDG_DATA_HOME" -type f -name a128-actual-import-proof.json -print -quit)
+          test -n "$actual" && test -s "$actual"
+          python tools/a128_crop_texture_dedup/verify_stage.py --stage "$stage" --actual "$actual" --expected tools/a128_crop_texture_dedup/final-proof.json --output "$RUNNER_TEMP/a128-full-stage-parity.json" 2>&1 | tee -a "$gate_log"
+          rm -f "$stage/a128_crop_stage_qa.gd" "$stage/a128_crop_stage_qa.gd.uid" "$stage/a128_crop_stage_qa.tscn" "$stage/a128_crop_stage_models.json"
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          begin_gate a133_avatar_actual_imported_parity
+          cp tools/a133_avatar_texture_dedup/qa.gd "$stage/a133_avatar_stage_qa.gd"
+          cp tools/a133_avatar_texture_dedup/qa.tscn "$stage/a133_avatar_stage_qa.tscn"
+          cp tools/a133_avatar_texture_dedup/models.json "$stage/a133_avatar_stage_models.json"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a133-avatar-stage-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a133-avatar-stage-config"
+          strict "$RUNNER_TEMP/a133-stage-runtime.txt" 'A133_ACTUAL_IMPORT_PARITY_PROOF 3 models 10 distinct runtime textures' res://a133_avatar_stage_qa.tscn --quit-after 3000
+          actual=$(find "$XDG_DATA_HOME" -type f -name a133-actual-import-proof.json -print -quit)
+          test -n "$actual" && test -s "$actual"
+          python tools/a133_avatar_texture_dedup/verify_stage.py --stage "$stage" --actual "$actual" --expected tools/a133_avatar_texture_dedup/final-proof.json --output "$RUNNER_TEMP/a133-full-stage-parity.json" 2>&1 | tee -a "$gate_log"
+          rm -f "$stage/a133_avatar_stage_qa.gd" "$stage/a133_avatar_stage_qa.gd.uid" "$stage/a133_avatar_stage_qa.tscn" "$stage/a133_avatar_stage_models.json"
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          begin_gate a135_actual_map_input_fixture
+          fixture="$RUNNER_TEMP/a135-map-input"
+          cp -a qa/source-fixtures/a135-map-input "$fixture"
+          for f in estate_live_aerial_map_a97.gd estate_player.gd estate_player_a77.gd estate_interactable.gd estate_inventory.gd estate_sfx.gd game_state.gd joystick_overlay.gd mobile_hud_a84r2.gd mobile_quality_a76.gd; do cp "native/$f" "$fixture/$f"; done
+          export XDG_DATA_HOME="$RUNNER_TEMP/a135-map-input-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a135-map-input-config"
+          "$godot" --headless --path "$fixture" --editor --import --quit 2>&1 | tee "$gate_log"
+          timeout 120 "$godot" --headless --path "$fixture" res://qa_map_navigation_s16.tscn 2>&1 | tee "$RUNNER_TEMP/a135-map-desktop.txt"
+          timeout 120 "$godot" --headless --path "$fixture" res://qa_map_navigation_s16.tscn -- --s16-mobile 2>&1 | tee "$RUNNER_TEMP/a135-map-mobile.txt"
+          grep -Fq 'S16_ACTUAL_MAP_NAV_INPUT_STATE_PASS {"assertions":16' "$RUNNER_TEMP/a135-map-desktop.txt"
+          grep -Fq 'S16_ACTUAL_MAP_NAV_INPUT_STATE_PASS {"assertions":36' "$RUNNER_TEMP/a135-map-mobile.txt"
+          timeout 120 "$godot" --headless --path "$fixture" --script res://test_estate_live_aerial_map_a97.gd 2>&1 | tee "$RUNNER_TEMP/a135-map-projection.txt"
+          grep -Fq 'A97_LIVE_MAP_PROJECTION_HEADLESS_PASS' "$RUNNER_TEMP/a135-map-projection.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a135-map-desktop.txt" "$RUNNER_TEMP/a135-map-mobile.txt" "$RUNNER_TEMP/a135-map-projection.txt"; then false; fi
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          checkpoint
+          # Actual source atlas CPU decode regression against BC3, ETC2 and
+          # the imported lean Texture2D, with source GPU bytes unchanged.
+          begin_gate crop_atlas_qa_copy
+          cp native/test_crop_atlas_cpu_s2.gd "$stage/"
+          checkpoint
+          strict "$RUNNER_TEMP/a112-crop-atlas-cpu.txt" 'CROP_ATLAS_CPU_ACTUAL_COMPRESSED_PASS' --script res://test_crop_atlas_cpu_s2.gd --quit-after 3000 -- --require-imported-compressed
+          rm -f "$stage/test_crop_atlas_cpu_s2.gd" "$stage/test_crop_atlas_cpu_s2.gd.uid"
+          # Bare startup verifies actual project.godot menu. New/Continue tests
+          # below use actual world QA wrapper, not a claim about physical Android.
+          begin_gate weather_audio_qa_copy
+          cp native/test_weather_audio_lifecycle.gd "$stage/"
+          checkpoint
+          strict "$RUNNER_TEMP/a112-weather-default.txt" 'WEATHER_AUDIO_LIFECYCLE_PASS explicit=false' --script res://test_weather_audio_lifecycle.gd --quit-after 3000
+          strict "$RUNNER_TEMP/a112-weather-explicit.txt" 'WEATHER_AUDIO_LIFECYCLE_PASS explicit=true' --script res://test_weather_audio_lifecycle.gd --quit-after 3000 -- --headless-weather-audio-qa
+          rm -f "$stage/test_weather_audio_lifecycle.gd" "$stage/test_weather_audio_lifecycle.gd.uid"
+          begin_gate world_sfx_qa_copy
+          cp native/test_world_sfx_lifecycle.gd "$stage/"
+          strict "$RUNNER_TEMP/a113-world-sfx-default.txt" 'WORLD_SFX_LIFECYCLE_PASS active=false' --script res://test_world_sfx_lifecycle.gd --quit-after 3000 -- --ordinary-qa
+          strict "$RUNNER_TEMP/a113-world-sfx-explicit.txt" 'WORLD_SFX_LIFECYCLE_PASS active=true' --script res://test_world_sfx_lifecycle.gd --quit-after 3000 -- --headless-world-sfx-qa
+          strict "$RUNNER_TEMP/a113-world-sfx-borrowed.txt" 'WORLD_SFX_LIFECYCLE_PASS active=true cycles=3 bus_restored=true borrowed=true' --script res://test_world_sfx_lifecycle.gd --quit-after 3000 -- --headless-world-sfx-qa --borrowed-world-sfx-bus
+          rm -f "$stage/test_world_sfx_lifecycle.gd" "$stage/test_world_sfx_lifecycle.gd.uid"
+          begin_gate startup
+          gate_log="$RUNNER_TEMP/a112-startup.txt"
+          timeout 120 "$godot" --headless --path "$stage" --quit-after 120 -- --verify-default-startup 2>&1 | tee "$gate_log"
+          grep -Fq 'A55_DEFAULT_PROJECT_MENU_REAL res://menu_integrated_a115_life_s7d_review.tscn' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a112-startup.txt"; then false; fi
+          checkpoint
+      - name: A112 actual A105, A106 and A112 New Continue regression
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          diag="$RUNNER_TEMP/a112-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A112 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          stage="$RUNNER_TEMP/a135-native"
           godot=Godot_v4.8-stable_linux.x86_64
           strict() {
-            local name="$1" marker="$2";shift 2
-            export XDG_DATA_HOME="$RUNNER_TEMP/a130-$name-data"
-            export XDG_CONFIG_HOME="$RUNNER_TEMP/a130-$name-config"
-            timeout 600 "$godot" --headless --path "$stage" --resolution 1280x576 --fixed-fps 60 --max-fps 60 "$@" 2>&1 | tee "$out/$name.log"
-            grep -Fq "$marker" "$out/$name.log"
-            if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$out/$name.log";then false;fi
+            local log="$1" marker="$2"; shift 2
+            begin_gate "$(basename "$log" .txt)"
+            gate_log="$log"
+            timeout 480 "$godot" --headless --verbose --path "$stage" "$@" 2>&1 | tee "$log"
+            grep -Fq "$marker" "$log"
+            if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$log"; then return 1; fi
+            checkpoint
           }
-          strict resources 'A125_LEAN_RESOURCES_OK 1119' --script res://lean_check_a125.gd --quit-after 8000
-          strict default 'A55_DEFAULT_ACTUAL_MENU_FACADE_PASS' --quit-after 24000 -- --verify-default-startup --a55-default-facade-qa
-          grep -Fq 'A125R2_DEFAULT_HEADLESS_NEW_CONTINUE_PASS' "$out/default.log"
-          test "$(grep -Fc 'A128_ACTUAL_DEFAULT_ROAD_GATE true' "$out/default.log")" -eq 2
-          # New/Continue shared profile is necessary for this legacy route pair.
-          export XDG_DATA_HOME="$RUNNER_TEMP/a130-a112-data"
-          export XDG_CONFIG_HOME="$RUNNER_TEMP/a130-a112-config"
-          timeout 600 "$godot" --headless --path "$stage" --resolution 1280x576 --fixed-fps 60 --max-fps 60 res://estate_integrated_a112_lunar_candidate_qa.tscn --quit-after 24000 -- --a112-combined-qa 2>&1 | tee "$out/a112-new.log"
-          grep -Fq 'A112_COMBINED_ACTUAL_NEW_PASS' "$out/a112-new.log"
-          timeout 600 "$godot" --headless --path "$stage" --resolution 1280x576 --fixed-fps 60 --max-fps 60 res://estate_integrated_a112_lunar_candidate_qa.tscn --quit-after 24000 -- --a112-combined-qa --a112-resume-qa 2>&1 | tee "$out/a112-continue.log"
-          grep -Fq 'A112_COMBINED_ACTUAL_CONTINUE_PASS' "$out/a112-continue.log"
-          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$out/a112-new.log" "$out/a112-continue.log";then false;fi
-      - name: Actual joint Farm Life menu New Continue
+          begin_gate qa_source_copy
+          cp native/estate_integrated_r4_a105_qa.gd native/estate_integrated_r4_a105_qa.tscn native/estate_integrated_r4_s6_a106_qa.gd native/estate_integrated_r4_s6_a106_qa.tscn native/estate_integrated_a112_lunar_candidate_qa.gd native/estate_integrated_a112_lunar_candidate_qa.tscn native/test_a112_production_menu_continue.gd "$stage/"
+          checkpoint
+          begin_gate qa_import
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          # A105 regression verifies real shared meal/needs route and restores its
+          # isolated save before the separate A112 S6 utility/world regression.
+          export XDG_DATA_HOME="$RUNNER_TEMP/a112-a105-qa-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a112-a105-qa-config"
+          strict "$RUNNER_TEMP/a112-a105-regression-new.txt" 'A105_ACTUAL_COMBINED_FUNCTIONAL_PASS' --fixed-fps 60 res://estate_integrated_r4_a105_qa.tscn --quit-after 24000 -- --a105-combined-qa
+          strict "$RUNNER_TEMP/a112-a105-regression-resume.txt" 'A105_ACTUAL_COMBINED_CONTINUE_PASS' --fixed-fps 60 res://estate_integrated_r4_a105_qa.tscn --quit-after 24000 -- --a105-combined-qa --a105-resume-qa
+          export XDG_DATA_HOME="$RUNNER_TEMP/a112-qa-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a112-qa-config"
+          strict "$RUNNER_TEMP/a112-a106-regression-new.txt" 'A106_S6_ACTUAL_NEW_PASS' --fixed-fps 60 res://estate_integrated_r4_s6_a106_qa.tscn --quit-after 24000 -- --a106-s6-qa
+          strict "$RUNNER_TEMP/a112-a106-regression-resume.txt" 'A106_S6_ACTUAL_CONTINUE_PASS' --fixed-fps 60 res://estate_integrated_r4_s6_a106_qa.tscn --quit-after 24000 -- --a106-s6-qa --a106-s6-resume-qa
+          export XDG_DATA_HOME="$RUNNER_TEMP/a112-combined-qa-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a112-combined-qa-config"
+          strict "$RUNNER_TEMP/a112-lean-new.txt" 'A112_COMBINED_ACTUAL_NEW_PASS' --fixed-fps 60 res://estate_integrated_a112_lunar_candidate_qa.tscn --quit-after 24000 -- --a112-combined-qa
+          strict "$RUNNER_TEMP/a112-lean-resume.txt" 'A112_COMBINED_ACTUAL_CONTINUE_PASS' --fixed-fps 60 res://estate_integrated_a112_lunar_candidate_qa.tscn --quit-after 24000 -- --a112-combined-qa --a112-resume-qa
+          strict "$RUNNER_TEMP/a112-production-menu.txt" 'A112_PRODUCTION_MENU_CONTINUE_PASS' --fixed-fps 60 --script res://test_a112_production_menu_continue.gd --quit-after 24000 -- --a112-isolated-menu-qa
+          rm -f "$stage/estate_integrated_a112_lunar_candidate_qa.gd" "$stage/estate_integrated_a112_lunar_candidate_qa.gd.uid" "$stage/estate_integrated_a112_lunar_candidate_qa.tscn" "$stage/test_a112_production_menu_continue.gd" "$stage/test_a112_production_menu_continue.gd.uid"
+          begin_gate a113r2_qa_source_copy
+          cp native/estate_integrated_a113_resource_candidate_qa.gd native/estate_integrated_a113_resource_candidate_qa.tscn native/estate_integrated_a113_r2_garden_candidate_qa.gd native/estate_integrated_a113_r2_garden_candidate_qa.tscn native/test_a113r2_production_menu_continue.gd "$stage/"
+          # Resource QA inherits the actual A112 route, so preserve/copy that base.
+          cp native/estate_integrated_a112_lunar_candidate_qa.gd "$stage/"
+          checkpoint
+          begin_gate a113r2_qa_import
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          export XDG_DATA_HOME="$RUNNER_TEMP/a113-resource-qa-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a113-resource-qa-config"
+          strict "$RUNNER_TEMP/a113-resource-new.txt" 'A113_ACTUAL_INHERITED_ROUTE_RESOURCE_GATE' --fixed-fps 60 res://estate_integrated_a113_resource_candidate_qa.tscn --quit-after 24000 -- --a113-route-qa
+          export XDG_DATA_HOME="$RUNNER_TEMP/a113r2-combined-qa-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a113r2-combined-qa-config"
+          strict "$RUNNER_TEMP/a113r2-new.txt" 'A113R2_COMBINED_RUNTIME_DONE native=false accepted=0 resume=false' --fixed-fps 60 res://estate_integrated_a113_r2_garden_candidate_qa.tscn --quit-after 24000 -- --a113r2-combined-qa
+          strict "$RUNNER_TEMP/a113r2-resume.txt" 'A113R2_COMBINED_RUNTIME_DONE native=false accepted=0 resume=true' --fixed-fps 60 res://estate_integrated_a113_r2_garden_candidate_qa.tscn --quit-after 24000 -- --a113r2-combined-qa --a113r2-resume-qa
+          strict "$RUNNER_TEMP/a113r2-production-menu.txt" 'A113R2_PRODUCTION_MENU_CONTINUE_PASS' --fixed-fps 60 --script res://test_a113r2_production_menu_continue.gd --quit-after 24000 -- --a113r2-isolated-menu-qa
+          rm -f "$stage/estate_integrated_a113_resource_candidate_qa.gd" "$stage/estate_integrated_a113_resource_candidate_qa.gd.uid" "$stage/estate_integrated_a113_resource_candidate_qa.tscn" "$stage/estate_integrated_a113_r2_garden_candidate_qa.gd" "$stage/estate_integrated_a113_r2_garden_candidate_qa.gd.uid" "$stage/estate_integrated_a113_r2_garden_candidate_qa.tscn" "$stage/test_a113r2_production_menu_continue.gd" "$stage/test_a113r2_production_menu_continue.gd.uid" "$stage/estate_integrated_a112_lunar_candidate_qa.gd" "$stage/estate_integrated_a112_lunar_candidate_qa.gd.uid"
+          begin_gate a115life_menu_qa_copy
+          cp native/estate_integrated_a115_life_s7d_menu_qa.gd native/estate_integrated_a115_life_s7d_menu_qa.tscn "$stage/"
+          checkpoint
+          begin_gate a115life_menu_qa_import
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          export XDG_DATA_HOME="$RUNNER_TEMP/a115life-menu-qa-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a115life-menu-qa-config"
+          strict "$RUNNER_TEMP/a115life-menu.txt" 'A115_LIFE_S7D_ACTUAL_MENU_NEW_CONTINUE_PASS' --fixed-fps 60 res://estate_integrated_a115_life_s7d_menu_qa.tscn --quit-after 6000 -- --a115-life-s7d-menu-qa
+          rm -f "$stage/estate_integrated_a115_life_s7d_menu_qa.gd" "$stage/estate_integrated_a115_life_s7d_menu_qa.gd.uid" "$stage/estate_integrated_a115_life_s7d_menu_qa.tscn"
+          # Execute actual configured default, never an explicit menu or world scene.
+          begin_gate a55_default_route_qa_copy
+          cp native/a55_default_facade_qa.gd "$stage/"
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          export XDG_DATA_HOME="$RUNNER_TEMP/a55-default-route-qa-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a55-default-route-qa-config"
+          strict "$RUNNER_TEMP/a55-default-route.txt" 'A55_DEFAULT_ACTUAL_MENU_FACADE_PASS' --fixed-fps 60 --quit-after 24000 -- --verify-default-startup --a55-default-facade-qa
+          grep -Fq 'A125_ACTUAL_MENU_SYSTEM_BACK_PASS' "$RUNNER_TEMP/a55-default-route.txt"
+          grep -Fq 'A125R2_DEFAULT_HEADLESS_NEW_CONTINUE_PASS' "$RUNNER_TEMP/a55-default-route.txt"
+          test "$(grep -Fc 'A128_ACTUAL_DEFAULT_ROAD_GATE true' "$RUNNER_TEMP/a55-default-route.txt")" -eq 2
+          rm -f "$stage/a55_default_facade_qa.gd" "$stage/a55_default_facade_qa.gd.uid"
+          begin_gate a124_actual_input_back_copy
+          cp native/estate_integrated_a122_input_back_menu_qa.gd native/estate_integrated_a122_input_back_menu_qa.tscn "$stage/"
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          export XDG_DATA_HOME="$RUNNER_TEMP/a124-input-back-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a124-input-back-config"
+          strict "$RUNNER_TEMP/a124-input-back.txt" 'A122_INPUT_BACK_ACTUAL_MENU_NEW_CONTINUE_PASS' --fixed-fps 60 res://estate_integrated_a122_input_back_menu_qa.tscn --quit-after 24000 -- --a122-input-back-menu-qa
+          grep -Fq 'A124_MASK_ONLY_RUNTIME_GATE' "$RUNNER_TEMP/a124-input-back.txt"
+          rm -f "$stage/estate_integrated_a122_input_back_menu_qa.gd" "$stage/estate_integrated_a122_input_back_menu_qa.gd.uid" "$stage/estate_integrated_a122_input_back_menu_qa.tscn"
+          begin_gate a124_vehicle_lazy_copy
+          cp native/qa_vehicle_lazy_a51.gd native/qa_vehicle_lazy_a51.tscn native/vehicle_lod_a51_baseline.gd "$stage/"
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          export XDG_DATA_HOME="$RUNNER_TEMP/a124-vehicle-lazy-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a124-vehicle-lazy-config"
+          strict "$RUNNER_TEMP/a124-vehicle-lazy.txt" 'RESULT failures=0' --fixed-fps 60 --max-fps 60 res://qa_vehicle_lazy_a51.tscn --quit-after 24000
+          rm -f "$stage/qa_vehicle_lazy_a51.gd" "$stage/qa_vehicle_lazy_a51.gd.uid" "$stage/qa_vehicle_lazy_a51.tscn" "$stage/vehicle_lod_a51_baseline.gd" "$stage/vehicle_lod_a51_baseline.gd.uid"
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          rm -f "$stage/estate_integrated_r4_a105_qa.gd" "$stage/estate_integrated_r4_a105_qa.gd.uid" "$stage/estate_integrated_r4_a105_qa.tscn" "$stage/estate_integrated_r4_s6_a106_qa.gd" "$stage/estate_integrated_r4_s6_a106_qa.gd.uid" "$stage/estate_integrated_r4_s6_a106_qa.tscn"
+      - name: A112 Windows export and build provenance
         shell: bash
         run: |
           set -Eeuo pipefail
-          stage="$RUNNER_TEMP/a125-native-joint";out="$RUNNER_TEMP/a130-proof"
-          export XDG_DATA_HOME="$RUNNER_TEMP/a130-joint-data"
-          export XDG_CONFIG_HOME="$RUNNER_TEMP/a130-joint-config"
-          timeout 600 Godot_v4.8-stable_linux.x86_64 --headless --path "$stage" --resolution 1280x576 --fixed-fps 60 --max-fps 60 res://estate_integrated_a124_farm_life_menu_qa.tscn --quit-after 48000 -- --a124-farm-life-menu-qa 2>&1 | tee "$out/joint.log"
-          grep -Fq 'A124_FARM_LIFE_ACTUAL_MENU_NEW_CONTINUE_PASS' "$out/joint.log"
-          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$out/joint.log";then false;fi
-          cp -a "$RUNNER_TEMP/qa/quality/M6/a124-farm-life-review" "$out/joint-proof"
-      - name: Actual S14 field kitchen cooking save Continue and sale
-        shell: bash
-        run: |
-          set -Eeuo pipefail
-          stage="$RUNNER_TEMP/a125-native-joint";out="$RUNNER_TEMP/a130-proof"
-          export XDG_DATA_HOME="$RUNNER_TEMP/a130-s14-data"
-          export XDG_CONFIG_HOME="$RUNNER_TEMP/a130-s14-config"
-          timeout 750 Godot_v4.8-stable_linux.x86_64 --headless --path "$stage" --resolution 1280x576 --fixed-fps 60 --max-fps 60 res://estate_integrated_a124_farm_life_s14_route_qa.tscn --quit-after 60000 -- --a124-farm-life-s14-route-qa 2>&1 | tee "$out/s14.log"
-          grep -Fq 'A124_S14_ACTUAL_FARM_KITCHEN_MENU_NEW_CONTINUE_SALE_PASS' "$out/s14.log"
-          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$out/s14.log";then false;fi
-      - name: Preserve actual isolated final save diagnostic
+          diag="$RUNNER_TEMP/a112-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A112 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          stage="$RUNNER_TEMP/a135-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          begin_gate provenance_and_evidence
+          mkdir -p candidate-build/windows candidate-build/android
+          # Evidence and exact provenance shared by Windows/Android artifacts.
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          p=pathlib.Path("tools/a135-lean-resource-manifest.json")
+          m=json.loads(p.read_text())
+          source_bytes=sum((pathlib.Path("native")/x).stat().st_size for x in set(sum((m[k] for k in ("assets","scripts","shaders","data","scenes")),[])+["project.godot","export_presets.cfg"]))
+          stage=pathlib.Path(os.environ["RUNNER_TEMP"])/"a135-native"
+          runtime_path=stage/"a135-runtime-manifest.json"
+          runtime=json.loads(runtime_path.read_text())
+          assert len(m["assets"])==1081 and len(runtime["assets"])==777
+          staged_bytes=sum((stage/x).stat().st_size for x in set(sum((runtime[k] for k in ("assets","scripts","shaders","data","scenes")),[])+["project.godot","export_presets.cfg"]))
+          stamp={"original_source_resource_count":len(m["assets"]),"staged_runtime_resource_count":len(runtime["assets"]),"staged_runtime_manifest_sha256":hashlib.sha256(runtime_path.read_bytes()).hexdigest(),"staged_runtime_source_payload_bytes":staged_bytes,"git_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),"manifest_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"godot":"4.8-stable","godot_archive_sha256":"df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893","export_templates_sha256":"b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78","resource_count":len(m["assets"]),"source_bytes":source_bytes,"house_texture_policy":"A103 exact approved mandatory; A98 generic elsewhere","actual_lean_mip_parity_11":True,"actual_lean_crop_atlas_cpu_bc3_etc2":True,"weather_audio_default_and_explicit_headless_ownership":True,"world_sfx_default_explicit_borrowed_headless_ownership":True,"native_audio_pcm_verified":False,"visual_release_approved":False,"physical_android_tested":False,"actual_lean_a105_regression_new_continue_headless":True,"actual_lean_a106_s6_new_continue_headless":True,"actual_lean_a112_combined_new_continue_headless":True,"actual_a112_production_menu_continue":True,"actual_a113_resource_new":True,"actual_a113r2_combined_new_continue_headless":True,"actual_a113r2_production_menu_continue":True,"actual_a115life_production_menu_new_save_continue":True,"actual_default_menu_a55_materials_new_continue":True,"a124_actual_input_back_new_continue":True,"a124_actual_vehicle_lazy_isolated_source":True,"a124_actual_input_fixture":True,"a122_headless_default_binding_skip_verified":True,"a122_actual_native_matched_views_source_proof":True,"a121r2_actual_native_sky_source_proof":True,"lunar_exact_import_policy":True,"a125_actual_raw_lawn_data":True,"a125_default_new_continue_headless":True,"a125_linux_world_ready_exact_binding_verified_prior_run":True,"a125_linux_graphical_capture_completed":False,"a131_actual_graphical_optional_pending":True,"a125_menu_back_actual_default":True,"a128_default_canonical_road_bake_headless":True,"a127_actual_full_lean_stage_model_payload_parity":True,"a127_original_repo_vehicle_source_unchanged":True,"a128_actual_full_lean_stage_crop_payload_parity":True,"a128_original_repo_crop_source_unchanged":True,"a131_exact_original_ARM_height_base_pixels":True,"a133_exact_avatar_arm_stage_parity":True,"a135_map_navigation_input_state":True,"a135_actual_native_map_pending":True}
+          for kind in ("windows","android"):
+              (pathlib.Path("candidate-build")/kind/"BUILD-PROVENANCE.json").write_text(json.dumps(stamp,indent=2)+"\n")
+          PY
+          for f in a112-assets.txt a112-startup.txt a112-a106-regression-new.txt a112-a106-regression-resume.txt a112-lean-new.txt a112-lean-resume.txt a112-production-menu.txt a112-a105-regression-new.txt a112-a105-regression-resume.txt a112-mip-parity.txt a112-mip-strict.txt a112-crop-atlas-cpu.txt a112-weather-default.txt a112-weather-explicit.txt a113-world-sfx-default.txt a113-world-sfx-explicit.txt a113-world-sfx-borrowed.txt a113-resource-new.txt a113r2-new.txt a113r2-resume.txt a113r2-production-menu.txt a115life-menu.txt a55-default-route.txt a124-input-back.txt a124-vehicle-lazy.txt a124-input-fixture.txt a124-back-fixture.txt a125-raw-lawn.txt a127-stage-runtime.txt a127-stage-proof.json a127-full-stage-parity.json a128-stage-runtime.txt a128-stage-proof.json a128-full-stage-parity.json a131-arm-height.txt a133-stage-runtime.txt a133-stage-proof.json a133-full-stage-parity.json a135-map-desktop.txt a135-map-mobile.txt a135-map-projection.txt; do
+            cp "$RUNNER_TEMP/$f" candidate-build/windows/
+            cp "$RUNNER_TEMP/$f" candidate-build/android/
+          done
+          checkpoint
+          begin_gate windows_export
+          "$godot" --headless --path "$stage" --export-debug Windows "$PWD/candidate-build/windows/ElyFarm-Estate-A135-Navigation-Texture.exe" 2>&1 | tee "$gate_log"
+          test -s candidate-build/windows/ElyFarm-Estate-A135-Navigation-Texture.exe
+          checkpoint
+          sha256sum candidate-build/windows/ElyFarm-Estate-A135-Navigation-Texture.exe > candidate-build/windows/SHA256SUMS.txt
+          du -h candidate-build/windows/ElyFarm-Estate-A135-Navigation-Texture.exe
+          python tools/a125-package-census.py --stage "$stage" --manifest "$stage/a135-runtime-manifest.json" --windows candidate-build/windows/ElyFarm-Estate-A135-Navigation-Texture.exe --output candidate-build/windows/PACKAGE-CENSUS.json --require-raw
+          python tools/a133-package-texture-attestation.py --stage "$stage" --vehicle tools/a127_vehicle_texture_dedup/final-proof.json --crop tools/a128_crop_texture_dedup/final-proof.json --avatar tools/a133_avatar_texture_dedup/final-proof.json --windows candidate-build/windows/ElyFarm-Estate-A135-Navigation-Texture.exe --output candidate-build/windows/TEXTURE-PACKAGE-ATTESTATION.json
+          python tools/a131-package-arm-attestation.py --stage "$stage" --windows candidate-build/windows/ElyFarm-Estate-A135-Navigation-Texture.exe --output candidate-build/windows/ARM-PACKAGE-ATTESTATION.json
+          cp candidate-build/windows/PACKAGE-CENSUS.json candidate-build/android/WINDOWS-STAGE-CENSUS.json
+      - name: Preserve concise A112 failing gate evidence
         if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-A135-Navigation-Texture-Gate-Diagnostics
+          path: |
+            ${{ runner.temp }}/a112-failure-diagnostics/checkpoints.txt
+            ${{ runner.temp }}/a112-failure-diagnostics/failure.txt
+          if-no-files-found: ignore
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-Estate-A135-Navigation-Texture-Windows-test
+          path: candidate-build/windows/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Prepare Android SDK and debug signing
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdk="$ANDROID_HOME"
+          test -d "$sdk"
+          sdkmanager_bin="$(command -v sdkmanager || true)"
+          if [ -z "$sdkmanager_bin" ]; then
+            sdkmanager_bin="$(find "$sdk/cmdline-tools" -type f -name sdkmanager -print 2>/dev/null | sort -V | tail -1 || true)"
+          fi
+          if [ -x "$sdk/build-tools/36.1.0/apksigner" ] && [ -d "$sdk/platforms/android-36" ]; then
+            echo "Required Android SDK already installed."
+          else
+            test -n "$sdkmanager_bin" && test -x "$sdkmanager_bin"
+            "$sdkmanager_bin" --install "platform-tools" "build-tools;36.1.0" "platforms;android-36" </dev/null
+          fi
+          mkdir -p "$HOME/.config/godot"
+          cat > "$HOME/.config/godot/editor_settings-4.8.tres" <<EOF
+          [gd_resource type="EditorSettings" format=3]
+          [resource]
+          export/android/java_sdk_path = "$JAVA_HOME"
+          export/android/android_sdk_path = "$sdk"
+          EOF
+          keytool -genkeypair -keystore "$RUNNER_TEMP/elyfarm-test.keystore" -storepass android -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 30 -dname "CN=Ely Farm Debug, O=Local Test"
+          echo "GODOT_ANDROID_KEYSTORE_DEBUG_PATH=$RUNNER_TEMP/elyfarm-test.keystore" >> "$GITHUB_ENV"
+          echo "GODOT_ANDROID_KEYSTORE_DEBUG_USER=androiddebugkey" >> "$GITHUB_ENV"
+          echo "GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD=android" >> "$GITHUB_ENV"
+      - name: Export and verify lean standalone Android APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          Godot_v4.8-stable_linux.x86_64 --headless --path "$RUNNER_TEMP/a135-native" --export-debug Android "$PWD/candidate-build/android/ElyFarm-Estate-A135-Navigation-Texture.apk"
+          test -s candidate-build/android/ElyFarm-Estate-A135-Navigation-Texture.apk
+          "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --verbose candidate-build/android/ElyFarm-Estate-A135-Navigation-Texture.apk
+          "$ANDROID_HOME/build-tools/36.1.0/aapt" dump badging candidate-build/android/ElyFarm-Estate-A135-Navigation-Texture.apk | tee "$RUNNER_TEMP/a112-package.txt"
+          grep -q "package: name='id.elyfarm.estate.a135'" "$RUNNER_TEMP/a112-package.txt"
+          unzip -l candidate-build/android/ElyFarm-Estate-A135-Navigation-Texture.apk | grep 'lib/arm64-v8a/libgodot_android.so'
+          sha256sum candidate-build/android/ElyFarm-Estate-A135-Navigation-Texture.apk > candidate-build/android/SHA256SUMS.txt
+          du -h candidate-build/android/ElyFarm-Estate-A135-Navigation-Texture.apk
+          python tools/a125-package-census.py --android candidate-build/android/ElyFarm-Estate-A135-Navigation-Texture.apk --output candidate-build/android/PACKAGE-CENSUS.json --require-raw
+          python tools/a133-package-texture-attestation.py --stage "$RUNNER_TEMP/a135-native" --vehicle tools/a127_vehicle_texture_dedup/final-proof.json --crop tools/a128_crop_texture_dedup/final-proof.json --avatar tools/a133_avatar_texture_dedup/final-proof.json --android candidate-build/android/ElyFarm-Estate-A135-Navigation-Texture.apk --output candidate-build/android/TEXTURE-PACKAGE-ATTESTATION.json
+          python tools/a131-package-arm-attestation.py --stage "$RUNNER_TEMP/a135-native" --android candidate-build/android/ElyFarm-Estate-A135-Navigation-Texture.apk --output candidate-build/android/ARM-PACKAGE-ATTESTATION.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-Estate-A135-Navigation-Texture-Android-test
+          path: candidate-build/android/
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Optional actual rendered aerial map after exports
+        continue-on-error: true
         shell: bash
         run: |
           set -Eeuo pipefail
-          out="$RUNNER_TEMP/a130-proof";mkdir -p "$out"
-          if [ -d "$RUNNER_TEMP/a130-s14-data" ]; then
-            save=$(find "$RUNNER_TEMP/a130-s14-data" -type f -name elyfarm-a124-farm-life-review-save.json -print -quit)
-            if [ -n "$save" ]; then cp "$save" "$out/s14-isolated-save.json"; fi
-          fi
+          stage="$RUNNER_TEMP/a135-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          out="$RUNNER_TEMP/a135-optional-map"
+          mkdir -p "$out"
+          trap 'rc=$?; printf "exit=%s\n" "$rc" > "$out/EXIT.txt"; exit "$rc"' EXIT
+          fixture=qa/source-fixtures/a135-map-native
+          mkdir -p "$out"
+          python - "$stage" "$fixture" <<'PY2'
+          import pathlib,json,hashlib,sys,shutil
+          stage,fixture=map(pathlib.Path,sys.argv[1:])
+          m=json.loads((fixture/"manifest.json").read_text())
+          for r in m["source_changes"]:
+              f=stage/r["path"].removeprefix("native/")
+              if r["base_sha256"] is not None:
+                  assert hashlib.sha256(f.read_bytes()).hexdigest()==r["target_sha256"]
+              else:
+                  assert not f.exists()
+                  src=fixture/f.name
+                  assert hashlib.sha256(src.read_bytes()).hexdigest()==r["target_sha256"]
+                  shutil.copy2(src,f)
+          PY2
+          export XDG_DATA_HOME="$RUNNER_TEMP/a135-native-map-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a135-native-map-config"
+          "$godot" --headless --path "$stage" --editor --import --quit
+          LIBGL_ALWAYS_SOFTWARE=1 timeout 600 xvfb-run -a -s '-screen 0 1280x720x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 960x525 --max-fps 30 --quit-after 18000 res://estate_a125_live_map_s16_native_qa.tscn -- --s16-actual-native-map-qa 2>&1 | tee "$out/native.log"
+          grep -Fq 'A125_S16_ACTUAL_NATIVE_WORLD_MAP_NAVIGATION_PASS 6' "$out/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/native.log"; then false; fi
+          cp -a "$RUNNER_TEMP/qa/quality/M6/a125-map-s16" "$out/"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ElyFarm-A130R4-Actual-Isolated-Farm-Life-Proof
+          name: ElyFarm-A135-Optional-Actual-Aerial-Map
           path: |
-            ${{ runner.temp }}/a130-proof/
-            ${{ runner.temp }}/qa/quality/M6/a124-farm-life-review/
-            ${{ runner.temp }}/qa/quality/M6/a124-s14-maize-route/
-          if-no-files-found: ignore
+            ${{ runner.temp }}/a135-optional-map/
+            ${{ runner.temp }}/qa/quality/M6/a125-map-s16/
           retention-days: 7
+          if-no-files-found: ignore

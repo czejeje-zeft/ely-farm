@@ -1,0 +1,13 @@
+{
+  "actual_lean_stage_stable_avatar_asset_parity": true,
+  "model_count": 3,
+  "unique_texture_resources": 10,
+  "texture_slot_uses": 25,
+  "actual_model_rig_skin_morph_animation_material_data_hash_exact": true,
+  "both_platform_compressed_payloads_and_import_params_exact": true,
+  "compressed_bytes": {
+    "s3tc": 15379808,
+    "etc2": 15379808
+  },
+  "physical_android": false
+}

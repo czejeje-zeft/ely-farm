@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="A124 S8 Tool Modal QA"
+config/quit_on_go_back=false
+[autoload]
+GameState="*res://game_state.gd"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=576
+[rendering]
+renderer/rendering_method="gl_compatibility"

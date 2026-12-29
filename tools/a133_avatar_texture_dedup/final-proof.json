@@ -1,0 +1,734 @@
+{
+  "source_ref": "169a7e07019f2db555a4e62c5a0580a031c73551",
+  "source_exact_git_blobs": [
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-detail.glb",
+      "git_blob": "2878c1552d4a98c9d637b891f4472e4bf23f276a",
+      "sha256": "52de65b9ae4c3641f825710415dd01540a000ec3ce8dca0bb61dfe6913abe71f"
+    },
+    {
+      "path": "native/assets/avatar-a94-stable/farmer-a28-blink-eco.glb",
+      "git_blob": "35a08fd9359fb01b723fa8ce18ec00df8928ed83",
+      "sha256": "e4107ddc1007e70011abd678a52d0ec542f3e8dc602d56f60eb85694660c9349"
+    },
+    {
+      "path": "native/assets/grip-a79/farmer-a79-can-arm.glb",
+      "git_blob": "ccabcf67a74de0c1bed03633b799a26205752d4b",
+      "sha256": "ee5003d9d69aba9f8075c138985e42713da3cb5f771dcfab23c8391863f4dbb9"
+    }
+  ],
+  "nonimage_buffer_views_exact": 650,
+  "actual_native_lossless_and_exported_lean_runtime": {
+    "lossless": {
+      "actual_texture_resources": [
+        25,
+        10
+      ],
+      "texture_slots": 25,
+      "all_actual_geometry_skin_skeleton_rest_pose_morph_animation_material_mips_equal_except_texture_path": true,
+      "model_receipts": [
+        {
+          "model": "res://assets/avatar-a94-stable/farmer-a28-blink-detail.glb",
+          "actual_nodes": 5,
+          "actual_texture_slots": 10,
+          "normalized_exact_payload_sha256": "622265d9874ce41e9666c1773fc06df5d8bc7ac148eb6360120f57b404abcf0e"
+        },
+        {
+          "model": "res://assets/avatar-a94-stable/farmer-a28-blink-eco.glb",
+          "actual_nodes": 5,
+          "actual_texture_slots": 10,
+          "normalized_exact_payload_sha256": "56550e56075a849689583a6039976ed66c456513efa33b0e64ebc7dfc20754f1"
+        },
+        {
+          "model": "res://assets/grip-a79/farmer-a79-can-arm.glb",
+          "actual_nodes": 2,
+          "actual_texture_slots": 5,
+          "normalized_exact_payload_sha256": "760926155c0381c1a58af2cfaa68e35061360a5c0429b772ee41a700a48a8989"
+        }
+      ],
+      "native_proofs_sha256": [
+        "241eaa3a92854a9a62e6e2e55f5b6c21fe8e27e8006b3ba82f0274c3cae57193",
+        "f30bf5bc9d9a7744cc1c200ded5f4b6e0dacfa291f3b04961ba23b9bc30a6446"
+      ]
+    },
+    "lean": {
+      "actual_texture_resources": [
+        25,
+        10
+      ],
+      "texture_slots": 25,
+      "all_actual_geometry_skin_skeleton_rest_pose_morph_animation_material_mips_equal_except_texture_path": true,
+      "model_receipts": [
+        {
+          "model": "res://assets/avatar-a94-stable/farmer-a28-blink-detail.glb",
+          "actual_nodes": 5,
+          "actual_texture_slots": 10,
+          "normalized_exact_payload_sha256": "2ef994a9e941be8731e9b5fb832579ebb7cfa9dfe43fb81d1b001b9225600150"
+        },
+        {
+          "model": "res://assets/avatar-a94-stable/farmer-a28-blink-eco.glb",
+          "actual_nodes": 5,
+          "actual_texture_slots": 10,
+          "normalized_exact_payload_sha256": "0fe009e7e320134d0c82f00f6cb03cb4221d4e8a48d4b36d43a12931ac299b3e"
+        },
+        {
+          "model": "res://assets/grip-a79/farmer-a79-can-arm.glb",
+          "actual_nodes": 2,
+          "actual_texture_slots": 5,
+          "normalized_exact_payload_sha256": "13cb460532b60f1c17c816a5deb2b1200b65afeb6d579c960af2342b235e8e59"
+        }
+      ],
+      "native_proofs_sha256": [
+        "d966a6c554206ba8ae759089d80c847c38683bbc518f450263efea1f1e785d83",
+        "9e5285e7c9e960c9784aa74a46e616d8321d0106ca54d48b1e64a60761444890"
+      ]
+    }
+  },
+  "actual_both_platform_ctex_receipts": [
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-detail_young_lightskinned_male_diffuse3.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/color-fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112-bfe4b4d2122e.jpg",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 2796268,
+          "sha256": "ed1d5e65ae07e975d169564d47519f563034ab96a3f7c2d50ec107889ac5b01f"
+        },
+        "etc2": {
+          "bytes": 2796268,
+          "sha256": "49e59de4b1436c24a3f849cc9f240784c802bb5a7b9aa4a452dabdaece62719b"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-detail_skin-detail-normal.png",
+      "canonical": "assets/avatar-texture-canonical-a133/normal-21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c-bfe4b4d2122e.png",
+      "role": "normal",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "0348dcf09d7cb20f9fd80c66f2589d3faae562d05c7a148cbec48d44e3971422"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "a86a70cfb1422c2e417293df46c649b052412cfba02cb05f1be47ed244346602"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-detail_male_worksuit01_diffuse.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/color-4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4-bfe4b4d2122e.jpg",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 2796268,
+          "sha256": "bf60a5a10361999981006ec42f18f12e942af2be45343e1953ddd386390027a9"
+        },
+        "etc2": {
+          "bytes": 2796268,
+          "sha256": "da1f37d02560b439ab34c68af727dcb852891366ab0b5d1b69959549dc663fb5"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-detail_male_worksuit01_normal.png",
+      "canonical": "assets/avatar-texture-canonical-a133/normal-32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e-bfe4b4d2122e.png",
+      "role": "normal",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "f776445db6edb70de8d7ec34d5610376794cc0d291764b5de83fe3462c98df13"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "60729e186f51042596e4a68b9c99fbd377a02d48c0160666317d56f8839e4343"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-detail_male_worksuit01_ao.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/linear-326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6-bfe4b4d2122e.jpg",
+      "role": "linear",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "9239fec9648d13690f0e5071ed46d411b8521b9e6d06e00423728380dbf3f79b"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "4881f6570e8a1be3e9385058c702c9c597cc3d2f5c5172ea848a2efe95227772"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-detail_shoes02_diffuse.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/color-f179416d68a58a3088cf17d6a268654a8565e677f5077ebc646ba90559043bcc-bfe4b4d2122e.jpg",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "fc769f5132746923ba3a79933329595cb8556be0571dab7273c9b56cdb7e594d"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "4fa86734bade4f8db0bb3f1a0612b85c9cd593d150743993915100aa0bf8e95c"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-detail_short04_diffuse.png",
+      "canonical": "assets/avatar-texture-canonical-a133/color-c696a11aa2e3d35d75dbd5b61a7509e7bdbfc671100c698ff5f6c88837986163-bfe4b4d2122e.png",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 5592484,
+          "sha256": "90d9b829daca092634cf78aeab9042d19ac3f9f131ff8929745eee398f9b0c78"
+        },
+        "etc2": {
+          "bytes": 5592484,
+          "sha256": "fe48df1f05d75eaa7cef7f94ba2dfb39d92bdca48407c97ffa217f5d872136cc"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-detail_eyebrow001.png",
+      "canonical": "assets/avatar-texture-canonical-a133/color-3dd927e4548b21f9cc15f3c1391019e4c8a6bc39841eb4e8ff7cfa77521587e8-bfe4b4d2122e.png",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 349604,
+          "sha256": "efc2e973bc3d7f5dec25a9d856cb50340649b7b2c67130d5f7ea89849f6b3d7a"
+        },
+        "etc2": {
+          "bytes": 349604,
+          "sha256": "679ccb7204cbbc1600cf83fe83831fd6752622bde7f4b00c2b0a46c479e30009"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-detail_eyelashes01.png",
+      "canonical": "assets/avatar-texture-canonical-a133/color-a7b766f5f9d8aeb323692992ac25b7083516d50ac7c3b13811fdec091b31e14e-bfe4b4d2122e.png",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 349604,
+          "sha256": "cd832736b4a60593ce9231fbf3303b813baa89ad49f023d37bd2e467a5a929d5"
+        },
+        "etc2": {
+          "bytes": 349604,
+          "sha256": "13b3d7261fdcf13becdf62ebf7de939c815d512a27dd2863dac7dc2b953b0dec"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-detail_brown_eye.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/color-3fdc49281ba142ef6f7e6a7bfdc09098600f0173c3ed58285403e9db667003f9-bfe4b4d2122e.jpg",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "23d9edc627c81a08df4b82b4bd1ffb9d7d300213a4e7d8de0845ddffb9fb51dc"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "6c382f548e9cceba915506e845e56021314a70aae3d995d7292c0ea750fa0cff"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-eco_young_lightskinned_male_diffuse3.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/color-fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112-bfe4b4d2122e.jpg",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 2796268,
+          "sha256": "ed1d5e65ae07e975d169564d47519f563034ab96a3f7c2d50ec107889ac5b01f"
+        },
+        "etc2": {
+          "bytes": 2796268,
+          "sha256": "49e59de4b1436c24a3f849cc9f240784c802bb5a7b9aa4a452dabdaece62719b"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-eco_skin-detail-normal.png",
+      "canonical": "assets/avatar-texture-canonical-a133/normal-21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c-bfe4b4d2122e.png",
+      "role": "normal",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "0348dcf09d7cb20f9fd80c66f2589d3faae562d05c7a148cbec48d44e3971422"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "a86a70cfb1422c2e417293df46c649b052412cfba02cb05f1be47ed244346602"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-eco_male_worksuit01_diffuse.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/color-4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4-bfe4b4d2122e.jpg",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 2796268,
+          "sha256": "bf60a5a10361999981006ec42f18f12e942af2be45343e1953ddd386390027a9"
+        },
+        "etc2": {
+          "bytes": 2796268,
+          "sha256": "da1f37d02560b439ab34c68af727dcb852891366ab0b5d1b69959549dc663fb5"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-eco_male_worksuit01_normal.png",
+      "canonical": "assets/avatar-texture-canonical-a133/normal-32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e-bfe4b4d2122e.png",
+      "role": "normal",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "f776445db6edb70de8d7ec34d5610376794cc0d291764b5de83fe3462c98df13"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "60729e186f51042596e4a68b9c99fbd377a02d48c0160666317d56f8839e4343"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-eco_male_worksuit01_ao.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/linear-326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6-bfe4b4d2122e.jpg",
+      "role": "linear",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "9239fec9648d13690f0e5071ed46d411b8521b9e6d06e00423728380dbf3f79b"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "4881f6570e8a1be3e9385058c702c9c597cc3d2f5c5172ea848a2efe95227772"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-eco_shoes02_diffuse.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/color-f179416d68a58a3088cf17d6a268654a8565e677f5077ebc646ba90559043bcc-bfe4b4d2122e.jpg",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "fc769f5132746923ba3a79933329595cb8556be0571dab7273c9b56cdb7e594d"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "4fa86734bade4f8db0bb3f1a0612b85c9cd593d150743993915100aa0bf8e95c"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-eco_short04_diffuse.png",
+      "canonical": "assets/avatar-texture-canonical-a133/color-c696a11aa2e3d35d75dbd5b61a7509e7bdbfc671100c698ff5f6c88837986163-bfe4b4d2122e.png",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 5592484,
+          "sha256": "90d9b829daca092634cf78aeab9042d19ac3f9f131ff8929745eee398f9b0c78"
+        },
+        "etc2": {
+          "bytes": 5592484,
+          "sha256": "fe48df1f05d75eaa7cef7f94ba2dfb39d92bdca48407c97ffa217f5d872136cc"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-eco_eyebrow001.png",
+      "canonical": "assets/avatar-texture-canonical-a133/color-3dd927e4548b21f9cc15f3c1391019e4c8a6bc39841eb4e8ff7cfa77521587e8-bfe4b4d2122e.png",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 349604,
+          "sha256": "efc2e973bc3d7f5dec25a9d856cb50340649b7b2c67130d5f7ea89849f6b3d7a"
+        },
+        "etc2": {
+          "bytes": 349604,
+          "sha256": "679ccb7204cbbc1600cf83fe83831fd6752622bde7f4b00c2b0a46c479e30009"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-eco_eyelashes01.png",
+      "canonical": "assets/avatar-texture-canonical-a133/color-a7b766f5f9d8aeb323692992ac25b7083516d50ac7c3b13811fdec091b31e14e-bfe4b4d2122e.png",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 349604,
+          "sha256": "cd832736b4a60593ce9231fbf3303b813baa89ad49f023d37bd2e467a5a929d5"
+        },
+        "etc2": {
+          "bytes": 349604,
+          "sha256": "13b3d7261fdcf13becdf62ebf7de939c815d512a27dd2863dac7dc2b953b0dec"
+        }
+      }
+    },
+    {
+      "baseline": "assets/avatar-a94-stable/farmer-a28-blink-eco_brown_eye.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/color-3fdc49281ba142ef6f7e6a7bfdc09098600f0173c3ed58285403e9db667003f9-bfe4b4d2122e.jpg",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "23d9edc627c81a08df4b82b4bd1ffb9d7d300213a4e7d8de0845ddffb9fb51dc"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "6c382f548e9cceba915506e845e56021314a70aae3d995d7292c0ea750fa0cff"
+        }
+      }
+    },
+    {
+      "baseline": "assets/grip-a79/farmer-a79-can-arm_young_lightskinned_male_diffuse3.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/color-fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112-bfe4b4d2122e.jpg",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 2796268,
+          "sha256": "ed1d5e65ae07e975d169564d47519f563034ab96a3f7c2d50ec107889ac5b01f"
+        },
+        "etc2": {
+          "bytes": 2796268,
+          "sha256": "49e59de4b1436c24a3f849cc9f240784c802bb5a7b9aa4a452dabdaece62719b"
+        }
+      }
+    },
+    {
+      "baseline": "assets/grip-a79/farmer-a79-can-arm_skin-detail-normal.png",
+      "canonical": "assets/avatar-texture-canonical-a133/normal-21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c-bfe4b4d2122e.png",
+      "role": "normal",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "0348dcf09d7cb20f9fd80c66f2589d3faae562d05c7a148cbec48d44e3971422"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "a86a70cfb1422c2e417293df46c649b052412cfba02cb05f1be47ed244346602"
+        }
+      }
+    },
+    {
+      "baseline": "assets/grip-a79/farmer-a79-can-arm_male_worksuit01_diffuse.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/color-4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4-bfe4b4d2122e.jpg",
+      "role": "color",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 2796268,
+          "sha256": "bf60a5a10361999981006ec42f18f12e942af2be45343e1953ddd386390027a9"
+        },
+        "etc2": {
+          "bytes": 2796268,
+          "sha256": "da1f37d02560b439ab34c68af727dcb852891366ab0b5d1b69959549dc663fb5"
+        }
+      }
+    },
+    {
+      "baseline": "assets/grip-a79/farmer-a79-can-arm_male_worksuit01_normal.png",
+      "canonical": "assets/avatar-texture-canonical-a133/normal-32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e-bfe4b4d2122e.png",
+      "role": "normal",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "f776445db6edb70de8d7ec34d5610376794cc0d291764b5de83fe3462c98df13"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "60729e186f51042596e4a68b9c99fbd377a02d48c0160666317d56f8839e4343"
+        }
+      }
+    },
+    {
+      "baseline": "assets/grip-a79/farmer-a79-can-arm_male_worksuit01_ao.jpg",
+      "canonical": "assets/avatar-texture-canonical-a133/linear-326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6-bfe4b4d2122e.jpg",
+      "role": "linear",
+      "actual_import_params_sha256": "f9879a9b97cbf5db26c718502beb0a37bee1eb8c9d949ba0213c5315a09b5d7e",
+      "actual_both_platform_streams": {
+        "s3tc": {
+          "bytes": 699116,
+          "sha256": "9239fec9648d13690f0e5071ed46d411b8521b9e6d06e00423728380dbf3f79b"
+        },
+        "etc2": {
+          "bytes": 699116,
+          "sha256": "4881f6570e8a1be3e9385058c702c9c597cc3d2f5c5172ea848a2efe95227772"
+        }
+      }
+    }
+  ],
+  "ctex_sizes": {
+    "baseline_s3tc": 38449500,
+    "baseline_etc2": 38449500,
+    "candidate_s3tc": 15379808,
+    "candidate_etc2": 15379808
+  },
+  "actual_both_platform_CPU_decoded_pairs": 20,
+  "actual_pack_exports": {
+    "desktop": {
+      "baseline": {
+        "bytes": 43915828,
+        "sha256": "8f2ec5b1c5e09412980522121fe5d5345841311fdd68de8f3d5156fc29aadd0e"
+      },
+      "candidate": {
+        "bytes": 20843016,
+        "sha256": "83fb0f6e2158040795ba53bad199702eb549abfdf626f7f43e128829ebfbf440"
+      },
+      "saved_bytes": 23072812
+    },
+    "android": {
+      "baseline": {
+        "bytes": 43915828,
+        "sha256": "18c474afa64944cb9dde1e19812cb59700ef04870033b2c7d40a97518272acfe"
+      },
+      "candidate": {
+        "bytes": 20843016,
+        "sha256": "295f49d1cd0465bdddbcd17659845ced62cf8676d44697309410aba6871bd3b6"
+      },
+      "saved_bytes": 23072812
+    }
+  },
+  "actual_simultaneous_body_arm_memory_ab_a": {
+    "lossless": {
+      "A": {
+        "rss_peak_bytes": 236412928,
+        "stages": [
+          {
+            "actual_texture_ids": 0,
+            "static_bytes": 45729123,
+            "tag": "initial",
+            "ticks_us": 330074
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 128497335,
+            "tag": "body",
+            "ticks_us": 1115440
+          },
+          {
+            "actual_texture_ids": 15,
+            "static_bytes": 174824350,
+            "tag": "body_and_arm",
+            "ticks_us": 1791349
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 128499279,
+            "tag": "arm_dropped",
+            "ticks_us": 2094287
+          }
+        ]
+      },
+      "B": {
+        "rss_peak_bytes": 198512640,
+        "stages": [
+          {
+            "actual_texture_ids": 0,
+            "static_bytes": 45726445,
+            "tag": "initial",
+            "ticks_us": 206782
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 128498737,
+            "tag": "body",
+            "ticks_us": 890972
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 128677909,
+            "tag": "body_and_arm",
+            "ticks_us": 1403000
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 128500081,
+            "tag": "arm_dropped",
+            "ticks_us": 1709738
+          }
+        ]
+      },
+      "C": {
+        "rss_peak_bytes": 236331008,
+        "stages": [
+          {
+            "actual_texture_ids": 0,
+            "static_bytes": 45729123,
+            "tag": "initial",
+            "ticks_us": 157360
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 128497335,
+            "tag": "body",
+            "ticks_us": 843700
+          },
+          {
+            "actual_texture_ids": 15,
+            "static_bytes": 174824350,
+            "tag": "body_and_arm",
+            "ticks_us": 1652365
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 128499279,
+            "tag": "arm_dropped",
+            "ticks_us": 1940057
+          }
+        ]
+      }
+    },
+    "lean": {
+      "A": {
+        "rss_peak_bytes": 112967680,
+        "stages": [
+          {
+            "actual_texture_ids": 0,
+            "static_bytes": 45729107,
+            "tag": "initial",
+            "ticks_us": 140488
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 64185042,
+            "tag": "body",
+            "ticks_us": 426927
+          },
+          {
+            "actual_texture_ids": 15,
+            "static_bytes": 72064442,
+            "tag": "body_and_arm",
+            "ticks_us": 956864
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 64186986,
+            "tag": "arm_dropped",
+            "ticks_us": 1246987
+          }
+        ]
+      },
+      "B": {
+        "rss_peak_bytes": 105504768,
+        "stages": [
+          {
+            "actual_texture_ids": 0,
+            "static_bytes": 45726429,
+            "tag": "initial",
+            "ticks_us": 149365
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 64186444,
+            "tag": "body",
+            "ticks_us": 436974
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 64365616,
+            "tag": "body_and_arm",
+            "ticks_us": 948677
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 64187788,
+            "tag": "arm_dropped",
+            "ticks_us": 1251212
+          }
+        ]
+      },
+      "C": {
+        "rss_peak_bytes": 112820224,
+        "stages": [
+          {
+            "actual_texture_ids": 0,
+            "static_bytes": 45729107,
+            "tag": "initial",
+            "ticks_us": 200342
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 64185042,
+            "tag": "body",
+            "ticks_us": 493041
+          },
+          {
+            "actual_texture_ids": 15,
+            "static_bytes": 72064442,
+            "tag": "body_and_arm",
+            "ticks_us": 1003510
+          },
+          {
+            "actual_texture_ids": 10,
+            "static_bytes": 64186986,
+            "tag": "arm_dropped",
+            "ticks_us": 1306633
+          }
+        ]
+      }
+    }
+  },
+  "staged_apply_proof": {
+    "applied_staged_derivative_only": true,
+    "original_source_files_verified_unchanged": 28,
+    "original_stage_manifest_assets": 28,
+    "new_stage_manifest_assets": 13,
+    "removed_copied_image_paths": 25,
+    "created_canonical_image_paths": 10,
+    "candidate_glbs_exact": {
+      "assets/avatar-a94-stable/farmer-a28-blink-detail.glb": "445282393ab29666f0682979a7ff748524aa6e4c833abfa33245ead26fb58c1d",
+      "assets/avatar-a94-stable/farmer-a28-blink-eco.glb": "1bae677c51c6c5f6d13963602d029de62877037b9dff19cb27ec456c1cf3637d",
+      "assets/grip-a79/farmer-a79-can-arm.glb": "5ba5c578041a3a438dd3cc7dfa3eac1fb3fad8b278d7630805c732515d88e6b6"
+    },
+    "canonical_images_exact": {
+      "assets/avatar-texture-canonical-a133/color-fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112-bfe4b4d2122e.jpg": "fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112",
+      "assets/avatar-texture-canonical-a133/normal-21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c-bfe4b4d2122e.png": "21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c",
+      "assets/avatar-texture-canonical-a133/color-4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4-bfe4b4d2122e.jpg": "4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4",
+      "assets/avatar-texture-canonical-a133/normal-32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e-bfe4b4d2122e.png": "32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e",
+      "assets/avatar-texture-canonical-a133/linear-326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6-bfe4b4d2122e.jpg": "326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6",
+      "assets/avatar-texture-canonical-a133/color-f179416d68a58a3088cf17d6a268654a8565e677f5077ebc646ba90559043bcc-bfe4b4d2122e.jpg": "f179416d68a58a3088cf17d6a268654a8565e677f5077ebc646ba90559043bcc",
+      "assets/avatar-texture-canonical-a133/color-c696a11aa2e3d35d75dbd5b61a7509e7bdbfc671100c698ff5f6c88837986163-bfe4b4d2122e.png": "c696a11aa2e3d35d75dbd5b61a7509e7bdbfc671100c698ff5f6c88837986163",
+      "assets/avatar-texture-canonical-a133/color-3dd927e4548b21f9cc15f3c1391019e4c8a6bc39841eb4e8ff7cfa77521587e8-bfe4b4d2122e.png": "3dd927e4548b21f9cc15f3c1391019e4c8a6bc39841eb4e8ff7cfa77521587e8",
+      "assets/avatar-texture-canonical-a133/color-a7b766f5f9d8aeb323692992ac25b7083516d50ac7c3b13811fdec091b31e14e-bfe4b4d2122e.png": "a7b766f5f9d8aeb323692992ac25b7083516d50ac7c3b13811fdec091b31e14e",
+      "assets/avatar-texture-canonical-a133/color-3fdc49281ba142ef6f7e6a7bfdc09098600f0173c3ed58285403e9db667003f9-bfe4b4d2122e.jpg": "3fdc49281ba142ef6f7e6a7bfdc09098600f0173c3ed58285403e9db667003f9"
+    },
+    "direct_old_reference_scan_passed": true
+  },
+  "strict_empty_stderr_files": 20,
+  "limitations": [
+    "actual isolated resource owner fixture, not full game or native Windows RAM",
+    "body only selected ECO; detail simultaneously imported only for full resource/payload regression",
+    "actual Android pack export and ETC2 CPU pixels verified; physical Android not executed",
+    "whole game package saving unmeasured",
+    "staging derivative only; do not modify original tracked GLBs or extracted textures; no controller/grip behavior change"
+  ]
+}

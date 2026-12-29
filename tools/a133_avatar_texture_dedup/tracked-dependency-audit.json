@@ -1,0 +1,3755 @@
+{
+  "source_ref": "169a7e07019f2db555a4e62c5a0580a031c73551",
+  "current_A131_draft_stage_text_paths": 542,
+  "tracked_exact_text_paths_scanned": 519,
+  "local_verified_git_blobs": 223,
+  "remote_verified_git_blobs": 296,
+  "current_draft_modified_or_new_texts_scanned": 7,
+  "direct_old_extracted_basename_hits": [],
+  "source_sha_and_provenance_marker_hits": [
+    {
+      "path": "assets/avatar-a94-stable/manifest-detail.json",
+      "sha": "22eed8f0b5fd76fb3af7e0c45a40bab92376cd79",
+      "verified": true,
+      "hits": [
+        "52de65b9ae4c3641f825710415dd01540a000ec3ce8dca0bb61dfe6913abe71f",
+        "candidate_sha256"
+      ],
+      "bytes": 2849
+    },
+    {
+      "path": "assets/avatar-a94-stable/manifest-eco.json",
+      "sha": "7bcaec3aff0ad3850f25b5779868f7ab53d1bd19",
+      "verified": true,
+      "hits": [
+        "e4107ddc1007e70011abd678a52d0ec542f3e8dc602d56f60eb85694660c9349",
+        "candidate_sha256"
+      ],
+      "bytes": 2850
+    },
+    {
+      "path": "assets/grip-a79/grip-can.json",
+      "sha": "75a260322f7f352858a38ad538b35cbff02e08d4",
+      "verified": true,
+      "hits": [
+        "ee5003d9d69aba9f8075c138985e42713da3cb5f771dcfab23c8391863f4dbb9",
+        "viewmodel_sha256"
+      ],
+      "bytes": 8486
+    }
+  ],
+  "current_draft_marker_hits": [],
+  "generated_nontracked_text_paths_require_actual_full_stage_scan": [
+    "assets/generated/bike-a51-audio/manifest.json",
+    "assets/generated/car-a50-audio/manifest.json",
+    "assets/generated/crop-a44-native/manifest.json",
+    "assets/generated/crop-a47-impostors/atlas.json",
+    "assets/generated/fish-a52/manifest.json",
+    "assets/generated/foliage/fern.json",
+    "assets/generated/foliage/flower2.json",
+    "assets/generated/helmet-a51/manifest.json",
+    "assets/generated/house-a15/house-plan.json",
+    "assets/generated/scooter-a48/manifest.json",
+    "assets/generated/sfx-a14/manifest.json",
+    "assets/generated/sky-a121r2/manifest.json",
+    "assets/generated/tree-a26/card-metrics.json",
+    "assets/generated/tree-a26/root-metrics-native.json",
+    "assets/generated/vehicle-lod-a51/manifest.json",
+    "assets/generated/vehicles-a38/manifest.json",
+    "assets/generated/world-plan.json",
+    "assets/generated/world/animal-sites.json",
+    "assets/generated/world/crop-sites.json",
+    "assets/generated/world/models/farm-instances.json",
+    "assets/generated/world/models/greenhouse-instances.json",
+    "assets/generated/world/special-sites.json"
+  ],
+  "source_provenance_manifests_remain_unchanged": true,
+  "all_tracked_text_rows": [
+    {
+      "path": "a55_default_facade_qa.gd",
+      "sha": "1c6792456d32095bc848e41630128014af5e7fa8",
+      "verified": true,
+      "bytes": 15007,
+      "hits": []
+    },
+    {
+      "path": "android_back_router_s10.gd",
+      "sha": "9a0f8d9b5ea3f2ea5c6308d98742ac46500bbf7a",
+      "verified": true,
+      "bytes": 8719,
+      "hits": []
+    },
+    {
+      "path": "animal_a42_motion.gd",
+      "sha": "c0fd8d44ea7e01b373bd62cc65ee6af183770adf",
+      "verified": true,
+      "bytes": 2395,
+      "hits": []
+    },
+    {
+      "path": "assets/generated/house-interior-a100/house-plan-r4.json",
+      "sha": "7810fde1819a331ec87906237aaac1f30bc8f1ef",
+      "verified": true,
+      "bytes": 40289,
+      "hits": []
+    },
+    {
+      "path": "assets/generated/house-interior-r6/book-spines-r6-provenance.json",
+      "sha": "1bfa5faf6727749805f4a87f629a89999dd15788",
+      "verified": true,
+      "bytes": 1767,
+      "hits": []
+    },
+    {
+      "path": "assets/generated/house-interior-r6/cc0-kitchen-source-manifest.json",
+      "sha": "1caeab7ce64ebccdcf37251a59cb4200cb51d62f",
+      "verified": true,
+      "bytes": 5042,
+      "hits": []
+    },
+    {
+      "path": "assets/landscape-a112/accepted-24-native-world-source-selection.json",
+      "sha": "40477e827eca0fe58b8de43a97d8845b8a5ea789",
+      "verified": true,
+      "bytes": 20484,
+      "hits": []
+    },
+    {
+      "path": "avatar_a90_sole_profile.gd",
+      "sha": "a236c64dfbf1d68614081a2934502f4e0bc9a663",
+      "verified": true,
+      "bytes": 3594,
+      "hits": []
+    },
+    {
+      "path": "chair_source_ownership_a112.gd",
+      "sha": "80ec1cc0e443b916f683a104e352296c275a58b7",
+      "verified": true,
+      "bytes": 3288,
+      "hits": []
+    },
+    {
+      "path": "climate_director_a111_lunar_proposal.gd",
+      "sha": "b4b395b96df91c48e57e1c3bcee9126a5c1e5f66",
+      "verified": true,
+      "bytes": 557,
+      "hits": []
+    },
+    {
+      "path": "climate_director_a121r2_photo_candidate.gd",
+      "sha": "c1c122898f694535d1dfebfa1cae942cf37d30a5",
+      "verified": true,
+      "bytes": 517,
+      "hits": []
+    },
+    {
+      "path": "climate_sky_a121r2_photo_candidate.gdshader",
+      "sha": "10662093751643a4bb6aec14e8e0e36f2c674e1c",
+      "verified": true,
+      "bytes": 4560,
+      "hits": []
+    },
+    {
+      "path": "courtyard_a125r2_lawn_pbr_candidate.gdshader",
+      "sha": "84a25c78dc834d7256e9246793f7415093d44c61",
+      "verified": true,
+      "bytes": 9464,
+      "hits": []
+    },
+    {
+      "path": "crop_logistics_bindings_a99.gd",
+      "sha": "d17eb2e8cb526f0a6270ebcf60417fd8386a40db",
+      "verified": true,
+      "bytes": 5572,
+      "hits": []
+    },
+    {
+      "path": "estate_a125r2_lawn_pbr_candidate.gdshader",
+      "sha": "b94ad7b4b1ae48ecbdc0700e23507dc858055db7",
+      "verified": true,
+      "bytes": 15449,
+      "hits": []
+    },
+    {
+      "path": "estate_a125r2_lawn_pbr_qa.gd",
+      "sha": "40245a2c69f56198fe96c5bca5c435452b6f9270",
+      "verified": true,
+      "bytes": 4876,
+      "hits": []
+    },
+    {
+      "path": "estate_a125r2_lawn_pbr_qa.tscn",
+      "sha": "8b76216361084823bc03c342f277f4f03bd4c2bd",
+      "verified": true,
+      "bytes": 181,
+      "hits": []
+    },
+    {
+      "path": "estate_a30.gd",
+      "sha": "9e7117ebe05cae527cde985da9e684bac74ba945",
+      "verified": true,
+      "bytes": 16120,
+      "hits": []
+    },
+    {
+      "path": "estate_a50.gd",
+      "sha": "b2b675a77126bd65baa544206c71df4371260579",
+      "verified": true,
+      "bytes": 11768,
+      "hits": []
+    },
+    {
+      "path": "estate_a52.gd",
+      "sha": "798bd6d662bcc4ce5ecb8562cc97e3557468110e",
+      "verified": true,
+      "bytes": 6783,
+      "hits": []
+    },
+    {
+      "path": "estate_a54_visual.gd",
+      "sha": "d0fb57d54701b83c4311bfac0ad78e5027346fc3",
+      "verified": true,
+      "bytes": 8313,
+      "hits": []
+    },
+    {
+      "path": "estate_a55_lighting_visual.gd",
+      "sha": "acb366332e4d343cb75aa14f33a7921c5abbe3e7",
+      "verified": true,
+      "bytes": 5428,
+      "hits": []
+    },
+    {
+      "path": "estate_a60.gd",
+      "sha": "991620186dab6c4c04e2eea5331040f21f960195",
+      "verified": true,
+      "bytes": 4931,
+      "hits": []
+    },
+    {
+      "path": "estate_a84_a86_candidate.gd",
+      "sha": "2f8c9e8f2c0f2a42b6da19146b4719042ec357ac",
+      "verified": true,
+      "bytes": 1930,
+      "hits": []
+    },
+    {
+      "path": "estate_a95r2.gd",
+      "sha": "fbfddbb4a234bd441977dbb28954e36bd64b7b2f",
+      "verified": true,
+      "bytes": 1708,
+      "hits": []
+    },
+    {
+      "path": "estate_bindings_a89.gd",
+      "sha": "b717958ef0c8e2ee732dee07f2fb41455cdf30de",
+      "verified": true,
+      "bytes": 3721,
+      "hits": []
+    },
+    {
+      "path": "estate_crop_simulation_a100.gd",
+      "sha": "4f094be4c66c5877cf7dbacda94f7f3f97fd6163",
+      "verified": true,
+      "bytes": 4406,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a100_interior_candidate.gd",
+      "sha": "96c2df822a539284739e80659195866a0ca5ad33",
+      "verified": true,
+      "bytes": 255,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a100_r31_candidate.gd",
+      "sha": "7e3664a68e714e1a8b44e4e68e38fcabc406194f",
+      "verified": true,
+      "bytes": 259,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a100_r4_candidate.gd",
+      "sha": "22ad0beacc181e6f427cf427388a86bdd26aa0bc",
+      "verified": true,
+      "bytes": 258,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a100_r51_candidate.gd",
+      "sha": "44da6cfc337cc37ac3db24eb8247076da45346e5",
+      "verified": true,
+      "bytes": 259,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a111_greenhouse_proxy_skip_candidate.gd",
+      "sha": "9dc2d1e585dbd935199676a6036896033a97a377",
+      "verified": true,
+      "bytes": 3121,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a111_lazy_animals_candidate.gd",
+      "sha": "90bc16cecb0965022e07a662cbae6e5bc7dbaff3",
+      "verified": true,
+      "bytes": 204,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a114_verified_apiary_candidate.gd",
+      "sha": "d38c35f20ef67a55d76e514ac05ee967f8b02a57",
+      "verified": true,
+      "bytes": 3432,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a115_combined_candidate.gd",
+      "sha": "e11ec0242d1aa4b77949c5910ec68b5bf2f12ad8",
+      "verified": true,
+      "bytes": 383,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a115_r5_seating_overlay.gd",
+      "sha": "f9fb58880c30dad6553fa6ca7f4aeb10ffa3dbfc",
+      "verified": true,
+      "bytes": 324,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a30.gd",
+      "sha": "060376aa8cacd59f6a299c37ad92dd4f7cf6ff85",
+      "verified": true,
+      "bytes": 980,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a33.gd",
+      "sha": "b4d094ae9dd90edf5d4b678b7e9d979413cdf899",
+      "verified": true,
+      "bytes": 1040,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a35.gd",
+      "sha": "3b541281d44ae7719b12a8cb4816392fdf4727d2",
+      "verified": true,
+      "bytes": 1895,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a37.gd",
+      "sha": "a4d188289a4d9b043e1d290236cf802c588bac5a",
+      "verified": true,
+      "bytes": 1093,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a40.gd",
+      "sha": "d3492d7c886590f264fc9b78e7ee3e70d30b4232",
+      "verified": true,
+      "bytes": 936,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a41.gd",
+      "sha": "595ebc51de973acbf835fbaef649b6482eeca2b2",
+      "verified": true,
+      "bytes": 404,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a42.gd",
+      "sha": "991e0ee3d0de116f4f29d32749374b0b6e1c3a6e",
+      "verified": true,
+      "bytes": 1446,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a45.gd",
+      "sha": "bc3f644373f0e1a38716dde1819f68e721e915ff",
+      "verified": true,
+      "bytes": 5129,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a46.gd",
+      "sha": "b242967c1ae9a37b232d1783d5562b42dd4268c9",
+      "verified": true,
+      "bytes": 2125,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a49.gd",
+      "sha": "98470913e13351c9697cf8b7c1496b071f4a4ddf",
+      "verified": true,
+      "bytes": 1043,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a50.gd",
+      "sha": "bada04cf299743dfb55b8bac91949b77bed4689f",
+      "verified": true,
+      "bytes": 1473,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry_a51.gd",
+      "sha": "7014f940f52add5d8a9cfece6d87f9ba865e8b9b",
+      "verified": true,
+      "bytes": 898,
+      "hits": []
+    },
+    {
+      "path": "estate_grass.gd",
+      "sha": "81e96ee913bb964853da47fe2b745d164a7c7ade",
+      "verified": true,
+      "bytes": 11445,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_a30.gd",
+      "sha": "e4f530124ca9f0c38a37195d01174364c55ce65b",
+      "verified": true,
+      "bytes": 521,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_a31.gd",
+      "sha": "719d4ebf553828d4740b36a06c0e20a4f5e7d5b8",
+      "verified": true,
+      "bytes": 2642,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_a37.gd",
+      "sha": "e5bc447be6cb1edcf76ed29b2b283c39fce854bc",
+      "verified": true,
+      "bytes": 395,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_a40.gd",
+      "sha": "805b2ef359d4deb09152eef50b2742e2b3c51cf9",
+      "verified": true,
+      "bytes": 198,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_a43.gd",
+      "sha": "244112cc59ad62ebdde653537ab3597d79131745",
+      "verified": true,
+      "bytes": 4432,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_a45.gd",
+      "sha": "1b2e873d0605a3d632ec68190cce61ee2b13ee2a",
+      "verified": true,
+      "bytes": 321,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_a49.gd",
+      "sha": "6b3487a555e4b978370b85f839e8ef7918583576",
+      "verified": true,
+      "bytes": 248,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_a50.gd",
+      "sha": "cfe976a419638e947d491acadf4c93cb9f9b77d5",
+      "verified": true,
+      "bytes": 276,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_bermuda_trial.gdshader",
+      "sha": "63a46dceb49687e71af54e33b0c95a29f386861f",
+      "verified": true,
+      "bytes": 1234,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_blade.gdshader",
+      "sha": "f77de0c971a1a05e88b20e0bf8f3e8b32fb01d7e",
+      "verified": true,
+      "bytes": 1115,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_fill.gdshader",
+      "sha": "d831c0f6f71a5d111e24773995a1757630041b64",
+      "verified": true,
+      "bytes": 737,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_lawn_trial.gdshader",
+      "sha": "6168e273ab28c16a9addd207a527216866fb4415",
+      "verified": true,
+      "bytes": 1273,
+      "hits": []
+    },
+    {
+      "path": "estate_grass_mask_only_a124.gd",
+      "sha": "b81110329c244e5e4cd555034b1dacbd37d51b55",
+      "verified": true,
+      "bytes": 618,
+      "hits": []
+    },
+    {
+      "path": "estate_homestead_a113r2_r61_candidate.gd",
+      "sha": "332d3c529d09433935fcf6fec7c2981ed31a89cb",
+      "verified": true,
+      "bytes": 497,
+      "hits": []
+    },
+    {
+      "path": "estate_homestead_a115_r61_seating_overlay.gd",
+      "sha": "15b7cd2ac982a326e71612d69ab0da000ed8409e",
+      "verified": true,
+      "bytes": 425,
+      "hits": []
+    },
+    {
+      "path": "estate_homestead_a30.gd",
+      "sha": "142e1eff3980baeec91aa5282979d5b1952ab3f9",
+      "verified": true,
+      "bytes": 7742,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a107_s7_qa.gd",
+      "sha": "799ce4e189dbf4c2daffd122d98a39c17c7e2896",
+      "verified": true,
+      "bytes": 8022,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a111_candidate.gd",
+      "sha": "491fe93779bdc6427a06273754eb7290ac852c9e",
+      "verified": true,
+      "bytes": 1038,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a111_candidate_qa.gd",
+      "sha": "5009437fdcfe8df0a397ccdf84156647abc029a6",
+      "verified": true,
+      "bytes": 8916,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a112_lunar_candidate.gd",
+      "sha": "066e7e73e9859152a4b5e90e54e6a6d9176a4220",
+      "verified": true,
+      "bytes": 1716,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a112_lunar_candidate_qa.gd",
+      "sha": "8ed2d7b57100ae06ad526dc4bd979fdce001386b",
+      "verified": true,
+      "bytes": 10481,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a114_apiary_candidate.gd",
+      "sha": "1fdbfd905cddd73d7acb77d147fba6d3eebe2343",
+      "verified": true,
+      "bytes": 1282,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a114_apiary_candidate.tscn",
+      "sha": "90c988783d8b0584c7c9cdadbb1e7da96ff550bc",
+      "verified": true,
+      "bytes": 208,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_combined_candidate.gd",
+      "sha": "25b64d5b3310a16a7e199c2ba0cfe60e355ff33b",
+      "verified": true,
+      "bytes": 1914,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_combined_candidate.tscn",
+      "sha": "1da7804357883b57e31dc756afc7011f018a3ff8",
+      "verified": true,
+      "bytes": 212,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_combined_candidate_qa.gd",
+      "sha": "fa33fdd83aa1e9840b2317c8f3e3ec7a31b0c3c0",
+      "verified": true,
+      "bytes": 8553,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_combined_candidate_qa.tscn",
+      "sha": "66857e752ada592d4a9d95fb4d7760582a887572",
+      "verified": true,
+      "bytes": 216,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_life_s7d_menu_qa.gd",
+      "sha": "d6254c26781d7f043f28d86d59a70bdf7b4b2068",
+      "verified": true,
+      "bytes": 12096,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_life_s7d_menu_qa.tscn",
+      "sha": "3f4d137ee92ab13bebd0d6c615f496b14ddfaa41",
+      "verified": true,
+      "bytes": 195,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_life_s7d_review.gd",
+      "sha": "bc6f94c25db0d3116597166007bc68500bbc6660",
+      "verified": true,
+      "bytes": 4203,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_life_s7d_review.tscn",
+      "sha": "c89e3eaa46764dc4020b48e8a47c2f7714881845",
+      "verified": true,
+      "bytes": 203,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_life_s7d_world_qa.gd",
+      "sha": "ce91c639635c6c9bac558d47f3a3b3f629512e2d",
+      "verified": true,
+      "bytes": 2686,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_life_s7d_world_qa.tscn",
+      "sha": "976bc83df6bcfbf2519580dca275e1235a550c63",
+      "verified": true,
+      "bytes": 206,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_menu_qa.gd",
+      "sha": "372d0888f62b0b4becbaee28eda7d4e64a4a565b",
+      "verified": true,
+      "bytes": 8768,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_menu_qa.tscn",
+      "sha": "258669516aa4074b2d6d3758a3b9db33a949c963",
+      "verified": true,
+      "bytes": 178,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_r5_seating_overlay.gd",
+      "sha": "b25494fc226fb4c481dc77e47fbe157fdb3017d3",
+      "verified": true,
+      "bytes": 1169,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_r5_seating_overlay.tscn",
+      "sha": "b661c63d261c62d02e75ba500da6fe97d1af94a2",
+      "verified": true,
+      "bytes": 227,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_r5_seating_overlay_qa.gd",
+      "sha": "4a5445ad630b90b2848b81b470e4f3df253f2ff8",
+      "verified": true,
+      "bytes": 2147,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_r5_seating_overlay_qa.tscn",
+      "sha": "6c304148bdca6d9e0a1d0c059dd153cac6b9ce16",
+      "verified": true,
+      "bytes": 209,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a122_input_back_menu_qa.gd",
+      "sha": "a2c7e67528bd5517798a5e34681db6e3eaeacf09",
+      "verified": true,
+      "bytes": 14454,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a122_input_back_menu_qa.tscn",
+      "sha": "6c8dc072e37c4d15c1b462553279258139d84748",
+      "verified": true,
+      "bytes": 199,
+      "hits": []
+    },
+    {
+      "path": "estate_interactable.gd",
+      "sha": "44c4e143a6909d38189a3cac847d9b0204016e43",
+      "verified": true,
+      "bytes": 442,
+      "hits": []
+    },
+    {
+      "path": "estate_inventory.gd",
+      "sha": "9db0a75be107610e669046e6523ec433e15899f4",
+      "verified": true,
+      "bytes": 2971,
+      "hits": []
+    },
+    {
+      "path": "estate_live_aerial_map_a97.gd",
+      "sha": "2d0acb6740e8d85273bee4920ce879d310bf857c",
+      "verified": true,
+      "bytes": 13209,
+      "hits": []
+    },
+    {
+      "path": "estate_live_aerial_map_a97_runtime.gd",
+      "sha": "19dd69b30ca50df6fbda8a98f66505c29963dde7",
+      "verified": true,
+      "bytes": 1409,
+      "hits": []
+    },
+    {
+      "path": "estate_player.gd",
+      "sha": "fc2f5af9211da02c80829b9a886f86f1d5f55b1e",
+      "verified": true,
+      "bytes": 20753,
+      "hits": []
+    },
+    {
+      "path": "estate_player_a77.gd",
+      "sha": "f8fa26855d1394b9f99f783a10feea199e2eeca2",
+      "verified": true,
+      "bytes": 7787,
+      "hits": []
+    },
+    {
+      "path": "estate_player_a87_r2.gd",
+      "sha": "8535eda3d4027ecc3a89a0d9ecdac738fea03eea",
+      "verified": true,
+      "bytes": 1675,
+      "hits": []
+    },
+    {
+      "path": "estate_sfx.gd",
+      "sha": "a0684496967a1f0c6ede24799efdf1039d22a3d2",
+      "verified": true,
+      "bytes": 4381,
+      "hits": []
+    },
+    {
+      "path": "estate_shortcuts_a89.gd",
+      "sha": "87f373059d9d22a367fea6bb02c2cc0f32988a1e",
+      "verified": true,
+      "bytes": 13509,
+      "hits": []
+    },
+    {
+      "path": "estate_simulation_director_a99.gd",
+      "sha": "945048e72027a8897d96203b1a1a31840e394c05",
+      "verified": true,
+      "bytes": 4816,
+      "hits": []
+    },
+    {
+      "path": "estate_terrain_a63.gdshader",
+      "sha": "c1dc882de2db0578eb598266ac490eeaf12c4f09",
+      "verified": true,
+      "bytes": 11522,
+      "hits": []
+    },
+    {
+      "path": "estate_terrain_a74.gdshader",
+      "sha": "436531d223c922cf74779085a2f0b52fd3eb0a83",
+      "verified": true,
+      "bytes": 11708,
+      "hits": []
+    },
+    {
+      "path": "estate_vegetation_a73.gd",
+      "sha": "0952feee8291ad1dbb26309f16f95fe31c0d6d87",
+      "verified": true,
+      "bytes": 12061,
+      "hits": []
+    },
+    {
+      "path": "estate_vegetation_a83_baked.gd",
+      "sha": "ae45d850c8bd9b36b78de21f5de2fb6dad143581",
+      "verified": true,
+      "bytes": 3669,
+      "hits": []
+    },
+    {
+      "path": "export_presets.cfg",
+      "sha": "8bb7ab5c280941955956c064896db23f6e37bc22",
+      "verified": true,
+      "bytes": 10627,
+      "hits": []
+    },
+    {
+      "path": "farm_apiary_a111.gd",
+      "sha": "3a389bac20991b69bb4028a37dc1e7c407b6d4fa",
+      "verified": true,
+      "bytes": 5937,
+      "hits": []
+    },
+    {
+      "path": "farm_apiary_a114.gd",
+      "sha": "a5e6fc8c2840369a0154fc11d9357d0e537703e4",
+      "verified": true,
+      "bytes": 5107,
+      "hits": []
+    },
+    {
+      "path": "farm_apiary_a114_world_batch.gd",
+      "sha": "63568ddcf737be66e72741a9e5939c0767da602c",
+      "verified": true,
+      "bytes": 4285,
+      "hits": []
+    },
+    {
+      "path": "farm_road_a58.gd",
+      "sha": "a68b3aefedc9d52c0ad4ba8b590cc0a8de539cd1",
+      "verified": true,
+      "bytes": 8032,
+      "hits": []
+    },
+    {
+      "path": "feed_preservation_bindings_s7.gd",
+      "sha": "cb8fe6d583e25b0939126c63849eb97732a4036b",
+      "verified": true,
+      "bytes": 8083,
+      "hits": []
+    },
+    {
+      "path": "feed_preservation_bunker_port_s7.gd",
+      "sha": "c9feca25028f77271e240abaa4ccf887ac78e556",
+      "verified": true,
+      "bytes": 2540,
+      "hits": []
+    },
+    {
+      "path": "feed_preservation_grain_port_s7d.gd",
+      "sha": "b168aa8727920a6743d87ad44d2196f55bf86113",
+      "verified": true,
+      "bytes": 3054,
+      "hits": []
+    },
+    {
+      "path": "feed_preservation_hay_port_s7c.gd",
+      "sha": "8e090ca097908201b154e3b5eb73dc5d212fe51d",
+      "verified": true,
+      "bytes": 3745,
+      "hits": []
+    },
+    {
+      "path": "fish_a52_fin.gdshader",
+      "sha": "493a1cae4a08c43abcf7b48ccdab01d87fdb6617",
+      "verified": true,
+      "bytes": 577,
+      "hits": []
+    },
+    {
+      "path": "fish_a52_school.gd",
+      "sha": "ff2bf2b53273014ccaacf4bd9ef1c80038f89365",
+      "verified": true,
+      "bytes": 9900,
+      "hits": []
+    },
+    {
+      "path": "fish_a52_swim.gdshader",
+      "sha": "142e5685ed13000082c9b4d35d26b6dd549254a5",
+      "verified": true,
+      "bytes": 962,
+      "hits": []
+    },
+    {
+      "path": "fish_feed_a52.gd",
+      "sha": "74779c9bba81bf76d8c050fdfc9c1dfa892797dd",
+      "verified": true,
+      "bytes": 1020,
+      "hits": []
+    },
+    {
+      "path": "forest_belt_a54.gd",
+      "sha": "3ee205c8e297b57d8fbd26da9f7c84706bbecff7",
+      "verified": true,
+      "bytes": 2498,
+      "hits": []
+    },
+    {
+      "path": "forest_card_a31.gdshader",
+      "sha": "a3ef0c969e97a6c6fa8608d6bcf4ee350f060111",
+      "verified": true,
+      "bytes": 858,
+      "hits": []
+    },
+    {
+      "path": "forest_card_a31_a122.gdshader",
+      "sha": "084e6dfe5ff0d448b71ece39125e025e4ee342c2",
+      "verified": true,
+      "bytes": 1237,
+      "hits": []
+    },
+    {
+      "path": "forest_card_a73.gdshader",
+      "sha": "7107de2a3266ec4d979d9077a4414321be1a00e6",
+      "verified": true,
+      "bytes": 2178,
+      "hits": []
+    },
+    {
+      "path": "forest_card_a73_a122.gdshader",
+      "sha": "8b678f6832ad31b3226ae4f29649ddc35614be04",
+      "verified": true,
+      "bytes": 2591,
+      "hits": []
+    },
+    {
+      "path": "forest_standard_card_a122.gdshader",
+      "sha": "3c53dd801625b4b1826ec57f61d628b6281d8683",
+      "verified": true,
+      "bytes": 1680,
+      "hits": []
+    },
+    {
+      "path": "game_state.gd",
+      "sha": "91ea665e55822753e97870ba7e4075870d60bd1b",
+      "verified": true,
+      "bytes": 1723,
+      "hits": []
+    },
+    {
+      "path": "gameplay_input_gate_s9.gd",
+      "sha": "4b59aa2f19fe664cd7f6c508089b96b27e508607",
+      "verified": true,
+      "bytes": 2081,
+      "hits": []
+    },
+    {
+      "path": "garden_batch_a58.gd",
+      "sha": "28c83aafc21d508c643d149dcf118330210cf6f8",
+      "verified": true,
+      "bytes": 3424,
+      "hits": []
+    },
+    {
+      "path": "garden_layers_a112_candidate.gd",
+      "sha": "14c9f04480fad4d6958443e699ba1b09fcbe5473",
+      "verified": true,
+      "bytes": 8207,
+      "hits": []
+    },
+    {
+      "path": "garden_layers_a112_r2_world_binding.gd",
+      "sha": "85b56568ce32fb0e5fe3ca2052b79272a97594a1",
+      "verified": true,
+      "bytes": 7392,
+      "hits": []
+    },
+    {
+      "path": "garden_layers_a113_r2_verified_binding.gd",
+      "sha": "09e22e2f28e4e0e864bdaf1c4f6b07621b3114e6",
+      "verified": true,
+      "bytes": 6904,
+      "hits": []
+    },
+    {
+      "path": "grass_a43_blade.gdshader",
+      "sha": "eb83dbc599dc4f59f107041c6fd6880f6b4ae8bc",
+      "verified": true,
+      "bytes": 1399,
+      "hits": []
+    },
+    {
+      "path": "grass_a54_field.gd",
+      "sha": "17e9d6ad6c8c0a0d1d9c53da3ba48c12267c41ba",
+      "verified": true,
+      "bytes": 6022,
+      "hits": []
+    },
+    {
+      "path": "grass_a54_leaf.gdshader",
+      "sha": "53129ebc31db4b71e04106be2437f1a32a5aecdf",
+      "verified": true,
+      "bytes": 1312,
+      "hits": []
+    },
+    {
+      "path": "grass_a54_streaming.gd",
+      "sha": "3d7fd83dd6083d432eb26c46b814b15e89fe9280",
+      "verified": true,
+      "bytes": 3252,
+      "hits": []
+    },
+    {
+      "path": "greenhouse_a16_builder.gd",
+      "sha": "21e24d7ce618d90f29885c55e5364baced700fe2",
+      "verified": true,
+      "bytes": 15868,
+      "hits": []
+    },
+    {
+      "path": "greenhouse_a16_door.gd",
+      "sha": "6b8b78fc1b980ba17481f94cef1ebd4905fd7d83",
+      "verified": true,
+      "bytes": 3237,
+      "hits": []
+    },
+    {
+      "path": "greenhouse_a16_film.gdshader",
+      "sha": "5561bbbdf8d3142e2f07e1b80655d2ff901ddd48",
+      "verified": true,
+      "bytes": 624,
+      "hits": []
+    },
+    {
+      "path": "greenhouse_a16_harvest.gd",
+      "sha": "9c868f5104624eb1f017fe1f3c7e4f3973dc75a6",
+      "verified": true,
+      "bytes": 1666,
+      "hits": []
+    },
+    {
+      "path": "greenhouse_a16_screen.gdshader",
+      "sha": "53b28790e86579109ea14914a7703266dacca403",
+      "verified": true,
+      "bytes": 582,
+      "hits": []
+    },
+    {
+      "path": "greenhouse_a16_valve.gd",
+      "sha": "6bf6e8b01e44a8224f06e2fb5783287cc4642866",
+      "verified": true,
+      "bytes": 2521,
+      "hits": []
+    },
+    {
+      "path": "greenhouse_a33_builder.gd",
+      "sha": "48b3bcd8646071bbd7c1ed24c90436cff9da7fb3",
+      "verified": true,
+      "bytes": 1720,
+      "hits": []
+    },
+    {
+      "path": "house_a100_interior_builder.gd",
+      "sha": "5a9464b31ad46975b16dbdd5214fce969c2c3d1b",
+      "verified": true,
+      "bytes": 11104,
+      "hits": []
+    },
+    {
+      "path": "house_a100_interior_r3_candidate.gd",
+      "sha": "4eca6bf02d2555f64774a5389675326d3a19668e",
+      "verified": true,
+      "bytes": 10754,
+      "hits": []
+    },
+    {
+      "path": "house_a100_interior_r4_candidate.gd",
+      "sha": "725c585bb22250490b89eef91ec2b45f7f83cf90",
+      "verified": true,
+      "bytes": 15619,
+      "hits": []
+    },
+    {
+      "path": "house_a100_interior_r51_candidate.gd",
+      "sha": "dc62923d80949a9ed22244ba1526c6f7720d2c3f",
+      "verified": true,
+      "bytes": 7595,
+      "hits": []
+    },
+    {
+      "path": "house_a112_interior_r61_candidate.gd",
+      "sha": "c31e1eeba407d0f1c1bd21a3755751f7f22db300",
+      "verified": true,
+      "bytes": 1740,
+      "hits": []
+    },
+    {
+      "path": "house_a112_interior_r6_candidate.gd",
+      "sha": "18afd7366d68f762eb04c996ee0aa470117e6e01",
+      "verified": true,
+      "bytes": 8289,
+      "hits": []
+    },
+    {
+      "path": "house_a115_r61_seating_overlay.gd",
+      "sha": "8167fa9e03faead2c28cc1ce1be366525bc54d22",
+      "verified": true,
+      "bytes": 2786,
+      "hits": []
+    },
+    {
+      "path": "house_a15_builder.gd",
+      "sha": "479ace6ad2d23ee82b7a468c271929c3e4666cba",
+      "verified": true,
+      "bytes": 33169,
+      "hits": []
+    },
+    {
+      "path": "house_station_anchors_a100.gd",
+      "sha": "53f67cafc8f7825a4596b1ac5458367a2ac1cbe4",
+      "verified": true,
+      "bytes": 3829,
+      "hits": []
+    },
+    {
+      "path": "house_visual_prototype_cache_a115.gd",
+      "sha": "4d630625be6f4a09959a53c08cecaa5980d75a1d",
+      "verified": true,
+      "bytes": 1532,
+      "hits": []
+    },
+    {
+      "path": "immersive_hud_a95r2.gd",
+      "sha": "3b6e210b3ed570e70feaab6d6b1d2b10080a4f83",
+      "verified": true,
+      "bytes": 14182,
+      "hits": []
+    },
+    {
+      "path": "kitchen_source_fit_a112_r6.gd",
+      "sha": "affdf0c485744a4f669abf74800fc7e11bf7edb7",
+      "verified": true,
+      "bytes": 3634,
+      "hits": []
+    },
+    {
+      "path": "kitchen_source_fit_a112_r61.gd",
+      "sha": "920aa2e65ec92d47725d9fed468b1ad4827d8555",
+      "verified": true,
+      "bytes": 2447,
+      "hits": []
+    },
+    {
+      "path": "kitchen_station_interactable_s4.gd",
+      "sha": "e7d123e11c479cebf13603f6936a51d58709d67f",
+      "verified": true,
+      "bytes": 1002,
+      "hits": []
+    },
+    {
+      "path": "kitchen_station_visuals_a100.gd",
+      "sha": "2fea6429b1fc930dfccdc2efc82a56e74e31a443",
+      "verified": true,
+      "bytes": 7042,
+      "hits": []
+    },
+    {
+      "path": "kitchen_station_visuals_s4.gd",
+      "sha": "1af738445cb7b58a96f807522ada808519b861ad",
+      "verified": true,
+      "bytes": 12225,
+      "hits": []
+    },
+    {
+      "path": "kitchen_stations_a100.gd",
+      "sha": "7aebff5b4dbfe0fa5f2b0056031a3b45e3453809",
+      "verified": true,
+      "bytes": 2551,
+      "hits": []
+    },
+    {
+      "path": "kitchen_stations_a100r2_ui.gd",
+      "sha": "731470982e89ac215a794990669254b9beadade5",
+      "verified": true,
+      "bytes": 10255,
+      "hits": []
+    },
+    {
+      "path": "kitchen_stations_a112_r61_candidate.gd",
+      "sha": "0d923341861cf839b6452442d07c5c4f8e01359f",
+      "verified": true,
+      "bytes": 375,
+      "hits": []
+    },
+    {
+      "path": "kitchen_stations_s4.gd",
+      "sha": "319503bf0710063dfe1274bd3b4718ff27707a9d",
+      "verified": true,
+      "bytes": 16412,
+      "hits": []
+    },
+    {
+      "path": "lawn_coverage_a125.gd",
+      "sha": "0cec4c22d867a9c92575146cb73f273b576644da",
+      "verified": true,
+      "bytes": 3993,
+      "hits": []
+    },
+    {
+      "path": "lawn_pbr_a125r2_binding.gd",
+      "sha": "1fc9e1ee5ab04c2e04349764425a6cc9d045fe72",
+      "verified": true,
+      "bytes": 5117,
+      "hits": []
+    },
+    {
+      "path": "livestock_world_bindings_s5.gd",
+      "sha": "dec5890557bc78da8772c63575b0750609069895",
+      "verified": true,
+      "bytes": 4574,
+      "hits": []
+    },
+    {
+      "path": "lunar_binding_a121r2_photo_candidate.gd",
+      "sha": "7eb009db0c40c4c3b5f77a21d83a2e75574c2625",
+      "verified": true,
+      "bytes": 5692,
+      "hits": []
+    },
+    {
+      "path": "menu_a86.gd",
+      "sha": "4d83b61aaba92149af342a6de7ca1edcb0abce9b",
+      "verified": true,
+      "bytes": 6698,
+      "hits": []
+    },
+    {
+      "path": "menu_back_router_s10.gd",
+      "sha": "a17d3bb74c018ef0f55f9f852361804dc32c3543",
+      "verified": true,
+      "bytes": 7680,
+      "hits": []
+    },
+    {
+      "path": "menu_integrated_a113_r2_garden_candidate.gd",
+      "sha": "0fa570c243aec722f2aae386d7e2e4d6dbd8e8b2",
+      "verified": true,
+      "bytes": 1098,
+      "hits": []
+    },
+    {
+      "path": "menu_integrated_a114_apiary_candidate.gd",
+      "sha": "aab3b4b120c0d71f2f129a39e087e1b0bb8245bf",
+      "verified": true,
+      "bytes": 1007,
+      "hits": []
+    },
+    {
+      "path": "menu_integrated_a114_apiary_candidate.tscn",
+      "sha": "18909380142cf07e0e278c23732103e58bc77eab",
+      "verified": true,
+      "bytes": 312,
+      "hits": []
+    },
+    {
+      "path": "menu_integrated_a115_combined_candidate.gd",
+      "sha": "94020c07b94ac5e51f9c04b80e67467271f29b7c",
+      "verified": true,
+      "bytes": 1009,
+      "hits": []
+    },
+    {
+      "path": "menu_integrated_a115_combined_candidate.tscn",
+      "sha": "55b3fe00432541be3bdda20a059274f01bd71e38",
+      "verified": true,
+      "bytes": 316,
+      "hits": []
+    },
+    {
+      "path": "menu_integrated_a115_life_s7d_review.gd",
+      "sha": "9a7308316a17389b745b7e330168afe51f209852",
+      "verified": true,
+      "bytes": 1157,
+      "hits": []
+    },
+    {
+      "path": "menu_integrated_a115_life_s7d_review.tscn",
+      "sha": "bfb23292de36e09bca042f838e7484784e701a6a",
+      "verified": true,
+      "bytes": 307,
+      "hits": []
+    },
+    {
+      "path": "menu_integrated_a115_r5_seating_overlay.gd",
+      "sha": "3966c62cc29cbf0d55b665637aa3f03cd243958b",
+      "verified": true,
+      "bytes": 638,
+      "hits": []
+    },
+    {
+      "path": "menu_integrated_a115_r5_seating_overlay.tscn",
+      "sha": "c1e572ab89557799df69d0fe0aa3bed3fa73509c",
+      "verified": true,
+      "bytes": 333,
+      "hits": []
+    },
+    {
+      "path": "mobile_quality_a76.gd",
+      "sha": "c60ba1aa75932654daf8f6ede21daa757db3f289",
+      "verified": true,
+      "bytes": 4399,
+      "hits": []
+    },
+    {
+      "path": "mobile_touch_router_a84.gd",
+      "sha": "c8aa8cf2e6fb51ac2eb773e78a0db9d27a24bfb0",
+      "verified": true,
+      "bytes": 3355,
+      "hits": []
+    },
+    {
+      "path": "mobile_touch_router_a89.gd",
+      "sha": "a123e7f9dbb4f8750956946a7224cb7e90a0280c",
+      "verified": true,
+      "bytes": 1039,
+      "hits": []
+    },
+    {
+      "path": "needs_seating_a115_r61_r5_qa.gd",
+      "sha": "670fc8d7d5c0a81675fa7b9c52ea9963d6a3d050",
+      "verified": true,
+      "bytes": 10106,
+      "hits": []
+    },
+    {
+      "path": "needs_seating_a115_r61_r5_qa.tscn",
+      "sha": "0dab729c33453b56ba35f664bafa5c6e493b57a4",
+      "verified": true,
+      "bytes": 195,
+      "hits": []
+    },
+    {
+      "path": "needs_station_interactable_s5.gd",
+      "sha": "fa619cdd39e1139eab8d7ff4bc78e482a5e6e647",
+      "verified": true,
+      "bytes": 920,
+      "hits": []
+    },
+    {
+      "path": "needs_stations_a100_r2.gd",
+      "sha": "e72e5aa581a41fd774230b9d2869b47035b517b1",
+      "verified": true,
+      "bytes": 2409,
+      "hits": []
+    },
+    {
+      "path": "needs_stations_a101_water_ui.gd",
+      "sha": "7b252fa9a4f7ae80e06121d1fd21e207d167a4e1",
+      "verified": true,
+      "bytes": 12816,
+      "hits": []
+    },
+    {
+      "path": "needs_stations_a112_r5_scoot.gd",
+      "sha": "8cc6a58f7726ec919af81a09b80ac2d6ca356d43",
+      "verified": true,
+      "bytes": 11556,
+      "hits": []
+    },
+    {
+      "path": "needs_stations_a115_r5_recovery.gd",
+      "sha": "e5dd27e424c62b06b965bcc849c9bf8f409fb5c6",
+      "verified": true,
+      "bytes": 1525,
+      "hits": []
+    },
+    {
+      "path": "needs_stations_a115_shower_occupancy.gd",
+      "sha": "6ef6afe5bc9244b5f85fe8f6cfac883071a553f7",
+      "verified": true,
+      "bytes": 3019,
+      "hits": []
+    },
+    {
+      "path": "needs_stations_a115_sleep_occupancy.gd",
+      "sha": "6e0b026768f95ab6d8171f211987f6b67e054ace",
+      "verified": true,
+      "bytes": 2706,
+      "hits": []
+    },
+    {
+      "path": "needs_stations_s5.gd",
+      "sha": "fd2c969557a54f2b341c5bff59cd7e4602ae1f30",
+      "verified": true,
+      "bytes": 10777,
+      "hits": []
+    },
+    {
+      "path": "planar_reflection_a29.gd",
+      "sha": "14e4b07c7606d57d733de2a17b3d509499530ea2",
+      "verified": true,
+      "bytes": 1728,
+      "hits": []
+    },
+    {
+      "path": "player_needs_state.gd",
+      "sha": "081c7a3a9e8110b7e3dff210e12b6ef9e265f643",
+      "verified": true,
+      "bytes": 16592,
+      "hits": []
+    },
+    {
+      "path": "qa_vehicle_lazy_a51.gd",
+      "sha": "bfba8efe4187c5d45f8200ab485f0705b960fbd0",
+      "verified": true,
+      "bytes": 18124,
+      "hits": []
+    },
+    {
+      "path": "qa_vehicle_lazy_a51.tscn",
+      "sha": "eeccb1dd3ae63bb2d01b76941a5ebf186cdfa213",
+      "verified": true,
+      "bytes": 173,
+      "hits": []
+    },
+    {
+      "path": "seating_motion_a112.gd",
+      "sha": "02fede75a5249fc968a1a5015a5dfdf760343b5c",
+      "verified": true,
+      "bytes": 8203,
+      "hits": []
+    },
+    {
+      "path": "seating_motion_a112_r5_scoot.gd",
+      "sha": "f70cecac9d847483414551bec71bc7bf5e0a432f",
+      "verified": true,
+      "bytes": 8734,
+      "hits": []
+    },
+    {
+      "path": "shower_fixture_a115_actual_qa.gd",
+      "sha": "ba201523869910d0e1fca50fbe2135228e9f799e",
+      "verified": true,
+      "bytes": 6793,
+      "hits": []
+    },
+    {
+      "path": "shower_fixture_a115_actual_qa.tscn",
+      "sha": "54e52e839467555c4e1183b480cbbbefddd3d2c3",
+      "verified": true,
+      "bytes": 194,
+      "hits": []
+    },
+    {
+      "path": "shower_fixture_a115_physical.gd",
+      "sha": "193333b0d23df60b5f08b170669c6eb6465fa017",
+      "verified": true,
+      "bytes": 5613,
+      "hits": []
+    },
+    {
+      "path": "sim_calendar_hud_s0.gd",
+      "sha": "14446adfa9870b9aee041f7b464286cf5c5d6fd2",
+      "verified": true,
+      "bytes": 13732,
+      "hits": []
+    },
+    {
+      "path": "sim_crop_growth_s2.gd",
+      "sha": "bf0fdd6171510c48b70d5a6b8bbbaf817042e7f7",
+      "verified": true,
+      "bytes": 9846,
+      "hits": []
+    },
+    {
+      "path": "sim_crop_ledger_director_s2.gd",
+      "sha": "f8d21b3d6f04330ad4cf4a8dbab582f56421c235",
+      "verified": true,
+      "bytes": 5112,
+      "hits": []
+    },
+    {
+      "path": "sim_economy_catalog_s4.gd",
+      "sha": "d57d47e069d37f196b628153566f423370ec6d0e",
+      "verified": true,
+      "bytes": 4284,
+      "hits": []
+    },
+    {
+      "path": "sim_feed_preservation_s7.gd",
+      "sha": "b8452c43488dd5c14e9787f0d300ee3933fd9468",
+      "verified": true,
+      "bytes": 23671,
+      "hits": []
+    },
+    {
+      "path": "sim_goods_ledger_s4.gd",
+      "sha": "78b6ba758baf551afc9c3716a2f762549d52c9fd",
+      "verified": true,
+      "bytes": 16113,
+      "hits": []
+    },
+    {
+      "path": "sim_goods_shop_hud_s4.gd",
+      "sha": "dcb89a16b5bc4ee2150eee13fa7d98feb9132349",
+      "verified": true,
+      "bytes": 24826,
+      "hits": []
+    },
+    {
+      "path": "sim_goods_shop_hud_s4r2.gd",
+      "sha": "8e1ff0c709aae2e265365722431c3c9f9f54b838",
+      "verified": true,
+      "bytes": 7568,
+      "hits": []
+    },
+    {
+      "path": "sim_kitchen_jobs_s4.gd",
+      "sha": "0f485edfb89d0e19d755e6e134a9e0e8a24b8ecc",
+      "verified": true,
+      "bytes": 13556,
+      "hits": []
+    },
+    {
+      "path": "sim_life_status_hud_s5.gd",
+      "sha": "4546cdc31501cb0c3db8bd8ba8e14ee19ab72609",
+      "verified": true,
+      "bytes": 14254,
+      "hits": []
+    },
+    {
+      "path": "sim_prepared_meal_bridge_s4.gd",
+      "sha": "b44c98b912d0855a6c7969bdd166abc12888a405",
+      "verified": true,
+      "bytes": 13892,
+      "hits": []
+    },
+    {
+      "path": "sim_prepared_nutrition_s4.gd",
+      "sha": "2d3c0df714a682414bcfb8d4860c274193f258c0",
+      "verified": true,
+      "bytes": 7516,
+      "hits": []
+    },
+    {
+      "path": "sim_world_climate_adapter_s1.gd",
+      "sha": "7cf7aae875c73d9f5c80e6558bcbe51fcb4e0748",
+      "verified": true,
+      "bytes": 3045,
+      "hits": []
+    },
+    {
+      "path": "sim_world_clock_s0.gd",
+      "sha": "77e7e4d31aaefe8cc5284ddf7b66682db18eaeb7",
+      "verified": true,
+      "bytes": 4029,
+      "hits": []
+    },
+    {
+      "path": "simulation/crop_profiles_s2.json",
+      "sha": "1163c477dae6f44669076e1b9388d2b8142f2e47",
+      "verified": true,
+      "bytes": 16934,
+      "hits": []
+    },
+    {
+      "path": "sleep_bed_a115_actual_qa.gd",
+      "sha": "507372c38c3ac474f723d58acead20c36f9bfe7d",
+      "verified": true,
+      "bytes": 5535,
+      "hits": []
+    },
+    {
+      "path": "sleep_bed_a115_actual_qa.tscn",
+      "sha": "c20b88b2f6ba9ff49f88ee74927a7f6d0988c8e4",
+      "verified": true,
+      "bytes": 192,
+      "hits": []
+    },
+    {
+      "path": "sleep_bed_occupancy_a115.gd",
+      "sha": "c4c89e6562b89f590b2067c5a70e4a50dbc1425f",
+      "verified": true,
+      "bytes": 5114,
+      "hits": []
+    },
+    {
+      "path": "static_batch_a53.gd",
+      "sha": "01934aa87d3b1dbbb88e128fe5c8bee47e84599a",
+      "verified": true,
+      "bytes": 3715,
+      "hits": []
+    },
+    {
+      "path": "test_a125_raw_lawn_bin.gd",
+      "sha": "3b3431393d3d1bad298a4c579dc7fd8a47bc78a3",
+      "verified": true,
+      "bytes": 719,
+      "hits": []
+    },
+    {
+      "path": "test_world_sfx_lifecycle.gd",
+      "sha": "e5d521d74062c6354edc4f855b153f8d8a7eeaae",
+      "verified": true,
+      "bytes": 1936,
+      "hits": []
+    },
+    {
+      "path": "tree_a26_far.gd",
+      "sha": "8cd09292256a70dbbc10b94efbb6eee616c7e8ed",
+      "verified": true,
+      "bytes": 2858,
+      "hits": []
+    },
+    {
+      "path": "tree_light_a122_candidate.gd",
+      "sha": "e7ed7c1816eff1d123563d97c2b7581bc75b605e",
+      "verified": true,
+      "bytes": 5940,
+      "hits": []
+    },
+    {
+      "path": "vehicle_lod_a51.gd",
+      "sha": "94507bcc37e3e8a95d4a180c156e6125fca77ed8",
+      "verified": true,
+      "bytes": 10549,
+      "hits": []
+    },
+    {
+      "path": "vehicle_lod_a51_baseline.gd",
+      "sha": "2cf1ea333b26736684fd361f2661612902931c0e",
+      "verified": true,
+      "bytes": 2459,
+      "hits": []
+    },
+    {
+      "path": "workshop_a17_builder.gd",
+      "sha": "a435319c1a760ef989be1deada7e4c01ee1d85e4",
+      "verified": true,
+      "bytes": 17684,
+      "hits": []
+    },
+    {
+      "path": "animal_a21_bake.gd",
+      "sha": "694e90c984aa9eae00ef01266062a46c5b69ce1a",
+      "verified": true,
+      "hits": [],
+      "bytes": 2640
+    },
+    {
+      "path": "animal_a21_feeder.gd",
+      "sha": "8bda45a173d14446b0e971e14fb640257ec8e6c7",
+      "verified": true,
+      "hits": [],
+      "bytes": 1456
+    },
+    {
+      "path": "animal_a21_inspect.gd",
+      "sha": "fa24f7f0b2a87e7e42e568147b8f9198b00dced3",
+      "verified": true,
+      "hits": [],
+      "bytes": 1012
+    },
+    {
+      "path": "animal_a21_lazy_visuals_a111_candidate.gd",
+      "sha": "6b4a85db470b4060a33be3c39456a17f0a4313f0",
+      "verified": true,
+      "hits": [],
+      "bytes": 4896
+    },
+    {
+      "path": "animal_a21_manager.gd",
+      "sha": "ecbaeb44d5ca2032627b550804c0744750be3d89",
+      "verified": true,
+      "hits": [],
+      "bytes": 10713
+    },
+    {
+      "path": "animal_a21_supply.gd",
+      "sha": "71b75f833a183c0ebe453e02957b5352ed50e968",
+      "verified": true,
+      "hits": [],
+      "bytes": 1669
+    },
+    {
+      "path": "animal_a42_restore.gd",
+      "sha": "f03d0ffdcf7dc9648c3b5e24488b63b83fe6ee43",
+      "verified": true,
+      "hits": [],
+      "bytes": 1969
+    },
+    {
+      "path": "animal_a42_supply.gd",
+      "sha": "3df837d83584fb63de31d5e8bcda229ba7feab98",
+      "verified": true,
+      "hits": [],
+      "bytes": 1750
+    },
+    {
+      "path": "animal_a42_water.gd",
+      "sha": "2b4555baa84cd373390540b4c73e52acc9ccd2d3",
+      "verified": true,
+      "hits": [],
+      "bytes": 1540
+    },
+    {
+      "path": "animals_a21_herd.gd",
+      "sha": "b7e787df91673020ab8a627a859c3c3266c7a167",
+      "verified": true,
+      "hits": [],
+      "bytes": 3102
+    },
+    {
+      "path": "aquatic_a52.gd",
+      "sha": "3b69588acc5a637a75361b7fc1d7671da6b6c910",
+      "verified": true,
+      "hits": [],
+      "bytes": 5257
+    },
+    {
+      "path": "architecture_a75_rib_lod.gd",
+      "sha": "d5015986873d6609c93822478111cc2ccee741cf",
+      "verified": true,
+      "hits": [],
+      "bytes": 2772
+    },
+    {
+      "path": "assets/avatar-a90/sole-samples.json",
+      "sha": "83eadd1f888cb4be5717ad0f4c1abce734536c82",
+      "verified": true,
+      "hits": [],
+      "bytes": 85584
+    },
+    {
+      "path": "assets/avatar-a94-stable/manifest-detail.json",
+      "sha": "22eed8f0b5fd76fb3af7e0c45a40bab92376cd79",
+      "verified": true,
+      "hits": [
+        "52de65b9ae4c3641f825710415dd01540a000ec3ce8dca0bb61dfe6913abe71f",
+        "candidate_sha256"
+      ],
+      "bytes": 2849
+    },
+    {
+      "path": "assets/avatar-a94-stable/manifest-eco.json",
+      "sha": "7bcaec3aff0ad3850f25b5779868f7ab53d1bd19",
+      "verified": true,
+      "hits": [
+        "e4107ddc1007e70011abd678a52d0ec542f3e8dc602d56f60eb85694660c9349",
+        "candidate_sha256"
+      ],
+      "bytes": 2850
+    },
+    {
+      "path": "assets/climate-s1/ATTRIBUTION.txt",
+      "sha": "8289b0684767337cf46d739abdec6a5c4de32e30",
+      "verified": true,
+      "hits": [],
+      "bytes": 4260
+    },
+    {
+      "path": "assets/climate-s1/era5-rasau-jaya-2025-guard.json",
+      "sha": "61dad14a54e6cb1834c03e2b561125af9e70406a",
+      "verified": true,
+      "hits": [],
+      "bytes": 2066
+    },
+    {
+      "path": "assets/climate-s1/era5-weather-schema.json",
+      "sha": "32a64ce1d960b32975d45be70f460ed4238d0d2e",
+      "verified": true,
+      "hits": [],
+      "bytes": 6971
+    },
+    {
+      "path": "assets/forage-a71/manifest.json",
+      "sha": "0aa4a4f45b401e35a8b0c079696b1233af36ebad",
+      "verified": true,
+      "hits": [],
+      "bytes": 891
+    },
+    {
+      "path": "assets/generated/house-interior-a100/house-plan-r2.json",
+      "sha": "e04a44aea6cbda61a3e02814026bfd703968d044",
+      "verified": true,
+      "hits": [],
+      "bytes": 40077
+    },
+    {
+      "path": "assets/generated/house-interior-a100/r4-actual-engine-waypoints.json",
+      "sha": "28fb3655c538fd0bc53f1a74d317ebb8b3b85d5d",
+      "verified": true,
+      "hits": [],
+      "bytes": 21784
+    },
+    {
+      "path": "assets/generated/house-interior-r5/modern-armchair-manifest.json",
+      "sha": "c45815068a15c7977e4db7aa90fa92db18940b52",
+      "verified": true,
+      "hits": [],
+      "bytes": 2249
+    },
+    {
+      "path": "assets/generated/lunar-a110/source.json",
+      "sha": "06cbbc6d3e83c0927c3efc23f713b46452cdb98f",
+      "verified": true,
+      "hits": [],
+      "bytes": 569
+    },
+    {
+      "path": "assets/grip-a79/grip-can.json",
+      "sha": "75a260322f7f352858a38ad538b35cbff02e08d4",
+      "verified": true,
+      "hits": [
+        "ee5003d9d69aba9f8075c138985e42713da3cb5f771dcfab23c8391863f4dbb9",
+        "viewmodel_sha256"
+      ],
+      "bytes": 8486
+    },
+    {
+      "path": "assets/landscape-a112/dense-physical-bed-source-plan.json",
+      "sha": "df07d180ede87923f878b8496b03ac9b5bb919e8",
+      "verified": true,
+      "hits": [],
+      "bytes": 19317
+    },
+    {
+      "path": "bike_a51.gd",
+      "sha": "165b0d83c85025a8f9b7fae62be56b5efce0f96e",
+      "verified": true,
+      "hits": [],
+      "bytes": 9393
+    },
+    {
+      "path": "bike_a51_mount.gd",
+      "sha": "b43cce704cc27b63f5c417ab06b720e2a662d5f9",
+      "verified": true,
+      "hits": [],
+      "bytes": 140
+    },
+    {
+      "path": "bike_a51_rider.gd",
+      "sha": "7d7fc433cf2c4bfbe7af00b82e46a9df815b22c3",
+      "verified": true,
+      "hits": [],
+      "bytes": 3601
+    },
+    {
+      "path": "car_a50.gd",
+      "sha": "55cd919556a67dc827ea003a3fd3920f72260627",
+      "verified": true,
+      "hits": [],
+      "bytes": 9821
+    },
+    {
+      "path": "car_a50_driver.gd",
+      "sha": "3dbbbb9c496107be9322bee975153f82a6a1e307",
+      "verified": true,
+      "hits": [],
+      "bytes": 2255
+    },
+    {
+      "path": "car_a50_mount.gd",
+      "sha": "c29f8ddd46ca02660029067e5fe97b899184fd8a",
+      "verified": true,
+      "hits": [],
+      "bytes": 330
+    },
+    {
+      "path": "climate_director.gd",
+      "sha": "00a26d811a8b63812a2c1c77fc99ee93227d2cc1",
+      "verified": true,
+      "hits": [],
+      "bytes": 7470
+    },
+    {
+      "path": "climate_director_a109_solar_candidate.gd",
+      "sha": "346b61aa3482d80ad8e393507ba534229ce93498",
+      "verified": true,
+      "hits": [],
+      "bytes": 510
+    },
+    {
+      "path": "climate_director_a30.gd",
+      "sha": "43c31282d2dd6976790dc71f0735dd8131ec76b3",
+      "verified": true,
+      "hits": [],
+      "bytes": 1173
+    },
+    {
+      "path": "climate_director_a39.gd",
+      "sha": "f780b6ac9a41607c8e966f0c73cddba53001bab5",
+      "verified": true,
+      "hits": [],
+      "bytes": 1163
+    },
+    {
+      "path": "climate_sky.gdshader",
+      "sha": "f6d9dcf9440e4e5e935047207770635911eb99db",
+      "verified": true,
+      "hits": [],
+      "bytes": 1023
+    },
+    {
+      "path": "climate_sky_a109_solar_candidate.gdshader",
+      "sha": "0f5ea59d2a5145c8a02a755af374b2292f8c6c3f",
+      "verified": true,
+      "hits": [],
+      "bytes": 2379
+    },
+    {
+      "path": "climate_sky_a110_lunar_candidate.gdshader",
+      "sha": "d870d1c43296e9d6abe7733509032c9e72a8078e",
+      "verified": true,
+      "hits": [],
+      "bytes": 3842
+    },
+    {
+      "path": "climate_sky_a110r21_celestial_candidate.gdshader",
+      "sha": "a546d5df95f2c2cb3413e9721e688ac3acc3ffe0",
+      "verified": true,
+      "hits": [],
+      "bytes": 2872
+    },
+    {
+      "path": "courtyard_a23_blade.gdshader",
+      "sha": "cefa157c7d08beac69d13e3b4f91e9067b4bd008",
+      "verified": true,
+      "hits": [],
+      "bytes": 1224
+    },
+    {
+      "path": "courtyard_a23_ground.gdshader",
+      "sha": "08e5b3b7077e82121bb8ac735437bb5ecf58b58e",
+      "verified": true,
+      "hits": [],
+      "bytes": 1641
+    },
+    {
+      "path": "courtyard_a23_lab.gd",
+      "sha": "d5bc8b888801847343fec10e0134ad1a404c87f9",
+      "verified": true,
+      "hits": [],
+      "bytes": 16983
+    },
+    {
+      "path": "courtyard_a26_ground.gdshader",
+      "sha": "8369549b44b205b4f51d0df44c78c9001f6bcdff",
+      "verified": true,
+      "hits": [],
+      "bytes": 1641
+    },
+    {
+      "path": "courtyard_a30_ground.gdshader",
+      "sha": "a042065ddefc9857c50653a71a0c849cba5497d3",
+      "verified": true,
+      "hits": [],
+      "bytes": 2352
+    },
+    {
+      "path": "courtyard_a54_ground.gdshader",
+      "sha": "7597ad620a36d43c76392a38de8e85b211427d3f",
+      "verified": true,
+      "hits": [],
+      "bytes": 2354
+    },
+    {
+      "path": "courtyard_a57_ground.gdshader",
+      "sha": "1b5bbb5897c9c8a82a6f2ff7356d7840285aaabb",
+      "verified": true,
+      "hits": [],
+      "bytes": 3486
+    },
+    {
+      "path": "courtyard_a59_baked.gdshader",
+      "sha": "055f7de38b12d9f04adad55d07951c028a043174",
+      "verified": true,
+      "hits": [],
+      "bytes": 4425
+    },
+    {
+      "path": "courtyard_a74_ground.gdshader",
+      "sha": "e4c006073fcc208ba42265567ffd03441eb0849e",
+      "verified": true,
+      "hits": [],
+      "bytes": 5773
+    },
+    {
+      "path": "crop_a44_leaf.gdshader",
+      "sha": "5d5de122b04d074a563788320e7db17380479b05",
+      "verified": true,
+      "hits": [],
+      "bytes": 1618
+    },
+    {
+      "path": "crop_a44_material.gd",
+      "sha": "7f96e15eafe88d7d5fff6830987daf4ceecacb4a",
+      "verified": true,
+      "hits": [],
+      "bytes": 1111
+    },
+    {
+      "path": "crop_a47_impostor.gdshader",
+      "sha": "0cd685fb1ce742507cde8e8de345e11b1d50a53e",
+      "verified": true,
+      "hits": [],
+      "bytes": 535
+    },
+    {
+      "path": "crop_a54_leaf.gdshader",
+      "sha": "e73708ce1faf70facaa721902841bdb2a0a36172",
+      "verified": true,
+      "hits": [],
+      "bytes": 1619
+    },
+    {
+      "path": "crop_atlas_cpu_s2.gd",
+      "sha": "535bbf0d46863314a5e1026eff8b1731b75ebaf6",
+      "verified": true,
+      "hits": [],
+      "bytes": 1694
+    },
+    {
+      "path": "crop_cell_playable_s4.gd",
+      "sha": "0051fe8065a3175b25571ff6a664e0b485ce7cb9",
+      "verified": true,
+      "hits": [],
+      "bytes": 4222
+    },
+    {
+      "path": "crop_cell_visual_s2.gd",
+      "sha": "3f0cd29367ac80736cc7723f5ac37f7f470f1dc9",
+      "verified": true,
+      "hits": [],
+      "bytes": 10745
+    },
+    {
+      "path": "crop_field_a47.gd",
+      "sha": "358f28c515209e90af9d2a122de78d60f2dc1b30",
+      "verified": true,
+      "hits": [],
+      "bytes": 8219
+    },
+    {
+      "path": "crop_logistics_legacy_port_a99.gd",
+      "sha": "e13f29ab8c7d3decce04f48d4a7b62a72f09ca6e",
+      "verified": true,
+      "hits": [],
+      "bytes": 1780
+    },
+    {
+      "path": "crop_logistics_station_s4.gd",
+      "sha": "88fea2d5cb9fbbf77e8b9edf5be8254fea83a406",
+      "verified": true,
+      "hits": [],
+      "bytes": 6037
+    },
+    {
+      "path": "estate.gd",
+      "sha": "fa327b6c1794443dccef90313bb815a2024b75fe",
+      "verified": true,
+      "hits": [],
+      "bytes": 41594
+    },
+    {
+      "path": "estate_a31.gd",
+      "sha": "93a03d14949a8dedcea518baa7a2dc12486739bb",
+      "verified": true,
+      "hits": [],
+      "bytes": 2979
+    },
+    {
+      "path": "estate_a33.gd",
+      "sha": "5aebbbb7f0b88a15a6b9a2556c5ed7b8b63acf53",
+      "verified": true,
+      "hits": [],
+      "bytes": 5500
+    },
+    {
+      "path": "estate_a35.gd",
+      "sha": "8fc4e5172a37e0061cf8407aa62a07642443f377",
+      "verified": true,
+      "hits": [],
+      "bytes": 7148
+    },
+    {
+      "path": "estate_a37.gd",
+      "sha": "da0739d05eb12a056f740f0295d2fba2b1b86a29",
+      "verified": true,
+      "hits": [],
+      "bytes": 6282
+    },
+    {
+      "path": "estate_a40.gd",
+      "sha": "aca32464032713821a5b3a049ba64f64f3ca34ea",
+      "verified": true,
+      "hits": [],
+      "bytes": 5668
+    },
+    {
+      "path": "estate_a41.gd",
+      "sha": "67464eceb739d324cd15b0d9140fbb9a26e28d92",
+      "verified": true,
+      "hits": [],
+      "bytes": 8230
+    },
+    {
+      "path": "estate_a42.gd",
+      "sha": "3a719cb82da8ec5cb968b520b83039e757fdc0c0",
+      "verified": true,
+      "hits": [],
+      "bytes": 7495
+    },
+    {
+      "path": "estate_a46.gd",
+      "sha": "56ee102f4cae26e2e4315ecefb0c3349d3ae40a2",
+      "verified": true,
+      "hits": [],
+      "bytes": 5162
+    },
+    {
+      "path": "estate_a49.gd",
+      "sha": "d4d5f53a1fcbb000c855ea51284e1010dcb7396b",
+      "verified": true,
+      "hits": [],
+      "bytes": 7424
+    },
+    {
+      "path": "estate_a51.gd",
+      "sha": "244eaf39c1fa3c596fea1bc9fd80399475ccc1a6",
+      "verified": true,
+      "hits": [],
+      "bytes": 11720
+    },
+    {
+      "path": "estate_a53_profile.gd",
+      "sha": "86183a4662ff3bf33377b51e30897a4bff265ed2",
+      "verified": true,
+      "hits": [],
+      "bytes": 5232
+    },
+    {
+      "path": "estate_a55.gd",
+      "sha": "ff56bc04ead08b439add4a8a5e0df3f61c940a21",
+      "verified": true,
+      "hits": [],
+      "bytes": 4432
+    },
+    {
+      "path": "estate_a57.gd",
+      "sha": "f4b5dcdae2c4828e7d1069f3370295568c71d62c",
+      "verified": true,
+      "hits": [],
+      "bytes": 3809
+    },
+    {
+      "path": "estate_a61.gd",
+      "sha": "f149ccd76df8c41049d5c811b99d5718060c32de",
+      "verified": true,
+      "hits": [],
+      "bytes": 1326
+    },
+    {
+      "path": "estate_a62.gd",
+      "sha": "913d1c09ac7b38d6a16f698fc5eaee6ded595888",
+      "verified": true,
+      "hits": [],
+      "bytes": 1569
+    },
+    {
+      "path": "estate_a62.tscn",
+      "sha": "965d827b0fb3178a2e493430d6437754c55ced0e",
+      "verified": true,
+      "hits": [],
+      "bytes": 168
+    },
+    {
+      "path": "estate_a66.gd",
+      "sha": "ea281d3d6626eecd992e1064764ee0a4ac9a51df",
+      "verified": true,
+      "hits": [],
+      "bytes": 1975
+    },
+    {
+      "path": "estate_a66.tscn",
+      "sha": "b92bbfcb743b9ac8200efbc27280c8a62ff1fb94",
+      "verified": true,
+      "hits": [],
+      "bytes": 168
+    },
+    {
+      "path": "estate_a71.gd",
+      "sha": "06459c46bedfc5d38738cad2ad8cb73e79e8f2cf",
+      "verified": true,
+      "hits": [],
+      "bytes": 1668
+    },
+    {
+      "path": "estate_a71.tscn",
+      "sha": "cd6bf4076ad3402567332a9c6ae834e70ff9a6f0",
+      "verified": true,
+      "hits": [],
+      "bytes": 168
+    },
+    {
+      "path": "estate_a78.gd",
+      "sha": "655a248eae9163ddf44672263ace06c9af86d62e",
+      "verified": true,
+      "hits": [],
+      "bytes": 5311
+    },
+    {
+      "path": "estate_a78.tscn",
+      "sha": "fcabea2df072b05a1eeb6955432b49b50b762402",
+      "verified": true,
+      "hits": [],
+      "bytes": 168
+    },
+    {
+      "path": "estate_a84_a86_candidate.tscn",
+      "sha": "0c09c2d18b119b063273bc27fc94f47b4ac1eafb",
+      "verified": true,
+      "hits": [],
+      "bytes": 188
+    },
+    {
+      "path": "estate_a86.gd",
+      "sha": "b4602bcc1f81617de8d0c0127361b2c90f6676a7",
+      "verified": true,
+      "hits": [],
+      "bytes": 4363
+    },
+    {
+      "path": "estate_a86.tscn",
+      "sha": "c01f0f39af56d3c05946476c6ccf089a50e88bf4",
+      "verified": true,
+      "hits": [],
+      "bytes": 168
+    },
+    {
+      "path": "estate_a89_controls_candidate.gd",
+      "sha": "4f5b0b909f9de5cda0ef51254d5ee1f1d459f4f4",
+      "verified": true,
+      "hits": [],
+      "bytes": 1699
+    },
+    {
+      "path": "estate_a89_controls_candidate.tscn",
+      "sha": "9a1bbc31c6589bbb38db453b72f4f11414f35d8d",
+      "verified": true,
+      "hits": [],
+      "bytes": 195
+    },
+    {
+      "path": "estate_a95.gd",
+      "sha": "a434d4f04bd91ed6ec61e690aad095f6beb1d917",
+      "verified": true,
+      "hits": [],
+      "bytes": 1661
+    },
+    {
+      "path": "estate_a95.tscn",
+      "sha": "ec83937bacbb7bc01fabb9ee8ee54a0404fa2fb5",
+      "verified": true,
+      "hits": [],
+      "bytes": 176
+    },
+    {
+      "path": "estate_a95r2.tscn",
+      "sha": "ce9d7736a23e80e7dfe8a57fbd1d0a7f9080013d",
+      "verified": true,
+      "hits": [],
+      "bytes": 172
+    },
+    {
+      "path": "estate_bank_trial.gdshader",
+      "sha": "bf32d3921346a10613ee7bc3a37a986f41e7e064",
+      "verified": true,
+      "hits": [],
+      "bytes": 1208
+    },
+    {
+      "path": "estate_crop_simulation_a100.tscn",
+      "sha": "f0255cc10b10920393b6b0077d24ff1989d54261",
+      "verified": true,
+      "hits": [],
+      "bytes": 190
+    },
+    {
+      "path": "estate_door.gd",
+      "sha": "8b1dc64969544132acda7bbd9c60b0c9ff53d91d",
+      "verified": true,
+      "hits": [],
+      "bytes": 6521
+    },
+    {
+      "path": "estate_foliage.gd",
+      "sha": "f3b46b23ce03a6698bf512daa68d6407961b1464",
+      "verified": true,
+      "hits": [],
+      "bytes": 9882
+    },
+    {
+      "path": "estate_garden_a112_r2_world_qa.gd",
+      "sha": "0a70d797705256de063f0911070e2cd3fd312e3a",
+      "verified": true,
+      "hits": [],
+      "bytes": 5380
+    },
+    {
+      "path": "estate_garden_a112_r2_world_qa.tscn",
+      "sha": "82eb1832493e8f43a164c9503831cfa27b16d431",
+      "verified": true,
+      "hits": [],
+      "bytes": 190
+    },
+    {
+      "path": "estate_gate.gd",
+      "sha": "b3fe7d8cd94ac9d036c14a64ea6a517b9c7ad754",
+      "verified": true,
+      "hits": [],
+      "bytes": 7241
+    },
+    {
+      "path": "estate_geometry.gd",
+      "sha": "f79f56090a7ca3bbb2496bcfd1640151121de85c",
+      "verified": true,
+      "hits": [],
+      "bytes": 29417
+    },
+    {
+      "path": "estate_geometry_a31.gd",
+      "sha": "e67da3569c77f3e77653547f08423262c6556ed1",
+      "verified": true,
+      "hits": [],
+      "bytes": 4047
+    },
+    {
+      "path": "estate_geometry_a47.gd",
+      "sha": "c903b2d538136a352b866b0ad0608fabce014420",
+      "verified": true,
+      "hits": [],
+      "bytes": 1728
+    },
+    {
+      "path": "estate_geometry_a52.gd",
+      "sha": "49f94ac1a694272b9267812d56d62be774a3444d",
+      "verified": true,
+      "hits": [],
+      "bytes": 1765
+    },
+    {
+      "path": "estate_glazing.gdshader",
+      "sha": "50359c3d4b1eb0587a66a56c9e9669cad1954d9f",
+      "verified": true,
+      "hits": [],
+      "bytes": 905
+    },
+    {
+      "path": "estate_homestead_a100_candidate.gd",
+      "sha": "68add32e1875b3bb61faef6efcda0da1f5fa6600",
+      "verified": true,
+      "hits": [],
+      "bytes": 415
+    },
+    {
+      "path": "estate_homestead_a100_r31_candidate.gd",
+      "sha": "fc13eb6dc22282aac2904470981169d52fbf286c",
+      "verified": true,
+      "hits": [],
+      "bytes": 421
+    },
+    {
+      "path": "estate_homestead_a100_r4_candidate.gd",
+      "sha": "0a656a28e05d6fa324a2b038677fb72433e5b102",
+      "verified": true,
+      "hits": [],
+      "bytes": 420
+    },
+    {
+      "path": "estate_homestead_a100_r51_candidate.gd",
+      "sha": "0bcf2b6771383ed7b16b78951402c526613591fe",
+      "verified": true,
+      "hits": [],
+      "bytes": 421
+    },
+    {
+      "path": "estate_hydrography.gd",
+      "sha": "4861448595a83d18b6a9dbca793bd3fe11652529",
+      "verified": true,
+      "hits": [],
+      "bytes": 6457
+    },
+    {
+      "path": "estate_integrated_a107_s7_candidate.gd",
+      "sha": "1a7e8c4597a738ab0d55570cee9c9170b6ce1030",
+      "verified": true,
+      "hits": [],
+      "bytes": 1346
+    },
+    {
+      "path": "estate_integrated_a111_candidate.tscn",
+      "sha": "262e20224541d3ef6235ea7533b66d67af99cbf9",
+      "verified": true,
+      "hits": [],
+      "bytes": 194
+    },
+    {
+      "path": "estate_integrated_a111_candidate_qa.tscn",
+      "sha": "8e8604a9148d22e74277d97f4aa6a929761ea4bc",
+      "verified": true,
+      "hits": [],
+      "bytes": 199
+    },
+    {
+      "path": "estate_integrated_a112_lunar_candidate.tscn",
+      "sha": "b23aec41d32f97746cad1af6045b9037cbf1659b",
+      "verified": true,
+      "hits": [],
+      "bytes": 206
+    },
+    {
+      "path": "estate_integrated_a112_lunar_candidate_qa.tscn",
+      "sha": "8ad05b1d4e203521721da9c2dad3c36bf3753579",
+      "verified": true,
+      "hits": [],
+      "bytes": 212
+    },
+    {
+      "path": "estate_integrated_a113_r2_garden_candidate.gd",
+      "sha": "7fea6b4873caa914e7d8299bb2c637a2bdbd117d",
+      "verified": true,
+      "hits": [],
+      "bytes": 2569
+    },
+    {
+      "path": "estate_integrated_a113_r2_garden_candidate.tscn",
+      "sha": "87803bae5c4a94cb1d1bef0bc8ad65757315d606",
+      "verified": true,
+      "hits": [],
+      "bytes": 212
+    },
+    {
+      "path": "estate_integrated_a113_r2_garden_candidate_qa.gd",
+      "sha": "a43efddbd332757ee0bcb1d9989d99c87243c610",
+      "verified": true,
+      "hits": [],
+      "bytes": 6558
+    },
+    {
+      "path": "estate_integrated_a113_r2_garden_candidate_qa.tscn",
+      "sha": "002f4a97d1c0f8010e8877c7c7170e6e169c6c71",
+      "verified": true,
+      "hits": [],
+      "bytes": 217
+    },
+    {
+      "path": "estate_integrated_a113_resource_candidate.gd",
+      "sha": "df372bd3ef6bf836976f11ba2d79d1416c861108",
+      "verified": true,
+      "hits": [],
+      "bytes": 1332
+    },
+    {
+      "path": "estate_integrated_a113_resource_candidate.tscn",
+      "sha": "e6bddb68f449edadbcc7634544f92096cc5f8509",
+      "verified": true,
+      "hits": [],
+      "bytes": 212
+    },
+    {
+      "path": "estate_integrated_a113_resource_candidate_qa.gd",
+      "sha": "77610616622df743a1a970ad648742e5a338ac3a",
+      "verified": true,
+      "hits": [],
+      "bytes": 907
+    },
+    {
+      "path": "estate_integrated_a113_resource_candidate_qa.tscn",
+      "sha": "4f29a5f649bc6702ac4e4da608d0abecfc1f8c50",
+      "verified": true,
+      "hits": [],
+      "bytes": 217
+    },
+    {
+      "path": "estate_integrated_r2_a101.gd",
+      "sha": "2c0752faec9af98d8c21a4a961cdcba5fa8ad72d",
+      "verified": true,
+      "hits": [],
+      "bytes": 8203
+    },
+    {
+      "path": "estate_integrated_r2_a101.tscn",
+      "sha": "390ccc97e0c3b9220337c18c4d7c70c7f04b82ac",
+      "verified": true,
+      "hits": [],
+      "bytes": 187
+    },
+    {
+      "path": "estate_integrated_r31_a104.gd",
+      "sha": "3650abc427c1080740c563421b9520d2c0c369e1",
+      "verified": true,
+      "hits": [],
+      "bytes": 1160
+    },
+    {
+      "path": "estate_integrated_r31_a104.tscn",
+      "sha": "f7d7439011e3ad72b6deacf696abdb6457a0cd38",
+      "verified": true,
+      "hits": [],
+      "bytes": 189
+    },
+    {
+      "path": "estate_integrated_r4_a105.gd",
+      "sha": "d6c68a51de59c7203e0155564e86f29d852e896e",
+      "verified": true,
+      "hits": [],
+      "bytes": 1066
+    },
+    {
+      "path": "estate_integrated_r4_a105.tscn",
+      "sha": "3a4caef21b88bac1233e31774986adbb7773a9bf",
+      "verified": true,
+      "hits": [],
+      "bytes": 187
+    },
+    {
+      "path": "estate_integrated_r4_a105_qa.gd",
+      "sha": "45e7b1960ae4ac00edd8b3ea3ad21326adb4cacc",
+      "verified": true,
+      "hits": [],
+      "bytes": 6681
+    },
+    {
+      "path": "estate_integrated_r4_a105_qa.tscn",
+      "sha": "4e2f04158459f184d1c8cd458472cb87e1ab0d95",
+      "verified": true,
+      "hits": [],
+      "bytes": 190
+    },
+    {
+      "path": "estate_integrated_r4_s6_a106.gd",
+      "sha": "fcb3f57557f98ba7ad46a237a39683be5b3f11a4",
+      "verified": true,
+      "hits": [],
+      "bytes": 2256
+    },
+    {
+      "path": "estate_integrated_r4_s6_a106.tscn",
+      "sha": "f01814e2b5caa22a30e09018cadf9fad2137e0fa",
+      "verified": true,
+      "hits": [],
+      "bytes": 190
+    },
+    {
+      "path": "estate_integrated_r4_s6_a106_qa.gd",
+      "sha": "70c5d51f699b52e7f0f4d405a2a91be79c10ca27",
+      "verified": true,
+      "hits": [],
+      "bytes": 9737
+    },
+    {
+      "path": "estate_integrated_r4_s6_a106_qa.tscn",
+      "sha": "24369c81921da2139aa9b20fcdb2aaf7571eb0ee",
+      "verified": true,
+      "hits": [],
+      "bytes": 193
+    },
+    {
+      "path": "estate_lighting_a100_interior_candidate.gd",
+      "sha": "2e1dee99359eb500cf0cc007196ecd859f726c23",
+      "verified": true,
+      "hits": [],
+      "bytes": 2178
+    },
+    {
+      "path": "estate_lighting_a100_r4_candidate.gd",
+      "sha": "ef731fabb2c210bc1511293514ab016e4f28d84d",
+      "verified": true,
+      "hits": [],
+      "bytes": 799
+    },
+    {
+      "path": "estate_lighting_a55.gd",
+      "sha": "15395e2a5c914e87af45d2e93ec2086d841ef561",
+      "verified": true,
+      "hits": [],
+      "bytes": 11411
+    },
+    {
+      "path": "estate_live_aerial_map_a97_runtime.tscn",
+      "sha": "a47ab1a97d9b98fbf6e9c6d4fb75ceebdf5848bb",
+      "verified": true,
+      "hits": [],
+      "bytes": 192
+    },
+    {
+      "path": "estate_livestock_stream_a111_qa.gd",
+      "sha": "a4629df7ad7f1d97d2f20fb8893d30356ee0bb80",
+      "verified": true,
+      "hits": [],
+      "bytes": 4203
+    },
+    {
+      "path": "estate_livestock_stream_a111_qa.tscn",
+      "sha": "f9df5dc19046dc059272c2b2b6aaaae340911e22",
+      "verified": true,
+      "hits": [],
+      "bytes": 202
+    },
+    {
+      "path": "estate_livestock_utility_installer_s6.gd",
+      "sha": "b26795b0ae11d0e234d31d52705289665c9b90ab",
+      "verified": true,
+      "hits": [],
+      "bytes": 3508
+    },
+    {
+      "path": "estate_livestock_utility_installer_s6_a104.gd",
+      "sha": "d02e213169c6a3b8c8e7bbd3bb5037f876dfbe84",
+      "verified": true,
+      "hits": [],
+      "bytes": 1571
+    },
+    {
+      "path": "estate_pickup.gd",
+      "sha": "961a031097460b7957de946dc033882d7d6b4213",
+      "verified": true,
+      "hits": [],
+      "bytes": 2261
+    },
+    {
+      "path": "estate_player_a79.gd",
+      "sha": "09abde03bfe9170287d7d53b4a1a47268cad8919",
+      "verified": true,
+      "hits": [],
+      "bytes": 9176
+    },
+    {
+      "path": "estate_player_a87.gd",
+      "sha": "aed117179db1a4f640cf2422e4a43f6642457129",
+      "verified": true,
+      "hits": [],
+      "bytes": 6781
+    },
+    {
+      "path": "estate_player_a90_r2.gd",
+      "sha": "2692f491ede93a22c1c445b27a1fa5ae7cd83e22",
+      "verified": true,
+      "hits": [],
+      "bytes": 7439
+    },
+    {
+      "path": "estate_player_a94_stable_blink.gd",
+      "sha": "c969324abac9ec60a94c7b56742abb3591e5108c",
+      "verified": true,
+      "hits": [],
+      "bytes": 3326
+    },
+    {
+      "path": "estate_pocket_door_a100.gd",
+      "sha": "0248317176970861de6cf588440c16fb046194cb",
+      "verified": true,
+      "hits": [],
+      "bytes": 2172
+    },
+    {
+      "path": "estate_proxy_replacement_a32.gd",
+      "sha": "15304dfec8fcc87d287eaa44e6af301eb38dfbfe",
+      "verified": true,
+      "hits": [],
+      "bytes": 4463
+    },
+    {
+      "path": "estate_resource_gate_a113.gd",
+      "sha": "a8e40c02e582a74510df6b31f5704a75d61bd0b6",
+      "verified": true,
+      "hits": [],
+      "bytes": 2288
+    },
+    {
+      "path": "estate_simulation_a98.gd",
+      "sha": "86f771d7b26eaa1acf3e4f63705bc76254f50d6c",
+      "verified": true,
+      "hits": [],
+      "bytes": 2084
+    },
+    {
+      "path": "estate_simulation_a98.tscn",
+      "sha": "32e8273ae642076afbc00739f3bf281fbd8bf0f9",
+      "verified": true,
+      "hits": [],
+      "bytes": 178
+    },
+    {
+      "path": "estate_simulation_director_a99.tscn",
+      "sha": "158a9dbb1373b57cc1380c4cabe4adc3acb16f2b",
+      "verified": true,
+      "hits": [],
+      "bytes": 197
+    },
+    {
+      "path": "estate_solar_a109_successor_proposal.gd",
+      "sha": "f75c074289b60d1ee9ef58dfcd4d4f7b6e5fc837",
+      "verified": true,
+      "hits": [],
+      "bytes": 1160
+    },
+    {
+      "path": "estate_terrain.gdshader",
+      "sha": "27ed99982f2b5226eb38051a087a2dc9af0e5d37",
+      "verified": true,
+      "hits": [],
+      "bytes": 5114
+    },
+    {
+      "path": "estate_terrain_a45.gdshader",
+      "sha": "14ba1056e0005bd2ecbcb5080633a3a794a34409",
+      "verified": true,
+      "hits": [],
+      "bytes": 5575
+    },
+    {
+      "path": "estate_terrain_a47.gdshader",
+      "sha": "c8569e2c9fc2ee7a06f47e0926bbba43a468589a",
+      "verified": true,
+      "hits": [],
+      "bytes": 5909
+    },
+    {
+      "path": "estate_terrain_a54.gdshader",
+      "sha": "a28d46f5adb11dd0973379b0e37a918e8424ae88",
+      "verified": true,
+      "hits": [],
+      "bytes": 5921
+    },
+    {
+      "path": "estate_terrain_a57.gdshader",
+      "sha": "3c0f87fe1becb180560ac4502594403b07e7c972",
+      "verified": true,
+      "hits": [],
+      "bytes": 6202
+    },
+    {
+      "path": "estate_terrain_a58.gdshader",
+      "sha": "ed2bead15031350d0ecafac8b475a533844cf004",
+      "verified": true,
+      "hits": [],
+      "bytes": 7686
+    },
+    {
+      "path": "estate_water_a52.gdshader",
+      "sha": "b00da30cf2f7ba03fdf6aaa397515b3f9fca696c",
+      "verified": true,
+      "hits": [],
+      "bytes": 1903
+    },
+    {
+      "path": "estate_water_trial.gdshader",
+      "sha": "5758159edf764881fad7d47dc91bf1d67f764fa0",
+      "verified": true,
+      "hits": [],
+      "bytes": 1622
+    },
+    {
+      "path": "feedbank_a19_builder.gd",
+      "sha": "13ac1d8cf9e513dc783e87b1e19e4331d4693db1",
+      "verified": true,
+      "hits": [],
+      "bytes": 12302
+    },
+    {
+      "path": "feedbank_a19_ledger.gd",
+      "sha": "57d5b598e0975f740d651636912032ed25074040",
+      "verified": true,
+      "hits": [],
+      "bytes": 3566
+    },
+    {
+      "path": "feedbank_a19_port.gd",
+      "sha": "b5f925f5517350adbbd3b1e467a424fc03a019c9",
+      "verified": true,
+      "hits": [],
+      "bytes": 2037
+    },
+    {
+      "path": "flagstone_a60.gd",
+      "sha": "3db2a946807bffc8f6e066ada2307a59e4fc9d1b",
+      "verified": true,
+      "hits": [],
+      "bytes": 5675
+    },
+    {
+      "path": "forage_a20_builder.gd",
+      "sha": "0a1dfe2c02011cf9056d1aaa63021d7a89a435c6",
+      "verified": true,
+      "hits": [],
+      "bytes": 8690
+    },
+    {
+      "path": "forage_a20_bunker.gd",
+      "sha": "2ded488429167cbb2d93b319c270c5928316c390",
+      "verified": true,
+      "hits": [],
+      "bytes": 4169
+    },
+    {
+      "path": "forage_a20_port.gd",
+      "sha": "bfdf71391bfeab938b65e68b788dcfce3473285c",
+      "verified": true,
+      "hits": [],
+      "bytes": 1998
+    },
+    {
+      "path": "forage_a20_state.gd",
+      "sha": "30a9b1156b37c40387fa5eefd2dabae522b1277e",
+      "verified": true,
+      "hits": [],
+      "bytes": 3541
+    },
+    {
+      "path": "forage_a68_leaf.gdshader",
+      "sha": "97942e0db2b691b20c532e80446d960c8cdce3b7",
+      "verified": true,
+      "hits": [],
+      "bytes": 1202
+    },
+    {
+      "path": "forage_a68_patch.gd",
+      "sha": "6645dd05ae41247795b187697de7a2726a5d0ddf",
+      "verified": true,
+      "hits": [],
+      "bytes": 3521
+    },
+    {
+      "path": "forage_a70_card.gdshader",
+      "sha": "956ade5ed1cd2bd0af8552cc2af0d7b7cd8069b6",
+      "verified": true,
+      "hits": [],
+      "bytes": 535
+    },
+    {
+      "path": "forage_a70_leaf.gdshader",
+      "sha": "9f49d8eac18001a16186e7c21e04333c23e951f5",
+      "verified": true,
+      "hits": [],
+      "bytes": 1421
+    },
+    {
+      "path": "forage_a71_replacement.gd",
+      "sha": "c714c31e4cb9ee77a9d70deb084a5650fc4af182",
+      "verified": true,
+      "hits": [],
+      "bytes": 2065
+    },
+    {
+      "path": "garage_a49_builder.gd",
+      "sha": "40835b6cd4988e8718cbfaff3a0d6ca887272f7a",
+      "verified": true,
+      "hits": [],
+      "bytes": 7749
+    },
+    {
+      "path": "garage_door_a49.gd",
+      "sha": "808389973af3dafe25af208e29cedc87449953ff",
+      "verified": true,
+      "hits": [],
+      "bytes": 3064
+    },
+    {
+      "path": "global_micro_a63.gd",
+      "sha": "04244e839e6d75634af924b1f1d31ababeece908",
+      "verified": true,
+      "hits": [],
+      "bytes": 4024
+    },
+    {
+      "path": "grass_a24_blade.gdshader",
+      "sha": "78c4613ff356cdbb09df0a09a0921285720a148c",
+      "verified": true,
+      "hits": [],
+      "bytes": 1367
+    },
+    {
+      "path": "grass_a24_courtyard_lab.gd",
+      "sha": "b5b7b24b7330505c0f8ce70c371bdb8ba9bdbecb",
+      "verified": true,
+      "hits": [],
+      "bytes": 2291
+    },
+    {
+      "path": "grass_a24_field.gd",
+      "sha": "8ac1c536814035cf458c56b49dab84c652827bfd",
+      "verified": true,
+      "hits": [],
+      "bytes": 6476
+    },
+    {
+      "path": "grass_a57_field.gd",
+      "sha": "5dd67df789385a0205ff959a1916842ea9ee82a3",
+      "verified": true,
+      "hits": [],
+      "bytes": 6048
+    },
+    {
+      "path": "grass_a57_leaf.gdshader",
+      "sha": "f1b67c29f34d60f073af7a919b27d023535855d2",
+      "verified": true,
+      "hits": [],
+      "bytes": 1329
+    },
+    {
+      "path": "grass_a74_leaf.gdshader",
+      "sha": "68c7ee9eed07b87dff7ae2f3ad5b9e2df5263195",
+      "verified": true,
+      "hits": [],
+      "bytes": 1494
+    },
+    {
+      "path": "greenhouse_proxy_skip_a111_qa.gd",
+      "sha": "a195679c685e8d9353e95ae40646a1becfd5f2c3",
+      "verified": true,
+      "hits": [],
+      "bytes": 3206
+    },
+    {
+      "path": "greenhouse_proxy_skip_a111_qa.tscn",
+      "sha": "3da4d768155a66f853e2a8d182a7dcd02934d81c",
+      "verified": true,
+      "hits": [],
+      "bytes": 195
+    },
+    {
+      "path": "ground_a57.gd",
+      "sha": "a65436767cf2386810a88730668e14ac3caaf3f7",
+      "verified": true,
+      "hits": [],
+      "bytes": 15744
+    },
+    {
+      "path": "ground_a74_materials.gd",
+      "sha": "990406df189b068cf2b0b391261c1b3e3840122e",
+      "verified": true,
+      "hits": [],
+      "bytes": 5123
+    },
+    {
+      "path": "house_a100_interior_r31_candidate.gd",
+      "sha": "4b87509808fc29ead5fbdd6ad351d186bc0f1c14",
+      "verified": true,
+      "hits": [],
+      "bytes": 10887
+    },
+    {
+      "path": "house_a15_tile.gdshader",
+      "sha": "e710c5db89750973fac31cc86d13d074cf37ed64",
+      "verified": true,
+      "hits": [],
+      "bytes": 810
+    },
+    {
+      "path": "house_a23_builder.gd",
+      "sha": "7e7999ce74b6036448d2f24644e024cb879e8a8e",
+      "verified": true,
+      "hits": [],
+      "bytes": 6177
+    },
+    {
+      "path": "house_finish_a56.gd",
+      "sha": "cf593d5ccf0ef65447662f13acf84b27af28de7e",
+      "verified": true,
+      "hits": [],
+      "bytes": 7565
+    },
+    {
+      "path": "joystick_overlay.gd",
+      "sha": "604585b43c6527aba98a2b0e8aa3cabd664aeb91",
+      "verified": true,
+      "hits": [],
+      "bytes": 608
+    },
+    {
+      "path": "livestock_visual_stream_a111_qa.gd",
+      "sha": "c0ae3bb99d15caeae73d35ee0364aa92505b7fa8",
+      "verified": true,
+      "hits": [],
+      "bytes": 4501
+    },
+    {
+      "path": "livestock_visual_stream_a111_qa.tscn",
+      "sha": "88ce680168b644def699f310330d9273c94ea250",
+      "verified": true,
+      "hits": [],
+      "bytes": 210
+    },
+    {
+      "path": "livestock_world_port_s5.gd",
+      "sha": "cc1e91edf6d245b873d05c63abf51ef1685b2922",
+      "verified": true,
+      "hits": [],
+      "bytes": 8075
+    },
+    {
+      "path": "lunar_binding_a110_candidate.gd",
+      "sha": "380ad47e8a2a396996c6202081493fd848795667",
+      "verified": true,
+      "hits": [],
+      "bytes": 2865
+    },
+    {
+      "path": "lunar_binding_a110r21_candidate.gd",
+      "sha": "6f61927a38175f74da086a4b1758acb7bbd4b45a",
+      "verified": true,
+      "hits": [],
+      "bytes": 3662
+    },
+    {
+      "path": "lunar_disk_a110r21_candidate.gdshader",
+      "sha": "3ea219162e177aa0e132d6b427530170871f9c5b",
+      "verified": true,
+      "hits": [],
+      "bytes": 1919
+    },
+    {
+      "path": "lunar_position_a110.gd",
+      "sha": "068afb3820877909552a096673b21fcedb6164db",
+      "verified": true,
+      "hits": [],
+      "bytes": 6096
+    },
+    {
+      "path": "masonry_a23.gd",
+      "sha": "5f70984b085d1b0c15eae6a3f25b986f996b15ec",
+      "verified": true,
+      "hits": [],
+      "bytes": 2920
+    },
+    {
+      "path": "menu_a30.gd",
+      "sha": "0c0d61a59fe8e84e39b8f31b5ba38e2cdf2d51b0",
+      "verified": true,
+      "hits": [],
+      "bytes": 4014
+    },
+    {
+      "path": "menu_a37.gd",
+      "sha": "a09bcf28b936548209ecb6381bde17dc7c467031",
+      "verified": true,
+      "hits": [],
+      "bytes": 4021
+    },
+    {
+      "path": "menu_a42.gd",
+      "sha": "e87ee92a18f5c0373f05c3653243dfee46545260",
+      "verified": true,
+      "hits": [],
+      "bytes": 4019
+    },
+    {
+      "path": "menu_a49.gd",
+      "sha": "77b612d6529721230991ca94ce0d27c8e88a757a",
+      "verified": true,
+      "hits": [],
+      "bytes": 4840
+    },
+    {
+      "path": "menu_a51.gd",
+      "sha": "7964491dc1fcf54e15b31afd57ce00c41e79ba7c",
+      "verified": true,
+      "hits": [],
+      "bytes": 4838
+    },
+    {
+      "path": "menu_a52.gd",
+      "sha": "458ea6d714e63bf59c0467dea7ad8b546c28d646",
+      "verified": true,
+      "hits": [],
+      "bytes": 4839
+    },
+    {
+      "path": "menu_a55.gd",
+      "sha": "132c9a07856a00680f1a2a038b3f185578c6e884",
+      "verified": true,
+      "hits": [],
+      "bytes": 4842
+    },
+    {
+      "path": "menu_a57.gd",
+      "sha": "1c12ac602015882eb2803b47a5f22bb5f3aac247",
+      "verified": true,
+      "hits": [],
+      "bytes": 4842
+    },
+    {
+      "path": "menu_a61.gd",
+      "sha": "46d5df364daf036670f4768831f6a930893f15df",
+      "verified": true,
+      "hits": [],
+      "bytes": 4842
+    },
+    {
+      "path": "menu_a62.gd",
+      "sha": "117bb2ec89a9a0ebd03f9b2847dbd54e53bbced5",
+      "verified": true,
+      "hits": [],
+      "bytes": 4842
+    },
+    {
+      "path": "menu_a66.gd",
+      "sha": "32ef5604da74c98a9192b752222595824f083e71",
+      "verified": true,
+      "hits": [],
+      "bytes": 4842
+    },
+    {
+      "path": "menu_a66.tscn",
+      "sha": "f3bf7c90894f3223245866c1bd41a7b4910d429e",
+      "verified": true,
+      "hits": [],
+      "bytes": 276
+    },
+    {
+      "path": "menu_a71.gd",
+      "sha": "2e337a6ba8c7926ee393ee152f4e277b94139ce2",
+      "verified": true,
+      "hits": [],
+      "bytes": 4842
+    },
+    {
+      "path": "menu_a71.tscn",
+      "sha": "016ffa2da2fdf6260b59a1921b45489b3639811a",
+      "verified": true,
+      "hits": [],
+      "bytes": 276
+    },
+    {
+      "path": "menu_a78.gd",
+      "sha": "15d694548f9b267663207410acbe73699b3919a3",
+      "verified": true,
+      "hits": [],
+      "bytes": 5969
+    },
+    {
+      "path": "menu_a78.tscn",
+      "sha": "eee7896d3b8dda72bf9cee33e1f3d05a7d479ffd",
+      "verified": true,
+      "hits": [],
+      "bytes": 276
+    },
+    {
+      "path": "menu_a84_a86_candidate.gd",
+      "sha": "eaeca7f524586792ce54bd25c729bc5d63ee4ff0",
+      "verified": true,
+      "hits": [],
+      "bytes": 1641
+    },
+    {
+      "path": "menu_a84_a86_candidate.tscn",
+      "sha": "14cf77f0e188c2941e0fea60cf279cc684c7d0d8",
+      "verified": true,
+      "hits": [],
+      "bytes": 292
+    },
+    {
+      "path": "menu_a86.tscn",
+      "sha": "b860ad3328c5c715244b0476a6931be95b1424d0",
+      "verified": true,
+      "hits": [],
+      "bytes": 276
+    },
+    {
+      "path": "menu_a89_controls_candidate.gd",
+      "sha": "1e4fff2787bbd3a6e9d9975aed807c1035b43d43",
+      "verified": true,
+      "hits": [],
+      "bytes": 504
+    },
+    {
+      "path": "menu_a89_controls_candidate.tscn",
+      "sha": "3ff5bc7314862b681310dee253b414492c663935",
+      "verified": true,
+      "hits": [],
+      "bytes": 290
+    },
+    {
+      "path": "menu_a95.gd",
+      "sha": "0fc61e898adcb6a54bd30234c4a4b8553626564e",
+      "verified": true,
+      "hits": [],
+      "bytes": 831
+    },
+    {
+      "path": "menu_a95.tscn",
+      "sha": "d27372c2203a42876f8fadb4829ed6557a940b5f",
+      "verified": true,
+      "hits": [],
+      "bytes": 271
+    },
+    {
+      "path": "menu_a95r2.gd",
+      "sha": "27b595c0542339d60442147d2a6eee886f993494",
+      "verified": true,
+      "hits": [],
+      "bytes": 839
+    },
+    {
+      "path": "menu_a95r2.tscn",
+      "sha": "ceb2e91ecb1d63f712dc53ef5c80ab0bc523eeb6",
+      "verified": true,
+      "hits": [],
+      "bytes": 276
+    },
+    {
+      "path": "menu_crop_simulation_a100.gd",
+      "sha": "28ea6d3e0f8868f89ec9000795fcdececbe12468",
+      "verified": true,
+      "hits": [],
+      "bytes": 887
+    },
+    {
+      "path": "menu_crop_simulation_a100.tscn",
+      "sha": "83ca5c494f319c072aab5aa4cb5611fa07a09d08",
+      "verified": true,
+      "hits": [],
+      "bytes": 285
+    },
+    {
+      "path": "menu_integrated_a111_candidate.gd",
+      "sha": "0bfc0314d1493e468a0954eb5ed84dc0cc9966bd",
+      "verified": true,
+      "hits": [],
+      "bytes": 994
+    },
+    {
+      "path": "menu_integrated_a111_candidate.tscn",
+      "sha": "7464fe0276079d6f4ebf39e986d6932f28802883",
+      "verified": true,
+      "hits": [],
+      "bytes": 298
+    },
+    {
+      "path": "menu_integrated_a112_lunar_candidate.gd",
+      "sha": "6a9b93c095cb6f2d3e0280e05f19a5cec3fcba88",
+      "verified": true,
+      "hits": [],
+      "bytes": 1067
+    },
+    {
+      "path": "menu_integrated_a112_lunar_candidate.tscn",
+      "sha": "94ba512d30817975fdd677be6d0556d1caceecb8",
+      "verified": true,
+      "hits": [],
+      "bytes": 310
+    },
+    {
+      "path": "menu_integrated_a113_r2_garden_candidate.tscn",
+      "sha": "e9f037ea9e3ea19029bb7e0f9f56a8077e39b089",
+      "verified": true,
+      "hits": [],
+      "bytes": 316
+    },
+    {
+      "path": "menu_integrated_a113_resource_candidate.gd",
+      "sha": "eeddbd9be0cb3ec22c91b4764880b0f31d95c310",
+      "verified": true,
+      "hits": [],
+      "bytes": 1146
+    },
+    {
+      "path": "menu_integrated_a113_resource_candidate.tscn",
+      "sha": "1f9892592314ecf1d418851cdfb9eeb311851990",
+      "verified": true,
+      "hits": [],
+      "bytes": 316
+    },
+    {
+      "path": "menu_integrated_r2_a101.gd",
+      "sha": "efbba8761cd0a36a44fb97b8839a7f04c3ae4ebb",
+      "verified": true,
+      "hits": [],
+      "bytes": 939
+    },
+    {
+      "path": "menu_integrated_r2_a101.tscn",
+      "sha": "3819da06dbf4b83445018f2bebb6b99c19240e64",
+      "verified": true,
+      "hits": [],
+      "bytes": 291
+    },
+    {
+      "path": "menu_integrated_r31_a104.gd",
+      "sha": "27794889387090f1ef380cf03e4b499639b8602a",
+      "verified": true,
+      "hits": [],
+      "bytes": 929
+    },
+    {
+      "path": "menu_integrated_r31_a104.tscn",
+      "sha": "f68f6a399ff7cbce812e7cff0567d0ad2a8445de",
+      "verified": true,
+      "hits": [],
+      "bytes": 292
+    },
+    {
+      "path": "menu_integrated_r4_a105.gd",
+      "sha": "7b72b1fc7ee8ac85094a2c3426ff62e8582b85e9",
+      "verified": true,
+      "hits": [],
+      "bytes": 928
+    },
+    {
+      "path": "menu_integrated_r4_a105.tscn",
+      "sha": "e682e92ab9d8d5013012633f45315aa2587ccc57",
+      "verified": true,
+      "hits": [],
+      "bytes": 291
+    },
+    {
+      "path": "menu_integrated_r4_s6_a106.gd",
+      "sha": "de456e2abe66793336e0a4ec4e9dd96e513ea33b",
+      "verified": true,
+      "hits": [],
+      "bytes": 975
+    },
+    {
+      "path": "menu_integrated_r4_s6_a106.tscn",
+      "sha": "0a45b29d96eedd13b4e76c3d2c2e52e865cc88d6",
+      "verified": true,
+      "hits": [],
+      "bytes": 294
+    },
+    {
+      "path": "menu_live_aerial_map_a97.gd",
+      "sha": "efa471959f1621a1410b0df9dbfeb1118cadec96",
+      "verified": true,
+      "hits": [],
+      "bytes": 767
+    },
+    {
+      "path": "menu_live_aerial_map_a97.tscn",
+      "sha": "4027a2ee6135033920cdedb805a6fad60d7b0d24",
+      "verified": true,
+      "hits": [],
+      "bytes": 286
+    },
+    {
+      "path": "menu_simulation_a98.gd",
+      "sha": "5929cedbd6419845872d41d584998ac00bb77506",
+      "verified": true,
+      "hits": [],
+      "bytes": 787
+    },
+    {
+      "path": "menu_simulation_a98.tscn",
+      "sha": "2e9faceb9b8f853b53a5dc6d3741e05e45b4ff95",
+      "verified": true,
+      "hits": [],
+      "bytes": 281
+    },
+    {
+      "path": "menu_simulation_director_a99.gd",
+      "sha": "a96c5e072f68cd5430563825030d15a7be47dc67",
+      "verified": true,
+      "hits": [],
+      "bytes": 834
+    },
+    {
+      "path": "menu_simulation_director_a99.tscn",
+      "sha": "a6fbd19fdb587f54d7f65b20228c8df61e10b508",
+      "verified": true,
+      "hits": [],
+      "bytes": 292
+    },
+    {
+      "path": "micro_surface_a59.gd",
+      "sha": "ecfb0930c186d52fdaa985a13b3b05cd0fc10c5e",
+      "verified": true,
+      "hits": [],
+      "bytes": 5231
+    },
+    {
+      "path": "mobile_hud_a84r2.gd",
+      "sha": "5e2f1a02e7dae37771610745ef0c4891aeb3e218",
+      "verified": true,
+      "hits": [],
+      "bytes": 9595
+    },
+    {
+      "path": "needs_stations_a101_water.gd",
+      "sha": "c58aa9262b842bc5211e25c7c90643282b12a21d",
+      "verified": true,
+      "hits": [],
+      "bytes": 2993
+    },
+    {
+      "path": "pasture_a22_blade.gdshader",
+      "sha": "301ae078d33aa197e9a55742c94cd10f0910d2f0",
+      "verified": true,
+      "hits": [],
+      "bytes": 1223
+    },
+    {
+      "path": "pasture_a22_field.gd",
+      "sha": "257bc77b7436e3e5a08a9281de9f817f928f4022",
+      "verified": true,
+      "hits": [],
+      "bytes": 12566
+    },
+    {
+      "path": "pasture_a22_ground.gdshader",
+      "sha": "85ae46184d7fb43b95e06692cc05d2fff62746b5",
+      "verified": true,
+      "hits": [],
+      "bytes": 2831
+    },
+    {
+      "path": "pen_a46_builder.gd",
+      "sha": "38bf273a22063a4bf8e88e6f8161137099a6c08d",
+      "verified": true,
+      "hits": [],
+      "bytes": 8714
+    },
+    {
+      "path": "pen_gate_a46.gd",
+      "sha": "2b36752280600cb0083d2e21287363c42c8efa60",
+      "verified": true,
+      "hits": [],
+      "bytes": 3067
+    },
+    {
+      "path": "planar_puddle_a29.gdshader",
+      "sha": "00e2c195e43648d9ef0006ef6bedc0a2bcf56213",
+      "verified": true,
+      "hits": [],
+      "bytes": 1497
+    },
+    {
+      "path": "pond_a45.gdshader",
+      "sha": "ebc1714af81f0171bbb75e375ff093ad4efe8413",
+      "verified": true,
+      "hits": [],
+      "bytes": 1965
+    },
+    {
+      "path": "pond_bank_a45.gdshader",
+      "sha": "8c65bc72393b0b9db4debd66d27f88cf19c8f500",
+      "verified": true,
+      "hits": [],
+      "bytes": 1226
+    },
+    {
+      "path": "road_aggregate_a65.gd",
+      "sha": "2d28bbd148d2f2afdc25ea13b38bb87571c2931e",
+      "verified": true,
+      "hits": [],
+      "bytes": 7633
+    },
+    {
+      "path": "road_surface_a31.gdshader",
+      "sha": "67449b8161d1d6fc4348cfa7472052cdc275ad28",
+      "verified": true,
+      "hits": [],
+      "bytes": 1782
+    },
+    {
+      "path": "sim_estate_runtime_s4.gd",
+      "sha": "235167b25a95471c4ec9f05888e743bfb7156fec",
+      "verified": true,
+      "hits": [],
+      "bytes": 2536
+    },
+    {
+      "path": "sim_estate_runtime_s5.gd",
+      "sha": "6058296c41899ca3aadff08778b9720752066be2",
+      "verified": true,
+      "hits": [],
+      "bytes": 5183
+    },
+    {
+      "path": "sim_estate_runtime_s6_candidate.gd",
+      "sha": "5ee3f51c9024e862d08730d4b35ae694ebe8403c",
+      "verified": true,
+      "hits": [],
+      "bytes": 1553
+    },
+    {
+      "path": "sim_estate_runtime_s7_candidate.gd",
+      "sha": "99d41dafd1a41620e9aa39421e3753448a378679",
+      "verified": true,
+      "hits": [],
+      "bytes": 2316
+    },
+    {
+      "path": "sim_feed_preservation_s5r2.gd",
+      "sha": "90310e08987792c27254152a4c670fa5f2fe1e5b",
+      "verified": true,
+      "hits": [],
+      "bytes": 7693
+    },
+    {
+      "path": "sim_historical_climate_s1.gd",
+      "sha": "d5cda08e455dbb78dc184193c5973233b85ac495",
+      "verified": true,
+      "hits": [],
+      "bytes": 7159
+    },
+    {
+      "path": "sim_livestock_s5.gd",
+      "sha": "d93194955f34499e65633e6ee708d8139a9419a9",
+      "verified": true,
+      "hits": [],
+      "bytes": 14909
+    },
+    {
+      "path": "sim_livestock_schema_s5.gd",
+      "sha": "c56181f449b5f4bf66e23079c99c70256028d19b",
+      "verified": true,
+      "hits": [],
+      "bytes": 2671
+    },
+    {
+      "path": "sim_moisture_rate_adapter_s1.gd",
+      "sha": "224ea5e8a6d897a3c150a3bc63c8d14c7edfa07c",
+      "verified": true,
+      "hits": [],
+      "bytes": 651
+    },
+    {
+      "path": "sim_utility_s6.gd",
+      "sha": "9b5b42d5c554db147287de0629dc89bd966efbd1",
+      "verified": true,
+      "hits": [],
+      "bytes": 8378
+    },
+    {
+      "path": "sluice_a52.gd",
+      "sha": "f3656d8702ae8705d6f1340d0cdc6408ef17e27c",
+      "verified": true,
+      "hits": [],
+      "bytes": 3487
+    },
+    {
+      "path": "solar_binding_a109_candidate.gd",
+      "sha": "95666e69e78a69f33142541827642df3d386e48c",
+      "verified": true,
+      "hits": [],
+      "bytes": 1999
+    },
+    {
+      "path": "solar_position_a109.gd",
+      "sha": "951941c0bed7ed283e05bc63f286c9ba2cdd00e7",
+      "verified": true,
+      "hits": [],
+      "bytes": 4012
+    },
+    {
+      "path": "surface_moisture_a29.gd",
+      "sha": "91aa343c0cb58a18e84084139f5aa5b16b3813f1",
+      "verified": true,
+      "hits": [],
+      "bytes": 915
+    },
+    {
+      "path": "test_a111_production_menu_continue.gd",
+      "sha": "56d55b2bcc52a9d94ec62204b40ae7d3a0f6be10",
+      "verified": true,
+      "hits": [],
+      "bytes": 2307
+    },
+    {
+      "path": "test_a112_production_menu_continue.gd",
+      "sha": "27ceed433b613f2941c18bc49e704d2dc18335f2",
+      "verified": true,
+      "hits": [],
+      "bytes": 2319
+    },
+    {
+      "path": "test_a113_production_menu_continue.gd",
+      "sha": "9a49827b189cd7338016f89c5084f5e8c229d789",
+      "verified": true,
+      "hits": [],
+      "bytes": 2325
+    },
+    {
+      "path": "test_a113r2_production_menu_continue.gd",
+      "sha": "e37a33c05630fa1cad1c9504d667c7431c24bfbd",
+      "verified": true,
+      "hits": [],
+      "bytes": 2338
+    },
+    {
+      "path": "test_crop_atlas_cpu_s2.gd",
+      "sha": "8e6f984ba63a6421c60279f753b9d3cf65c80566",
+      "verified": true,
+      "hits": [],
+      "bytes": 4589
+    },
+    {
+      "path": "test_house_mip_import_a103.gd",
+      "sha": "c078fef7fa98c58186b8fe4f7f2b765426f3f856",
+      "verified": true,
+      "hits": [],
+      "bytes": 2250
+    },
+    {
+      "path": "test_weather_audio_lifecycle.gd",
+      "sha": "022a619f578a673cb08d188951a2a660b924d03d",
+      "verified": true,
+      "hits": [],
+      "bytes": 1700
+    },
+    {
+      "path": "tractor_a18.gd",
+      "sha": "e09e268cba5e233bc852b2ef8f86979b16878bd0",
+      "verified": true,
+      "hits": [],
+      "bytes": 10306
+    },
+    {
+      "path": "tractor_a18_mount.gd",
+      "sha": "3fc2c000f85e915b2c0db3ccd85eb3fb7cd727be",
+      "verified": true,
+      "hits": [],
+      "bytes": 879
+    },
+    {
+      "path": "tractor_a18_seated_driver.gd",
+      "sha": "1d62f588f8b9453f7d5b1664e1024b1d083d6879",
+      "verified": true,
+      "hits": [],
+      "bytes": 5438
+    },
+    {
+      "path": "tractor_a41.gd",
+      "sha": "274e405a5acdff686b463103eca178f9f7ae0613",
+      "verified": true,
+      "hits": [],
+      "bytes": 2257
+    },
+    {
+      "path": "tractor_controls_a41.gd",
+      "sha": "a782dc1861e5962f13ecf000374049500b91ba19",
+      "verified": true,
+      "hits": [],
+      "bytes": 2662
+    },
+    {
+      "path": "tree_a25.gd",
+      "sha": "4d50f810f528e63479e8efa4185397d37d78734e",
+      "verified": true,
+      "hits": [],
+      "bytes": 5201
+    },
+    {
+      "path": "tree_a25_courtyard_lab.gd",
+      "sha": "c11ffef31711f7af64c7463d1e48b6ace09f96ca",
+      "verified": true,
+      "hits": [],
+      "bytes": 5011
+    },
+    {
+      "path": "tree_a26.gd",
+      "sha": "5acd65b8ff6da21c4da9643bacfde1e4fe2801ce",
+      "verified": true,
+      "hits": [],
+      "bytes": 3440
+    },
+    {
+      "path": "tree_a26_courtyard_lab.gd",
+      "sha": "b093dfdc5fd71fc8493e63340fad0d9f92378a2a",
+      "verified": true,
+      "hits": [],
+      "bytes": 5927
+    },
+    {
+      "path": "tree_a26_root.gd",
+      "sha": "c843c1c4cd88005f9694834b3ec6c0befac308db",
+      "verified": true,
+      "hits": [],
+      "bytes": 2411
+    },
+    {
+      "path": "vehicle_panel_a49.gd",
+      "sha": "f221b03400e0b9255d85ed8f774bf08e8df97299",
+      "verified": true,
+      "hits": [],
+      "bytes": 1914
+    },
+    {
+      "path": "water_treatment_station_s6.gd",
+      "sha": "c654242b7268070bb8c0adc6bec50fd864fb4920",
+      "verified": true,
+      "hits": [],
+      "bytes": 3877
+    },
+    {
+      "path": "water_treatment_station_s6_a104.gd",
+      "sha": "23a69bf79cf4e50b166aec1c90276e5159f1af84",
+      "verified": true,
+      "hits": [],
+      "bytes": 499
+    },
+    {
+      "path": "workshop_a17_drill.gd",
+      "sha": "91ab6e6819aa218595f0e41dd02ea1b3b77e66e0",
+      "verified": true,
+      "hits": [],
+      "bytes": 3162
+    },
+    {
+      "path": "workshop_a17_shutter.gd",
+      "sha": "344d1de36d2752ca44292b514a14571d1af62321",
+      "verified": true,
+      "hits": [],
+      "bytes": 4588
+    },
+    {
+      "path": "world_climate.gd",
+      "sha": "ee3e74f62b8774bface9682607b3835a79cf08f8",
+      "verified": true,
+      "hits": [],
+      "bytes": 2878
+    }
+  ],
+  "draft_text_rows": [
+    {
+      "path": "estate.gd",
+      "sha256": "799a1af409464c768b494e2c862d2855ebb715ec99a231b05376789b42edcd4f",
+      "bytes": 41795,
+      "hits": []
+    },
+    {
+      "path": "test_a131_exact_arm_height_import.gd",
+      "sha256": "6169c5708d12a9f3caca59a3f3f9613242ef9b09fee9b6da49b4042d1c53dca1",
+      "bytes": 762,
+      "hits": []
+    },
+    {
+      "path": "estate_foliage.gd",
+      "sha256": "7b14022171a6bdda0006c14159f1460bdb270ac895ce9ce39a106e5279190f23",
+      "bytes": 11009,
+      "hits": []
+    },
+    {
+      "path": "estate_vegetation_a73.gd",
+      "sha256": "5bc199f2e09360cf7ebb40d4e6acb549676ac8eb1289c32dec2f1a733d4578d5",
+      "bytes": 12157,
+      "hits": []
+    },
+    {
+      "path": "estate_geometry.gd",
+      "sha256": "bdf4a74e97a5131f6eeea768c616075e9362c79894466bd9adce31cbb218859b",
+      "bytes": 29536,
+      "hits": []
+    },
+    {
+      "path": "estate_integrated_a115_life_s7d_review.gd",
+      "sha256": "e260adff4e3e41da627073dfdabe78a56d6fc4f54d91258f7f9d449d0fcb24e1",
+      "bytes": 4899,
+      "hits": []
+    },
+    {
+      "path": "estate_a86.gd",
+      "sha256": "c2c33e84556576bf89f2d785b68fcc059b348546fd28f625aa8535c57c860d6e",
+      "bytes": 4599,
+      "hits": []
+    }
+  ]
+}

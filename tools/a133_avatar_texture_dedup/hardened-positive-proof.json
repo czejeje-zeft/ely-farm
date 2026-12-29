@@ -1,0 +1,37 @@
+{
+  "applied_staged_derivative_only": true,
+  "original_source_files_verified_unchanged": 28,
+  "original_stage_manifest_assets": 28,
+  "new_stage_manifest_assets": 13,
+  "removed_copied_image_paths": 25,
+  "created_canonical_image_paths": 10,
+  "candidate_glbs_exact": {
+    "assets/avatar-a94-stable/farmer-a28-blink-detail.glb": "445282393ab29666f0682979a7ff748524aa6e4c833abfa33245ead26fb58c1d",
+    "assets/avatar-a94-stable/farmer-a28-blink-eco.glb": "1bae677c51c6c5f6d13963602d029de62877037b9dff19cb27ec456c1cf3637d",
+    "assets/grip-a79/farmer-a79-can-arm.glb": "5ba5c578041a3a438dd3cc7dfa3eac1fb3fad8b278d7630805c732515d88e6b6"
+  },
+  "canonical_images_exact": {
+    "assets/avatar-texture-canonical-a133/color-fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112-bfe4b4d2122e.jpg": "fa4f4b4234acbd57c399289320993458d3113f734418d0a7d426783ddb8da112",
+    "assets/avatar-texture-canonical-a133/normal-21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c-bfe4b4d2122e.png": "21e1f6f5070bf7ad321852a4cd4a9f92002bf1f9205419a28534d36e83a5e57c",
+    "assets/avatar-texture-canonical-a133/color-4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4-bfe4b4d2122e.jpg": "4a525b95c8f0f30646aedbf9b116322c5652f5190c933ad6aa56d5dd859b09a4",
+    "assets/avatar-texture-canonical-a133/normal-32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e-bfe4b4d2122e.png": "32ecd56b518f03120b598aafe8f65e7bfab4bbd6783ca1ee05a8498083b19d9e",
+    "assets/avatar-texture-canonical-a133/linear-326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6-bfe4b4d2122e.jpg": "326baadad4176ac71d9db7e19c23d4c8dc52553e0158652659becf6ee240cbe6",
+    "assets/avatar-texture-canonical-a133/color-f179416d68a58a3088cf17d6a268654a8565e677f5077ebc646ba90559043bcc-bfe4b4d2122e.jpg": "f179416d68a58a3088cf17d6a268654a8565e677f5077ebc646ba90559043bcc",
+    "assets/avatar-texture-canonical-a133/color-c696a11aa2e3d35d75dbd5b61a7509e7bdbfc671100c698ff5f6c88837986163-bfe4b4d2122e.png": "c696a11aa2e3d35d75dbd5b61a7509e7bdbfc671100c698ff5f6c88837986163",
+    "assets/avatar-texture-canonical-a133/color-3dd927e4548b21f9cc15f3c1391019e4c8a6bc39841eb4e8ff7cfa77521587e8-bfe4b4d2122e.png": "3dd927e4548b21f9cc15f3c1391019e4c8a6bc39841eb4e8ff7cfa77521587e8",
+    "assets/avatar-texture-canonical-a133/color-a7b766f5f9d8aeb323692992ac25b7083516d50ac7c3b13811fdec091b31e14e-bfe4b4d2122e.png": "a7b766f5f9d8aeb323692992ac25b7083516d50ac7c3b13811fdec091b31e14e",
+    "assets/avatar-texture-canonical-a133/color-3fdc49281ba142ef6f7e6a7bfdc09098600f0173c3ed58285403e9db667003f9-bfe4b4d2122e.jpg": "3fdc49281ba142ef6f7e6a7bfdc09098600f0173c3ed58285403e9db667003f9"
+  },
+  "direct_old_reference_scan_passed": true,
+  "dependency_scan": {
+    "text_files": 7,
+    "glb_json_headers": 3,
+    "known_binary_files": 25,
+    "exact_binary_no_dependencies": {
+      "assets/roads-a128/canonical-road.scn": "f7c5cc587bf61f56e66f40731cb2927b35a023864e9cee92f2b6534261cebb91"
+    },
+    "old_self_remaps_to_delete": 25,
+    "old_texture_uid_aliases": 25
+  },
+  "source_provenance_manifests_retained": true
+}
