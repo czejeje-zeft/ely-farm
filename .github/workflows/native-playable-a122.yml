@@ -1,4 +1,4 @@
-name: ELY FARM A138 and A139 isolated visual diagnostics ONLY
+name: ELY FARM A139R2 isolated terrain visual diagnostics ONLY
 on:
   workflow_dispatch:
 permissions:
@@ -6,7 +6,7 @@ permissions:
 jobs:
   visual_diagnostic:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: Exact Godot for isolated diagnostic only (no export)
@@ -47,7 +47,7 @@ jobs:
           cp "$stage/source-stage-receipt.json" "$out/"
           grep -Fq 'A138_EXACT_SOURCE_STAGE_25_MAPS_READY' "$out/staging.log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out"/import1.log "$out"/source-import2.log "$out"/lean-import1.log "$out"/lean-import2.log; then false; fi
-      - name: Actual native R4 receipt parity and A138 causal controls
+      - name: Actual native R4 receipt parity (only, no repeat A138 scene)
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -76,46 +76,19 @@ jobs:
               values=re.findall(r"(?m)^\s*"+gl+r"\s*=\s*(\d+)\s*$",s);assert values,gl;d[field]=min(map(int,values))
           (p/"actual-caps.json").write_text(json.dumps(d,indent=2)+"\n")
           PY2
-            # Main causal proof is deliberately uninstrumented.
-            timeout 300 "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1024x576 res://terrain_sampler_a138_causal_fixture.tscn 2>&1 | tee "$out/native.log" || code=$?
-            printf "exit=%s\n" "${code:-0}" > "$out/NATIVE-EXIT.txt"
-            grep -Fq "A138_EXACT_R4_SOURCE_MATCH 27" "$out/native.log"
-            grep -Fq "A138_CAUSAL_DIAGNOSTIC_COMPLETE" "$out/native.log"
-            test "${code:-0}" -eq 0 || test "${code:-0}" -eq 7
-            if grep -E "SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB" "$out/native.log"; then false; fi
           '
-          python - "$out" <<'PY2'
-          import json,pathlib,sys
-          from PIL import Image,ImageChops,ImageStat
-          p=pathlib.Path(sys.argv[1]);proof=json.loads((p/"proof.json").read_text());match=json.loads((p/"source-match.json").read_text())
-          assert proof["actual_native"] is True and proof["fixture_not_world"] is True and proof["source_material_restored"] and proof["probe_mask_restored"] and match["ok"] and match["count"]==27
-          rows={};shots=set(proof["shots"])
-          for tag in sorted(shots):
-              if not tag.endswith("-probe-on"):continue
-              off=tag.removesuffix("-on")+"-off"
-              if off not in shots:continue
-              a=Image.open(p/(tag+".png")).convert("RGB");b=Image.open(p/(off+".png")).convert("RGB");assert a.size==b.size
-              diff=ImageChops.difference(a,b)
-              rows[tag]={"probe_off":off,"size":list(a.size),"absolute_rgb_mean":ImageStat.Stat(diff).mean,"absolute_rgb_max":[v[1] for v in diff.getextrema()],"pixel_difference_bounds":diff.getbbox()}
-          assert "a125-original-probe-on" in rows
-          (p/"actual-control-pixel-differences.json").write_text(json.dumps(rows,indent=2)+"\n")
-          status="DIAGNOSTIC COMPLETE: packing GPU parity "+("proved in fixture" if proof["packing12"]["ok"] else "rejected")+", visual acceptance pending; no FarmLife or package evidence"
-          (p/"STATUS.txt").write_text(status+"\n");print(status)
-          PY2
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ElyFarm-A138-Isolated-Native-Causal-Diagnostic
+          name: ElyFarm-A139R2-Exact-Source-Receipt
           path: ${{ runner.temp }}/a138-causal/
           if-no-files-found: ignore
           retention-days: 7
-      - name: Isolated Terrain3D A139 official Linux pilot
-        if: always()
-        continue-on-error: true
+      - name: Actual isolated Terrain3D A139R2 official Linux native pilot
         shell: bash
         run: |
           set -Eeuo pipefail
-          out="$RUNNER_TEMP/a139-terrain3d"
+          out="$RUNNER_TEMP/a139r2-terrain3d"
           stage="$RUNNER_TEMP/a138-tiny-native"
           ref="$RUNNER_TEMP/a138-causal"
           godot=Godot_v4.8-stable_linux.x86_64
@@ -124,7 +97,7 @@ jobs:
           trap 'rc=$?; printf "exit=%s\n" "$rc" > "$out/EXIT.txt"; exit "$rc"' EXIT
           printf 'DIAGNOSTIC ONLY: built-in 3-map Terrain3D comparison, non-equivalent source. No FarmLife, package, release, Android or visual acceptance.\n' > "$out/SCOPE.txt"
           if ! test -s "$stage/source-stage-receipt.json" || ! grep -Fq 'A138_EXACT_SOURCE_STAGE_25_MAPS_READY' "$ref/staging.log" || ! grep -Fq 'A138_R4_ACTUAL_RUNTIME_TEXTURE_PARITY_PASS 27' "$ref/runtime-texture-parity.log" || grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$ref/runtime-texture-parity.log"; then
-            printf 'SKIPPED: actual R5 25 map stage or R4 27 imported runtime texture parity unavailable\n' > "$out/STATUS.txt"; exit 0
+            printf 'REJECTED: actual R5 25 map stage or R4 27 imported runtime texture parity unavailable\n' > "$out/STATUS.txt"; exit 1
           fi
           sha256sum -c <<'SHA'
           6a77d0ab434b4a0f124eb0a134f18e3e74d9520276123e85e356a17f79e08dc1  qa/source-fixtures/a138-causal/r4-packing-source-receipt.json
@@ -136,7 +109,9 @@ jobs:
           echo '51b78bc758f5759cbc8eaaab14e5cf4e8661717e265fdd760f5abf945f15b243  '"$RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip" | sha256sum -c
           python "$fixture/stage-extension.py" --stage "$stage" --release "$RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip" | tee "$out/extension-stage.log"
           grep -Fq 'A139_OFFICIAL_LINUX_EXTENSION_STAGE_EXACT 6' "$out/extension-stage.log"
-          cp "$fixture"/smoke.{gd,tscn} "$fixture"/terrain3d_a139_fixture.{gd,tscn} "$stage/"
+          r2fixture=qa/source-fixtures/a139-terrain3d-r2
+          printf '%s\n' '730c14d71f5557fe8dc85fa17e8bd1ad7079a870af673967c057b0b0bcc790f7  qa/source-fixtures/a139-terrain3d-r2/stage_a139_r2.py' 'ccaf7d4f54230a60795b01f9c477abfa73445d8ee26c4b6627f0186d761fddec  qa/source-fixtures/a139-terrain3d-r2/terrain3d_a139r2_fixture.gd' '026330803fa1c7a68e30c9113fbe874979a25ed4841c7a299eb3025326a568a4  qa/source-fixtures/a139-terrain3d-r2/terrain3d_a139r2_fixture.tscn' | sha256sum -c
+          cp "$fixture"/smoke.{gd,tscn} "$r2fixture"/terrain3d_a139r2_fixture.{gd,tscn} "$stage/"
           export XDG_DATA_HOME="$RUNNER_TEMP/a139-pilot-data"
           export XDG_CONFIG_HOME="$RUNNER_TEMP/a139-pilot-config"
           timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/import.log" 2>&1
@@ -164,33 +139,52 @@ jobs:
           for rel,expected in receipt["source_raw_sha256"].items():assert hashlib.sha256((stage/rel).read_bytes()).hexdigest()==expected
           for rel,expected in receipt["outputs"].items():assert hashlib.sha256((stage/"a139-pilot"/rel).read_bytes()).hexdigest()==expected
           PY2
+          python -m pip install numpy
+          python "$r2fixture/stage_a139_r2.py" --stage "$stage" | tee "$out/pilot-r2-stage.log"
+          grep -Fq 'A139R2_EXACT_R1_GEOMETRY_AND_SOURCE_COLOR_READY' "$out/pilot-r2-stage.log"
+          cp "$stage/a139-pilot-r2/receipt.json" "$out/pilot-r2-source-receipt.json"
+          python - "$stage" <<'PY2'
+          import hashlib,json,pathlib,sys
+          stage=pathlib.Path(sys.argv[1]);old=stage/"a139-pilot";r2=stage/"a139-pilot-r2"
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          r=json.loads((r2/"receipt.json").read_text());assert r["candidate_not_equivalent"] is True and r["r1_geometry_unchanged"] is True and r["world_source_receipt_sha256"] is None
+          assert r["r1_receipt_sha256"]==sha(old/"receipt.json") and r["r1_height_sha256"]==sha(old/"height.rf") and r["r1_control_sha256"]==sha(old/"control.rf")
+          assert r["blend_sharpness"]==.12 and r["macro_variation_enabled"] is False and r["wetness_witness"]==.7
+          for rel,h in r["source_raw_sha256"].items():assert sha(stage/rel)==h
+          for rel,h in r["outputs"].items():assert sha(r2/rel)==h
+          PY2
+          # Actual extension loaded; parse this exact isolated R2 script first.
+          timeout 45 "$godot" --headless --path "$stage" --check-only --script res://terrain3d_a139r2_fixture.gd > "$out/parse.log" 2>&1
+          if grep -E 'SHADER ERROR|Shader compilation failed|SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/parse.log"; then false; fi
           # No production world, collision replacement or renderer switch.
           export ELY_A138_REFERENCE="$stage/r4-packing-source-receipt.json"
-          export ELY_A139_OUT="$out"
-          LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 300 --log "$out/native.log" -- xvfb-run -a -s '-screen 0 1280x700x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x700 res://terrain3d_a139_fixture.tscn
+          export ELY_A139R2_OUT="$out"
+          LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 300 --log "$out/native.log" -- xvfb-run -a -s '-screen 0 1280x700x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x700 res://terrain3d_a139r2_fixture.tscn
           grep -Fq 'A138_EXACT_R4_SOURCE_MATCH 27' "$out/native.log"
-          grep -Fq 'A139_NATIVE_COMPARISON_COMPLETE_REVIEW_REQUIRED' "$out/native.log"
+          grep -Fq 'A139R2_NATIVE_COMPARISON_COMPLETE_REVIEW_REQUIRED' "$out/native.log"
           if grep -E 'SHADER ERROR|Shader compilation failed|SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/native.log"; then false; fi
           python - "$out" <<'PY2'
           import json,pathlib,sys
           from PIL import Image,ImageChops,ImageStat
-          p=pathlib.Path(sys.argv[1]);r=json.loads((p/"a139-proof.json").read_text())
+          p=pathlib.Path(sys.argv[1]);r=json.loads((p/"a139r2-proof.json").read_text())
           assert r["actual_native"] and r["fixture_not_world"] and r["candidate_non_equivalent"] and r["region_count"]==4 and r["collision_disabled"]
           assert r["full_world_a57_collision_not_in_fixture"] and r["source_material_restored"] and r["probe_mask_restored"] and r["source_match"]["count"]==27 and r["source_match"]["ok"]
           assert r["canonical_base_collision_before"]["ok"] and r["canonical_base_collision_before"]==r["canonical_base_collision_after"]
-          assert len(r["shots"])==5 and set(r["shots"])=={"original-probe-on","original-probe-off","terrain3d-probe-on","terrain3d-probe-off","original-restored"}
+          assert r["r2_geometry_same"] is True and r["r2_collision"]==r["canonical_base_collision_before"]
+          assert abs(r["min_h"]-r["r2_height_min"])<1e-6 and abs(r["max_h"]-r["r2_height_max"])<1e-6
+          assert len(r["shots"])==10 and set(r["shots"])=={"original-probe-on","original-probe-off","terrain3d-probe-on","terrain3d-probe-off","terrain3d-r2-neutral-probe-on","terrain3d-r2-dry-probe-on","terrain3d-r2-dry-probe-off","terrain3d-r2-wet-probe-on","terrain3d-r2-dry-restored","original-restored"}
           rows={}
-          for name,a,b in [("original_probe","original-probe-on","original-probe-off"),("candidate_probe","terrain3d-probe-on","terrain3d-probe-off"),("candidate_vs_original_on","original-probe-on","terrain3d-probe-on"),("candidate_vs_original_off","original-probe-off","terrain3d-probe-off"),("restored","original-probe-on","original-restored")]:
+          for name,a,b in [("original_probe","original-probe-on","original-probe-off"),("candidate_probe","terrain3d-probe-on","terrain3d-probe-off"),("candidate_vs_original_on","original-probe-on","terrain3d-probe-on"),("candidate_vs_original_off","original-probe-off","terrain3d-probe-off"),("r2_dry_probe","terrain3d-r2-dry-probe-on","terrain3d-r2-dry-probe-off"),("r2_neutral_vs_r1","terrain3d-probe-on","terrain3d-r2-neutral-probe-on"),("r2_source_macro_vs_neutral","terrain3d-r2-neutral-probe-on","terrain3d-r2-dry-probe-on"),("r2_fixed_wet_vs_dry","terrain3d-r2-dry-probe-on","terrain3d-r2-wet-probe-on"),("r2_dry_restore","terrain3d-r2-dry-probe-on","terrain3d-r2-dry-restored"),("restored","original-probe-on","original-restored")]:
               aa=Image.open(p/(a+".png")).convert("RGB");bb=Image.open(p/(b+".png")).convert("RGB")
               assert aa.size==bb.size==(1280,700)
               diff=ImageChops.difference(aa,bb);rows[name]={"same_pixel_size":list(aa.size),"absolute_rgb_mean":ImageStat.Stat(diff).mean,"absolute_rgb_max":[x[1] for x in diff.getextrema()],"difference_bbox":diff.getbbox()}
           (p/"actual-pixel-differences.json").write_text(json.dumps(rows,indent=2)+"\n")
-          (p/"STATUS.txt").write_text("CAPTURED: actual isolated Terrain3D 3-map non-equivalent pilot. REVIEW REQUIRED; no graphic acceptance or performance claim.\n")
+          (p/"STATUS.txt").write_text("CAPTURED: actual isolated A139R2 3-map non-equivalent dry, neutral, fixed-wet comparison. REVIEW REQUIRED; no graphic acceptance or performance claim.\n")
           PY2
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ElyFarm-A139-Isolated-Terrain3D-Pilot-Diagnostic
-          path: ${{ runner.temp }}/a139-terrain3d/
+          name: ElyFarm-A139R2-Isolated-Native-Terrain-Visual-Diagnostic
+          path: ${{ runner.temp }}/a139r2-terrain3d/
           if-no-files-found: ignore
           retention-days: 7
