@@ -9,20 +9,53 @@ class Runner extends Node:
  const SAVE:="user://elyfarm-a124-farm-life-review-save.json"
  const Gate=preload("res://estate_resource_gate_a113.gd")
  var receipts:Dictionary={}
+ var qa_failed:bool=false
  func _ready()->void:call_deferred("run")
  func frames(n:int=4)->void:
   for i in range(n):await get_tree().process_frame
  func ticks(n:int=4)->void:
   for i in range(n):await get_tree().physics_frame
+ func qa_abort(stage:String,reason:String,path:String="")->void:
+  # Godot assert() inside awaited function aborts that function, not the
+  # caller coroutine. Always request a nonzero process exit BEFORE returning.
+  if qa_failed:return
+  qa_failed=true
+  var current:=get_tree().current_scene
+  var actual:String=current.scene_file_path if is_instance_valid(current) else ""
+  print("A130_JOINT_QA_FAIL ",JSON.stringify({"stage":stage,"reason":reason,"expected_scene":path,"actual_scene":actual,"success_marker_emitted":false}))
+  push_error("A130 joint QA stopped: "+stage+": "+reason)
+  get_tree().quit(1)
+ func scene_wait_frame_budget()->int:return 12000
+ func stage_result_ok(stage:String,value:Dictionary)->bool:
+  if not value.is_empty():return true
+  qa_abort(stage,"QA helper returned an empty receipt; inspect preceding source assertion")
+  return false
+ func world_ready_for_qa(s:Node)->bool:
+  var garden:Variant=s.get("garden_proof113r2")
+  return is_instance_valid(s.get("preservation_bindings")) and s.get("needs_ready")==true and garden is Dictionary and not garden.is_empty() and s.get("source_ready8")==true and s.get("source_ready12")==true
+ func reject_if_world_fault(s:Node,path:String)->bool:
+  var fault:Variant=s.get("simulation_fault")
+  if fault!=null and not str(fault).is_empty():
+   qa_abort("world_rejected",str(fault),path);return true
+  return false
  func wait_scene(path:String)->Node:
-  for i in range(12000):
+  for i in range(scene_wait_frame_budget()):
+   if qa_failed:return null
    var s:=get_tree().current_scene
    if is_instance_valid(s) and s.scene_file_path==path:
-    if path==MENU:await frames(8);return s
-    if s.get("simulation_fault")!=null and not str(s.get("simulation_fault")).is_empty():assert(false,"world rejected: "+str(s.get("simulation_fault")));get_tree().quit(1);return null
-    if is_instance_valid(s.get("preservation_bindings")) and bool(s.get("needs_ready")) and not s.get("garden_proof113r2").is_empty() and bool(s.get("source_ready8")) and bool(s.get("source_ready12")):await frames(4);return s
+    if path==MENU:
+     await frames(8)
+     if is_instance_valid(s) and get_tree().current_scene==s:return s
+    else:
+     if reject_if_world_fault(s,path):return null
+     if world_ready_for_qa(s):
+      await frames(4)
+      if is_instance_valid(s) and get_tree().current_scene==s:
+       # A late asynchronous source fault during settling is still a failure.
+       if reject_if_world_fault(s,path):return null
+       if world_ready_for_qa(s):return s
    await get_tree().process_frame
-  assert(false,"scene did not load "+path);return null
+  qa_abort("scene_timeout","Scene did not reach the existing readiness gate before the frame budget",path);return null
  func click(b:Button)->void:
   assert(is_instance_valid(b) and b.is_visible_in_tree() and not b.disabled)
   var p:=b.get_global_rect().get_center();var vp:=get_viewport();var m:=InputEventMouseMotion.new();m.position=p;m.global_position=p;vp.push_input(m,true)
@@ -56,6 +89,7 @@ class Runner extends Node:
   var rice:Dictionary=w.rice_field_s12.receipt
   assert(rice.ok and rice.maize_source_sites==2 and rice.rice_source_sites==6 and rice.reserved_headland_sites==84 and rice.outside_edge_sites==31 and rice.remaining_original_sites==9257 and rice.actual_swept_crop_obstacles==96 and rice.min_clearance_m>=.1)
   assert(w.rice_field_s12.validate_physical_start() and w.farm_bindings.registry_s8==w.shared_runtime.registry and w.shared_runtime.director.physical_registry==w.shared_runtime.registry)
+  assert(rice.grounded_floor_verified and rice.actual_floor_rays==9 and rice.actual_whole_sweep_clear and absf(float(rice.field_ground_y)-.04)<.00001 and absf(float(rice.hull_bottom_clearance_m)-.002)<.00001 and absf(float(rice.parked_world_y)-.091265862)<.00001)
   assert(w.rice_bank_s13.receipt.ok and w.rice_bank_s13.receipt.original_body_identity_and_transform_preserved and not w.rice_bank_s13.receipt.private_tank_unload_enabled and not is_instance_valid(w.rice_handoff_s12))
   var storage:Dictionary=source_controls(w)
   var life:Dictionary=life_sources(w)
@@ -206,19 +240,33 @@ class Runner extends Node:
   assert(ProjectSettings.get_setting("application/run/main_scene")=="res://menu_integrated_a115_life_s7d_review.tscn")
   assert(not FileAccess.file_exists(SAVE),"Isolated save exists; refuse overwrite")
   GameState.resume_requested=false
-  get_tree().change_scene_to_file(MENU);var menu:=await wait_scene(MENU);assert(menu.continue_game.disabled)
-  await click(menu.new_game);var w:=await wait_scene(WORLD);assert(not GameState.resume_requested)
-  receipts["new"]=world_check(w);var purchase:=await buy_and_issue(w);receipts["purchase"]=purchase
+  get_tree().change_scene_to_file(MENU);var menu:=await wait_scene(MENU)
+  if not is_instance_valid(menu):return
+  assert(menu.continue_game.disabled)
+  await click(menu.new_game);var w:=await wait_scene(WORLD)
+  if not is_instance_valid(w):return
+  assert(not GameState.resume_requested)
+  receipts["new"]=world_check(w)
+  if not stage_result_ok("new_world_check",receipts["new"]):return
+  var purchase:=await buy_and_issue(w);receipts["purchase"]=purchase
+  if not stage_result_ok("tool_purchase_issue",purchase):return
   var first:String=purchase.first;var second:String=purchase.second
   receipts["tool_usage"]=await actual_sow_and_drop_pick(w,first)
+  if not stage_result_ok("maize_sow",receipts["tool_usage"]):return
   receipts["rice_usage"]=await actual_rice_seed_and_sow(w,first)
+  if not stage_result_ok("rice_sow",receipts["rice_usage"]):return
   assert(w.shared_runtime.tool_custody.valid() and w.player.inventory.equipped==first)
   var pos:Vector3=w.player.global_position
   await key(KEY_ESCAPE);assert(w.pause_ui.visible);await click(find_button(w.pause_ui,"Save & Main Menu"));menu=await wait_scene(MENU)
+  if not is_instance_valid(menu):return
   assert(not menu.continue_game.disabled and get_tree().get_nodes_in_group("ely_android_back_router_s10").is_empty());var saved:Dictionary=GameState.read_json(SAVE)
   assert(saved.version==2 and saved.inventory.version==2 and saved.farm_runtime_s4.version==5 and saved.inventory.equipped==first and saved.inventory.purchased[first].location=="issued" and saved.inventory.purchased[second].location=="storage")
-  await click(menu.continue_game);w=await wait_scene(WORLD);assert(GameState.resume_requested)
-  receipts["continue"]=world_check(w);assert(receipts["new"].facade_proof==receipts["continue"].facade_proof)
+  await click(menu.continue_game);w=await wait_scene(WORLD)
+  if not is_instance_valid(w):return
+  assert(GameState.resume_requested)
+  receipts["continue"]=world_check(w)
+  if not stage_result_ok("continue_world_check",receipts["continue"]):return
+  assert(receipts["new"].facade_proof==receipts["continue"].facade_proof)
   var runtime=w.shared_runtime;var g=runtime.director.goods;var c=runtime.tool_custody
   assert(w.player.global_position.distance_to(pos)<.25 and w.player.inventory.equipped==first and c.records[second].location=="storage")
   assert(mismatch(saved.farm_runtime_s4.director.goods,g.state(),"restored goods").is_empty())

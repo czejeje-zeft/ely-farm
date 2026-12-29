@@ -1,6 +1,6 @@
 {
   "base_commit": "169a7e07019f2db555a4e62c5a0580a031c73551",
-  "status": "isolated overlay source only; not native default or accepted",
+  "status": "R3 isolated grounded collision datum and fail-closed QA; native default unchanged; full estate pending",
   "sources": {
     "native/combine_a115_plot_registry.gd": {
       "base_git_blob": null,
@@ -11,8 +11,9 @@
     "native/combine_field_candidate_r3.gd": {
       "base_git_blob": null,
       "base_sha256": null,
-      "final_sha256": "25117c9a4cf7dc593e54d0ce1051708b9b030d7bd06c2aa6b5b6b621f5ef2155",
-      "kind": "product"
+      "final_sha256": "d1daa107834241030bad32b71ae83a763d6498cbe5b76b2724149a58cbbb7567",
+      "kind": "product",
+      "prior_overlay_sha256": "25117c9a4cf7dc593e54d0ce1051708b9b030d7bd06c2aa6b5b6b621f5ef2155"
     },
     "native/crop_cell_registry_playable_s8.gd": {
       "base_git_blob": null,
@@ -59,8 +60,9 @@
     "native/estate_integrated_a124_farm_life_review.gd": {
       "base_git_blob": null,
       "base_sha256": null,
-      "final_sha256": "e8f28f7c2eeb4503412c77bb967ebeb3df0289d4b64cb4bbd02d17c6a99894db",
-      "kind": "product"
+      "final_sha256": "d9403a34a04092e46b20aff4b165724a2bca88c35ad533f643659a9820f93da5",
+      "kind": "product",
+      "prior_overlay_sha256": "e8f28f7c2eeb4503412c77bb967ebeb3df0289d4b64cb4bbd02d17c6a99894db"
     },
     "native/estate_integrated_a124_farm_life_review.tscn": {
       "base_git_blob": null,
@@ -119,8 +121,9 @@
     "native/rice_field_binding_s12.gd": {
       "base_git_blob": null,
       "base_sha256": null,
-      "final_sha256": "a7fc0eb285f76167f6851f954e26f13060a1dec0ef648b746822a24675d3fd8d",
-      "kind": "product"
+      "final_sha256": "20bc240a0e314b1509de50e88229b04c5283c021fd9337259171e2e1811af55a",
+      "kind": "product",
+      "prior_overlay_sha256": "a7fc0eb285f76167f6851f954e26f13060a1dec0ef648b746822a24675d3fd8d"
     },
     "native/rice_manual_source_s11.gd": {
       "base_git_blob": null,
@@ -149,14 +152,16 @@
     "native/rice_swath_authority_s11.gd": {
       "base_git_blob": null,
       "base_sha256": null,
-      "final_sha256": "a8303e71f68992b3a940988d430044d70832711c37f4cae4abd6aba68574bc29",
-      "kind": "product"
+      "final_sha256": "468933c895fb3ba29cf0f367fca33a3d586676a05fa8b953ee1c4b04c43eeb45",
+      "kind": "product",
+      "prior_overlay_sha256": "a8303e71f68992b3a940988d430044d70832711c37f4cae4abd6aba68574bc29"
     },
     "native/rice_swath_proof_s11.gd": {
       "base_git_blob": null,
       "base_sha256": null,
-      "final_sha256": "6773a62023f04df6bfea4514c32f9a5b075dbea82f3387cbeb12e843b7880b6b",
-      "kind": "product"
+      "final_sha256": "872c2bcc6c9a4b4f4eef00a01ec2b46bc5a4248e11cf042ee5e75fdedea3d124",
+      "kind": "product",
+      "prior_overlay_sha256": "6773a62023f04df6bfea4514c32f9a5b075dbea82f3387cbeb12e843b7880b6b"
     },
     "native/sim_crop_growth_s2.gd": {
       "base_git_blob": "bf0fdd6171510c48b70d5a6b8bbbaf817042e7f7",
@@ -269,8 +274,9 @@
     "native/estate_integrated_a124_farm_life_menu_qa.gd": {
       "base_git_blob": null,
       "base_sha256": null,
-      "final_sha256": "334a35b55293d5079b628e76b7f8275413d366cc7c0e449cb58865ae94cca98e",
-      "kind": "gates"
+      "final_sha256": "7f458fe55c3ce2ea48f9198f47dc4ca7b01b0ef14699e805d2279360d84298d8",
+      "kind": "gates",
+      "prior_overlay_sha256": "334a35b55293d5079b628e76b7f8275413d366cc7c0e449cb58865ae94cca98e"
     },
     "native/estate_integrated_a124_farm_life_menu_qa.tscn": {
       "base_git_blob": null,
@@ -575,8 +581,9 @@
     "native/estate_integrated_a124_farm_life_s14_route_qa.gd": {
       "base_git_blob": null,
       "base_sha256": null,
-      "final_sha256": "09df594b273c4240326f58395c6c2215aad12fe4df77fb7dff6601c440355ebe",
-      "kind": "qa"
+      "final_sha256": "d994166bd22c772364e822f433f81b6495d3b287ad03b3b2c4240f60d0d8818a",
+      "kind": "qa",
+      "prior_overlay_sha256": "09df594b273c4240326f58395c6c2215aad12fe4df77fb7dff6601c440355ebe"
     },
     "native/estate_integrated_a124_farm_life_s14_route_qa.tscn": {
       "base_git_blob": null,
@@ -691,5 +698,15 @@
     "assets/source-tools-a13/wooden_bucket_01-mid.glb": "b28ba13cc1b4a2cc516b6f80441b07c3c688f2e8"
   },
   "actual_s14_FULL_ESTATE_QA_marker": "A124_S14_ACTUAL_FARM_KITCHEN_MENU_NEW_CONTINUE_SALE_PASS",
-  "actual_s14_FULL_ESTATE_QA_executed": false
+  "actual_s14_FULL_ESTATE_QA_executed": false,
+  "r3_grounded_source_gate": {
+    "source_exact_floor_y_m": 0.04,
+    "world_parked_y_m": 0.0912658497691154,
+    "actual_hull_clearance_m": 0.00199999660253525,
+    "actual_floor_rays": 9,
+    "actual_sweep_source_pass": true,
+    "actual_blocker_rejected": true,
+    "legacy_fixture_pass": true,
+    "actual_full_estate_pending": true
+  }
 }

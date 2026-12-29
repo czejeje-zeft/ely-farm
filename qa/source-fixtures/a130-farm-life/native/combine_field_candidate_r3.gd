@@ -16,7 +16,7 @@ class HeaderGate extends Area3D:
  var vehicle
  func source_id()->String:return "combine-harvester"
  func is_coupled()->bool:return is_instance_valid(vehicle) and is_instance_valid(vehicle.header_node) and vehicle.header_node.is_ancestor_of(self) and vehicle.is_ancestor_of(vehicle.header_node) and is_instance_valid(vehicle.header_collision) and not vehicle.header_collision.disabled
- func is_working()->bool:return is_coupled() and vehicle.engine_running and vehicle.pto and absf(vehicle.header_angle)<.001 and vehicle.has_driver() and absf(global_position.y-.33024)<.015
+ func is_working()->bool:return is_coupled() and vehicle.engine_running and vehicle.pto and absf(vehicle.header_angle)<.001 and vehicle.has_driver() and absf(global_position.y-vehicle.field_ground_y-.33024)<.015
 var model:Node3D
 var header_node:Node3D
 var header_collision:CollisionShape3D
@@ -33,6 +33,17 @@ var reel_angle:float=0.
 var previous_physics_frame:int=-1
 var asset_path:String
 var asset_attested_s14:=false
+# Proof coordinates retain the legacy field-local vertical datum (ground=0).
+# Actual estate collision uses a verified world floor and a 2mm hull clearance.
+var field_ground_y:float=0.
+var parked_world_position:Vector3
+var field_grounded:bool=false
+func set_grounded_start(ground_y:float)->bool:
+ if field_grounded or not asset_attested_s14 or mounted or engine_running or not is_finite(ground_y):return false
+ field_ground_y=ground_y
+ parked_world_position=Vector3(global_position.x,ground_y+maxf(.05,-CAB_MIN.y+.002),global_position.z)
+ global_position=parked_world_position;force_update_transform();field_grounded=true;return true
+func proof_local_y()->float:return global_position.y-field_ground_y
 func verified_source_asset_s14(path:String,sha:String)->bool:return asset_attested_s14 and path==asset_path and sha==ASSET_SHA and is_instance_valid(model)
 func box(parent:Node3D,size:Vector3,center:Vector3)->CollisionShape3D:
  var c:=CollisionShape3D.new()
@@ -65,7 +76,7 @@ func configure(file:String)->bool:
  add_child(cargo)
  # Dock gate, not tank measurement. Its local extent is a gameplay receiver sensor.
  box(cargo,Vector3(1.,1.,1.),Vector3(0,2.,-1.))
- asset_path=file;asset_attested_s14=true;motion_mode=CharacterBody3D.MOTION_MODE_FLOATING
+ asset_path=file;asset_attested_s14=true;parked_world_position=global_position;motion_mode=CharacterBody3D.MOTION_MODE_FLOATING
  return true
 func set_header_angle(angle:float)->bool:
  # Fixed field-side header can physically lift at the true pivot, no detachment.

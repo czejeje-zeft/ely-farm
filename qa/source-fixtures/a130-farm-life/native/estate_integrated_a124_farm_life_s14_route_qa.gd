@@ -157,25 +157,41 @@ class S14Runner extends Base.Runner:
   # base joint gate once, not forked here). Unique isolated APPDATA required.
   assert(not FileAccess.file_exists(SAVE),"Isolated save exists; refuse overwrite")
   GameState.resume_requested=false
-  get_tree().change_scene_to_file(MENU);var menu:=await wait_scene(MENU);assert(menu.continue_game.disabled)
-  await click(menu.new_game);var w:=await wait_scene(WORLD);assert(not GameState.resume_requested)
+  get_tree().change_scene_to_file(MENU);var menu:=await wait_scene(MENU)
+  if not is_instance_valid(menu):return
+  assert(menu.continue_game.disabled)
+  await click(menu.new_game);var w:=await wait_scene(WORLD)
+  if not is_instance_valid(w):return
+  assert(not GameState.resume_requested)
   receipts["new"]=world_check(w)
+  if not stage_result_ok("s14_new_world_check",receipts["new"]):return
   var purchase:=await buy_and_issue(w);receipts["purchase"]=purchase
+  if not stage_result_ok("s14_tool_purchase_issue",purchase):return
   var first:String=purchase.first;var second:String=purchase.second
   receipts["tool_usage"]=await actual_sow_and_drop_pick(w,first)
+  if not stage_result_ok("s14_maize_sow",receipts["tool_usage"]):return
   receipts["rice_usage"]=await actual_rice_seed_and_sow(w,first)
+  if not stage_result_ok("s14_rice_sow",receipts["rice_usage"]):return
   var harvest:=await actual_maize_harvest_s14(w);receipts["harvest"]=harvest
+  if not stage_result_ok("s14_harvest",harvest):return
   var cooking:=await start_actual_cooking_s14(w,harvest);receipts["cooking"]=cooking
+  if not stage_result_ok("s14_cooking",cooking):return
   var pos:Vector3=w.player.global_position
   assert(w.shared_runtime.tool_custody.valid() and w.player.inventory.items[first].location=="inventory" and w.player.inventory.equipped=="wooden-bucket")
   await key(KEY_ESCAPE);assert(w.pause_ui.visible)
-  await click(find_button(w.pause_ui,"Save & Main Menu"));menu=await wait_scene(MENU);assert(not menu.continue_game.disabled)
+  await click(find_button(w.pause_ui,"Save & Main Menu"));menu=await wait_scene(MENU)
+  if not is_instance_valid(menu):return
+  assert(not menu.continue_game.disabled)
   var saved:Dictionary=GameState.read_json(SAVE)
   assert(saved.version==2 and saved.inventory.version==2 and saved.farm_runtime_s4.version==5 and saved.inventory.equipped=="wooden-bucket" and saved.inventory.purchased[first].location=="issued")
   var saved_k:Dictionary=saved.farm_runtime_s4.kitchen;assert(saved_k.jobs.has("kitchen-stove") and str(saved_k.jobs["kitchen-stove"].tx)==str(cooking.job.tx) and int(saved_k.reserved_wh)==650)
   assert(get_tree().get_nodes_in_group("ely_android_back_router_s10").is_empty())
-  await click(menu.continue_game);w=await wait_scene(WORLD);assert(GameState.resume_requested)
-  receipts["continue"]=world_check(w);assert(receipts["new"].facade_proof==receipts["continue"].facade_proof)
+  await click(menu.continue_game);w=await wait_scene(WORLD)
+  if not is_instance_valid(w):return
+  assert(GameState.resume_requested)
+  receipts["continue"]=world_check(w)
+  if not stage_result_ok("s14_continue_world_check",receipts["continue"]):return
+  assert(receipts["new"].facade_proof==receipts["continue"].facade_proof)
   var runtime=w.shared_runtime;var g=runtime.director.goods;var k=runtime.kitchen;var custody=runtime.tool_custody
   assert(w.player.global_position.distance_to(pos)<.25 and w.player.inventory.equipped=="wooden-bucket" and custody.records[second].location=="storage")
   assert(mismatch(saved.farm_runtime_s4.director.goods,g.state(),"restored goods").is_empty() and mismatch(saved.inventory,custody.state(),"restored inventory").is_empty())
@@ -192,6 +208,7 @@ class S14Runner extends Base.Runner:
   await option_s14(out_ui,"item_option","cooked-maize")
   assert(int(out_ui.quantity.max_value)==500);await close_kitchen_s14(w)
   receipts["sale"]=await shop_standard_s14(w,"cooked-maize","sell","kitchen-output")
+  if not stage_result_ok("s14_sale",receipts["sale"]):return
   assert(g.stock("kitchen-output","cooked-maize")==0 and g.stock("house-carried","cooked-maize")==0 and not runtime.livestock_arrived)
   var before_cash:int=g.cash_idr
   await approach_store(w);await click(w.store_ui8.return_buttons[first]);assert(w.store_ui8.last_result.ok)
@@ -199,7 +216,9 @@ class S14Runner extends Base.Runner:
   assert(custody.valid() and custody.records[first].location=="storage" and custody.records[second].location=="storage" and w.player.inventory.equipped=="wooden-bucket" and g.cash_idr==before_cash)
   assert(g.stock("tool-store","spade")==2 and g.stock("tool-issued","spade")==0)
   var final_goods:Dictionary=g.state();await key(KEY_ESCAPE);assert(w.pause_ui.visible)
-  await click(find_button(w.pause_ui,"Save & Main Menu"));menu=await wait_scene(MENU);var final_save:Dictionary=GameState.read_json(SAVE)
+  await click(find_button(w.pause_ui,"Save & Main Menu"));menu=await wait_scene(MENU)
+  if not is_instance_valid(menu):return
+  var final_save:Dictionary=GameState.read_json(SAVE)
   assert(final_save.version==2 and final_save.farm_runtime_s4.version==5 and final_save.inventory.version==2 and mismatch(final_goods,final_save.farm_runtime_s4.director.goods,"final sale save").is_empty())
   receipts.merge({"actual_route":route_s14,"actual_full_estate_physical_inputs":true,"staged_cross_estate_approaches":true,"mid_cook_actual_save_continue":true,"exact_crop_recipe_sale_receipts":true,"year1_locked":true,"tool_return_post_continue":true,"full_meal_animation_claimed":false,"native_visual_claimed":false,"physical_android_claimed":false})
   var out:=ProjectSettings.globalize_path("res://../qa/quality/M6/a124-s14-maize-route");DirAccess.make_dir_recursive_absolute(out);var f:=FileAccess.open(out.path_join("proof.json"),FileAccess.WRITE);assert(f);f.store_string(JSON.stringify(receipts,"\t"));f.close()

@@ -1,6 +1,8 @@
 extends RefCounted
 class_name RiceSwathProofS11
 ## Save consistency verification for source-backed physical authority log.
+## Tick position Y is field-local above verified ground (historical fixtures used ground=0).
+## The exact legacy Y tolerance and XZ cutter/coverage checks remain unchanged.
 const SOURCE_SHA="829f37c442d66de2b8ccee8af3864e4597e920141636f81b194b5d21bdf889a8"
 const MACHINE_SHA="7fb5e84f802dddf2f7b4917384b2857a4fb531c80cfbe0e8ed112c997d043515"
 const PLAN_SHA="e5947d4948a4ebfdcd5f22c506683b715099b477a232e482429d4661f4733f7a"

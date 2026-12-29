@@ -26,7 +26,7 @@ func observe(receipt:Dictionary,real_delta:float,explicit_sleep:bool=false)->int
  if frame<=last_frame or machine.previous_physics_frame!=frame:return 0
  last_frame=frame
  # Fixed source straight route only, unlike arbitrary same-speed motion.
- if absf(machine.global_position.x+150.)>.005 or absf(machine.global_position.y-.05)>.015 or machine.global_basis.z.distance_to(Vector3.BACK)>.001 or machine.global_position.z<-84.001 or machine.global_position.z>-67.509:explicit_sleep=true
+ if absf(machine.global_position.x+150.)>.005 or absf(machine.proof_local_y()-.05)>.015 or machine.global_basis.z.distance_to(Vector3.BACK)>.001 or machine.global_position.z<-84.001 or machine.global_position.z>-67.509:explicit_sleep=true
  var prior:int=int(plots[active_uid].work_game_ms)
  var covered:Dictionary=plots[active_uid].covered.duplicate()
  var gain:int=super.observe(receipt,real_delta,explicit_sleep)
@@ -39,7 +39,7 @@ func observe(receipt:Dictionary,real_delta:float,explicit_sleep:bool=false)->int
   for i in now.covered:
    if not covered.has(i):new_tiles.append(i)
   new_tiles.sort()
-  trace.append({"from_ms":int(receipt.from_ms),"to_ms":int(receipt.to_ms),"dt":real_delta,"physics_frame":frame,"pos":[pos.x,pos.y,pos.z],"distance_m":machine.get_position_delta().dot(machine.global_basis.z.normalized()),"foot":vertices,"new_tiles":new_tiles})
+  trace.append({"from_ms":int(receipt.from_ms),"to_ms":int(receipt.to_ms),"dt":real_delta,"physics_frame":frame,"pos":[pos.x,machine.proof_local_y(),pos.z],"distance_m":machine.get_position_delta().dot(machine.global_basis.z.normalized()),"foot":vertices,"new_tiles":new_tiles})
  return gain
 func current_proof()->Dictionary:
  var p:Dictionary=plots.get(active_uid,{})
@@ -55,6 +55,6 @@ func finish_registered(tx:String)->Dictionary:
  return r
 func save_safe()->bool:
  if machine==null or not is_instance_valid(machine):return false
- if machine.mounted or machine.engine_running or absf(machine.actual_driven_speed)>.05 or machine.global_position.distance_to(Vector3(-150.,.05,-84.))>.005:return false
+ if machine.mounted or machine.engine_running or absf(machine.actual_driven_speed)>.05 or machine.global_position.distance_to(machine.parked_world_position)>.005:return false
  var p:Dictionary=plots.get(active_uid,{})
  return p.is_empty() or bool(p.committed) or (p.covered.is_empty() and int(p.work_game_ms)==0 and trace.is_empty())

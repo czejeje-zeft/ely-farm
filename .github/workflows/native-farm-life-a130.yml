@@ -1,4 +1,4 @@
-name: A130 isolated actual Farm and Life source review
+name: A130 R3 grounded actual Farm and Life source review
 on:
   workflow_dispatch:
 permissions:
@@ -20,6 +20,18 @@ jobs:
           unzip -q godot.zip
           chmod +x Godot_v4.8-stable_linux.x86_64
           echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+      - name: Restore exact A125 baseline paths for this isolated QA job
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          base=169a7e07019f2db555a4e62c5a0580a031c73551
+          git fetch --no-tags --depth=1 origin "$base"
+          test "$(git rev-parse FETCH_HEAD)" = "$base"
+          # CI workspace only. Keep the revisioned A130 overlay and workflow while
+          # restoring exact previously tested A125 runtime and staging policy.
+          git restore --source="$base" --worktree -- native tools/prepare-playable-a106-lean.py
+          git diff --quiet "$base" -- native tools/prepare-playable-a106-lean.py
+          echo "A130R3_BASELINE_NATIVE_TREE_EXACT $base"
       - name: Verified baseline full source
         shell: bash
         run: |
@@ -101,7 +113,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ElyFarm-A130-Actual-Isolated-Farm-Life-Proof
+          name: ElyFarm-A130R3-Actual-Isolated-Farm-Life-Proof
           path: |
             ${{ runner.temp }}/a130-proof/
             ${{ runner.temp }}/qa/quality/M6/a124-farm-life-review/

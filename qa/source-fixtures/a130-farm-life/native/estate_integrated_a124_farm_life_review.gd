@@ -83,7 +83,7 @@ func _ready()->void:
  if shared_runtime.director.physical_registry!=(shared_runtime as Runtime8Tools).registry:
   simulation_fault="S12 duplicated canonical registry";player.set_control(false);push_error(simulation_fault);return
  rice_field_s12=RiceField.new();rice_field_s12.name="ExactRiceSourceStripS12";geometry.add_child(rice_field_s12)
- var r:Dictionary=rice_field_s12.install(geometry,(geometry as EstateGeometryA47).source_crops,farm_bindings.cell)
+ var r:Dictionary=rice_field_s12.install(geometry,(geometry as EstateGeometryA47).source_crops,farm_bindings.cell,true)
  if not r.get("ok",false):simulation_fault="Rice source reservation rejected: "+str(r);player.set_control(false);push_error(simulation_fault);return
  await get_tree().physics_frame
  if not rice_field_s12.validate_physical_start():simulation_fault="Rice source machine collision gate rejected";player.set_control(false);push_error(simulation_fault);return
@@ -94,7 +94,7 @@ func _ready()->void:
  rice_bank_s13=RiceBank.new();rice_bank_s13.name="ExactRiceBankControlsS13";add_child(rice_bank_s13)
  if not rice_bank_s13.install(shared_runtime,player,grain,farm_bindings.retired):simulation_fault="Rice source bank control/retirement rejection";player.set_control(false);push_error(simulation_fault);return
  if not android_back_s10.activate():simulation_fault="Combined Back activation rejected";push_error(simulation_fault);return
- source_ready12=true;player.set_control(prior_control);print("A124_FARM_LIFE_SOURCE_READY ",JSON.stringify({"field":r,"bank":rice_bank_s13.receipt}))
+ source_ready12=true;player.set_control(prior_control);print("A124_FARM_LIFE_SOURCE_READY ",JSON.stringify({"field":rice_field_s12.receipt,"bank":rice_bank_s13.receipt}))
 func _process(dt:float)->void:
  super._process(dt)
  if not simulation_fault.is_empty() or not is_instance_valid(rice_plot_s12):return
