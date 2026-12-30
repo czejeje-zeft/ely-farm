@@ -44,8 +44,8 @@
     "sha256": "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352"
   },
   "reproduction/README.md": {
-    "bytes": 2769,
-    "sha256": "0d2e896fd93e6d70e6bd9b0a79b75e6a85b8d9e91be2a8daeb9a8c8ec7a516d5"
+    "bytes": 3096,
+    "sha256": "e5b0475a98d86ac2a35a63e384e8a99d6af4255c64f4604d9d46c95121bf28a4"
   },
   "reproduction/build_r26r2.py": {
     "bytes": 14763,
@@ -60,8 +60,8 @@
     "sha256": "29cc7b322aec654cd2b89381931ed2f3ed91c351e119b0780e5aa57534e78c6d"
   },
   "reproduction/reproduce_assets.py": {
-    "bytes": 4825,
-    "sha256": "6f2529bf0e8cbf8c5b06978c6485dd59a4432ee7dbeb133f9330d8c921c9a059"
+    "bytes": 5577,
+    "sha256": "7f4abdafa074e4965cc9ac9149e36a949b1499ca3de03166b523f3a8c73521fd"
   },
   "reproduction/source-receipt.json": {
     "bytes": 1975,
