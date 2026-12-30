@@ -1,4 +1,4 @@
-name: A134 SW actual FarmLife sky diagnostic only
+name: A134 SW no-MSAA actual FarmLife sky diagnostic only
 on:
   workflow_dispatch:
 permissions:
@@ -13,7 +13,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/godot" "$RUNNER_TEMP/a134-sw-world"
+          mkdir -p "$RUNNER_TEMP/godot" "$RUNNER_TEMP/a134-sw-world-noaa"
           cd "$RUNNER_TEMP/godot"
           release=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
           curl -fL --retry 2 "$release/Godot_v4.8-stable_linux.x86_64.zip" -o godot.zip
@@ -21,7 +21,7 @@ jobs:
           unzip -q godot.zip
           chmod +x Godot_v4.8-stable_linux.x86_64
           echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
-          printf 'DIAGNOSTIC ONLY: actual FarmLife SW sky A/B; no gameplay/package/Android/release validation\n' | tee "$RUNNER_TEMP/a134-sw-world/SCOPE.txt" >> "$GITHUB_STEP_SUMMARY"
+          printf 'DIAGNOSTIC ONLY: actual FarmLife SW sky A/B; no gameplay/package/Android/release validation\n' | tee "$RUNNER_TEMP/a134-sw-world-noaa/SCOPE.txt" >> "$GITHUB_STEP_SUMMARY"
       - name: Verify committed source and materialize full native source assets
         shell: bash
         run: |
@@ -275,7 +275,7 @@ jobs:
         shell: bash
         run: |
           set -Eeuo pipefail
-          out="$RUNNER_TEMP/a134-sw-world"
+          out="$RUNNER_TEMP/a134-sw-world-noaa"
           stage="$RUNNER_TEMP/a136-native"
           fixture=qa/source-fixtures/a134-sw-bounded
           godot=Godot_v4.8-stable_linux.x86_64
@@ -306,8 +306,8 @@ jobs:
           cp "$stage/a136-runtime-manifest.json" "$out/"
           cp "$fixture/manifest.json" "$out/qa-source-manifest.json"
           python -m pip install numpy Pillow
-          export XDG_DATA_HOME="$RUNNER_TEMP/a134-sw-world-user-data"
-          export XDG_CONFIG_HOME="$RUNNER_TEMP/a134-sw-world-user-config"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a134-sw-world-noaa-user-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a134-sw-world-noaa-user-config"
           timeout 180 "$godot" --headless --path "$stage" --editor --import --quit > "$out/import.log" 2>&1
           test ! -e "$stage/qa_parse_guard.gd"
           cp qa/source-fixtures/a136-visual-parse-gate/qa_parse_guard.gd "$stage/"
@@ -315,9 +315,9 @@ jobs:
           rm -f "$stage/qa_parse_guard.gd" "$stage/qa_parse_guard.gd.uid"
           grep -Fq 'A136_VISUAL_QA_ACTUAL_SOURCE_PARSE_PASS res://estate_a134_sw_bounded_qa.gd' "$out/parse.log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/import.log" "$out/parse.log"; then false; fi
-          export ELY_A134_OUT="$out" ELY_A134_SCENARIO=clear ELY_A134_MSAA=4
+          export ELY_A134_OUT="$out" ELY_A134_SCENARIO=clear ELY_A134_MSAA=1
           LIBGL_ALWAYS_SOFTWARE=1 python "$fixture/watch_native.py" xvfb-run -a -s '-screen 0 1280x720x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x720 res://estate_a134_sw_bounded_qa.tscn
-          grep -Fq 'A134_SW_ACTUAL_WORLD_SKY_AB_CAPTURED clear AA=4' "$out/native.log"
+          grep -Fq 'A134_SW_ACTUAL_WORLD_SKY_AB_CAPTURED clear AA=1' "$out/native.log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/native.log"; then false; fi
           python "$fixture/quantify_sw_ab.py" "$out" > "$out/metrics.log"
           python - "$out" <<'PY2'
@@ -325,23 +325,26 @@ jobs:
           from PIL import Image
           p=pathlib.Path(sys.argv[1]);proof=json.loads((p/"proof.json").read_text());watch=json.loads((p/"watchdog.json").read_text())
           assert proof["actual_world"] and proof["qa_only"] and not proof["is_candidate_runtime"] and proof["scenario"]=="clear"
-          assert proof["requested_aa_samples"]==4 and proof["msaa"]==2 and proof["scale"]==1
+          assert proof["requested_aa_samples"]==1 and proof["msaa"]==0 and proof["scale"]==1
+          assert proof["capture_profile"]=="sw-noaa-diagnostic" and proof["minimum_observed_frames"]==4 and proof["frame_wait_bound_ms"]==120000
           assert proof["facade_preserved"] and proof["lamps_preserved"]==45 and proof["clock_parity"] and proof["sky_shader_restored"]
           assert len(proof["rows"])==1 and proof["rows"][0]["tree_slots"]==44 and proof["rows"][0]["source_restored"]
+          row=proof["rows"][0]
+          assert row["before"]["observed_frames"]>=4 and row["after"]["observed_frames"]>=4 and row["uniform_texture_parity"] and row["uniforms"]==row["candidate_uniforms"]
           assert watch["exit_code"]==0 and watch["watchdog"] is None and watch["actual_marker"] and watch["proof_exists"]
           tag=proof["rows"][0]["tag"];images={}
           for kind in ("before","after"):
               f=p/(tag+"-"+kind+".png");assert Image.open(f).size==(1280,720)
               images[f.name]={"bytes":f.stat().st_size,"sha256":hashlib.sha256(f.read_bytes()).hexdigest()}
           (p/"actual-png-receipt.json").write_text(json.dumps({"diagnostic_only":True,"visual_acceptance_pending":True,"images":images},indent=2)+"\n")
-          (p/"STATUS.txt").write_text("CAPTURED: actual FarmLife SW A/B only; visual review pending, no gameplay or export acceptance\n")
+          (p/"STATUS.txt").write_text("CAPTURED: actual FarmLife SW no-MSAA A/B only (1280x720 scale 1; 4 completed frames per shot); visual review pending, no gameplay or export acceptance\n")
           PY2
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ElyFarm-A134-SW-Actual-FarmLife-Sky-Diagnostic
+          name: ElyFarm-A134-SW-NoAA-Actual-FarmLife-Sky-Diagnostic
           path: |
-            ${{ runner.temp }}/a134-sw-world/
+            ${{ runner.temp }}/a134-sw-world-noaa/
             ${{ runner.temp }}/a112-failure-diagnostics/
             ${{ runner.temp }}/a112-mip-parity.txt
             ${{ runner.temp }}/a112-mip-strict.txt

@@ -20,8 +20,8 @@ with (out/"native.log").open("wb") as log:
      last=time.monotonic();seen=True
   now=time.monotonic()
   if p.poll() is not None and not sel.get_map():break
-  if now-start>540 or (seen and now-last>150):
-   stopped="total deadline" if now-start>540 else "no checkpoint for 150 seconds"
+  if now-start>660 or (seen and now-last>150):
+   stopped="total deadline" if now-start>660 else "no checkpoint for 150 seconds"
    os.killpg(p.pid,signal.SIGTERM)
    try:p.wait(10)
    except subprocess.TimeoutExpired:os.killpg(p.pid,signal.SIGKILL);p.wait()

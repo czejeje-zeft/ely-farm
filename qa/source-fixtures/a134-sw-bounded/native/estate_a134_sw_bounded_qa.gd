@@ -38,7 +38,7 @@ func _ready()->void:
  out134=OS.get_environment("ELY_A134_OUT")
  scenario134=OS.get_environment("ELY_A134_SCENARIO")
  aa134=int(OS.get_environment("ELY_A134_MSAA"))
- if DisplayServer.get_name()=="headless" or out134.is_empty() or scenario134 not in ["clear","overcast","night"] or aa134 not in [1,4]:
+ if DisplayServer.get_name()=="headless" or out134.is_empty() or scenario134 not in ["clear","overcast","night"] or aa134!=1:
   fail134("explicit native output, scenario, and AA mode required");return
  if DirAccess.make_dir_recursive_absolute(out134)!=OK or FileAccess.file_exists(a33_path()) or FileAccess.file_exists(settings_path()) or FileAccess.file_exists(control_path()):
   fail134("fresh isolated user sandbox required");return
@@ -69,17 +69,17 @@ func shot134(tag:String)->Dictionary:
  var count:Array[int]=[0]
  var observe:=func():count[0]+=1
  RenderingServer.frame_post_draw.connect(observe)
- var deadline:int=Time.get_ticks_msec()+90000
+ var deadline:int=Time.get_ticks_msec()+120000
  var last:int=0
  var times:Array[float]=[]
  var previous:int=Time.get_ticks_usec()
- while count[0]<12:
+ while count[0]<4:
   await get_tree().process_frame
   if Time.get_ticks_msec()>deadline:
    RenderingServer.frame_post_draw.disconnect(observe);fail134("native frame wait "+tag);return {}
   if count[0]>last:
    var now:int=Time.get_ticks_usec();times.append(float(now-previous)/1000.);previous=now;last=count[0]
-   if last==1 or last%4==0:mark134("frame-"+tag+"-"+str(last))
+   mark134("frame-"+tag+"-"+str(last))
  RenderingServer.frame_post_draw.disconnect(observe)
  mark134("capture-"+tag+"-start")
  var cam:=get_viewport().get_camera_3d()
@@ -127,16 +127,19 @@ func run134()->void:
  var tree_before:Dictionary=tree_light_a122.proof().duplicate(true)
  var clock_before:Dictionary=simulation_climate.clock.state().duplicate(true)
  original134=m.shader;original_params134=d;active_material134=m
- var tag:String=scenario134+"-sw"
+ var tag:String=scenario134+"-sw-noaa"
  mark134("baseline-screenshot-start")
  var before:Dictionary=await shot134(tag+"-before")
  if before.is_empty():return
  mark134("candidate-shader-swap-start")
  p134.set_shader(m,Probe134.CANDIDATE,d)
+ if m.shader.resource_path!=Probe134.CANDIDATE or m.shader.code.sha256_text()!=Probe134.CANDIDATE_SHA or p134.uniforms(m)!=d:
+  fail134("candidate shader or explicit uniform/texture parity mismatch");return
+ var candidate_uniforms:Dictionary=p134.serial(p134.uniforms(m))
  mark134("candidate-shader-swap-done")
  var after:Dictionary=await shot134(tag+"-after")
  if after.is_empty():return
- if before.camera!=after.camera or before.clock!=after.clock or before.size!=after.size or before.fov!=after.fov or before.projection!=after.projection or p134.uniforms(m)!=d:
+ if before.camera!=after.camera or before.clock!=after.clock or before.size!=after.size or before.fov!=after.fov or before.projection!=after.projection or p134.uniforms(m)!=d or candidate_uniforms!=p134.serial(d) or int(before.observed_frames)<4 or int(after.observed_frames)<4 or get_viewport().msaa_3d!=Viewport.MSAA_DISABLED or get_viewport().scaling_3d_scale!=1.:
   fail134("camera/clock/uniform parity");return
  if p134.lighting(climate_director.environment,climate_director.sun)!=lighting or binding.get("last")!=cal or simulation_climate.clock.state()!=clock_before or tree_light_a122.proof()!=tree_before:
   fail134("sun/moon/ambient/tree or clock parity");return
@@ -144,7 +147,7 @@ func run134()->void:
  p134.set_shader(m,Probe134.ORIGINAL,d)
  if m.shader!=original134 or p134.uniforms(m)!=d or home.house.facade_a55_proof()!=facade or lights_a55.fixture_count!=45:
   fail134("source/facade/fixtures restore mismatch");return
- if not write134("proof.json",{"actual_world":true,"qa_only":true,"is_candidate_runtime":false,"scenario":scenario134,"source_ref":"2dec8ab1d2245c1d79e648ec31b449958afd55cb","gpu":RenderingServer.get_video_adapter_name(),"renderer":RenderingServer.get_current_rendering_method(),"msaa":get_viewport().msaa_3d,"requested_aa_samples":aa134,"scale":get_viewport().scaling_3d_scale,"rows":[{"tag":tag,"before":before,"after":after,"uniforms":p134.serial(d),"lighting":lighting,"celestial":str(cal),"tree_slots":tree_before.actual_material_slots,"source_restored":true}],"facade_preserved":true,"lamps_preserved":45,"clock_parity":true,"sky_shader_restored":true,"weather_sample":sample,"checkpoints":milestones134}):
+ if not write134("proof.json",{"actual_world":true,"qa_only":true,"is_candidate_runtime":false,"scenario":scenario134,"source_ref":"2dec8ab1d2245c1d79e648ec31b449958afd55cb","gpu":RenderingServer.get_video_adapter_name(),"renderer":RenderingServer.get_current_rendering_method(),"msaa":get_viewport().msaa_3d,"requested_aa_samples":aa134,"capture_profile":"sw-noaa-diagnostic","minimum_observed_frames":4,"frame_wait_bound_ms":120000,"scale":get_viewport().scaling_3d_scale,"rows":[{"tag":tag,"before":before,"after":after,"uniforms":p134.serial(d),"candidate_uniforms":candidate_uniforms,"uniform_texture_parity":true,"lighting":lighting,"celestial":str(cal),"tree_slots":tree_before.actual_material_slots,"source_restored":true}],"facade_preserved":true,"lamps_preserved":45,"clock_parity":true,"sky_shader_restored":true,"weather_sample":sample,"checkpoints":milestones134}):
   fail134("proof write failed");return
  mark134("proof-complete")
  print("A134_SW_ACTUAL_WORLD_SKY_AB_CAPTURED ",scenario134," AA=",aa134);get_tree().quit(0)
