@@ -10,6 +10,17 @@ assert source["source_contract"]==prior["source_contract"] and source["contract_
 assert all(proof[x] for x in ("geometry_preserved","physical_preserved","a55_preserved","source_material_restored","probe_mask_restored","probe_update_restored","camera_parity"))
 for stage in ("candidate-installed","candidate-restored"):
     state=read("state-"+stage+".json");assert state["ok"] and not state["changed_fields"] and all(state["flags"].values()) and all(state["field_equal"].values())
+lod=read("vehicle-lod-settle.json")
+assert lod["ok"] and lod["tree_paused"] and lod["exact_snapshot_stable"] and lod["exact_owner_metrics_stable"] and not lod["owner_failures"]
+assert lod["camera_exact"] and lod["probe_pose_exact"] and lod["initial_collision_sha256"]==lod["stable_collision_sha256"]
+assert lod["exact_direct_rays_stable"] and lod["stable_rays"]==phys["rays"]==lod["initial_rays"] and not lod["existing_mesh_changes"] and not lod["prebaseline_nonmesh_drift"]
+assert lod["stable_mesh_count"]==lod["initial_mesh_count"]+len(lod["added_mesh_records"])
+assert lod["elapsed_ms"]<=lod["timeout_ms"] and lod["timeout_ms"]==90000 and lod["post_drain_process_frames"]==4
+assert lod["final"]["broker_count"]==lod["final"]["broker_tasks"]==lod["final"]["pending_low_requests"]==0
+assert lod["stable_mesh_count"]==phys["source"]["visual_mesh_count"] and lod["stable_mesh_sha256"]==phys["source"]["visual_geometry_sha256"] and lod["stable_collision_sha256"]==phys["source"]["collision_identity_sha256"]
+assert set(lod["final"]["owners"])=={"desert-performance-pickup","flagship-luxury-saloon","grand-touring-bike","jump-dirt-bike","luxury-suv","race-sport-bike"}
+for name,row in lod["final"]["owners"].items():
+    assert row["pending_low_requests"]==0 and row["lod"]==row["desired_lod"] and row["load_failures"]==lod["initial"]["owners"][name]["load_failures"]
 assert phys["source"]["fixtures"]==45 and phys["source"]["facade"]["all_wall_surfaces_exact_material"] and phys["source"]["a57_visible"] and any(x.get("is_a57") for x in phys["rays"]) and any(x.get("is_physical_road") for x in phys["rays"])
 assert proof["physical_after"]==phys["rays"]
 c=proof["candidate"];assert c["ok"] and c["collision_disabled"] and c["protected_a57_control_holes"] and c["candidate_not_equivalent"] and c["regions"]==4 and c["texture_count"]==3

@@ -20,6 +20,9 @@ var alternate139:Node3D
 var original_mask139:int
 var original_update139:int
 var owners_captured139:bool=false
+var settled_snapshot_sha139:String=""
+var settled_rays139:Array=[]
+var settled_vehicle_receipt139:Dictionary={}
 func a33_path()->String:return "user://ely-a139-mapped-courtyard-qa-save.json"
 func settings_path()->String:return "user://ely-a139-mapped-courtyard-qa-settings.json"
 func control_path()->String:return "user://ely-a139-mapped-courtyard-qa-controls.json"
@@ -117,7 +120,7 @@ func state_gate139(tag:String,before:Dictionary,physical_before:Array,points:Arr
  for key in before:
   fields[key]=after.has(key) and before[key]==after[key]
   if not fields[key]:differences.append(key)
- var flags:Dictionary={"all_snapshot_fields_exact":differences.is_empty(),"direct_rays_exact":after_rays==physical_before,"camera_exact":cam139.global_transform==camera_pose,"probe_pose_exact":probe139.global_transform==probe_pose,"source_material_exact":tile139.material_override==original139,"tile_visibility_expected":tile139.is_visible_in_tree()==expected_tile_visible,"probe_mask_exact":probe139.reflection_mask==original_mask139,"probe_update_expected":probe139.update_mode==expected_update,"diagnostic_tree_paused":get_tree().paused}
+ var flags:Dictionary={"all_snapshot_fields_exact":differences.is_empty(),"direct_rays_exact":after_rays==physical_before,"camera_exact":cam139.global_transform==camera_pose,"probe_pose_exact":probe139.global_transform==probe_pose,"source_material_exact":tile139.material_override==original139,"tile_visibility_expected":tile139.is_visible_in_tree()==expected_tile_visible,"probe_mask_exact":probe139.reflection_mask==original_mask139,"probe_update_expected":probe139.update_mode==expected_update,"diagnostic_tree_paused":get_tree().paused,"vehicle_lod_metrics_exact":vehicle_lod_receipt139()==settled_vehicle_receipt139}
  var ok:bool=true
  for flag in flags:
   if not flags[flag]:ok=false
@@ -126,6 +129,99 @@ func state_gate139(tag:String,before:Dictionary,physical_before:Array,points:Arr
  if not write139("state-"+tag+".json",details):return false
  print("A139_WORLD_CANONICAL_STATE_GATE ",JSON.stringify({"tag":tag,"ok":ok,"changed_fields":differences,"flags":flags}))
  return ok
+func vehicle_lod_receipt139()->Dictionary:
+ var owners:Dictionary={};var brokers:Array=[];var pending:int=0;var task_count:int=0;var owner_duplicate:bool=false
+ for node in geometry.find_children("*","Node3D",true,false):
+  if node is VehicleLodA51:
+   var lod:VehicleLodA51=node
+   var row:Dictionary=lod.metrics();var id:String=str(row.id)
+   if owners.has(id):owner_duplicate=true
+   owners[id]=row;pending+=int(row.pending_low_requests)
+ for node in get_tree().get_nodes_in_group("vehicle_low_request_brokers"):
+  var broker:Node=node
+  var tasks:Variant=broker.get("tasks")
+  if not tasks is Dictionary:
+   brokers.append({"path":str(broker.get_path()),"invalid_tasks":true});task_count+=1;continue
+  var rows:Array=[]
+  for path in tasks:
+   var tickets:Array=[]
+   for ticket in tasks[path]:
+    var receiver:WeakRef=ticket.get("receiver") as WeakRef
+    var target:Node=receiver.get_ref() as Node if receiver else null
+    tickets.append({"receiver":str(target.get_path()) if is_instance_valid(target) and target.is_inside_tree() else "released","tier":int(ticket.get("tier",-1))})
+   rows.append({"resource":str(path),"status":ResourceLoader.load_threaded_get_status(str(path)),"tickets":tickets})
+  task_count+=rows.size()
+  brokers.append({"path":str(broker.get_path()),"mode":broker.process_mode,"queued_for_deletion":broker.is_queued_for_deletion(),"tasks":rows})
+ return {"owners":owners,"owner_duplicate":owner_duplicate,"broker_count":brokers.size(),"brokers":brokers,"broker_tasks":task_count,"pending_low_requests":pending}
+func settle_vehicle_lod139(points:Array[Vector2],timeout_ms:int=90000)->bool:
+ # Source root stays PAUSABLE/INHERIT. Only the real asynchronous loader's
+ # existing PROCESS_MODE_ALWAYS broker finishes outstanding requests.
+ var start:int=Time.get_ticks_msec()
+ var initial:Dictionary=vehicle_lod_receipt139();var observed:Array=[{"elapsed_ms":0,"receipt":initial}]
+ var expected:Array=["desert-performance-pickup","flagship-luxury-saloon","grand-touring-bike","jump-dirt-bike","luxury-suv","race-sport-bike"]
+ var ids:Array=initial.owners.keys();ids.sort()
+ if not get_tree().paused or initial.owner_duplicate or ids!=expected:
+  write139("vehicle-lod-settle.json",{"ok":false,"reason":"unexpected source vehicle LOD owner identity or tree not paused","initial":initial,"expected":expected})
+  return fail139("exact six source vehicle LOD owners required")
+ var initial_geo:Dictionary=snapshot139();var initial_rays:Array=ray139(points);var initial_camera:Transform3D=cam139.global_transform;var initial_probe:Transform3D=probe139.global_transform;var current:Dictionary=initial
+ checkpoint139("vehicle-lod-broker-settle-start")
+ while current.broker_count>0 or current.broker_tasks>0 or current.pending_low_requests>0:
+  if Time.get_ticks_msec()-start>timeout_ms:
+   write139("vehicle-lod-settle.json",{"ok":false,"reason":"bounded broker drain timeout","initial":initial,"last":current,"observations":observed})
+   return fail139("bounded actual vehicle LOD broker not settled")
+  await get_tree().process_frame
+  var next:Dictionary=vehicle_lod_receipt139()
+  if next!=current:observed.append({"elapsed_ms":Time.get_ticks_msec()-start,"receipt":next})
+  current=next
+ # The group must actually be empty: a queued-for-delete broker with no
+ # tasks is not yet a settled source baseline. Check actual owner metrics.
+ var settled:Dictionary=current
+ ids=settled.owners.keys();ids.sort()
+ var failures:Array=[]
+ if ids!=expected or settled.owner_duplicate:failures.append("owner identity changed")
+ for id in expected:
+  var row:Dictionary=settled.owners.get(id,{})
+  if row.is_empty():failures.append(id+" missing");continue
+  var prior:Dictionary=initial.owners[id]
+  if int(row.load_failures)!=int(prior.load_failures):failures.append(id+" load failure count changed")
+  if int(row.pending_low_requests)!=0 or int(row.lod)!=int(row.desired_lod):failures.append(id+" displayed LOD not exact desired")
+ var stable_a:Dictionary=snapshot139();var stable_rays_a:Array=ray139(points)
+ # Wait real native render/process frames at the exact frozen camera. This
+ # is not a time-only guess: require all loader and source fields identical.
+ for frame in range(4):
+  if Time.get_ticks_msec()-start>timeout_ms:
+   write139("vehicle-lod-settle.json",{"ok":false,"reason":"bounded post-load stability timeout","initial":initial,"last":settled,"observations":observed})
+   return fail139("bounded vehicle LOD baseline stability timeout")
+  await get_tree().process_frame
+ await get_tree().physics_frame
+ var final:Dictionary=vehicle_lod_receipt139();var stable_b:Dictionary=snapshot139();var stable_rays_b:Array=ray139(points)
+ var stable:bool=stable_a==stable_b;var unchanged_metrics:bool=settled==final
+ var rays_stable:bool=initial_rays==stable_rays_a and stable_rays_a==stable_rays_b
+ var first_mesh:Dictionary={};var last_mesh:Dictionary={}
+ for row in initial_geo.mesh_records:first_mesh[row[0]]=row
+ for row in stable_b.mesh_records:last_mesh[row[0]]=row
+ var changed_existing:Array=[];var added:Array=[]
+ for path in first_mesh:
+  if not last_mesh.has(path) or first_mesh[path]!=last_mesh[path]:changed_existing.append(path)
+ for path in last_mesh:
+  if not first_mesh.has(path):added.append(last_mesh[path])
+ var nonmesh_drift:Array=[]
+ for field in initial_geo:
+  if field in ["visual_mesh_count","mesh_records","visual_geometry_sha256"]:continue
+  if initial_geo[field]!=stable_b[field]:nonmesh_drift.append(field)
+ # Before the baseline the broker is permitted to finish real new mesh
+ # instantiation. No existing mesh is removed/changed and no other source
+ # field may drift. After the baseline all fields are exact, including all meshes.
+ var ok:bool=failures.is_empty() and stable and unchanged_metrics and rays_stable and changed_existing.is_empty() and nonmesh_drift.is_empty() and final.broker_count==0 and final.broker_tasks==0 and final.pending_low_requests==0 and get_tree().paused and cam139.global_transform==initial_camera and probe139.global_transform==initial_probe and Time.get_ticks_msec()-start<=timeout_ms
+ var settlement:Dictionary={"ok":ok,"elapsed_ms":Time.get_ticks_msec()-start,"timeout_ms":timeout_ms,"initial":initial,"settled":settled,"final":final,"observations":observed,"owner_failures":failures,"exact_snapshot_stable":stable,"exact_owner_metrics_stable":unchanged_metrics,"exact_direct_rays_stable":rays_stable,"stable_rays":stable_rays_b,"initial_rays":initial_rays,"existing_mesh_changes":changed_existing,"added_mesh_records":added,"prebaseline_nonmesh_drift":nonmesh_drift,"camera_exact":cam139.global_transform==initial_camera,"probe_pose_exact":probe139.global_transform==initial_probe,"initial_mesh_count":initial_geo.visual_mesh_count,"initial_mesh_sha256":initial_geo.visual_geometry_sha256,"stable_mesh_count":stable_b.visual_mesh_count,"stable_mesh_sha256":stable_b.visual_geometry_sha256,"stable_snapshot_sha256":digest139(stable_b),"initial_collision_sha256":initial_geo.collision_identity_sha256,"stable_collision_sha256":stable_b.collision_identity_sha256,"post_drain_process_frames":4,"tree_paused":get_tree().paused}
+ if not ok:
+  settlement["first_snapshot"]=stable_a;settlement["last_snapshot"]=stable_b
+ if not write139("vehicle-lod-settle.json",settlement):return false
+ print("A139_WORLD_VEHICLE_LOD_SETTLED ",JSON.stringify({"ok":ok,"initial_pending":initial.pending_low_requests,"final_pending":final.pending_low_requests,"initial_meshes":initial_geo.visual_mesh_count,"settled_meshes":stable_b.visual_mesh_count,"exact_snapshot_stable":stable,"load_failures":failures}))
+ if not ok:return fail139("exact vehicle LOD post-load baseline not stable")
+ settled_snapshot_sha139=settlement.stable_snapshot_sha256;settled_rays139=stable_rays_b;settled_vehicle_receipt139=final
+ checkpoint139("vehicle-lod-broker-settle-done")
+ return true
 func world_receipt139(sample:Dictionary,protected:Rect2)->Dictionary:
  var material:Dictionary=json139(inspector.inspect(original139))
  var params:Dictionary=inspector.params(original139)
@@ -253,9 +349,6 @@ func run139()->void:
  if not probe139:fail139("exact source reflection probe missing");return
  original_mask139=probe139.reflection_mask;original_update139=probe139.update_mode;owners_captured139=true
  var pose:Transform3D=probe139.global_transform
- var receipt:Dictionary=world_receipt139(sample,protected)
- if not write139("world-source-receipt.json",receipt):return
- checkpoint139("actual-source-receipt-written")
  # Sample physical tile/edge, A57 inner and source road/ditch unchanged.
  var points:Array[Vector2]=[]
  for x in range(-91,-54,6):
@@ -263,6 +356,10 @@ func run139()->void:
  for ux in [.2,.5,.8]:
   for uz in [.2,.5,.8]:points.append(protected.position+protected.size*Vector2(ux,uz))
  points.append_array([Vector2(-62.5,-63.),Vector2(-64.,-62.),Vector2(-80.,-2.),Vector2(216.,0.),Vector2(-198.,-75.),Vector2(-197.,-75.),Vector2(-93.,-109.),Vector2(-53.,-59.)])
+ if not await settle_vehicle_lod139(points):return
+ var receipt:Dictionary=world_receipt139(sample,protected)
+ if not write139("world-source-receipt.json",receipt):return
+ checkpoint139("actual-source-receipt-written")
  await get_tree().physics_frame
  checkpoint139("physical-ray-start")
  var physical_before:Array=ray139(points)
@@ -270,6 +367,9 @@ func run139()->void:
  if not physical_before.any(func(row):return row.get("is_physical_road",false)):fail139("actual physical farm road collision witness missing");return
  checkpoint139("physical-ray-done")
  var before:Dictionary=snapshot139()
+ if digest139(before)!=settled_snapshot_sha139 or physical_before!=settled_rays139 or vehicle_lod_receipt139()!=settled_vehicle_receipt139:
+  write139("prebaseline-after-settle.json",{"expected_snapshot_sha256":settled_snapshot_sha139,"actual_snapshot_sha256":digest139(before),"expected_rays":settled_rays139,"actual_rays":physical_before,"actual_snapshot":before})
+  fail139("full source baseline changed after completed LOD stabilization");return
  checkpoint139("protected-snapshot-done")
  if before.fixtures!=45 or not before.facade.all_wall_surfaces_exact_material:fail139("A55 source guard");return
  if not write139("physical-source.json",{"source":before,"rays":physical_before,"a57_bounds":str(a57_box),"old_source_displacement_is_shader_not_raycast":true}):return
