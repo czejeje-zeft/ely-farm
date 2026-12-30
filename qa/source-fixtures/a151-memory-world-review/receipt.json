@@ -13,12 +13,12 @@
       "bytes": 17652
     },
     "native/a151_world_memory_qa.gd": {
-      "sha256": "7710f6dda541d53c889ed667b3dae66d6aa05cc47c43fcd3d12f75fe2bb2d452",
-      "bytes": 11662
+      "sha256": "ed4dab2dd85341508d51b9f2369bddbb912b8e1bf971846f1893b695b4d2ecc9",
+      "bytes": 18774
     },
     "verify_world_memory.py": {
-      "sha256": "080c3b9a4ba8913c6d2101f994e243707ce483762f53d0ecc50a17f5bf4c7b97",
-      "bytes": 8135
+      "sha256": "a5d5ad020bdd88ddaa00ecfea4740f0d15cc4b0ed53608a3ed017a0658258026",
+      "bytes": 9349
     }
   }
 }

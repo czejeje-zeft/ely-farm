@@ -24,7 +24,8 @@ for phase in ("new","continue"):
  assert w["actual_video_drop_bytes"]>=125829120 and w["actual_immediate_video_drop_bytes"]>=125829120
  assert w["source_owner_equal"] and w["collision_count"]==1003 and w["fixtures"]==45 and w["wall_material_exact"]
  assert w["canonical_wetness"]==w["terrain_wetness"]
- assert w["live_clock_progress"] if phase=="new" else w["staged_visual_clock_unchanged"]
+ assert w["canonical_director_goods_valid_exact"]
+ assert w["live_clock_progress"] if phase=="new" else w["canonical_qa_boundary_clock_unchanged"]
  assert len(r["before_gpu_and_source_mips"])==6 and len(r["after_gpu_mips"])==6
  for b,c in zip(r["before_gpu_and_source_mips"],r["after_gpu_mips"]):
   assert (b["id"],b["kind"])==(c["id"],c["kind"]) and b["gpu"]==c["gpu"]
@@ -33,6 +34,17 @@ for phase in ("new","continue"):
   assert b["image_bytes"]==22369620 and b["gpu"]["actual_gpu_texels"]==5592405
  assert sum(q["gpu"]["actual_gpu_texels"] for q in r["after_gpu_mips"])==33554430
 assert mem["new_live_after_release"]["running"] and mem["new_live_after_release"]["after"]["elapsed_game_ms"]>mem["new_live_after_release"]["before"]["elapsed_game_ms"]
+live=mem["continue_canonical_live_snapshot"]
+assert live["canonical_live_director_exact"] and live["saved_goods_exact"] and live["clock_ms"]==live["director_clock_ms"]
+for phase in ("before_release","after_release_visual"):
+ staged=mem[phase+"_intentionally_unsaveable"]
+ assert staged["ok"] and staged["state_empty_by_clock_mismatch"] and staged["direct_director_exact"] and staged["goods_exact"] and staged["simulation_not_running"] and staged["no_save_or_director_restore"]
+ assert staged["staged_clock_ms"]!=staged["canonical_director_clock_ms"]==live["clock_ms"]
+ restored=mem[phase+"_canonical_restored"]
+ assert restored["ok"] and restored["clock_exact"] and restored["full_state_exact"] and restored["canonical_weather_leaf_wetness_exact"] and restored["camera_exact"] and restored["simulation_not_running"] and restored["no_staged_save_or_resume"]
+ assert restored["clock_ms"]==restored["director_clock_ms"]==live["clock_ms"]
+ for k in ("full_state_sha256","director_sha256","goods_sha256"):assert restored[k]==live[k]
+assert mem["continue_world"]["clock_before"]==mem["continue_world"]["clock_after"]==mem["continue_live_before_visual"]["clock"]
 assert mem["continue_fresh_offline_bank"]["three_sources"] and mem["continue_fresh_offline_bank"]["fresh_terrain_node"] and mem["continue_fresh_offline_bank"]["fresh_asset_resource"] and mem["continue_fresh_offline_bank"]["fresh_array_rids"]
 assert mem["offline_rehydration_exact"]["source_and_gpu_mips"] and mem["offline_rehydration_exact"]["regions_and_scalar_state"]
 assert mem["new"]["before_gpu_and_source_mips"]==mem["continue"]["before_gpu_and_source_mips"]
