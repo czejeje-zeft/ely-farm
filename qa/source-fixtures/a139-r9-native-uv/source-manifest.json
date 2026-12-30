@@ -1,0 +1,14 @@
+{
+  "native_uv_r9.gd": {
+    "bytes": 13093,
+    "sha256": "9d437c0714e7250ce4eee708976e3c31233dbb48431d3c1c10f1c2f79e4c2058"
+  },
+  "native_uv_r9.tscn": {
+    "bytes": 161,
+    "sha256": "7564283462e5a3e4ef6f876bb62c565a96769ea2925f1a44ce665bd1320c162c"
+  },
+  "verify-native-uv-r9.py": {
+    "bytes": 5920,
+    "sha256": "04dbd0ed4e16c6137a4859ec40a2e393484fdc2e420ba1bcee9032856cc9f320"
+  }
+}

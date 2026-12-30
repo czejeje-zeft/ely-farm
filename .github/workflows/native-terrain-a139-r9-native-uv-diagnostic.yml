@@ -1,0 +1,190 @@
+name: A139 R9 isolated native data-only physical earth UV
+on:
+  push:
+    branches: [syn-a139-r9-native-uv-actual]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual_diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact Godot for isolated diagnostic only (no export)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot" "$RUNNER_TEMP/a138-causal"
+          cd "$RUNNER_TEMP/godot"
+          curl -fL --retry 2 https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+          printf 'DIAGNOSTIC ONLY: no FarmLife gameplay, package, release or Android validation\n' | tee "$RUNNER_TEMP/a138-causal/SCOPE.txt" >> "$GITHUB_STEP_SUMMARY"
+      - name: Exact 25 map staging and limited native imports
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/a138-causal"
+          stage="$RUNNER_TEMP/a138-tiny-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          trap 'rc=$?; printf "exit=%s\n" "$rc" > "$out/STAGING-EXIT.txt"; exit "$rc"' EXIT
+          python -m pip install Pillow
+          # Materialize with the same original source generator as candidate.
+          # It may stage other source files in disposable checkout; never import them.
+          timeout 240 python tools/stage-native-assets.py > "$out/materialize1.log" 2>&1
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase copy
+          timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/import1.log" 2>&1
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase feedback
+          timeout 240 python tools/stage-native-assets.py > "$out/materialize2.log" 2>&1
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase sync
+          timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/source-import2.log" 2>&1
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase tune
+          # Force an import scan from tuned sidecars, never stale generated payloads.
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase refresh | tee "$out/cache-refresh.log"
+          cp "$stage/cache-refresh-receipt.json" "$out/"
+          grep -Fq 'A138_DISPOSABLE_NATIVE_IMPORT_CACHE_REFRESHED 53' "$out/cache-refresh.log"
+          timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/lean-import1.log" 2>&1
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase tune
+          timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/lean-import2.log" 2>&1
+          if ! python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase verify | tee "$out/staging.log"; then
+            test ! -s "$stage/source-stage-receipt.json" || cp "$stage/source-stage-receipt.json" "$out/"
+            exit 1
+          fi
+          cp "$stage/source-stage-receipt.json" "$out/"
+          grep -Fq 'A138_R5_EXACT_IMPORTED_PAYLOAD_PARITY_PASS 25' "$out/staging.log"
+          grep -Fq 'A138_EXACT_SOURCE_STAGE_25_MAPS_READY' "$out/staging.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out"/import1.log "$out"/source-import2.log "$out"/lean-import1.log "$out"/lean-import2.log; then false; fi
+      - name: Actual R4 exact scene-based native texture receipt only
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/a138-causal"
+          stage="$RUNNER_TEMP/a138-tiny-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          trap 'rc=$?; printf "exit=%s\n" "$rc" > "$out/EXIT.txt"; exit "$rc"' EXIT
+          if ! command -v glxinfo >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq mesa-utils; fi
+          export stage godot out
+          export XDG_DATA_HOME="$RUNNER_TEMP/a138-tiny-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a138-tiny-config"
+          export ELY_A138_OUT="$out"
+          export ELY_A138_REFERENCE="$stage/r4-packing-source-receipt.json"
+          export ELY_A138_CAPS="$out/actual-caps.json"
+          LIBGL_ALWAYS_SOFTWARE=1 xvfb-run -a -s '-screen 0 1024x576x24' bash -c '
+            set -Eeuo pipefail
+            glxinfo -l > "$out/glxinfo.txt"
+            ELY_A138_RECEIPT_ONLY=1 timeout 60 "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1024x576 res://terrain_sampler_a138_causal_fixture.tscn 2>&1 | tee "$out/runtime-texture-parity.log"
+            grep -Fq "A138_R4_ACTUAL_RUNTIME_TEXTURE_PARITY_PASS 27" "$out/runtime-texture-parity.log"
+            grep -Fq "A138_ACTUAL_NATIVE_SCENE_RECEIPT_ONLY_PASS" "$out/runtime-texture-parity.log"
+            test -s "$out/actual-r4-texture-receipt.json" && test -s "$out/source-match.json"
+            if grep -E "SCRIPT ERROR|Parse Error|SHADER ERROR|Shader compilation failed|ERROR:|Leaked instance|ObjectDB" "$out/runtime-texture-parity.log"; then false; fi
+            python - "$out" <<'"'"'PY2'"'"'
+          import json,pathlib,re,sys
+          p=pathlib.Path(sys.argv[1]);s=(p/"glxinfo.txt").read_text();d=json.loads((p/"godot-device.json").read_text())
+          assert d["actual_target_measurement"] is True and d["renderer"]=="gl_compatibility" and d["gpu"]
+          for field,gl in {"fragment_texture_units":"GL_MAX_TEXTURE_IMAGE_UNITS","vertex_texture_units":"GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS","combined_texture_units":"GL_MAX_COMBINED_TEXTURE_IMAGE_UNITS","max_texture_size":"GL_MAX_TEXTURE_SIZE","max_array_layers":"GL_MAX_ARRAY_TEXTURE_LAYERS"}.items():
+              values=re.findall(r"(?m)^\s*"+gl+r"\s*=\s*(\d+)\s*$",s);assert values,gl;d[field]=min(map(int,values))
+          (p/"actual-caps.json").write_text(json.dumps(d,indent=2)+"\n")
+          PY2
+          '
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ElyFarm-A139R2-Exact-Source-Receipt
+          path: ${{ runner.temp }}/a138-causal/
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Actual isolated same-owner native control UV A/B
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/a139r2-terrain3d"
+          stage="$RUNNER_TEMP/a138-tiny-native"
+          ref="$RUNNER_TEMP/a138-causal"
+          godot=Godot_v4.8-stable_linux.x86_64
+          fixture=qa/source-fixtures/a139-terrain3d
+          mkdir -p "$out"
+          trap 'rc=$?; printf "exit=%s\n" "$rc" > "$out/EXIT.txt"; exit "$rc"' EXIT
+          printf 'DIAGNOSTIC ONLY: built-in 3-map Terrain3D comparison, non-equivalent source. No FarmLife, package, release, Android or visual acceptance.\n' > "$out/SCOPE.txt"
+          if ! test -s "$stage/source-stage-receipt.json" || ! grep -Fq 'A138_EXACT_SOURCE_STAGE_25_MAPS_READY' "$ref/staging.log" || ! grep -Fq 'A138_R4_ACTUAL_RUNTIME_TEXTURE_PARITY_PASS 27' "$ref/runtime-texture-parity.log" || ! grep -Fq 'A138_ACTUAL_NATIVE_SCENE_RECEIPT_ONLY_PASS' "$ref/runtime-texture-parity.log" || grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$ref/runtime-texture-parity.log"; then
+            printf 'REJECTED: actual R5 25 map stage or R4 27 imported runtime texture parity unavailable\n' > "$out/STATUS.txt"; exit 1
+          fi
+          sha256sum -c <<'SHA'
+          6a77d0ab434b4a0f124eb0a134f18e3e74d9520276123e85e356a17f79e08dc1  qa/source-fixtures/a138-causal/r4-packing-source-receipt.json
+          SHA
+          cp "$stage/source-stage-receipt.json" "$out/"
+          cp "$ref/actual-r4-texture-receipt.json" "$out/"
+          # Only official exact public ZIP, checksum pinned; no global installation.
+          curl -fL --retry 2 --max-time 120 https://github.com/TokisanGames/Terrain3D/releases/download/v1.1.0-stable/Terrain3D_v1.1.0-stable.zip -o "$RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip"
+          echo '51b78bc758f5759cbc8eaaab14e5cf4e8661717e265fdd760f5abf945f15b243  '"$RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip" | sha256sum -c
+          python "$fixture/stage-extension.py" --stage "$stage" --release "$RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip" | tee "$out/extension-stage.log"
+          grep -Fq 'A139_OFFICIAL_LINUX_EXTENSION_STAGE_EXACT 6' "$out/extension-stage.log"
+          r2fixture=qa/source-fixtures/a139-terrain3d-r2
+          printf '%s\n' '730c14d71f5557fe8dc85fa17e8bd1ad7079a870af673967c057b0b0bcc790f7  qa/source-fixtures/a139-terrain3d-r2/stage_a139_r2.py' 'ccaf7d4f54230a60795b01f9c477abfa73445d8ee26c4b6627f0186d761fddec  qa/source-fixtures/a139-terrain3d-r2/terrain3d_a139r2_fixture.gd' '026330803fa1c7a68e30c9113fbe874979a25ed4841c7a299eb3025326a568a4  qa/source-fixtures/a139-terrain3d-r2/terrain3d_a139r2_fixture.tscn' | sha256sum -c
+          cp "$fixture"/smoke.{gd,tscn} "$r2fixture"/terrain3d_a139r2_fixture.{gd,tscn} "$stage/"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a139-pilot-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a139-pilot-config"
+          timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/import.log" 2>&1
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB|SHADER ERROR|Shader compilation failed' "$out/import.log"; then false; fi
+          python tools/run-native-diagnostic.py --timeout 60 --log "$out/abi-smoke.log" -- "$godot" --headless --path "$stage" res://smoke.tscn
+          grep -Fq 'A139_TERRAIN3D_ABI_SMOKE' "$out/abi-smoke.log"
+          python - "$out" <<'PY2'
+          import json,pathlib,sys
+          p=pathlib.Path(sys.argv[1]);lines=(p/"abi-smoke.log").read_text().splitlines()
+          rows=[json.loads(x.split("A139_TERRAIN3D_ABI_SMOKE ",1)[1]) for x in lines if "A139_TERRAIN3D_ABI_SMOKE " in x]
+          assert len(rows)==1;r=rows[0]
+          assert r["engine"]["major"]==4 and r["engine"]["minor"]==8 and r["engine"]["hash"]=="6b1d9928daae3867beddb1110a99468b4b09cf34"
+          assert r["regions"]==4 and r["samples"]==1989 and r["collision_disabled"] is True and r["max_height_error_m"]<1e-6
+          (p/"abi-proof.json").write_text(json.dumps(r,indent=2)+"\n")
+          PY2
+          # Candidate resampling is explicit and non-equivalent (principal
+          # grass/earth/road only). Build from exact source-stage receipt.
+          python "$fixture/stage_a139.py" --stage "$stage" | tee "$out/pilot-stage.log"
+          grep -Fq 'A139_EXACT_SOURCE_PACKED_NON_EQUIVALENT' "$out/pilot-stage.log"
+          cp "$stage/a139-pilot/receipt.json" "$out/pilot-source-receipt.json"
+          python - "$stage" <<'PY2'
+          import hashlib,json,pathlib,sys
+          stage=pathlib.Path(sys.argv[1]);receipt=json.loads((stage/"a139-pilot/receipt.json").read_text())
+          assert receipt["candidate_not_equivalent"] is True and receipt["source_stage_sha256"]==hashlib.sha256((stage/"source-stage-receipt.json").read_bytes()).hexdigest()
+          for rel,expected in receipt["source_raw_sha256"].items():assert hashlib.sha256((stage/rel).read_bytes()).hexdigest()==expected
+          for rel,expected in receipt["outputs"].items():assert hashlib.sha256((stage/"a139-pilot"/rel).read_bytes()).hexdigest()==expected
+          PY2
+          python -m pip install numpy
+          python "$r2fixture/stage_a139_r2.py" --stage "$stage" | tee "$out/pilot-r2-stage.log"
+          grep -Fq 'A139R2_EXACT_R1_GEOMETRY_AND_SOURCE_COLOR_READY' "$out/pilot-r2-stage.log"
+          cp "$stage/a139-pilot-r2/receipt.json" "$out/pilot-r2-source-receipt.json"
+          python - "$stage" <<'PY2'
+          import hashlib,json,pathlib,sys
+          stage=pathlib.Path(sys.argv[1]);old=stage/"a139-pilot";r2=stage/"a139-pilot-r2"
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          r=json.loads((r2/"receipt.json").read_text());assert r["candidate_not_equivalent"] is True and r["r1_geometry_unchanged"] is True and r["world_source_receipt_sha256"] is None
+          assert r["r1_receipt_sha256"]==sha(old/"receipt.json") and r["r1_height_sha256"]==sha(old/"height.rf") and r["r1_control_sha256"]==sha(old/"control.rf")
+          assert r["blend_sharpness"]==.12 and r["macro_variation_enabled"] is False and r["wetness_witness"]==.7
+          for rel,h in r["source_raw_sha256"].items():assert sha(stage/rel)==h
+          for rel,h in r["outputs"].items():assert sha(r2/rel)==h
+          PY2
+          # Exact source pins and data-only native owner, no shader override.
+          r9fixture=qa/source-fixtures/a139-r9-native-uv
+          python - "$r9fixture" <<'PY2'
+          import hashlib,json,pathlib,sys
+          p=pathlib.Path(sys.argv[1]);m=json.loads((p/"source-manifest.json").read_text())
+          for name,row in m.items():
+              f=p/name;assert f.stat().st_size==row["bytes"] and hashlib.sha256(f.read_bytes()).hexdigest()==row["sha256"]
+          PY2
+          cp "$r9fixture"/native_uv_r9.{gd,tscn} "$stage/"
+          timeout 45 "$godot" --headless --path "$stage" --check-only --script res://native_uv_r9.gd > "$out/parse-r9.log" 2>&1
+          if grep -E 'SHADER ERROR|Shader compilation failed|SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/parse-r9.log"; then false; fi
+          export ELY_A139_R9_OUT="$out"
+          LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 150 --log "$out/native-r9.log" -- xvfb-run -a -s '-screen 0 1280x700x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x700 res://native_uv_r9.tscn
+          grep -Fq 'A139_R9_NATIVE_UV_ACTUAL_REVIEW_REQUIRED' "$out/native-r9.log"
+          if grep -E 'SHADER ERROR|Shader compilation failed|SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/native-r9.log"; then false; fi
+          python "$r9fixture/verify-native-uv-r9.py" "$out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ElyFarm-A139-R9-Actual-Native-Physical-UV
+          path: ${{ runner.temp }}/a139r2-terrain3d/
+          if-no-files-found: ignore
+          retention-days: 7
