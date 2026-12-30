@@ -1,0 +1,23 @@
+{
+  "base": "3229505a731046762292e98bb61c89b29d841ff8",
+  "prior_actual_shadow_topology_run": 52720536400,
+  "scope": "tiny Compatibility vs Mobile native software Vulkan witness, no source production edit",
+  "files": {
+    "README.md": {
+      "sha256": "0265a37e626aa7160f154c43e7c2368b82e40e02055b18d341e8dd57da94785a",
+      "bytes": 5202
+    },
+    "native/rd_witness.gd": {
+      "sha256": "14a7a8e3b89fa0ec2856e1b9cb12722bdc889632e5fea4a53382d4d7a778ee20",
+      "bytes": 4335
+    },
+    "native/rd_witness.tscn": {
+      "sha256": "e24e8098a9c294c8d7c780ac2766ae57cdadfec49095da47d052baa8b30ed1ce",
+      "bytes": 167
+    },
+    "verify.py": {
+      "sha256": "b297e34c53a54c6261c7bed0c69165cdf7d63d0c79080761f032873e2cc58b9e",
+      "bytes": 6712
+    }
+  }
+}

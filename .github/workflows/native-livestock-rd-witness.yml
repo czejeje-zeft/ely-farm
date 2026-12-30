@@ -1,0 +1,130 @@
+name: Tiny native Mobile renderer witness (diagnostic only)
+on:
+  push:
+    branches: [syn-livestock-rd-witness]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tiny_rd_witness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact source-only fixture identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = syn-livestock-rd-witness
+          git fetch --no-tags --depth=1 origin 3229505a731046762292e98bb61c89b29d841ff8
+          python - <<'PY'
+          import json,hashlib,pathlib,subprocess
+          p=pathlib.Path("qa/source-fixtures/livestock-rd-witness")
+          m=json.loads((p/"manifest.json").read_text())
+          assert m["base"]=="3229505a731046762292e98bb61c89b29d841ff8"
+          for rel,row in m["files"].items():
+              q=p/rel; assert q.is_file() and q.stat().st_size==row["bytes"] and hashlib.sha256(q.read_bytes()).hexdigest()==row["sha256"],rel
+          expected={str(p/rel) for rel in m["files"]}|{str(p/"manifest.json"),".github/workflows/native-livestock-rd-witness.yml"}
+          diff=subprocess.check_output(["git","diff","--name-status","--no-renames",m["base"],"HEAD"],text=True).splitlines()
+          assert set(diff)=={"A\t"+q for q in expected},diff
+          print("TINY_LIVESTOCK_EXACT_DIAGNOSTIC_ONLY",len(expected))
+          PY
+      - name: Exact Godot 4.8 and isolated source
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot" "$RUNNER_TEMP/livestock-light-factorial-output"
+          cd "$RUNNER_TEMP/godot"
+          curl -fL --retry 2 https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+          cd "$GITHUB_WORKSPACE"
+          python -m pip install Pillow numpy
+          test "$(git rev-parse HEAD:animal-sites.json)" = 474240e537048086d63222f88e73f73c32ccb439
+          test "$(git rev-parse HEAD:native/climate_sky_a121r2_photo_candidate.gdshader)" = 10662093751643a4bb6aec14e8e0e36f2c674e1c
+          p="qa/source-fixtures/livestock-light-factorial"
+          d="$RUNNER_TEMP/livestock-light-factorial-source"
+          python "$p/stage.py" "$d" create
+          "$RUNNER_TEMP/godot/Godot_v4.8-stable_linux.x86_64" --headless --path "$d" --editor --import --quit 2>&1 | tee "$RUNNER_TEMP/livestock-light-factorial-output/import1.log"
+          python "$p/stage.py" "$d" tune
+          "$RUNNER_TEMP/godot/Godot_v4.8-stable_linux.x86_64" --headless --path "$d" --editor --import --quit 2>&1 | tee "$RUNNER_TEMP/livestock-light-factorial-output/import2.log"
+          "$RUNNER_TEMP/godot/Godot_v4.8-stable_linux.x86_64" --headless --path "$d" --script res://fixture.gd --check-only 2>&1 | tee "$RUNNER_TEMP/livestock-light-factorial-output/parse.log"
+      - name: Actual native baseline gate before factorial
+        shell: bash
+        run: |
+          set -euo pipefail
+          p="qa/source-fixtures/livestock-light-factorial"
+          d="$RUNNER_TEMP/livestock-light-factorial-source"
+          export ELY_LIVESTOCK_FACTORIAL_MODE=baseline
+          export ELY_LIVESTOCK_FACTORIAL_OUT="$RUNNER_TEMP/livestock-light-factorial-output/baseline"
+          mkdir -p "$ELY_LIVESTOCK_FACTORIAL_OUT"
+          timeout 180 xvfb-run -a -s "-screen 0 1280x720x24" Godot_v4.8-stable_linux.x86_64 --path "$d" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x720 res://fixture.tscn 2>&1 | tee "$ELY_LIVESTOCK_FACTORIAL_OUT/native.log"
+          grep -Fq 'LIVESTOCK_TINY_FACTORIAL_NATIVE_COMPLETE baseline' "$ELY_LIVESTOCK_FACTORIAL_OUT/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|Assertion failed|ERROR:' "$ELY_LIVESTOCK_FACTORIAL_OUT/native.log"; then exit 1; fi
+          python "$p/verify.py" "$ELY_LIVESTOCK_FACTORIAL_OUT" | tee "$ELY_LIVESTOCK_FACTORIAL_OUT/verify.log"
+      - name: Verify software Vulkan CPU ICD and exact source-only alternate adapter
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y mesa-vulkan-drivers vulkan-tools
+          icd=$(find /usr/share/vulkan/icd.d -maxdepth 1 -name 'lvp_icd*x86_64.json' -o -name 'lvp_icd.json' | head -n1)
+          test -n "$icd" && test -f "$icd"
+          export VK_ICD_FILENAMES="$icd"
+          echo "VK_ICD_FILENAMES=$icd" >> "$GITHUB_ENV"
+          export XDG_RUNTIME_DIR="$RUNNER_TEMP/rd-runtime"
+          mkdir -p "$XDG_RUNTIME_DIR"; chmod 700 "$XDG_RUNTIME_DIR"
+          echo "XDG_RUNTIME_DIR=$XDG_RUNTIME_DIR" >> "$GITHUB_ENV"
+          vulkaninfo --summary 2>&1 | tee "$RUNNER_TEMP/livestock-light-factorial-output/vulkaninfo.log"
+          grep -i -E 'deviceName.*(llvmpipe|lavapipe)' "$RUNNER_TEMP/livestock-light-factorial-output/vulkaninfo.log"
+          q="qa/source-fixtures/livestock-shadow-control"; r="qa/source-fixtures/livestock-rd-witness"
+          d="$RUNNER_TEMP/livestock-light-factorial-source"
+          cp "$q/native/"shadow_control.{gd,tscn} "$d/"
+          cp "$r/native/"rd_witness.{gd,tscn} "$d/"
+          python - "$d" <<'PY2'
+          import pathlib,sys,hashlib
+          p=pathlib.Path(sys.argv[1])/"fixture.gd"
+          raw=p.read_bytes();assert hashlib.sha256(raw).hexdigest()=="af85e635f8bcb6006f8596a678d5fcf2a72bc41c1e6b22651ccc0c07dcce4d3f"
+          pre=b'assert(RenderingServer.get_current_rendering_method()=="gl_compatibility")'
+          assert raw.count(pre)==1
+          out=raw.replace(pre,b'assert(RenderingServer.get_current_rendering_method()==OS.get_environment("ELY_EXPECT_RENDERER"))')
+          p.write_bytes(out)
+          print("RD_WITNESS_EXACT_ISOLATED_ASSERT_DELTA",hashlib.sha256(out).hexdigest())
+          PY2
+          Godot_v4.8-stable_linux.x86_64 --headless --path "$d" --script res://rd_witness.gd --check-only
+      - name: Native Compatibility control on same software runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          p="qa/source-fixtures/livestock-light-factorial"; q="qa/source-fixtures/livestock-shadow-control"
+          d="$RUNNER_TEMP/livestock-light-factorial-source"
+          export ELY_EXPECT_RENDERER=gl_compatibility
+          export ELY_LIVESTOCK_FACTORIAL_OUT="$RUNNER_TEMP/livestock-light-factorial-output/compatibility"
+          mkdir -p "$ELY_LIVESTOCK_FACTORIAL_OUT"
+          export LIBGL_ALWAYS_SOFTWARE=1
+          timeout 300 xvfb-run -a -s "-screen 0 1280x720x24" Godot_v4.8-stable_linux.x86_64 --path "$d" --rendering-method gl_compatibility --rendering-driver opengl3 --audio-driver Dummy --resolution 1280x720 --disable-vsync --max-fps 0 res://rd_witness.tscn 2>&1 | tee "$ELY_LIVESTOCK_FACTORIAL_OUT/native.log"
+          grep -Fq 'LIVESTOCK_SHADOW_TOPOLOGY_NATIVE_COMPLETE' "$ELY_LIVESTOCK_FACTORIAL_OUT/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|Assertion failed|ERROR:' "$ELY_LIVESTOCK_FACTORIAL_OUT/native.log"; then exit 1; fi
+          python "$p/verify.py" "$ELY_LIVESTOCK_FACTORIAL_OUT" | tee "$ELY_LIVESTOCK_FACTORIAL_OUT/baseline-verify.log"
+          python "$q/verify.py" "$ELY_LIVESTOCK_FACTORIAL_OUT" | tee "$ELY_LIVESTOCK_FACTORIAL_OUT/topology-verify.log"
+      - name: Native Mobile Vulkan CPU witness (no fallback)
+        shell: bash
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/livestock-light-factorial-source"
+          export ELY_EXPECT_RENDERER=mobile
+          export ELY_LIVESTOCK_FACTORIAL_OUT="$RUNNER_TEMP/livestock-light-factorial-output/mobile"
+          mkdir -p "$ELY_LIVESTOCK_FACTORIAL_OUT"
+          timeout 420 xvfb-run -a -s "-screen 0 1280x720x24" Godot_v4.8-stable_linux.x86_64 --path "$d" --rendering-method mobile --rendering-driver vulkan --audio-driver Dummy --resolution 1280x720 --disable-vsync --max-fps 0 res://rd_witness.tscn 2>&1 | tee "$ELY_LIVESTOCK_FACTORIAL_OUT/native.log"
+          grep -Fq 'LIVESTOCK_SHADOW_TOPOLOGY_NATIVE_COMPLETE' "$ELY_LIVESTOCK_FACTORIAL_OUT/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|Assertion failed|ERROR:' "$ELY_LIVESTOCK_FACTORIAL_OUT/native.log"; then exit 1; fi
+          python qa/source-fixtures/livestock-rd-witness/verify.py "$RUNNER_TEMP/livestock-light-factorial-output/compatibility" "$ELY_LIVESTOCK_FACTORIAL_OUT" | tee "$ELY_LIVESTOCK_FACTORIAL_OUT/cross-verify.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Tiny-livestock-Mobile-vulkan-renderer-witness
+          path: ${{ runner.temp }}/livestock-light-factorial-output/
+          retention-days: 14
+          if-no-files-found: error
