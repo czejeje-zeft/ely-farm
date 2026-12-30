@@ -1,0 +1,82 @@
+{
+  "native/sim_livestock_schema_s5.gd": {
+    "git_blob": "01f3c1e66659e2b01b87624ebd0564ca8f86296a",
+    "sha256": "50c031a73e1ef9a38830364d523df78a899dd629fda0538821737fcc153d7be9",
+    "bytes": 4206
+  },
+  "native/sim_livestock_s5.gd": {
+    "git_blob": "14431ca68fa6366b5e0c1cd33ca2ea7bce218a13",
+    "sha256": "a99def36caf25ff3d165dd4ffd9eec870c8628c49b7746b49092f1cfc512f6d7",
+    "bytes": 16056
+  },
+  "native/livestock_world_bindings_s5.gd": {
+    "git_blob": "ca5cd7b9cd4a477840464175d0e0cf94e275c60b",
+    "sha256": "80bbbedf098993d73a874e2580bc18b75e1bc6bd5789d7fcffe6ed885a17c2e8",
+    "bytes": 5730
+  },
+  "native/livestock_world_port_s5.gd": {
+    "git_blob": "3c4800725cecf613425323a36451d16c6bdf930a",
+    "sha256": "ca471833b53c72ad866d75596d80d8fb40d41c402ecfd697b6eed6a453587b64",
+    "bytes": 9335
+  },
+  "native/estate_livestock_utility_installer_s6_a104.gd": {
+    "git_blob": "b16fe2572e9e42c52368932e6eb17a14702cb9b3",
+    "sha256": "82749baf08015ae8e65f3ac716e3815dc430b57c6b20958ab167ff5710fa7ec6",
+    "bytes": 1742
+  },
+  "native/pen_a46_builder.gd": {
+    "git_blob": "adcd61e00b50d300ca29009a622c77cc818ef615",
+    "sha256": "e44f17423bfae2795318b4b8463c997b4fde5794c934c5bf06c8500f79b3bc08",
+    "bytes": 9166
+  },
+  "native/estate_integrated_a124_farm_life_review.gd": {
+    "git_blob": "33f1d01ad508f3a3f6a05826b3d33ac5f41ab6d2",
+    "sha256": "494790a3433f5f6597500432e8dab7b4e1d21cf9773ccc3d87c9ce8d35376f2e",
+    "bytes": 10443
+  },
+  "native/livestock_shop_exposure_s23.gd": {
+    "git_blob": "a39cec6c1662918001107b819fc60cb3482f17ed",
+    "sha256": "c87e0f2b2ad2ec220e9a07c4e6488a35fe6108eb5c648e16b231b4b13487276c",
+    "bytes": 903
+  },
+  "native/poultry_nest_anchors_s23.gd": {
+    "git_blob": "43dc2c1bd6db6cd82cc7ad611dead9db1e385ed4",
+    "sha256": "0955b5c2e0106046a10771fb6d8c00ced828f4b7dd6ae633b7bd773564a95556",
+    "bytes": 2581
+  },
+  "native/estate_livestock_utility_installer_s6.gd": {
+    "git_blob": "7d2d3743a76c2d22363ff1ef514244a5872731cc",
+    "sha256": "f672200973d1ef255abeaa20da0851425e25ffe62a7152a7bf2f75782ffe35f0",
+    "bytes": 3623
+  },
+  "native/menu_integrated_a130_livestock_s24_candidate.tscn": {
+    "git_blob": "8421fe9a5fc3435ca3c0c5d7538b94033a6fa67d",
+    "sha256": "a88f3c02586db96fe5f77964dcf98690019e9f3fab03f68dd9c954f0c2f0c06d",
+    "bytes": 320
+  },
+  "native/menu_integrated_a130_livestock_s24_candidate.gd": {
+    "git_blob": "01ede76c9403fca3af3696f439672797c9f86429",
+    "sha256": "bc56a866793b2a4a17c45d4fe6046852823bfa429ce029c02bd6957c275ca3aa",
+    "bytes": 655
+  },
+  "native/qa_livestock_prearrival_s24.gd": {
+    "git_blob": "046277be88fccbece648441d4a4d40c7fa7fdf7b",
+    "sha256": "2eb10191ca789aa65b0058258c04615655224d01c3583e5bb64ce6fe925f2e7c",
+    "bytes": 12833
+  },
+  "native/estate_integrated_a130_livestock_s24_candidate.tscn": {
+    "git_blob": "80f02843720d9ce9d3a9a487581da76749b49f86",
+    "sha256": "34ef873a259ada4aea9ba2b42be7f7d3eacabdb6a27510b8e4c5ea231d8d1a11",
+    "bytes": 216
+  },
+  "native/estate_integrated_a130_livestock_s24_candidate.gd": {
+    "git_blob": "18d13638147d02841e1d6b49da97c2d534fb8530",
+    "sha256": "b6edcd0c9722acb0d12e32166fb0a3a576467b14f5b79fa3f8a840e2620fb719",
+    "bytes": 530
+  },
+  "native/qa_livestock_prearrival_s24.tscn": {
+    "git_blob": "ce267e04051910c77bb26134498b8957f7dde0e2",
+    "sha256": "93bf41508e4223f697a55b6e9969f36ef352e9b8b886ff928dfb2cab33a968d1",
+    "bytes": 188
+  }
+}

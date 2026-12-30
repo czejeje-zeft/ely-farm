@@ -1,0 +1,82 @@
+{
+  "base_s24_script": {
+    "git_blob": "046277be88fccbece648441d4a4d40c7fa7fdf7b",
+    "sha256": "2eb10191ca789aa65b0058258c04615655224d01c3583e5bb64ce6fe925f2e7c",
+    "bytes": 12833
+  },
+  "replacements": [
+    [
+      "LivestockS24FullEstateQARunner",
+      "LivestockS24CombinedProductQARunner"
+    ],
+    [
+      "res://menu_integrated_a130_livestock_s24_candidate.tscn",
+      "res://menu_integrated_a130_fish_s18_candidate.tscn"
+    ],
+    [
+      "res://estate_integrated_a130_livestock_s24_candidate.tscn",
+      "res://estate_integrated_a130_fish_s18_candidate.tscn"
+    ],
+    [
+      "user://elyfarm-a130-livestock-s24-review-save.json",
+      "user://elyfarm-a130-fish-s18-review-save.json"
+    ],
+    [
+      "res://menu_integrated_a124_farm_life_review.tscn",
+      "res://menu_integrated_a130_fish_s18_candidate.tscn"
+    ],
+    [
+      "S24_FULL_ESTATE_QA_REJECTED",
+      "S24_COMBINED_PRODUCT_QA_REJECTED"
+    ],
+    [
+      "S24_FULL_ESTATE_CHECKPOINT",
+      "S24_COMBINED_PRODUCT_CHECKPOINT"
+    ],
+    [
+      "ELY_S24_FULL_OUT",
+      "ELY_S24_COMBINED_OUT"
+    ],
+    [
+      "--a130-livestock-s24-full-headless",
+      "--a130-livestock-s24-combined-product-headless"
+    ],
+    [
+      "S24_ACTUAL_FULL_ESTATE_PREARRIVAL_NEW_SAVE_CONTINUE_PASS",
+      "S24_ACTUAL_COMBINED_PRODUCT_PREARRIVAL_NEW_SAVE_CONTINUE_PASS"
+    ],
+    [
+      "  return w.get(\"source_ready8\")==true and w.get(\"source_ready12\")==true and w.get(\"needs_ready\")==true and is_instance_valid(w.get(\"farm_services\"))",
+      "  var fish:Variant=w.get(\"fish_feed_s18\")\n  return w.get(\"source_ready8\")==true and w.get(\"source_ready12\")==true and w.get(\"needs_ready\")==true and is_instance_valid(w.get(\"farm_services\")) and fish!=null and fish.authority!=null and fish.save_safe()"
+    ],
+    [
+      "  var p:Dictionary=w.farm_services.proof()",
+      "  var fish:Variant=w.get(\"fish_feed_s18\")\n  if not check(fish.authority.ledger==g and fish.authority.clock==w.simulation_climate.clock,\"contracts\",\"combined fish authority not shared canonical ledger/clock\"):return {}\n  var p:Dictionary=w.farm_services.proof()"
+    ],
+    [
+      "\"actual_full_estate\":true,\"headless\":true",
+      "\"actual_full_estate\":true,\"actual_combined_fish_product\":true,\"fish_shared_ledger_clock_ready\":true,\"headless\":true"
+    ]
+  ],
+  "combined_qa_scripts": {
+    "qa_livestock_prearrival_s24_combined.gd": {
+      "git_blob": "1f2e68ee3d0e3e9ab962cab0e3568ff5ce9dc094",
+      "sha256": "63ae197c658cedcead19ee58d336f05dcded1ff1073502df8cb545976eb34da3",
+      "bytes": 13251
+    },
+    "qa_livestock_prearrival_s24_combined.tscn": {
+      "git_blob": "00362d2ec18e3cbc1ff7fb56ba364da51dc5d65d",
+      "sha256": "78ef236b763e128f1c02267e192db099be566218205d992b65bd9d91954143bf",
+      "bytes": 205
+    }
+  },
+  "canonical_r5_stage_project": {
+    "sha256": "da6182e00d4e73995016374bc69b9cfe10b03ac5d4fea92c9b88c355a5084bf7",
+    "git_blob": "8b4304dc3692d9a3200022236c34fec171026364",
+    "bytes": 717
+  },
+  "candidate_product_startup": "menu_integrated_a130_fish_s18_candidate.tscn",
+  "shared_product_save": "user://elyfarm-a130-fish-s18-review-save.json",
+  "required_separate_xdg_data_config": true,
+  "actual_combined_route_pending": true
+}

@@ -1,0 +1,37 @@
+"""Bounded isolated native headless run; preserve logs and fail closed."""
+import os,sys,time,signal,subprocess,selectors,json,pathlib
+out=pathlib.Path(os.environ["ELY_S24_FULL_OUT"])
+out.mkdir(parents=True,exist_ok=True)
+start=last=time.monotonic();stopped=None
+with (out/"native.log").open("wb") as log:
+ p=subprocess.Popen(sys.argv[1:],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,start_new_session=True,bufsize=0)
+ sel=selectors.DefaultSelector();sel.register(p.stdout,selectors.EVENT_READ)
+ pending=b""
+ while True:
+  for key,_ in sel.select(1):
+   data=os.read(key.fd,65536)
+   if not data:sel.unregister(key.fileobj);continue
+   log.write(data);log.flush();sys.stdout.buffer.write(data);sys.stdout.buffer.flush()
+   pending+=data
+   while b"\n" in pending:
+    line,pending=pending.split(b"\n",1)
+    if any(x in line for x in (b"S24_FULL_ESTATE_QA_REJECTED",b"SCRIPT ERROR",b"Parse Error")):
+     stopped="native fail marker";break
+    if b"S24_FULL_ESTATE_CHECKPOINT" in line or b"A124_FARM_LIFE_SOURCE_READY" in line:
+     last=time.monotonic()
+  now=time.monotonic()
+  if stopped or now-start>600 or now-last>180:
+   stopped=stopped or ("total deadline" if now-start>600 else "no checkpoint for 180 seconds")
+   try:os.killpg(p.pid,signal.SIGTERM)
+   except ProcessLookupError:pass
+   try:p.wait(10)
+   except subprocess.TimeoutExpired:
+    try:os.killpg(p.pid,signal.SIGKILL)
+    except ProcessLookupError:pass
+    p.wait()
+   break
+  if p.poll() is not None and not sel.get_map():break
+receipt={"exit_code":p.returncode,"elapsed_s":round(time.monotonic()-start,3),"watchdog":stopped,"actual_marker":b"S24_ACTUAL_FULL_ESTATE_PREARRIVAL_NEW_SAVE_CONTINUE_PASS" in (out/"native.log").read_bytes(),"proof_exists":(out/"proof.json").exists()}
+(out/"watchdog.json").write_text(json.dumps(receipt,indent=2)+"\n")
+print(receipt)
+raise SystemExit((1 if stopped=="native fail marker" else 124) if stopped else (p.returncode or (0 if receipt["actual_marker"] and receipt["proof_exists"] else 1)))

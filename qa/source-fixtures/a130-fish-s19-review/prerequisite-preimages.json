@@ -1,0 +1,32 @@
+{
+  "qa/source-fixtures/a130-fish-s19/source-manifest.json": {
+    "git_blob": "b81ea9d55e69600d07fc03219aa84c26faa1df40",
+    "sha256": "e1e086cc922180fdd9afd3c4c767e11d92764a2f052862bfbcbd915831adfecb",
+    "bytes": 2118
+  },
+  "qa/source-fixtures/a130-fish-s19/stage_s19_combined.py": {
+    "git_blob": "ba080a8f3edbe0bf27515ae4ad07b2f217bd0a70",
+    "sha256": "f30fc260a6eebca48a8f501fbbcd0115355c98478e5e0ffb53c16e90b90a535a",
+    "bytes": 3036
+  },
+  "qa/source-fixtures/a130-fish-s19/native/qa_fish_full_estate_s19.gd": {
+    "git_blob": "4a3fccdfe7de033cfd45d44a84f6c845eef34b83",
+    "sha256": "3b8f78d9bfdc39f159d717bbb802305127b46cb40c96581c0894619b0f968352",
+    "bytes": 14595
+  },
+  "native/project.godot": {
+    "git_blob": "2e2c97bf6fcf52d08741984131226ab56d7aa0fb",
+    "sha256": "0f1e0fc751a0cffb57b23c924d7a9cbf222f17b17a866cce34590960a23fb05c",
+    "bytes": 735
+  },
+  "native/export_presets.cfg": {
+    "git_blob": "8bb7ab5c280941955956c064896db23f6e37bc22",
+    "sha256": "1250bf2072705fac3c9b67f94a0a39256730784cc52b1fee45a791f594c25a33",
+    "bytes": 10627
+  },
+  "tools/a136-lean-resource-manifest.json": {
+    "git_blob": "356614936b6fad6e4920fcda9841776e52354c5a",
+    "sha256": "16f1c3fc90cd2c5c5b4df8fedbe23a7c3a5c5dd161c4c34ad598e32b7a710831",
+    "bytes": 118523
+  }
+}
