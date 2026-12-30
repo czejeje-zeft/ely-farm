@@ -1,0 +1,251 @@
+{
+  "exact_R21_GLB_sha256": "81c73ad1c31d6e7919d1f70dcd9dd99504bd9fbf6858e7b375d39d0f8d137c9b",
+  "exact_R21_walk_sha256": "2547da0fcc5cc7191503cc2ebb7c01b248ae8a160768c0ca2d0160dc3cbb3a7d",
+  "source_license": "MIT (c) 2020 Microsoft Rocketbox, exact original pinned source",
+  "native_properties": [
+    {
+      "properties": {
+        "albedo_color": "(1.0, 1.0, 1.0, 1.0)",
+        "alpha_antialiasing_edge": "0.30000001192093",
+        "alpha_antialiasing_mode": "0",
+        "alpha_scissor_threshold": "0.5",
+        "ao_enabled": "false",
+        "cull_mode": "2",
+        "depth_draw_mode": "0",
+        "diffuse_mode": "0",
+        "metallic": "0.0",
+        "metallic_specular": "0.5",
+        "normal_enabled": "true",
+        "normal_scale": "1.0",
+        "resource_name": "m002_body",
+        "rim_enabled": "false",
+        "roughness": "0.64999997615814",
+        "specular_mode": "0",
+        "subsurf_scatter_enabled": "false",
+        "subsurf_scatter_skin_mode": "false",
+        "subsurf_scatter_strength": "0.0",
+        "transparency": "0"
+      },
+      "surface": 0,
+      "textures": {
+        "albedo_texture": {
+          "data_sha256": "bd67efc1eec68bf20fae6dae1c946ecdb386757ed567b9a79cb47a57f0b6773f",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "format": 4,
+          "mips": 11,
+          "path": "res://Rocketbox_m002_body_color.png"
+        },
+        "ao_texture": null,
+        "metallic_texture": null,
+        "normal_texture": {
+          "data_sha256": "4a392da4028ab56916a65a666284544be07f646b18e1507cbf536c08370862bc",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "format": 4,
+          "mips": 11,
+          "path": "res://Rocketbox_m002_body_normal.png"
+        },
+        "roughness_texture": null
+      },
+      "triangles": 3939,
+      "verts": 2597
+    },
+    {
+      "properties": {
+        "albedo_color": "(1.0, 1.0, 1.0, 1.0)",
+        "alpha_antialiasing_edge": "0.30000001192093",
+        "alpha_antialiasing_mode": "0",
+        "alpha_scissor_threshold": "0.5",
+        "ao_enabled": "false",
+        "cull_mode": "2",
+        "depth_draw_mode": "0",
+        "diffuse_mode": "0",
+        "metallic": "0.0",
+        "metallic_specular": "0.5",
+        "normal_enabled": "true",
+        "normal_scale": "1.0",
+        "resource_name": "m002_head",
+        "rim_enabled": "false",
+        "roughness": "0.52999997138977",
+        "specular_mode": "0",
+        "subsurf_scatter_enabled": "false",
+        "subsurf_scatter_skin_mode": "false",
+        "subsurf_scatter_strength": "0.0",
+        "transparency": "0"
+      },
+      "surface": 1,
+      "textures": {
+        "albedo_texture": {
+          "data_sha256": "dac648409a97a4f07e8780a06c7b7d346b5afbd72256d908d5981b29d8337e04",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "format": 4,
+          "mips": 11,
+          "path": "res://Rocketbox_m002_head_color.png"
+        },
+        "ao_texture": null,
+        "metallic_texture": null,
+        "normal_texture": {
+          "data_sha256": "b832cb313e9e9bdbd891b08bd5277ed1f85a0b41157d092c7f0c781e351b2918",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "format": 4,
+          "mips": 11,
+          "path": "res://Rocketbox_m002_head_normal.png"
+        },
+        "roughness_texture": null
+      },
+      "triangles": 3007,
+      "verts": 1662
+    },
+    {
+      "properties": {
+        "albedo_color": "(1.0, 1.0, 1.0, 1.0)",
+        "alpha_antialiasing_edge": "0.30000001192093",
+        "alpha_antialiasing_mode": "0",
+        "alpha_scissor_threshold": "0.5",
+        "ao_enabled": "false",
+        "cull_mode": "2",
+        "depth_draw_mode": "0",
+        "diffuse_mode": "0",
+        "metallic": "0.0",
+        "metallic_specular": "0.5",
+        "normal_enabled": "false",
+        "normal_scale": "1.0",
+        "resource_name": "m002_opacity",
+        "rim_enabled": "false",
+        "roughness": "0.64999997615814",
+        "specular_mode": "0",
+        "subsurf_scatter_enabled": "false",
+        "subsurf_scatter_skin_mode": "false",
+        "subsurf_scatter_strength": "0.0",
+        "transparency": "4"
+      },
+      "surface": 2,
+      "textures": {
+        "albedo_texture": {
+          "data_sha256": "25c5a28e8b1d85c781e19365add04c40e425efcb758fbcbb4238e4569ab0da33",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "format": 5,
+          "mips": 11,
+          "path": "res://Rocketbox_m002_opacity_color.png"
+        },
+        "ao_texture": null,
+        "metallic_texture": null,
+        "normal_texture": null,
+        "roughness_texture": null
+      },
+      "triangles": 494,
+      "verts": 544
+    }
+  ],
+  "textures": {
+    "m002_body_specular": {
+      "sha256": "7f16d382602143c040186ff19eef4830da033209582ea580502bffa700b752d9",
+      "bytes": 1241353
+    },
+    "m002_body_normal": {
+      "sha256": "280bc842afaff32b00268322059f4c2069bb5abc4e2612ce6ccf48bd31ed07a4",
+      "bytes": 4721718
+    },
+    "m002_body_color": {
+      "sha256": "56278b4ceea251b108ee33b210072111ac42903c79c3998a9bd596b80336bd45",
+      "bytes": 6211595
+    },
+    "m002_head_specular": {
+      "sha256": "75963776a68515e137b3f0c64f292c02f7a41e4a541c70aa03dac616d31e8714",
+      "bytes": 2593061
+    },
+    "m002_head_normal": {
+      "sha256": "a1f038c84db62c52b3e7f313a8a4df044cf79ba0b12edab0a4f3050cff4d36e9",
+      "bytes": 4373052
+    },
+    "m002_head_color": {
+      "sha256": "281e1739d23919defe6b9bc18b69a320feb6dde3acea20bbf0fa785ad403744b",
+      "bytes": 4811680
+    },
+    "m002_opacity_color": {
+      "sha256": "45eaee0f3c986da9582b3684a7ee329f8d43cb455bf837bb76560f310f7ecfe8",
+      "bytes": 5691694
+    }
+  },
+  "source_head_specular_is_RGB_without_alpha": true,
+  "source_head_specular_RGB_exact_decoded": true,
+  "near_grayscale_source_spec_rgb_non_equal_pixel_count": 379,
+  "glTF_specular_texture_referenced_but_RGB_has_implicit_opaque_alpha": true,
+  "eye_mask_uv_bounds": [
+    [
+      0.205,
+      0.873
+    ],
+    [
+      0.322,
+      0.991
+    ]
+  ],
+  "eye_vertices": 146,
+  "eye_triangles": 252,
+  "non_eye_triangle_bounding_box_intersections": 0,
+  "actual_eye_uv_min": [
+    0.20655499398708344,
+    0.874817967414856
+  ],
+  "actual_eye_uv_max": [
+    0.3198240101337433,
+    0.9890379905700684
+  ],
+  "cheek_sample_count": 84050,
+  "source_spec_cheek_median_8bit": 35.0,
+  "source_spec_cheek_p5_p95_8bit": [
+    19.0,
+    51.0
+  ],
+  "hair_opacity_triangles": 494,
+  "hair_alpha_zero_fraction": 0.5365114212036133,
+  "hair_alpha_opaque_fraction": 0.24367618560791016,
+  "hair_alpha_fractional_fraction": 0.21981239318847656,
+  "skin_reference_ior": 1.4,
+  "skin_reference_dielectric_F0": 0.027777777777777766,
+  "cornea_reference_ior": 1.376,
+  "cornea_reference_dielectric_F0": 0.02504279608656712,
+  "sources": [
+    "https://developer.nvidia.com/gpugems/gpugems3/part-iii-rendering/chapter-14-advanced-techniques-realistic-real-time-skin",
+    "https://pubmed.ncbi.nlm.nih.gov/7634138/",
+    "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/drivers/gles3/shaders/scene.glsl"
+  ],
+  "scope": "source native material inspection and exact native eye topology; no native raster candidate tested",
+  "native_sampler_proof": {
+    "texture_filter": 3,
+    "filter_name": "linear_mipmap (trilinear, no anisotropy added)",
+    "repeat": true,
+    "uv1_scale": [
+      1,
+      1,
+      1
+    ],
+    "uv1_offset": [
+      0,
+      0,
+      0
+    ],
+    "vertex_color_use_as_albedo": false,
+    "albedo_color": [
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

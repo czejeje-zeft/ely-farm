@@ -70,5 +70,33 @@
   "verify_actual.py": {
     "sha256": "88480535ffded9e7942ecc856c44f7a778bb90f73d386d9a1f00c8cac668849c",
     "bytes": 2472
+  },
+  "R23-PLAN.md": {
+    "sha256": "c3340369d4674c9dcbea2359e7c31f21f2a81f17d721d24327517e656b4a4ad6",
+    "bytes": 3623
+  },
+  "native/assets/avatar-r21/R23-material-source-receipt.json": {
+    "sha256": "e828539ebf13ce2a715928e1c3c581669e53cd609106adfb47e12350e9feddc7",
+    "bytes": 7677
+  },
+  "native/estate_r23_material_world_qa.gd": {
+    "sha256": "a6d4f38524c5b98f3085fc6ef10a6c3c3441a1e18731ed5f569990db0e634e5b",
+    "bytes": 9165
+  },
+  "native/estate_r23_material_world_qa.tscn": {
+    "sha256": "759a7b2b3e506ee0d713cd72807824a1f25bf9005db13d46389fb38ce54ca5cf",
+    "bytes": 193
+  },
+  "native/r23_head_material.gdshader": {
+    "sha256": "fbef9a976a9981b7af2698d56d780d3f8f63d10aa46eb62ca88c6d7131230169",
+    "bytes": 1390
+  },
+  "native/r23_material_diagnostic.gd": {
+    "sha256": "0ee5da8df1be15731fc0f3f2da1166349db898f8294696a7c83c54d185ecc2ea",
+    "bytes": 6337
+  },
+  "verify_r23.py": {
+    "sha256": "baa4a0117d1fd1421d65cf8cf38b3c9f362e070b96dc91a1e6a7764cae212276",
+    "bytes": 3293
   }
 }
