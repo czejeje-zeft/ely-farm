@@ -1,0 +1,26 @@
+{
+  "architecture_source_guard_s28.gd": {
+    "sha256": "d88b3d227e6708437af354ed8f9cb1fc2a9231d858c8b81aef29202e776ebed5",
+    "bytes": 12262
+  },
+  "qa_architecture_s28.gd": {
+    "sha256": "b62b9c92e92b63794a5a55b061b1c915a8e911bd244fb7643725d29eff611b94",
+    "bytes": 15966
+  },
+  "qa_architecture_s28.tscn": {
+    "sha256": "0744f394403c37e1ecd797f360ab332579c874e026d269101870ef4a85cd2dce",
+    "bytes": 181
+  },
+  "window_glass_s28.gdshader": {
+    "sha256": "2f6f23a7e4396d6e2ab7ef353c0d1d1e7e3c51fef4e0ca9f91ff5846b474a30a",
+    "bytes": 5170
+  },
+  "window_junction_s28.gdshader": {
+    "sha256": "573247b1f7543491e91b0a4412218f50e2ac35dd01aad719f5a515aca2bf1bef",
+    "bytes": 421
+  },
+  "window_material_s28.gd": {
+    "sha256": "ddd1f2faeb1df3d17b15d1ed1491a5d2dc26e9b46add880024b86c0aa9e281bd",
+    "bytes": 8609
+  }
+}
