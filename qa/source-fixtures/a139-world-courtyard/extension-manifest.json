@@ -1,0 +1,32 @@
+{
+  "version": "v1.1.0-stable",
+  "zip_sha256": "51b78bc758f5759cbc8eaaab14e5cf4e8661717e265fdd760f5abf945f15b243",
+  "zip_bytes": 45665295,
+  "url": "https://github.com/TokisanGames/Terrain3D/releases/download/v1.1.0-stable/Terrain3D_v1.1.0-stable.zip",
+  "files": {
+    "addons/terrain_3d/LICENSE.txt": {
+      "sha256": "f7ecc09ce65c97828130728072c5a6ed3cc185d3bf0436e51a15828ad9ceca7c",
+      "bytes": 1112
+    },
+    "addons/terrain_3d/bin/libterrain.linux.debug.x86_64.so": {
+      "sha256": "fe606ca576e76064679d0cc816cde121b1398c47689378accbd90841443799cd",
+      "bytes": 4464496
+    },
+    "addons/terrain_3d/bin/libterrain.linux.release.x86_64.so": {
+      "sha256": "cfa04d936965e8874f4487129416e806090f98e2bb9bb49d13b20942545a5fe7",
+      "bytes": 3752608
+    },
+    "addons/terrain_3d/extras/shaders/minimum.gdshader": {
+      "sha256": "d3e26607a9fe21e3026280cc1866fdc15e3c4c55f6cc44d4f43a2c2777037898",
+      "bytes": 10684
+    },
+    "addons/terrain_3d/icons/terrain3d.svg": {
+      "sha256": "8b96b39a96324435aa2e405ad12ace94f0b801e2658bb455280cdd85ca5cce54",
+      "bytes": 4860
+    },
+    "addons/terrain_3d/terrain.gdextension": {
+      "sha256": "d76ff1849c48ecb58bf271442b6833530c4e872996653176e32383ca37261ab4",
+      "bytes": 3015
+    }
+  }
+}

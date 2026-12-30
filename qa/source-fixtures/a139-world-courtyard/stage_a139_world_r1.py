@@ -1,0 +1,73 @@
+"""World-specific R1 candidate only after actual source receipt. No runtime edits.
+CPU raw-source height/coverage approximate shader sampling; Terrain3D collider remains off.
+"""
+import argparse,hashlib,json,math,pathlib,struct
+from PIL import Image
+P=pathlib.Path
+ROLES=("grass_detail","grass_normal","grass_rough","grass_height","earth_detail","earth_normal","earth_rough","earth_height","road_color","road_normal","road_rough","road_height","ground_macro","bed_mask","cultivated_mask","shade_map","contact_map")
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def smooth(a,b,x):
+ t=max(0,min(1,(x-a)/(b-a)));return t*t*(3-2*t)
+def closed(r,x,z):
+ a,b,w,h=r;return a<=x<=a+w and b<=z<=b+h
+def main(root,source):
+ root=root.resolve();source=source.resolve();r=json.loads(source.read_text())
+ assert root.name.startswith(("a136-native","a139-world-native")) and r['actual_world'] is True and r['fixture_not_world'] is False
+ assert r['tile_world']==[-92,-109,38,50] and abs(r['base_y']-.04)<.0001 and set(r['roles'])==set(ROLES)
+ assert r['source_shader_sha256']=='f4e3780f22b81b6ebdc594d93af21d516f31a2150539bb278f26611297ddbcc7'
+ assert isinstance(r['contract_sha256'],str) and len(r['contract_sha256'])==64
+ assert not r['uniforms']['global_micro'],'actual global micro geometry needs distinct review'
+ rect=r['protected_a57_world_rect'];assert len(rect)==4 and rect[2]>0 and rect[3]>0
+ assert 0<float(r['relief_strength'])<=.025 and 0<=float(r['contact_strength'])<=1
+ # Each file path and byte hash from actual native owner; do not substitute tiny material.
+ used={};source_rows={};maps={}
+ for role in ROLES:
+  row=r['roles'][role];n=row['path'];p=(root/n).resolve()
+  assert n.startswith("assets/generated/") and p.is_relative_to(root) and p.is_file()
+  assert sha(p)==row['raw_sha256'] and p.stat().st_size==row['bytes'],role
+  used[n]=row['raw_sha256'];source_rows[n]={'raw_sha256':row['raw_sha256'],'bytes':row['bytes']}
+  with Image.open(p) as im:maps[role]=im.copy()
+ stage_receipt=root/'source-stage-receipt.json';assert not stage_receipt.exists(),'Separate dedicated world candidate stage required'
+ stage_receipt.write_text(json.dumps({'source_stage':source_rows,'world_source_receipt_sha256':sha(source),'world_source_contract_sha256':r['contract_sha256'],'actual_world_role_mapping':True},indent=2)+'\n')
+ out=root/'a139-pilot';out.mkdir(exist_ok=False)
+ def size(im,m):return im.convert(m).resize((2048,2048),Image.Resampling.BILINEAR)
+ groups={'grass':('grass_detail','grass_normal','grass_rough','grass_height'),'earth':('earth_detail','earth_normal','earth_rough','earth_height'),'road':('road_color','road_normal','road_rough','road_height')}
+ hmaps={}
+ for label,roles in groups.items():
+  a,n,rough,h=[maps[key] for key in roles];hmaps[label]=h.convert('L')
+  ah=size(a,'RGB');ah.putalpha(size(h,'L'));ah.save(out/(label+'-albedo-height.png'))
+  nr=size(n,'RGB');nr.putalpha(size(rough,'L'));nr.save(out/(label+'-normal-roughness.png'))
+ macro=maps['ground_macro'].convert('RGB');bed=maps['bed_mask'].convert('L');cult=maps['cultivated_mask'].convert('L')
+ def sample(im,u,v,repeat=False):
+  w,h=im.size;x=u*w-.5;y=v*h-.5;ix=math.floor(x);iy=math.floor(y);fx=x-ix;fy=y-iy
+  def px(i,j):
+   p=im.getpixel((i%w,j%h) if repeat else (max(0,min(w-1,i)),max(0,min(h-1,j))))
+   return tuple(c/255 for c in p) if isinstance(p,tuple) else (p/255,)
+  a,b,c,d=px(ix,iy),px(ix+1,iy),px(ix,iy+1),px(ix+1,iy+1)
+  return tuple((aa*(1-fx)+bb*fx)*(1-fy)+(cc*(1-fx)+dd*fx)*fy for aa,bb,cc,dd in zip(a,b,c,d))
+ controls=bytearray();heights=bytearray();counts={'visible':0,'protected_a57_holes':0,'outside_tile_holes':0,'road':0,'grass_or_earth':0}
+ for iz in range(256):
+  for ix in range(256):
+   x,z=-128+ix*.5,-128+iz*.5;u,v=(x+200)/400,(z+125)/250
+   m=sample(macro,u,v);b=sample(bed,u,v)[0];c=sample(cult,u,v)[0] if r['uniforms']['cultivated_enabled'] else 0
+   green=smooth(-.015,.043,m[1]-m[0])*(1-max(b,c))
+   p,q=x+200,z+125
+   road=any(a<=p<=a+w and d<=q<=d+h for a,d,w,h in [(5,120,390,6),(135,60,5,60),(340,55,6,65)])
+   val=(2<<27)|(2<<22) if road else (1<<27)|(0<<22)|(round(green*255)<<14)
+   counts['road' if road else 'grass_or_earth']+=1
+   if not closed(r['tile_world'],x,z):val|=4;counts['outside_tile_holes']+=1
+   elif closed(rect,x,z):val|=4;counts['protected_a57_holes']+=1
+   else:counts['visible']+=1
+   controls+=struct.pack('<I',val)
+   # Known actual Rev07 vertex relief source formula, CPU approximation only.
+   g=smooth(-.015,.043,m[1]-m[0])*(1-b)
+   raw=sample(hmaps['earth'],x/2.3,z/2.3,True)[0]*(1-g)+sample(hmaps['grass'],x*.7142857,z*.7142857,True)[0]*g
+   taper=smooth(0,1.3,min(19-abs(x+73),25-abs(z+84)))
+   heights+=struct.pack('<f',float(r['base_y'])+raw*float(r['relief_strength'])*taper)
+ assert counts['visible']>0 and counts['protected_a57_holes']>0
+ (out/'height.rf').write_bytes(heights);(out/'control.rf').write_bytes(controls)
+ proof={'source_raw_sha256':used,'source_stage_sha256':sha(stage_receipt),'world_source_receipt_sha256':sha(source),'world_source_contract_sha256':r['contract_sha256'],'candidate_not_equivalent':True,'tile_world':r['tile_world'],'protected_a57_world_rect':rect,'map_origin':[-128,-128],'region_size':128,'vertex_spacing':.5,'counts':counts,'outputs':{p.name:sha(p) for p in out.iterdir()},'limitations':'Principal 3 maps, CPU raw material approximation, source lawn coverage and moss/wetness not equivalent; no collision changes'}
+ (out/'receipt.json').write_text(json.dumps(proof,indent=2)+'\n')
+ print('A139_WORLD_MAPPED_R1_STAGE_READY',counts)
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('--stage',type=P,required=True);p.add_argument('--world-source-receipt',type=P,required=True);a=p.parse_args();main(a.stage,a.world_source_receipt)

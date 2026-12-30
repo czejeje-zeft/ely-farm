@@ -1,0 +1,42 @@
+{
+  "watch_native.py": {
+    "sha256": "c448b3e8fd38b183786e7bd0fe1447ab1a7071296826b323944773e45787462e",
+    "bytes": 2147
+  },
+  "stage_a139_world_r1.py": {
+    "sha256": "7d782b6a702d15bd138b2d5ce4d9c857f0b8ce3a8d017857c2095c16af868b42",
+    "bytes": 5759
+  },
+  "estate_a139_world_courtyard_qa.tscn": {
+    "sha256": "9e74afc4aed122c88fdf4d26c378968b7c314bb20990aa45d6124c23cf41f063",
+    "bytes": 193
+  },
+  "measure-world-courtyard.py": {
+    "sha256": "5e539090e66c8b55973ab582287d9b306a463825e14e68904cc4fc693c843768",
+    "bytes": 2140
+  },
+  "a139_world_candidate_adapter.gd": {
+    "sha256": "1c4871ce48106cc8a00df0496279b8cb31c3e486be755e155006f00725905a61",
+    "bytes": 6845
+  },
+  "extension-manifest.json": {
+    "sha256": "4e93478df15e35fc5e1b00aaa64ba686b4b10d312c6edaac974b5267082ef571",
+    "bytes": 1268
+  },
+  "bind_a139_world_candidate.py": {
+    "sha256": "20404538271b1ee7dfb8bf01463a168adda61081f45411db6c3fbdef323f702f",
+    "bytes": 3221
+  },
+  "stage_a139_world_extension.py": {
+    "sha256": "94630f65c41f775b1765aeb7efd2e5eaddafd71e2ae86ed402e87972e7cb4629",
+    "bytes": 2508
+  },
+  "verify-phase1.py": {
+    "sha256": "26e3ed42a0f64c42b4ab30542dc84ed50ffa0174031fe2f41b1e6d003ab366df",
+    "bytes": 2748
+  },
+  "estate_a139_world_courtyard_qa.gd": {
+    "sha256": "02067c0b3ec3fa35322315e41409e3b2d9ac4ef95f3e8740579b215121ca396a",
+    "bytes": 21600
+  }
+}
