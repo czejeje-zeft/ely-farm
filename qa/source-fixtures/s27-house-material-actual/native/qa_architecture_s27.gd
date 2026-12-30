@@ -129,7 +129,7 @@ class Runner extends Node:
   await click(menu.new_game)
   var w:=await wait_scene(WORLD);if not is_instance_valid(w):return
   await frames(6)
-  var r:=Review.new();if not r.select(w):fail("A55 role/probe/pane selection");return
+  var r:=Review.new();if not r.select(w):fail("A55 role/probe/pane selection: "+r.select_reason);return
   w.lookdev_mode=true;w.simulation_climate.running=false;w.set_process(false);w.climate_director.process_mode=Node.PROCESS_MODE_DISABLED;w.lights_a55.process_mode=Node.PROCESS_MODE_DISABLED;w.player.set_pov(false);w.player.set_control(false)
   var t:=float(Time.get_unix_time_from_datetime_dict({"year":2027,"month":5,"day":25,"hour":11,"minute":30,"second":0}))
   var st:Dictionary=w.simulation_climate.clock.state();st.elapsed_game_ms=int((t-float(st.start_local_unix))*1000.);st.fractional_game_ms=0.;st.paused=true

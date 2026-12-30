@@ -7,5 +7,6 @@
   "estate_lighting_a55.gd": "15395e2a5c914e87af45d2e93ec2086d841ef561",
   "masonry_a23.gd": "5f70984b085d1b0c15eae6a3f25b986f996b15ec",
   "static_batch_a53.gd": "01934aa87d3b1dbbb88e128fe5c8bee47e84599a",
-  "assets/generated/house-interior-a100/house-plan-r4.json": "7810fde1819a331ec87906237aaac1f30bc8f1ef"
+  "assets/generated/house-interior-a100/house-plan-r4.json": "7810fde1819a331ec87906237aaac1f30bc8f1ef",
+  "estate_a54_visual.gd": "d0fb57d54701b83c4311bfac0ad78e5027346fc3"
 }
