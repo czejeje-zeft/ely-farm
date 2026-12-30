@@ -60,7 +60,14 @@ def run(source,stage,out):
  assert set(recipe["qa_scenes"])==set(rv["qa_scenes"])|{n.replace(".gd",".tscn") for n in EXTRA_QA}
  assert len(rv["assets"])==815 and rv["assets"]==old["assets"] and rv["data"]==old["data"]
  assert rv["a136r3_exact_combine_bake"]==old["a136r3_exact_combine_bake"]
- for name in recipe["scripts"]+recipe["scenes"]+recipe["qa_scripts"]+recipe["qa_scenes"]:assert (stage/name).is_file(),name
+ # Runtime paths must all exist. Historical baseline QA paths are tracked
+ # source and export exclusions, not copied by the exact lean runtime stage.
+ # Require every explicitly staged new QA path from S19/S24, not the excluded
+ # baseline list (observed CI 52674729756 failed at a136_default_farmlife_qa.gd).
+ for name in recipe["scripts"]+recipe["scenes"]:assert (stage/name).is_file(),name
+ staged_qa=set(recipe["qa_scripts"])-set(old["qa_scripts"])
+ staged_qa|=set(recipe["qa_scenes"])-set(old["qa_scenes"])
+ for name in sorted(staged_qa):assert (stage/name).is_file(),name
  result=recipe.copy()
  for key in ("assets","data","a136r3_exact_combine_bake"):result[key]=rv[key]
  # S19 exact reviewed default and package; add exclusions for standalone S24
