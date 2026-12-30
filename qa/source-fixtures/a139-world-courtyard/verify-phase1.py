@@ -7,9 +7,24 @@ assert proof["actual_world"] and proof["source_only"] and not proof["candidate_e
 assert all(proof[x] for x in ("geometry_preserved","a55_preserved","physical_preserved","source_material_restored","probe_mask_restored","probe_update_restored","camera_parity"))
 assert proof["source_receipt_sha256"]==hashlib.sha256((p/"world-source-receipt.json").read_bytes()).hexdigest()
 assert r["actual_world"] and not r["fixture_not_world"] and r["tile_world"]==[-92,-109,38,50] and abs(r["base_y"]-.04)<1e-4
-assert r["roles"]["grass_height"]["path"].endswith("/courtyard-ground/Grass005/displacement.jpg") and len(r["roles"])==17
+assert r["actual_world_source_mapping_complete"] and not r["candidate_mapping_ready"] and r["grass_height_source_overwrite_expected"] and r["expected_unbound_classification"]
+assert r["roles"]["grass_height"]["path"]=="assets/generated/pasture-a22/Grass001-displacement.jpg" and len(r["roles"])==17
+assert len(r["samplers"])==27 and len(r["unresolved_samplers"])==0 and set(r["unbound_samplers"])=={"grass_ao","grass_rough"}
+assert {k for k,v in r["samplers"].items() if v["kind"]=="runtime_generated"}=={"lawn_coverage125","lawn_pbr125"}
+assert sum(x["kind"]=="raw_file" for x in r["samplers"].values())==23
+for name,row in r["samplers"].items():
+    if row["kind"]=="raw_file":
+        assert row["path"].startswith("assets/generated/") and len(row["raw_sha256"])==64 and len(row["decoded_mip_sha256"])==64 and row["bytes"]>0 and row["decoded_bytes"]>0
+    elif row["kind"]=="unbound_renderer_default_white":
+        assert name in ("grass_ao","grass_rough") and not row["raw_file"] and "raw_sha256" not in row and "decoded_mip_sha256" not in row and not row["path"]
+        assert row["material_parameter_null"] and row["shader_default_texture_null"] and row["rgba"]==[1,1,1,1] and row["engine_source_sha256"]=="612933ea6fcadb265f5b719f0cd8fc56051af6cce466d495996e69e171f3e99f"
+        assert row["qualifiers"]=="filter_linear_mipmap_anisotropic,repeat_enable"
+    else:assert row["kind"]=="runtime_generated"
+assert r["roles"]["grass_rough"]==r["unbound_samplers"]["grass_rough"]
+assert sum(x["kind"]=="raw_file" for x in r["roles"].values())==16
+assert r["roles"]["ground_macro"]["size"]=="(2048, 1280)" and r["roles"]["ground_macro"]["format"]==17 and r["roles"]["ground_macro"]["mips"]==11 and r["roles"]["ground_macro"]["decoded_bytes"]==1747672 and r["roles"]["ground_macro"]["decoded_mip_sha256"]=="4b1dd9e7c153129a619a8c9c769fb6c2ad81690d06a26d273b06dd9f952973ea"
 assert r["material_receipt"]["count"]==27 and r["source_shader_sha256"]=="f4e3780f22b81b6ebdc594d93af21d516f31a2150539bb278f26611297ddbcc7"
-assert all(len(x["raw_sha256"])==64 and len(x["decoded_mip_sha256"])==64 and x["bytes"]>0 for x in r["roles"].values())
+
 assert len(r["runtime_source_payloads"])==2
 for row in r["runtime_source_payloads"].values():
     b=(p/row["filename"]).read_bytes()
@@ -20,10 +35,10 @@ assert len({x["camera"] for x in shots})==1 and len({x["clock"] for x in shots})
 images={}
 for shot in shots:
     f=p/(shot["tag"]+".png")
-    assert Image.open(f).size==(1280,700) and shot["frames_observed"]>=4 and shot["size"]==[1280,700]
+    assert Image.open(f).size==(1280,700) and shot["frames_observed"]>=4 and shot["size"]==[1280,700] and shot["msaa_3d"]==0
     images[f.name]={"bytes":f.stat().st_size,"sha256":hashlib.sha256(f.read_bytes()).hexdigest()}
 roi=read("actual-world-roi-diagnostics.json")
 assert roi["original_probe"]["source_owner_roi_pixels"]>0
 (p/"actual-png-receipt.json").write_text(json.dumps({"diagnostic_only":True,"visual_acceptance_pending":True,"images":images},indent=2)+"\n")
 (p/"STATUS.txt").write_text("CAPTURED: native FarmLife Rev07 actual source receipt only. Phase2 requires exact source role receipt and R2 tiny-pass then review; no visual, gameplay or export acceptance.\n")
-print("A139_ACTUAL_WORLD_PHASE1_VERIFIED",len(images),"captures / 17 roles / protected A57+A55")
+print("A139_ACTUAL_WORLD_PHASE1_VERIFIED",len(images),"captures / 27 classified samplers / 16 raw roles + explicit unbound default / protected A57+A55")

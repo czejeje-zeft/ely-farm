@@ -25,7 +25,7 @@ func settings_path()->String:return "user://ely-a139-mapped-courtyard-qa-setting
 func control_path()->String:return "user://ely-a139-mapped-courtyard-qa-controls.json"
 func write_a30_save()->bool:return false
 func fail139(reason:String)->bool:
- aborted139=true;push_error("A139_WORLD_QA_REJECTED "+reason)
+ aborted139=true
  if owners_captured139 and is_instance_valid(tile139) and is_instance_valid(original139):
   tile139.material_override=original139;tile139.show()
  if owners_captured139 and is_instance_valid(probe139):
@@ -33,7 +33,7 @@ func fail139(reason:String)->bool:
  if is_instance_valid(alternate139):alternate139.queue_free()
  var f:FileAccess=FileAccess.open(out139.path_join("REJECTED.json"),FileAccess.WRITE) if not out139.is_empty() else null
  if f:f.store_string(JSON.stringify({"reason":reason,"checkpoints":checkpoints139}));f.close()
- get_tree().quit(1);return false
+ push_error("A139_WORLD_QA_REJECTED "+reason);get_tree().quit(1);return false
 func checkpoint139(tag:String)->void:
  var row:Dictionary={"tag":tag,"elapsed_ms":Time.get_ticks_msec()-start139}
  checkpoints139.append(row);print("A139_WORLD_CHECKPOINT ",JSON.stringify(row))
@@ -113,34 +113,64 @@ func ray139(points:Array[Vector2])->Array:
  return rows
 func world_receipt139(sample:Dictionary,protected:Rect2)->Dictionary:
  var material:Dictionary=json139(inspector.inspect(original139))
- var roles:Dictionary={}
- for row in material.textures:
-  if not row.name in ROLES:continue
-  var path:String=str(row.image.get("path","")).trim_prefix("res://")
-  if path.is_empty() or not FileAccess.file_exists("res://"+path):return {}
-  var f:=FileAccess.open("res://"+path,FileAccess.READ);if not f:return {}
-  roles[row.name]={"path":path,"raw_sha256":FileAccess.get_sha256("res://"+path),"bytes":f.get_length(),"decoded_mip_sha256":row.image.sha256,"format":row.image.format,"mips":row.image.mips,"size":row.image.size,"qualifiers":row.qualifiers};f.close()
- if roles.size()!=ROLES.size() or int(material.count)!=27:return {}
- if not str(roles.grass_height.path).ends_with("/courtyard-ground/Grass005/displacement.jpg"):return {}
- if not str(roles.earth_height.path).ends_with("/terrain-scans/mud_forest/displacement.jpg"):return {}
  var params:Dictionary=inspector.params(original139)
+ var declarations:Dictionary={}
+ for row in inspector.decl(original139.shader):declarations[row.name]=row
+ var roles:Dictionary={};var samplers:Dictionary={};var unbound:Dictionary={};var dynamic_payloads:Dictionary={};var unresolved:Array=[]
  var uniforms:Dictionary={}
+ var engine:Dictionary=Engine.get_version_info()
+ var fallback_engine:bool=engine.get("hash","")=="6b1d9928daae3867beddb1110a99468b4b09cf34" and RenderingServer.get_current_rendering_method()=="gl_compatibility"
  for k in params:
+  if declarations.has(k):continue
   if params[k] is Resource:continue
   uniforms[k]=json139(params[k])
- var dynamic_payloads:Dictionary={}
- for role:String in ["lawn_coverage125","lawn_pbr125"]:
-  var texture:Texture2D=params.get(role) as Texture2D
-  if not texture:return {}
-  var im:Image=texture.get_image()
-  if not im or im.is_empty():return {}
-  var data:PackedByteArray=im.get_data();var filename:String="runtime-"+role+".bin"
-  var df:FileAccess=FileAccess.open(out139.path_join(filename),FileAccess.WRITE)
-  if not df:return {}
-  df.store_buffer(data);df.close()
-  dynamic_payloads[role]={"filename":filename,"sha256":inspector.digest(data),"bytes":data.size(),"format":im.get_format(),"size":str(im.get_size()),"mips":im.get_mipmap_count(),"not_candidate_equivalence":true}
- var contract:Dictionary={"source_shader_sha256":material.sha256,"source_tile_path":str(tile139.get_path()),"tile_world":[TILE.position.x,TILE.position.y,TILE.size.x,TILE.size.y],"base_y":tile139.global_position.y,"protected_a57_world_rect":[protected.position.x,protected.position.y,protected.size.x,protected.size.y],"roles":roles,"material_receipt":material,"runtime_source_payloads":dynamic_payloads,"uniforms":uniforms,"relief_strength":params.get("relief_strength",null),"contact_strength":params.get("contact_strength",null),"wetness":params.get("wetness",params.get("rain_wetness",null)),"scenario":scenario139,"weather_sample":json139(sample),"clock_state":json139(simulation_climate.clock.state())}
+ # Include all 27 declared samplers. In particular, distinguish missing
+ # grass_rough/grass_ao from files and the two source-created lawn textures.
+ for row in material.textures:
+  var name:String=str(row.name)
+  var declaration:Dictionary=declarations[name]
+  var path:String=str(row.image.get("path","")).trim_prefix("res://")
+  var entry:Dictionary={"kind":"unresolved","qualifiers":row.qualifiers,"declaration":declaration.decl,"path":path}
+  var bound:Texture2D=params.get(name) as Texture2D
+  if bound==null:
+   var shader_default:Texture2D=original139.shader.get_default_texture_parameter(name)
+   # Exact Godot 4.8 GLES3 MaterialData::get_default_texture_id defaults
+   # sampler2D with these filter/repeat-only hints to DEFAULT_GL_TEXTURE_WHITE.
+   # No file, source mip bytes or substitution is fabricated.
+   if name in ["grass_rough","grass_ao"] and shader_default==null and row.image.is_empty() and str(row.qualifiers)=="filter_linear_mipmap_anisotropic,repeat_enable" and fallback_engine:
+    entry["kind"]="unbound_renderer_default_white";entry["material_parameter_null"]=true;entry["shader_default_texture_null"]=true;entry["rgba"]=[1.,1.,1.,1.];entry["raw_file"]=false;entry["engine_default_source"]="godot 6b1d9928daae3867beddb1110a99468b4b09cf34 drivers/gles3/storage/material_storage.cpp MaterialData::get_default_texture_id";entry["engine_source_sha256"]="612933ea6fcadb265f5b719f0cd8fc56051af6cce466d495996e69e171f3e99f"
+    unbound[name]=entry.duplicate(true)
+   else:
+    entry["reason"]="unexpected null texture or shader default";entry["shader_default_texture_null"]=shader_default==null
+  elif name in ["lawn_coverage125","lawn_pbr125"]:
+   var im:Image=bound.get_image()
+   if path.is_empty() and im and not im.is_empty():
+    var data:PackedByteArray=im.get_data();var filename:String="runtime-"+name+".bin"
+    var df:FileAccess=FileAccess.open(out139.path_join(filename),FileAccess.WRITE)
+    if df:
+     df.store_buffer(data);df.close()
+     entry["kind"]="runtime_generated";entry["filename"]=filename;entry["sha256"]=inspector.digest(data);entry["bytes"]=data.size();entry["format"]=im.get_format();entry["size"]=str(im.get_size());entry["mips"]=im.get_mipmap_count();entry["not_candidate_equivalence"]=true
+     if entry.sha256!=row.image.get("sha256","") or entry.bytes!=row.image.get("bytes",-1):entry["kind"]="unresolved";entry["reason"]="dynamic image fingerprint differs"
+     else:dynamic_payloads[name]=entry.duplicate(true)
+   if entry.kind=="unresolved" and not entry.has("reason"):entry["reason"]="dynamic source path/image/write unavailable"
+  elif not path.is_empty() and path.begins_with("assets/generated/") and FileAccess.file_exists("res://"+path) and not row.image.is_empty():
+   var f:=FileAccess.open("res://"+path,FileAccess.READ)
+   if f:
+    entry["kind"]="raw_file";entry["raw_sha256"]=FileAccess.get_sha256("res://"+path);entry["bytes"]=f.get_length();entry["decoded_mip_sha256"]=row.image.sha256;entry["decoded_bytes"]=row.image.bytes;entry["format"]=row.image.format;entry["mips"]=row.image.mips;entry["size"]=row.image.size;f.close()
+   else:entry["reason"]="raw texture unreadable"
+  else:entry["reason"]="unexpected source path or image unavailable"
+  samplers[name]=entry
+  if name in ROLES:roles[name]=entry.duplicate(true)
+  if entry.kind=="unresolved":unresolved.append({"name":name,"entry":entry})
+ var role_complete:bool=roles.size()==ROLES.size() and samplers.size()==27 and material.count==27 and dynamic_payloads.size()==2 and unresolved.is_empty()
+ # The actual A66 global micro installation rewrites even the Rev07 courtyard
+ # material to Grass001 displacement; never replace that receipt with Grass005.
+ var expected_height:bool=roles.get("grass_height",{}).get("path","")=="assets/generated/pasture-a22/Grass001-displacement.jpg"
+ var expected_unbound:bool=unbound.size()==2 and unbound.has("grass_ao") and unbound.has("grass_rough")
+ var complete:bool=role_complete and expected_height and expected_unbound
+ var contract:Dictionary={"source_shader_sha256":material.sha256,"source_tile_path":str(tile139.get_path()),"tile_world":[TILE.position.x,TILE.position.y,TILE.size.x,TILE.size.y],"base_y":tile139.global_position.y,"protected_a57_world_rect":[protected.position.x,protected.position.y,protected.size.x,protected.size.y],"roles":roles,"material_receipt":material,"samplers":samplers,"unbound_samplers":unbound,"unresolved_samplers":unresolved,"actual_world_source_mapping_complete":complete,"candidate_mapping_ready":false,"grass_height_source_overwrite_expected":expected_height,"expected_unbound_classification":expected_unbound,"runtime_source_payloads":dynamic_payloads,"uniforms":uniforms,"relief_strength":params.get("relief_strength",null),"contact_strength":params.get("contact_strength",null),"wetness":params.get("wetness",params.get("rain_wetness",null)),"scenario":scenario139,"weather_sample":json139(sample),"clock_state":json139(simulation_climate.clock.state())}
  var result:Dictionary=contract.duplicate(true);result["actual_world"]=true;result["fixture_not_world"]=false;result["contract_sha256"]=digest139(contract);result["source_contract"]=contract
+ print("A139_WORLD_ACTUAL_MATERIAL_CLASSIFICATION ",JSON.stringify({"complete":complete,"expected_grass_height":expected_height,"unbound":unbound.keys(),"unresolved":unresolved,"sampler_count":samplers.size(),"role_count":roles.size(),"runtime_count":dynamic_payloads.size()}))
  return result
 func shot139(tag:String)->bool:
  checkpoint139("shot-"+tag+"-start")
@@ -159,13 +189,13 @@ func shot139(tag:String)->bool:
  var im:Image=get_viewport().get_texture().get_image()
  if not im or im.is_empty() or im.save_png(out139.path_join(tag+".png"))!=OK:return fail139("native capture "+tag)
  timings.sort()
- var row:Dictionary={"tag":tag,"camera":str(cam139.global_transform),"clock":simulation_climate.clock.game_ms,"size":[im.get_width(),im.get_height()],"frames_observed":counter[0],"frame_ms_samples":timings,"frame_ms_p95":timings[mini(timings.size()-1,ceili(timings.size()*.95)-1)] if not timings.is_empty() else -1.,"draw_calls":RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME),"primitives":RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_PRIMITIVES_IN_FRAME)}
+ var row:Dictionary={"tag":tag,"camera":str(cam139.global_transform),"clock":simulation_climate.clock.game_ms,"size":[im.get_width(),im.get_height()],"frames_observed":counter[0],"msaa_3d":get_viewport().msaa_3d,"frame_ms_samples":timings,"frame_ms_p95":timings[mini(timings.size()-1,ceili(timings.size()*.95)-1)] if not timings.is_empty() else -1.,"draw_calls":RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME),"primitives":RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_PRIMITIVES_IN_FRAME)}
  shots139.append(row);checkpoint139("shot-"+tag+"-done");return write139("shots.json",shots139)
 func run139()->void:
  checkpoint139("run-start")
  lookdev_mode=true;simulation_climate.running=false;set_process(false);set_physics_process(false)
  climate_director.process_mode=Node.PROCESS_MODE_DISABLED;lights_a55.process_mode=Node.PROCESS_MODE_DISABLED;player.set_pov(false);player.set_control(false)
- Engine.max_fps=0;get_window().size=Vector2i(1280,700);get_viewport().scaling_3d_scale=1.;get_viewport().msaa_3d=Viewport.MSAA_2X
+ Engine.max_fps=0;get_window().size=Vector2i(1280,700);get_viewport().scaling_3d_scale=1.;get_viewport().msaa_3d=Viewport.MSAA_DISABLED
  checkpoint139("seek-start")
  var sample:Dictionary=seek139()
  if sample.is_empty():fail139("historical cloud/solar sample mismatch");return
@@ -205,7 +235,6 @@ func run139()->void:
  original_mask139=probe139.reflection_mask;original_update139=probe139.update_mode;owners_captured139=true
  var pose:Transform3D=probe139.global_transform
  var receipt:Dictionary=world_receipt139(sample,protected)
- if receipt.is_empty():fail139("actual world raw role/source receipt incomplete");return
  if not write139("world-source-receipt.json",receipt):return
  checkpoint139("actual-source-receipt-written")
  # Sample physical tile/edge, A57 inner and source road/ditch unchanged.
@@ -239,8 +268,10 @@ func run139()->void:
   if not await shot139("original-restored"):return
   probe139.update_mode=original_update139
   if snapshot139()!=before or ray139(points)!=physical_before or cam139.global_transform!=camera_pose or probe139.global_transform!=pose or tile139.material_override!=original139 or not tile139.is_visible_in_tree() or probe139.reflection_mask!=original_mask139 or probe139.update_mode!=original_update139:fail139("source-only canonical state changed");return
+  if not receipt.actual_world_source_mapping_complete:fail139("actual world source role classification incomplete; preserved actual source captures and detailed sampler receipt");return
   if not write139("proof.json",{"actual_world":true,"source_only":true,"candidate_executed":false,"source_receipt_sha256":FileAccess.get_sha256(out139.path_join("world-source-receipt.json")),"shots":shots139,"geometry_preserved":true,"a55_preserved":true,"physical_preserved":true,"source_material_restored":true,"probe_mask_restored":true,"probe_update_restored":true,"scenario":scenario139,"camera_parity":true,"visual_acceptance":false}):return
   print("A139_ACTUAL_WORLD_SOURCE_RECEIPT_PASS ",scenario139);get_tree().quit(0);return
+ if not receipt.actual_world_source_mapping_complete or not receipt.candidate_mapping_ready:fail139("candidate mapping requires separately approved explicit unbound source PBR handling");return
  var binding:Dictionary=load_binding139(receipt)
  if binding.is_empty():fail139("mapped world candidate binding missing/unverified");return
  var adapter:Script=load("res://a139_world_candidate_adapter.gd") as Script

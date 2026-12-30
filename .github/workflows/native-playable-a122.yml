@@ -1,4 +1,4 @@
-name: A139 actual FarmLife source terrain phase1 diagnostic only
+name: A139 actual FarmLife source terrain phase1 R2 classified diagnostic only
 on:
   workflow_dispatch:
 permissions:
@@ -299,7 +299,7 @@ jobs:
           assert not target.exists()
           shutil.copy2(pathlib.Path("qa/source-fixtures/a136-terrain-r2/terrain_sampler_a136.gd"),target)
           assert not (stage/"a139_world_candidate_adapter.gd").exists()
-          assert any(x.endswith("courtyard-ground/Grass005/displacement.jpg") for x in m["assets"])
+          assert all(any(x.endswith(path) for x in m["assets"]) for path in ("courtyard-ground/Grass005/displacement.jpg","pasture-a22/Grass001-displacement.jpg")) # initial and actual overwrite source assets
           print("A139_EXACT_SOURCE_ONLY_DEPENDENCIES_READY 815 resources; no Terrain3D")
           PY2
           cp "$stage/a136-runtime-manifest.json" "$out/"
