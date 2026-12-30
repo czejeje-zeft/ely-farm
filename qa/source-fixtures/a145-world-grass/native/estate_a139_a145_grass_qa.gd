@@ -12,6 +12,9 @@ var stage_binding:Dictionary={}
 var pair_done:=false
 var active:=false
 var original_cam:Transform3D
+var original_cam_local:Transform3D
+var original_cam_parent:Node3D
+var original_cam_parent_pose:Transform3D
 var saved_lawn_stats:Dictionary={}
 var saved_buffers:Dictionary={}
 var views:Array=[]
@@ -126,7 +129,10 @@ func actual_root_rays(root_receipt:Dictionary)->Dictionary:
 func restore_grass()->bool:
  if not active:return true
  var restored:bool=ga.restore()
- cam139.global_transform=original_cam
+ # Restore exact local pose, avoiding global->parent inverse floating roundtrip.
+ if cam139.get_parent_node_3d()!=original_cam_parent or (is_instance_valid(original_cam_parent) and original_cam_parent.global_transform!=original_cam_parent_pose):return false
+ cam139.transform=original_cam_local
+ restored=restored and cam139.global_transform==original_cam and cam139.transform==original_cam_local
  # A54 refresh only rewrites visible slots; restore every hidden stale slot
  # as well, rather than claiming full buffer parity from visible transforms.
  for key in saved_buffers:
@@ -167,7 +173,8 @@ func shot139(tag:String)->bool:
  var terrain:=terrain_receipt()
  if terrain.is_empty():return reject_grass("installed native Terrain3D binding missing")
  var fixed:=snapshot139();var mats:=material_receipt();var vehicles:=vehicle_lod_receipt139();var lit:=light_receipt()
- original_cam=cam139.global_transform
+ original_cam=cam139.global_transform;original_cam_local=cam139.transform;original_cam_parent=cam139.get_parent_node_3d()
+ if is_instance_valid(original_cam_parent):original_cam_parent_pose=original_cam_parent.global_transform
  var pp:Transform3D=probe139.global_transform;var pu:int=probe139.update_mode
  if fixed.fixtures!=45 or not fixed.facade.all_wall_surfaces_exact_material or fixed.tree_lighting.actual_material_slots!=44 or lit.is_empty():return reject_grass("A55/A122 state mismatch")
  var pick:=chosen_pair()
@@ -210,7 +217,21 @@ func shot139(tag:String)->bool:
    row.captures.append({"shot":shot,"grass":ga.proof(),"root_evidence":evidence})
   if not ga.restore():return reject_grass("per-view source material/mesh restoration")
   views.append(row)
- if not restore_grass() or ga.fixed_receipt()!=original_grass or not stable_grass(terrain,fixed,mats,vehicles,lit,original_cam,pp,pu):return reject_grass("original source camera, LOD, lighting or owner restore differs")
+ # Persist completed measured native root/LOD/camera/raster receipts even if
+ # strict final restoration later fails; never label these final acceptance.
+ if not write139("a145-actual-views-pre-restore.json",{"actual_world":true,"qa_only":true,"final_restore_pending":true,"candidate_visual_acceptance_pending":true,"views":views,"physical_guard":setup,"terrain":terrain,"source_snapshot_sha256":digest139(fixed)}):return reject_grass("persist actual native per-view receipts")
+ var restored:=restore_grass()
+ var actual_grass:=ga.fixed_receipt()
+ var after_snapshot:=snapshot139()
+ var drift:Array=[]
+ for k in fixed:
+  if fixed[k]!=after_snapshot.get(k):drift.append(k)
+ var flags:Dictionary={"restore_function":restored,"full_grass_owner_buffers_exact":actual_grass==original_grass,"camera_local_exact":cam139.transform==original_cam_local,"camera_global_exact":cam139.global_transform==original_cam,"camera_parent_exact":cam139.get_parent_node_3d()==original_cam_parent and (not is_instance_valid(original_cam_parent) or original_cam_parent.global_transform==original_cam_parent_pose),"terrain_exact":terrain_receipt()==terrain,"canonical_snapshot_exact":after_snapshot==fixed,"material_owners_exact":material_receipt()==mats,"vehicle_lod_exact":vehicle_lod_receipt139()==vehicles,"lighting_clock_exact":light_receipt()==lit,"probe_pose_exact":probe139.global_transform==pp,"probe_update_exact":probe139.update_mode==pu,"probe_mask_exact":probe139.reflection_mask==original_mask139,"viewport_scale_exact":get_viewport().scaling_3d_scale==1.,"msaa_disabled":get_viewport().msaa_3d==Viewport.MSAA_DISABLED,"tree_paused":get_tree().paused}
+ var restored_exact:bool=true
+ for k in flags:
+  if flags[k]!=true:restored_exact=false
+ if not write139("a145-final-restoration-receipt.json",{"ok":restored_exact,"flags":flags,"canonical_snapshot_changed_fields":drift,"source_grass":original_grass,"restored_grass":actual_grass,"camera_expected_local":str(original_cam_local),"camera_actual_local":str(cam139.transform),"camera_expected_world":str(original_cam),"camera_actual_world":str(cam139.global_transform)}):return reject_grass("persist strict final restore receipt")
+ if not restored_exact or not stable_grass(terrain,fixed,mats,vehicles,lit,original_cam,pp,pu):return reject_grass("original source camera, LOD, lighting or owner restore differs; see field-level restoration receipt")
  pair_done=true
  var ok:=write139("a145-grass-pair-proof.json",{"actual_world":true,"qa_only":true,"candidate_visual_acceptance_pending":true,"accepted_stage_ref":accept.source_ref,"accepted_terrain_receipt_sha256":acceptance_sha,"actual_terrain_fixed":terrain,"original_grass_restored":true,"parent_snapshot_sha256":digest139(fixed),"source_A74_fragment_retained_except_common_mask_discard":true,"base_control_exact_position_uv_color_index":true,"paired_wind_frozen_zero":true,"visibility_only_local_lawn_near":true,"physical_guard":setup,"views":views,"notes":"Source original retained for separate contact control comparison. Other world LOD held fixed during camera moves, lawn refreshed at actual camera. Original source camera and LOD restored before parent canonical gate. No game performance or physical Android claim."})
  if ok:print("A145_ACTUAL_NATIVE_GRASS_PAIR_CAPTURED_REVIEW_REQUIRED")
