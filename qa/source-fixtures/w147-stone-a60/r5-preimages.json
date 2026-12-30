@@ -1,0 +1,42 @@
+{
+  "native/climate_sky_a121r2_photo_candidate.gdshader": {
+    "git_blob": "10662093751643a4bb6aec14e8e0e36f2c674e1c",
+    "sha256": "3e31234660d948271526e01f79a9eec137bf0d7d14b8ec8907728e6f29e99e1f",
+    "bytes": 4560
+  },
+  "native/courtyard_a23_lab.gd": {
+    "git_blob": "d5bc8b888801847343fec10e0134ad1a404c87f9",
+    "sha256": "83e39aef54f3544a622e93363b10dc3c594ecb51c5f62fe4720da640fa071e5b",
+    "bytes": 17004
+  },
+  "native/estate_a53_profile.gd": {
+    "git_blob": "86183a4662ff3bf33377b51e30897a4bff265ed2",
+    "sha256": "bf23d51d014fc44a79fae5339c3cdfa22ffbe691361a1bf093bb084ad25092b0",
+    "bytes": 5232
+  },
+  "native/estate_a60.gd": {
+    "git_blob": "991620186dab6c4c04e2eea5331040f21f960195",
+    "sha256": "2aac9a0b4d8c457b39369afaedd2aaaa0f3907ac0456cb08c41c8055dce45f9f",
+    "bytes": 4931
+  },
+  "native/estate_homestead_a30.gd": {
+    "git_blob": "142e1eff3980baeec91aa5282979d5b1952ab3f9",
+    "sha256": "ea9f7c1b60aebd3377e3ed522566603b379f1bdcf351adca2168bee067cb926f",
+    "bytes": 7742
+  },
+  "native/estate_integrated_a124_farm_life_review.gd": {
+    "git_blob": "d87767fc285e037b02559044f088158445d9d12d",
+    "sha256": "d9403a34a04092e46b20aff4b165724a2bca88c35ad533f643659a9820f93da5",
+    "bytes": 10169
+  },
+  "native/flagstone_a60.gd": {
+    "git_blob": "3db2a946807bffc8f6e066ada2307a59e4fc9d1b",
+    "sha256": "dcdf3097cc9dd9326dadd6163a439c56913f3bc7118f23bbe835516db570ebbf",
+    "bytes": 5675
+  },
+  "native/surface_moisture_a29.gd": {
+    "git_blob": "91aa343c0cb58a18e84084139f5aa5b16b3813f1",
+    "sha256": "3e9db04c78d0b67ad69ba6c8f790b9efdaf4a6d1f916d3f24ca84c1cd3e997ad",
+    "bytes": 915
+  }
+}
