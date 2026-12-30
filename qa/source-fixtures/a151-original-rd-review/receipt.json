@@ -1,0 +1,29 @@
+{
+  "base": "d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79",
+  "scope": "tiny exact original source native GL vs Mobile only, no Terrain3D/production/whole-estate/mobile physical",
+  "actual_archive_id": 18210358223,
+  "actual_archive_sha256": "17dfb07ad70748f8f4e0eb2a43942c32a6c917c8472157d3fd57f02c9711fcec",
+  "actual_prior_source_receipt_sha256": "f3e6a25fb6fc76feb56a4e90b8e0e988cd7de5cfa8cad52c5b054bf8be6e587d",
+  "files": {
+    "README.md": {
+      "sha256": "07a2d74a793e4d68c232312c37de9d69a84b78868145a8cde1a588613c9b4b3d",
+      "bytes": 2678
+    },
+    "native/a151_original_rd_fixture.gd": {
+      "sha256": "8159d746d8b162cae1f35d96a9817d681ca4a77569b79cb655c7b1f878dd2203",
+      "bytes": 17428
+    },
+    "native/a151_original_rd_fixture.tscn": {
+      "sha256": "fb8088f766776804c308feb2cd438ef3794e72d0d89ad095ec6e13649527d02a",
+      "bytes": 203
+    },
+    "score_dual_renderer.py": {
+      "sha256": "434d8e877b7533edda921f5004cc6f5d399c51b55cb8d72cd5eada7d9226f9eb",
+      "bytes": 7341
+    },
+    "stage_actual_owner.py": {
+      "sha256": "34b2c68b5924d92c80547db089b8601423d30da3d42df391ca4a3ea206a5db8e",
+      "bytes": 2348
+    }
+  }
+}

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://a151_original_rd_fixture.gd" id="1"]
+
+[node name="A151OriginalRev07DualRendererFixture" type="Node3D"]
+script = ExtResource("1")

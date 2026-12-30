@@ -1,0 +1,119 @@
+name: A151 original terrain exact dual-renderer native fixture (review only)
+on:
+  push:
+    branches: [syn-a151-original-terrain-rd-review]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  original_material_fixture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact additive source diagnostic scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = syn-a151-original-terrain-rd-review
+          git fetch --no-tags --depth=1 origin d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79
+          mkdir -p "$RUNNER_TEMP/a151-original-rd"
+          python - <<'PY'
+          import json,pathlib,hashlib,subprocess,os
+          q=pathlib.Path('qa/source-fixtures/a151-original-rd-review')
+          r=json.loads((q/'receipt.json').read_text());assert r['base']=='d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79'
+          for n,v in r['files'].items():
+              b=(q/n).read_bytes();assert len(b)==v['bytes'] and hashlib.sha256(b).hexdigest()==v['sha256'],n
+          expected={str(q/n):'A' for n in r['files']};expected[str(q/'receipt.json')]='A';expected['.github/workflows/native-a151-original-terrain-rd-review.yml']='A'
+          actual={l.split('\t',1)[1]:l.split('\t',1)[0] for l in subprocess.check_output(['git','diff','--name-status','--no-renames',r['base'],'HEAD'],text=True).splitlines()}
+          assert actual==expected,(actual,expected)
+          (pathlib.Path(os.environ['RUNNER_TEMP'])/'a151-original-rd'/'source-scope.json').write_text(json.dumps({'exact':actual,'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'receipt':r},indent=2)+'\n')
+          print('A151_ORIGINAL_RD_SOURCE_SCOPE_PASS')
+          PY
+      - name: Exact Godot 4.8 and actual source-owner archive
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot"
+          cd "$RUNNER_TEMP/godot"
+          curl -fL --retry 2 --max-time 180 https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip; chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+          out="$RUNNER_TEMP/a151-original-rd"
+          api="https://api.github.com/repos/$GITHUB_REPOSITORY/actions"
+          curl -fsS --max-time 60 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$api/artifacts/18210358223" -o "$out/actual-source-artifact.json"
+          python - "$out/actual-source-artifact.json" <<'PY'
+          import json,sys
+          a=json.load(open(sys.argv[1]))
+          assert a['id']==18210358223 and a['size_in_bytes']==42599942 and a['digest']=='sha256:17dfb07ad70748f8f4e0eb2a43942c32a6c917c8472157d3fd57f02c9711fcec'
+          assert a['workflow_run']['id']==52677216224 and a['workflow_run']['head_sha']=='dea5554de972cdc05bea5f297d20c6febb5949ff'
+          PY
+          curl -fsSL --retry 2 --max-time 180 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$api/artifacts/18210358223/zip" -o "$RUNNER_TEMP/a139-actual-owner.zip"
+          echo "17dfb07ad70748f8f4e0eb2a43942c32a6c917c8472157d3fd57f02c9711fcec  $RUNNER_TEMP/a139-actual-owner.zip" | sha256sum -c
+      - name: Exact original 25 authored map imports plus actual runtime maps, no estate import
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/a151-original-rd"
+          stage="$RUNNER_TEMP/a138-tiny-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          trap 'rc=$?; printf "exit=%s\n" "$rc" > "$out/STAGING-EXIT.txt"; exit "$rc"' EXIT
+          python -m pip install Pillow numpy
+          timeout 240 python tools/stage-native-assets.py > "$out/materialize1.log" 2>&1
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase copy
+          timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/import1.log" 2>&1
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase feedback
+          timeout 240 python tools/stage-native-assets.py > "$out/materialize2.log" 2>&1
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase sync
+          timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/source-import2.log" 2>&1
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase tune
+          timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/lean-import1.log" 2>&1
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase tune
+          timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/lean-import2.log" 2>&1
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase verify | tee "$out/staging.log"
+          cp "$stage/source-stage-receipt.json" "$out/"
+          grep -Fq 'A138_EXACT_SOURCE_STAGE_25_MAPS_READY' "$out/staging.log"
+          q=qa/source-fixtures/a151-original-rd-review
+          python "$q/stage_actual_owner.py" "$RUNNER_TEMP/a139-actual-owner.zip" "$stage" "$q"
+          cp "$stage/actual-world-source.json" "$out/"
+          timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/fixture-import.log" 2>&1
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out"/import1.log "$out"/source-import2.log "$out"/lean-import1.log "$out"/lean-import2.log "$out"/fixture-import.log; then false; fi
+      - name: Actual original owner GL and Vulkan Mobile rendered proof
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/a151-original-rd"; stage="$RUNNER_TEMP/a138-tiny-native"; godot=Godot_v4.8-stable_linux.x86_64
+          if ! command -v glxinfo >/dev/null || ! command -v vulkaninfo >/dev/null || ! find /usr/share/vulkan/icd.d -name 'lvp_icd*.json' | grep -q .; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq mesa-utils mesa-vulkan-drivers vulkan-tools
+          fi
+          icd="$(find /usr/share/vulkan/icd.d -name 'lvp_icd*.json' | head -1)"
+          test -f "$icd"
+          export VK_DRIVER_FILES="$icd"
+          mkdir -p "$out/gl_compatibility" "$out/mobile"
+          code=0
+          export XDG_DATA_HOME="$RUNNER_TEMP/a151-original-gl-data" XDG_CONFIG_HOME="$RUNNER_TEMP/a151-original-gl-config"
+          export ELY_A151_ORIGINAL_RD_RENDERER=gl_compatibility ELY_A151_ORIGINAL_RD_OUT="$out/gl_compatibility"
+          LIBGL_ALWAYS_SOFTWARE=1 xvfb-run -a -s '-screen 0 1024x576x24' glxinfo -l > "$out/gl_compatibility/glxinfo.txt"
+          LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 320 --log "$out/gl_compatibility/native.log" -- xvfb-run -a -s '-screen 0 1024x576x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1024x576 res://a151_original_rd_fixture.tscn || code=$?
+          echo "$code" > "$out/gl_compatibility/EXIT.txt"
+          test "$code" = 0
+          grep -Fq 'A151_ORIGINAL_RD_NATIVE_CAPTURED gl_compatibility 8' "$out/gl_compatibility/native.log"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a151-original-mobile-data" XDG_CONFIG_HOME="$RUNNER_TEMP/a151-original-mobile-config"
+          export ELY_A151_ORIGINAL_RD_RENDERER=mobile ELY_A151_ORIGINAL_RD_OUT="$out/mobile"
+          xvfb-run -a -s '-screen 0 1024x576x24' vulkaninfo --summary > "$out/mobile/vulkaninfo.txt"
+          LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 320 --log "$out/mobile/native.log" -- xvfb-run -a -s '-screen 0 1024x576x24' "$godot" --path "$stage" --rendering-method mobile --rendering-driver vulkan --audio-driver Dummy --resolution 1024x576 res://a151_original_rd_fixture.tscn || code=$?
+          echo "$code" > "$out/mobile/EXIT.txt"
+          test "$code" = 0
+          grep -Fq 'A151_ORIGINAL_RD_NATIVE_CAPTURED mobile 8' "$out/mobile/native.log"
+          python qa/source-fixtures/a151-original-rd-review/score_dual_renderer.py "$out"
+      - name: Upload native source receipts and actual frames even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-A151-Original-Exact-Terrain-GL-Mobile-Fixture
+          path: ${{ runner.temp }}/a151-original-rd
+          if-no-files-found: error
