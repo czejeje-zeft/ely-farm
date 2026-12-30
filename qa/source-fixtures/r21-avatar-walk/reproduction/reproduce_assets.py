@@ -27,6 +27,10 @@ def main():
   if (out/n).exists():raise SystemExit('refuse overwrite '+str(out/n))
  exe=pathlib.Path(shutil.which(a.blender) or a.blender).resolve()
  if platform.machine()!='x86_64' or sha(exe.read_bytes())!=BLENDER_SHA:raise SystemExit('Blender executable differs from exact verified Debian 4.3.2+dfsg-2 amd64; no substitution')
+ # Explicit Debian --no-install-recommends omits NumPy, required by source and both Blender import/export add-ons. Log any first failure.
+ preflight=subprocess.run([str(exe),'-b','-t','1','--python-exit-code','1','--python-expr','import numpy,bpy; assert numpy.__version__=="2.2.4"; print("R21_BLENDER_PYTHON_NUMPY_READY",numpy.__version__,bpy.ops.import_scene.fbx.get_rna_type().identifier,bpy.ops.export_scene.gltf.get_rna_type().identifier)'],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=60)
+ print(preflight.stdout,flush=True);preflight.check_returncode()
+ if 'R21_BLENDER_PYTHON_NUMPY_READY 2.2.4' not in preflight.stdout:raise SystemExit('required Blender embedded Python dependencies unavailable')
  source=json.loads((BASE/'source-receipt.json').read_text());cache=pathlib.Path(a.verified_local_source_cache).resolve() if a.verified_local_source_cache else None
  license_data=(BASE/'LICENSE.md').read_bytes();assert sha(license_data)==LICENSE_SHA
  if cache is None:
@@ -43,8 +47,8 @@ def main():
    if len(b)!=r['size'] or git!=r['git_blob_sha1'] or sha(b)!=r['sha256']:raise ValueError('pinned original source differs '+path)
    (work/'source'/n).write_bytes(b);return {'path':path,'size':len(b),'git_blob_sha1':git,'sha256':sha(b)}
   with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool: original=list(pool.map(materialize,source.items()))
-  result=subprocess.run([str(exe),'-b','-t','2','--python-exit-code','1','-P',str(work/'export_rocketbox.py')],cwd=work,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=180,check=True)
-  print(result.stdout)
+  result=subprocess.run([str(exe),'-b','-t','2','--python-exit-code','1','-P',str(work/'export_rocketbox.py')],cwd=work,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=180)
+  print(result.stdout,flush=True);result.check_returncode()
   visual=json.loads((work/'rocketbox-visual-receipt.json').read_text());g=(work/'r17/fixture/Rocketbox.glb').read_bytes()
   if visual['source_geometry_digest_immutable_after_material_setup']!=SOURCE_GEOM or sha(g)!=GLB_SHA:raise SystemExit('reproduced GLB not exact; no stage or silently equivalent substitute')
   # Final files are created only after every checksum passes.

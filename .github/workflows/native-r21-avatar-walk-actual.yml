@@ -305,7 +305,7 @@ jobs:
           # The container sees only public recipe and fresh output mounts; no credentials are mounted.
           timeout -k 30 720 docker run --rm --platform linux/amd64             -v "$fixture/reproduction:/recipe:ro" -v "$assets:/out" debian:trixie-slim sh -euc '
               apt-get update
-              apt-get install --no-install-recommends -y ca-certificates python3 blender=4.3.2+dfsg-2 blender-data=4.3.2+dfsg-2
+              apt-get install --no-install-recommends -y ca-certificates python3 python3-numpy=1:2.2.4+ds-1 blender=4.3.2+dfsg-2 blender-data=4.3.2+dfsg-2
               python3 /recipe/reproduce_assets.py --out-dir /out
             ' 2>&1 | tee "$out/reproduction.log"
           grep -Fq 'R21_EXACT_SOURCE_REPRODUCTION' "$out/reproduction.log"

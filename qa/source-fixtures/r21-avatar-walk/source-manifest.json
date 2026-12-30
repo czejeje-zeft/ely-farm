@@ -28,8 +28,8 @@
     "bytes": 1066
   },
   "reproduction/README.md": {
-    "sha256": "0d2e896fd93e6d70e6bd9b0a79b75e6a85b8d9e91be2a8daeb9a8c8ec7a516d5",
-    "bytes": 2769
+    "bytes": 3096,
+    "sha256": "e5b0475a98d86ac2a35a63e384e8a99d6af4255c64f4604d9d46c95121bf28a4"
   },
   "reproduction/export_rocketbox.py": {
     "sha256": "fe98e4fd842bebc89c44f14fd6a6ec619cd796993ba95c1838ca42d3ec1a0f40",
@@ -40,8 +40,8 @@
     "bytes": 6045
   },
   "reproduction/reproduce_assets.py": {
-    "sha256": "6f2529bf0e8cbf8c5b06978c6485dd59a4432ee7dbeb133f9330d8c921c9a059",
-    "bytes": 4825
+    "bytes": 5577,
+    "sha256": "7f4abdafa074e4965cc9ac9149e36a949b1499ca3de03166b523f3a8c73521fd"
   },
   "reproduction/source-receipt.json": {
     "sha256": "7ec59ff8823aff6bccf0ca3fdfeb6dc8acaf58de24fbe6637d78b61437e9af4c",
