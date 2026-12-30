@@ -1,0 +1,14 @@
+{
+  "architecture_material_s27.gd": {
+    "sha256": "eedd23ece8690b467d35b8455b266e5b6418a3e7629fc322101be1722996cc7e",
+    "bytes": 9987
+  },
+  "qa_architecture_s27.gd": {
+    "sha256": "6f94505422f2d9e31ae9d97081d8add1bb8c7f7d70ec9dc4f7ea09a6b3cf75ca",
+    "bytes": 12980
+  },
+  "qa_architecture_s27.tscn": {
+    "sha256": "1c17e68962627a04a022c8318d460b2f8d7d9e98c08c80e307223a8bcf9e6016",
+    "bytes": 181
+  }
+}
