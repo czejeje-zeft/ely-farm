@@ -17,10 +17,20 @@ var candidate_mats:Array[ShaderMaterial]=[]
 var rows:Array=[]
 var installed:bool=false
 var active:bool=false
+func fail(tag:String,details:Variant)->Dictionary:
+ print("W145_BIND_REJECT_DETAIL ",tag," ",str(details))
+ return {}
+func no_planar_default(shader:Shader,values:Dictionary)->bool:
+ # Godot4.8 getter returns null on an unset uniform, even with shader default false.
+ # Exact source shader hash AND explicit false declaration and no planar resource
+ # are required. Do not alter the unset value or enable any reflection viewport.
+ if shader.code.find("uniform bool has_planar=false;")<0 or not values.has("has_planar") or not values.has("planar"):return false
+ var stored:Variant=values["has_planar"]
+ return (stored==null or (stored is bool and stored==false)) and values["planar"]==null
 func tex_receipt(t:Texture2D)->Dictionary:
  var p:String=t.resource_path
  var im:Image=t.get_image()
- if not im or im.is_empty():return {}
+ if not im or im.is_empty():return fail("texture-readback",t.resource_path)
  var bytes:PackedByteArray=im.get_data()
  var h:=HashingContext.new();h.start(HashingContext.HASH_SHA256);h.update(bytes)
  return {"path":p,"size":[im.get_width(),im.get_height()],"format":im.get_format(),"mips":im.get_mipmap_count(),"image_data_sha256":h.finish().hex_encode(),"bytes":bytes.size(),"raw_source_sha256":FileAccess.get_sha256(p) if p.begins_with("res://") and FileAccess.file_exists(p) else ""}
@@ -37,53 +47,53 @@ func rect_ok(n:MeshInstance3D,r:Array,pond:bool,index:int)->bool:
  var center:Vector3=Vector3(x+w*.5-200.,-.18 if pond else -.42,z+d*.5-125.)
  return (n.mesh as PlaneMesh).size.distance_to(size)<.0001 and n.global_position.distance_to(center)<.0001 and n.global_basis.is_equal_approx(Basis.IDENTITY)
 func bank_rect(n:MeshInstance3D,r:Array,physical:bool)->Dictionary:
- if not n or not n.mesh or n.layers!=(1<<18):return {}
+ if not n or not n.mesh or n.layers!=(1<<18):return fail("bank-owner-layer",[str(n),n.layers if n else -1,r])
  var box:AABB=n.global_transform*n.get_aabb()
  var planar_pos:=Vector2(box.position.x+200.,box.position.z+125.)
  var planar_size:=Vector2(box.size.x,box.size.z)
- if planar_pos.distance_to(Vector2(r[0],r[1]))>.0002 or planar_size.distance_to(Vector2(r[2],r[3]))>.0002:return {}
+ if planar_pos.distance_to(Vector2(r[0],r[1]))>.0002 or planar_size.distance_to(Vector2(r[2],r[3]))>.0002:return fail("bank-bounds",[r,str(planar_pos),str(planar_size)])
  var bodies:int=0
  for c in n.find_children("*","CollisionShape3D",true,false):
   if not (c as CollisionShape3D).disabled:bodies+=1
- if bodies!=(1 if physical else 0):return {}
+ if bodies!=(1 if physical else 0):return fail("bank-collision-count",[r,bodies,physical])
  return {"path":str(n.get_path()),"mesh_id":n.mesh.get_instance_id(),"plan_bounds":[planar_pos.x,planar_pos.y,planar_size.x,planar_size.y],"collision_shapes":bodies}
 func bind(g:Node,director:Node)->Dictionary:
- if installed or not is_instance_valid(g) or not is_instance_valid(director):return {}
+ if installed or not is_instance_valid(g) or not is_instance_valid(director):return fail("binder-state",[installed,str(g),str(director)])
  geometry=g
  sky=director.get("sky_shader") as ShaderMaterial
- if not sky or sky.shader.code.sha256_text()!=SKY_SHA:return {}
+ if not sky or sky.shader.code.sha256_text()!=SKY_SHA:return fail("sky-shader",[str(sky),sky.shader.code.sha256_text() if sky else "",SKY_SHA])
  var hydro:Node=g.get("hydrography")
- if not is_instance_valid(hydro) or hydro.get("reflection_on")!=false or hydro.get("bank_colliders")!=5 or hydro.get("surface_count")!=6:return {}
+ if not is_instance_valid(hydro) or hydro.get("reflection_on")!=false or hydro.get("bank_colliders")!=5 or hydro.get("surface_count")!=6:return fail("hydrography",[str(hydro),hydro.get("reflection_on") if hydro else null,hydro.get("bank_colliders") if hydro else null,hydro.get("surface_count") if hydro else null])
  var hm:Variant=hydro.get("water_materials")
  var ponds:Variant=g.get("pond_meshes")
- if not hm is Array or hm.size()!=6 or not ponds is Array or ponds.size()!=2:return {}
+ if not hm is Array or hm.size()!=6 or not ponds is Array or ponds.size()!=2:return fail("water-owner-count",[str(hm),str(ponds)])
  var banks:Array=[]
  var hydro_banks:Array[MeshInstance3D]=[]
  for child in hydro.get_children():
   if child is MeshInstance3D:hydro_banks.append(child)
- if hydro_banks.size()!=6:return {}
+ if hydro_banks.size()!=6:return fail("hydro-bank-count",hydro_banks.size())
  for i in range(6):
   var row:Dictionary=bank_rect(hydro_banks[i],DITCH[i],i<5)
-  if row.is_empty():return {}
+  if row.is_empty():return fail("bank-row",i)
   banks.append(row)
  var pond_banks:Variant=g.get("pond_banks")
- if not pond_banks is Array or pond_banks.size()!=2:return {}
+ if not pond_banks is Array or pond_banks.size()!=2:return fail("pond-bank-count",str(pond_banks))
  for i in range(2):
   var row:Dictionary=bank_rect(pond_banks[i],PONDS[i],true)
-  if row.is_empty():return {}
+  if row.is_empty():return fail("bank-row",i)
   banks.append(row)
  var skydata:Dictionary={}
  for key in TEX:
   var t:Texture2D=sky.get_shader_parameter(key) as Texture2D
-  if not t or t.resource_path!=TEX[key]:return {}
+  if not t or t.resource_path!=TEX[key]:return fail("sky-donor-path",[key,t.resource_path if t else "",TEX[key]])
   var receipt:Dictionary=tex_receipt(t)
-  if receipt.is_empty() or receipt.raw_source_sha256!=TEX_RAW[key] or receipt.size!=[2048,1024]:return {}
+  if receipt.is_empty() or receipt.raw_source_sha256!=TEX_RAW[key] or receipt.size!=[2048,1024]:return fail("sky-donor-readback",[key,receipt,TEX_RAW[key]])
   skydata[key]=receipt
  var wave:Texture2D=hydro.get("wave_texture") as Texture2D
  var flow:Texture2D=hydro.get("flow_texture") as Texture2D
- if not wave or not flow:return {}
+ if not wave or not flow:return fail("wave-flow-owner",[str(wave),str(flow)])
  var wd:Dictionary=tex_receipt(wave);var fd:Dictionary=tex_receipt(flow)
- if wd.is_empty() or fd.is_empty() or wd.size!=[256,256] or fd.size!=[128,128]:return {}
+ if wd.is_empty() or fd.is_empty() or wd.size!=[256,256] or fd.size!=[128,128]:return fail("wave-flow-readback",[wd,fd])
  for i in range(8):
   var pond:bool=i>=6
   var mat:ShaderMaterial
@@ -96,34 +106,39 @@ func bind(g:Node,director:Node)->Dictionary:
    for candidate in g.find_children("*","MeshInstance3D",true,false):
     var mi:MeshInstance3D=candidate as MeshInstance3D
     if mi.material_override==mat:
-     if n:return {}
+     if n:return fail("duplicate-material-owner",[i,str(n.get_path()),str(mi.get_path())])
      n=mi
-  if not mat or not n or nodes.has(n):return {}
+  if not mat or not n or nodes.has(n):return fail("surface-owner",[i,str(mat),str(n),nodes.has(n)])
   var expected:String="pond_a45.gdshader" if pond else ("estate_water_a52.gdshader" if i in [0,2] else "estate_water_trial.gdshader")
-  if mat.shader.resource_path!="res://"+expected or mat.shader.code.sha256_text()!=SHA[expected] or not rect_ok(n,PONDS[i-6] if pond else DITCH[i],pond,i):return {}
+  if mat.shader.resource_path!="res://"+expected or mat.shader.code.sha256_text()!=SHA[expected]:return fail("source-water-shader",[i,expected,mat.shader.resource_path,mat.shader.code.sha256_text()])
+  if not rect_ok(n,PONDS[i-6] if pond else DITCH[i],pond,i):return fail("water-plane-contract",[i,str(n.get_path()),str(n.mesh),str(n.global_transform),n.layers,n.cast_shadow,n.is_visible_in_tree(),str((n.mesh as PlaneMesh).size) if n.mesh is PlaneMesh else "not plane"])
   var original:Dictionary=params(mat)
-  if original.get("waves")!=wave or original.get("flow_map")!=flow or original.get("panorama")!=sky.get_shader_parameter("clear_panorama") or original.get("has_planar")!=false:return {}
+  if original.get("waves")!=wave or original.get("flow_map")!=flow or original.get("panorama")!=sky.get_shader_parameter("clear_panorama"):return fail("source-water-texture-identity",[i,str(original.get("waves")),str(wave),str(original.get("flow_map")),str(flow),str(original.get("panorama")),str(sky.get_shader_parameter("clear_panorama"))])
+  if not no_planar_default(mat.shader,original):return fail("source-water-planar-default",[i,str(original.get("has_planar")),str(original.get("planar"))])
+  print("W145_SOURCE_NO_PLANAR_DEFAULT ",i," stored=",str(original["has_planar"])," declared_false=true planar_resource_absent=true")
   var alternate:ShaderMaterial=mat.duplicate() as ShaderMaterial
   alternate.shader=load("res://"+CAND[expected]) as Shader
-  if not alternate.shader:return {}
+  if not alternate.shader:return fail("candidate-shader-load",[i,CAND[expected]])
   for key in original:
    if original[key]!=null:alternate.set_shader_parameter(key,original[key])
-  if alternate.render_priority!=mat.render_priority:return {}
+  if alternate.render_priority!=mat.render_priority:return fail("candidate-render-priority",[i,alternate.render_priority,mat.render_priority])
   var installed_params:Dictionary=params(alternate)
+  if not no_planar_default(alternate.shader,installed_params):return fail("candidate-water-planar-default",[i,str(installed_params.get("has_planar")),str(installed_params.get("planar"))])
   var preserved:Dictionary={}
   for key in original:
-   if not installed_params.has(key) or installed_params[key]!=original[key]:return {}
+   if not installed_params.has(key) or installed_params[key]!=original[key]:return fail("candidate-source-uniform-parity",[i,key,str(original[key]),str(installed_params.get(key))])
    preserved[key]=str(original[key]) if original[key] is Resource else original[key]
   nodes.append(n);source_mats.append(mat);candidate_mats.append(alternate)
   rows.append({"id":i,"family":expected,"path":str(n.get_path()),"mesh_id":n.mesh.get_instance_id(),"size":str((n.mesh as PlaneMesh).size),"position":str(n.global_position),"plan_rect":PONDS[i-6] if pond else DITCH[i],"surface_layer":n.layers,"shadow_mode":n.cast_shadow,"source_sha256":SHA[expected],"candidate_sha256":alternate.shader.code.sha256_text(),"all_source_uniforms_preserved":true,"source_uniforms":preserved,"priority":mat.render_priority})
  installed=true
- if not sync():installed=false;return {}
+ if not sync():installed=false;return fail("candidate-sky-sync",str(sky))
  return {"source_owner_count":8,"source_bank_bounds":banks,"source_sky_shader_sha256":SKY_SHA,"rows":rows,"shared_wave":wd,"shared_flow":fd,"sky_textures":skydata,"physical_dimensions_preserved":true,"no_new_probe":true,"no_new_planar":true,"sky_only_not_scene_reflection":true,"visual_acceptance":false}
 func sync()->bool:
  if not installed or not is_instance_valid(sky) or sky.shader.code.sha256_text()!=SKY_SHA:return false
  for key in SKY_MAP:
   var value:Variant=sky.get_shader_parameter(SKY_MAP[key])
-  if value==null:return false
+  if value==null:
+   fail("source-sky-unset-uniform",[key,SKY_MAP[key]]);return false
   for material in candidate_mats:material.set_shader_parameter(key,value)
  return true
 func enable(on:bool)->bool:
