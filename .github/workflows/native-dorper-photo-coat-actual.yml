@@ -41,7 +41,7 @@ jobs:
           unzip -q godot.zip
           chmod +x Godot_v4.8-stable_linux.x86_64
           echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
-          printf 'DIAGNOSTIC ONLY: actual FarmLife pen Dorper material A/B; no gameplay/package/Android/release validation\n' | tee "$RUNNER_TEMP/a139-world-source/SCOPE.txt" >> "$GITHUB_STEP_SUMMARY"
+          printf 'DIAGNOSTIC ONLY: actual FarmLife pen Dorper material A/B; no gameplay/package/Android/release validation\n' | tee "$RUNNER_TEMP/dorper-native-pen/SCOPE.txt" >> "$GITHUB_STEP_SUMMARY"
       - name: Verify committed source and materialize full native source assets
         shell: bash
         run: |
