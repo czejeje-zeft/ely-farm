@@ -1,0 +1,38 @@
+{
+  "README.md": {
+    "bytes": 1860,
+    "sha256": "255dca9d043f5f38e2a1d54d299658b037eabc222f4b837b6c985c9a0b42e703"
+  },
+  "native/assets/avatar-r30/R30-receipt.json": {
+    "bytes": 27192,
+    "sha256": "4115b3b894a327acc47e4a164cf3f30b148d8ac88398eca5dc6106624be01cfd"
+  },
+  "native/estate_r30_turn_world_qa.gd": {
+    "bytes": 14943,
+    "sha256": "aeff018694e49f6199057a38dfd7a71fdf541d9b9d5664562fdb6a7243deff58"
+  },
+  "native/estate_r30_turn_world_qa.tscn": {
+    "bytes": 183,
+    "sha256": "7e1b0dfbfcf61c05528c52a1bc39b023c8d842b56441df18da43ccf9f52841a0"
+  },
+  "stage.py": {
+    "bytes": 1963,
+    "sha256": "9868149599ff3f81ec5df74d83f81548ff7e5d156a401da58424f6d05221bc56"
+  },
+  "turn.tres.zlib.b64.part00": {
+    "bytes": 48001,
+    "sha256": "e9ff763488bb494bc357dba1d0029fc97cc916d7d48db703915747356e624870"
+  },
+  "turn.tres.zlib.b64.part01": {
+    "bytes": 48001,
+    "sha256": "0f822f508a91fc2d305179d9781969bdcf38548a17f0fbb24f69d61c4735a45a"
+  },
+  "turn.tres.zlib.b64.part02": {
+    "bytes": 38481,
+    "sha256": "f61fdfd5c9babc345c1711676fc048c2a34e21d58eb1ea5589581ba9aa42d337"
+  },
+  "verify_actual.py": {
+    "bytes": 6120,
+    "sha256": "59bd52d558e7ad1ebccfc07a08cef2caa555b2dda8d46a099c1d02724fa0381f"
+  }
+}
