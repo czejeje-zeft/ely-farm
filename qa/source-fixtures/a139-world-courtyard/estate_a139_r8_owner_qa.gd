@@ -118,21 +118,38 @@ func r8_camera_parent()->Transform3D:return (cam139.get_parent() as Node3D).glob
 func r8_clear(eye:Vector3,target:Vector3)->bool:
  var q:=PhysicsRayQueryParameters3D.create(eye,target);q.exclude=[player.get_rid()];return get_world_3d().direct_space_state.intersect_ray(q).is_empty()
 func r8_projection()->Dictionary:
- # Godot Window canvas_items/expand: camera.unproject_position is logical canvas coordinates,
- # actual framebuffer is scaled uniformly by min(raster/logical). R7 6m raw marker proved the mismatch.
- var w:Window=get_window();var logical:Vector2i=w.content_scale_size;var raster:Vector2i=get_viewport().get_texture().get_size()
- if logical.x<=0 or logical.y<=0 or raster!=Vector2i(1280,700) or w.content_scale_mode!=Window.CONTENT_SCALE_MODE_CANVAS_ITEMS or w.content_scale_aspect!=Window.CONTENT_SCALE_ASPECT_EXPAND:return {}
- var scale:float=minf(float(raster.x)/logical.x,float(raster.y)/logical.y)
- return {"logical":[logical.x,logical.y],"raster":[raster.x,raster.y],"uniform_scale":scale,"visible_rect":str(get_viewport().get_visible_rect()),"stretch_transform":str(get_viewport().get_stretch_transform()),"final_transform":str(get_viewport().get_final_transform()),"source":"native Window canvas_items expand actual framebuffer mapping"}
+ # ViewportTexture.get_size() is NOT framebuffer size in canvas_items/expand:
+ # Godot 4.8 native fixture returns 1245x681 metadata for a 1280x700 window.
+ # Use actual image raster plus native camera clip projection. Cross-check the
+ # Window's final/stretch transform and actual expanded logical viewport.
+ var w:Window=get_window();var vp:Viewport=get_viewport();var im:Image=vp.get_texture().get_image()
+ var raster:Vector2i=im.get_size() if im and not im.is_empty() else Vector2i.ZERO
+ var nominal:Vector2i=w.content_scale_size;var visible:Rect2=vp.get_visible_rect()
+ var final:Transform2D=vp.get_final_transform();var stretch:Transform2D=vp.get_stretch_transform()
+ var tex_size:Vector2=vp.get_texture().get_size()
+ var receipt:Dictionary={"ok":false,"nominal":[nominal.x,nominal.y],"logical":[visible.size.x,visible.size.y],"raster":[raster.x,raster.y],"viewport_texture_size_metadata":[tex_size.x,tex_size.y],"window_size":[w.size.x,w.size.y],"content_scale_mode":w.content_scale_mode,"content_scale_aspect":w.content_scale_aspect,"visible_rect":str(visible),"stretch_transform":str(stretch),"final_transform":str(final),"native_final_scale":[final.x.x,final.y.y],"source":"actual Image raster + camera clip/NDC and independent native final transform"}
+ if nominal.x<=0 or nominal.y<=0 or raster!=Vector2i(1280,700) or w.size!=raster or w.content_scale_mode!=Window.CONTENT_SCALE_MODE_CANVAS_ITEMS or w.content_scale_aspect!=Window.CONTENT_SCALE_ASPECT_EXPAND:return receipt
+ if visible.position!=Vector2.ZERO or visible.size.x<=0. or visible.size.y<=0. or not final.is_equal_approx(stretch) or final.origin!=Vector2.ZERO or absf(final.x.y)>1e-6 or absf(final.y.x)>1e-6:return receipt
+ var edge:Vector2=final*visible.size
+ if edge.distance_to(Vector2(raster))>.05 or absf(final.x.x-float(raster.x)/visible.size.x)>1e-5 or absf(final.y.y-float(raster.y)/visible.size.y)>1e-5:return receipt
+ receipt["ok"]=true;return receipt
 func r8_polygon(proj:Dictionary)->PackedVector2Array:
- var poly:=PackedVector2Array()
+ var poly:=PackedVector2Array();var ref:=PackedVector2Array();var max_error:float=0.
+ var native:Projection=cam139.get_camera_projection();var inverse:Transform3D=cam139.get_camera_transform().affine_inverse();var final:Transform2D=get_viewport().get_final_transform()
+ var raster:=Vector2(proj.raster[0],proj.raster[1])
  for p in [Vector2(-HALF,-HALF),Vector2(HALF,-HALF),Vector2(HALF,HALF),Vector2(-HALF,HALF)]:
   var w:Vector2=CENTER+p;var q:=Vector3(w.x,.04,w.y)
   if cam139.is_position_behind(q):return PackedVector2Array()
-  var v:Vector2=cam139.unproject_position(q)*float(proj.uniform_scale)
-  if v.x<0. or v.y<0. or v.x>=1280. or v.y>=700.:return PackedVector2Array()
-  poly.append(v)
- return poly
+  var local:Vector3=inverse*q;var clip:Vector4=native*Vector4(local.x,local.y,local.z,1.)
+  if clip.w<=0.:return PackedVector2Array()
+  var v:=Vector2((clip.x/clip.w+1.)*.5,(1.-clip.y/clip.w)*.5)*raster
+  var comparison:Vector2=final*cam139.unproject_position(q)
+  max_error=maxf(max_error,v.distance_to(comparison))
+  if v.x<0. or v.y<0. or v.x>=raster.x or v.y>=raster.y:return PackedVector2Array()
+  poly.append(v);ref.append(comparison)
+ proj["clip_vs_native_final_max_error_px"]=max_error;proj["native_final_polygon"]=[]
+ for point in ref:proj.native_final_polygon.append([point.x,point.y])
+ return poly if max_error<=.05 else PackedVector2Array()
 func r8_marker_stats(poly:PackedVector2Array,im:Image,min_pixels:int)->Dictionary:
  if poly.size()!=4 or not im or im.get_size()!=Vector2i(1280,700):return {"ok":false,"reason":"patch projection invalid"}
  var lo:=poly[0];var hi:=poly[0];var points:Array=[]
@@ -145,8 +162,8 @@ func r8_marker_stats(poly:PackedVector2Array,im:Image,min_pixels:int)->Dictionar
  var f:float=float(marker)/maxi(1,total)
  return {"ok":total>=min_pixels and marker>=min_pixels*.8 and f>=.8,"target_polygon":points,"projected_pixels":total,"owner_marker_pixels":marker,"owner_fraction":f,"minimum_projected_pixels":min_pixels}
 func r8_source_marker(tag:String,min_pixels:int)->Dictionary:
- var projection:=r8_projection();if projection.is_empty():return {"ok":false,"reason":"native exact raster stretch contract missing"}
- var poly:=r8_polygon(projection);if poly.is_empty():return {"ok":false,"reason":"actual target projection out of frame"}
+ var projection:=r8_projection();if not projection.get("ok",false):return {"ok":false,"reason":"native exact raster stretch contract missing","projection":projection}
+ var poly:=r8_polygon(projection);if poly.is_empty():return {"ok":false,"reason":"actual target projection out of frame or native projection disagreement","projection":projection}
  var marker:=StandardMaterial3D.new();marker.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED;marker.albedo_color=Color(1.,0.,1.)
  r8_prior_terrain.hide();r8_prior_terrain.render_layers=1<<31;tile139.material_override=marker;tile139.show();await get_tree().physics_frame
  var shot:=await r8_capture(tag);var img:Image=get_viewport().get_texture().get_image()

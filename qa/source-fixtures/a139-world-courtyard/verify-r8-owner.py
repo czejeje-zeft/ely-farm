@@ -31,9 +31,9 @@ def poly_mask(poly):
  for i in range(4):
   q=a[i];r=a[(i+1)%4];inside^=((q[1]>yy)!=(r[1]>yy))&(xx<(r[0]-q[0])*(yy-q[1])/(r[1]-q[1]+1e-30)+q[0])
  return inside
-def world_mask(camera,owner):
+def world_mask(camera,owner,proj):
  vals=list(map(float,re.findall(r'-?\d+(?:\.\d+)?',camera)));X,Y,Z,O=map(np.array,[vals[:3],vals[3:6],vals[6:9],vals[9:12]])
- yy,xx=np.where(owner);u=((xx+.5)/1280*2-1)*(1280/700)*np.tan(np.deg2rad(36));v=(1-(yy+.5)/700*2)*np.tan(np.deg2rad(36));d=u[:,None]*X+v[:,None]*Y-Z
+ yy,xx=np.where(owner);u=((xx+.5)/1280*2-1)*(proj["logical"][0]/proj["logical"][1])*np.tan(np.deg2rad(36));v=(1-(yy+.5)/700*2)*np.tan(np.deg2rad(36));d=u[:,None]*X+v[:,None]*Y-Z
  with np.errstate(divide='ignore',invalid='ignore'): t=(.04-O[1])/d[:,1];q=O+d*t[:,None]
  good=(t>0)&(q[:,0]>=-88)&(q[:,0]<-76)&(q[:,2]>=-76)&(q[:,2]<-72)
  gx=(q[good,0]+88)/.0625-.5;gz=(q[good,2]+76)/.0625-.5;i=np.floor(gx).astype(int);j=np.floor(gz).astype(int);fx=gx-i;fz=gz-j
@@ -75,7 +75,10 @@ def metrics(a,b,roi):
 rows={};assert [v['distance_m'] for v in r['views']]==[2,6]
 for v in r['views']:
  distance=int(v['distance_m']);s0=v['source_owner'];proj=s0['projection'];assert s0['ok'] and s0['owner_fraction']>=.8 and s0['projected_pixels']>=(10000 if distance==2 else 1000)
- assert proj['raster']==[1280,700] and abs(proj['uniform_scale']-min(1280/proj['logical'][0],700/proj['logical'][1]))<1e-8
+ assert proj['ok'] and proj['raster']==proj['window_size']==[1280,700] and proj['nominal']==[1280,720] and proj['content_scale_mode']==1 and proj['content_scale_aspect']==4
+ logical=np.asarray(proj['logical'],float);raster=np.asarray(proj['raster'],float);scale=np.asarray(proj['native_final_scale'],float)
+ assert np.max(abs(scale-raster/logical))<1e-5 and np.max(abs(scale*logical-raster))<.05
+ assert proj['clip_vs_native_final_max_error_px']<=.05 and np.max(np.linalg.norm(np.asarray(s0['target_polygon'])-np.asarray(proj['native_final_polygon']),axis=1))<=.05
  src=image(s0['shot']);own=marker(src);po=poly_mask(s0['target_polygon']);assert int(po.sum())>=(10000 if distance==2 else 1000) and (own&po).sum()/po.sum()>=.8
  states=v['states'];assert [x['variant'] for x in states]==[0,1,2,3,4] and len({x['shot']['camera'] for x in states+[{'shot':s0['shot']} ]})==1 and len({x['shot']['clock'] for x in states+[{'shot':s0['shot']}]})==1
  for i,q in enumerate(states):
@@ -87,7 +90,7 @@ for v in r['views']:
    assert ss['native_main_code_sha256']==sha(p/('r8-generated-patched%d.gdshader'%int(i>=2)))
    assert ss['native_buffer_code_sha256']==(sha(p/'r8-generated-patched-buffer.gdshader') if i>=2 else 'none')
    if i>=2:assert q['buffer']['ok'] and q['buffer']['nonzero_encoded_y_pixels']>0 and q['buffer']['valid_buffer_pixels']>100
- base,uv,tess,relief,debug=[image(q['shot']) for q in states];mw,grass_mask,grass_core=world_mask(s0['shot']['camera'],own);active=own&(mw>.08);zero=erode(own)&~dilate(mw>0);protected_grass=zero&erode(grass_mask)
+ base,uv,tess,relief,debug=[image(q['shot']) for q in states];mw,grass_mask,grass_core=world_mask(s0['shot']['camera'],own,proj);active=own&(mw>.08);zero=erode(own)&~dilate(mw>0);protected_grass=zero&erode(grass_mask)
  assert active.sum()>100 and zero.sum()>100
  assert not np.any((mw>0)&erode(grass_core,3)), 'nonzero projected soil mask in protected grass interior'
  # The diagnostic is native interpolated APPLIED displacement varying, blue at zero.

@@ -12,8 +12,8 @@
     "sha256": "5d3ebb1ede7e1efc5e7151424e396bfc751e12d9643fe39423b0c280ffc0f7e1"
   },
   "estate_a139_r8_owner_qa.gd": {
-    "bytes": 20525,
-    "sha256": "ada107642108e8eca0f03786d69301ae677159a753ab45ddd1d0bf844a15b8b9"
+    "bytes": 22369,
+    "sha256": "20b3599bd0ad946b30c3e9b9e4cbef674b6336e1e27219cbd18761b5004475d6"
   },
   "estate_a139_r8_owner_qa.tscn": {
     "bytes": 184,
@@ -24,7 +24,7 @@
     "sha256": "4e2dd0affa66f8905eeee5b32b8d545394126c7fa58bdb43d98c12e0ac6e28c5"
   },
   "verify-r8-owner.py": {
-    "bytes": 13286,
-    "sha256": "ca56cf2d30aa710546dbd8b803a7f95d8cbdfb940fa011bedbd33d37a6300187"
+    "bytes": 13767,
+    "sha256": "1e0f7155bb9da533432c5983670c2eb22b4a89c9176d6c711243446db22ebf2e"
   }
 }
