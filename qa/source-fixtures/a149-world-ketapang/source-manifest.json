@@ -1,0 +1,50 @@
+{
+  "SOURCES.md": {
+    "bytes": 3481,
+    "sha256": "39c9bcc061ca843072fce66185c6578a2ba51b2d8a75e4bfacc300db671fc708"
+  },
+  "stage_a149.py": {
+    "bytes": 2065,
+    "sha256": "0bbc244e7a2183843abe743396e9447a5900cede2bb81a62ca7a1f41d46b3caf"
+  },
+  "exact_R5_source_asset_receipt.json": {
+    "bytes": 1752,
+    "sha256": "71fb9489cfa155385a9b52636ec7ed5b48ceebcc915b8c573d63537d1c19a2eb"
+  },
+  "verify_night.py": {
+    "bytes": 3606,
+    "sha256": "ba60ea3c462d325442ce14deda06cb3b379dd707432da7cfa7dd81cbaaf3852b"
+  },
+  "geometry-receipt.json": {
+    "bytes": 923,
+    "sha256": "1a639a73f2bb77c9ae0645e89c012dd89fa56c3e4b0bd120796d471668eb8af6"
+  },
+  "verify_prior_r5.py": {
+    "bytes": 6259,
+    "sha256": "4a57f3a6ed6e1c3619ba5339cc832ec57659fc3b1ec7b5b57e43ffeed3b80237"
+  },
+  "score_native.py": {
+    "bytes": 2673,
+    "sha256": "c7aadb74c1cbedb969da1384b16372fb91baec397f3a647450bb54ce3e9b8bf3"
+  },
+  "tune_a149.py": {
+    "bytes": 1484,
+    "sha256": "5c5c0ddcef1809b5b71f141697d657d676264aebbc27aa9fccbe3a7e22c7d366"
+  },
+  "native/sky_a134_ab_probe.gd": {
+    "bytes": 1819,
+    "sha256": "2a259c30b3920ff73516393ec5dfccbd9a60e42e1176da9c48182019890cc037"
+  },
+  "native/estate_a139_a149_tree_qa.tscn": {
+    "bytes": 185,
+    "sha256": "77f3a1bdeb06dc5eba9fe6243eabb6cd4222ae2a7e204e663544473e6a86ab35"
+  },
+  "native/estate_a139_a149_tree_qa.gd": {
+    "bytes": 24644,
+    "sha256": "beab8169aaa4ed0595310ef71472057b22dbd073b2ce724715973c1f101bb486"
+  },
+  "A149-Ketapang-near.glb": {
+    "bytes": 14107104,
+    "sha256": "c4ba20825ff57e2af36fc7cbbdef29bc12b333fd16e73dd5f34982efe726b09f"
+  }
+}

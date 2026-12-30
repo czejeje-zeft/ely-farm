@@ -1,0 +1,55 @@
+{
+  "species": "Terminalia catappa / ketapang",
+  "kind": "botanically guided reconstruction; not scan; CC0 photographed island_tree_02 leaf surface surrogate remapped to modeled ketapang profile; bark CC0 surrogate only",
+  "height": 5.5,
+  "bounds": [
+    [
+      -2.694157600402832,
+      2.5360300540924072
+    ],
+    [
+      -2.4981229305267334,
+      1.949248194694519
+    ],
+    [
+      -0.10405707359313965,
+      5.5
+    ]
+  ],
+  "leaf_count": 3291,
+  "leaf_length_m": [
+    0.14906211451347043,
+    0.2548123103768926
+  ],
+  "leaf_width_m": [
+    0.07928760866203459,
+    0.16734696967996832
+  ],
+  "woody_tris": 27318,
+  "leaf_tris": 65820,
+  "total_tris": 93138,
+  "primary": 18,
+  "twig_rosettes": 328,
+  "tier_parameters": [
+    [
+      1.68,
+      1.82,
+      5
+    ],
+    [
+      2.76,
+      2.11,
+      5
+    ],
+    [
+      3.91,
+      1.72,
+      4
+    ],
+    [
+      4.83,
+      0.94,
+      4
+    ]
+  ]
+}
