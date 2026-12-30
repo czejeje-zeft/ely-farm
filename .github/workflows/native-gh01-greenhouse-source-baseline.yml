@@ -1,4 +1,4 @@
-name: GH01 exact A33 small greenhouse source baseline (two native original views)
+name: GH02 exact A33 roof film source A/B (four native views)
 on:
   push:
     branches: [syn-gh01-exact-a33-source-baseline]
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-          fetch-depth: 3
+          fetch-depth: 4
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /.github/workflows/native-gh01-greenhouse-source-baseline.yml
@@ -40,13 +40,18 @@ jobs:
         run: |
           set -euo pipefail
           out="$RUNNER_TEMP/gh01-proof"; mkdir -p "$out"
-          printf 'SOURCE ONLY: exact one A33 greenhouse bay, no whole world, baseline original captures, neutral source fixture light, not visual acceptance\n' > "$out/SCOPE.txt"
-          test "$(git rev-parse HEAD^)" = fd7ed64ce6a8a11d5996cdc15c3d1299081e12e1
-          test "$(git rev-parse HEAD^^)" = 2dec8ab1d2245c1d79e648ec31b449958afd55cb
-          test "$(git diff --name-status HEAD^ HEAD)" = "$(printf 'M\t.github/workflows/native-gh01-greenhouse-source-baseline.yml')"
-          test "$(git diff --name-only HEAD^^ HEAD | wc -l)" = 8
-          test "$(git diff --diff-filter=A --name-only HEAD^^ HEAD | wc -l)" = 8
-          git diff --name-only HEAD^^ HEAD | grep -Ev '^(qa/source-fixtures/gh01-greenhouse/|\.github/workflows/native-gh01-greenhouse-source-baseline\.yml$)' > "$out/unexpected-paths.txt" || true
+          printf 'SOURCE ONLY: exact one A33 greenhouse bay, no whole world, matched original and roof-only candidate, neutral fixture light, not visual acceptance\n' > "$out/SCOPE.txt"
+          test "$(git rev-parse HEAD^)" = 754ce7a08a1d21abda122610b11084f9df8a2fe5
+          test "$(git rev-parse HEAD^^)" = fd7ed64ce6a8a11d5996cdc15c3d1299081e12e1
+          test "$(git rev-parse HEAD^^^)" = 2dec8ab1d2245c1d79e648ec31b449958afd55cb
+          test "$(git diff --name-only HEAD^ HEAD | wc -l)" = 5
+          test "$(git diff --diff-filter=M --name-only HEAD^ HEAD)" = ".github/workflows/native-gh01-greenhouse-source-baseline.yml"
+          test "$(git diff --diff-filter=A --name-only HEAD^ HEAD | wc -l)" = 4
+          git diff --name-only HEAD^ HEAD | grep -Ev '^(qa/source-fixtures/gh01-greenhouse/(native/gh02_(candidate\.gd|candidate\.tscn|film\.gdshader)|verify_gh02\.py)|\.github/workflows/native-gh01-greenhouse-source-baseline\.yml)$' > "$out/gh02-unexpected.txt" || true
+          test ! -s "$out/gh02-unexpected.txt"
+          test "$(git diff --name-only HEAD^^^ HEAD | wc -l)" = 12
+          test "$(git diff --diff-filter=A --name-only HEAD^^^ HEAD | wc -l)" = 12
+          git diff --name-only HEAD^^^ HEAD | grep -Ev '^(qa/source-fixtures/gh01-greenhouse/|\.github/workflows/native-gh01-greenhouse-source-baseline\.yml$)' > "$out/unexpected-paths.txt" || true
           test ! -s "$out/unexpected-paths.txt"
           python qa/source-fixtures/gh01-greenhouse/stage.py "$GITHUB_WORKSPACE" "$RUNNER_TEMP/gh01-native" "$out"
       - name: Exact Godot 4.8 and bounded native Compatibility software renderer
@@ -63,7 +68,7 @@ jobs:
           echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
           command -v xvfb-run || (sudo apt-get update -qq && sudo apt-get install -y -qq xvfb xauth libgl1-mesa-dri)
           python -m pip install Pillow
-      - name: Import only exact selected source files, native render two views
+      - name: Import only exact selected source files, native render matched four views
         shell: bash
         env:
           LIBGL_ALWAYS_SOFTWARE: "1"
@@ -134,14 +139,14 @@ jobs:
           print('GH01_IMPORT_SCOPE_EXACT_DIRECT_14_EMBEDDED_9_UNCHANGED')
           PY
           export ELY_GH01_OUT="$out"
-          timeout 330 xvfb-run -a --server-args="-screen 0 1280x720x24" "$godot" --path "$stage" --rendering-method gl_compatibility --rendering-driver opengl3 --resolution 1280x720 -- --gh01-exact-source-baseline 2>&1 | tee "$out/native.log"
+          timeout 420 xvfb-run -a --server-args="-screen 0 1280x720x24" "$godot" --path "$stage" --rendering-method gl_compatibility --rendering-driver opengl3 --resolution 1280x720 --audio-driver Dummy res://gh02_candidate.tscn -- --gh02-exact-source-roof-ab 2>&1 | tee "$out/native.log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|GH01_NATIVE_REJECTED' "$out/native.log"; then exit 1; fi
-          grep -Fx 'GH01_EXACT_A33_SOURCE_NATIVE_BASELINE_TWO_VIEWS_REVIEW_REQUIRED' "$out/native.log"
-          python qa/source-fixtures/gh01-greenhouse/verify.py "$out"
+          grep -Fx 'GH02_EXACT_ROOF_SOURCE_AB_REVIEW_REQUIRED' "$out/native.log"
+          python qa/source-fixtures/gh01-greenhouse/verify_gh02.py "$out"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ElyFarm-GH01-Exact-A33-Small-Native-Source-Baseline
+          name: ElyFarm-GH02-Exact-A33-Roof-Source-AB
           path: ${{ runner.temp }}/gh01-proof/
           if-no-files-found: error
           retention-days: 7
