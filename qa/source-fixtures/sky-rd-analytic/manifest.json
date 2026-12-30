@@ -1,0 +1,31 @@
+{
+  "base": "21a60a7e5dcbe31f3d30dd4e5a56313a07fe419e",
+  "prior_actual_sky_transfer_run": 52724610565,
+  "scope": "isolated A121R2 analytic background-only transfer, no production edits",
+  "files": {
+    "README.md": {
+      "sha256": "2082383548638218e31d7b95664e8ec81d1a8594c6bacda1e8730303c8958502",
+      "bytes": 4067
+    },
+    "native/sky_probe_r2.gdshader": {
+      "sha256": "65262daf247e7122ef6cf69845c68c2aa5fe2da0228601a32397641403649dc0",
+      "bytes": 736
+    },
+    "native/sky_rd_analytic.gdshaderinc": {
+      "sha256": "e9ea9f3a9297c7a0f606a54b7c58bf0b82c1e0cae0c1062e5c60a9467e63f9f6",
+      "bytes": 2834
+    },
+    "native/sky_transfer_r2.gd": {
+      "sha256": "5cc74e163a04160df06bf156e61801fe1522503101ab5cabe44e9692d7c7c019",
+      "bytes": 13280
+    },
+    "native/sky_transfer_r2.tscn": {
+      "sha256": "239f398f907d084fc8394b353eca7e3335434d74605c4730710be0138b8a6687",
+      "bytes": 180
+    },
+    "verify.py": {
+      "sha256": "26b00535cf72e97f49c786d7a9632ca5fd768d74b4c0510b85ab71ce2722d236",
+      "bytes": 9343
+    }
+  }
+}
