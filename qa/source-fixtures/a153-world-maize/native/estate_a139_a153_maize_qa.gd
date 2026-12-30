@@ -124,7 +124,7 @@ func exact_focus()->bool:
  field=(geometry as EstateGeometryA47).source_crops
  if not is_instance_valid(field) or not field.rendered or field.name!="ActualMaizeForageAndYoungPumpkinFields" or not field.batches.has("corn-row-0"):return false
  near_mm=field.batches["corn-row-0"][0]
- if not near_mm.mesh is ArrayMesh or near_mm.mesh.surface_get_count()!=1 or near_mm.mesh.surface_get_array_index_len(0)/3!=13936:return false
+ if not near_mm.mesh is ArrayMesh or near_mm.mesh.get_surface_count()!=1 or near_mm.mesh.surface_get_array_index_len(0)/3!=13936:return false
  source_mat=near_mm.mesh.surface_get_material(0) as ShaderMaterial
  if not source_mat or source_mat.shader.resource_path!="res://crop_a44_leaf.gdshader":return false
  var best:float=1e20
