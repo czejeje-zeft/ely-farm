@@ -1,0 +1,21 @@
+{
+  "base": "2dec8ab1d2245c1d79e648ec31b449958afd55cb",
+  "files": {
+    "README.md": {
+      "bytes": 1740,
+      "sha256": "44bf4553bd2612b0f55488b0c656d57e06a9a6e931e7a62662dc471390769acb"
+    },
+    "native/livestock_renderer_qa.gd": {
+      "bytes": 20674,
+      "sha256": "6c07fc6d292839aef19203fba926572f48018bb67d59646517c47914d7146033"
+    },
+    "native/livestock_renderer_qa.tscn": {
+      "bytes": 196,
+      "sha256": "cac185df5c66cf43503fd09b99f435dab54229c3412b54b0f80616baf4936727"
+    },
+    "verify.py": {
+      "bytes": 3733,
+      "sha256": "43dbcfacc1c49cadf7cb98fd211d92f269cc8bcde12e87fc67439d6a51983628"
+    }
+  }
+}
