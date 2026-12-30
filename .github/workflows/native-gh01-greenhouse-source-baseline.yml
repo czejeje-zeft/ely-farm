@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-          fetch-depth: 2
+          fetch-depth: 3
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /.github/workflows/native-gh01-greenhouse-source-baseline.yml
@@ -41,10 +41,12 @@ jobs:
           set -euo pipefail
           out="$RUNNER_TEMP/gh01-proof"; mkdir -p "$out"
           printf 'SOURCE ONLY: exact one A33 greenhouse bay, no whole world, baseline original captures, neutral source fixture light, not visual acceptance\n' > "$out/SCOPE.txt"
-          test "$(git rev-parse HEAD^)" = 2dec8ab1d2245c1d79e648ec31b449958afd55cb
-          test "$(git diff --name-only HEAD^ HEAD | wc -l)" = 8
-          test "$(git diff --diff-filter=A --name-only HEAD^ HEAD | wc -l)" = 8
-          git diff --name-only HEAD^ HEAD | grep -Ev '^(qa/source-fixtures/gh01-greenhouse/|\.github/workflows/native-gh01-greenhouse-source-baseline\.yml$)' > "$out/unexpected-paths.txt" || true
+          test "$(git rev-parse HEAD^)" = fd7ed64ce6a8a11d5996cdc15c3d1299081e12e1
+          test "$(git rev-parse HEAD^^)" = 2dec8ab1d2245c1d79e648ec31b449958afd55cb
+          test "$(git diff --name-status HEAD^ HEAD)" = "$(printf 'M\t.github/workflows/native-gh01-greenhouse-source-baseline.yml')"
+          test "$(git diff --name-only HEAD^^ HEAD | wc -l)" = 8
+          test "$(git diff --diff-filter=A --name-only HEAD^^ HEAD | wc -l)" = 8
+          git diff --name-only HEAD^^ HEAD | grep -Ev '^(qa/source-fixtures/gh01-greenhouse/|\.github/workflows/native-gh01-greenhouse-source-baseline\.yml$)' > "$out/unexpected-paths.txt" || true
           test ! -s "$out/unexpected-paths.txt"
           python qa/source-fixtures/gh01-greenhouse/stage.py "$GITHUB_WORKSPACE" "$RUNNER_TEMP/gh01-native" "$out"
       - name: Exact Godot 4.8 and bounded native Compatibility software renderer
@@ -74,19 +76,63 @@ jobs:
           mkdir -p "$XDG_DATA_HOME" "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME"
           timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$out/import-source.log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' "$out/import-source.log"; then exit 1; fi
-          python - "$stage" <<'PY'
+          python - "$stage" "$out" <<'PY'
           from pathlib import Path
-          import sys
-          root=Path(sys.argv[1])/'assets/generated'
-          rows=list(root.rglob('*.jpg.import'))
-          assert len(rows)==14,len(rows)
-          for imp in rows:
-              t=imp.read_text().replace('mipmaps/generate=false','mipmaps/generate=true')
-              if 'normal' in imp.name or 'nor_gl' in imp.name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
+          import hashlib,json,sys
+          stage,out=map(Path,sys.argv[1:])
+          receipt=json.loads((out/'stage-receipt.json').read_text())
+          sources=[r for r in receipt['rows'] if r['dest'].endswith('.jpg')]
+          assert len(sources)==14 and len({r['dest'] for r in sources})==14,sources
+          sha=lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+          direct={stage/(r['dest']+'.import') for r in sources}
+          assert all(p.is_file() for p in direct),sorted(map(str,direct))
+          assert all(sha(stage/r['dest'])==r['sha256'] for r in sources),sources
+          # Enumerate all generated sidecars only for exact scope receipt, never for edits.
+          found=set((stage/'assets/generated').rglob('*.jpg.import'))
+          embedded=sorted(found-direct)
+          assert direct<=found and len(embedded)==9,sorted(str(p.relative_to(stage)) for p in embedded)
+          crop_dir=stage/'assets/generated/crop-a16'
+          assert all(p.parent==crop_dir and p.with_suffix('').is_file() for p in embedded),embedded
+          def stamp(p):
+              image=p.with_suffix('')
+              return {'sidecar':str(p.relative_to(stage)),'sidecar_sha256':sha(p),'image':str(image.relative_to(stage)),'image_sha256':sha(image)}
+          before=[stamp(p) for p in embedded]
+          (out/'embedded-imports-before.json').write_text(json.dumps(before,indent=2))
+          edited=[]
+          for imp in sorted(direct):
+              t=imp.read_text()
+              assert 'mipmaps/generate=' in t,imp
+              t=t.replace('mipmaps/generate=false','mipmaps/generate=true')
+              if 'normal' in imp.name or 'nor_gl' in imp.name:
+                  assert 'compress/normal_map=' in t,imp
+                  t=t.replace('compress/normal_map=0','compress/normal_map=1')
               imp.write_text(t)
+              assert 'mipmaps/generate=true' in t,imp
+              if 'normal' in imp.name or 'nor_gl' in imp.name:assert 'compress/normal_map=1' in t,imp
+              edited.append(stamp(imp))
+          assert [stamp(p) for p in embedded]==before
+          (out/'direct-imports-edited.json').write_text(json.dumps(edited,indent=2))
           PY
           timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$out/import-mips.log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' "$out/import-mips.log"; then exit 1; fi
+          python - "$stage" "$out" <<'PY'
+          from pathlib import Path
+          import hashlib,json,sys
+          stage,out=map(Path,sys.argv[1:])
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          before=json.loads((out/'embedded-imports-before.json').read_text())
+          edited=json.loads((out/'direct-imports-edited.json').read_text())
+          expected={stage/r['sidecar'] for r in before+edited}
+          assert set((stage/'assets/generated').rglob('*.jpg.import'))==expected
+          after=[{'sidecar':r['sidecar'],'sidecar_sha256':sha(stage/r['sidecar']),'image':r['image'],'image_sha256':sha(stage/r['image'])} for r in before]
+          (out/'embedded-imports-after.json').write_text(json.dumps(after,indent=2))
+          assert len(before)==9 and after==before,'Embedded crop source or sidecar drift'
+          for r in edited:
+              imp=stage/r['sidecar']; t=imp.read_text()
+              assert sha(stage/r['image'])==r['image_sha256'] and 'mipmaps/generate=true' in t,imp
+              if 'normal' in imp.name or 'nor_gl' in imp.name:assert 'compress/normal_map=1' in t,imp
+          print('GH01_IMPORT_SCOPE_EXACT_DIRECT_14_EMBEDDED_9_UNCHANGED')
+          PY
           export ELY_GH01_OUT="$out"
           timeout 330 xvfb-run -a --server-args="-screen 0 1280x720x24" "$godot" --path "$stage" --rendering-method gl_compatibility --rendering-driver opengl3 --resolution 1280x720 -- --gh01-exact-source-baseline 2>&1 | tee "$out/native.log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|GH01_NATIVE_REJECTED' "$out/native.log"; then exit 1; fi
