@@ -1,0 +1,14 @@
+{
+  "source_commit":"dea5554de972cdc05bea5f297d20c6febb5949ff",
+  "source_run":52677216224,
+  "source_receipt_sha256":"f3e6a25fb6fc76feb56a4e90b8e0e988cd7de5cfa8cad52c5b054bf8be6e587d",
+  "height_sha256":"bc455f4a3eb55bf649c6550c658fad25d4c6bcf52ed564753a371637aff7cb24",
+  "control_sha256":"fb5b8bcaa44baa2c59116d589eb8760d0606d0c3bc280662d03052ccd47091b9",
+  "color_sha256":"2bbdb573c692b587070f592ab0a73c3fa68fb95e9aeefbd24474643640a5a0de",
+  "contact_receipt_sha256":"20bc4f9ef1779623871c4cb7d8bc81668e364e826ac2fb9af72cd0c68ef16e63",
+  "candidate_control_sha256":"72cd4820dd7a708bd72ca1403a21bc5ed9eb0631515f21bf266a1f5baa15970f",
+  "r9_fixture_run":52700060731,
+  "r9_actual_artifact_sha256":"2bf099bf20e0ec5bd1162c4d138aa7c970933be37f2add4c84839d4c2eb0e82a",
+  "r9_offline_verified_proof_sha256":"827fe4c98e31687036f8cef4488f5e4ad8b0fe1d2e1f0e447bd1e68590ee0877",
+  "scope":"R5 SW seam only; R9 physical scan UV fixture only, no photo/whole-world acceptance."
+}

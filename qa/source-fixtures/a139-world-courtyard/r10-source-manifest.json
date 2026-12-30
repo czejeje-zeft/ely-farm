@@ -1,0 +1,22 @@
+{
+  "a139_r10_native_uv_controller.gd": {
+    "bytes": 12447,
+    "sha256": "c7b064aaf2089bad09a4d60de88afd1c50e5a600560265f7de171770c2ad8741"
+  },
+  "estate_a139_r10_native_uv_qa.gd": {
+    "bytes": 22795,
+    "sha256": "f63a58db453f4643935dfd2c8621ade23a4215df2bda807c4dfa5b3637d43348"
+  },
+  "estate_a139_r10_native_uv_qa.tscn": {
+    "bytes": 187,
+    "sha256": "ecdbe3b82a3b1ea80ad6650728c1c6495768db0bb4738fb1361c766d7a9bf893"
+  },
+  "r10-acceptance.json": {
+    "bytes": 969,
+    "sha256": "ab3e2092adabd75d6b7a41c3c852050b7957f5783c09cbc8775b9d6fb78554e6"
+  },
+  "verify-r10-native-uv.py": {
+    "bytes": 9808,
+    "sha256": "1109505927c5862fd76292c5766c0f84e4d24c940e6c2698475376ca8f222d05"
+  }
+}
