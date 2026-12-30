@@ -1,0 +1,26 @@
+{
+  "verify-r6-relief.py": {
+    "sha256": "db3b5aa4d80b710a305c0275f6e18dd4ac1163a4a07828dbb1bbf1291f16fe5d",
+    "bytes": 7322
+  },
+  "r6-r5-acceptance.json": {
+    "sha256": "b79ae0240c95201f42c4eafc39752bea7ba853fba3428a4040f0186505eceac8",
+    "bytes": 474
+  },
+  "a139_r6_relief_grid.gd": {
+    "sha256": "a3a10649218bf68905f866963d78c540214384cadc6cf9899a3e8fbbba9173fa",
+    "bytes": 8304
+  },
+  "a139_r6_relief_adapter.gd": {
+    "sha256": "dcab300710018c52c908564f11caf31761febf2317479cbdb0be43b1e72bc4a7",
+    "bytes": 6331
+  },
+  "estate_a139_r6_relief_qa.tscn": {
+    "sha256": "8ce032d4f91d15a7525df2661284f1536075a9fd27a939ed572d3e3c8218b59a",
+    "bytes": 185
+  },
+  "estate_a139_r6_relief_qa.gd": {
+    "sha256": "4f77150da2bd7da1f5a332a1186cb6090b4f0d5639507f92f93fd8381712c6c4",
+    "bytes": 14764
+  }
+}
