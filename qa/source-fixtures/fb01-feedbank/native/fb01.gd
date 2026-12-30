@@ -8,7 +8,11 @@ var cam:Camera3D
 var out:String
 var detail:Node3D
 var old_ribs:Array[MultiMeshInstance3D]=[]
-var photo:StandardMaterial3D
+var lod_materials:Array[ShaderMaterial]=[]
+var baked_tiles:Array[Dictionary]=[]
+var detail_mesh:MeshInstance3D
+var selected_lod:Dictionary={}
+const PROFILE_BAKE=preload("res://fb01r2_profile.gd")
 var profile:=PackedFloat32Array()
 var expected:Dictionary
 var shots:Array=[]
@@ -59,45 +63,82 @@ func frames(n:int)->bool:
   if Time.get_ticks_msec()>due:RenderingServer.frame_post_draw.disconnect(cb);return reject("frame timeout")
  RenderingServer.frame_post_draw.disconnect(cb);return true
 func load_profile()->bool:
- var img:=Image.load_from_file(ROOT+"displacement.jpg")
- if img==null or img.is_empty() or img.get_width()!=1024 or img.get_height()!=1024:return reject("exact source displacement 1024")
- var raw:=PackedFloat32Array()
- # Sample scan across U, average many real source rows. Retain measured relative corrugation profile.
- for i in range(128):
-  var x:int=i*8+4;var sum:=0.
-  for y in range(16,1024,32):sum+=img.get_pixel(x,y).r
-  raw.append(sum/32.)
- var lo:float=1.;var hi:float=0.
- for v in raw:lo=minf(lo,v);hi=maxf(hi,v)
- if hi-lo<.45:return reject("source profile contrast")
- for v in raw:profile.append((v-lo)/(hi-lo))
- photo=StandardMaterial3D.new();photo.albedo_texture=load(ROOT+"diffuse.jpg");photo.roughness_texture=load(ROOT+"rough.jpg");photo.metallic_texture=load(ROOT+"metal.jpg")
- if photo.albedo_texture==null or photo.roughness_texture==null or photo.metallic_texture==null:return reject("source PBR texture absent")
- photo.metallic=1.;photo.roughness=1.;photo.cull_mode=BaseMaterial3D.CULL_DISABLED;photo.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
- # Actual silhouette relief used instead of doubling scan's macro normal; no arbitrary repaint.
- return save_json("profile.json",{"scan_span_m":SCALE,"amplitude_assumed_m":DEPTH,"source_image":[1024,1024],"samples":profile,"raw_min":lo,"raw_max":hi,"normal_map_not_double_applied":true})
-func displacement(u:float)->float:
+ profile=PackedFloat32Array(PROFILE_BAKE.SAMPLES)
+ if profile.size()!=128:return reject("exact baked profile count")
+ var context:=HashingContext.new();context.start(HashingContext.HASH_SHA256);context.update(profile.to_byte_array())
+ if context.finish().hex_encode()!=PROFILE_BAKE.FLOAT32_SHA256:return reject("baked profile byte parity")
+ var shader:Shader=preload("res://fb01r2_metal.gdshader")
+ var tex:Array=[]
+ for name in ["diffuse","rough","metal","nor_gl"]:
+  var t:Texture2D=load(ROOT+name+".jpg")
+  if t==null:return reject("exact scan map missing "+name)
+  tex.append(t)
+ for tier in range(3):
+  var m:=ShaderMaterial.new();m.shader=shader
+  m.set_shader_parameter("diffuse_scan",tex[0]);m.set_shader_parameter("rough_scan",tex[1]);m.set_shader_parameter("metal_scan",tex[2]);m.set_shader_parameter("normal_scan",tex[3])
+  m.set_shader_parameter("normal_strength",[0.,.32,.55][tier]);m.set_shader_parameter("rough_floor",[.46,.64,.74][tier]);lod_materials.append(m)
+ return save_json("profile.json",{"scan_span_m":SCALE,"amplitude_assumed_m":DEPTH,"baked_exact_source":true,"source_displacement_sha256":PROFILE_BAKE.SOURCE_SHA256,"original_profile_receipt_sha256":PROFILE_BAKE.PROOF_SHA256,"profile_float32_sha256":PROFILE_BAKE.FLOAT32_SHA256,"samples":profile,"lod_threshold_m":[4.,6.5],"roughness_floors":[.46,.64,.74],"normal_strength":[0.,.32,.55],"normal_map_not_double_applied_near":true})
+func displacement(u:float,tier:int,a:float,b:float)->float:
+ if tier==2:return 0.
  var phase:=fposmod(u/SCALE,1.)*float(profile.size())-.5
- var i:=floori(phase);return DEPTH*lerpf(profile[posmod(i,profile.size())],profile[posmod(i+1,profile.size())],phase-float(i))+.0015*(1.0-smoothstep(0.0,.016,fposmod(u,SCALE)))
-func panel_vertex(st:SurfaceTool,base:Vector3,uvec:Vector3,vvec:Vector3,normal:Vector3,u:float,v:float)->void:
- var slope:float=(displacement(u+.001)-displacement(u-.001))/.002
- st.set_normal((normal-uvec*slope).normalized());st.set_uv(Vector2(u/SCALE,v/SCALE));st.add_vertex(base+uvec*u+vvec*v+normal*(.002+displacement(u)))
-func sheet(name:String,base:Vector3,uvec:Vector3,vvec:Vector3,normal:Vector3,w:float,h0:float,h1:float)->void:
- var st:=SurfaceTool.new();st.begin(Mesh.PRIMITIVE_TRIANGLES);st.set_material(photo)
- var count:int=ceili(w/(SCALE/128.));var reverse:=uvec.cross(vvec).dot(normal)>0.;var triangles:=0
- # Segments split across sloped section and clipped gable. No aperture infill.
- for i in range(count):
-  var a:float=w*float(i)/count;var b:float=w*float(i+1)/count;var ha:=lerpf(h0,h1,a/w);var hb:=lerpf(h0,h1,b/w)
-  var seq:Array[Vector2]=[Vector2(a,0),Vector2(b,0),Vector2(a,ha),Vector2(a,ha),Vector2(b,0),Vector2(b,hb)]
+ var i:=floori(phase)
+ var value:=lerpf(profile[posmod(i,profile.size())],profile[posmod(i+1,profile.size())],phase-float(i))
+ # Shared edge fade prevents gaps across neighboring LOD tile joins; intact original inner shell remains.
+ var fade:=smoothstep(0.,.035,minf(u-a,b-u))
+ return [DEPTH,.007,0.][tier]*value*fade
+func bake_vertex(st:SurfaceTool,base:Vector3,uvec:Vector3,vvec:Vector3,normal:Vector3,u:float,v:float,tier:int,a:float,b:float)->void:
+ var slope:float=(displacement(minf(b,u+.001),tier,a,b)-displacement(maxf(a,u-.001),tier,a,b))/.002
+ st.set_normal((normal-uvec*slope).normalized());st.set_uv(Vector2(u/SCALE,v/SCALE));st.add_vertex(base+uvec*u+vvec*v+normal*(.002+displacement(u,tier,a,b)))
+func bake_tile(base:Vector3,uvec:Vector3,vvec:Vector3,normal:Vector3,a:float,b:float,w:float,h0:float,h1:float,tier:int)->Array:
+ var st:=SurfaceTool.new();st.begin(Mesh.PRIMITIVE_TRIANGLES)
+ var count:int=ceili((b-a)/(SCALE/float([128,64,1][tier])));var reverse:=uvec.cross(vvec).dot(normal)>0.
+ for i in range(maxi(1,count)):
+  var u0:float=lerpf(a,b,float(i)/count);var u1:float=lerpf(a,b,float(i+1)/count);var ha:=lerpf(h0,h1,u0/w);var hb:=lerpf(h0,h1,u1/w)
+  var seq:Array[Vector2]=[Vector2(u0,0),Vector2(u1,0),Vector2(u0,ha),Vector2(u0,ha),Vector2(u1,0),Vector2(u1,hb)]
   if reverse:seq=[seq[0],seq[2],seq[1],seq[3],seq[5],seq[4]]
   for ti in [0,3]:
    if absf((seq[ti+1]-seq[ti]).cross(seq[ti+2]-seq[ti]))<.0000001:continue
    for j in range(ti,ti+3):
-    var q:=seq[j];panel_vertex(st,base,uvec,vvec,normal,q.x,q.y)
-   triangles+=1
- st.index()
- var node:=MeshInstance3D.new();node.name=name;node.mesh=st.commit();detail.add_child(node)
- shell_rows.append({"name":name,"triangles":triangles,"width_m":w,"height_endpoints_m":[h0,h1],"aabb":str(node.mesh.get_aabb())})
+    var q:=seq[j];bake_vertex(st,base,uvec,vvec,normal,q.x,q.y,tier,a,b)
+ st.index();st.generate_tangents()
+ return st.commit_to_arrays()
+func sheet(name:String,base:Vector3,uvec:Vector3,vvec:Vector3,normal:Vector3,w:float,h0:float,h1:float)->void:
+ var count:=ceili(w/SCALE);var totals:Array[int]=[0,0,0]
+ for k in range(count):
+  var a:=float(k)*SCALE;var b:=minf(w,float(k+1)*SCALE)
+  var variants:Array=[]
+  var ha:=lerpf(h0,h1,a/w);var hb:=lerpf(h0,h1,b/w)
+  for tier in range(3):
+   var arr:=bake_tile(base,uvec,vvec,normal,a,b,w,h0,h1,tier);variants.append(arr)
+   totals[tier]+=int(arr[Mesh.ARRAY_INDEX].size()/3)
+  baked_tiles.append({"name":name+"-"+str(k),"base":base,"uvec":uvec,"vvec":vvec,"normal":normal,"a":a,"b":b,"height":maxf(ha,hb),"variants":variants})
+ shell_rows.append({"name":name,"width_m":w,"height_endpoints_m":[h0,h1],"tiles":count,"lod_triangles":totals})
+func choose_lod(pos:Vector3)->bool:
+ # The fixture selects immutable pre-built tile arrays only on camera change, then merges each tier into one surface.
+ # Production streaming and transition behavior still require separate native acceptance.
+ var group:Array=[[],[],[]];var counts:Array[int]=[0,0,0];var tri:Array[int]=[0,0,0]
+ for tile in baked_tiles:
+  var rel:Vector3=pos-tile.base
+  var u:float=clampf(rel.dot(tile.uvec),tile.a,tile.b)
+  var v:float=clampf(rel.dot(tile.vvec),0.,tile.height)
+  var nearest:Vector3=tile.base+tile.uvec*u+tile.vvec*v
+  var d:float=pos.distance_to(nearest)
+  var tier:int=0 if d<=4. else (1 if d<=6.5 else 2)
+  group[tier].append(tile.variants[tier]);counts[tier]+=1
+ var merged:=ArrayMesh.new()
+ for tier in range(3):
+  if group[tier].is_empty():continue
+  var verts:=PackedVector3Array();var norms:=PackedVector3Array();var uv:=PackedVector2Array();var tang:=PackedFloat32Array();var ids:=PackedInt32Array()
+  for arr in group[tier]:
+   var start:int=verts.size()
+   verts.append_array(arr[Mesh.ARRAY_VERTEX]);norms.append_array(arr[Mesh.ARRAY_NORMAL]);uv.append_array(arr[Mesh.ARRAY_TEX_UV]);tang.append_array(arr[Mesh.ARRAY_TANGENT])
+   for i in arr[Mesh.ARRAY_INDEX]:ids.append(i+start)
+  var arrays:Array=[];arrays.resize(Mesh.ARRAY_MAX);arrays[Mesh.ARRAY_VERTEX]=verts;arrays[Mesh.ARRAY_NORMAL]=norms;arrays[Mesh.ARRAY_TEX_UV]=uv;arrays[Mesh.ARRAY_TANGENT]=tang;arrays[Mesh.ARRAY_INDEX]=ids
+  merged.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES,arrays);merged.surface_set_material(merged.get_surface_count()-1,lod_materials[tier]);tri[tier]=int(ids.size()/3)
+ detail_mesh.mesh=merged
+ selected_lod={"counts":counts,"triangles":tri,"total_triangles":tri[0]+tri[1]+tri[2],"surfaces":merged.get_surface_count(),"tile_count":baked_tiles.size(),"camera":str(pos),"baked_selection":true}
+ if selected_lod.total_triangles>3500 or selected_lod.surfaces>3:return reject("LOD budget "+str(selected_lod))
+ return true
 func install()->bool:
  if not load_profile():return false
  detail=Node3D.new();detail.name="FB01ExteriorOnlyScanProfile";detail.position=ORIGIN;add_child(detail)
@@ -124,6 +165,7 @@ func install()->bool:
  # Retain original building shell, add only narrow conventional folded roof edge caps within 21.3m depth.
  var trim:=bank.plain(Color("#8d9390"),.56,.72)
  var ridge:=MeshInstance3D.new();var m:=BoxMesh.new();m.size=Vector3(.20,.035,21.28);ridge.mesh=m;ridge.material_override=trim;ridge.position=Vector3(0,6.326,0);ridge.name="RidgeFlashing";detail.add_child(ridge)
+ detail_mesh=MeshInstance3D.new();detail_mesh.name="MergedSelectedBakedLOD";detail.add_child(detail_mesh)
  detail.visible=false
  return true
 func apply(active:bool)->void:
@@ -137,11 +179,12 @@ func protected(active:bool)->bool:
  return true
 func shot(name:String,pos:Vector3,target:Vector3,active:bool)->bool:
  cam.global_position=ORIGIN+pos;cam.look_at(ORIGIN+target)
+ if active and not choose_lod(pos):return false
  if not await frames(2) or not protected(active):return false
  var img:=get_viewport().get_texture().get_image()
  if img==null or img.get_size()!=Vector2i(1280,720) or img.save_png(out.path_join(name+".png"))!=OK:return reject("PNG")
  if not protected(active):return false
- shots.append({"name":name,"camera":str(cam.global_transform),"active":active,"protected_exact":true,"draw_calls":RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME)})
+ shots.append({"name":name,"camera":str(cam.global_transform),"active":active,"protected_exact":true,"draw_calls":RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME),"lod":selected_lod.duplicate(true) if active else {}})
  return save_json("capture-progress.json",shots)
 func make_lab()->void:
  var e:=Environment.new();e.background_mode=Environment.BG_SKY;var sky:=Sky.new();var sm:=ProceduralSkyMaterial.new()
@@ -174,5 +217,5 @@ func run()->void:
   if not await shot("roof"+suffix,Vector3(9.2,8.3,12.9),Vector3(0,4.9,0),active):return
  apply(false)
  if not await frames(2) or not protected(false):return
- if not save_json("proof.json",{"source_only":true,"actual_exact_a35_builder":true,"actual_full_estate":false,"physical_android":false,"visual_acceptance":false,"source_reference":expected,"old_ribs":old_ribs.size(),"candidate_shell":shell_rows,"candidate_collision_count":0,"restored_exact":true,"shots":shots}):return
- print("FB01_EXACT_A35_SOURCE_PROFILE_AB_REVIEW_REQUIRED");get_tree().quit(0)
+ if not save_json("proof.json",{"source_only":true,"actual_exact_a35_builder":true,"actual_full_estate":false,"physical_android":false,"visual_acceptance":false,"source_reference":expected,"old_ribs":old_ribs.size(),"candidate_shell":shell_rows,"baked_tile_count":baked_tiles.size(),"source_profile_prebaked":true,"candidate_collision_count":0,"restored_exact":true,"shots":shots}):return
+ print("FB01R2_EXACT_A35_SOURCE_BAKED_LOD_AB_REVIEW_REQUIRED");get_tree().quit(0)

@@ -1,4 +1,4 @@
-name: FB01 exact A35 grain bank source corrugation A/B
+name: FB01R2 exact A35 baked scan LOD source A/B
 on:
   push:
     branches: [syn-fb01-exact-a35-shed-source-ab]
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-          fetch-depth: 2
+          fetch-depth: 3
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /.github/workflows/native-fb01-feedbank-source-ab.yml
@@ -43,13 +43,23 @@ jobs:
         run: |
           set -euo pipefail
           out="$RUNNER_TEMP/fb01-proof"; mkdir -p "$out"
-          printf 'SOURCE ONLY: exact one A35 grain bank, same neutral fixture/three original and candidate views, no whole-world or visual acceptance\n' > "$out/SCOPE.txt"
-          test "$(git rev-parse HEAD^)" = 2dec8ab1d2245c1d79e648ec31b449958afd55cb
-          test "$(git diff --name-only HEAD^ HEAD | wc -l)" = 8
-          test "$(git diff --diff-filter=A --name-only HEAD^ HEAD | wc -l)" = 8
-          git diff --name-only HEAD^ HEAD | grep -Ev '^(qa/source-fixtures/fb01-feedbank/|\.github/workflows/native-fb01-feedbank-source-ab\.yml$)' > "$out/unexpected-paths.txt" || true
+          printf 'SOURCE ONLY: exact one A35 grain bank, baked LOD same neutral fixture/three original and candidate views, no whole-world or visual acceptance\n' > "$out/SCOPE.txt"
+          test "$(git rev-parse HEAD^)" = 44fc4a0c456c65ba7e0ad0361c57920c4ec6f413
+          test "$(git rev-parse HEAD^^)" = 2dec8ab1d2245c1d79e648ec31b449958afd55cb
+          test "$(git diff --name-only HEAD^ HEAD | wc -l)" = 6
+          test "$(git diff --diff-filter=A --name-only HEAD^ HEAD | wc -l)" = 3
+          test "$(git diff --diff-filter=M --name-only HEAD^ HEAD | wc -l)" = 3
+          git diff --name-only HEAD^ HEAD | grep -Ev '^(qa/source-fixtures/fb01-feedbank/(native/fb01\.gd|native/fb01r2_(geometry_test\.gd|metal\.gdshader|profile\.gd)|verify\.py)|\.github/workflows/native-fb01-feedbank-source-ab\.yml)$' > "$out/unexpected-r2-paths.txt" || true
+          test ! -s "$out/unexpected-r2-paths.txt"
+          test "$(git diff --name-only HEAD^^ HEAD | wc -l)" = 11
+          test "$(git diff --diff-filter=A --name-only HEAD^^ HEAD | wc -l)" = 11
+          git diff --name-only HEAD^^ HEAD | grep -Ev '^(qa/source-fixtures/fb01-feedbank/|\.github/workflows/native-fb01-feedbank-source-ab\.yml$)' > "$out/unexpected-paths.txt" || true
           test ! -s "$out/unexpected-paths.txt"
           python qa/source-fixtures/fb01-feedbank/stage.py "$GITHUB_WORKSPACE" "$RUNNER_TEMP/fb01-native" "$out"
+          for f in fb01.gd fb01r2_geometry_test.gd fb01r2_metal.gdshader fb01r2_profile.gd; do
+            cmp "qa/source-fixtures/fb01-feedbank/native/$f" "$RUNNER_TEMP/fb01-native/$f"
+          done
+          (cd "$RUNNER_TEMP/fb01-native"; sha256sum fb01.gd fb01r2_geometry_test.gd fb01r2_metal.gdshader fb01r2_profile.gd) > "$out/r2-staged-fixture-sha256.txt"
       - name: Exact Godot 4.8 and bounded native Compatibility software renderer
         shell: bash
         run: |
@@ -134,15 +144,18 @@ jobs:
               if 'normal' in imp.name or 'nor_gl' in imp.name:assert 'compress/normal_map=1' in t,imp
           print('FB01_IMPORT_SCOPE_EXACT_DIRECT_12_EMBEDDED_UNCHANGED')
           PY
+          timeout 45 "$godot" --headless --path "$stage" --script res://fb01r2_geometry_test.gd 2>&1 | tee "$out/r2-cpu-geometry.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|FB01R2 geometry budget rejected' "$out/r2-cpu-geometry.log"; then exit 1; fi
+          grep -Fx 'FB01R2_CPU_GEOMETRY_SELECTION_PASS' "$out/r2-cpu-geometry.log"
           export ELY_FB01_OUT="$out"
           timeout 480 xvfb-run -a --server-args="-screen 0 1280x720x24" "$godot" --path "$stage" --rendering-method gl_compatibility --rendering-driver opengl3 --resolution 1280x720 --audio-driver Dummy -- --fb01-exact-source-shed-ab 2>&1 | tee "$out/native.log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|FB01_REJECTED' "$out/native.log"; then exit 1; fi
-          grep -Fx 'FB01_EXACT_A35_SOURCE_PROFILE_AB_REVIEW_REQUIRED' "$out/native.log"
+          grep -Fx 'FB01R2_EXACT_A35_SOURCE_BAKED_LOD_AB_REVIEW_REQUIRED' "$out/native.log"
           python qa/source-fixtures/fb01-feedbank/verify.py "$out"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ElyFarm-FB01-Exact-A35-Grain-Bank-Source-AB
+          name: ElyFarm-FB01R2-Exact-A35-Baked-LOD-Source-AB
           path: ${{ runner.temp }}/fb01-proof/
           if-no-files-found: error
           retention-days: 7
