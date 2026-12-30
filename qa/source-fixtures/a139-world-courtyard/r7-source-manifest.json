@@ -1,0 +1,34 @@
+{
+  "a139_r7_detail_opaque.gdshader": {
+    "sha256": "4d7908bf6b6c91daa40b8aedb445c4126d2bbf707a34fa257a06c038b83b5646",
+    "bytes": 989
+  },
+  "estate_a139_r7_detail_qa.gd": {
+    "sha256": "9507ef63e6215106920cb65500afa9c144d41ec9e08553ad4ae22ea116d0b0c1",
+    "bytes": 20279
+  },
+  "a139_r7_detail_overlay.gd": {
+    "sha256": "6ac5999ae65516e309328fd583e406485495d69e5f1ce49e190b4cbc70c58a02",
+    "bytes": 5290
+  },
+  "a139_r7_detail_feather.gdshader": {
+    "sha256": "dd1eaf944d53044461109a2f9351293bbde933af6f419d3d2c5ad70e4b02fba5",
+    "bytes": 1076
+  },
+  "verify-r7-detail.py": {
+    "sha256": "19f5b4755e655c7181c4f7274d2f38d9f2623ba8cd2034af2d1df26987709b17",
+    "bytes": 7380
+  },
+  "a139_r7_near_detail_mesh.gd": {
+    "sha256": "6d755e4bea63c6f9e21955fc725e1a574acfc4251c4548302f3b7d0ab5863c15",
+    "bytes": 7800
+  },
+  "estate_a139_r7_detail_qa.tscn": {
+    "sha256": "ec481ec9a6bc8aaf8aa366e7f67856dcaf2a973b88ee49d1f071d69001d43be8",
+    "bytes": 185
+  },
+  "r7-acceptance.json": {
+    "sha256": "cfe2662d15a54c8b15c1c6d42ba3f11cffa71772c28a4534cf618796e949d56f",
+    "bytes": 565
+  }
+}
