@@ -1,0 +1,26 @@
+{
+  "base": "21a7eab015938e79fabc7064c4bd66eebd02ba4c",
+  "staged_preimages": {
+    "terrain_a151_r5_runtime.gd": "02a19511629f74213fe7a115d1667c35a31e5237c9e9e839e292ef5d2c1869c8",
+    "a151_grass_r5_runtime_qa.gd": "3d038a56a0cc244030dc9e525ff3e7960265b5801a54494c0df66b09ff5d5625"
+  },
+  "files": {
+    "README.md": {
+      "sha256": "3140f6abb8de4326a5f0d1b62fd27834a8df760eee8cd3d82c297bffcb406f79",
+      "bytes": 803
+    },
+    "native/a151_grass_r5_runtime_qa.gd": {
+      "sha256": "4cdb859c7a852042df0b80e8f6fc1810deb1222552eb95975063dd69016f8762",
+      "bytes": 1916
+    },
+    "native/a151_owner_diagnostic.gd": {
+      "sha256": "4d94607a5063bd86661d816009f9282d1ef5c04279b22f320de174866e8c82f5",
+      "bytes": 4767
+    },
+    "native/terrain_a151_r5_runtime.gd": {
+      "sha256": "3ff89a6a6e7d2f4ca7ee55211fe76d65ee2a39da25c9b5e04da28c905a8495aa",
+      "bytes": 14029
+    }
+  },
+  "scope": "diagnostic only in detached exact stage; no production source changes"
+}
