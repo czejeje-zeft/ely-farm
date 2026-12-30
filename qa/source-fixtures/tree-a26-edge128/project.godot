@@ -1,0 +1,9 @@
+config_version=5
+[application]
+config/name="Exact R5 IslandTree02 raster diagnostic"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=700
+[rendering]
+renderer/rendering_method="gl_compatibility"
+textures/vram_compression/import_s3tc_bptc=true
