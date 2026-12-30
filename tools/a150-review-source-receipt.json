@@ -1,0 +1,154 @@
+{
+  "base": "2dec8ab1d2245c1d79e648ec31b449958afd55cb",
+  "branch": "syn-a150-grass-runtime-review",
+  "accepted_source": "0f36afc9289836f4fc93c1365749097873601bfe",
+  "paths": {
+    ".github/workflows/native-a150-grass-runtime-review.yml": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "80deb91d4cf7f3e82cefd2d236b582705f978720",
+      "post_sha256": "7a55b1db2ebfc99af356e154ecf61589251454eee6fa966fa866ec9631c0863c",
+      "bytes": 29961
+    },
+    "native/a150_grass_rejecting_adapter.gd": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "0b25a6c6a5104742c6cac831683c6c8a641e5cb6",
+      "post_sha256": "8b186a1c8605737cd9c3e641bbef7d7307ec23b8a4f0643287ac668bb2d2efeb",
+      "bytes": 120
+    },
+    "native/a150_grass_runtime_qa.gd": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "169fe219288d3d5fb2804f207940b6e9580a86ce",
+      "post_sha256": "6620ce175191c5a83b8a714d906a6136d64ae02060c16bb3348d49bdf4e07eea",
+      "bytes": 7331
+    },
+    "native/estate_integrated_a124_farm_life_review.gd": {
+      "status": "M",
+      "pre_git_blob": "d87767fc285e037b02559044f088158445d9d12d",
+      "post_git_blob": "d4c1db7331587ddd8de0fcbea098e0bd82ddf9de",
+      "post_sha256": "a4aa53dfe77b2962213fb269f73023c7fb2488558e674f516edcf80ce8071422",
+      "bytes": 11657
+    },
+    "native/grass_a145_a74_contact_control.gdshader": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "cc8f19eabadbb688a1398ee1d2513846e7ccd0b0",
+      "post_sha256": "5c52da954f0ae31258bf504aa56678d048ea51f204b3d93b567406cc97df5bc9",
+      "bytes": 3320
+    },
+    "native/grass_a145_tiller.gd": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "792a81207276bdcaf3d8943a210c8ea6475700fa",
+      "post_sha256": "1915a7a801e10e0f36ce4f5bc93aa613228eed74e3d3e27b285ec3ea887b9eba",
+      "bytes": 5074
+    },
+    "native/grass_a150_runtime_adapter.gd": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "f1fe54c1155537c5ef201aa688fcd8972d8e018d",
+      "post_sha256": "b25fa8178cc8b7d63f41fbf0aed62f6f87d38b8d063984a0c2dd150d2cea81f9",
+      "bytes": 12531
+    },
+    "native/menu_integrated_a124_farm_life_review.gd": {
+      "status": "M",
+      "pre_git_blob": "51301a1781a36a464c48a53c8e514c186b826d73",
+      "post_git_blob": "086c22b80c0190b4e67e1b4ddc4210c14cdcf339",
+      "post_sha256": "b1373c156578e48c389fe314627f9cfa9d1ef6742c7c694f6e1d0806e3d4a27b",
+      "bytes": 1459
+    },
+    "qa/source-fixtures/a150-runtime/README.md": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "de61a6d3e6e5a1421701011e4691db3d874ea4a8",
+      "post_sha256": "332da9b59d32bffe41f099767ac8c666037c9f4446bcd98da4166713b5126a46",
+      "bytes": 6396
+    },
+    "qa/source-fixtures/a150-runtime/adapter-parse.log": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "2519d965f728cefead7132a546cfd520684e0e6e",
+      "post_sha256": "b869eb13ba027841af39c37bee0267042beb30fec6fe9e0bd5b86a48383cb573",
+      "bytes": 71
+    },
+    "qa/source-fixtures/a150-runtime/approved-appearance-lock-v1.json": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "d896666b4eb0750bd6cd3a1400423356217a6802",
+      "post_sha256": "ee29425c5a7d5877cfa382b332af60c50918f8437eeb342a0e03dc41ce2bf7ff",
+      "bytes": 11530
+    },
+    "qa/source-fixtures/a150-runtime/preimages.json": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "dda0303a091d31c9f74557085b90bcd107d1dacf",
+      "post_sha256": "636abbd27148974f13d1d042eda440cb3f565bc8d902524286195482c3ed7675",
+      "bytes": 435
+    },
+    "qa/source-fixtures/a150-runtime/qa-autoload-parse.log": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "2699661f6fcabe1501924ed4d79ab0c6c4cffbc5",
+      "post_sha256": "bef3883408e8a23b69ebf252602235aeca7e884457e511f3a8e2a1a67ae7a35f",
+      "bytes": 105
+    },
+    "qa/source-fixtures/a150-runtime/score_a150.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "af2d968b8dd4e1777284795698bbc3dafdf404a2",
+      "post_sha256": "11506da21c4a30462f68372c121374b67cc10b70f2797c2a243282e8632b101b",
+      "bytes": 3182
+    },
+    "qa/source-fixtures/a150-runtime/transition-smoke-r2.log": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "713a34fee5bf924238e584383ec2af9a8a58cfed",
+      "post_sha256": "7afc03fabd7cad0c3febd2941de0ea32fb7e6b7d6cb333bdb5104d541aa98ae0",
+      "bytes": 138
+    },
+    "qa/source-fixtures/a150-runtime/transition_smoke.gd": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "5484093eba140417552b0cf8f30a8cfa91a45c73",
+      "post_sha256": "7f7e5423bd5706a9baa3bbe94a76f2d2b5a62207b59d56273dcb43b35eb32084",
+      "bytes": 2643
+    },
+    "qa/source-fixtures/a150-runtime/transition_smoke.tscn": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "997a1d2909c9d76cd757cb19bc5e32c90a95ffcf",
+      "post_sha256": "b1278e81037bdca75776a61e478272e672022f599886aa523b3b7f3724833e9f",
+      "bytes": 168
+    },
+    "qa/source-fixtures/a150-runtime/verify_mode.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "c2217be4faf7df1a193e1f15a83baafa5a9fa3d4",
+      "post_sha256": "7bbfc0673d3f2fd1af15c695fce899f5391fc71a02e5ddf8a73fef06755e2253",
+      "bytes": 1285
+    },
+    "qa/source-fixtures/a150-runtime/verify_r4.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "c76ba9cb0d3bd9fb111315c4d333b30f30bbc57c",
+      "post_sha256": "2489dc40c114587b10c692412cb9271104a26798b0e76b40f231c5ee350536ef",
+      "bytes": 2165
+    },
+    "tools/a150-lean-resource-manifest.json": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "323df3e3f82d41d1b30dfa1b7cf96e08925aa95c",
+      "post_sha256": "8a747249d4e5cf1759500075037b65f3a6f8f575af001a1a5c300819537458d8",
+      "bytes": 108661
+    },
+    "tools/verify-a150-review-source.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "7c8b3cf06d330b38b4c31f89f770eb14bec5b506",
+      "post_sha256": "63cca10498e1c35ce853243bb7c2eee001925261227b462e4d50cd98f036021f",
+      "bytes": 4957
+    }
+  }
+}

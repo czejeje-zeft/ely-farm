@@ -9,5 +9,7 @@ func _ready()->void:
   print("A136_DEFAULT_PROJECT_MENU_REAL ",scene_file_path)
  if "--a136-default-facade-qa" in OS.get_cmdline_user_args() and not get_tree().root.has_node("A136DefaultFarmLifeQA"):
   var runner:Node=load("res://a136_default_farmlife_qa.gd").new();runner.name="A136DefaultFarmLifeQA";get_tree().root.add_child.call_deferred(runner)
+ if "--a150-grass-qa" in OS.get_cmdline_user_args() and not get_tree().root.has_node("A150GrassRuntimeQA"):
+  var runner:Node=load("res://a150_grass_runtime_qa.gd").new();runner.name="A150GrassRuntimeQA";get_tree().root.add_child.call_deferred(runner)
 func start(resume:bool)->void:
  GameState.resume_requested=resume;get_tree().change_scene_to_file("res://estate_integrated_a124_farm_life_review.tscn")
