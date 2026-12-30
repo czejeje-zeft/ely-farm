@@ -1,0 +1,58 @@
+{
+  "native/climate_sky_a134_photo_display_candidate.gdshader": {
+    "sha256": "06f51e614277f90625153b26729bf1b381a1265a799463b26215fb4a608a8af0",
+    "bytes": 5038
+  },
+  "native/estate_a134_sw_bounded_qa.gd": {
+    "sha256": "3c10f7cb5883ee9c80d4dfd9999898a0cd7827a4d388a67703617a51c2c4d783",
+    "bytes": 9802
+  },
+  "native/estate_a134_sw_bounded_qa.tscn": {
+    "sha256": "4e79557120a1d3f433c84b0e8beb512dc6408f51a9d0c4cfe5c759e37a2909db",
+    "bytes": 187
+  },
+  "native/sky_a134_ab_probe.gd": {
+    "sha256": "98ca4f5236d1576a0db489dc46b054704a03a4df969f8bafd85aa7a72d1b15f3",
+    "bytes": 1819
+  },
+  "watch_native.py": {
+    "sha256": "d30398c32e098d50d3ff73bbf71a7b1c78d8fb1b73afb900397d60bc967648d8",
+    "bytes": 1861
+  },
+  "quantify_sw_ab.py": {
+    "sha256": "4a06482e0bb956b1cfca75588f19514960f05c9dbfa24bf1eca1cd01de918eee",
+    "bytes": 1700
+  },
+  "README.md": {
+    "sha256": "6427e407c8a280c34dcd9215abcab74a761344eeb6dbbeed6b9cd038167586de",
+    "bytes": 2629
+  },
+  "syntax/import.log": {
+    "sha256": "4c36f56e0aab82111d7df7e4d6eab0808e52573897553a01ac8f213020c227fe",
+    "bytes": 1531
+  },
+  "syntax/parse.log": {
+    "sha256": "a716445843cb4902b73c158b516677b0baf7f328179adddc3916e4b0e1d03437",
+    "bytes": 111
+  },
+  "syntax/estate_integrated_a124_farm_life_review.gd": {
+    "sha256": "dc0a6d0e90b31df55ec4edd02472332b94ebab2ccdb027a86a513b8d4c797d8d",
+    "bytes": 795
+  },
+  "syntax/tree_stub.gd": {
+    "sha256": "5d670baf13ecb76b1dbf415713ad138e67478ca86a35b3b857882d0146b31280",
+    "bytes": 112
+  },
+  "syntax/game_state.gd": {
+    "sha256": "21322df6efd119d7c8b4733ea011dd86056b15657224e48f297e96d1d96c901b",
+    "bytes": 91
+  },
+  "syntax/project.godot": {
+    "sha256": "81fffe76197b3c40f3ac82d3f2844f470810538283c420a6267947b3c104b8f0",
+    "bytes": 184
+  },
+  "syntax/qa_parse_guard.gd": {
+    "sha256": "72894e9ae22bdf66fec467b82363938d508f9fb501c91f928920a542b187de71",
+    "bytes": 255
+  }
+}

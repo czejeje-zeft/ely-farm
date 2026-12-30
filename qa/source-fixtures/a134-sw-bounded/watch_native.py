@@ -1,0 +1,32 @@
+"""Run bounded actual native QA, preserve last checkpoint even on driver stall.
+Use only on isolated CI stage, no other engine process managed."""
+import os,sys,time,signal,subprocess,selectors,json,pathlib
+if len(sys.argv)<2: raise SystemExit("usage: watch_native.py command ...")
+out=pathlib.Path(os.environ["ELY_A134_OUT"]);out.mkdir(parents=True,exist_ok=True)
+start=last=time.monotonic();seen=False;stopped=None
+with (out/"native.log").open("wb") as log:
+ p=subprocess.Popen(sys.argv[1:],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,start_new_session=True,bufsize=0)
+ sel=selectors.DefaultSelector();sel.register(p.stdout,selectors.EVENT_READ)
+ pending=b""
+ while True:
+  for key,_ in sel.select(1):
+   data=os.read(key.fd,65536)
+   if not data:sel.unregister(key.fileobj);continue
+   log.write(data);log.flush();sys.stdout.buffer.write(data);sys.stdout.buffer.flush()
+   pending+=data
+   while b"\n" in pending:
+    line,pending=pending.split(b"\n",1)
+    if b"A134_SW_CHECKPOINT" in line or b"A124_FARM_LIFE_SOURCE_READY" in line:
+     last=time.monotonic();seen=True
+  now=time.monotonic()
+  if p.poll() is not None and not sel.get_map():break
+  if now-start>540 or (seen and now-last>150):
+   stopped="total deadline" if now-start>540 else "no checkpoint for 150 seconds"
+   os.killpg(p.pid,signal.SIGTERM)
+   try:p.wait(10)
+   except subprocess.TimeoutExpired:os.killpg(p.pid,signal.SIGKILL);p.wait()
+   break
+receipt={"exit_code":p.returncode,"elapsed_s":round(time.monotonic()-start,3),"watchdog":stopped,"actual_marker":b"A134_SW_ACTUAL_WORLD_SKY_AB_CAPTURED" in (out/"native.log").read_bytes(),"proof_exists":(out/"proof.json").exists()}
+(out/"watchdog.json").write_text(json.dumps(receipt,indent=2)+"\n")
+print(receipt)
+raise SystemExit(124 if stopped else (p.returncode or (0 if receipt["actual_marker"] and receipt["proof_exists"] else 1)))
