@@ -22,8 +22,8 @@ func probe_shader()->Shader:
  # premultiplication ambiguity. Source equality compares all four channels.
  sh.code="""shader_type canvas_item;
 render_mode unshaded,blend_disabled;
-uniform sampler2D original_tex:filter_nearest,repeat_disable;
-uniform sampler2DArray array_tex:filter_nearest,repeat_disable;
+uniform sampler2D original_tex:filter_nearest_mipmap,repeat_disable;
+uniform sampler2DArray array_tex:filter_nearest_mipmap,repeat_disable;
 uniform ivec2 base_size;
 uniform int mip_count;
 uniform int selected_layer;
