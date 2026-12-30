@@ -23,7 +23,7 @@ jobs:
           unzip -q godot.zip
           chmod +x Godot_v4.8-stable_linux.x86_64
           echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
-          printf 'DIAGNOSTIC ONLY: actual full-estate headless fish New/Shop/feed/clock/Save/Continue; no native visual/package/Android/release validation\n' | tee "$RUNNER_TEMP/a139-world-source/SCOPE.txt" >> "$GITHUB_STEP_SUMMARY"
+          printf 'DIAGNOSTIC ONLY: actual full-estate headless fish New/Shop/feed/clock/Save/Continue; no native visual/package/Android/release validation\n' | tee "$RUNNER_TEMP/s19-full/SCOPE.txt" >> "$GITHUB_STEP_SUMMARY"
       - name: Verify committed source and materialize full native source assets
         shell: bash
         run: |
