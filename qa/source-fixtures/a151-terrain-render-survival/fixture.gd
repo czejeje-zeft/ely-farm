@@ -21,6 +21,15 @@ func reject(phase:String,why:String)->bool:
  get_tree().quit(1);return false
 func counters()->Dictionary:
  return {"draws":RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME),"primitives":RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_PRIMITIVES_IN_FRAME),"objects":RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_OBJECTS_IN_FRAME)}
+func collision_receipt()->Dictionary:
+ if not is_instance_valid(terrain) or not terrain.is_inside_tree():return {"ok":false,"reason":"terrain node not initialized"}
+ var manager:Variant=terrain.get_collision()
+ if not is_instance_valid(manager):return {"ok":false,"reason":"collision manager not initialized"}
+ var rid:RID=manager.get_rid()
+ var shapes:int=terrain.find_children("*","CollisionShape3D",true,false).size()
+ var bodies:int=terrain.find_children("*","StaticBody3D",true,false).size()
+ var mode:int=terrain.collision_mode
+ return {"ok":mode==0 and not rid.is_valid() and shapes==0 and bodies==0,"mode":mode,"manager_exists":true,"body_rid_valid":rid.is_valid(),"descendant_shapes":shapes,"descendant_bodies":bodies}
 func settle(phase:String)->bool:
  var count:Array[int]=[0]
  var callback:=func():count[0]+=1
@@ -33,7 +42,12 @@ func settle(phase:String)->bool:
    return reject(phase,"three actual frame_post_draw events unavailable")
  RenderingServer.frame_post_draw.disconnect(callback)
  last_counts=counters()
- mark(phase,"END",{"post_draw_events":count[0],"actual_render_info":last_counts})
+ var extra:Dictionary={"post_draw_events":count[0],"actual_render_info":last_counts}
+ if phase in ["add-hidden-node","material-config","one-small-texture-bank","one-small-region","visible-terrain-draw","hide-terrain-restore"]:
+  var collision:=collision_receipt()
+  if not collision.ok:return reject(phase,"disabled collision RID/descendants changed after actual frames")
+  extra["collision"]=collision
+ mark(phase,"END",extra)
  return true
 func hash_bytes(bytes:PackedByteArray)->String:
  var c:=HashingContext.new();c.start(HashingContext.HASH_SHA256);c.update(bytes);return c.finish().hex_encode()
@@ -62,12 +76,18 @@ func _ready()->void:
  mark("add-hidden-node","BEGIN")
  terrain.name="SyntheticTerrainOneRegion"
  terrain.free_editor_textures=false
- terrain.render_layers=1<<31;terrain.ocean_enabled=false;terrain.collision_mode=0
+ terrain.render_layers=1<<31;terrain.ocean_enabled=false
  terrain.mesh_lods=3;terrain.mesh_size=16;terrain.tessellation_level=0;terrain.vertex_spacing=.5
  terrain.set("cast_shadows",0)
  add_child(terrain);terrain.set_camera(cam)
- mark("add-hidden-node","RETURN",{"camera_is_bound":terrain.get_camera()==cam,"layers":terrain.render_layers,"collision_mode":terrain.collision_mode})
- if terrain.get_camera()!=cam or (int(terrain.render_layers)&int(cam.cull_mask))!=0 or terrain.collision_mode!=0:reject("add-hidden-node","hidden/camera/collision gate");return
+ # Official Terrain3D v1.1 creates its collision manager in ENTER_TREE; the
+ # pre-tree setter is a no-op. Disable immediately in the same synchronous tick.
+ var prior_collision:=collision_receipt()
+ if not prior_collision.get("manager_exists",false):reject("add-hidden-node","post-ENTER_TREE collision manager unavailable");return
+ terrain.set_collision_mode(0)
+ var disabled_collision:=collision_receipt()
+ mark("add-hidden-node","RETURN",{"camera_is_bound":terrain.get_camera()==cam,"layers":terrain.render_layers,"collision_mode":terrain.collision_mode,"before_disable":prior_collision,"after_disable":disabled_collision,"disabled_before_first_await":true})
+ if terrain.get_camera()!=cam or (int(terrain.render_layers)&int(cam.cull_mask))!=0 or not disabled_collision.ok:reject("add-hidden-node","hidden/camera/collision zero-RID gate");return
  if not await settle("add-hidden-node"):return
  mark("material-config","BEGIN")
  terrain.region_size=128
