@@ -18,14 +18,11 @@ func install(cam:Camera3D,tile:MeshInstance3D,binding:Dictionary,target:Rect2,pr
  terrain.free_editor_textures=false
  add_child(terrain);terrain.set_camera(cam);terrain.region_size=128;terrain.vertex_spacing=.5;terrain.collision_mode=0
  terrain.ocean_enabled=false
- terrain.cast_shadows=tile.cast_shadow
+ terrain.set("cast_shadows",int(tile.cast_shadow))
  # Terrain3D reserves the mouse layer 32; runtime camera sees exact source 1-20 layers.
  terrain.render_layers=tile.layers|(1<<31)
- if (terrain.render_layers&1048575)!=(tile.layers&1048575) or terrain.cast_shadows!=tile.cast_shadow or terrain.collision_mode!=0:return {"ok":false,"reason":"visual layer/shadow/collider policy mismatch"}
+ if (terrain.render_layers&1048575)!=(tile.layers&1048575) or int(terrain.cast_shadows)!=int(tile.cast_shadow) or terrain.collision_mode!=0:return {"ok":false,"reason":"visual layer/shadow/collider policy mismatch"}
  terrain.material.world_background=0;terrain.material.auto_shader_enabled=false;terrain.material.show_checkered=false
- if r2:
-  terrain.material.set_shader_param("blend_sharpness",.12);terrain.material.macro_variation_enabled=false
-  if not is_equal_approx(float(terrain.material.get_shader_param("blend_sharpness")),.12) or terrain.material.macro_variation_enabled:return {"ok":false,"reason":"R2 material scalar mismatch"}
  var textures:Array[Terrain3DTextureAsset]=[]
  var specs:Array=[["grass",.7142857],["earth",1./2.3],["road",.5]]
  for i in range(specs.size()):
@@ -50,10 +47,16 @@ func install(cam:Camera3D,tile:MeshInstance3D,binding:Dictionary,target:Rect2,pr
  var images:Array[Image]=[height,control,color]
  terrain.data.import_images(images,Vector3(-128.,0.,-128.))
  await get_tree().process_frame
+ # The Terrain3D shader is created by initialized assets/imported grid. Match
+ # the actual successful R2 native pilot ordering; reject unset scalar.
+ if r2:
+  terrain.material.set_shader_param("blend_sharpness",.12);terrain.material.macro_variation_enabled=false
+  var blend:Variant=terrain.material.get_shader_param("blend_sharpness")
+  if not blend is float or not is_equal_approx(float(blend),.12) or terrain.material.macro_variation_enabled:return {"ok":false,"reason":"R2 material scalar mismatch or unavailable after native region init","actual":blend}
  if terrain.data.get_regions_active().size()!=4 or terrain.assets.get_texture_count()!=3 or terrain.collision_mode!=0:return {"ok":false,"reason":"actual region/texture/collision setup mismatch"}
  # Native Terrain3D control lookup, not merely CPU output mask. Rendering hole
  # triangles can erode at the vertex boundary; pixel-mask review remains separate.
- var tp:int=0;var fp:int=0;var fn:int=0;var min_h:float=INF;var max_h:float=-INF
+ var tp:int=0;var fp:int=0;var fn:int=0;var road_points:int=0;var road_id_bad:int=0;var road_height_bad:int=0;var nonroad_points:int=0;var nonroad_id_bad:int=0;var min_h:float=INF;var max_h:float=-INF
  var slopes:Array[float]=[];var edges:Array[float]=[];var expected_count:int=0
  var heights:Dictionary={}
  for z in range(256):
@@ -67,6 +70,16 @@ func install(cam:Camera3D,tile:MeshInstance3D,binding:Dictionary,target:Rect2,pr
     var y:float=terrain.data.get_height(Vector3(p.x,0.,p.y))
     if not is_finite(y):return {"ok":false,"reason":"nonfinite actual target grid height"}
     min_h=minf(min_h,y);max_h=maxf(max_h,y);heights[Vector2i(x,z)]=y
+    var local:Vector2=p+Vector2(200.,125.)
+    var road:bool=closed(Rect2(5.,120.,390.,6.),local) or closed(Rect2(135.,60.,5.,60.),local) or closed(Rect2(340.,55.,6.,65.),local)
+    var base_id:int=terrain.data.get_control_base_id(Vector3(p.x,0.,p.y))
+    if road:
+     road_points+=1
+     if base_id!=2:road_id_bad+=1
+     if absf(y-tile.global_position.y)>1e-6:road_height_bad+=1
+    else:
+     nonroad_points+=1
+     if base_id!=1:nonroad_id_bad+=1
     var edge:float=minf(minf(p.x-target.position.x,target.end.x-p.x),minf(p.y-target.position.y,target.end.y-p.y))
     if edge<=.5:edges.append(y)
    elif actual:fp+=1
@@ -74,7 +87,8 @@ func install(cam:Camera3D,tile:MeshInstance3D,binding:Dictionary,target:Rect2,pr
  for k:Vector2i in heights:
   for offset:Vector2i in [Vector2i.RIGHT,Vector2i.DOWN]:
    if heights.has(k+offset):slopes.append(rad_to_deg(atan(absf(float(heights[k+offset])-float(heights[k]))/.5)))
- if expected_count==0 or tp==0 or fp>0:return {"ok":false,"reason":"candidate footprint outside target/protected A57 or empty","true_positive":tp,"false_positive":fp,"false_negative":fn}
+ if expected_count==0 or tp==0 or fp>0 or fn>0 or road_points==0 or nonroad_points==0 or road_id_bad!=0 or road_height_bad!=0 or nonroad_id_bad!=0:return {"ok":false,"reason":"candidate footprint outside target/protected A57 or empty","true_positive":tp,"false_positive":fp,"false_negative":fn}
+ if float(binding.actual_source_relief_strength)==0. and (absf(min_h-tile.global_position.y)>1e-6 or absf(max_h-tile.global_position.y)>1e-6):return {"ok":false,"reason":"candidate changed actual zero-relief source plane","min":min_h,"max":max_h}
  slopes.sort();edges.sort()
- var metrics:Dictionary={"expected_grid_points":expected_count,"true_positive":tp,"false_positive":fp,"false_negative":fn,"native_control_mask_iou":float(tp)/float(tp+fp+fn),"height_min_m":min_h,"height_max_m":max_h,"outer_edge_height_range_m":[edges.front(),edges.back()] if not edges.is_empty() else [],"grid_slope_max_deg":slopes.back() if not slopes.is_empty() else null,"grid_slope_p95_deg":slopes[mini(slopes.size()-1,ceili(slopes.size()*.95)-1)] if not slopes.is_empty() else null,"height_not_original_shader_displacement_equivalence":true,"rendered_hole_edge_requires_native_pixel_review":true}
+ var metrics:Dictionary={"expected_grid_points":expected_count,"visible_road_control_points":road_points,"road_control_id_mismatches":road_id_bad,"road_base_height_mismatches":road_height_bad,"visible_nonroad_control_points":nonroad_points,"nonroad_control_id_mismatches":nonroad_id_bad,"true_positive":tp,"false_positive":fp,"false_negative":fn,"native_control_mask_iou":float(tp)/float(tp+fp+fn),"height_min_m":min_h,"height_max_m":max_h,"outer_edge_height_range_m":[edges.front(),edges.back()] if not edges.is_empty() else [],"grid_slope_max_deg":slopes.back() if not slopes.is_empty() else null,"grid_slope_p95_deg":slopes[mini(slopes.size()-1,ceili(slopes.size()*.95)-1)] if not slopes.is_empty() else null,"height_not_original_shader_displacement_equivalence":true,"rendered_hole_edge_requires_native_pixel_review":true}
  return {"ok":true,"regions":4,"texture_count":3,"collision_disabled":terrain.collision_mode==0,"protected_a57_control_holes":true,"candidate_not_equivalent":true,"effective_render_layers":terrain.render_layers&1048575,"source_cast_shadow":tile.cast_shadow,"color_mode":binding.get("color_mode","r1-no-colormap"),"metrics":metrics,"height_sha256":FileAccess.get_sha256(root+"height.rf"),"control_sha256":FileAccess.get_sha256(root+"control.rf")}

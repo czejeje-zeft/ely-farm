@@ -4,6 +4,9 @@ import os,sys,time,signal,subprocess,selectors,json,pathlib
 if len(sys.argv)<2: raise SystemExit("usage: watch_native.py command ...")
 out=pathlib.Path(os.environ["ELY_A139_WORLD_OUT"]);out.mkdir(parents=True,exist_ok=True)
 start=last=time.monotonic();seen=False;stopped=None
+mode=os.environ["ELY_A139_WORLD_MODE"];scenario=os.environ["ELY_A139_WORLD_SCENARIO"]
+assert mode in ("source","r2") and scenario in ("daylight","night")
+expected_marker=(f"A139_ACTUAL_WORLD_SOURCE_RECEIPT_PASS {scenario}" if mode=="source" else f"A139_ACTUAL_WORLD_COURTYARD_CAPTURED_REVIEW_REQUIRED {scenario} {mode}").encode()
 with (out/"native.log").open("wb") as log:
  p=subprocess.Popen(sys.argv[1:],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,start_new_session=True,bufsize=0)
  sel=selectors.DefaultSelector();sel.register(p.stdout,selectors.EVENT_READ)
@@ -32,7 +35,7 @@ with (out/"native.log").open("wb") as log:
     except ProcessLookupError:pass
     p.wait()
    break
-receipt={"exit_code":p.returncode,"elapsed_s":round(time.monotonic()-start,3),"watchdog":stopped,"actual_marker":b"A139_ACTUAL_WORLD_SOURCE_RECEIPT_PASS" in (out/"native.log").read_bytes(),"proof_exists":(out/"proof.json").exists()}
+receipt={"exit_code":p.returncode,"elapsed_s":round(time.monotonic()-start,3),"watchdog":stopped,"actual_marker":expected_marker in (out/"native.log").read_bytes(),"proof_exists":(out/"proof.json").exists()}
 (out/"watchdog.json").write_text(json.dumps(receipt,indent=2)+"\n")
 print(receipt)
 raise SystemExit((1 if stopped=="native fail marker" else 124) if stopped else (p.returncode or (0 if receipt["actual_marker"] and receipt["proof_exists"] else 1)))

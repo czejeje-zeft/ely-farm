@@ -16,13 +16,14 @@ def main(root,source):
  assert r['tile_world']==[-92,-109,38,50] and abs(r['base_y']-.04)<.0001 and set(r['roles'])==set(ROLES)
  assert r['source_shader_sha256']=='f4e3780f22b81b6ebdc594d93af21d516f31a2150539bb278f26611297ddbcc7'
  assert isinstance(r['contract_sha256'],str) and len(r['contract_sha256'])==64
- assert not r['uniforms']['global_micro'],'actual global micro geometry needs distinct review'
+ assert r["actual_world_source_mapping_complete"] and r["candidate_mapping_ready"] and not r["unbound_samplers"] and not r["unresolved_samplers"]
+ assert r['uniforms']['global_micro'] in (None,False),'actual global micro geometry needs distinct review'
  rect=r['protected_a57_world_rect'];assert len(rect)==4 and rect[2]>0 and rect[3]>0
- assert 0<float(r['relief_strength'])<=.025 and 0<=float(r['contact_strength'])<=1
+ assert 0<=float(r['relief_strength'])<=.025 and 0<=float(r['contact_strength'])<=1
  # Each file path and byte hash from actual native owner; do not substitute tiny material.
  used={};source_rows={};maps={}
  for role in ROLES:
-  row=r['roles'][role];n=row['path'];p=(root/n).resolve()
+  row=r['roles'][role];assert row['kind']=='raw_file';n=row['path'];p=(root/n).resolve()
   assert n.startswith("assets/generated/") and p.is_relative_to(root) and p.is_file()
   assert sha(p)==row['raw_sha256'] and p.stat().st_size==row['bytes'],role
   used[n]=row['raw_sha256'];source_rows[n]={'raw_sha256':row['raw_sha256'],'bytes':row['bytes']}
@@ -45,7 +46,7 @@ def main(root,source):
    return tuple(c/255 for c in p) if isinstance(p,tuple) else (p/255,)
   a,b,c,d=px(ix,iy),px(ix+1,iy),px(ix,iy+1),px(ix+1,iy+1)
   return tuple((aa*(1-fx)+bb*fx)*(1-fy)+(cc*(1-fx)+dd*fx)*fy for aa,bb,cc,dd in zip(a,b,c,d))
- controls=bytearray();heights=bytearray();counts={'visible':0,'protected_a57_holes':0,'outside_tile_holes':0,'road':0,'grass_or_earth':0}
+ controls=bytearray();heights=bytearray();counts={'visible':0,'protected_a57_holes':0,'outside_tile_holes':0,'road':0,'visible_road':0,'grass_or_earth':0}
  for iz in range(256):
   for ix in range(256):
    x,z=-128+ix*.5,-128+iz*.5;u,v=(x+200)/400,(z+125)/250
@@ -57,16 +58,18 @@ def main(root,source):
    counts['road' if road else 'grass_or_earth']+=1
    if not closed(r['tile_world'],x,z):val|=4;counts['outside_tile_holes']+=1
    elif closed(rect,x,z):val|=4;counts['protected_a57_holes']+=1
-   else:counts['visible']+=1
+   else:
+    counts['visible']+=1
+    if road:counts['visible_road']+=1
    controls+=struct.pack('<I',val)
    # Known actual Rev07 vertex relief source formula, CPU approximation only.
    g=smooth(-.015,.043,m[1]-m[0])*(1-b)
    raw=sample(hmaps['earth'],x/2.3,z/2.3,True)[0]*(1-g)+sample(hmaps['grass'],x*.7142857,z*.7142857,True)[0]*g
    taper=smooth(0,1.3,min(19-abs(x+73),25-abs(z+84)))
-   heights+=struct.pack('<f',float(r['base_y'])+raw*float(r['relief_strength'])*taper)
- assert counts['visible']>0 and counts['protected_a57_holes']>0
+   heights+=struct.pack('<f',float(r['base_y']) if road else float(r['base_y'])+raw*float(r['relief_strength'])*taper)
+ assert counts['visible']>0 and counts['protected_a57_holes']>0 and counts['visible_road']>0
  (out/'height.rf').write_bytes(heights);(out/'control.rf').write_bytes(controls)
- proof={'source_raw_sha256':used,'source_stage_sha256':sha(stage_receipt),'world_source_receipt_sha256':sha(source),'world_source_contract_sha256':r['contract_sha256'],'candidate_not_equivalent':True,'tile_world':r['tile_world'],'protected_a57_world_rect':rect,'map_origin':[-128,-128],'region_size':128,'vertex_spacing':.5,'counts':counts,'outputs':{p.name:sha(p) for p in out.iterdir()},'limitations':'Principal 3 maps, CPU raw material approximation, source lawn coverage and moss/wetness not equivalent; no collision changes'}
+ proof={'source_raw_sha256':used,'source_stage_sha256':sha(stage_receipt),'world_source_receipt_sha256':sha(source),'world_source_contract_sha256':r['contract_sha256'],'candidate_not_equivalent':True,'road_underlay_base_y_only':True,'actual_source_relief_strength':r['relief_strength'],'tile_world':r['tile_world'],'protected_a57_world_rect':rect,'map_origin':[-128,-128],'region_size':128,'vertex_spacing':.5,'counts':counts,'outputs':{p.name:sha(p) for p in out.iterdir()},'limitations':'Principal 3 maps, CPU raw material approximation, source lawn coverage and moss/wetness not equivalent; no collision changes'}
  (out/'receipt.json').write_text(json.dumps(proof,indent=2)+'\n')
  print('A139_WORLD_MAPPED_R1_STAGE_READY',counts)
 if __name__=='__main__':

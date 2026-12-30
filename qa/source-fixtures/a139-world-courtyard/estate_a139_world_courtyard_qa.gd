@@ -97,7 +97,7 @@ func snapshot139()->Dictionary:
  for q in lawn_a54.sites:lawn.append(str(q.position))
  var goods:Dictionary=shared_runtime.director.goods.state()
  var inventory:Dictionary=shared_runtime.call("tool_inventory_state")
- return {"collision_count":bodies.size(),"collision_identity_sha256":digest139(bodies),"visual_mesh_count":meshes.size(),"visual_geometry_sha256":digest139(meshes),"tree_root_count":roots.size(),"tree_roots_sha256":digest139(roots),"lawn_root_count":lawn.size(),"lawn_roots_sha256":digest139(lawn),"stone_positions_sha256":digest139(home.stone_positions),"a57_visible":a57139.is_visible_in_tree(),"a57_mesh_id":a57139.mesh.get_instance_id(),"facade":home.house.facade_a55_proof(),"fixtures":lights_a55.fixture_count,"goods_sha256":digest139(goods),"inventory_sha256":digest139(inventory),"clock":simulation_climate.clock.state(),"tree_lighting":tree_light_a122.proof()}
+ return {"collision_count":bodies.size(),"collision_records":bodies,"collision_identity_sha256":digest139(bodies),"visual_mesh_count":meshes.size(),"mesh_records":meshes,"visual_geometry_sha256":digest139(meshes),"tree_root_count":roots.size(),"tree_records":roots,"tree_roots_sha256":digest139(roots),"lawn_root_count":lawn.size(),"lawn_roots_sha256":digest139(lawn),"stone_positions_sha256":digest139(home.stone_positions),"a57_visible":a57139.is_visible_in_tree(),"a57_mesh_id":a57139.mesh.get_instance_id(),"facade":home.house.facade_a55_proof(),"fixtures":lights_a55.fixture_count,"goods_sha256":digest139(goods),"inventory_sha256":digest139(inventory),"clock":simulation_climate.clock.state(),"tree_lighting":tree_light_a122.proof()}
 func ray139(points:Array[Vector2])->Array:
  var rows:Array=[]
  var space:PhysicsDirectSpaceState3D=get_world_3d().direct_space_state
@@ -109,8 +109,23 @@ func ray139(points:Array[Vector2])->Array:
    rows.append({"xz":[xz.x,xz.y],"hit":false})
   else:
    var body:Node=hit.collider as Node
-   rows.append({"xz":[xz.x,xz.y],"hit":true,"position":str(hit.position),"normal":str(hit.normal),"path":str(body.get_path()) if body else "non_node","is_a57":body!=null and body.get_parent()==a57139})
+   rows.append({"xz":[xz.x,xz.y],"hit":true,"position":str(hit.position),"normal":str(hit.normal),"path":str(body.get_path()) if body else "non_node","is_a57":body!=null and body.get_parent()==a57139,"is_physical_road":body!=null and str(body.get_parent().name).begins_with("PhysicalRuttedFarmLane")})
  return rows
+func state_gate139(tag:String,before:Dictionary,physical_before:Array,points:Array[Vector2],camera_pose:Transform3D,probe_pose:Transform3D,expected_tile_visible:bool,expected_update:int)->bool:
+ var after:Dictionary=snapshot139();var after_rays:Array=ray139(points)
+ var fields:Dictionary={};var differences:Array=[]
+ for key in before:
+  fields[key]=after.has(key) and before[key]==after[key]
+  if not fields[key]:differences.append(key)
+ var flags:Dictionary={"all_snapshot_fields_exact":differences.is_empty(),"direct_rays_exact":after_rays==physical_before,"camera_exact":cam139.global_transform==camera_pose,"probe_pose_exact":probe139.global_transform==probe_pose,"source_material_exact":tile139.material_override==original139,"tile_visibility_expected":tile139.is_visible_in_tree()==expected_tile_visible,"probe_mask_exact":probe139.reflection_mask==original_mask139,"probe_update_expected":probe139.update_mode==expected_update,"diagnostic_tree_paused":get_tree().paused}
+ var ok:bool=true
+ for flag in flags:
+  if not flags[flag]:ok=false
+ # Persist actual changed records (full after snapshot and rays) before any rejection.
+ var details:Dictionary={"tag":tag,"ok":ok,"field_equal":fields,"changed_fields":differences,"flags":flags,"before_rays":physical_before,"after_rays":after_rays,"after_snapshot":after,"camera_before":str(camera_pose),"camera_after":str(cam139.global_transform),"probe_before":str(probe_pose),"probe_after":str(probe139.global_transform),"mask_before":original_mask139,"mask_after":probe139.reflection_mask,"update_expected":expected_update,"update_after":probe139.update_mode,"root_process_mode":process_mode}
+ if not write139("state-"+tag+".json",details):return false
+ print("A139_WORLD_CANONICAL_STATE_GATE ",JSON.stringify({"tag":tag,"ok":ok,"changed_fields":differences,"flags":flags}))
+ return ok
 func world_receipt139(sample:Dictionary,protected:Rect2)->Dictionary:
  var material:Dictionary=json139(inspector.inspect(original139))
  var params:Dictionary=inspector.params(original139)
@@ -166,9 +181,9 @@ func world_receipt139(sample:Dictionary,protected:Rect2)->Dictionary:
  # The actual A66 global micro installation rewrites even the Rev07 courtyard
  # material to Grass001 displacement; never replace that receipt with Grass005.
  var expected_height:bool=roles.get("grass_height",{}).get("path","")=="assets/generated/pasture-a22/Grass001-displacement.jpg"
- var expected_unbound:bool=unbound.size()==2 and unbound.has("grass_ao") and unbound.has("grass_rough")
- var complete:bool=role_complete and expected_height and expected_unbound
- var contract:Dictionary={"source_shader_sha256":material.sha256,"source_tile_path":str(tile139.get_path()),"tile_world":[TILE.position.x,TILE.position.y,TILE.size.x,TILE.size.y],"base_y":tile139.global_position.y,"protected_a57_world_rect":[protected.position.x,protected.position.y,protected.size.x,protected.size.y],"roles":roles,"material_receipt":material,"samplers":samplers,"unbound_samplers":unbound,"unresolved_samplers":unresolved,"actual_world_source_mapping_complete":complete,"candidate_mapping_ready":false,"grass_height_source_overwrite_expected":expected_height,"expected_unbound_classification":expected_unbound,"runtime_source_payloads":dynamic_payloads,"uniforms":uniforms,"relief_strength":params.get("relief_strength",null),"contact_strength":params.get("contact_strength",null),"wetness":params.get("wetness",params.get("rain_wetness",null)),"scenario":scenario139,"weather_sample":json139(sample),"clock_state":json139(simulation_climate.clock.state())}
+ var expected_bound:bool=unbound.is_empty() and roles.get("grass_rough",{}).get("path","")=="assets/generated/pasture-a22/Grass001-roughness.jpg" and samplers.get("grass_ao",{}).get("path","")=="assets/generated/pasture-a22/Grass001-ambientocclusion.jpg"
+ var complete:bool=role_complete and expected_height and expected_bound
+ var contract:Dictionary={"source_shader_sha256":material.sha256,"source_tile_path":str(tile139.get_path()),"tile_world":[TILE.position.x,TILE.position.y,TILE.size.x,TILE.size.y],"base_y":tile139.global_position.y,"protected_a57_world_rect":[protected.position.x,protected.position.y,protected.size.x,protected.size.y],"roles":roles,"material_receipt":material,"samplers":samplers,"unbound_samplers":unbound,"unresolved_samplers":unresolved,"actual_world_source_mapping_complete":complete,"candidate_mapping_ready":complete,"grass_height_source_overwrite_expected":expected_height,"expected_bound_classification":expected_bound,"runtime_source_payloads":dynamic_payloads,"uniforms":uniforms,"relief_strength":params.get("relief_strength",null),"contact_strength":params.get("contact_strength",null),"wetness":params.get("wetness",params.get("rain_wetness",null)),"scenario":scenario139,"weather_sample":json139(sample),"clock_state":json139(simulation_climate.clock.state())}
  var result:Dictionary=contract.duplicate(true);result["actual_world"]=true;result["fixture_not_world"]=false;result["contract_sha256"]=digest139(contract);result["source_contract"]=contract
  print("A139_WORLD_ACTUAL_MATERIAL_CLASSIFICATION ",JSON.stringify({"complete":complete,"expected_grass_height":expected_height,"unbound":unbound.keys(),"unresolved":unresolved,"sampler_count":samplers.size(),"role_count":roles.size(),"runtime_count":dynamic_payloads.size()}))
  return result
@@ -213,6 +228,10 @@ func run139()->void:
  checkpoint139("refresh-mask-start");gm66.refresh(true);checkpoint139("refresh-mask-done")
  checkpoint139("refresh-gravel-start");gravel66.refresh(true);checkpoint139("refresh-gravel-done")
  checkpoint139("refresh-trees-start");trees86.refresh(true);checkpoint139("refresh-trees-done")
+ # Real simulation is paused only for this isolated camera comparison; source collision objects remain enabled.
+ get_tree().paused=true
+ await get_tree().physics_frame
+ checkpoint139("qa-tree-paused")
  cam139=get_viewport().get_camera_3d();if not cam139:fail139("current camera missing");return
  focal.update_state(cam139.global_position.distance_to(focal.global_position+Vector3.UP*focal.height*.28),true)
  if gm66.active or focal.state!=0:fail139("exact source LOD owner mismatch");return
@@ -243,11 +262,12 @@ func run139()->void:
   for z in range(-108,-59,6):points.append(Vector2(x,z))
  for ux in [.2,.5,.8]:
   for uz in [.2,.5,.8]:points.append(protected.position+protected.size*Vector2(ux,uz))
- points.append_array([Vector2(216.,0.),Vector2(-198.,-75.),Vector2(-197.,-75.),Vector2(-93.,-109.),Vector2(-53.,-59.)])
+ points.append_array([Vector2(-62.5,-63.),Vector2(-64.,-62.),Vector2(-80.,-2.),Vector2(216.,0.),Vector2(-198.,-75.),Vector2(-197.,-75.),Vector2(-93.,-109.),Vector2(-53.,-59.)])
  await get_tree().physics_frame
  checkpoint139("physical-ray-start")
  var physical_before:Array=ray139(points)
  if not physical_before.any(func(row):return row.get("is_a57",false)):fail139("actual A57 collision witness missing");return
+ if not physical_before.any(func(row):return row.get("is_physical_road",false)):fail139("actual physical farm road collision witness missing");return
  checkpoint139("physical-ray-done")
  var before:Dictionary=snapshot139()
  checkpoint139("protected-snapshot-done")
@@ -267,17 +287,18 @@ func run139()->void:
  if mode139=="source":
   if not await shot139("original-restored"):return
   probe139.update_mode=original_update139
-  if snapshot139()!=before or ray139(points)!=physical_before or cam139.global_transform!=camera_pose or probe139.global_transform!=pose or tile139.material_override!=original139 or not tile139.is_visible_in_tree() or probe139.reflection_mask!=original_mask139 or probe139.update_mode!=original_update139:fail139("source-only canonical state changed");return
+  if not state_gate139("source-restored",before,physical_before,points,camera_pose,pose,true,original_update139):fail139("source-only canonical state changed; inspect state-source-restored.json");return
   if not receipt.actual_world_source_mapping_complete:fail139("actual world source role classification incomplete; preserved actual source captures and detailed sampler receipt");return
   if not write139("proof.json",{"actual_world":true,"source_only":true,"candidate_executed":false,"source_receipt_sha256":FileAccess.get_sha256(out139.path_join("world-source-receipt.json")),"shots":shots139,"geometry_preserved":true,"a55_preserved":true,"physical_preserved":true,"source_material_restored":true,"probe_mask_restored":true,"probe_update_restored":true,"scenario":scenario139,"camera_parity":true,"visual_acceptance":false}):return
   print("A139_ACTUAL_WORLD_SOURCE_RECEIPT_PASS ",scenario139);get_tree().quit(0);return
- if not receipt.actual_world_source_mapping_complete or not receipt.candidate_mapping_ready:fail139("candidate mapping requires separately approved explicit unbound source PBR handling");return
+ if not receipt.actual_world_source_mapping_complete or not receipt.candidate_mapping_ready:fail139("candidate requires complete exact actual raw source roles");return
  var binding:Dictionary=load_binding139(receipt)
  if binding.is_empty():fail139("mapped world candidate binding missing/unverified");return
  var adapter:Script=load("res://a139_world_candidate_adapter.gd") as Script
  if not adapter or not adapter.can_instantiate():fail139("Terrain3D adapter unavailable");return
  alternate139=adapter.new() as Node3D
  if not alternate139:fail139("Terrain3D adapter allocation");return
+ alternate139.process_mode=Node.PROCESS_MODE_ALWAYS # Only candidate renderer subtree runs while source estate stays paused.
  add_child(alternate139)
  checkpoint139("candidate-install-start")
  var installed:Dictionary=await alternate139.call("install",cam139,tile139,binding,TILE,protected)
@@ -285,7 +306,7 @@ func run139()->void:
  checkpoint139("candidate-install-done")
  tile139.hide()
  await get_tree().physics_frame
- if snapshot139()!=before or ray139(points)!=physical_before or cam139.global_transform!=camera_pose:fail139("candidate altered source physical/geometry/clock");return
+ if not state_gate139("candidate-installed",before,physical_before,points,camera_pose,pose,false,ReflectionProbe.UPDATE_ALWAYS):fail139("candidate altered source physical/geometry/clock; inspect exact state receipt");return
  if not await shot139("alternate-probe-on"):return
  probe139.reflection_mask=0
  if not await shot139("alternate-probe-off"):return
@@ -293,8 +314,8 @@ func run139()->void:
  alternate139.queue_free();await get_tree().process_frame;await get_tree().physics_frame;tile139.show()
  if not await shot139("original-restored"):return
  probe139.update_mode=original_update139
- if snapshot139()!=before or ray139(points)!=physical_before or cam139.global_transform!=camera_pose or probe139.global_transform!=pose or tile139.material_override!=original139 or probe139.reflection_mask!=original_mask139:fail139("restore parity");return
- if not write139("proof.json",{"actual_world":true,"source_only":false,"scenario":scenario139,"candidate_non_equivalent":true,"geometry_preserved":true,"physical_preserved":true,"a55_preserved":true,"source_material_restored":true,"probe_mask_restored":true,"candidate":installed,"shots":shots139,"physical_after":physical_before,"visual_acceptance":false}):return
+ if not state_gate139("candidate-restored",before,physical_before,points,camera_pose,pose,true,original_update139):fail139("restore parity; inspect exact state receipt");return
+ if not write139("proof.json",{"actual_world":true,"source_only":false,"scenario":scenario139,"candidate_non_equivalent":true,"geometry_preserved":true,"physical_preserved":true,"a55_preserved":true,"source_material_restored":true,"probe_mask_restored":true,"probe_update_restored":true,"camera_parity":true,"candidate":installed,"shots":shots139,"physical_after":physical_before,"visual_acceptance":false}):return
  print("A139_ACTUAL_WORLD_COURTYARD_CAPTURED_REVIEW_REQUIRED ",scenario139," ",mode139);get_tree().quit(0)
 func load_binding139(current:Dictionary)->Dictionary:
  # Prior actual source-only run's exact bytes; builder must bind candidate to it.
@@ -304,13 +325,21 @@ func load_binding139(current:Dictionary)->Dictionary:
  var prior:Variant=JSON.parse_string(FileAccess.get_file_as_string(prior_path))
  var conf:Variant=JSON.parse_string(FileAccess.get_file_as_string(config_path))
  if not prior is Dictionary or not conf is Dictionary:return {}
- if prior.get("actual_world")!=true or prior.get("fixture_not_world")!=false or prior.get("source_contract")!=json139(current.source_contract) or prior.get("contract_sha256")!=current.contract_sha256:return {}
+ if prior.get("actual_world")!=true or prior.get("fixture_not_world")!=false:return {}
+ if prior.get("source_contract")!=json139(current.source_contract) or prior.get("contract_sha256")!=current.contract_sha256:
+  var diff:Array=[];var a:Dictionary=prior.get("source_contract",{});var c:Dictionary=json139(current.source_contract)
+  for key in a:
+   if not c.has(key) or c[key]!=a[key]:diff.append(key)
+  for key in c:
+   if not a.has(key):diff.append(key)
+  write139("source-contract-mismatch.json",{"changed_fields":diff,"prior":a,"current":c})
+  return {}
  if conf.get("world_source_receipt_sha256")!=FileAccess.get_sha256(prior_path) or conf.get("world_source_contract_sha256")!=current.contract_sha256 or conf.get("variant")!=mode139 or conf.get("scenario")!=scenario139 or conf.get("candidate_not_equivalent")!=true:return {}
  if conf.get("tile_world")!=current.tile_world or conf.get("protected_a57_world_rect")!=current.protected_a57_world_rect:return {}
  if not conf.get("source_raw_sha256") is Dictionary or not conf.get("outputs") is Dictionary:return {}
  for role in ROLES:
   var row:Dictionary=current.roles[role]
-  if conf.source_raw_sha256.get(row.path)!=row.raw_sha256:return {}
+  if row.kind!="raw_file" or conf.source_raw_sha256.get(row.path)!=row.raw_sha256:return {}
  for rel in conf.outputs:
   if not str(rel).begins_with("a139-world-pilot/") or ".." in str(rel) or FileAccess.get_sha256("res://"+str(rel))!=conf.outputs[rel]:return {}
  return conf
