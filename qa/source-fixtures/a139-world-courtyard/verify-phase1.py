@@ -7,6 +7,8 @@ assert proof["actual_world"] and proof["source_only"] and not proof["candidate_e
 assert all(proof[x] for x in ("geometry_preserved","a55_preserved","physical_preserved","source_material_restored","probe_mask_restored","probe_update_restored","camera_parity"))
 assert proof["source_receipt_sha256"]==hashlib.sha256((p/"world-source-receipt.json").read_bytes()).hexdigest()
 assert r["actual_world"] and not r["fixture_not_world"] and r["tile_world"]==[-92,-109,38,50] and abs(r["base_y"]-.04)<1e-4
+assert abs(r["protected_a57_y_min"]-.041)<1e-6 and r["protected_a57_y_max"]>r["protected_a57_y_min"] and r["protected_a57_y_min"]-r["base_y"]>=.0005
+assert r["protected_a57_visual_owner"]["ok"] and r["protected_a57_visual_owner"]["base_shader_sha256"]=="320311a4a2270863a47a30eca970697493243045910d6da639c27d3c80f931f7" and r["protected_a57_visual_owner"]["visual_floor_min_y"]-r["base_y"]>=.0005
 assert r["actual_world_source_mapping_complete"] and r["candidate_mapping_ready"] and r["grass_height_source_overwrite_expected"] and r["expected_bound_classification"]
 assert r["roles"]["grass_height"]["path"]=="assets/generated/pasture-a22/Grass001-displacement.jpg" and len(r["roles"])==17
 assert len(r["samplers"])==27 and len(r["unresolved_samplers"])==0 and not r["unbound_samplers"]

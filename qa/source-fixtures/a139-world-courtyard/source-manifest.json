@@ -4,8 +4,8 @@
     "bytes": 2452
   },
   "stage_a139_world_r1.py": {
-    "sha256": "6d181e6a7be21bf6dab4a0fcd112135f65c6d1f95c15edb354ac709fb31488e6",
-    "bytes": 6156
+    "sha256": "f8473942ea7f46b7c5c88e9494ceb737bcc19def503ebb17cfc90cfbb5ad4faa",
+    "bytes": 8466
   },
   "estate_a139_world_courtyard_qa.tscn": {
     "sha256": "9e74afc4aed122c88fdf4d26c378968b7c314bb20990aa45d6124c23cf41f063",
@@ -16,28 +16,28 @@
     "bytes": 2140
   },
   "a139_world_candidate_adapter.gd": {
-    "sha256": "340b0bbbd0ba213031025b8b97d1061ed5c61161d95450fcc79cdf3d6e02b991",
-    "bytes": 8271
+    "sha256": "fbba53e761b95c116ca047e8ac7f38f2d7c4028a19371945fc7536b6bf57cce6",
+    "bytes": 12242
   },
   "extension-manifest.json": {
     "sha256": "4e93478df15e35fc5e1b00aaa64ba686b4b10d312c6edaac974b5267082ef571",
     "bytes": 1268
   },
   "bind_a139_world_candidate.py": {
-    "sha256": "8add84b15c56f16fe8c00ad6b8124a585d8e8159d41269e11a9200b7bd2179b4",
-    "bytes": 3420
+    "sha256": "c4c5b327e6ccd5098fc1022cb847352d476dcfb924ce38b6ad62f1a2a572bc5f",
+    "bytes": 3547
   },
   "stage_a139_world_extension.py": {
     "sha256": "94630f65c41f775b1765aeb7efd2e5eaddafd71e2ae86ed402e87972e7cb4629",
     "bytes": 2508
   },
   "verify-phase1.py": {
-    "sha256": "ec981c14c432eb779d00ee68ea0bb7640424be660d1e14a02d108e8b0729e540",
-    "bytes": 6451
+    "sha256": "786ddb82ee80951716554841508c0ed0286a79af2f5d86c81d521f0efe32e9a6",
+    "bytes": 6848
   },
   "estate_a139_world_courtyard_qa.gd": {
-    "sha256": "2e89a68a3aaef4c98a554391cab14fc4fab38b5fa078f8c76bdc46f664a82d63",
-    "bytes": 36863
+    "sha256": "700fadc3e929b6654ecab0814034eb240c8e0174950f66ab8c813d15607e5216",
+    "bytes": 40640
   },
   "observed-actual-material-samplers.json": {
     "sha256": "4b7c96c0689eea8e07deb41670a2374b2b95165573a5ed1b52ed34ceddf916c3",
@@ -56,7 +56,11 @@
     "bytes": 5459
   },
   "verify-phase2.py": {
-    "sha256": "781aed985bbaff38e3d5ad6d118d5e5e3005e4c3479e268f46f4621eb2ffba04",
-    "bytes": 5366
+    "sha256": "85fb88d1a70700d27e7703cf6a62b37a5e4a5db88358d6ec0b3cb9a5e627e746",
+    "bytes": 10204
+  },
+  "prior-r4-daylight-gap-mask.json": {
+    "sha256": "933195563e74609e0c51956392fa6b42cfb17a5504f4d32f3eabb022ef3df432",
+    "bytes": 7485
   }
 }

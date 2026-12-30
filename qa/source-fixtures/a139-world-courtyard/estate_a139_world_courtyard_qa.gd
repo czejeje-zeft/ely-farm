@@ -83,6 +83,34 @@ func seek139()->Dictionary:
  var ghi:float=794. if scenario139=="daylight" else (515. if scenario139=="overcast" else 0.)
  if absf(float(sample.cloud_cover_pct)-cloud)>.01 or absf(float(sample.solar_wm2)-ghi)>.01:return {}
  return sample
+func a57_visual_floor139()->Dictionary:
+ # Actual A57 base uses the courtyard A125 material override. Its exact
+ # shader only displaces VERTEX.y inside micro_patch and that branch clamps
+ # local y>=.001. Verify real active base/micro material owners and transforms,
+ # not just the undisplaced collision mesh bounds.
+ var sh_sha:String="320311a4a2270863a47a30eca970697493243045910d6da639c27d3c80f931f7"
+ var sh_path:String="res://courtyard_a125r2_lawn_pbr_candidate.gdshader"
+ var m:ShaderMaterial=a57139.material_override as ShaderMaterial
+ var bounds:AABB=a57139.global_transform*a57139.get_aabb()
+ var floor_y:float=bounds.position.y;var patches:Array=[]
+ var origin:=Vector2(a57139.global_position.x,a57139.global_position.z)
+ var corner:=Vector2(bounds.position.x,bounds.position.z)-origin
+ var extent:=Vector2(bounds.size.x,bounds.size.z)
+ if not m or not m.shader or m.shader.resource_path!=sh_path or m.shader.code.sha256_text()!=sh_sha or m.get_shader_parameter("micro_patch")==true:return {"ok":false,"reason":"unexpected active A57 base shader/vertex displacement"}
+ if m.get_shader_parameter("estate_origin_world")!=origin or Vector2(m.get_shader_parameter("control_corner")).distance_to(corner)>.0001 or Vector2(m.get_shader_parameter("control_size")).distance_to(extent)>.0001:return {"ok":false,"reason":"actual A57 control rectangle does not match physical source bounds"}
+ var active_count:int=0
+ for node in [micro60.near_node,micro60.medium_node]:
+  var mesh:MeshInstance3D=node as MeshInstance3D
+  if not mesh:return {"ok":false,"reason":"A57 micro mesh unavailable"}
+  var mat:ShaderMaterial=mesh.material_override as ShaderMaterial
+  if not mat or not mat.shader or mat.shader.resource_path!=sh_path or mat.shader.code.sha256_text()!=sh_sha or mat.get_shader_parameter("micro_patch")!=true or not mesh.global_basis.is_equal_approx(Basis.IDENTITY):return {"ok":false,"reason":"unexpected exact A57 micro shader/vertex transform"}
+  var lower:float=mesh.global_position.y+.001
+  if mat.get_shader_parameter("estate_origin_world")!=origin or Vector2(mat.get_shader_parameter("control_corner")).distance_to(corner)>.0001 or Vector2(mat.get_shader_parameter("control_size")).distance_to(extent)>.0001:return {"ok":false,"reason":"actual A57 micro control rectangle differs"}
+  if mesh.is_visible_in_tree():floor_y=minf(floor_y,lower);active_count+=1
+  patches.append({"name":str(mesh.name),"visible":mesh.is_visible_in_tree(),"shader":mat.shader.resource_path,"shader_sha256":mat.shader.code.sha256_text(),"clamped_world_y_floor":lower})
+ var clip_enabled:bool=m.get_shader_parameter("clip_enabled")==true
+ var ok:bool=a57139.is_visible_in_tree() and floor_y-tile139.global_position.y>=.0005 and active_count==(2 if clip_enabled else 0)
+ return {"ok":ok,"base_shader":m.shader.resource_path,"base_shader_sha256":m.shader.code.sha256_text(),"base_micro_patch":m.get_shader_parameter("micro_patch"),"base_clip_enabled":m.get_shader_parameter("clip_enabled"),"base_mesh_floor_y":bounds.position.y,"visible_micro_patches":patches,"visual_floor_min_y":floor_y,"control_origin":str(origin),"control_corner":str(corner),"control_extent":str(extent),"active_micro_count":active_count,"clip_owner_consistent":active_count==(2 if clip_enabled else 0)}
 func snapshot139()->Dictionary:
  # Hash source identities/transforms without serializing or changing gameplay.
  var bodies:Array=[]
@@ -100,7 +128,7 @@ func snapshot139()->Dictionary:
  for q in lawn_a54.sites:lawn.append(str(q.position))
  var goods:Dictionary=shared_runtime.director.goods.state()
  var inventory:Dictionary=shared_runtime.call("tool_inventory_state")
- return {"collision_count":bodies.size(),"collision_records":bodies,"collision_identity_sha256":digest139(bodies),"visual_mesh_count":meshes.size(),"mesh_records":meshes,"visual_geometry_sha256":digest139(meshes),"tree_root_count":roots.size(),"tree_records":roots,"tree_roots_sha256":digest139(roots),"lawn_root_count":lawn.size(),"lawn_roots_sha256":digest139(lawn),"stone_positions_sha256":digest139(home.stone_positions),"a57_visible":a57139.is_visible_in_tree(),"a57_mesh_id":a57139.mesh.get_instance_id(),"facade":home.house.facade_a55_proof(),"fixtures":lights_a55.fixture_count,"goods_sha256":digest139(goods),"inventory_sha256":digest139(inventory),"clock":simulation_climate.clock.state(),"tree_lighting":tree_light_a122.proof()}
+ return {"collision_count":bodies.size(),"collision_records":bodies,"collision_identity_sha256":digest139(bodies),"visual_mesh_count":meshes.size(),"mesh_records":meshes,"visual_geometry_sha256":digest139(meshes),"tree_root_count":roots.size(),"tree_records":roots,"tree_roots_sha256":digest139(roots),"lawn_root_count":lawn.size(),"lawn_roots_sha256":digest139(lawn),"stone_positions_sha256":digest139(home.stone_positions),"a57_visible":a57139.is_visible_in_tree(),"a57_mesh_id":a57139.mesh.get_instance_id(),"a57_material_id":a57139.material_override.get_instance_id() if a57139.material_override else 0,"a57_micro_material_ids":[micro60.near_mat.get_instance_id(),micro60.medium_mat.get_instance_id()],"a57_visual_source_floor":a57_visual_floor139(),"facade":home.house.facade_a55_proof(),"fixtures":lights_a55.fixture_count,"goods_sha256":digest139(goods),"inventory_sha256":digest139(inventory),"clock":simulation_climate.clock.state(),"tree_lighting":tree_light_a122.proof()}
 func ray139(points:Array[Vector2])->Array:
  var rows:Array=[]
  var space:PhysicsDirectSpaceState3D=get_world_3d().direct_space_state
@@ -278,8 +306,10 @@ func world_receipt139(sample:Dictionary,protected:Rect2)->Dictionary:
  # material to Grass001 displacement; never replace that receipt with Grass005.
  var expected_height:bool=roles.get("grass_height",{}).get("path","")=="assets/generated/pasture-a22/Grass001-displacement.jpg"
  var expected_bound:bool=unbound.is_empty() and roles.get("grass_rough",{}).get("path","")=="assets/generated/pasture-a22/Grass001-roughness.jpg" and samplers.get("grass_ao",{}).get("path","")=="assets/generated/pasture-a22/Grass001-ambientocclusion.jpg"
- var complete:bool=role_complete and expected_height and expected_bound
- var contract:Dictionary={"source_shader_sha256":material.sha256,"source_tile_path":str(tile139.get_path()),"tile_world":[TILE.position.x,TILE.position.y,TILE.size.x,TILE.size.y],"base_y":tile139.global_position.y,"protected_a57_world_rect":[protected.position.x,protected.position.y,protected.size.x,protected.size.y],"roles":roles,"material_receipt":material,"samplers":samplers,"unbound_samplers":unbound,"unresolved_samplers":unresolved,"actual_world_source_mapping_complete":complete,"candidate_mapping_ready":complete,"grass_height_source_overwrite_expected":expected_height,"expected_bound_classification":expected_bound,"runtime_source_payloads":dynamic_payloads,"uniforms":uniforms,"relief_strength":params.get("relief_strength",null),"contact_strength":params.get("contact_strength",null),"wetness":params.get("wetness",params.get("rain_wetness",null)),"scenario":scenario139,"weather_sample":json139(sample),"clock_state":json139(simulation_climate.clock.state())}
+ var a57_visual:Dictionary=a57_visual_floor139()
+ var complete:bool=role_complete and expected_height and expected_bound and a57_visual.get("ok",false)
+ var a57_bounds:AABB=a57139.global_transform*a57139.get_aabb()
+ var contract:Dictionary={"protected_a57_y_min":a57_bounds.position.y,"protected_a57_y_max":a57_bounds.end.y,"protected_a57_visual_owner":a57_visual,"source_shader_sha256":material.sha256,"source_tile_path":str(tile139.get_path()),"tile_world":[TILE.position.x,TILE.position.y,TILE.size.x,TILE.size.y],"base_y":tile139.global_position.y,"protected_a57_world_rect":[protected.position.x,protected.position.y,protected.size.x,protected.size.y],"roles":roles,"material_receipt":material,"samplers":samplers,"unbound_samplers":unbound,"unresolved_samplers":unresolved,"actual_world_source_mapping_complete":complete,"candidate_mapping_ready":complete,"grass_height_source_overwrite_expected":expected_height,"expected_bound_classification":expected_bound,"runtime_source_payloads":dynamic_payloads,"uniforms":uniforms,"relief_strength":params.get("relief_strength",null),"contact_strength":params.get("contact_strength",null),"wetness":params.get("wetness",params.get("rain_wetness",null)),"scenario":scenario139,"weather_sample":json139(sample),"clock_state":json139(simulation_climate.clock.state())}
  var result:Dictionary=contract.duplicate(true);result["actual_world"]=true;result["fixture_not_world"]=false;result["contract_sha256"]=digest139(contract);result["source_contract"]=contract
  print("A139_WORLD_ACTUAL_MATERIAL_CLASSIFICATION ",JSON.stringify({"complete":complete,"expected_grass_height":expected_height,"unbound":unbound.keys(),"unresolved":unresolved,"sampler_count":samplers.size(),"role_count":roles.size(),"runtime_count":dynamic_payloads.size()}))
  return result
@@ -401,7 +431,7 @@ func run139()->void:
  alternate139.process_mode=Node.PROCESS_MODE_ALWAYS # Only candidate renderer subtree runs while source estate stays paused.
  add_child(alternate139)
  checkpoint139("candidate-install-start")
- var installed:Dictionary=await alternate139.call("install",cam139,tile139,binding,TILE,protected)
+ var installed:Dictionary=await alternate139.call("install",cam139,tile139,binding,TILE,protected,a57139)
  if not installed.get("ok",false):fail139("candidate install "+str(installed));return
  checkpoint139("candidate-install-done")
  tile139.hide()
