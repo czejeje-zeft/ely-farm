@@ -1,0 +1,148 @@
+name: FB01 exact A35 grain bank source corrugation A/B
+on:
+  push:
+    branches: [syn-fb01-exact-a35-shed-source-ab]
+    paths:
+      - ".github/workflows/native-fb01-feedbank-source-ab.yml"
+      - "qa/source-fixtures/fb01-feedbank/**"
+permissions:
+  contents: read
+jobs:
+  exact_fb01_source_ab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/native-fb01-feedbank-source-ab.yml
+            /qa/source-fixtures/fb01-feedbank/
+            /native/feedbank_a19_builder.gd
+            /native/feedbank_a19_ledger.gd
+            /native/feedbank_a19_port.gd
+            /native/workshop_a17_shutter.gd
+            /native/estate_interactable.gd
+            /native/estate_geometry.gd
+            /native/estate_geometry_a35.gd
+            /assets/source-crop-a16/manifest.json
+            /assets/source-crop-a16/concrete-neutral.jpg
+            /assets/source-crop-a16/concrete_floor-nor_gl.jpg
+            /assets/source-crop-a16/gravel_ground_01-diffuse.jpg
+            /assets/source-crop-a16/gravel_ground_01-nor_gl.jpg
+            /assets/source-workshop-a17/materials/
+            /assets/source-feedbank-a19/manifest.json
+            /assets/source-feedbank-a19/pallet-lod1.glb
+            /assets/source-feedbank-a19/sack-lod1.glb
+            /dist/textures/lawn_v5_diff.jpg
+            /dist/textures/lawn_v5_normal.jpg
+      - name: Exact branch scope and source materialization (not entire estate)
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/fb01-proof"; mkdir -p "$out"
+          printf 'SOURCE ONLY: exact one A35 grain bank, same neutral fixture/three original and candidate views, no whole-world or visual acceptance\n' > "$out/SCOPE.txt"
+          test "$(git rev-parse HEAD^)" = 2dec8ab1d2245c1d79e648ec31b449958afd55cb
+          test "$(git diff --name-only HEAD^ HEAD | wc -l)" = 8
+          test "$(git diff --diff-filter=A --name-only HEAD^ HEAD | wc -l)" = 8
+          git diff --name-only HEAD^ HEAD | grep -Ev '^(qa/source-fixtures/fb01-feedbank/|\.github/workflows/native-fb01-feedbank-source-ab\.yml$)' > "$out/unexpected-paths.txt" || true
+          test ! -s "$out/unexpected-paths.txt"
+          python qa/source-fixtures/fb01-feedbank/stage.py "$GITHUB_WORKSPACE" "$RUNNER_TEMP/fb01-native" "$out"
+      - name: Exact Godot 4.8 and bounded native Compatibility software renderer
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot"
+          cd "$RUNNER_TEMP/godot"
+          release=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
+          curl -fL --retry 2 "$release/Godot_v4.8-stable_linux.x86_64.zip" -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+          command -v xvfb-run || (sudo apt-get update -qq && sudo apt-get install -y -qq xvfb xauth libgl1-mesa-dri)
+          python -m pip install Pillow
+      - name: Import only exact selected source files, native render six matched views
+        shell: bash
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+          LP_NUM_THREADS: "4"
+          MESA_GL_VERSION_OVERRIDE: "3.3"
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/fb01-native"; out="$RUNNER_TEMP/fb01-proof"; godot=Godot_v4.8-stable_linux.x86_64
+          export XDG_DATA_HOME="$RUNNER_TEMP/fb01-xdg/data" XDG_CONFIG_HOME="$RUNNER_TEMP/fb01-xdg/config" XDG_CACHE_HOME="$RUNNER_TEMP/fb01-xdg/cache"
+          mkdir -p "$XDG_DATA_HOME" "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME"
+          timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$out/import-source.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' "$out/import-source.log"; then exit 1; fi
+          python - "$stage" "$out" <<'PY'
+          from pathlib import Path
+          import hashlib,json,sys
+          stage,out=map(Path,sys.argv[1:])
+          receipt=json.loads((out/'stage-receipt.json').read_text())
+          sources=[r for r in receipt['rows'] if r['dest'].endswith('.jpg')]
+          assert len(sources)==12 and len({r['dest'] for r in sources})==12,sources
+          sha=lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+          direct={stage/(r['dest']+'.import') for r in sources}
+          assert all(p.is_file() for p in direct),sorted(map(str,direct))
+          assert all(sha(stage/r['dest'])==r['sha256'] for r in sources),sources
+          # Enumerate all generated sidecars only for exact scope receipt, never for edits.
+          found=set((stage/'assets/generated').rglob('*.jpg.import'))|set((stage/'assets/generated').rglob('*.png.import'))
+          embedded=sorted(found-direct)
+          assert direct<=found,sorted(str(p.relative_to(stage)) for p in embedded)
+          crop_dir=stage/'assets/generated/feedbank-a19'
+          assert all(p.parent==crop_dir and p.with_suffix('').is_file() for p in embedded),embedded
+          def stamp(p):
+              image=p.with_suffix('')
+              return {'sidecar':str(p.relative_to(stage)),'sidecar_sha256':sha(p),'image':str(image.relative_to(stage)),'image_sha256':sha(image)}
+          before=[stamp(p) for p in embedded]
+          (out/'embedded-imports-before.json').write_text(json.dumps(before,indent=2))
+          edited=[]
+          for imp in sorted(direct):
+              t=imp.read_text()
+              assert 'mipmaps/generate=' in t,imp
+              t=t.replace('mipmaps/generate=false','mipmaps/generate=true')
+              if 'normal' in imp.name or 'nor_gl' in imp.name:
+                  assert 'compress/normal_map=' in t,imp
+                  t=t.replace('compress/normal_map=0','compress/normal_map=1')
+              imp.write_text(t)
+              assert 'mipmaps/generate=true' in t,imp
+              if 'normal' in imp.name or 'nor_gl' in imp.name:assert 'compress/normal_map=1' in t,imp
+              edited.append(stamp(imp))
+          assert [stamp(p) for p in embedded]==before
+          (out/'direct-imports-edited.json').write_text(json.dumps(edited,indent=2))
+          PY
+          timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$out/import-mips.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' "$out/import-mips.log"; then exit 1; fi
+          python - "$stage" "$out" <<'PY'
+          from pathlib import Path
+          import hashlib,json,sys
+          stage,out=map(Path,sys.argv[1:])
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          before=json.loads((out/'embedded-imports-before.json').read_text())
+          edited=json.loads((out/'direct-imports-edited.json').read_text())
+          expected={stage/r['sidecar'] for r in before+edited}
+          assert (set((stage/'assets/generated').rglob('*.jpg.import'))|set((stage/'assets/generated').rglob('*.png.import')))==expected
+          after=[{'sidecar':r['sidecar'],'sidecar_sha256':sha(stage/r['sidecar']),'image':r['image'],'image_sha256':sha(stage/r['image'])} for r in before]
+          (out/'embedded-imports-after.json').write_text(json.dumps(after,indent=2))
+          assert after==before,'Embedded crop source or sidecar drift'
+          for r in edited:
+              imp=stage/r['sidecar']; t=imp.read_text()
+              assert sha(stage/r['image'])==r['image_sha256'] and 'mipmaps/generate=true' in t,imp
+              if 'normal' in imp.name or 'nor_gl' in imp.name:assert 'compress/normal_map=1' in t,imp
+          print('FB01_IMPORT_SCOPE_EXACT_DIRECT_12_EMBEDDED_UNCHANGED')
+          PY
+          export ELY_FB01_OUT="$out"
+          timeout 480 xvfb-run -a --server-args="-screen 0 1280x720x24" "$godot" --path "$stage" --rendering-method gl_compatibility --rendering-driver opengl3 --resolution 1280x720 --audio-driver Dummy -- --fb01-exact-source-shed-ab 2>&1 | tee "$out/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|FB01_REJECTED' "$out/native.log"; then exit 1; fi
+          grep -Fx 'FB01_EXACT_A35_SOURCE_PROFILE_AB_REVIEW_REQUIRED' "$out/native.log"
+          python qa/source-fixtures/fb01-feedbank/verify.py "$out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ElyFarm-FB01-Exact-A35-Grain-Bank-Source-AB
+          path: ${{ runner.temp }}/fb01-proof/
+          if-no-files-found: error
+          retention-days: 7
