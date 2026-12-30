@@ -1,0 +1,406 @@
+name: A151 exact R5 terrain plus approved grass (review only)
+on:
+  push:
+    branches: [syn-a151-grass-r5-runtime-review]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  terrain_grass_runtime_review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact A151 review source scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/a151-runtime-review" "$RUNNER_TEMP/a112-failure-diagnostics"
+          printf 'REVIEW ONLY: exact accepted R5 terrain and A150 grass; default unchanged; no APK/DLL export or release.\n' > "$RUNNER_TEMP/a151-runtime-review/SCOPE.txt"
+          test "$GITHUB_REF_NAME" = syn-a151-grass-r5-runtime-review
+          git fetch --no-tags --depth=1 origin 2c6c535dec0a29f013d0c6e8c7c61855032ec57f
+          python tools/verify-a151-review-source.py --phase source --output "$RUNNER_TEMP/a151-runtime-review/source-identity.json"
+      - name: Exact official Godot 4.8 and build-time extension release
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot"
+          cd "$RUNNER_TEMP/godot"
+          release=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
+          curl -fL --retry 2 --max-time 180 "$release/Godot_v4.8-stable_linux.x86_64.zip" -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+          curl -fL --retry 2 --max-time 120 https://github.com/TokisanGames/Terrain3D/releases/download/v1.1.0-stable/Terrain3D_v1.1.0-stable.zip -o "$RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip"
+          echo "51b78bc758f5759cbc8eaaab14e5cf4e8661717e265fdd760f5abf945f15b243  $RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip" | sha256sum -c
+      - name: Verify committed source and materialize full native source assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tools/prepare-playable-a106-lean.py --manifest tools/a151-lean-resource-manifest.json --source native --tracked-preflight
+          python -m pip install Pillow
+          python tools/stage-native-assets.py
+          godot=Godot_v4.8-stable_linux.x86_64
+          "$godot" --headless --path native --editor --import --quit
+          python tools/stage-native-assets.py
+          "$godot" --headless --path native --editor --import --quit
+          python tools/prepare-playable-a106-lean.py --manifest tools/a151-lean-resource-manifest.json --source native --check-only
+      - name: A112 lean source copy and exact imported texture policy
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          diag="$RUNNER_TEMP/a112-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A112 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          stage="$RUNNER_TEMP/a136-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          begin_gate source_copy
+          python tools/test-startup-selection.py | tee "$gate_log"
+          # Prevent an old editor entry from passing a manifest-only export rewrite.
+          python -c 'import json,pathlib,re; m=json.load(open("tools/a151-lean-resource-manifest.json")); p=pathlib.Path("native/project.godot").read_text(); assert re.findall(r"(?m)^run/main_scene=(.*)$",p)==[chr(34)+"res://"+m["startup"]+chr(34)], "Source default main scene regressed"; print("A136_SOURCE_DEFAULT_STARTUP_OK",m["startup"])' | tee "$gate_log"
+          python tools/prepare-playable-a106-lean.py --manifest tools/a151-lean-resource-manifest.json --source native --target "$stage" 2>&1 | tee "$gate_log"
+          python tools/validate-a112-lunar-import.py "$stage" 2>&1 | tee -a "$gate_log"
+          checkpoint
+          begin_gate a127_exact_staged_vehicle_derivative
+          python tools/a127_vehicle_texture_dedup/apply_staged.py --source native --stage "$stage" --expected tools/a127_vehicle_texture_dedup/expected-vehicle-derivative.json --params tools/a127_vehicle_texture_dedup/initial-texture-params.txt --receipt "$RUNNER_TEMP/a127-stage-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate a128_exact_staged_crop_derivative
+          python tools/a128_crop_texture_dedup/apply_staged.py --source native --stage "$stage" --expected tools/a128_crop_texture_dedup/expected-crop-derivative.json --params tools/a128_crop_texture_dedup/initial-texture-params.txt --receipt "$RUNNER_TEMP/a128-stage-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate a133_exact_staged_avatar_derivative
+          python tools/a133_avatar_texture_dedup/apply_staged.py --source native --stage "$stage" --expected tools/a133_avatar_texture_dedup/expected-avatar-derivative.json --params tools/a133_avatar_texture_dedup/initial-texture-params.txt --receipt "$RUNNER_TEMP/a133-stage-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate a136_r4_farm_import_order_reset
+          python tools/a136-farm-import-order-reset.py --source native --stage "$stage" --overlay-manifest qa/source-fixtures/a130-farm-life/overlay-manifest.json --receipt "$RUNNER_TEMP/a136-r4-import-reset-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate lean_import1
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate tune
+          python tools/prepare-playable-a106-lean.py --manifest tools/a151-lean-resource-manifest.json --source native --target "$stage" --tune-imports 2>&1 | tee "$gate_log"
+          python tools/validate-a112-lunar-import.py "$stage" 2>&1 | tee -a "$gate_log"
+          checkpoint
+          begin_gate lean_import2
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate verify_policy
+          python tools/prepare-playable-a106-lean.py --manifest tools/a151-lean-resource-manifest.json --source native --target "$stage" --verify-import-policy 2>&1 | tee "$gate_log"
+          python tools/validate-a112-lunar-import.py "$stage" --verify 2>&1 | tee -a "$gate_log"
+          checkpoint
+      - name: A112 actual mip parity and runtime resources
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          diag="$RUNNER_TEMP/a112-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A112 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          stage="$RUNNER_TEMP/a136-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          # QA-only raw JPEG decoding intentionally warns about export; only
+          # the exact known 11 source-path warnings can pass the validator.
+          begin_gate mip_qa_copy
+          cp native/test_house_mip_import_a103.gd "$stage/"
+          checkpoint
+          begin_gate mip_parity
+          gate_log="$RUNNER_TEMP/a112-mip-parity.txt"
+          timeout 180 "$godot" --headless --path "$stage" --script res://test_house_mip_import_a103.gd --quit-after 4000 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate mip_strict
+          gate_log="$RUNNER_TEMP/a112-mip-strict.txt"
+          python tools/validate-a106-mip-parity.py "$RUNNER_TEMP/a112-mip-parity.txt" tools/a151-lean-resource-manifest.json 2>&1 | tee "$gate_log"
+          checkpoint
+          rm -f "$stage/test_house_mip_import_a103.gd" "$stage/test_house_mip_import_a103.gd.uid"
+          strict() {
+            local log="$1" marker="$2"; shift 2
+            begin_gate "$(basename "$log" .txt)"
+            gate_log="$log"
+            timeout 480 "$godot" --headless --verbose --path "$stage" "$@" 2>&1 | tee "$log"
+            grep -Fq "$marker" "$log"
+            if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$log"; then return 1; fi
+            checkpoint
+          }
+          begin_gate a124_isolated_input_fixture
+          fixture="$RUNNER_TEMP/a124-input-fixture"
+          cp -a qa/source-fixtures/a124-input-back "$fixture"
+          for f in estate_player.gd estate_player_a77.gd estate_shortcuts_a89.gd immersive_hud_a95r2.gd mobile_touch_router_a84.gd mobile_touch_router_a89.gd gameplay_input_gate_s9.gd android_back_router_s10.gd; do cp "native/$f" "$fixture/$f"; done
+          export XDG_DATA_HOME="$RUNNER_TEMP/a124-input-fixture-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a124-input-fixture-config"
+          "$godot" --headless --path "$fixture" --editor --import --quit 2>&1 | tee "$gate_log"
+          timeout 120 "$godot" --headless --path "$fixture" --resolution 1280x576 --quit-after 600 res://qa_input_fixture_s9.tscn 2>&1 | tee "$RUNNER_TEMP/a124-input-fixture.txt"
+          grep -Fq 'A122_S9_S10_ACTUAL_COMBINED_INPUT_BACK_PASS' "$RUNNER_TEMP/a124-input-fixture.txt"
+          timeout 120 "$godot" --headless --path "$fixture" --resolution 1280x576 --quit-after 600 res://qa_android_back_s10.tscn 2>&1 | tee "$RUNNER_TEMP/a124-back-fixture.txt"
+          grep -Fq 'A122_S9_S10_ACTUAL_OWNER_BACK_PASS' "$RUNNER_TEMP/a124-back-fixture.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a124-input-fixture.txt" "$RUNNER_TEMP/a124-back-fixture.txt"; then false; fi
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          checkpoint
+          expected="A136_LEAN_RESOURCES_OK $(python -c 'import json,sys;print(len(json.load(open(sys.argv[1]))["assets"]))' "$stage/a136-runtime-manifest.json")"
+          strict "$RUNNER_TEMP/a112-assets.txt" "$expected" --script res://lean_check_a136.gd --quit-after 8000
+          cp native/test_a125_raw_lawn_bin.gd "$stage/"
+          strict "$RUNNER_TEMP/a125-raw-lawn.txt" 'A125_RAW_LAWN_BIN_EXACT_PASS' --script res://test_a125_raw_lawn_bin.gd --quit-after 2000
+          rm -f "$stage/test_a125_raw_lawn_bin.gd" "$stage/test_a125_raw_lawn_bin.gd.uid"
+          cp native/test_a131_exact_arm_height_import.gd "$stage/"
+          strict "$RUNNER_TEMP/a131-arm-height.txt" 'A131_EXACT_ARM_HEIGHT_NATIVE_IMPORT_PASS 2048x2081' --script res://test_a131_exact_arm_height_import.gd --quit-after 2000
+          rm -f "$stage/test_a131_exact_arm_height_import.gd" "$stage/test_a131_exact_arm_height_import.gd.uid"
+          begin_gate a127_vehicle_actual_imported_parity
+          cp tools/a127_vehicle_texture_dedup/qa.gd "$stage/a127_vehicle_stage_qa.gd"
+          cp tools/a127_vehicle_texture_dedup/qa.tscn "$stage/a127_vehicle_stage_qa.tscn"
+          cp tools/a127_vehicle_texture_dedup/models.json "$stage/a127_vehicle_stage_models.json"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a127-vehicle-stage-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a127-vehicle-stage-config"
+          strict "$RUNNER_TEMP/a127-stage-runtime.txt" 'A127_ACTUAL_IMPORT_PARITY_PROOF 18 models 48 distinct runtime textures' res://a127_vehicle_stage_qa.tscn --quit-after 3000
+          actual=$(find "$XDG_DATA_HOME" -type f -name a127-actual-import-proof.json -print -quit)
+          test -n "$actual" && test -s "$actual"
+          python tools/a127_vehicle_texture_dedup/verify_stage.py --stage "$stage" --actual "$actual" --expected tools/a127_vehicle_texture_dedup/final-proof.json --output "$RUNNER_TEMP/a127-full-stage-parity.json" 2>&1 | tee -a "$gate_log"
+          rm -f "$stage/a127_vehicle_stage_qa.gd" "$stage/a127_vehicle_stage_qa.gd.uid" "$stage/a127_vehicle_stage_qa.tscn" "$stage/a127_vehicle_stage_models.json"
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          begin_gate a128_crop_actual_imported_parity
+          cp tools/a128_crop_texture_dedup/qa.gd "$stage/a128_crop_stage_qa.gd"
+          cp tools/a128_crop_texture_dedup/qa.tscn "$stage/a128_crop_stage_qa.tscn"
+          cp tools/a128_crop_texture_dedup/models.json "$stage/a128_crop_stage_models.json"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a128-crop-stage-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a128-crop-stage-config"
+          strict "$RUNNER_TEMP/a128-stage-runtime.txt" 'A128_ACTUAL_IMPORT_PARITY_PROOF 9 models 4 distinct runtime textures' res://a128_crop_stage_qa.tscn --quit-after 3000
+          actual=$(find "$XDG_DATA_HOME" -type f -name a128-actual-import-proof.json -print -quit)
+          test -n "$actual" && test -s "$actual"
+          python tools/a128_crop_texture_dedup/verify_stage.py --stage "$stage" --actual "$actual" --expected tools/a128_crop_texture_dedup/final-proof.json --output "$RUNNER_TEMP/a128-full-stage-parity.json" 2>&1 | tee -a "$gate_log"
+          rm -f "$stage/a128_crop_stage_qa.gd" "$stage/a128_crop_stage_qa.gd.uid" "$stage/a128_crop_stage_qa.tscn" "$stage/a128_crop_stage_models.json"
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          begin_gate a133_avatar_actual_imported_parity
+          cp tools/a133_avatar_texture_dedup/qa.gd "$stage/a133_avatar_stage_qa.gd"
+          cp tools/a133_avatar_texture_dedup/qa.tscn "$stage/a133_avatar_stage_qa.tscn"
+          cp tools/a133_avatar_texture_dedup/models.json "$stage/a133_avatar_stage_models.json"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a133-avatar-stage-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a133-avatar-stage-config"
+          strict "$RUNNER_TEMP/a133-stage-runtime.txt" 'A133_ACTUAL_IMPORT_PARITY_PROOF 3 models 10 distinct runtime textures' res://a133_avatar_stage_qa.tscn --quit-after 3000
+          actual=$(find "$XDG_DATA_HOME" -type f -name a133-actual-import-proof.json -print -quit)
+          test -n "$actual" && test -s "$actual"
+          python tools/a133_avatar_texture_dedup/verify_stage.py --stage "$stage" --actual "$actual" --expected tools/a133_avatar_texture_dedup/final-proof.json --output "$RUNNER_TEMP/a133-full-stage-parity.json" 2>&1 | tee -a "$gate_log"
+          rm -f "$stage/a133_avatar_stage_qa.gd" "$stage/a133_avatar_stage_qa.gd.uid" "$stage/a133_avatar_stage_qa.tscn" "$stage/a133_avatar_stage_models.json"
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          begin_gate a135_actual_map_input_fixture
+          fixture="$RUNNER_TEMP/a135-map-input"
+          cp -a qa/source-fixtures/a135-map-input "$fixture"
+          for f in estate_live_aerial_map_a97.gd estate_player.gd estate_player_a77.gd estate_interactable.gd estate_inventory.gd estate_sfx.gd game_state.gd joystick_overlay.gd mobile_hud_a84r2.gd mobile_quality_a76.gd; do cp "native/$f" "$fixture/$f"; done
+          export XDG_DATA_HOME="$RUNNER_TEMP/a135-map-input-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/a135-map-input-config"
+          "$godot" --headless --path "$fixture" --editor --import --quit 2>&1 | tee "$gate_log"
+          timeout 120 "$godot" --headless --path "$fixture" res://qa_map_navigation_s16.tscn 2>&1 | tee "$RUNNER_TEMP/a135-map-desktop.txt"
+          timeout 120 "$godot" --headless --path "$fixture" res://qa_map_navigation_s16.tscn -- --s16-mobile 2>&1 | tee "$RUNNER_TEMP/a135-map-mobile.txt"
+          grep -Fq 'S16_ACTUAL_MAP_NAV_INPUT_STATE_PASS {"assertions":16' "$RUNNER_TEMP/a135-map-desktop.txt"
+          grep -Fq 'S16_ACTUAL_MAP_NAV_INPUT_STATE_PASS {"assertions":36' "$RUNNER_TEMP/a135-map-mobile.txt"
+          timeout 120 "$godot" --headless --path "$fixture" --script res://test_estate_live_aerial_map_a97.gd 2>&1 | tee "$RUNNER_TEMP/a135-map-projection.txt"
+          grep -Fq 'A97_LIVE_MAP_PROJECTION_HEADLESS_PASS' "$RUNNER_TEMP/a135-map-projection.txt"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a135-map-desktop.txt" "$RUNNER_TEMP/a135-map-mobile.txt" "$RUNNER_TEMP/a135-map-projection.txt"; then false; fi
+          unset XDG_DATA_HOME XDG_CONFIG_HOME
+          checkpoint
+          # Actual source atlas CPU decode regression against BC3, ETC2 and
+          # the imported lean Texture2D, with source GPU bytes unchanged.
+          # Exact raw-development source first; never accept modified imported tangents.
+          fixture=qa/source-fixtures/a136r3-combine
+          cp "$fixture"/*.gd "$fixture"/*.tscn "$stage/"
+          cp native/qa_farm_import_attestation_a136.gd "$stage/"
+          begin_gate a136r3_source_five
+          timeout 180 "$godot" --headless --path "$stage" --script res://qa_farm_import_attestation_a136.gd 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_FARM_IMPORT_ATTESTATION_PASS 5' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          checkpoint
+          begin_gate a136r3_exact_combine_bake
+          timeout 180 "$godot" --headless --path "$stage" --script res://bake-combine-a136r3.gd 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_COMBINE_EXACT_RAW_BAKE_RELOAD_PASS' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          checkpoint
+          begin_gate a136r3_platform_textures
+          timeout 180 "$godot" --headless --path "$stage" --script res://platform-combine-textures-a136r3.gd 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_PLATFORM_SOURCE_TEXTURES_PASS 2 5' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          checkpoint
+          begin_gate a136r3_finalize_stage
+          python tools/finalize-a136r3-combine-stage.py --source native --stage "$stage" 2>&1 | tee "$gate_log"
+          grep -Fq 'A136R3_STAGE_CANONICAL_COMBINE_FINALIZED 815 ' "$gate_log"
+          python - "$stage" <<'PY2'
+          import json,pathlib,sys
+          p=pathlib.Path(sys.argv[1])
+          m=json.loads((p/"a136-runtime-manifest.json").read_text())
+          old=json.load(open("tools/a151-lean-resource-manifest.json"))
+          raw="assets/machinery/combine-harvester-lod0.glb"
+          scene="assets/machinery/combine-harvester-exact-a136.scn"
+          receipts={"assets/farm-import-attestation/combine-exact-a136.json","assets/farm-import-attestation/combine-exact-a136-platforms.json"}
+          assert len(m["assets"])==815 and len(m["data"])==len(old["data"])+2
+          assert receipts.issubset(m["data"]) and scene in m["assets"] and raw not in m["assets"]
+          assert not (p/raw).exists() and not (p/(raw+".import")).exists()
+          cfg=(p/"export_presets.cfg").read_text()
+          assert cfg.count('include_filter="*.json,*.bin,*.le18,*.txt"')==2 and cfg.count('export_filter="all_resources"')==2
+          PY2
+          cp "$stage/assets/farm-import-attestation/combine-exact-a136.json" "$diag/"
+          cp "$stage/assets/farm-import-attestation/combine-exact-a136-platforms.json" "$diag/"
+          rm -f "$stage/bake-combine-a136r3.gd" "$stage/bake-combine-a136r3.gd.uid" "$stage/platform-combine-textures-a136r3.gd" "$stage/platform-combine-textures-a136r3.gd.uid" "$stage/qa_farm_import_attestation_a136.gd" "$stage/qa_farm_import_attestation_a136.gd.uid"
+          checkpoint
+          begin_gate a136r3_canonical_reimport
+          timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate a136r3_exact_canonical_reload
+          timeout 180 "$godot" --headless --path "$stage" res://verify-canonical-combine-a136r3.tscn 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_CANONICAL_PCK_EXACT_PASS s3tc' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          rm -f "$stage/verify-canonical-combine-a136r3.gd" "$stage/verify-canonical-combine-a136r3.gd.uid" "$stage/verify-canonical-combine-a136r3.tscn" "$stage/verify-canonical-combine-a136r3.tscn.uid"
+          checkpoint
+          strict "$RUNNER_TEMP/a136r3-canonical-assets.txt" "A136_LEAN_RESOURCES_OK 815" --script res://lean_check_a136.gd --quit-after 8000
+          begin_gate farm_import_attestation
+          cp native/qa_farm_import_attestation_a136.gd "$stage/"
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          strict "$RUNNER_TEMP/a136-farm-import.txt" 'A136_FARM_IMPORT_ATTESTATION_PASS 5' --script res://qa_farm_import_attestation_a136.gd --quit-after 3000
+          rm -f "$stage/qa_farm_import_attestation_a136.gd" "$stage/qa_farm_import_attestation_a136.gd.uid"
+          begin_gate crop_atlas_qa_copy
+          cp native/test_crop_atlas_cpu_s2.gd "$stage/"
+          checkpoint
+          strict "$RUNNER_TEMP/a112-crop-atlas-cpu.txt" 'CROP_ATLAS_CPU_ACTUAL_COMPRESSED_PASS' --script res://test_crop_atlas_cpu_s2.gd --quit-after 3000 -- --require-imported-compressed
+          rm -f "$stage/test_crop_atlas_cpu_s2.gd" "$stage/test_crop_atlas_cpu_s2.gd.uid"
+          # Bare startup verifies actual project.godot menu. New/Continue tests
+          # below use actual world QA wrapper, not a claim about physical Android.
+          begin_gate weather_audio_qa_copy
+          cp native/test_weather_audio_lifecycle.gd "$stage/"
+          checkpoint
+          strict "$RUNNER_TEMP/a112-weather-default.txt" 'WEATHER_AUDIO_LIFECYCLE_PASS explicit=false' --script res://test_weather_audio_lifecycle.gd --quit-after 3000
+          strict "$RUNNER_TEMP/a112-weather-explicit.txt" 'WEATHER_AUDIO_LIFECYCLE_PASS explicit=true' --script res://test_weather_audio_lifecycle.gd --quit-after 3000 -- --headless-weather-audio-qa
+          rm -f "$stage/test_weather_audio_lifecycle.gd" "$stage/test_weather_audio_lifecycle.gd.uid"
+          begin_gate world_sfx_qa_copy
+          cp native/test_world_sfx_lifecycle.gd "$stage/"
+          strict "$RUNNER_TEMP/a113-world-sfx-default.txt" 'WORLD_SFX_LIFECYCLE_PASS active=false' --script res://test_world_sfx_lifecycle.gd --quit-after 3000 -- --ordinary-qa
+          strict "$RUNNER_TEMP/a113-world-sfx-explicit.txt" 'WORLD_SFX_LIFECYCLE_PASS active=true' --script res://test_world_sfx_lifecycle.gd --quit-after 3000 -- --headless-world-sfx-qa
+          strict "$RUNNER_TEMP/a113-world-sfx-borrowed.txt" 'WORLD_SFX_LIFECYCLE_PASS active=true cycles=3 bus_restored=true borrowed=true' --script res://test_world_sfx_lifecycle.gd --quit-after 3000 -- --headless-world-sfx-qa --borrowed-world-sfx-bus
+          rm -f "$stage/test_world_sfx_lifecycle.gd" "$stage/test_world_sfx_lifecycle.gd.uid"
+          begin_gate startup
+          gate_log="$RUNNER_TEMP/a112-startup.txt"
+          timeout 120 "$godot" --headless --path "$stage" --quit-after 120 -- --verify-default-startup 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_DEFAULT_PROJECT_MENU_REAL res://menu_integrated_a124_farm_life_review.tscn' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a112-startup.txt"; then false; fi
+          checkpoint
+      - name: Build exact accepted R5 offline payload, platform receipt and reference R4
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/a151-runtime-review"; stage="$RUNNER_TEMP/a136-native"; godot=Godot_v4.8-stable_linux.x86_64
+          python -m pip install numpy Pillow
+          python tools/stage-a151-r5-runtime.py --stage "$stage" --release "$RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip" --out "$out/offline-stage" 2>&1 | tee "$out/offline-stage.log"
+          grep -Fq 'A151_EXACT_R5_OFFLINE_PLATFORM_STAGE_PASS 11 14' "$out/offline-stage.log"
+          cp native/a136_default_farmlife_qa.gd native/a150_grass_rejecting_adapter.gd native/a151_grass_r5_runtime_qa.gd "$stage/"
+          cp qa/source-fixtures/a151-terrain-runtime/native/a151_exact_r5_wet_fixture.{gd,tscn} "$stage/"
+          python tools/verify-a151-review-source.py --phase staged --stage "$stage" --output "$out/staged-identity.json"
+          timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$out/qa-import.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/qa-import.log"; then false; fi
+          api="https://api.github.com/repos/$GITHUB_REPOSITORY/actions"
+          curl -fsS --max-time 60 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$api/runs/52689185247" -o "$out/accepted-r4-run.json"
+          curl -fsS --max-time 60 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$api/artifacts/18216380729" -o "$out/accepted-r4-artifact.json"
+          curl -fsSL --retry 2 --max-time 180 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$api/artifacts/18216380729/zip" -o "$RUNNER_TEMP/a151-accepted-r4.zip"
+          python qa/source-fixtures/a150-runtime/verify_r4.py --zip "$RUNNER_TEMP/a151-accepted-r4.zip" --run "$out/accepted-r4-run.json" --artifact "$out/accepted-r4-artifact.json" --out "$out/accepted-r4"
+      - name: Actual tiny graphical exact R5 dry parity and wet response gate (must pass before world)
+        shell: bash
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/a136-native"; out="$RUNNER_TEMP/a151-runtime-review/tiny"; mkdir -p "$out"
+          export XDG_DATA_HOME="$RUNNER_TEMP/a151-tiny-data" XDG_CONFIG_HOME="$RUNNER_TEMP/a151-tiny-config" ELY_A151_TINY_OUT="$out"
+          godot=Godot_v4.8-stable_linux.x86_64
+          code=0
+          LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 240 --log "$out/native.log" -- xvfb-run -a -s '-screen 0 1280x700x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x700 res://a151_exact_r5_wet_fixture.tscn || code=$?
+          printf 'exit=%s\n' "$code" > "$out/EXIT.txt"; test "$code" = 0
+          grep -Fq 'A151_TINY_NATIVE_DRY_WET_CAPTURED' "$out/native.log"
+          python qa/source-fixtures/a151-terrain-runtime/score_tiny.py "$out"
+      - name: Actual default and unsupported native-preflight mode New Save Continue (isolated headless)
+        shell: bash
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/a136-native"; out="$RUNNER_TEMP/a151-runtime-review"; godot=Godot_v4.8-stable_linux.x86_64
+          for mode in original unsupported; do
+            mkdir -p "$out/$mode"
+            export XDG_DATA_HOME="$RUNNER_TEMP/a151-$mode-data" XDG_CONFIG_HOME="$RUNNER_TEMP/a151-$mode-config" ELY_A151_OUT="$out/$mode"
+            extra=(); if [ "$mode" = unsupported ]; then extra+=(--a151-grass-r5); fi
+            code=0
+            python tools/run-native-diagnostic.py --timeout 480 --log "$out/$mode/native.log" -- "$godot" --headless --path "$stage" --fixed-fps 60 -- --a151-grass-qa "${extra[@]}" || code=$?
+            printf 'exit=%s\n' "$code" > "$out/$mode/EXIT.txt"; test "$code" = 0
+            grep -Fq 'A151_NORMAL_ENTRYPOINT_REVIEW_CAPTURED original' "$out/$mode/native.log"
+            python qa/source-fixtures/a151-terrain-runtime/verify_mode.py "$out/$mode/a151-proof.json" "$mode"
+          done
+      - name: Actual graphical normal menu grass plus R5 terrain New Save Continue and real dry/wet
+        shell: bash
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/a136-native"; out="$RUNNER_TEMP/a151-runtime-review"; native_out="$out/grass-r5"
+          mkdir -p "$native_out"; export XDG_DATA_HOME="$RUNNER_TEMP/a151-combined-data" XDG_CONFIG_HOME="$RUNNER_TEMP/a151-combined-config" ELY_A151_OUT="$native_out"
+          godot=Godot_v4.8-stable_linux.x86_64; code=0
+          LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 900 --log "$native_out/native.log" -- xvfb-run -a -s '-screen 0 1280x700x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x700 --max-fps 30 -- --a151-grass-r5 --a151-grass-qa || code=$?
+          printf 'exit=%s\n' "$code" > "$native_out/EXIT.txt"; test "$code" = 0
+          grep -Fq 'A151_NORMAL_ENTRYPOINT_REVIEW_CAPTURED grass+r5' "$native_out/native.log"
+          python qa/source-fixtures/a151-terrain-runtime/verify_mode.py "$native_out/a151-proof.json" grass+r5
+          python qa/source-fixtures/a151-terrain-runtime/score_a151.py "$native_out" "$out/accepted-r4"
+          python tools/verify-a151-review-source.py --phase staged --stage "$stage" --output "$out/staged-identity-after.json"
+          printf 'ACTUAL CAPTURE ONLY: manually review source/gray seam, locked grass, native wetness and costs. No default promotion.\n' > "$out/STATUS.txt"
+      - name: Upload every actual diagnostic (always)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-A151-Exact-R5-Grass-Native-Review
+          path: |
+            ${{ runner.temp }}/a151-runtime-review
+            ${{ runner.temp }}/a112-failure-diagnostics
+            ${{ runner.temp }}/a136r3-canonical-assets.txt
+            ${{ runner.temp }}/a136-farm-import.txt
+            ${{ runner.temp }}/a112-mip-parity.txt
+            ${{ runner.temp }}/a112-mip-strict.txt
+            ${{ runner.temp }}/a125-raw-lawn.txt
+            ${{ runner.temp }}/a131-arm-height.txt
+            ${{ runner.temp }}/a112-startup.txt
+            ${{ runner.temp }}/a127-full-stage-parity.json
+            ${{ runner.temp }}/a128-full-stage-parity.json
+            ${{ runner.temp }}/a133-full-stage-parity.json
+            ${{ runner.temp }}/a136-r4-import-reset-proof.json
+          if-no-files-found: error

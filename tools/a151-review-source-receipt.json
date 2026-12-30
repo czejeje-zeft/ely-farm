@@ -1,0 +1,216 @@
+{
+  "base": "2c6c535dec0a29f013d0c6e8c7c61855032ec57f",
+  "branch": "syn-a151-grass-r5-runtime-review",
+  "paths": {
+    ".github/workflows/native-a151-grass-r5-runtime-review.yml": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "ac2361f621055411a020d836e8de9c4db1d11092",
+      "post_sha256": "f7b08329bd05cab3e185557a52ab3c0bedebf0b1b752ba8613dcfdc05a8daa7a",
+      "bytes": 31529
+    },
+    "native/a151_grass_r5_runtime_qa.gd": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "0bf1b483408995c61cfdf7e72123ee0e13aa8927",
+      "post_sha256": "3d038a56a0cc244030dc9e525ff3e7960265b5801a54494c0df66b09ff5d5625",
+      "bytes": 11439
+    },
+    "native/estate_integrated_a124_farm_life_review.gd": {
+      "status": "M",
+      "pre_git_blob": "d4c1db7331587ddd8de0fcbea098e0bd82ddf9de",
+      "post_git_blob": "6c0a40240f091af7476b4600410559d50d9cf652",
+      "post_sha256": "211b5ae8af94542ddc5ae945ed8f63f44ba95d09015de8d5ffc243dc4b59cd3a",
+      "bytes": 14519
+    },
+    "native/menu_integrated_a124_farm_life_review.gd": {
+      "status": "M",
+      "pre_git_blob": "086c22b80c0190b4e67e1b4ddc4210c14cdcf339",
+      "post_git_blob": "6e36fb3d55cc4ff24251a6440ec0b80d71312cd5",
+      "post_sha256": "705e5fdb455055b88355d11e169ef21aad0702061d2c4a070e96b8df74b79e13",
+      "bytes": 1719
+    },
+    "native/terrain_a151_r5_native_adapter.gd": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "56b9e07952e7116870950adef6ad9fe35e828e48",
+      "post_sha256": "a6e53681544efd8cefa6b222abd9344ad02ab07fcdc09c4f53e67774990cebd6",
+      "bytes": 17432
+    },
+    "native/terrain_a151_r5_runtime.gd": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "b7240d2be618f5d3421b4e2e2df84796da5797ce",
+      "post_sha256": "80ae7d0224cdc77bf131f85e10bb6c3a170aceb5f69c5c73bf014f4be06861a4",
+      "bytes": 11424
+    },
+    "qa/source-fixtures/a151-terrain-runtime/README.md": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "c777cfe279f47428057ec8e79b897b1737bb095a",
+      "post_sha256": "90dfdcef503809ff986ef509debfbd20891d54ebf2ea0a3779d55f5e7aee8c51",
+      "bytes": 5248
+    },
+    "qa/source-fixtures/a151-terrain-runtime/accepted-binding.json": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "569dbc94468a4ed22dedafd694df07a1f49f4301",
+      "post_sha256": "de1d98fbe136dccf7af4377286ac41bf36a6a7e5253ff6126692e0d24c3b593d",
+      "bytes": 4088
+    },
+    "qa/source-fixtures/a151-terrain-runtime/accepted-terrain-receipt.json": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "09b673e2333c1e961fcec65bf1907ee98d6f4405",
+      "post_sha256": "b243c95c1ddb876a942d76422df9f447da255f8675e519e1c68093eac7a26b4c",
+      "bytes": 2587
+    },
+    "qa/source-fixtures/a151-terrain-runtime/bind_a139_world_candidate.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "0a3301495ba8be89fba5b983f9ab3cf6141ef4e3",
+      "post_sha256": "c4c5b327e6ccd5098fc1022cb847352d476dcfb924ce38b6ad62f1a2a572bc5f",
+      "bytes": 3547
+    },
+    "qa/source-fixtures/a151-terrain-runtime/extension-platform-manifest.json": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "7399e5f841651a0bb7e6246f9d4a0ab12f09a528",
+      "post_sha256": "c2aa24a4239d1f33a942e32a66d212ff9f02685547d707944a362612dc6a91a5",
+      "bytes": 2734
+    },
+    "qa/source-fixtures/a151-terrain-runtime/native/a151_exact_r5_wet_fixture.gd": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "bc181dcf83c009fac05947379046489a5230731b",
+      "post_sha256": "451a8c57e851f866cf259d9332f499c07639ac2d33a7b64a49c88469f6bab8d9",
+      "bytes": 3323
+    },
+    "qa/source-fixtures/a151-terrain-runtime/native/a151_exact_r5_wet_fixture.tscn": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "f8203f575f89d357aac2d6afd39751ce993f22ab",
+      "post_sha256": "80b9568c76d232389ff05ba8a2d812f59416214502e402010e83f02a482196cc",
+      "bytes": 187
+    },
+    "qa/source-fixtures/a151-terrain-runtime/prior-day-source.json": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "4b557b32821adda22b3a90c7b8162d0739b2c3f7",
+      "post_sha256": "f3e6a25fb6fc76feb56a4e90b8e0e988cd7de5cfa8cad52c5b054bf8be6e587d",
+      "bytes": 82998
+    },
+    "qa/source-fixtures/a151-terrain-runtime/score_a151.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "d85d3b8a5193d310a172199c43070df724b8a198",
+      "post_sha256": "0706daa705513e4f95bb6c4476032a7341be1d0e6252e974c9cfee83d9b59545",
+      "bytes": 3231
+    },
+    "qa/source-fixtures/a151-terrain-runtime/score_tiny.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "403d8a23d708a7c1d43875b5ca7e3f170cb8a471",
+      "post_sha256": "05b8be787b2582774f02f0f32e19de4cffd298bd4180b40278fd706338bda5ac",
+      "bytes": 1862
+    },
+    "qa/source-fixtures/a151-terrain-runtime/source-proof/note.txt": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "8fe7c386500adcf8fd0dc6618360038e8378e2ef",
+      "post_sha256": "468b96bafaa39d7aace64d73531fc521b5a7d3e61fc50096322d760649b177c4",
+      "bytes": 489
+    },
+    "qa/source-fixtures/a151-terrain-runtime/source-proof/parse-final.log": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "2519d965f728cefead7132a546cfd520684e0e6e",
+      "post_sha256": "b869eb13ba027841af39c37bee0267042beb30fec6fe9e0bd5b86a48383cb573",
+      "bytes": 71
+    },
+    "qa/source-fixtures/a151-terrain-runtime/source-proof/parse.log": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "2519d965f728cefead7132a546cfd520684e0e6e",
+      "post_sha256": "b869eb13ba027841af39c37bee0267042beb30fec6fe9e0bd5b86a48383cb573",
+      "bytes": 71
+    },
+    "qa/source-fixtures/a151-terrain-runtime/source-proof/qa-parse.log": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "c80d4efaeb76b4b8e998a1e83e8d3aa26f3a02b3",
+      "post_sha256": "03692e06aab4a3e2df6b5ff9d16c195c638ea65b987bbca7324536d2c07e0d3c",
+      "bytes": 105
+    },
+    "qa/source-fixtures/a151-terrain-runtime/source-proof/tiny-parse.log": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "2519d965f728cefead7132a546cfd520684e0e6e",
+      "post_sha256": "b869eb13ba027841af39c37bee0267042beb30fec6fe9e0bd5b86a48383cb573",
+      "bytes": 71
+    },
+    "qa/source-fixtures/a151-terrain-runtime/source-proof/wet-smoke-r2.log": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "7b1cd9a602cd4ffc2ac73918927017af4e9173a7",
+      "post_sha256": "164a4c5332c76dead2b7a638d93034e6184a763487786c5dfa6ca665d70d68d2",
+      "bytes": 522
+    },
+    "qa/source-fixtures/a151-terrain-runtime/source-proof/wet_smoke.gd": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "4f8b0559a3ba48b7818f03e7c4b59f5b1f348898",
+      "post_sha256": "5f3c47ff2ad76c9d191bd252c0d9df933ad9d94436e696df5cfceed732d08c84",
+      "bytes": 1961
+    },
+    "qa/source-fixtures/a151-terrain-runtime/source-proof/wet_smoke.tscn": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "08d211225fb5b9f38a4a8939f28e8d4aed22f52c",
+      "post_sha256": "2c473e3001cef8560d7ee45b6a34db3c6ec8fd4bcfd0fbe056807183d3263a3c",
+      "bytes": 160
+    },
+    "qa/source-fixtures/a151-terrain-runtime/stage_a139_r2.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "f2fce535a2ddd9bfc9e41a1fc267b636f1c36aae",
+      "post_sha256": "730c14d71f5557fe8dc85fa17e8bd1ad7079a870af673967c057b0b0bcc790f7",
+      "bytes": 5459
+    },
+    "qa/source-fixtures/a151-terrain-runtime/stage_a139_world_r1.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "211cdad5109cf4051dd5676bcfff887006b7c0f7",
+      "post_sha256": "f8473942ea7f46b7c5c88e9494ceb737bcc19def503ebb17cfc90cfbb5ad4faa",
+      "bytes": 8466
+    },
+    "qa/source-fixtures/a151-terrain-runtime/verify_mode.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "04127de04c6c470aa85ffaf7f054aa759e5e02e6",
+      "post_sha256": "c838a088e6c06df29375ae548daa1f216c1eb2e0135b46d675a84314125d0ccb",
+      "bytes": 2304
+    },
+    "tools/a151-lean-resource-manifest.json": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "7ce170e84e3dea4334ab7fd2e23e860256897182",
+      "post_sha256": "51b2ca2f9b9832927ed472063c2fee6a88cc5b5c560560adca9489fd1cfaeb8e",
+      "bytes": 109156
+    },
+    "tools/stage-a151-r5-runtime.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "09b6fe2edab6150773e3d9b4ecfe7d69a6280f4d",
+      "post_sha256": "e51b2b5a284020aab70a7387b1a2b972b4910f0b630e33d6add012a6d87a5d84",
+      "bytes": 4964
+    },
+    "tools/verify-a151-review-source.py": {
+      "status": "A",
+      "pre_git_blob": null,
+      "post_git_blob": "da2b2c04e4f1a85743f0b4fa7f7982111f068c31",
+      "post_sha256": "ce703d821aaf691e6236349cb2a391914094cef64c096dd0b0384663f1d884c0",
+      "bytes": 4700
+    }
+  }
+}

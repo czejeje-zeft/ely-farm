@@ -1,0 +1,2209 @@
+{
+	"actual_world": true,
+	"actual_world_source_mapping_complete": true,
+	"base_y": 0.0399999991059303,
+	"candidate_mapping_ready": true,
+	"clock_state": {
+		"elapsed_game_ms": 12483000000.0,
+		"fractional_game_ms": 0.0,
+		"paused": true,
+		"real_to_game": 10.0,
+		"start_local_unix": 1798761600.0,
+		"version": 1.0
+	},
+	"contact_strength": 0.0,
+	"contract_sha256": "9f823a11c67d7b82731bc71b56072d7f66407ce3f437d0b973de3a7defcfcdd1",
+	"expected_bound_classification": true,
+	"fixture_not_world": false,
+	"grass_height_source_overwrite_expected": true,
+	"material_receipt": {
+		"count": 27.0,
+		"path": "res://estate_a125r2_lawn_pbr_candidate.gdshader",
+		"sha256": "f4e3780f22b81b6ebdc594d93af21d516f31a2150539bb278f26611297ddbcc7",
+		"textures": [
+			{
+				"image": {
+					"bytes": 1747672.0,
+					"format": 17.0,
+					"mips": 11.0,
+					"path": "res://assets/generated/world/ground-real.jpg",
+					"sha256": "4b1dd9e7c153129a619a8c9c769fb6c2ad81690d06a26d273b06dd9f952973ea",
+					"size": "(2048, 1280)"
+				},
+				"name": "ground_macro",
+				"qualifiers": "filter_linear_mipmap,source_color"
+			},
+			{
+				"image": {
+					"bytes": 699064.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/pasture-a22/Grass001-color.jpg",
+					"sha256": "f199d501d5fb7db50c602dfbe3c88b1a86a6382ba749da36f3ddec46f94af600",
+					"size": "(1024, 1024)"
+				},
+				"name": "grass_detail",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+			},
+			{
+				"image": {
+					"bytes": 1398128.0,
+					"format": 21.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/pasture-a22/Grass001-normalgl.jpg",
+					"sha256": "cf258aae7c38e9605a7e4742b9a2599045fb16793948d73a9fb09051209ede1b",
+					"size": "(1024, 1024)"
+				},
+				"name": "grass_normal",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 699064.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/pasture-a22/Grass001-ambientocclusion.jpg",
+					"sha256": "d64299e30b753d7de029c483793ccea4d16961edddf14d1e9c9a7b0f9ce48ce1",
+					"size": "(1024, 1024)"
+				},
+				"name": "grass_ao",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 699064.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/pasture-a22/Grass001-roughness.jpg",
+					"sha256": "dd9ade11b0bcd7d73f7e5149fc26197c5a9ebda5bdf128802b15c34d890a9838",
+					"size": "(1024, 1024)"
+				},
+				"name": "grass_rough",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 2796216.0,
+					"format": 17.0,
+					"mips": 11.0,
+					"path": "res://assets/generated/ground-a58/gravel_road/diffuse.jpg",
+					"sha256": "3dcc8ce6302eaf04be4b94a4a92ce41eeda9df5fa3795cd672a7afa91f6be8e5",
+					"size": "(2048, 2048)"
+				},
+				"name": "road_color",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+			},
+			{
+				"image": {
+					"bytes": 2796216.0,
+					"format": 17.0,
+					"mips": 11.0,
+					"path": "res://assets/generated/ground-a58/gravel_road/normal.jpg",
+					"sha256": "0e132afced4f815252fc5696ae796de9ee3e7cb2f0a9e708e9ff67e2ba896983",
+					"size": "(2048, 2048)"
+				},
+				"name": "road_normal",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 2796216.0,
+					"format": 17.0,
+					"mips": 11.0,
+					"path": "res://assets/generated/ground-a58/gravel_road/roughness.jpg",
+					"sha256": "bee576c708357263148dd297bbe4ebc0fbd48eddda78bf32f6137563567d2b85",
+					"size": "(2048, 2048)"
+				},
+				"name": "road_rough",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 2796216.0,
+					"format": 17.0,
+					"mips": 11.0,
+					"path": "res://assets/generated/ground-a58/gravel_road/ao.jpg",
+					"sha256": "efc8d4eb1f57ea3158023c66e5e2cfc7bf330a1ccd2d43c23a5613391ceea7fa",
+					"size": "(2048, 2048)"
+				},
+				"name": "road_ao",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 4194304.0,
+					"format": 0.0,
+					"mips": 0.0,
+					"path": "res://assets/generated/ground-a58/gravel_road/displacement.jpg",
+					"sha256": "f6b76e85b32c7da6cd46645ddd1e73a095e3403581ba2123e3da4793bec5ce6d",
+					"size": "(2048, 2048)"
+				},
+				"name": "road_height",
+				"qualifiers": "filter_linear_mipmap,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 699064.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/terrain-scans/mud_forest/diffuse.jpg",
+					"sha256": "c75cfbb6e9f8cc151135e64534037baf1aaf63dc59e3a7b9cefd6a03283a66ff",
+					"size": "(1024, 1024)"
+				},
+				"name": "earth_detail",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+			},
+			{
+				"image": {
+					"bytes": 1398128.0,
+					"format": 21.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/terrain-scans/mud_forest/nor_gl.jpg",
+					"sha256": "b336ab8e93b64610bee1c2097d713c71c01affd576a12cc4c7e3cb076e0bae36",
+					"size": "(1024, 1024)"
+				},
+				"name": "earth_normal",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 699064.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/terrain-scans/mud_forest/rough.jpg",
+					"sha256": "80cf8f4d41f57d1d0fbf91f04bc64ce4ea7459d065c0dd2f027e0983c4524d40",
+					"size": "(1024, 1024)"
+				},
+				"name": "earth_rough",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 699064.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/terrain-scans/sparse_grass/diffuse.jpg",
+					"sha256": "999c4c7e39a22fc7e97da32d6055eda70f05796c30151328179dbdf6ad9bd5c7",
+					"size": "(1024, 1024)"
+				},
+				"name": "sparse_detail",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+			},
+			{
+				"image": {
+					"bytes": 1398128.0,
+					"format": 21.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/terrain-scans/sparse_grass/nor_gl.jpg",
+					"sha256": "dcfdf20e34698091213237fc9a2350d8187d0dff8b5176322a39695ecd55e82f",
+					"size": "(1024, 1024)"
+				},
+				"name": "sparse_normal",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 699064.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/terrain-scans/leafy_grass/diffuse.jpg",
+					"sha256": "ed9088691abd07d2684640a0958273ed35bd0f46f6321370a23e265f0a69567f",
+					"size": "(1024, 1024)"
+				},
+				"name": "leafy_detail",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+			},
+			{
+				"image": {
+					"bytes": 1067536.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/world/canopy-shade.png",
+					"sha256": "79c79463052485b6e67b8c6f1d3989120ec3d08b12a933498304a41a656945f2",
+					"size": "(1600, 1000)"
+				},
+				"name": "shade_map",
+				"qualifiers": "filter_linear_mipmap"
+			},
+			{
+				"image": {
+					"bytes": 1067536.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/world/bed-material-mask.png",
+					"sha256": "4a608eb52281e8fb549976a2afd620843ceed462d5845e9bd87bacb56178393c",
+					"size": "(1600, 1000)"
+				},
+				"name": "bed_mask",
+				"qualifiers": "filter_linear_mipmap"
+			},
+			{
+				"image": {
+					"bytes": 1067536.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/ground-a54/cultivated-mask.png",
+					"sha256": "dc7f313b91d3fd6f51a550bec4f1e3d5dfefe4eef9017cbef5d3e3eeccad0300",
+					"size": "(1600, 1000)"
+				},
+				"name": "cultivated_mask",
+				"qualifiers": "filter_linear_mipmap"
+			},
+			{
+				"image": {
+					"bytes": 1067536.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/world/ground-contact.png",
+					"sha256": "1727607eec17fd9538e30d0e35c6a02c33e43d02ebd22db98dc7e7707c99040b",
+					"size": "(1600, 1000)"
+				},
+				"name": "contact_map",
+				"qualifiers": "filter_linear_mipmap"
+			},
+			{
+				"image": {
+					"bytes": 699064.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/courtyard-ground/Ground037/diffuse.jpg",
+					"sha256": "665851d79fd4c5c9f3ef89a226784184ab7a92fd069d367ffa121734bf68fcb1",
+					"size": "(1024, 1024)"
+				},
+				"name": "moss_detail",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+			},
+			{
+				"image": {
+					"bytes": 1398128.0,
+					"format": 21.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/courtyard-ground/Ground037/nor_gl.jpg",
+					"sha256": "d257ea85d978a5f6f4703e98a636ba11fe43150adcafa10b60a07c3e208f4a37",
+					"size": "(1024, 1024)"
+				},
+				"name": "moss_normal",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 699064.0,
+					"format": 17.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/courtyard-ground/Ground037/rough.jpg",
+					"sha256": "c70dc14939c956fc013320c135cd5fe5f7cc2572949d2ab34300f57aab1b947f",
+					"size": "(1024, 1024)"
+				},
+				"name": "moss_rough",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 1398101.0,
+					"format": 0.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/pasture-a22/Grass001-displacement.jpg",
+					"sha256": "0f4da7be32e3b75486bfe5a902da0c9b2856be22713486efa7bfa91cf93cf21b",
+					"size": "(1024, 1024)"
+				},
+				"name": "grass_height",
+				"qualifiers": "filter_linear_mipmap,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 4194303.0,
+					"format": 4.0,
+					"mips": 10.0,
+					"path": "res://assets/generated/terrain-scans/mud_forest/displacement.jpg",
+					"sha256": "e4a53eb7db006470b8cc01887b2573ffe9f18854a92424927ba4887d6bff18a8",
+					"size": "(1024, 1024)"
+				},
+				"name": "earth_height",
+				"qualifiers": "filter_linear_mipmap,repeat_enable"
+			},
+			{
+				"image": {
+					"bytes": 204800.0,
+					"format": 3.0,
+					"mips": 0.0,
+					"path": "",
+					"sha256": "f68d5ce4cc1b2eef6d7ddf54fd811066d584bee5c2112bd58b6aaafc21002330",
+					"size": "(320, 320)"
+				},
+				"name": "lawn_coverage125",
+				"qualifiers": "filter_linear,repeat_disable"
+			},
+			{
+				"image": {
+					"bytes": 5592404.0,
+					"format": 5.0,
+					"mips": 10.0,
+					"path": "",
+					"sha256": "2329fbe2d8180e71fb62601fbec3cdec84831d90acc40ba4d1f1c5e042d3de20",
+					"size": "(1024, 1024)"
+				},
+				"name": "lawn_pbr125",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+			}
+		]
+	},
+	"protected_a57_visual_owner": {
+		"active_micro_count": 2,
+		"base_clip_enabled": true,
+		"base_mesh_floor_y": 0.040999997407198,
+		"base_micro_patch": false,
+		"base_shader": "res://courtyard_a125r2_lawn_pbr_candidate.gdshader",
+		"base_shader_sha256": "320311a4a2270863a47a30eca970697493243045910d6da639c27d3c80f931f7",
+		"clip_owner_consistent": true,
+		"control_corner": "(-17.5, -17.0)",
+		"control_extent": "(31.0, 31.5)",
+		"control_origin": "(-70.5, -90.0)",
+		"ok": true,
+		"visible_micro_patches": [
+			{
+				"clamped_world_y_floor": 0.0409999991059303,
+				"name": "A59ActualMicro2cmMesh",
+				"shader": "res://courtyard_a125r2_lawn_pbr_candidate.gdshader",
+				"shader_sha256": "320311a4a2270863a47a30eca970697493243045910d6da639c27d3c80f931f7",
+				"visible": true
+			},
+			{
+				"clamped_world_y_floor": 0.0409999991059303,
+				"name": "A59ActualMedium6cmMesh",
+				"shader": "res://courtyard_a125r2_lawn_pbr_candidate.gdshader",
+				"shader_sha256": "320311a4a2270863a47a30eca970697493243045910d6da639c27d3c80f931f7",
+				"visible": true
+			}
+		],
+		"visual_floor_min_y": 0.040999997407198
+	},
+	"protected_a57_world_rect": [
+		-88.0,
+		-107.0,
+		31.0,
+		31.5
+	],
+	"protected_a57_y_max": 0.0765726715326309,
+	"protected_a57_y_min": 0.040999997407198,
+	"relief_strength": 0.0,
+	"roles": {
+		"bed_mask": {
+			"bytes": 4341,
+			"declaration": "uniform sampler2D bed_mask : filter_linear_mipmap;",
+			"decoded_bytes": 1067536.0,
+			"decoded_mip_sha256": "4a608eb52281e8fb549976a2afd620843ceed462d5845e9bd87bacb56178393c",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/world/bed-material-mask.png",
+			"qualifiers": "filter_linear_mipmap",
+			"raw_sha256": "bbd8f81cc5a40f9937de5ba04492910c8339b89994ab55c7e6040a8fdc503726",
+			"size": "(1600, 1000)"
+		},
+		"contact_map": {
+			"bytes": 13393,
+			"declaration": "uniform sampler2D contact_map : filter_linear_mipmap;",
+			"decoded_bytes": 1067536.0,
+			"decoded_mip_sha256": "1727607eec17fd9538e30d0e35c6a02c33e43d02ebd22db98dc7e7707c99040b",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/world/ground-contact.png",
+			"qualifiers": "filter_linear_mipmap",
+			"raw_sha256": "34e408218eb51dbad63318fdba5b9ca3a275dd40407be48f846ef1b68a50cee1",
+			"size": "(1600, 1000)"
+		},
+		"cultivated_mask": {
+			"bytes": 31879,
+			"declaration": "uniform sampler2D cultivated_mask : filter_linear_mipmap;",
+			"decoded_bytes": 1067536.0,
+			"decoded_mip_sha256": "dc7f313b91d3fd6f51a550bec4f1e3d5dfefe4eef9017cbef5d3e3eeccad0300",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/ground-a54/cultivated-mask.png",
+			"qualifiers": "filter_linear_mipmap",
+			"raw_sha256": "3b19d4cf9fa14bc0bb89faac14c6c08134045a387f5afe05d394c19603a8958d",
+			"size": "(1600, 1000)"
+		},
+		"earth_detail": {
+			"bytes": 952076,
+			"declaration": "uniform sampler2D earth_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "c75cfbb6e9f8cc151135e64534037baf1aaf63dc59e3a7b9cefd6a03283a66ff",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/terrain-scans/mud_forest/diffuse.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+			"raw_sha256": "6b874ef298dd06671624032311e0dd1456251a92e396883852bf5ec75cd099eb",
+			"size": "(1024, 1024)"
+		},
+		"earth_height": {
+			"bytes": 521145,
+			"declaration": "uniform sampler2D earth_height : repeat_enable, filter_linear_mipmap;",
+			"decoded_bytes": 4194303.0,
+			"decoded_mip_sha256": "e4a53eb7db006470b8cc01887b2573ffe9f18854a92424927ba4887d6bff18a8",
+			"format": 4.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/terrain-scans/mud_forest/displacement.jpg",
+			"qualifiers": "filter_linear_mipmap,repeat_enable",
+			"raw_sha256": "ac2c11f92ec85a0206f60816659bcb385f8d7b33d0c032b9679f735f5de536c4",
+			"size": "(1024, 1024)"
+		},
+		"earth_normal": {
+			"bytes": 1480930,
+			"declaration": "uniform sampler2D earth_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 1398128.0,
+			"decoded_mip_sha256": "b336ab8e93b64610bee1c2097d713c71c01affd576a12cc4c7e3cb076e0bae36",
+			"format": 21.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/terrain-scans/mud_forest/nor_gl.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+			"raw_sha256": "7ccce706a05d804ecf961c4c6be2ab5f496e717e05b13bd87fa086c9e082c3cf",
+			"size": "(1024, 1024)"
+		},
+		"earth_rough": {
+			"bytes": 251645,
+			"declaration": "uniform sampler2D earth_rough : repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "80cf8f4d41f57d1d0fbf91f04bc64ce4ea7459d065c0dd2f027e0983c4524d40",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/terrain-scans/mud_forest/rough.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+			"raw_sha256": "311356ce27ac527a429184145a5939c015b6f1671886e6f6370591cb03331861",
+			"size": "(1024, 1024)"
+		},
+		"grass_detail": {
+			"bytes": 1764300,
+			"declaration": "uniform sampler2D grass_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "f199d501d5fb7db50c602dfbe3c88b1a86a6382ba749da36f3ddec46f94af600",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/pasture-a22/Grass001-color.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+			"raw_sha256": "b9b6d61bc3b6137b868a3447eef18737896acd26d58fe2f4b83ce8c0e9d3f8ad",
+			"size": "(1024, 1024)"
+		},
+		"grass_height": {
+			"bytes": 913308,
+			"declaration": "uniform sampler2D grass_height : repeat_enable, filter_linear_mipmap;",
+			"decoded_bytes": 1398101.0,
+			"decoded_mip_sha256": "0f4da7be32e3b75486bfe5a902da0c9b2856be22713486efa7bfa91cf93cf21b",
+			"format": 0.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/pasture-a22/Grass001-displacement.jpg",
+			"qualifiers": "filter_linear_mipmap,repeat_enable",
+			"raw_sha256": "1879e4fb292a6c091b73366b4b92b2cccff4dcf150b3f34c8943aea26d52ae53",
+			"size": "(1024, 1024)"
+		},
+		"grass_normal": {
+			"bytes": 2338245,
+			"declaration": "uniform sampler2D grass_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 1398128.0,
+			"decoded_mip_sha256": "cf258aae7c38e9605a7e4742b9a2599045fb16793948d73a9fb09051209ede1b",
+			"format": 21.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/pasture-a22/Grass001-normalgl.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+			"raw_sha256": "eef0b56db5f00a6fcb3d0e0f8463e4e141e88aa85b26527a04d617b75a4ab5d2",
+			"size": "(1024, 1024)"
+		},
+		"grass_rough": {
+			"bytes": 823623,
+			"declaration": "uniform sampler2D grass_rough : repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "dd9ade11b0bcd7d73f7e5149fc26197c5a9ebda5bdf128802b15c34d890a9838",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/pasture-a22/Grass001-roughness.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+			"raw_sha256": "8810effd44756341170d551501b7d0c645dc2395dbce46a8c7f1e61045258a06",
+			"size": "(1024, 1024)"
+		},
+		"ground_macro": {
+			"bytes": 1057746,
+			"declaration": "uniform sampler2D ground_macro : source_color, filter_linear_mipmap;",
+			"decoded_bytes": 1747672.0,
+			"decoded_mip_sha256": "4b1dd9e7c153129a619a8c9c769fb6c2ad81690d06a26d273b06dd9f952973ea",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 11.0,
+			"path": "assets/generated/world/ground-real.jpg",
+			"qualifiers": "filter_linear_mipmap,source_color",
+			"raw_sha256": "0a4963611054183472ce10244484dfaeca1f504806678c33d0653a47a852a6a6",
+			"size": "(2048, 1280)"
+		},
+		"road_color": {
+			"bytes": 2871851,
+			"declaration": "uniform sampler2D road_color:source_color,repeat_enable,filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 2796216.0,
+			"decoded_mip_sha256": "3dcc8ce6302eaf04be4b94a4a92ce41eeda9df5fa3795cd672a7afa91f6be8e5",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 11.0,
+			"path": "assets/generated/ground-a58/gravel_road/diffuse.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+			"raw_sha256": "6313bb65816f2890a247cb9a5bae003ddef98cf55099d5abaf543a88e0ab3180",
+			"size": "(2048, 2048)"
+		},
+		"road_height": {
+			"bytes": 1122273,
+			"declaration": "uniform sampler2D road_height:repeat_enable,filter_linear_mipmap;",
+			"decoded_bytes": 4194304.0,
+			"decoded_mip_sha256": "f6b76e85b32c7da6cd46645ddd1e73a095e3403581ba2123e3da4793bec5ce6d",
+			"format": 0.0,
+			"kind": "raw_file",
+			"mips": 0.0,
+			"path": "assets/generated/ground-a58/gravel_road/displacement.jpg",
+			"qualifiers": "filter_linear_mipmap,repeat_enable",
+			"raw_sha256": "636f10f19c36b8f5c8f60355a5899e92c2b8dfa6fb081ef26734853a6b06474a",
+			"size": "(2048, 2048)"
+		},
+		"road_normal": {
+			"bytes": 3613956,
+			"declaration": "uniform sampler2D road_normal:hint_normal,repeat_enable,filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 2796216.0,
+			"decoded_mip_sha256": "0e132afced4f815252fc5696ae796de9ee3e7cb2f0a9e708e9ff67e2ba896983",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 11.0,
+			"path": "assets/generated/ground-a58/gravel_road/normal.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+			"raw_sha256": "4fc9dfc7ebfe58e531225dc55b9c89d89c1abb51670e62da086f2a8fa4fb71db",
+			"size": "(2048, 2048)"
+		},
+		"road_rough": {
+			"bytes": 1203380,
+			"declaration": "uniform sampler2D road_rough:repeat_enable,filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 2796216.0,
+			"decoded_mip_sha256": "bee576c708357263148dd297bbe4ebc0fbd48eddda78bf32f6137563567d2b85",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 11.0,
+			"path": "assets/generated/ground-a58/gravel_road/roughness.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+			"raw_sha256": "e03290bca670efb4bc0276a3e1198a2ea4fee27dac87d553b18f336068a461db",
+			"size": "(2048, 2048)"
+		},
+		"shade_map": {
+			"bytes": 63437,
+			"declaration": "uniform sampler2D shade_map : filter_linear_mipmap;",
+			"decoded_bytes": 1067536.0,
+			"decoded_mip_sha256": "79c79463052485b6e67b8c6f1d3989120ec3d08b12a933498304a41a656945f2",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/world/canopy-shade.png",
+			"qualifiers": "filter_linear_mipmap",
+			"raw_sha256": "7c2227ac380d8870478a4b57817000d800f7a86f25badc5dd65cb06d99b78729",
+			"size": "(1600, 1000)"
+		}
+	},
+	"runtime_source_payloads": {
+		"lawn_coverage125": {
+			"bytes": 204800,
+			"declaration": "uniform sampler2D lawn_coverage125:filter_linear,repeat_disable;",
+			"filename": "runtime-lawn_coverage125.bin",
+			"format": 3,
+			"kind": "runtime_generated",
+			"mips": 0,
+			"not_candidate_equivalence": true,
+			"path": "",
+			"qualifiers": "filter_linear,repeat_disable",
+			"sha256": "f68d5ce4cc1b2eef6d7ddf54fd811066d584bee5c2112bd58b6aaafc21002330",
+			"size": "(320, 320)"
+		},
+		"lawn_pbr125": {
+			"bytes": 5592404,
+			"declaration": "uniform sampler2D lawn_pbr125:filter_linear_mipmap_anisotropic,repeat_enable;",
+			"filename": "runtime-lawn_pbr125.bin",
+			"format": 5,
+			"kind": "runtime_generated",
+			"mips": 10,
+			"not_candidate_equivalence": true,
+			"path": "",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+			"sha256": "2329fbe2d8180e71fb62601fbec3cdec84831d90acc40ba4d1f1c5e042d3de20",
+			"size": "(1024, 1024)"
+		}
+	},
+	"samplers": {
+		"bed_mask": {
+			"bytes": 4341,
+			"declaration": "uniform sampler2D bed_mask : filter_linear_mipmap;",
+			"decoded_bytes": 1067536.0,
+			"decoded_mip_sha256": "4a608eb52281e8fb549976a2afd620843ceed462d5845e9bd87bacb56178393c",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/world/bed-material-mask.png",
+			"qualifiers": "filter_linear_mipmap",
+			"raw_sha256": "bbd8f81cc5a40f9937de5ba04492910c8339b89994ab55c7e6040a8fdc503726",
+			"size": "(1600, 1000)"
+		},
+		"contact_map": {
+			"bytes": 13393,
+			"declaration": "uniform sampler2D contact_map : filter_linear_mipmap;",
+			"decoded_bytes": 1067536.0,
+			"decoded_mip_sha256": "1727607eec17fd9538e30d0e35c6a02c33e43d02ebd22db98dc7e7707c99040b",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/world/ground-contact.png",
+			"qualifiers": "filter_linear_mipmap",
+			"raw_sha256": "34e408218eb51dbad63318fdba5b9ca3a275dd40407be48f846ef1b68a50cee1",
+			"size": "(1600, 1000)"
+		},
+		"cultivated_mask": {
+			"bytes": 31879,
+			"declaration": "uniform sampler2D cultivated_mask : filter_linear_mipmap;",
+			"decoded_bytes": 1067536.0,
+			"decoded_mip_sha256": "dc7f313b91d3fd6f51a550bec4f1e3d5dfefe4eef9017cbef5d3e3eeccad0300",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/ground-a54/cultivated-mask.png",
+			"qualifiers": "filter_linear_mipmap",
+			"raw_sha256": "3b19d4cf9fa14bc0bb89faac14c6c08134045a387f5afe05d394c19603a8958d",
+			"size": "(1600, 1000)"
+		},
+		"earth_detail": {
+			"bytes": 952076,
+			"declaration": "uniform sampler2D earth_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "c75cfbb6e9f8cc151135e64534037baf1aaf63dc59e3a7b9cefd6a03283a66ff",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/terrain-scans/mud_forest/diffuse.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+			"raw_sha256": "6b874ef298dd06671624032311e0dd1456251a92e396883852bf5ec75cd099eb",
+			"size": "(1024, 1024)"
+		},
+		"earth_height": {
+			"bytes": 521145,
+			"declaration": "uniform sampler2D earth_height : repeat_enable, filter_linear_mipmap;",
+			"decoded_bytes": 4194303.0,
+			"decoded_mip_sha256": "e4a53eb7db006470b8cc01887b2573ffe9f18854a92424927ba4887d6bff18a8",
+			"format": 4.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/terrain-scans/mud_forest/displacement.jpg",
+			"qualifiers": "filter_linear_mipmap,repeat_enable",
+			"raw_sha256": "ac2c11f92ec85a0206f60816659bcb385f8d7b33d0c032b9679f735f5de536c4",
+			"size": "(1024, 1024)"
+		},
+		"earth_normal": {
+			"bytes": 1480930,
+			"declaration": "uniform sampler2D earth_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 1398128.0,
+			"decoded_mip_sha256": "b336ab8e93b64610bee1c2097d713c71c01affd576a12cc4c7e3cb076e0bae36",
+			"format": 21.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/terrain-scans/mud_forest/nor_gl.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+			"raw_sha256": "7ccce706a05d804ecf961c4c6be2ab5f496e717e05b13bd87fa086c9e082c3cf",
+			"size": "(1024, 1024)"
+		},
+		"earth_rough": {
+			"bytes": 251645,
+			"declaration": "uniform sampler2D earth_rough : repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "80cf8f4d41f57d1d0fbf91f04bc64ce4ea7459d065c0dd2f027e0983c4524d40",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/terrain-scans/mud_forest/rough.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+			"raw_sha256": "311356ce27ac527a429184145a5939c015b6f1671886e6f6370591cb03331861",
+			"size": "(1024, 1024)"
+		},
+		"grass_ao": {
+			"bytes": 902486,
+			"declaration": "uniform sampler2D grass_ao : repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "d64299e30b753d7de029c483793ccea4d16961edddf14d1e9c9a7b0f9ce48ce1",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/pasture-a22/Grass001-ambientocclusion.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+			"raw_sha256": "a5e6e6a1c4329562e99f009313f09e44dd179dedbfb5dd679feeaf17ca122ab9",
+			"size": "(1024, 1024)"
+		},
+		"grass_detail": {
+			"bytes": 1764300,
+			"declaration": "uniform sampler2D grass_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "f199d501d5fb7db50c602dfbe3c88b1a86a6382ba749da36f3ddec46f94af600",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/pasture-a22/Grass001-color.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+			"raw_sha256": "b9b6d61bc3b6137b868a3447eef18737896acd26d58fe2f4b83ce8c0e9d3f8ad",
+			"size": "(1024, 1024)"
+		},
+		"grass_height": {
+			"bytes": 913308,
+			"declaration": "uniform sampler2D grass_height : repeat_enable, filter_linear_mipmap;",
+			"decoded_bytes": 1398101.0,
+			"decoded_mip_sha256": "0f4da7be32e3b75486bfe5a902da0c9b2856be22713486efa7bfa91cf93cf21b",
+			"format": 0.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/pasture-a22/Grass001-displacement.jpg",
+			"qualifiers": "filter_linear_mipmap,repeat_enable",
+			"raw_sha256": "1879e4fb292a6c091b73366b4b92b2cccff4dcf150b3f34c8943aea26d52ae53",
+			"size": "(1024, 1024)"
+		},
+		"grass_normal": {
+			"bytes": 2338245,
+			"declaration": "uniform sampler2D grass_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 1398128.0,
+			"decoded_mip_sha256": "cf258aae7c38e9605a7e4742b9a2599045fb16793948d73a9fb09051209ede1b",
+			"format": 21.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/pasture-a22/Grass001-normalgl.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+			"raw_sha256": "eef0b56db5f00a6fcb3d0e0f8463e4e141e88aa85b26527a04d617b75a4ab5d2",
+			"size": "(1024, 1024)"
+		},
+		"grass_rough": {
+			"bytes": 823623,
+			"declaration": "uniform sampler2D grass_rough : repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "dd9ade11b0bcd7d73f7e5149fc26197c5a9ebda5bdf128802b15c34d890a9838",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/pasture-a22/Grass001-roughness.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+			"raw_sha256": "8810effd44756341170d551501b7d0c645dc2395dbce46a8c7f1e61045258a06",
+			"size": "(1024, 1024)"
+		},
+		"ground_macro": {
+			"bytes": 1057746,
+			"declaration": "uniform sampler2D ground_macro : source_color, filter_linear_mipmap;",
+			"decoded_bytes": 1747672.0,
+			"decoded_mip_sha256": "4b1dd9e7c153129a619a8c9c769fb6c2ad81690d06a26d273b06dd9f952973ea",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 11.0,
+			"path": "assets/generated/world/ground-real.jpg",
+			"qualifiers": "filter_linear_mipmap,source_color",
+			"raw_sha256": "0a4963611054183472ce10244484dfaeca1f504806678c33d0653a47a852a6a6",
+			"size": "(2048, 1280)"
+		},
+		"lawn_coverage125": {
+			"bytes": 204800,
+			"declaration": "uniform sampler2D lawn_coverage125:filter_linear,repeat_disable;",
+			"filename": "runtime-lawn_coverage125.bin",
+			"format": 3,
+			"kind": "runtime_generated",
+			"mips": 0,
+			"not_candidate_equivalence": true,
+			"path": "",
+			"qualifiers": "filter_linear,repeat_disable",
+			"sha256": "f68d5ce4cc1b2eef6d7ddf54fd811066d584bee5c2112bd58b6aaafc21002330",
+			"size": "(320, 320)"
+		},
+		"lawn_pbr125": {
+			"bytes": 5592404,
+			"declaration": "uniform sampler2D lawn_pbr125:filter_linear_mipmap_anisotropic,repeat_enable;",
+			"filename": "runtime-lawn_pbr125.bin",
+			"format": 5,
+			"kind": "runtime_generated",
+			"mips": 10,
+			"not_candidate_equivalence": true,
+			"path": "",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+			"sha256": "2329fbe2d8180e71fb62601fbec3cdec84831d90acc40ba4d1f1c5e042d3de20",
+			"size": "(1024, 1024)"
+		},
+		"leafy_detail": {
+			"bytes": 1195394,
+			"declaration": "uniform sampler2D leafy_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "ed9088691abd07d2684640a0958273ed35bd0f46f6321370a23e265f0a69567f",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/terrain-scans/leafy_grass/diffuse.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+			"raw_sha256": "cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a",
+			"size": "(1024, 1024)"
+		},
+		"moss_detail": {
+			"bytes": 2187764,
+			"declaration": "uniform sampler2D moss_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "665851d79fd4c5c9f3ef89a226784184ab7a92fd069d367ffa121734bf68fcb1",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/courtyard-ground/Ground037/diffuse.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+			"raw_sha256": "d92bec8a35b9cb16ec79b421ca0f572a7400286eae109beafa266629ef49a6cf",
+			"size": "(1024, 1024)"
+		},
+		"moss_normal": {
+			"bytes": 2474236,
+			"declaration": "uniform sampler2D moss_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 1398128.0,
+			"decoded_mip_sha256": "d257ea85d978a5f6f4703e98a636ba11fe43150adcafa10b60a07c3e208f4a37",
+			"format": 21.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/courtyard-ground/Ground037/nor_gl.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+			"raw_sha256": "ea59dbdcfa5bf2f28bdd4aa896d4e5f96c4cce5939100dcc6db4bbbcdebfe38d",
+			"size": "(1024, 1024)"
+		},
+		"moss_rough": {
+			"bytes": 694944,
+			"declaration": "uniform sampler2D moss_rough : repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "c70dc14939c956fc013320c135cd5fe5f7cc2572949d2ab34300f57aab1b947f",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/courtyard-ground/Ground037/rough.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+			"raw_sha256": "3786b088e981aae562f06b6477972d379cffd09a5cc542ab42f9ffd94f9bcb0e",
+			"size": "(1024, 1024)"
+		},
+		"road_ao": {
+			"bytes": 1452789,
+			"declaration": "uniform sampler2D road_ao:repeat_enable,filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 2796216.0,
+			"decoded_mip_sha256": "efc8d4eb1f57ea3158023c66e5e2cfc7bf330a1ccd2d43c23a5613391ceea7fa",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 11.0,
+			"path": "assets/generated/ground-a58/gravel_road/ao.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+			"raw_sha256": "09fa2cf680b55b7d42ca4b0aef6d6a36bc9346681e6d3767f7d01532c31468e2",
+			"size": "(2048, 2048)"
+		},
+		"road_color": {
+			"bytes": 2871851,
+			"declaration": "uniform sampler2D road_color:source_color,repeat_enable,filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 2796216.0,
+			"decoded_mip_sha256": "3dcc8ce6302eaf04be4b94a4a92ce41eeda9df5fa3795cd672a7afa91f6be8e5",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 11.0,
+			"path": "assets/generated/ground-a58/gravel_road/diffuse.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+			"raw_sha256": "6313bb65816f2890a247cb9a5bae003ddef98cf55099d5abaf543a88e0ab3180",
+			"size": "(2048, 2048)"
+		},
+		"road_height": {
+			"bytes": 1122273,
+			"declaration": "uniform sampler2D road_height:repeat_enable,filter_linear_mipmap;",
+			"decoded_bytes": 4194304.0,
+			"decoded_mip_sha256": "f6b76e85b32c7da6cd46645ddd1e73a095e3403581ba2123e3da4793bec5ce6d",
+			"format": 0.0,
+			"kind": "raw_file",
+			"mips": 0.0,
+			"path": "assets/generated/ground-a58/gravel_road/displacement.jpg",
+			"qualifiers": "filter_linear_mipmap,repeat_enable",
+			"raw_sha256": "636f10f19c36b8f5c8f60355a5899e92c2b8dfa6fb081ef26734853a6b06474a",
+			"size": "(2048, 2048)"
+		},
+		"road_normal": {
+			"bytes": 3613956,
+			"declaration": "uniform sampler2D road_normal:hint_normal,repeat_enable,filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 2796216.0,
+			"decoded_mip_sha256": "0e132afced4f815252fc5696ae796de9ee3e7cb2f0a9e708e9ff67e2ba896983",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 11.0,
+			"path": "assets/generated/ground-a58/gravel_road/normal.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+			"raw_sha256": "4fc9dfc7ebfe58e531225dc55b9c89d89c1abb51670e62da086f2a8fa4fb71db",
+			"size": "(2048, 2048)"
+		},
+		"road_rough": {
+			"bytes": 1203380,
+			"declaration": "uniform sampler2D road_rough:repeat_enable,filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 2796216.0,
+			"decoded_mip_sha256": "bee576c708357263148dd297bbe4ebc0fbd48eddda78bf32f6137563567d2b85",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 11.0,
+			"path": "assets/generated/ground-a58/gravel_road/roughness.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+			"raw_sha256": "e03290bca670efb4bc0276a3e1198a2ea4fee27dac87d553b18f336068a461db",
+			"size": "(2048, 2048)"
+		},
+		"shade_map": {
+			"bytes": 63437,
+			"declaration": "uniform sampler2D shade_map : filter_linear_mipmap;",
+			"decoded_bytes": 1067536.0,
+			"decoded_mip_sha256": "79c79463052485b6e67b8c6f1d3989120ec3d08b12a933498304a41a656945f2",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/world/canopy-shade.png",
+			"qualifiers": "filter_linear_mipmap",
+			"raw_sha256": "7c2227ac380d8870478a4b57817000d800f7a86f25badc5dd65cb06d99b78729",
+			"size": "(1600, 1000)"
+		},
+		"sparse_detail": {
+			"bytes": 955945,
+			"declaration": "uniform sampler2D sparse_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 699064.0,
+			"decoded_mip_sha256": "999c4c7e39a22fc7e97da32d6055eda70f05796c30151328179dbdf6ad9bd5c7",
+			"format": 17.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/terrain-scans/sparse_grass/diffuse.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+			"raw_sha256": "ae94f2b34597b9108eefd88217f55eccaec6d6b382e858a478ee92df90e66617",
+			"size": "(1024, 1024)"
+		},
+		"sparse_normal": {
+			"bytes": 1440314,
+			"declaration": "uniform sampler2D sparse_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+			"decoded_bytes": 1398128.0,
+			"decoded_mip_sha256": "dcfdf20e34698091213237fc9a2350d8187d0dff8b5176322a39695ecd55e82f",
+			"format": 21.0,
+			"kind": "raw_file",
+			"mips": 10.0,
+			"path": "assets/generated/terrain-scans/sparse_grass/nor_gl.jpg",
+			"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+			"raw_sha256": "1c840a24807346ddaaf94a5057aee4078fcec3a4cd84bfe45da7d3b480ef460b",
+			"size": "(1024, 1024)"
+		}
+	},
+	"scenario": "daylight",
+	"source_contract": {
+		"actual_world_source_mapping_complete": true,
+		"base_y": 0.0399999991059303,
+		"candidate_mapping_ready": true,
+		"clock_state": {
+			"elapsed_game_ms": 12483000000.0,
+			"fractional_game_ms": 0.0,
+			"paused": true,
+			"real_to_game": 10.0,
+			"start_local_unix": 1798761600.0,
+			"version": 1.0
+		},
+		"contact_strength": 0.0,
+		"expected_bound_classification": true,
+		"grass_height_source_overwrite_expected": true,
+		"material_receipt": {
+			"count": 27.0,
+			"path": "res://estate_a125r2_lawn_pbr_candidate.gdshader",
+			"sha256": "f4e3780f22b81b6ebdc594d93af21d516f31a2150539bb278f26611297ddbcc7",
+			"textures": [
+				{
+					"image": {
+						"bytes": 1747672.0,
+						"format": 17.0,
+						"mips": 11.0,
+						"path": "res://assets/generated/world/ground-real.jpg",
+						"sha256": "4b1dd9e7c153129a619a8c9c769fb6c2ad81690d06a26d273b06dd9f952973ea",
+						"size": "(2048, 1280)"
+					},
+					"name": "ground_macro",
+					"qualifiers": "filter_linear_mipmap,source_color"
+				},
+				{
+					"image": {
+						"bytes": 699064.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/pasture-a22/Grass001-color.jpg",
+						"sha256": "f199d501d5fb7db50c602dfbe3c88b1a86a6382ba749da36f3ddec46f94af600",
+						"size": "(1024, 1024)"
+					},
+					"name": "grass_detail",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+				},
+				{
+					"image": {
+						"bytes": 1398128.0,
+						"format": 21.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/pasture-a22/Grass001-normalgl.jpg",
+						"sha256": "cf258aae7c38e9605a7e4742b9a2599045fb16793948d73a9fb09051209ede1b",
+						"size": "(1024, 1024)"
+					},
+					"name": "grass_normal",
+					"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 699064.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/pasture-a22/Grass001-ambientocclusion.jpg",
+						"sha256": "d64299e30b753d7de029c483793ccea4d16961edddf14d1e9c9a7b0f9ce48ce1",
+						"size": "(1024, 1024)"
+					},
+					"name": "grass_ao",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 699064.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/pasture-a22/Grass001-roughness.jpg",
+						"sha256": "dd9ade11b0bcd7d73f7e5149fc26197c5a9ebda5bdf128802b15c34d890a9838",
+						"size": "(1024, 1024)"
+					},
+					"name": "grass_rough",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 2796216.0,
+						"format": 17.0,
+						"mips": 11.0,
+						"path": "res://assets/generated/ground-a58/gravel_road/diffuse.jpg",
+						"sha256": "3dcc8ce6302eaf04be4b94a4a92ce41eeda9df5fa3795cd672a7afa91f6be8e5",
+						"size": "(2048, 2048)"
+					},
+					"name": "road_color",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+				},
+				{
+					"image": {
+						"bytes": 2796216.0,
+						"format": 17.0,
+						"mips": 11.0,
+						"path": "res://assets/generated/ground-a58/gravel_road/normal.jpg",
+						"sha256": "0e132afced4f815252fc5696ae796de9ee3e7cb2f0a9e708e9ff67e2ba896983",
+						"size": "(2048, 2048)"
+					},
+					"name": "road_normal",
+					"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 2796216.0,
+						"format": 17.0,
+						"mips": 11.0,
+						"path": "res://assets/generated/ground-a58/gravel_road/roughness.jpg",
+						"sha256": "bee576c708357263148dd297bbe4ebc0fbd48eddda78bf32f6137563567d2b85",
+						"size": "(2048, 2048)"
+					},
+					"name": "road_rough",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 2796216.0,
+						"format": 17.0,
+						"mips": 11.0,
+						"path": "res://assets/generated/ground-a58/gravel_road/ao.jpg",
+						"sha256": "efc8d4eb1f57ea3158023c66e5e2cfc7bf330a1ccd2d43c23a5613391ceea7fa",
+						"size": "(2048, 2048)"
+					},
+					"name": "road_ao",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 4194304.0,
+						"format": 0.0,
+						"mips": 0.0,
+						"path": "res://assets/generated/ground-a58/gravel_road/displacement.jpg",
+						"sha256": "f6b76e85b32c7da6cd46645ddd1e73a095e3403581ba2123e3da4793bec5ce6d",
+						"size": "(2048, 2048)"
+					},
+					"name": "road_height",
+					"qualifiers": "filter_linear_mipmap,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 699064.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/terrain-scans/mud_forest/diffuse.jpg",
+						"sha256": "c75cfbb6e9f8cc151135e64534037baf1aaf63dc59e3a7b9cefd6a03283a66ff",
+						"size": "(1024, 1024)"
+					},
+					"name": "earth_detail",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+				},
+				{
+					"image": {
+						"bytes": 1398128.0,
+						"format": 21.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/terrain-scans/mud_forest/nor_gl.jpg",
+						"sha256": "b336ab8e93b64610bee1c2097d713c71c01affd576a12cc4c7e3cb076e0bae36",
+						"size": "(1024, 1024)"
+					},
+					"name": "earth_normal",
+					"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 699064.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/terrain-scans/mud_forest/rough.jpg",
+						"sha256": "80cf8f4d41f57d1d0fbf91f04bc64ce4ea7459d065c0dd2f027e0983c4524d40",
+						"size": "(1024, 1024)"
+					},
+					"name": "earth_rough",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 699064.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/terrain-scans/sparse_grass/diffuse.jpg",
+						"sha256": "999c4c7e39a22fc7e97da32d6055eda70f05796c30151328179dbdf6ad9bd5c7",
+						"size": "(1024, 1024)"
+					},
+					"name": "sparse_detail",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+				},
+				{
+					"image": {
+						"bytes": 1398128.0,
+						"format": 21.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/terrain-scans/sparse_grass/nor_gl.jpg",
+						"sha256": "dcfdf20e34698091213237fc9a2350d8187d0dff8b5176322a39695ecd55e82f",
+						"size": "(1024, 1024)"
+					},
+					"name": "sparse_normal",
+					"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 699064.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/terrain-scans/leafy_grass/diffuse.jpg",
+						"sha256": "ed9088691abd07d2684640a0958273ed35bd0f46f6321370a23e265f0a69567f",
+						"size": "(1024, 1024)"
+					},
+					"name": "leafy_detail",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+				},
+				{
+					"image": {
+						"bytes": 1067536.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/world/canopy-shade.png",
+						"sha256": "79c79463052485b6e67b8c6f1d3989120ec3d08b12a933498304a41a656945f2",
+						"size": "(1600, 1000)"
+					},
+					"name": "shade_map",
+					"qualifiers": "filter_linear_mipmap"
+				},
+				{
+					"image": {
+						"bytes": 1067536.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/world/bed-material-mask.png",
+						"sha256": "4a608eb52281e8fb549976a2afd620843ceed462d5845e9bd87bacb56178393c",
+						"size": "(1600, 1000)"
+					},
+					"name": "bed_mask",
+					"qualifiers": "filter_linear_mipmap"
+				},
+				{
+					"image": {
+						"bytes": 1067536.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/ground-a54/cultivated-mask.png",
+						"sha256": "dc7f313b91d3fd6f51a550bec4f1e3d5dfefe4eef9017cbef5d3e3eeccad0300",
+						"size": "(1600, 1000)"
+					},
+					"name": "cultivated_mask",
+					"qualifiers": "filter_linear_mipmap"
+				},
+				{
+					"image": {
+						"bytes": 1067536.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/world/ground-contact.png",
+						"sha256": "1727607eec17fd9538e30d0e35c6a02c33e43d02ebd22db98dc7e7707c99040b",
+						"size": "(1600, 1000)"
+					},
+					"name": "contact_map",
+					"qualifiers": "filter_linear_mipmap"
+				},
+				{
+					"image": {
+						"bytes": 699064.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/courtyard-ground/Ground037/diffuse.jpg",
+						"sha256": "665851d79fd4c5c9f3ef89a226784184ab7a92fd069d367ffa121734bf68fcb1",
+						"size": "(1024, 1024)"
+					},
+					"name": "moss_detail",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color"
+				},
+				{
+					"image": {
+						"bytes": 1398128.0,
+						"format": 21.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/courtyard-ground/Ground037/nor_gl.jpg",
+						"sha256": "d257ea85d978a5f6f4703e98a636ba11fe43150adcafa10b60a07c3e208f4a37",
+						"size": "(1024, 1024)"
+					},
+					"name": "moss_normal",
+					"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 699064.0,
+						"format": 17.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/courtyard-ground/Ground037/rough.jpg",
+						"sha256": "c70dc14939c956fc013320c135cd5fe5f7cc2572949d2ab34300f57aab1b947f",
+						"size": "(1024, 1024)"
+					},
+					"name": "moss_rough",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 1398101.0,
+						"format": 0.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/pasture-a22/Grass001-displacement.jpg",
+						"sha256": "0f4da7be32e3b75486bfe5a902da0c9b2856be22713486efa7bfa91cf93cf21b",
+						"size": "(1024, 1024)"
+					},
+					"name": "grass_height",
+					"qualifiers": "filter_linear_mipmap,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 4194303.0,
+						"format": 4.0,
+						"mips": 10.0,
+						"path": "res://assets/generated/terrain-scans/mud_forest/displacement.jpg",
+						"sha256": "e4a53eb7db006470b8cc01887b2573ffe9f18854a92424927ba4887d6bff18a8",
+						"size": "(1024, 1024)"
+					},
+					"name": "earth_height",
+					"qualifiers": "filter_linear_mipmap,repeat_enable"
+				},
+				{
+					"image": {
+						"bytes": 204800.0,
+						"format": 3.0,
+						"mips": 0.0,
+						"path": "",
+						"sha256": "f68d5ce4cc1b2eef6d7ddf54fd811066d584bee5c2112bd58b6aaafc21002330",
+						"size": "(320, 320)"
+					},
+					"name": "lawn_coverage125",
+					"qualifiers": "filter_linear,repeat_disable"
+				},
+				{
+					"image": {
+						"bytes": 5592404.0,
+						"format": 5.0,
+						"mips": 10.0,
+						"path": "",
+						"sha256": "2329fbe2d8180e71fb62601fbec3cdec84831d90acc40ba4d1f1c5e042d3de20",
+						"size": "(1024, 1024)"
+					},
+					"name": "lawn_pbr125",
+					"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable"
+				}
+			]
+		},
+		"protected_a57_visual_owner": {
+			"active_micro_count": 2,
+			"base_clip_enabled": true,
+			"base_mesh_floor_y": 0.040999997407198,
+			"base_micro_patch": false,
+			"base_shader": "res://courtyard_a125r2_lawn_pbr_candidate.gdshader",
+			"base_shader_sha256": "320311a4a2270863a47a30eca970697493243045910d6da639c27d3c80f931f7",
+			"clip_owner_consistent": true,
+			"control_corner": "(-17.5, -17.0)",
+			"control_extent": "(31.0, 31.5)",
+			"control_origin": "(-70.5, -90.0)",
+			"ok": true,
+			"visible_micro_patches": [
+				{
+					"clamped_world_y_floor": 0.0409999991059303,
+					"name": "A59ActualMicro2cmMesh",
+					"shader": "res://courtyard_a125r2_lawn_pbr_candidate.gdshader",
+					"shader_sha256": "320311a4a2270863a47a30eca970697493243045910d6da639c27d3c80f931f7",
+					"visible": true
+				},
+				{
+					"clamped_world_y_floor": 0.0409999991059303,
+					"name": "A59ActualMedium6cmMesh",
+					"shader": "res://courtyard_a125r2_lawn_pbr_candidate.gdshader",
+					"shader_sha256": "320311a4a2270863a47a30eca970697493243045910d6da639c27d3c80f931f7",
+					"visible": true
+				}
+			],
+			"visual_floor_min_y": 0.040999997407198
+		},
+		"protected_a57_world_rect": [
+			-88.0,
+			-107.0,
+			31.0,
+			31.5
+		],
+		"protected_a57_y_max": 0.0765726715326309,
+		"protected_a57_y_min": 0.040999997407198,
+		"relief_strength": 0.0,
+		"roles": {
+			"bed_mask": {
+				"bytes": 4341,
+				"declaration": "uniform sampler2D bed_mask : filter_linear_mipmap;",
+				"decoded_bytes": 1067536.0,
+				"decoded_mip_sha256": "4a608eb52281e8fb549976a2afd620843ceed462d5845e9bd87bacb56178393c",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/world/bed-material-mask.png",
+				"qualifiers": "filter_linear_mipmap",
+				"raw_sha256": "bbd8f81cc5a40f9937de5ba04492910c8339b89994ab55c7e6040a8fdc503726",
+				"size": "(1600, 1000)"
+			},
+			"contact_map": {
+				"bytes": 13393,
+				"declaration": "uniform sampler2D contact_map : filter_linear_mipmap;",
+				"decoded_bytes": 1067536.0,
+				"decoded_mip_sha256": "1727607eec17fd9538e30d0e35c6a02c33e43d02ebd22db98dc7e7707c99040b",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/world/ground-contact.png",
+				"qualifiers": "filter_linear_mipmap",
+				"raw_sha256": "34e408218eb51dbad63318fdba5b9ca3a275dd40407be48f846ef1b68a50cee1",
+				"size": "(1600, 1000)"
+			},
+			"cultivated_mask": {
+				"bytes": 31879,
+				"declaration": "uniform sampler2D cultivated_mask : filter_linear_mipmap;",
+				"decoded_bytes": 1067536.0,
+				"decoded_mip_sha256": "dc7f313b91d3fd6f51a550bec4f1e3d5dfefe4eef9017cbef5d3e3eeccad0300",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/ground-a54/cultivated-mask.png",
+				"qualifiers": "filter_linear_mipmap",
+				"raw_sha256": "3b19d4cf9fa14bc0bb89faac14c6c08134045a387f5afe05d394c19603a8958d",
+				"size": "(1600, 1000)"
+			},
+			"earth_detail": {
+				"bytes": 952076,
+				"declaration": "uniform sampler2D earth_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "c75cfbb6e9f8cc151135e64534037baf1aaf63dc59e3a7b9cefd6a03283a66ff",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/terrain-scans/mud_forest/diffuse.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+				"raw_sha256": "6b874ef298dd06671624032311e0dd1456251a92e396883852bf5ec75cd099eb",
+				"size": "(1024, 1024)"
+			},
+			"earth_height": {
+				"bytes": 521145,
+				"declaration": "uniform sampler2D earth_height : repeat_enable, filter_linear_mipmap;",
+				"decoded_bytes": 4194303.0,
+				"decoded_mip_sha256": "e4a53eb7db006470b8cc01887b2573ffe9f18854a92424927ba4887d6bff18a8",
+				"format": 4.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/terrain-scans/mud_forest/displacement.jpg",
+				"qualifiers": "filter_linear_mipmap,repeat_enable",
+				"raw_sha256": "ac2c11f92ec85a0206f60816659bcb385f8d7b33d0c032b9679f735f5de536c4",
+				"size": "(1024, 1024)"
+			},
+			"earth_normal": {
+				"bytes": 1480930,
+				"declaration": "uniform sampler2D earth_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 1398128.0,
+				"decoded_mip_sha256": "b336ab8e93b64610bee1c2097d713c71c01affd576a12cc4c7e3cb076e0bae36",
+				"format": 21.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/terrain-scans/mud_forest/nor_gl.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+				"raw_sha256": "7ccce706a05d804ecf961c4c6be2ab5f496e717e05b13bd87fa086c9e082c3cf",
+				"size": "(1024, 1024)"
+			},
+			"earth_rough": {
+				"bytes": 251645,
+				"declaration": "uniform sampler2D earth_rough : repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "80cf8f4d41f57d1d0fbf91f04bc64ce4ea7459d065c0dd2f027e0983c4524d40",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/terrain-scans/mud_forest/rough.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+				"raw_sha256": "311356ce27ac527a429184145a5939c015b6f1671886e6f6370591cb03331861",
+				"size": "(1024, 1024)"
+			},
+			"grass_detail": {
+				"bytes": 1764300,
+				"declaration": "uniform sampler2D grass_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "f199d501d5fb7db50c602dfbe3c88b1a86a6382ba749da36f3ddec46f94af600",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/pasture-a22/Grass001-color.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+				"raw_sha256": "b9b6d61bc3b6137b868a3447eef18737896acd26d58fe2f4b83ce8c0e9d3f8ad",
+				"size": "(1024, 1024)"
+			},
+			"grass_height": {
+				"bytes": 913308,
+				"declaration": "uniform sampler2D grass_height : repeat_enable, filter_linear_mipmap;",
+				"decoded_bytes": 1398101.0,
+				"decoded_mip_sha256": "0f4da7be32e3b75486bfe5a902da0c9b2856be22713486efa7bfa91cf93cf21b",
+				"format": 0.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/pasture-a22/Grass001-displacement.jpg",
+				"qualifiers": "filter_linear_mipmap,repeat_enable",
+				"raw_sha256": "1879e4fb292a6c091b73366b4b92b2cccff4dcf150b3f34c8943aea26d52ae53",
+				"size": "(1024, 1024)"
+			},
+			"grass_normal": {
+				"bytes": 2338245,
+				"declaration": "uniform sampler2D grass_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 1398128.0,
+				"decoded_mip_sha256": "cf258aae7c38e9605a7e4742b9a2599045fb16793948d73a9fb09051209ede1b",
+				"format": 21.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/pasture-a22/Grass001-normalgl.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+				"raw_sha256": "eef0b56db5f00a6fcb3d0e0f8463e4e141e88aa85b26527a04d617b75a4ab5d2",
+				"size": "(1024, 1024)"
+			},
+			"grass_rough": {
+				"bytes": 823623,
+				"declaration": "uniform sampler2D grass_rough : repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "dd9ade11b0bcd7d73f7e5149fc26197c5a9ebda5bdf128802b15c34d890a9838",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/pasture-a22/Grass001-roughness.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+				"raw_sha256": "8810effd44756341170d551501b7d0c645dc2395dbce46a8c7f1e61045258a06",
+				"size": "(1024, 1024)"
+			},
+			"ground_macro": {
+				"bytes": 1057746,
+				"declaration": "uniform sampler2D ground_macro : source_color, filter_linear_mipmap;",
+				"decoded_bytes": 1747672.0,
+				"decoded_mip_sha256": "4b1dd9e7c153129a619a8c9c769fb6c2ad81690d06a26d273b06dd9f952973ea",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 11.0,
+				"path": "assets/generated/world/ground-real.jpg",
+				"qualifiers": "filter_linear_mipmap,source_color",
+				"raw_sha256": "0a4963611054183472ce10244484dfaeca1f504806678c33d0653a47a852a6a6",
+				"size": "(2048, 1280)"
+			},
+			"road_color": {
+				"bytes": 2871851,
+				"declaration": "uniform sampler2D road_color:source_color,repeat_enable,filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 2796216.0,
+				"decoded_mip_sha256": "3dcc8ce6302eaf04be4b94a4a92ce41eeda9df5fa3795cd672a7afa91f6be8e5",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 11.0,
+				"path": "assets/generated/ground-a58/gravel_road/diffuse.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+				"raw_sha256": "6313bb65816f2890a247cb9a5bae003ddef98cf55099d5abaf543a88e0ab3180",
+				"size": "(2048, 2048)"
+			},
+			"road_height": {
+				"bytes": 1122273,
+				"declaration": "uniform sampler2D road_height:repeat_enable,filter_linear_mipmap;",
+				"decoded_bytes": 4194304.0,
+				"decoded_mip_sha256": "f6b76e85b32c7da6cd46645ddd1e73a095e3403581ba2123e3da4793bec5ce6d",
+				"format": 0.0,
+				"kind": "raw_file",
+				"mips": 0.0,
+				"path": "assets/generated/ground-a58/gravel_road/displacement.jpg",
+				"qualifiers": "filter_linear_mipmap,repeat_enable",
+				"raw_sha256": "636f10f19c36b8f5c8f60355a5899e92c2b8dfa6fb081ef26734853a6b06474a",
+				"size": "(2048, 2048)"
+			},
+			"road_normal": {
+				"bytes": 3613956,
+				"declaration": "uniform sampler2D road_normal:hint_normal,repeat_enable,filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 2796216.0,
+				"decoded_mip_sha256": "0e132afced4f815252fc5696ae796de9ee3e7cb2f0a9e708e9ff67e2ba896983",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 11.0,
+				"path": "assets/generated/ground-a58/gravel_road/normal.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+				"raw_sha256": "4fc9dfc7ebfe58e531225dc55b9c89d89c1abb51670e62da086f2a8fa4fb71db",
+				"size": "(2048, 2048)"
+			},
+			"road_rough": {
+				"bytes": 1203380,
+				"declaration": "uniform sampler2D road_rough:repeat_enable,filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 2796216.0,
+				"decoded_mip_sha256": "bee576c708357263148dd297bbe4ebc0fbd48eddda78bf32f6137563567d2b85",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 11.0,
+				"path": "assets/generated/ground-a58/gravel_road/roughness.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+				"raw_sha256": "e03290bca670efb4bc0276a3e1198a2ea4fee27dac87d553b18f336068a461db",
+				"size": "(2048, 2048)"
+			},
+			"shade_map": {
+				"bytes": 63437,
+				"declaration": "uniform sampler2D shade_map : filter_linear_mipmap;",
+				"decoded_bytes": 1067536.0,
+				"decoded_mip_sha256": "79c79463052485b6e67b8c6f1d3989120ec3d08b12a933498304a41a656945f2",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/world/canopy-shade.png",
+				"qualifiers": "filter_linear_mipmap",
+				"raw_sha256": "7c2227ac380d8870478a4b57817000d800f7a86f25badc5dd65cb06d99b78729",
+				"size": "(1600, 1000)"
+			}
+		},
+		"runtime_source_payloads": {
+			"lawn_coverage125": {
+				"bytes": 204800,
+				"declaration": "uniform sampler2D lawn_coverage125:filter_linear,repeat_disable;",
+				"filename": "runtime-lawn_coverage125.bin",
+				"format": 3,
+				"kind": "runtime_generated",
+				"mips": 0,
+				"not_candidate_equivalence": true,
+				"path": "",
+				"qualifiers": "filter_linear,repeat_disable",
+				"sha256": "f68d5ce4cc1b2eef6d7ddf54fd811066d584bee5c2112bd58b6aaafc21002330",
+				"size": "(320, 320)"
+			},
+			"lawn_pbr125": {
+				"bytes": 5592404,
+				"declaration": "uniform sampler2D lawn_pbr125:filter_linear_mipmap_anisotropic,repeat_enable;",
+				"filename": "runtime-lawn_pbr125.bin",
+				"format": 5,
+				"kind": "runtime_generated",
+				"mips": 10,
+				"not_candidate_equivalence": true,
+				"path": "",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+				"sha256": "2329fbe2d8180e71fb62601fbec3cdec84831d90acc40ba4d1f1c5e042d3de20",
+				"size": "(1024, 1024)"
+			}
+		},
+		"samplers": {
+			"bed_mask": {
+				"bytes": 4341,
+				"declaration": "uniform sampler2D bed_mask : filter_linear_mipmap;",
+				"decoded_bytes": 1067536.0,
+				"decoded_mip_sha256": "4a608eb52281e8fb549976a2afd620843ceed462d5845e9bd87bacb56178393c",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/world/bed-material-mask.png",
+				"qualifiers": "filter_linear_mipmap",
+				"raw_sha256": "bbd8f81cc5a40f9937de5ba04492910c8339b89994ab55c7e6040a8fdc503726",
+				"size": "(1600, 1000)"
+			},
+			"contact_map": {
+				"bytes": 13393,
+				"declaration": "uniform sampler2D contact_map : filter_linear_mipmap;",
+				"decoded_bytes": 1067536.0,
+				"decoded_mip_sha256": "1727607eec17fd9538e30d0e35c6a02c33e43d02ebd22db98dc7e7707c99040b",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/world/ground-contact.png",
+				"qualifiers": "filter_linear_mipmap",
+				"raw_sha256": "34e408218eb51dbad63318fdba5b9ca3a275dd40407be48f846ef1b68a50cee1",
+				"size": "(1600, 1000)"
+			},
+			"cultivated_mask": {
+				"bytes": 31879,
+				"declaration": "uniform sampler2D cultivated_mask : filter_linear_mipmap;",
+				"decoded_bytes": 1067536.0,
+				"decoded_mip_sha256": "dc7f313b91d3fd6f51a550bec4f1e3d5dfefe4eef9017cbef5d3e3eeccad0300",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/ground-a54/cultivated-mask.png",
+				"qualifiers": "filter_linear_mipmap",
+				"raw_sha256": "3b19d4cf9fa14bc0bb89faac14c6c08134045a387f5afe05d394c19603a8958d",
+				"size": "(1600, 1000)"
+			},
+			"earth_detail": {
+				"bytes": 952076,
+				"declaration": "uniform sampler2D earth_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "c75cfbb6e9f8cc151135e64534037baf1aaf63dc59e3a7b9cefd6a03283a66ff",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/terrain-scans/mud_forest/diffuse.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+				"raw_sha256": "6b874ef298dd06671624032311e0dd1456251a92e396883852bf5ec75cd099eb",
+				"size": "(1024, 1024)"
+			},
+			"earth_height": {
+				"bytes": 521145,
+				"declaration": "uniform sampler2D earth_height : repeat_enable, filter_linear_mipmap;",
+				"decoded_bytes": 4194303.0,
+				"decoded_mip_sha256": "e4a53eb7db006470b8cc01887b2573ffe9f18854a92424927ba4887d6bff18a8",
+				"format": 4.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/terrain-scans/mud_forest/displacement.jpg",
+				"qualifiers": "filter_linear_mipmap,repeat_enable",
+				"raw_sha256": "ac2c11f92ec85a0206f60816659bcb385f8d7b33d0c032b9679f735f5de536c4",
+				"size": "(1024, 1024)"
+			},
+			"earth_normal": {
+				"bytes": 1480930,
+				"declaration": "uniform sampler2D earth_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 1398128.0,
+				"decoded_mip_sha256": "b336ab8e93b64610bee1c2097d713c71c01affd576a12cc4c7e3cb076e0bae36",
+				"format": 21.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/terrain-scans/mud_forest/nor_gl.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+				"raw_sha256": "7ccce706a05d804ecf961c4c6be2ab5f496e717e05b13bd87fa086c9e082c3cf",
+				"size": "(1024, 1024)"
+			},
+			"earth_rough": {
+				"bytes": 251645,
+				"declaration": "uniform sampler2D earth_rough : repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "80cf8f4d41f57d1d0fbf91f04bc64ce4ea7459d065c0dd2f027e0983c4524d40",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/terrain-scans/mud_forest/rough.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+				"raw_sha256": "311356ce27ac527a429184145a5939c015b6f1671886e6f6370591cb03331861",
+				"size": "(1024, 1024)"
+			},
+			"grass_ao": {
+				"bytes": 902486,
+				"declaration": "uniform sampler2D grass_ao : repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "d64299e30b753d7de029c483793ccea4d16961edddf14d1e9c9a7b0f9ce48ce1",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/pasture-a22/Grass001-ambientocclusion.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+				"raw_sha256": "a5e6e6a1c4329562e99f009313f09e44dd179dedbfb5dd679feeaf17ca122ab9",
+				"size": "(1024, 1024)"
+			},
+			"grass_detail": {
+				"bytes": 1764300,
+				"declaration": "uniform sampler2D grass_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "f199d501d5fb7db50c602dfbe3c88b1a86a6382ba749da36f3ddec46f94af600",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/pasture-a22/Grass001-color.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+				"raw_sha256": "b9b6d61bc3b6137b868a3447eef18737896acd26d58fe2f4b83ce8c0e9d3f8ad",
+				"size": "(1024, 1024)"
+			},
+			"grass_height": {
+				"bytes": 913308,
+				"declaration": "uniform sampler2D grass_height : repeat_enable, filter_linear_mipmap;",
+				"decoded_bytes": 1398101.0,
+				"decoded_mip_sha256": "0f4da7be32e3b75486bfe5a902da0c9b2856be22713486efa7bfa91cf93cf21b",
+				"format": 0.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/pasture-a22/Grass001-displacement.jpg",
+				"qualifiers": "filter_linear_mipmap,repeat_enable",
+				"raw_sha256": "1879e4fb292a6c091b73366b4b92b2cccff4dcf150b3f34c8943aea26d52ae53",
+				"size": "(1024, 1024)"
+			},
+			"grass_normal": {
+				"bytes": 2338245,
+				"declaration": "uniform sampler2D grass_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 1398128.0,
+				"decoded_mip_sha256": "cf258aae7c38e9605a7e4742b9a2599045fb16793948d73a9fb09051209ede1b",
+				"format": 21.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/pasture-a22/Grass001-normalgl.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+				"raw_sha256": "eef0b56db5f00a6fcb3d0e0f8463e4e141e88aa85b26527a04d617b75a4ab5d2",
+				"size": "(1024, 1024)"
+			},
+			"grass_rough": {
+				"bytes": 823623,
+				"declaration": "uniform sampler2D grass_rough : repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "dd9ade11b0bcd7d73f7e5149fc26197c5a9ebda5bdf128802b15c34d890a9838",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/pasture-a22/Grass001-roughness.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+				"raw_sha256": "8810effd44756341170d551501b7d0c645dc2395dbce46a8c7f1e61045258a06",
+				"size": "(1024, 1024)"
+			},
+			"ground_macro": {
+				"bytes": 1057746,
+				"declaration": "uniform sampler2D ground_macro : source_color, filter_linear_mipmap;",
+				"decoded_bytes": 1747672.0,
+				"decoded_mip_sha256": "4b1dd9e7c153129a619a8c9c769fb6c2ad81690d06a26d273b06dd9f952973ea",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 11.0,
+				"path": "assets/generated/world/ground-real.jpg",
+				"qualifiers": "filter_linear_mipmap,source_color",
+				"raw_sha256": "0a4963611054183472ce10244484dfaeca1f504806678c33d0653a47a852a6a6",
+				"size": "(2048, 1280)"
+			},
+			"lawn_coverage125": {
+				"bytes": 204800,
+				"declaration": "uniform sampler2D lawn_coverage125:filter_linear,repeat_disable;",
+				"filename": "runtime-lawn_coverage125.bin",
+				"format": 3,
+				"kind": "runtime_generated",
+				"mips": 0,
+				"not_candidate_equivalence": true,
+				"path": "",
+				"qualifiers": "filter_linear,repeat_disable",
+				"sha256": "f68d5ce4cc1b2eef6d7ddf54fd811066d584bee5c2112bd58b6aaafc21002330",
+				"size": "(320, 320)"
+			},
+			"lawn_pbr125": {
+				"bytes": 5592404,
+				"declaration": "uniform sampler2D lawn_pbr125:filter_linear_mipmap_anisotropic,repeat_enable;",
+				"filename": "runtime-lawn_pbr125.bin",
+				"format": 5,
+				"kind": "runtime_generated",
+				"mips": 10,
+				"not_candidate_equivalence": true,
+				"path": "",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+				"sha256": "2329fbe2d8180e71fb62601fbec3cdec84831d90acc40ba4d1f1c5e042d3de20",
+				"size": "(1024, 1024)"
+			},
+			"leafy_detail": {
+				"bytes": 1195394,
+				"declaration": "uniform sampler2D leafy_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "ed9088691abd07d2684640a0958273ed35bd0f46f6321370a23e265f0a69567f",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/terrain-scans/leafy_grass/diffuse.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+				"raw_sha256": "cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a",
+				"size": "(1024, 1024)"
+			},
+			"moss_detail": {
+				"bytes": 2187764,
+				"declaration": "uniform sampler2D moss_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "665851d79fd4c5c9f3ef89a226784184ab7a92fd069d367ffa121734bf68fcb1",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/courtyard-ground/Ground037/diffuse.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+				"raw_sha256": "d92bec8a35b9cb16ec79b421ca0f572a7400286eae109beafa266629ef49a6cf",
+				"size": "(1024, 1024)"
+			},
+			"moss_normal": {
+				"bytes": 2474236,
+				"declaration": "uniform sampler2D moss_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 1398128.0,
+				"decoded_mip_sha256": "d257ea85d978a5f6f4703e98a636ba11fe43150adcafa10b60a07c3e208f4a37",
+				"format": 21.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/courtyard-ground/Ground037/nor_gl.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+				"raw_sha256": "ea59dbdcfa5bf2f28bdd4aa896d4e5f96c4cce5939100dcc6db4bbbcdebfe38d",
+				"size": "(1024, 1024)"
+			},
+			"moss_rough": {
+				"bytes": 694944,
+				"declaration": "uniform sampler2D moss_rough : repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "c70dc14939c956fc013320c135cd5fe5f7cc2572949d2ab34300f57aab1b947f",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/courtyard-ground/Ground037/rough.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+				"raw_sha256": "3786b088e981aae562f06b6477972d379cffd09a5cc542ab42f9ffd94f9bcb0e",
+				"size": "(1024, 1024)"
+			},
+			"road_ao": {
+				"bytes": 1452789,
+				"declaration": "uniform sampler2D road_ao:repeat_enable,filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 2796216.0,
+				"decoded_mip_sha256": "efc8d4eb1f57ea3158023c66e5e2cfc7bf330a1ccd2d43c23a5613391ceea7fa",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 11.0,
+				"path": "assets/generated/ground-a58/gravel_road/ao.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+				"raw_sha256": "09fa2cf680b55b7d42ca4b0aef6d6a36bc9346681e6d3767f7d01532c31468e2",
+				"size": "(2048, 2048)"
+			},
+			"road_color": {
+				"bytes": 2871851,
+				"declaration": "uniform sampler2D road_color:source_color,repeat_enable,filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 2796216.0,
+				"decoded_mip_sha256": "3dcc8ce6302eaf04be4b94a4a92ce41eeda9df5fa3795cd672a7afa91f6be8e5",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 11.0,
+				"path": "assets/generated/ground-a58/gravel_road/diffuse.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+				"raw_sha256": "6313bb65816f2890a247cb9a5bae003ddef98cf55099d5abaf543a88e0ab3180",
+				"size": "(2048, 2048)"
+			},
+			"road_height": {
+				"bytes": 1122273,
+				"declaration": "uniform sampler2D road_height:repeat_enable,filter_linear_mipmap;",
+				"decoded_bytes": 4194304.0,
+				"decoded_mip_sha256": "f6b76e85b32c7da6cd46645ddd1e73a095e3403581ba2123e3da4793bec5ce6d",
+				"format": 0.0,
+				"kind": "raw_file",
+				"mips": 0.0,
+				"path": "assets/generated/ground-a58/gravel_road/displacement.jpg",
+				"qualifiers": "filter_linear_mipmap,repeat_enable",
+				"raw_sha256": "636f10f19c36b8f5c8f60355a5899e92c2b8dfa6fb081ef26734853a6b06474a",
+				"size": "(2048, 2048)"
+			},
+			"road_normal": {
+				"bytes": 3613956,
+				"declaration": "uniform sampler2D road_normal:hint_normal,repeat_enable,filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 2796216.0,
+				"decoded_mip_sha256": "0e132afced4f815252fc5696ae796de9ee3e7cb2f0a9e708e9ff67e2ba896983",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 11.0,
+				"path": "assets/generated/ground-a58/gravel_road/normal.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+				"raw_sha256": "4fc9dfc7ebfe58e531225dc55b9c89d89c1abb51670e62da086f2a8fa4fb71db",
+				"size": "(2048, 2048)"
+			},
+			"road_rough": {
+				"bytes": 1203380,
+				"declaration": "uniform sampler2D road_rough:repeat_enable,filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 2796216.0,
+				"decoded_mip_sha256": "bee576c708357263148dd297bbe4ebc0fbd48eddda78bf32f6137563567d2b85",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 11.0,
+				"path": "assets/generated/ground-a58/gravel_road/roughness.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable",
+				"raw_sha256": "e03290bca670efb4bc0276a3e1198a2ea4fee27dac87d553b18f336068a461db",
+				"size": "(2048, 2048)"
+			},
+			"shade_map": {
+				"bytes": 63437,
+				"declaration": "uniform sampler2D shade_map : filter_linear_mipmap;",
+				"decoded_bytes": 1067536.0,
+				"decoded_mip_sha256": "79c79463052485b6e67b8c6f1d3989120ec3d08b12a933498304a41a656945f2",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/world/canopy-shade.png",
+				"qualifiers": "filter_linear_mipmap",
+				"raw_sha256": "7c2227ac380d8870478a4b57817000d800f7a86f25badc5dd65cb06d99b78729",
+				"size": "(1600, 1000)"
+			},
+			"sparse_detail": {
+				"bytes": 955945,
+				"declaration": "uniform sampler2D sparse_detail : source_color, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 699064.0,
+				"decoded_mip_sha256": "999c4c7e39a22fc7e97da32d6055eda70f05796c30151328179dbdf6ad9bd5c7",
+				"format": 17.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/terrain-scans/sparse_grass/diffuse.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,repeat_enable,source_color",
+				"raw_sha256": "ae94f2b34597b9108eefd88217f55eccaec6d6b382e858a478ee92df90e66617",
+				"size": "(1024, 1024)"
+			},
+			"sparse_normal": {
+				"bytes": 1440314,
+				"declaration": "uniform sampler2D sparse_normal : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;",
+				"decoded_bytes": 1398128.0,
+				"decoded_mip_sha256": "dcfdf20e34698091213237fc9a2350d8187d0dff8b5176322a39695ecd55e82f",
+				"format": 21.0,
+				"kind": "raw_file",
+				"mips": 10.0,
+				"path": "assets/generated/terrain-scans/sparse_grass/nor_gl.jpg",
+				"qualifiers": "filter_linear_mipmap_anisotropic,hint_normal,repeat_enable",
+				"raw_sha256": "1c840a24807346ddaaf94a5057aee4078fcec3a4cd84bfe45da7d3b480ef460b",
+				"size": "(1024, 1024)"
+			}
+		},
+		"scenario": "daylight",
+		"source_shader_sha256": "f4e3780f22b81b6ebdc594d93af21d516f31a2150539bb278f26611297ddbcc7",
+		"source_tile_path": "/root/A139WorldCourtyardQA/@Node3D@10/Rev07_M1_CourtyardRelief",
+		"tile_world": [
+			-92.0,
+			-109.0,
+			38.0,
+			50.0
+		],
+		"unbound_samplers": {},
+		"uniforms": {
+			"contact_strength": 0.0,
+			"cultivated_enabled": true,
+			"global_clay": null,
+			"global_clip": false,
+			"global_inner": null,
+			"global_medium": null,
+			"global_micro": null,
+			"global_outer": null,
+			"hydro_trial": true,
+			"lawn_enabled125": true,
+			"lawn_mask_corner125": "(-110.5, -130.0)",
+			"lawn_mask_size125": "(80.0, 80.0)",
+			"lawn_origin125": "(-70.5, -90.0)",
+			"relief_center": "(-73.0, -84.0)",
+			"relief_half_size": "(19.0, 25.0)",
+			"relief_strength": 0.0,
+			"wetness": 0.0
+		},
+		"unresolved_samplers": [],
+		"weather_sample": {
+			"calendar": {
+				"day": 25.0,
+				"game_seconds": 12483000.0,
+				"hour": 11.0,
+				"minute": 30.0,
+				"month": 5.0,
+				"second": 0.0,
+				"timezone": "WIB (UTC+7)",
+				"weekday": 2.0,
+				"year": 2027.0
+			},
+			"calendar_label": "Selasa, 25 Mei 2027 | 11:30 WIB",
+			"cloud": 0.135,
+			"cloud_cover_pct": 13.5,
+			"day": 145.0,
+			"daylight": 1.0,
+			"elevation": 1.20109968761638,
+			"gust_mps": 8.6,
+			"legacy_elevation": 1.49506362860703,
+			"minute": 690.0,
+			"model_grid_latitude": -0.25,
+			"model_grid_longitude": 109.25,
+			"next_source_index": 29772.0,
+			"next_source_local_unix": 1685016000.0,
+			"nominal_local_unix": 1811244600.0,
+			"pressure_hpa": 1011.6,
+			"rain": 0.0,
+			"rain_accumulated_mm": 0.0,
+			"rain_guard_used": false,
+			"rain_mm_per_game_second": 0.0,
+			"rain_mm_per_hr": 0.0,
+			"relative_humidity_pct": 63.0,
+			"replay": true,
+			"replay_policy": "ely-era5-v1",
+			"seed": 149217.0,
+			"solar": {
+				"approximation": "NOAA fractional-year geometric solar position; no atmospheric refraction or measured DNI",
+				"azimuth_deg": 6.20220251667202,
+				"calendar": {
+					"day": 25.0,
+					"hour": 11.0,
+					"minute": 30.0,
+					"month": 5.0,
+					"second": 0.0,
+					"weekday": 2.0,
+					"year": 2027.0
+				},
+				"day_of_year": 145.0,
+				"declination_deg": 20.8023782710958,
+				"elevation_deg": 68.8179428749004,
+				"elevation_rad": 1.20109968761638,
+				"equation_time_min": 3.42657893834154,
+				"geometric_above_horizon": true,
+				"hour_angle_deg": -2.39335526541458,
+				"model_latitude": -0.25,
+				"model_longitude": 109.25,
+				"nominal_local_unix": 1811244600.0,
+				"sun_direction_world": "(0.039038, 0.932437, -0.359218)",
+				"timezone_utc_hours": 7.0,
+				"true_solar_min": 710.426578938342
+			},
+			"solar_wm2": 794.0,
+			"source": "ECMWF ERA5 reanalysis via Open-Meteo, 2020-2024; historical replay, not a forecast",
+			"source_index": 29771.0,
+			"source_local_unix": 1685012400.0,
+			"source_year": 2023.0,
+			"source_year_splice": false,
+			"temperature_c": 32.5,
+			"time": "11:30",
+			"timezone": "Asia/Pontianak",
+			"twilight": 0.0,
+			"utc_offset_seconds": 25200.0,
+			"wetness": 0.0,
+			"wetness_is_visual_target_only": true,
+			"wind": 0.499289472897847,
+			"wind_direction_valid": true,
+			"wind_from_direction_deg": 154.507502731391,
+			"wind_speed_mps": 2.99573683738708,
+			"wind_to_east_mps": -1.28934383392334,
+			"wind_to_south_mps": -2.70407676696777
+		},
+		"wetness": 0.0
+	},
+	"source_shader_sha256": "f4e3780f22b81b6ebdc594d93af21d516f31a2150539bb278f26611297ddbcc7",
+	"source_tile_path": "/root/A139WorldCourtyardQA/@Node3D@10/Rev07_M1_CourtyardRelief",
+	"tile_world": [
+		-92.0,
+		-109.0,
+		38.0,
+		50.0
+	],
+	"unbound_samplers": {},
+	"uniforms": {
+		"contact_strength": 0.0,
+		"cultivated_enabled": true,
+		"global_clay": null,
+		"global_clip": false,
+		"global_inner": null,
+		"global_medium": null,
+		"global_micro": null,
+		"global_outer": null,
+		"hydro_trial": true,
+		"lawn_enabled125": true,
+		"lawn_mask_corner125": "(-110.5, -130.0)",
+		"lawn_mask_size125": "(80.0, 80.0)",
+		"lawn_origin125": "(-70.5, -90.0)",
+		"relief_center": "(-73.0, -84.0)",
+		"relief_half_size": "(19.0, 25.0)",
+		"relief_strength": 0.0,
+		"wetness": 0.0
+	},
+	"unresolved_samplers": [],
+	"weather_sample": {
+		"calendar": {
+			"day": 25.0,
+			"game_seconds": 12483000.0,
+			"hour": 11.0,
+			"minute": 30.0,
+			"month": 5.0,
+			"second": 0.0,
+			"timezone": "WIB (UTC+7)",
+			"weekday": 2.0,
+			"year": 2027.0
+		},
+		"calendar_label": "Selasa, 25 Mei 2027 | 11:30 WIB",
+		"cloud": 0.135,
+		"cloud_cover_pct": 13.5,
+		"day": 145.0,
+		"daylight": 1.0,
+		"elevation": 1.20109968761638,
+		"gust_mps": 8.6,
+		"legacy_elevation": 1.49506362860703,
+		"minute": 690.0,
+		"model_grid_latitude": -0.25,
+		"model_grid_longitude": 109.25,
+		"next_source_index": 29772.0,
+		"next_source_local_unix": 1685016000.0,
+		"nominal_local_unix": 1811244600.0,
+		"pressure_hpa": 1011.6,
+		"rain": 0.0,
+		"rain_accumulated_mm": 0.0,
+		"rain_guard_used": false,
+		"rain_mm_per_game_second": 0.0,
+		"rain_mm_per_hr": 0.0,
+		"relative_humidity_pct": 63.0,
+		"replay": true,
+		"replay_policy": "ely-era5-v1",
+		"seed": 149217.0,
+		"solar": {
+			"approximation": "NOAA fractional-year geometric solar position; no atmospheric refraction or measured DNI",
+			"azimuth_deg": 6.20220251667202,
+			"calendar": {
+				"day": 25.0,
+				"hour": 11.0,
+				"minute": 30.0,
+				"month": 5.0,
+				"second": 0.0,
+				"weekday": 2.0,
+				"year": 2027.0
+			},
+			"day_of_year": 145.0,
+			"declination_deg": 20.8023782710958,
+			"elevation_deg": 68.8179428749004,
+			"elevation_rad": 1.20109968761638,
+			"equation_time_min": 3.42657893834154,
+			"geometric_above_horizon": true,
+			"hour_angle_deg": -2.39335526541458,
+			"model_latitude": -0.25,
+			"model_longitude": 109.25,
+			"nominal_local_unix": 1811244600.0,
+			"sun_direction_world": "(0.039038, 0.932437, -0.359218)",
+			"timezone_utc_hours": 7.0,
+			"true_solar_min": 710.426578938342
+		},
+		"solar_wm2": 794.0,
+		"source": "ECMWF ERA5 reanalysis via Open-Meteo, 2020-2024; historical replay, not a forecast",
+		"source_index": 29771.0,
+		"source_local_unix": 1685012400.0,
+		"source_year": 2023.0,
+		"source_year_splice": false,
+		"temperature_c": 32.5,
+		"time": "11:30",
+		"timezone": "Asia/Pontianak",
+		"twilight": 0.0,
+		"utc_offset_seconds": 25200.0,
+		"wetness": 0.0,
+		"wetness_is_visual_target_only": true,
+		"wind": 0.499289472897847,
+		"wind_direction_valid": true,
+		"wind_from_direction_deg": 154.507502731391,
+		"wind_speed_mps": 2.99573683738708,
+		"wind_to_east_mps": -1.28934383392334,
+		"wind_to_south_mps": -2.70407676696777
+	},
+	"wetness": 0.0
+}

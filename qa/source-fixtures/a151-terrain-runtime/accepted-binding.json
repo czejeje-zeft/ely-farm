@@ -1,0 +1,62 @@
+{
+  "world_source_receipt_sha256": "f3e6a25fb6fc76feb56a4e90b8e0e988cd7de5cfa8cad52c5b054bf8be6e587d",
+  "world_source_contract_sha256": "9f823a11c67d7b82731bc71b56072d7f66407ce3f437d0b973de3a7defcfcdd1",
+  "variant": "r2",
+  "scenario": "daylight",
+  "tile_world": [
+    -92.0,
+    -109.0,
+    38.0,
+    50.0
+  ],
+  "protected_a57_world_rect": [
+    -88.0,
+    -107.0,
+    31.0,
+    31.5
+  ],
+  "candidate_not_equivalent": true,
+  "actual_source_relief_strength": 0.0,
+  "road_underlay_base_y_only": true,
+  "protected_underlap_policy": {
+    "width_m": 0.5,
+    "inner_offset_below_base_m": 0.002,
+    "source_a57_y_min": 0.040999997407198,
+    "source_a57_y_max": 0.0765726715326309,
+    "source_a57_visual_floor_y": 0.040999997407198,
+    "core_not_visible": true,
+    "base_zfight_clearance_m": 0.0009999983012677002
+  },
+  "expected_exterior_full_cells": 3694,
+  "source_raw_sha256": {
+    "assets/generated/pasture-a22/Grass001-color.jpg": "b9b6d61bc3b6137b868a3447eef18737896acd26d58fe2f4b83ce8c0e9d3f8ad",
+    "assets/generated/pasture-a22/Grass001-normalgl.jpg": "eef0b56db5f00a6fcb3d0e0f8463e4e141e88aa85b26527a04d617b75a4ab5d2",
+    "assets/generated/pasture-a22/Grass001-roughness.jpg": "8810effd44756341170d551501b7d0c645dc2395dbce46a8c7f1e61045258a06",
+    "assets/generated/pasture-a22/Grass001-displacement.jpg": "1879e4fb292a6c091b73366b4b92b2cccff4dcf150b3f34c8943aea26d52ae53",
+    "assets/generated/terrain-scans/mud_forest/diffuse.jpg": "6b874ef298dd06671624032311e0dd1456251a92e396883852bf5ec75cd099eb",
+    "assets/generated/terrain-scans/mud_forest/nor_gl.jpg": "7ccce706a05d804ecf961c4c6be2ab5f496e717e05b13bd87fa086c9e082c3cf",
+    "assets/generated/terrain-scans/mud_forest/rough.jpg": "311356ce27ac527a429184145a5939c015b6f1671886e6f6370591cb03331861",
+    "assets/generated/terrain-scans/mud_forest/displacement.jpg": "ac2c11f92ec85a0206f60816659bcb385f8d7b33d0c032b9679f735f5de536c4",
+    "assets/generated/ground-a58/gravel_road/diffuse.jpg": "6313bb65816f2890a247cb9a5bae003ddef98cf55099d5abaf543a88e0ab3180",
+    "assets/generated/ground-a58/gravel_road/normal.jpg": "4fc9dfc7ebfe58e531225dc55b9c89d89c1abb51670e62da086f2a8fa4fb71db",
+    "assets/generated/ground-a58/gravel_road/roughness.jpg": "e03290bca670efb4bc0276a3e1198a2ea4fee27dac87d553b18f336068a461db",
+    "assets/generated/ground-a58/gravel_road/displacement.jpg": "636f10f19c36b8f5c8f60355a5899e92c2b8dfa6fb081ef26734853a6b06474a",
+    "assets/generated/world/ground-real.jpg": "0a4963611054183472ce10244484dfaeca1f504806678c33d0653a47a852a6a6",
+    "assets/generated/world/bed-material-mask.png": "bbd8f81cc5a40f9937de5ba04492910c8339b89994ab55c7e6040a8fdc503726",
+    "assets/generated/ground-a54/cultivated-mask.png": "3b19d4cf9fa14bc0bb89faac14c6c08134045a387f5afe05d394c19603a8958d",
+    "assets/generated/world/canopy-shade.png": "7c2227ac380d8870478a4b57817000d800f7a86f25badc5dd65cb06d99b78729",
+    "assets/generated/world/ground-contact.png": "34e408218eb51dbad63318fdba5b9ca3a275dd40407be48f846ef1b68a50cee1"
+  },
+  "outputs": {
+    "a139-world-pilot/height.rf": "bc455f4a3eb55bf649c6550c658fad25d4c6bcf52ed564753a371637aff7cb24",
+    "a139-world-pilot/control.rf": "fb5b8bcaa44baa2c59116d589eb8760d0606d0c3bc280662d03052ccd47091b9",
+    "a139-world-pilot/grass-normal-roughness.png": "9dfb68a1d1a40dd0338e2645ab74290aa0dee6d6fd3f0214f3e68c2a7b6593bd",
+    "a139-world-pilot/earth-normal-roughness.png": "d604924a3dca0203ce4c528f8b058d1375a045d4ce729d5a975ff0d79aa1ef02",
+    "a139-world-pilot/road-normal-roughness.png": "0ca648b4c75877118bb93b68409d17c4a4403b2621656ac97e8d8998d93236ee",
+    "a139-world-pilot/grass-albedo-height.png": "19662d3f19b5231bc52b09df690f822658b694c36c1ebe4003ec92db7bc77b74",
+    "a139-world-pilot/earth-albedo-height.png": "e03a18ccd072c1f378e2d67ff1b5dcc19e233c6a42ced91dfa6d95e2cbf601f1",
+    "a139-world-pilot/road-albedo-height.png": "ef20b7a9715e631d5eab484d1397258c267bf1867da8f3c0904ac1aee0255377",
+    "a139-world-pilot/color-dry.rgba": "2bbdb573c692b587070f592ab0a73c3fa68fb95e9aeefbd24474643640a5a0de"
+  },
+  "color_mode": "source-dry"
+}

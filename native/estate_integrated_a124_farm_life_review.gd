@@ -95,7 +95,13 @@ func _ready()->void:
  if not rice_bank_s13.install(shared_runtime,player,grain,farm_bindings.retired):simulation_fault="Rice source bank control/retirement rejection";player.set_control(false);push_error(simulation_fault);return
  if not android_back_s10.activate():simulation_fault="Combined Back activation rejected";push_error(simulation_fault);return
  source_ready12=true;player.set_control(prior_control);print("A124_FARM_LIFE_SOURCE_READY ",JSON.stringify({"field":rice_field_s12.receipt,"bank":rice_bank_s13.receipt}))
+ await install_terrain_a151_review()
  install_grass_a150_review()
+ if terrain_proof_a151.get("applied",false) and not grass_proof_a150.get("applied",false):
+  terrain_a151.restore();terrain_a151.queue_free();terrain_a151=null
+  terrain_proof_a151["applied"]=false;terrain_proof_a151["reason"]="combined grass companion gate failed; exact source restored"
+ terrain_a151_ready=true
+ print("A151_TERRAIN_RUNTIME_GATE ",JSON.stringify(terrain_proof_a151))
 func _process(dt:float)->void:
  super._process(dt)
  if not simulation_fault.is_empty() or not is_instance_valid(rice_plot_s12):return
@@ -145,7 +151,9 @@ func install_grass_a150_review()->void:
  grass_proof_a150={"requested":false,"applied":false,"mode":"original","r5_terrain":false}
  if "--a150-grass-r5" in args:
   grass_proof_a150["requested"]=true;grass_proof_a150["reason"]="R5 terrain runtime held: separate approval required"
- elif "--a150-grass-only" in args:
+ elif "--a151-grass-r5" in args and not terrain_proof_a151.get("applied",false):
+  grass_proof_a150["requested"]=true;grass_proof_a150["reason"]="combined terrain prerequisite rejected; source retained"
+ elif "--a150-grass-only" in args or "--a151-grass-r5" in args:
   grass_proof_a150["requested"]=true
   if DisplayServer.get_name()=="headless":
    grass_proof_a150["reason"]="native visual mode required"
@@ -156,9 +164,42 @@ func install_grass_a150_review()->void:
    var setup:=grass_a150.setup(self)
    grass_proof_a150["setup"]=setup
    if setup.get("ok",false) and grass_a150.set_enabled(true):
-    grass_proof_a150["applied"]=true;grass_proof_a150["mode"]="grass-only"
+    grass_proof_a150["applied"]=true;grass_proof_a150["mode"]="grass+r5" if terrain_proof_a151.get("applied",false) else "grass-only";grass_proof_a150["r5_terrain"]=terrain_proof_a151.get("applied",false)
     grass_proof_a150["owner_proof"]=grass_a150.proof()
    else:
     grass_proof_a150["reason"]=setup.get("reason","exact owner parity rejected")
     grass_a150=null
  print("A150_GRASS_RUNTIME_GATE ",JSON.stringify(grass_proof_a150))
+
+# A151 separately authorized review mode. Default and legacy held mode retained.
+const TerrainA151=preload("res://terrain_a151_r5_runtime.gd")
+var terrain_a151:TerrainA151
+var terrain_proof_a151:Dictionary={}
+var terrain_a151_ready:=false
+func install_terrain_a151_review()->void:
+ var args:=OS.get_cmdline_user_args()
+ terrain_proof_a151={"requested":false,"applied":false,"mode":"original"}
+ if not "--a151-grass-r5" in args:return
+ terrain_proof_a151["requested"]=true
+ if "--a150-grass-r5" in args:
+  terrain_proof_a151["reason"]="legacy held mode takes precedence";return
+ if DisplayServer.get_name()=="headless" or OS.get_name() not in ["Linux","Windows"]:
+  terrain_proof_a151["reason"]="unsupported or unverified physical native platform";return
+ if not source_ready8 or not source_ready12 or not simulation_fault.is_empty() or not lawn_pbr_proof_a125r2.get("applied",false):
+  terrain_proof_a151["reason"]="canonical inherited source gate unavailable";return
+ var prior:bool=player.control_enabled;var back_active:bool=android_back_s10.active_runtime
+ player.set_control(false);android_back_s10.active_runtime=false
+ terrain_a151=TerrainA151.new();terrain_a151.name="A151ExactR5Runtime";add_child(terrain_a151)
+ terrain_proof_a151=await terrain_a151.install(self);terrain_proof_a151["requested"]=true
+ if not terrain_proof_a151.get("applied",false):
+  terrain_a151.queue_free();terrain_a151=null
+ player.set_control(prior);android_back_s10.active_runtime=back_active
+func apply_a55_sample(s:Dictionary)->void:
+ super.apply_a55_sample(s)
+ if is_instance_valid(terrain_a151) and terrain_proof_a151.get("applied",false) and is_instance_valid(terrain_a151.native) and terrain_a151.native.active:
+  if not terrain_a151.apply_live_weather():
+   if grass_a150!=null:grass_a150.restore()
+   grass_proof_a150["applied"]=false;grass_proof_a150["r5_terrain"]=false;grass_proof_a150["mode"]="original"
+   terrain_proof_a151["applied"]=false;terrain_proof_a151["reason"]="live source/quality guard changed; exact original restored"
+   terrain_a151.queue_free();terrain_a151=null
+

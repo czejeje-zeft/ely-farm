@@ -1,0 +1,34 @@
+{
+  "source_ref": "dea5554de972cdc05bea5f297d20c6febb5949ff",
+  "scenario": "daylight",
+  "variant": "r2",
+  "actual_world_mapping_approved": true,
+  "visual_boundary_review_approved": true,
+  "approval_scope": "Independent R5 single actual SW daylight seam-only acceptance; no overall visual/Android/production acceptance. This reproduces an already-reviewed and hash-pinned artifact, not automatic visual approval.",
+  "accepted_run_id": 52677216224,
+  "accepted_artifact_id": 18210358223,
+  "accepted_archive_sha256": "17dfb07ad70748f8f4e0eb2a43942c32a6c917c8472157d3fd57f02c9711fcec",
+  "native_terrain_proof_sha256": "36c7715222b0f9e270e626588d05ae30caa3b3dfb7275e1131df7d4ccff3c95c",
+  "binding_sha256": "de1d98fbe136dccf7af4377286ac41bf36a6a7e5253ff6126692e0d24c3b593d",
+  "prior_source_receipt_sha256": "f3e6a25fb6fc76feb56a4e90b8e0e988cd7de5cfa8cad52c5b054bf8be6e587d",
+  "parent_script_sha256": "700fadc3e929b6654ecab0814034eb240c8e0174950f66ab8c813d15607e5216",
+  "adapter_script_sha256": "fbba53e761b95c116ca047e8ac7f38f2d7c4028a19371945fc7536b6bf57cce6",
+  "raster_size": [
+    1280,
+    700
+  ],
+  "source_tile_visible_during_candidate": false,
+  "seam_evidence_sha256": {
+    "a139-world-source/world-source-receipt.json": "f3e6a25fb6fc76feb56a4e90b8e0e988cd7de5cfa8cad52c5b054bf8be6e587d",
+    "a139-world-candidate-daylight/world-source-receipt.json": "f3e6a25fb6fc76feb56a4e90b8e0e988cd7de5cfa8cad52c5b054bf8be6e587d",
+    "a139-world-candidate-daylight/binding.json": "de1d98fbe136dccf7af4377286ac41bf36a6a7e5253ff6126692e0d24c3b593d",
+    "a139-world-candidate-daylight/proof.json": "36c7715222b0f9e270e626588d05ae30caa3b3dfb7275e1131df7d4ccff3c95c",
+    "a139-world-candidate-daylight/seam-coverage.json": "05a0ebece3d88afcc1c8b1f2f7c9572697061f1640c635ca0da9a729e07a0735",
+    "a139-world-candidate-daylight/actual-world-roi-diagnostics.json": "9f5aa494b547aca385da9325e955aff34cbc4fdd9c3967a0203cc26eb698c70f",
+    "a139-world-candidate-daylight/actual-png-receipt.json": "128a9b92d50dc5d9493b06fa8d375eb90a44e6647f319ad1104f257e1382fca0",
+    "a139-world-candidate-daylight/alternate-probe-on.png": "45c9dda4b8dd8ed6fac896f2f0a4877dd527c995b7ad6f6985311dedf282dab8",
+    "a139-world-candidate-daylight/state-candidate-installed.json": "62e4d6a0649463fd19e37a1a5797913591387ea026438cdd9966e3747f5abddb",
+    "a139-world-candidate-daylight/vehicle-lod-settle.json": "663e3924be66823c55fdc054fec7fe132eb305336fd0df786cc9ee290c72c922",
+    "a139-world-candidate-daylight/physical-source.json": "e50cdf112a35d8e977c004eadf5b06c888e94747cd524d5f59c2d4d4bfb79e3e"
+  }
+}
