@@ -1,0 +1,78 @@
+{
+  "A126-SOURCE-README.md": {
+    "bytes": 3038,
+    "sha256": "10f9f025a9a34fc6b3a881aa9208d8701d514bf689e180cb6039f40dc81d4bc8"
+  },
+  "A138-license-and-derivative.md": {
+    "bytes": 3806,
+    "sha256": "1469266058f280223de9bec867d9ffb940e4814c0235832bdc74e084fe30ff7e"
+  },
+  "A143-source-proof.json": {
+    "bytes": 222717,
+    "sha256": "292a75fc8df898fb2d3c8ef8319f53a289f3ed0cc137ea082a7879ce9df59b98"
+  },
+  "asset-receipts.json": {
+    "bytes": 1362,
+    "sha256": "9275beb9635361c361a5afb6dcccb3fb40e44fb734b56c1e0cd2461dc9420818"
+  },
+  "assets/mango_a138-card-0.png": {
+    "bytes": 366254,
+    "sha256": "bdb3ac5c1aeb54a3b279dbd9279bd69c817021622f6786d2e84d95e91c4d8d4d"
+  },
+  "assets/mango_a138-card-1.png": {
+    "bytes": 352875,
+    "sha256": "a056858ccc821492e9e7eb89d028325e7db64aa27d2722261e31a15aac1d3da3"
+  },
+  "assets/mango_a138-card-2.png": {
+    "bytes": 356327,
+    "sha256": "b17cb8abaf29a638036b5a2eca087838d9de10a9a25da9d9bf3c45331958097c"
+  },
+  "assets/mango_a138-card-3.png": {
+    "bytes": 350450,
+    "sha256": "1d579b0c9e7b619d41211d1346c1bb6aedc2c6e2fd336ac014d7f0ce7141f1d5"
+  },
+  "assets/mango_a138_mid.glb": {
+    "bytes": 7291420,
+    "sha256": "6f62e4a73408ceabb93f140a198b61199d07c0d8c847d8e6b255a2c7a92f32ea"
+  },
+  "assets/mango_a138_near.glb": {
+    "bytes": 10738880,
+    "sha256": "3e5a4986c86945365d624a9f974a18a79ed5a86a2205335c665e21504a18a795"
+  },
+  "assets/mango_a138_shadow.glb": {
+    "bytes": 5807732,
+    "sha256": "e327b2f5f142037a88823f6e960859d90afd9e89cd7a117977660b33ec7fe4b8"
+  },
+  "assets/mango_a143_near.glb": {
+    "bytes": 11775016,
+    "sha256": "7957be8aa35791dede916bb6d97b18e172aafb95af7b8f12d2486649580cd7fa"
+  },
+  "native/estate_a139_a143_mango_qa.gd": {
+    "bytes": 20044,
+    "sha256": "ca9f3b486e2479d71f859fa2240cf3c1f19e21e96582d0157b09220b81b1c291"
+  },
+  "native/estate_a139_a143_mango_qa.tscn": {
+    "bytes": 186,
+    "sha256": "7faf0b4bf92f6df31b5ccd66fe8538fbccef5b3a970a81fb8f612ed691027ecb"
+  },
+  "native/sky_a134_ab_probe.gd": {
+    "bytes": 1819,
+    "sha256": "2a259c30b3920ff73516393ec5dfccbd9a60e42e1176da9c48182019890cc037"
+  },
+  "native/tree_private_mango_a138_focus.gd": {
+    "bytes": 9511,
+    "sha256": "c8295e477e74361c478e3b2c9a92064b9ed4a8056d0e515d1bbb95925c34d708"
+  },
+  "score_native.py": {
+    "bytes": 2693,
+    "sha256": "89c92e4b48fc92ae4f9314b86cd3ac6eb8a542f0f1763396f6ab196867221307"
+  },
+  "source-license-exact.json": {
+    "bytes": 645,
+    "sha256": "981c7af2899b58e96e804a9e7605a5bfadd7982e932b3a84a756706e77d66547"
+  },
+  "verify_prior_r5.py": {
+    "bytes": 6259,
+    "sha256": "1bc333e10317fbe276ea52a9d234f7c8425e20ee53e4131c425b4604ee221797"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "native/assets/generated/tree-a138/mango_a138-card-2.png": {
+    "bytes": 356327,
+    "sha256": "b17cb8abaf29a638036b5a2eca087838d9de10a9a25da9d9bf3c45331958097c"
+  },
+  "native/assets/generated/tree-a138/mango_a138_near.glb": {
+    "bytes": 10738880,
+    "sha256": "3e5a4986c86945365d624a9f974a18a79ed5a86a2205335c665e21504a18a795"
+  },
+  "native/assets/generated/tree-a138/mango_a138_mid.glb": {
+    "bytes": 7291420,
+    "sha256": "6f62e4a73408ceabb93f140a198b61199d07c0d8c847d8e6b255a2c7a92f32ea"
+  },
+  "native/assets/generated/tree-a138/mango_a138-card-3.png": {
+    "bytes": 350450,
+    "sha256": "1d579b0c9e7b619d41211d1346c1bb6aedc2c6e2fd336ac014d7f0ce7141f1d5"
+  },
+  "native/assets/generated/tree-a138/mango_a138_shadow.glb": {
+    "bytes": 5807732,
+    "sha256": "e327b2f5f142037a88823f6e960859d90afd9e89cd7a117977660b33ec7fe4b8"
+  },
+  "native/assets/generated/tree-a138/mango_a138-card-1.png": {
+    "bytes": 352875,
+    "sha256": "a056858ccc821492e9e7eb89d028325e7db64aa27d2722261e31a15aac1d3da3"
+  },
+  "native/assets/generated/tree-a138/mango_a138-card-0.png": {
+    "bytes": 366254,
+    "sha256": "bdb3ac5c1aeb54a3b279dbd9279bd69c817021622f6786d2e84d95e91c4d8d4d"
+  },
+  "native/assets/generated/tree-a138/mango_a143_near.glb": {
+    "bytes": 11775016,
+    "sha256": "7957be8aa35791dede916bb6d97b18e172aafb95af7b8f12d2486649580cd7fa"
+  }
+}

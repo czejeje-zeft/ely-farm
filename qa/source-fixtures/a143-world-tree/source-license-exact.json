@@ -1,0 +1,17 @@
+{
+  "uid": "4b186052228d43d8b3fbb63213677de8",
+  "name": "Mango Tree",
+  "viewerUrl": "https://sketchfab.com/3d-models/4b186052228d43d8b3fbb63213677de8",
+  "isDownloadable": true,
+  "description": "Mango Tree - sort of high poly",
+  "faceCount": 130451,
+  "vertexCount": 106608,
+  "license": "by",
+  "user": {
+    "username": "stealth86",
+    "displayName": "stealth86",
+    "profileUrl": "https://sketchfab.com/stealth86"
+  },
+  "archive_metadata_source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/metadata/000-022.json.gz",
+  "archive_metadata_sha256": "7f427265050b1644d9a83ead7fa7eb303c9fc5cd818b03bbb53e5d5967d5e0ff"
+}
