@@ -1,0 +1,38 @@
+{
+  "architecture_source_guard_s28.gd": {
+    "sha256": "d88b3d227e6708437af354ed8f9cb1fc2a9231d858c8b81aef29202e776ebed5",
+    "bytes": 12262
+  },
+  "local_reflection_s29.gd": {
+    "sha256": "16128e977c47e23a081514f65b8fab0ec50089af28c0608b6c650bf9f6232347",
+    "bytes": 11781
+  },
+  "qa_architecture_s29.gd": {
+    "sha256": "06ba2062479579ffecafe0d5b0b610c5d92ff6ff53720efa483784347427adbb",
+    "bytes": 17398
+  },
+  "qa_architecture_s29.tscn": {
+    "sha256": "50d264219d72c072816c876237a01e945bab7ebfa5029d22d14c326245e5971e",
+    "bytes": 181
+  },
+  "window_glass_local_s29.gdshader": {
+    "sha256": "1731434402790d668f0c894d6fe79c13be6827213a416db8b86993c2e162fc69",
+    "bytes": 5452
+  },
+  "window_glass_s28.gdshader": {
+    "sha256": "2f6f23a7e4396d6e2ab7ef353c0d1d1e7e3c51fef4e0ca9f91ff5846b474a30a",
+    "bytes": 5170
+  },
+  "window_junction_s28.gdshader": {
+    "sha256": "573247b1f7543491e91b0a4412218f50e2ac35dd01aad719f5a515aca2bf1bef",
+    "bytes": 421
+  },
+  "window_material_s28.gd": {
+    "sha256": "ddd1f2faeb1df3d17b15d1ed1491a5d2dc26e9b46add880024b86c0aa9e281bd",
+    "bytes": 8609
+  },
+  "window_optics_s29.gd": {
+    "sha256": "30ae50bbc1d29b9a6f27eb4d4ab219547426fd6d31edb6bed1fe274ef64ce05b",
+    "bytes": 2689
+  }
+}
