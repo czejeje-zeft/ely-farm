@@ -1,0 +1,23 @@
+{
+  "base": "4df1f7a8a25313497640a56f8abe099931a8d2fb",
+  "prior_actual_factorial_run": 52718894332,
+  "scope": "tiny shadowed additive topology diagnostic only, no source edits",
+  "files": {
+    "README.md": {
+      "sha256": "fcfc8e22f4bb99f4bc0abd41475a259c2f87eacdeb5de8759e7c12efb489e83a",
+      "bytes": 2172
+    },
+    "native/shadow_control.gd": {
+      "sha256": "f7fc983a2049b3da63bb99b80638bf94e39043ead9ae99e36840c5fa1de455e4",
+      "bytes": 7233
+    },
+    "native/shadow_control.tscn": {
+      "sha256": "0f9a2680b23275f0ebee4d58f0ee01d1203b4a212baf0471cdde2b2f634188de",
+      "bytes": 182
+    },
+    "verify.py": {
+      "sha256": "fcbc58e332b798726f4001564d2717c9c7fb1f29f0b1d6fd1a54ce015c1b5bf4",
+      "bytes": 4394
+    }
+  }
+}
