@@ -1,0 +1,31 @@
+{
+  "base": "445e35edeec04fc2200abe42c77bacb83545e381",
+  "prior_actual_mobile_witness_run": 52722110714,
+  "scope": "A121R2 sky output transfer source-only native diagnostic, no production edit",
+  "files": {
+    "README.md": {
+      "sha256": "fb6f6a6b2fe212037d5a757c669daed91b022addfaa75b557ed5e18247bf72d3",
+      "bytes": 4264
+    },
+    "native/sky_probe.gdshader": {
+      "sha256": "75b66bdc0a178bfa7e98ad16dfdee969ccde0c73d28b78ec5f691ba56111754b",
+      "bytes": 654
+    },
+    "native/sky_transfer.gd": {
+      "sha256": "f6bacf76e435ef5813dbd95d1c39c6b21c051ae6d8d95e6bd1a208df4c5e5d6c",
+      "bytes": 10167
+    },
+    "native/sky_transfer.tscn": {
+      "sha256": "321878c1ff07b5bd92c04b9621039da827453f92f011c11e1b38d43a217ff434",
+      "bytes": 169
+    },
+    "sky-source-receipt.json": {
+      "sha256": "e338bad303961779af81ac314fc21d1e5dec4a7b812480b9e19ec732f911a4e9",
+      "bytes": 48367
+    },
+    "verify.py": {
+      "sha256": "850af4368ab53d40d6ae4d7308c874ef3c8690fcf90c6f8f1fd56bda37c3009a",
+      "bytes": 6309
+    }
+  }
+}
