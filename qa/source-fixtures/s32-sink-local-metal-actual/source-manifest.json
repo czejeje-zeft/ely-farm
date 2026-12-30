@@ -1,0 +1,38 @@
+{
+  "kitchen_batch_owner_s31r2.gd": {
+    "bytes": 8419,
+    "sha256": "1ad04c6a36f24d48bc402d5cfe38b190a95412652b81d23215485b74753910b4"
+  },
+  "kitchen_finish_s31.gd": {
+    "bytes": 8497,
+    "sha256": "e1dfb675952d8f302cb5475b04c9c96eb0aeba42ed5bd960b6620121d8da1c2f"
+  },
+  "local_metal_capture_s32.gd": {
+    "bytes": 6629,
+    "sha256": "7e1182ffa81e3a9bc82884e995d8d7de2ea76c146a2bf8ad882b7db193768cfd"
+  },
+  "metal_local_s32.gdshader": {
+    "bytes": 1333,
+    "sha256": "0ab7bec4908794a8b7dd01b073bb2953aee0ceb7a6f8d6329b32fdfbb5007bfd"
+  },
+  "qa_sink_s32.gd": {
+    "bytes": 12390,
+    "sha256": "33373c460ff3de8eba36c22bda23840b1cb5ccf8f9dbdff5add5ae34be1a1a29"
+  },
+  "qa_sink_s32.tscn": {
+    "bytes": 167,
+    "sha256": "af127b98e226cb01339d7f491487f2be31b503e9d81ab6c45c23ef84df1d614d"
+  },
+  "s32-sink-mixer.glb": {
+    "bytes": 821904,
+    "sha256": "28f5015fe6272d131953adcb0ad4e7b4d5b07932f8b165b7a48f660da9eff453"
+  },
+  "sink_batch_s32.gd": {
+    "bytes": 9461,
+    "sha256": "0965f09fb4ac2654f548e73c94eba625a0f004e1b9a9739ec126df1613a07981"
+  },
+  "sink_finish_s32.gd": {
+    "bytes": 3260,
+    "sha256": "e31c38e8ae4d8daa4479d49a04f410e51c27a5d51e24c88372548546c16da61d"
+  }
+}

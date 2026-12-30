@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://qa_sink_s32.gd" id="1"]
+[node name="S32NativeSinkReview" type="Node"]
+script=ExtResource("1")
