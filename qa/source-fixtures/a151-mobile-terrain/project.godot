@@ -1,0 +1,10 @@
+[application]
+config/name="A151 tiny renderer source diagnostic only"
+run/main_scene="res://fixture.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=700
+[rendering]
+renderer/rendering_method="gl_compatibility"
+rendering_device/fallback_to_opengl3=false
+
