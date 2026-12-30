@@ -19,7 +19,9 @@
       "native/assets/generated/grass-a24/bermuda-leaf-10-color.png": "0d927b1b8d8c6accf5d594e43fc2b2bc9c68c7e5f8f97941e140adf6cd1ec13f",
       "native/assets/generated/grass-a24/bermuda-leaf-10-normal.png": "1da41d4941dc59896cb6659318d22fd8b8d7a9965c61349909f359795dfaeea3",
       "native/assets/generated/grass-a24/bermuda-leaf-9-color.png": "f4bf4b190c12c36b3937122cff79e65cc2421ed09674314bd14891253476eb53",
-      "native/assets/generated/grass-a24/bermuda-leaf-9-normal.png": "b700bec0df928525a0faac34c434ee57b89e34684598d5a08f4c3beb5992a195"
+      "native/assets/generated/grass-a24/bermuda-leaf-9-normal.png": "b700bec0df928525a0faac34c434ee57b89e34684598d5a08f4c3beb5992a195",
+      "native/grass_a54_field.gd": "8f024fd90d1326de5a45b262146ab09ad4c413d67db6ac9b14f0fd6384424f04",
+      "native/grass_a57_field.gd": "1fda4c047a3cb728162ea996971b705fb512188a950ed35725a2f78bb6d31805"
     },
     "source_world_receipt_sha256": "f3e6a25fb6fc76feb56a4e90b8e0e988cd7de5cfa8cad52c5b054bf8be6e587d",
     "runtime_payload_sha256": {
@@ -88,7 +90,7 @@
   "sky": {
     "source_contract": "A121R2 photographic sky with live A122-compatible lighting and unchanged A121R2 climate/lunar bindings",
     "source_files_sha256": {
-      "native/climate_director_a121r2_photo_candidate.gd": "d77862dea7cf604519357bca3334cbc8ea3a49a2e3aa8c8daaac718bf21c664e",
+      "native/climate_director_a121r2_photo_candidate.gd": "96ea4c1773f324325dec093492b9fcae97b0e7d7b97f489bf063d717b897f844",
       "native/lunar_binding_a121r2_photo_candidate.gd": "f792eabaaf28c80c122cbb0c164ee3f1a3703778b025cb812bc80e500db8c537",
       "native/climate_sky_a121r2_photo_candidate.gdshader": "3e31234660d948271526e01f79a9eec137bf0d7d14b8ec8907728e6f29e99e1f",
       "native/assets/generated/sky-a121r2/qwantani_noon_diffuse_repaired.hdr": "83823110b04bd1b5c201400bd84a20cd0b77cb9964ffc72c83be40215b3b6009",
@@ -103,7 +105,118 @@
       "a139-world-candidate-daylight/alternate-probe-on.png": "45c9dda4b8dd8ed6fac896f2f0a4877dd527c995b7ad6f6985311dedf282dab8",
       "a139-world-candidate-night/alternate-probe-on.png": "218209b1ba63514783658171155f2c3271272f65c9b6c7d15e819131a5768289"
     },
-    "runtime_acceptance": "Retain existing dynamic sky/historical climate behavior; exact runtime texture object and parameter identity, verify same committed daylight, overcast and night states. No source style change."
+    "runtime_acceptance": "Retain existing dynamic sky/historical climate behavior; exact runtime texture object and parameter identity, verify same committed daylight, overcast and night states. No source style change.",
+    "source_file_verification": "Exact text source from Git commit fe1e946b5d8f4b35269f8d6629698e0b9eacea50; four HDR and manifest hashes additionally confirmed by canonical native stage preimage receipt.",
+    "reference_state": {
+      "daylight": {
+        "clock": {
+          "elapsed_game_ms": 12483000000.0,
+          "fractional_game_ms": 0.0,
+          "paused": true,
+          "real_to_game": 10.0,
+          "start_local_unix": 1798761600.0,
+          "version": 1.0
+        },
+        "weather_sample": {
+          "cloud": 0.135,
+          "cloud_cover_pct": 13.5,
+          "daylight": 1.0,
+          "elevation": 1.20109968761638,
+          "solar_wm2": 794.0,
+          "rain": 0.0,
+          "rain_mm_per_hr": 0.0,
+          "rain_accumulated_mm": 0.0,
+          "twilight": 0.0,
+          "wetness": 0.0,
+          "wind_speed_mps": 2.99573683738708,
+          "gust_mps": 8.6,
+          "wind_from_direction_deg": 154.507502731391,
+          "source_index": 29771.0,
+          "source_year": 2023.0,
+          "source_year_splice": false,
+          "replay_policy": "ely-era5-v1",
+          "calendar_label": "Selasa, 25 Mei 2027 | 11:30 WIB",
+          "time": "11:30"
+        },
+        "tree_lighting": {
+          "actual_material_slots": 44,
+          "families": {
+            "a31": 2,
+            "a73": 2,
+            "belt": 32,
+            "courtyard": 8
+          },
+          "geometry_changed": false,
+          "house_changed": false,
+          "latest": {
+            "actual_ambient_color": "e6e6e5ff",
+            "actual_ambient_energy": 0.370000004768372,
+            "actual_cloud_fraction": 0.135,
+            "actual_primary_energy": 0.622542321681976,
+            "legacy_day_light": 1.0,
+            "night_emission_zero": false,
+            "solar_elevation_deg": 68.8179428749004,
+            "source_day_weight": 1.0,
+            "weather_radiance_ratio": 0.975583138575191
+          },
+          "sky_changed": false
+        }
+      },
+      "night": {
+        "clock": {
+          "elapsed_game_ms": 12517200000.0,
+          "fractional_game_ms": 0.0,
+          "paused": true,
+          "real_to_game": 10.0,
+          "start_local_unix": 1798761600.0,
+          "version": 1.0
+        },
+        "weather_sample": {
+          "cloud": 0.98,
+          "cloud_cover_pct": 98.0,
+          "daylight": 0.0,
+          "elevation": -0.801393008505011,
+          "solar_wm2": 0.0,
+          "rain": 0.0,
+          "rain_mm_per_hr": 0.0,
+          "rain_accumulated_mm": 0.0,
+          "twilight": 0.0,
+          "wetness": 0.0,
+          "wind_speed_mps": 2.1100001335144,
+          "gust_mps": 2.9,
+          "wind_from_direction_deg": 175.000000349477,
+          "source_index": 29781.0,
+          "source_year": 2023.0,
+          "source_year_splice": false,
+          "replay_policy": "ely-era5-v1",
+          "calendar_label": "Selasa, 25 Mei 2027 | 21:00 WIB",
+          "time": "21:00"
+        },
+        "tree_lighting": {
+          "actual_material_slots": 44,
+          "families": {
+            "a31": 2,
+            "a73": 2,
+            "belt": 32,
+            "courtyard": 8
+          },
+          "geometry_changed": false,
+          "house_changed": false,
+          "latest": {
+            "actual_ambient_color": "8192b7ff",
+            "actual_ambient_energy": 0.104999996721745,
+            "actual_cloud_fraction": 0.98,
+            "actual_primary_energy": 0.0,
+            "legacy_day_light": 0.1,
+            "night_emission_zero": true,
+            "solar_elevation_deg": -45.9164371186288,
+            "source_day_weight": 0.0,
+            "weather_radiance_ratio": 0.0271168407077762
+          },
+          "sky_changed": false
+        }
+      }
+    }
   },
   "gates": {
     "visual_lock": "Match exact source IDs/hashes and source/native generated geometry/material/texture receipts; exact frozen camera/clock/quality comparison at existing 2m and 6m grass, current sky day/overcast/night. Pair candidate versus existing locked raster at 1280x700, same exposure, sky directions and wind freeze only in QA. Use object/owner masks to exclude unrelated approved changes; close manual visual review plus per-ROI SSIM/luma/chroma, do not globally average over entire screen. Quantify repeat same-state A/A noise first: same-machine pixel difference should not exceed A/A noise plus 1 RGB mean absolute level, and retain silhouette/root coverage. Reject missing masks/unknown material or visible style drift.",
