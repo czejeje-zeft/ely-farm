@@ -1,0 +1,75 @@
+name: A151 distinct minimal native Mobile Terrain3D draw survival
+on:
+  push:
+    branches: [syn-a151-terrain-render-survival]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  survival:
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Exact additive diagnostic scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          git merge-base --is-ancestor d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79 HEAD
+          python - <<'PY'
+          import subprocess
+          p='qa/source-fixtures/a151-terrain-render-survival/'
+          expected={('A',p+n) for n in ['fixture.gd','fixture.tscn','project.godot','stage.py','verify.py','README.md']}
+          expected.add(('A','.github/workflows/native-a151-terrain-render-survival.yml'))
+          actual={tuple(x.split('\t')) for x in subprocess.check_output(['git','diff','--name-status','--no-renames','d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79','HEAD'],text=True).splitlines()}
+          assert actual==expected,(actual,expected)
+          PY
+      - name: Pinned Godot and official Terrain3D extension
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y xvfb xauth mesa-vulkan-drivers vulkan-tools
+          curl -fL --retry 2 --max-time 180 https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip -o "$RUNNER_TEMP/godot.zip"
+          echo "df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  $RUNNER_TEMP/godot.zip" | sha256sum -c
+          unzip -q "$RUNNER_TEMP/godot.zip" -d "$RUNNER_TEMP"
+          curl -fL --retry 2 --max-time 120 https://github.com/TokisanGames/Terrain3D/releases/download/v1.1.0-stable/Terrain3D_v1.1.0-stable.zip -o "$RUNNER_TEMP/terrain.zip"
+          echo "51b78bc758f5759cbc8eaaab14e5cf4e8661717e265fdd760f5abf945f15b243  $RUNNER_TEMP/terrain.zip" | sha256sum -c
+      - name: Tiny source only, no estate imports
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/t3d-mobile-survival"; stage="$RUNNER_TEMP/t3d-mobile-synthetic"
+          mkdir "$out"
+          python qa/source-fixtures/a151-terrain-render-survival/stage.py --repo "$GITHUB_WORKSPACE" --stage "$stage" --release "$RUNNER_TEMP/terrain.zip" --out "$out" 2>&1 | tee "$out/stage.log"
+          godot="$RUNNER_TEMP/Godot_v4.8-stable_linux.x86_64"
+          "$godot" --headless --path "$stage" --rendering-method gl_compatibility --editor --import --quit 2>&1 | tee "$out/import.log"
+          "$godot" --headless --path "$stage" --rendering-method gl_compatibility --check-only --script res://fixture.gd 2>&1 | tee "$out/parse.log"
+          ! grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:' "$out/import.log" "$out/parse.log"
+      - name: Native Mobile Vulkan ordinary render survival (no readback)
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/t3d-mobile-survival"; stage="$RUNNER_TEMP/t3d-mobile-synthetic"
+          godot="$RUNNER_TEMP/Godot_v4.8-stable_linux.x86_64"
+          export XDG_RUNTIME_DIR="$RUNNER_TEMP/t3d-survival-rd"; mkdir -m 700 "$XDG_RUNTIME_DIR"
+          icd=$(find /usr/share/vulkan/icd.d -maxdepth 1 \( -name 'lvp_icd*x86_64.json' -o -name 'lvp_icd.json' \) | head -n1)
+          test -n "$icd"
+          export VK_ICD_FILENAMES="$icd"
+          vulkaninfo --summary > "$out/vulkaninfo.txt" 2>&1
+          grep -i llvmpipe "$out/vulkaninfo.txt"
+          export ELY_T3D_MOBILE_SURVIVAL_OUT="$out" XDG_DATA_HOME="$RUNNER_TEMP/t3d-survival-data" XDG_CONFIG_HOME="$RUNNER_TEMP/t3d-survival-config"
+          mkdir -p "$XDG_DATA_HOME" "$XDG_CONFIG_HOME"
+          python tools/run-native-diagnostic.py --timeout 90 --log "$out/native.log" -- xvfb-run -a -s '-screen 0 640x360x24' "$godot" --path "$stage" --rendering-method mobile --rendering-driver vulkan --audio-driver Dummy --resolution 640x360 --disable-vsync --max-fps 30 res://fixture.tscn -- --terrain3d-mobile-draw-survival
+          grep -F 'T3D_MOBILE_SYNTHETIC_DRAW_SURVIVAL_PASS' "$out/native.log"
+          ! grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|REJECTED|Program crashed' "$out/native.log"
+          python qa/source-fixtures/a151-terrain-render-survival/verify.py "$out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: a151-terrain3d-mobile-draw-survival
+          path: ${{ runner.temp }}/t3d-mobile-survival
+          if-no-files-found: warn
+
