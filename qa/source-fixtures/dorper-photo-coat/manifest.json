@@ -1,0 +1,41 @@
+{
+  "base": "2dec8ab1d2245c1d79e648ec31b449958afd55cb",
+  "files": {
+    "README.md": {
+      "bytes": 2743,
+      "sha256": "6af8225f399b8dfd7e9a292ac767f5db61c057ac3d7e83f332a93164dafd27a3"
+    },
+    "coat-proof.json": {
+      "bytes": 4322,
+      "sha256": "2e7ddcdb091b5f168efb331261f50fdc8a7e24379d83cc672a0bd904277c974b"
+    },
+    "models/rigged-dorper-sheep-lod0.glb": {
+      "bytes": 2879836,
+      "sha256": "eb7f6f4a289bc3d157a1a0e8754262a267481cfd0e0f9278f1e3abec674c476d"
+    },
+    "models/rigged-dorper-sheep-lod1.glb": {
+      "bytes": 877052,
+      "sha256": "e91c37c9004d27e8bd2edbb8df3829acafe63ce9ff659f011f6ee09f8e387a42"
+    },
+    "models/rigged-dorper-sheep-lod2.glb": {
+      "bytes": 269428,
+      "sha256": "2639b1aea1107a8808eb2838b919cb1ba6b74df085f5d624e9b1866df55974bf"
+    },
+    "native/dorper_pen_qa.gd": {
+      "bytes": 14573,
+      "sha256": "e41765c42d8b7b37ae1c66495f516416e85e2ba026ccea28ce4590afc7d0a411"
+    },
+    "native/dorper_pen_qa.tscn": {
+      "bytes": 181,
+      "sha256": "1f7fbb30c4798e6d06717f816c7cfc4c1f819feab5bcaaae87e42a426460326b"
+    },
+    "stage.py": {
+      "bytes": 3210,
+      "sha256": "13b00eb51cd60a525effa3d2219a14fba7213c479125b286fabbedbd59701ad8"
+    },
+    "verify.py": {
+      "bytes": 1636,
+      "sha256": "04d8901508fbcb6e070a98a7090877d934792bf2a0fdcb30c5e468c496d82964"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "photo": "USDA K10379-1 / Kreg Leymaster",
+  "photo_sha256": "0968f0ca2ef53fae9e437b1eb4a3b7b4e1cdf75947d8aa2acd6a16c286caf400",
+  "photo_url": "https://commons.wikimedia.org/wiki/File:Dorper_white_ram.jpg",
+  "license": "Public domain, USDA ARS US federal government work; attribution retained voluntarily",
+  "breed_reference": {
+    "author": "Keystone International",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Grand_Champion_Dorper_Ewe_(44234017935).jpg",
+    "source_sha256": "0a30654e0e82c67a49de0d9d2c62fbcaed5e8a13e23b5e827d200e431f9d5258",
+    "used_as": "breed silhouette and black head reference only, no photo pixels transferred"
+  },
+  "crop_rect_xyxy": [
+    560,
+    320,
+    1010,
+    520
+  ],
+  "photo_physical_scale": "approx 1000 pixels per metre based on source body length, not measured photograph calibration",
+  "photo_normal_description": "bounded luminance-to-microheight approximation, not a scan",
+  "source_geometry_preserved": true,
+  "actual_native_render_pending": true,
+  "rows": [
+    {
+      "lod": 0,
+      "source_sha256": "0871a1b7716e340063f4990b2e06343e4f10e00f0fbb49c9d4df2d6379a79b9d",
+      "candidate_sha256": "eb7f6f4a289bc3d157a1a0e8754262a267481cfd0e0f9278f1e3abec674c476d",
+      "source_bytes": 2067412,
+      "candidate_bytes": 2879836,
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "triangles": 19558,
+      "skin_joints": 18,
+      "source_animation_names": [
+        "idle",
+        "walk",
+        "graze"
+      ],
+      "mesh_skin_animation_accessor_metadata_and_binary_payload_exact": true,
+      "orm_exact": true,
+      "source_material_values_exact": true,
+      "covered_texels": 542227,
+      "overlap_conflict_texels_protected": 0,
+      "coat_texels": 291370,
+      "protected_texels": 250857,
+      "protected_texels_byte_exact": true,
+      "padding_texels": 39099,
+      "estimated_atlas_m_per_pixel": 0.0016381392488256097,
+      "photo_prefilter_sigma_px": 0.31906962441280484,
+      "coat_albedo_delta_mae_rgb": 4.866332612600245,
+      "coat_normal_delta_gt4_texels": 207551,
+      "photo_height_max_m": 0.00065
+    },
+    {
+      "lod": 1,
+      "source_sha256": "d35e9c3b9c7aca35aec4d7267b440d21e80848a95246348991a20fd958ca1edc",
+      "candidate_sha256": "e91c37c9004d27e8bd2edbb8df3829acafe63ce9ff659f011f6ee09f8e387a42",
+      "source_bytes": 638512,
+      "candidate_bytes": 877052,
+      "texture_size": [
+        512,
+        512
+      ],
+      "triangles": 5476,
+      "skin_joints": 18,
+      "source_animation_names": [
+        "idle",
+        "walk",
+        "graze"
+      ],
+      "mesh_skin_animation_accessor_metadata_and_binary_payload_exact": true,
+      "orm_exact": true,
+      "source_material_values_exact": true,
+      "covered_texels": 135647,
+      "overlap_conflict_texels_protected": 0,
+      "coat_texels": 72814,
+      "protected_texels": 62833,
+      "protected_texels_byte_exact": true,
+      "padding_texels": 17205,
+      "estimated_atlas_m_per_pixel": 0.0032722854521125555,
+      "photo_prefilter_sigma_px": 1.1361427260562778,
+      "coat_albedo_delta_mae_rgb": 3.5271879949826497,
+      "coat_normal_delta_gt4_texels": 33722,
+      "photo_height_max_m": 0.00065
+    },
+    {
+      "lod": 2,
+      "source_sha256": "3728038085ef6273ecb34b5ee843cc3b89e6017a1b1766c76491d35b84cea722",
+      "candidate_sha256": "2639b1aea1107a8808eb2838b919cb1ba6b74df085f5d624e9b1866df55974bf",
+      "source_bytes": 204212,
+      "candidate_bytes": 269428,
+      "texture_size": [
+        256,
+        256
+      ],
+      "triangles": 1172,
+      "skin_joints": 18,
+      "source_animation_names": [
+        "idle",
+        "walk",
+        "graze"
+      ],
+      "mesh_skin_animation_accessor_metadata_and_binary_payload_exact": true,
+      "orm_exact": true,
+      "source_material_values_exact": true,
+      "covered_texels": 34097,
+      "overlap_conflict_texels_protected": 4,
+      "coat_texels": 18276,
+      "protected_texels": 15821,
+      "protected_texels_byte_exact": true,
+      "padding_texels": 5491,
+      "estimated_atlas_m_per_pixel": 0.006530859041959047,
+      "photo_prefilter_sigma_px": 2.7654295209795237,
+      "coat_albedo_delta_mae_rgb": 1.8156963595243307,
+      "coat_normal_delta_gt4_texels": 328,
+      "photo_height_max_m": 0.00065
+    }
+  ]
+}
