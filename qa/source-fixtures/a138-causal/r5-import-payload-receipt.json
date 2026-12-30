@@ -1,0 +1,241 @@
+{
+  "source_materializer_sha": "81d8bc9a429ff7af8ae45dc41d976f0f22c8084f0e2df352f20d161ff15a92ce",
+  "generic_policy_sha": "20662cc61f378d9bd6390d626bf26fe59f1485a8be955d4b2616dbdfb27108b5",
+  "source_stage": {
+    "assets/generated/world/ground-real.jpg": {
+      "raw_sha256": "0a4963611054183472ce10244484dfaeca1f504806678c33d0653a47a852a6a6",
+      "bytes": 1057746,
+      "import_sha256": "ea47220419e190f86454836046d7c2690f4a0dc91ece79c6957fbe80a1dba02e",
+      "payloads": {
+        ".godot/imported/ground-real.jpg-4e4d609b751faa46b7bf76e89cc9574c.s3tc.ctex": "5c08b34d45c776c0f2f8f0cb7511f22d752ce6f233e3e31a60ffe396972dd746",
+        ".godot/imported/ground-real.jpg-4e4d609b751faa46b7bf76e89cc9574c.etc2.ctex": "4d4b9a2edb3a6e26851de3ab952d747b576024464f77537e70963ca056742330"
+      }
+    },
+    "assets/generated/pasture-a22/Grass001-color.jpg": {
+      "raw_sha256": "b9b6d61bc3b6137b868a3447eef18737896acd26d58fe2f4b83ce8c0e9d3f8ad",
+      "bytes": 1764300,
+      "import_sha256": "975680d72492a9444cdf5b3439693fa3b92a039a59165fb8414837a33f2580b4",
+      "payloads": {
+        ".godot/imported/Grass001-color.jpg-342ed002c0fa7f4e52bb75d3986da176.s3tc.ctex": "7ab0ce9c0bf53c3c9559a0018a1c117d72202ff570cf4dc99b411aca7a95146a",
+        ".godot/imported/Grass001-color.jpg-342ed002c0fa7f4e52bb75d3986da176.etc2.ctex": "b2f530f37438b26d5bfe3f67cadebeb3d159373316882d96e21a7460971a6f8e"
+      }
+    },
+    "assets/generated/pasture-a22/Grass001-normalgl.jpg": {
+      "raw_sha256": "eef0b56db5f00a6fcb3d0e0f8463e4e141e88aa85b26527a04d617b75a4ab5d2",
+      "bytes": 2338245,
+      "import_sha256": "1fc20c770d6577cfaf84de8f491a271e1bfb1dbeb10cfb0d9aed484315ecb7db",
+      "payloads": {
+        ".godot/imported/Grass001-normalgl.jpg-60019247d3a57e31ae6e6674bc400d89.s3tc.ctex": "827e4574d3d0fd1029c52d033613ebe3ba83982c14c58c8564fb8f73002e9032",
+        ".godot/imported/Grass001-normalgl.jpg-60019247d3a57e31ae6e6674bc400d89.etc2.ctex": "5b0ca3b6798a6f5d64b29218b7a2dd1e0554b56b23ecc8d5a6dda52a9dbb3b58"
+      }
+    },
+    "assets/generated/pasture-a22/Grass001-ambientocclusion.jpg": {
+      "raw_sha256": "a5e6e6a1c4329562e99f009313f09e44dd179dedbfb5dd679feeaf17ca122ab9",
+      "bytes": 902486,
+      "import_sha256": "2b18ac0f8852488008eb7c6c7101b3ec3754e58cc0e5ea8241610be7336a268f",
+      "payloads": {
+        ".godot/imported/Grass001-ambientocclusion.jpg-5c111a0f1b7ffeb7a01fba789c663a80.s3tc.ctex": "b86e683bbd90ec1e8a6202c9e31399ce1e03de69658779aab89655a89ae1b6d0",
+        ".godot/imported/Grass001-ambientocclusion.jpg-5c111a0f1b7ffeb7a01fba789c663a80.etc2.ctex": "3f00a4f5209a9fd997233aa2763c984a05c692fe08d75f799f97a7ef1708f0f6"
+      }
+    },
+    "assets/generated/pasture-a22/Grass001-roughness.jpg": {
+      "raw_sha256": "8810effd44756341170d551501b7d0c645dc2395dbce46a8c7f1e61045258a06",
+      "bytes": 823623,
+      "import_sha256": "37feadf301b10df6c18623a59a101154b4cac7ec7a2180369f4b7730b4ed06dd",
+      "payloads": {
+        ".godot/imported/Grass001-roughness.jpg-86c33384685c5c21cf941968c4a65866.s3tc.ctex": "4d60b8a9dc16fbfeebd4f6ff7f432bba736bd2cf373cb1470ab0761403f56c87",
+        ".godot/imported/Grass001-roughness.jpg-86c33384685c5c21cf941968c4a65866.etc2.ctex": "1e902ae1b596d9e6365e77250d20d4cdc6bce24d614d40874fee8a7519caf194"
+      }
+    },
+    "assets/generated/ground-a58/gravel_road/diffuse.jpg": {
+      "raw_sha256": "6313bb65816f2890a247cb9a5bae003ddef98cf55099d5abaf543a88e0ab3180",
+      "bytes": 2871851,
+      "import_sha256": "5252c3a57f17251822835a1fef02fae7c6cb450df80e39f8c94d3f27481c7723",
+      "payloads": {
+        ".godot/imported/diffuse.jpg-95a0935c384232ceb547ac3983d7ba40.s3tc.ctex": "9be3e677a296bae474424a74983539aa168c23f2a181fa700dbd436fedbda75c",
+        ".godot/imported/diffuse.jpg-95a0935c384232ceb547ac3983d7ba40.etc2.ctex": "dd5c917a049c2391475f51f33c3bd2a013a326188b419cdf88cdf24b83530d75"
+      }
+    },
+    "assets/generated/ground-a58/gravel_road/normal.jpg": {
+      "raw_sha256": "4fc9dfc7ebfe58e531225dc55b9c89d89c1abb51670e62da086f2a8fa4fb71db",
+      "bytes": 3613956,
+      "import_sha256": "0b24b13093f256d9ed632167e16f9004f346ab75eaf00176f00751d5868d2263",
+      "payloads": {
+        ".godot/imported/normal.jpg-65622999a2a4161619ebf95a1981fe4e.s3tc.ctex": "ca1eb341d35572cd1f7a5d2d9d8606ccb1465425125ea27fb35bbe5a6f2214c6",
+        ".godot/imported/normal.jpg-65622999a2a4161619ebf95a1981fe4e.etc2.ctex": "0e38fbd00adae07560fd8ff298c8ef942a7243aa3dfe4673f9da16b4d8416c82"
+      }
+    },
+    "assets/generated/ground-a58/gravel_road/roughness.jpg": {
+      "raw_sha256": "e03290bca670efb4bc0276a3e1198a2ea4fee27dac87d553b18f336068a461db",
+      "bytes": 1203380,
+      "import_sha256": "0c138749c79eecf8d0dabbb4e9a257b41bfa9be329a4664a77901ace0eaa29f4",
+      "payloads": {
+        ".godot/imported/roughness.jpg-dac11ae3f26235b07c23b8c37fc237a1.s3tc.ctex": "488b805487077d5f6a045365603ea9dcd32804d2f8e4ab48af3ac15d9f98a1c9",
+        ".godot/imported/roughness.jpg-dac11ae3f26235b07c23b8c37fc237a1.etc2.ctex": "de168d119db404330f3ea7ece48951afa6e23194a0a5a7e6ae971f645d0f1e45"
+      }
+    },
+    "assets/generated/ground-a58/gravel_road/ao.jpg": {
+      "raw_sha256": "09fa2cf680b55b7d42ca4b0aef6d6a36bc9346681e6d3767f7d01532c31468e2",
+      "bytes": 1452789,
+      "import_sha256": "b3da7f3ecf9141c7f5bb99dba84f43e4611c0e596954238e7a35d4fcc766e6bb",
+      "payloads": {
+        ".godot/imported/ao.jpg-e7c3cedfb76d378c0c6a56752097c4a2.s3tc.ctex": "f30734f49fb28434c0b3daa38f6bf2519c13f0c76d00eadd327a7e20f06af053",
+        ".godot/imported/ao.jpg-e7c3cedfb76d378c0c6a56752097c4a2.etc2.ctex": "9a261365a8c75f90f903d34c8451dcd1fe475acf22ac8316ee3ebb179c2588c4"
+      }
+    },
+    "assets/generated/ground-a58/gravel_road/displacement.jpg": {
+      "raw_sha256": "636f10f19c36b8f5c8f60355a5899e92c2b8dfa6fb081ef26734853a6b06474a",
+      "bytes": 1122273,
+      "import_sha256": "1f1a7924d13e3716023c64aa45b311f50e5d3357937b223dfea2c5599692ede1",
+      "payloads": {
+        ".godot/imported/displacement.jpg-91c5175fc9fd3f0027eb53dd79c7fbef.ctex": "2a4f9b320197fab43941bb378d1a75628cc476b994f84f3aaa86ada603e7a76a"
+      }
+    },
+    "assets/generated/terrain-scans/mud_forest/diffuse.jpg": {
+      "raw_sha256": "6b874ef298dd06671624032311e0dd1456251a92e396883852bf5ec75cd099eb",
+      "bytes": 952076,
+      "import_sha256": "fbb4cc39ee2bf66876d8e5f822ffc330d848fc1a60ec74cd5ce66e3d0f0761c6",
+      "payloads": {
+        ".godot/imported/diffuse.jpg-3c8d4a2c6a3fd5793f67dad126229116.s3tc.ctex": "56fee775321d3768af997cfcc48751d458a406c0564d630ed38911dfea1ca0cd",
+        ".godot/imported/diffuse.jpg-3c8d4a2c6a3fd5793f67dad126229116.etc2.ctex": "23a7dcad37ba4d4e56f482039f2a558f81841ccc50dddc571a1c71ca01cd3d0b"
+      }
+    },
+    "assets/generated/terrain-scans/mud_forest/nor_gl.jpg": {
+      "raw_sha256": "7ccce706a05d804ecf961c4c6be2ab5f496e717e05b13bd87fa086c9e082c3cf",
+      "bytes": 1480930,
+      "import_sha256": "0670be8dd4ff9da6254ae59035f1e39d80ad71b132e6bb1e093326de0106dfdf",
+      "payloads": {
+        ".godot/imported/nor_gl.jpg-6db3d2d724b49c373e729df125a3cb33.s3tc.ctex": "52b4b5828b51f013bcf575ddda48436761283f2af915c0e9c9d861451374a704",
+        ".godot/imported/nor_gl.jpg-6db3d2d724b49c373e729df125a3cb33.etc2.ctex": "28c1fe4a104690cbd247d2abee4d8f70d4372ed7d01b2fedb5b81b6bebfefc9a"
+      }
+    },
+    "assets/generated/terrain-scans/mud_forest/rough.jpg": {
+      "raw_sha256": "311356ce27ac527a429184145a5939c015b6f1671886e6f6370591cb03331861",
+      "bytes": 251645,
+      "import_sha256": "0e8725a423b148c795e4f558810f0fad5a692b2b667fb58065e3f65a8fa21aff",
+      "payloads": {
+        ".godot/imported/rough.jpg-bf78b3dd0302a6e86200369dd1f8610e.s3tc.ctex": "7bde3fe70d1428d202029aa3aa1c1c1c1325407b5fd2cef68415559a882b2d39",
+        ".godot/imported/rough.jpg-bf78b3dd0302a6e86200369dd1f8610e.etc2.ctex": "0bb7e519650e5122395bd5d5a2c451b9407ea61631f9468169511ab444e7c563"
+      }
+    },
+    "assets/generated/terrain-scans/sparse_grass/diffuse.jpg": {
+      "raw_sha256": "ae94f2b34597b9108eefd88217f55eccaec6d6b382e858a478ee92df90e66617",
+      "bytes": 955945,
+      "import_sha256": "6e92d0729eb3d76591bf9b08acbce2f04572dee372d9c87b6a48aacbdea97270",
+      "payloads": {
+        ".godot/imported/diffuse.jpg-c29b6aa5f271b4fe688fd1a2e8a95dc9.s3tc.ctex": "55e7738caa5fe386d4fc09859f282494be1eb90a2737c8cde1c15fedfd8f1695",
+        ".godot/imported/diffuse.jpg-c29b6aa5f271b4fe688fd1a2e8a95dc9.etc2.ctex": "6173ab621856dad43ca1f8dc85642b18e416144a2455c99dd41c591540a6c841"
+      }
+    },
+    "assets/generated/terrain-scans/sparse_grass/nor_gl.jpg": {
+      "raw_sha256": "1c840a24807346ddaaf94a5057aee4078fcec3a4cd84bfe45da7d3b480ef460b",
+      "bytes": 1440314,
+      "import_sha256": "49190a6bdb74f236aba2317f3930d33546e53115a762805232c9ed949ea60a5e",
+      "payloads": {
+        ".godot/imported/nor_gl.jpg-6737a2bb0c89e2b30ffd559c49323cbf.s3tc.ctex": "5ae517f14ceec969a2cd66af1826f353b60d8c4c305966557278c8927cf22ab8",
+        ".godot/imported/nor_gl.jpg-6737a2bb0c89e2b30ffd559c49323cbf.etc2.ctex": "1dcb846c543596c322a7373087185f0df3b2d37bf062d9b5784723f780a44a88"
+      }
+    },
+    "assets/generated/terrain-scans/leafy_grass/diffuse.jpg": {
+      "raw_sha256": "cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a",
+      "bytes": 1195394,
+      "import_sha256": "820bd8e590f290c6e22204932e3cd21b9e3e5dbc7f290ba29e952d596a606594",
+      "payloads": {
+        ".godot/imported/diffuse.jpg-ab10433605b32ee330994809fc124040.s3tc.ctex": "3009e86c0db838ecfb653bfb743ac3fd45c2f49f31c04cec489d4f5b8e5b5dff",
+        ".godot/imported/diffuse.jpg-ab10433605b32ee330994809fc124040.etc2.ctex": "753bb5ef23a05a1b98dc0f9a25f578e591267c007870b71e432d98b2dd22f018"
+      }
+    },
+    "assets/generated/world/canopy-shade.png": {
+      "raw_sha256": "7c2227ac380d8870478a4b57817000d800f7a86f25badc5dd65cb06d99b78729",
+      "bytes": 63437,
+      "import_sha256": "c18e6f9a3e513db5d3db2671f2a351894859c457200162a74262285bb2f70d6d",
+      "payloads": {
+        ".godot/imported/canopy-shade.png-18e6c47330752172f3d495c4819c1227.s3tc.ctex": "ed293fee63546b5e9ab2bea1f755c5dc370b17a45c61a5c1081b27abb086af06",
+        ".godot/imported/canopy-shade.png-18e6c47330752172f3d495c4819c1227.etc2.ctex": "7b6e8506114bba78a2a4087e8ec2444b5f2f6eda889e20389d284810e0896209"
+      }
+    },
+    "assets/generated/world/bed-material-mask.png": {
+      "raw_sha256": "bbd8f81cc5a40f9937de5ba04492910c8339b89994ab55c7e6040a8fdc503726",
+      "bytes": 4341,
+      "import_sha256": "7329c10e5c3ce2a0a2aded54657f1fe39f74047532ed3478b5f8494db0363402",
+      "payloads": {
+        ".godot/imported/bed-material-mask.png-e6fc8f4352c0555d714a6f66680c5508.s3tc.ctex": "95de715197e3136426e0b9eac7e7775f6225ced49ae65ee09a6a18d30e9d851f",
+        ".godot/imported/bed-material-mask.png-e6fc8f4352c0555d714a6f66680c5508.etc2.ctex": "07fdf335a3cbafe48cfcd672bf5ef45c1b822504340b0801e64d32fc904cc9ad"
+      }
+    },
+    "assets/generated/ground-a54/cultivated-mask.png": {
+      "raw_sha256": "3b19d4cf9fa14bc0bb89faac14c6c08134045a387f5afe05d394c19603a8958d",
+      "bytes": 31879,
+      "import_sha256": "70a6510a90216750d1d28a965d5cf55213ae7b215ae9ea245865acb26311cc49",
+      "payloads": {
+        ".godot/imported/cultivated-mask.png-59cbe2e90224db328350b53eb5c96e71.s3tc.ctex": "9d08037ad391f5e2de73c5628cd5747b67cb7e492900c0f6824536aaa76c7bb6",
+        ".godot/imported/cultivated-mask.png-59cbe2e90224db328350b53eb5c96e71.etc2.ctex": "a4b333109ce860599741b280f46dfbccef5acab16b7c0c075a0a015c61cb3b13"
+      }
+    },
+    "assets/generated/world/ground-contact.png": {
+      "raw_sha256": "34e408218eb51dbad63318fdba5b9ca3a275dd40407be48f846ef1b68a50cee1",
+      "bytes": 13393,
+      "import_sha256": "7cfb89effbdb7ff4891f3893868c0d1aa10d62cd2b95d2098703d12a28b5a0bf",
+      "payloads": {
+        ".godot/imported/ground-contact.png-200ff0c7eda082297fc4b105a22d2779.s3tc.ctex": "ef4a8dc4b658e6532f8a2f09ac965bb3c21d867b98d684dd0ee6e0ac0c0382be",
+        ".godot/imported/ground-contact.png-200ff0c7eda082297fc4b105a22d2779.etc2.ctex": "a023678c3fac81fcc77894cf91538245c24947cab70145ddb61364307a8d210a"
+      }
+    },
+    "assets/generated/courtyard-ground/Ground037/diffuse.jpg": {
+      "raw_sha256": "d92bec8a35b9cb16ec79b421ca0f572a7400286eae109beafa266629ef49a6cf",
+      "bytes": 2187764,
+      "import_sha256": "b8335c7f047a90a407aa3111ad5496dc9ac49c286b7114f865f7dad28b55ab94",
+      "payloads": {
+        ".godot/imported/diffuse.jpg-696ba3feaa5cdc2559c31acf26b81da5.s3tc.ctex": "761badc9b99dae3b0d0f8299455b0a561262939a1fd708b43e3e4ddc073e3e68",
+        ".godot/imported/diffuse.jpg-696ba3feaa5cdc2559c31acf26b81da5.etc2.ctex": "ff79137267794a3157caebfbba2e22417099cadac4be7270886fece574363f2c"
+      }
+    },
+    "assets/generated/courtyard-ground/Ground037/nor_gl.jpg": {
+      "raw_sha256": "ea59dbdcfa5bf2f28bdd4aa896d4e5f96c4cce5939100dcc6db4bbbcdebfe38d",
+      "bytes": 2474236,
+      "import_sha256": "c7678e643a6fe70cdc587686df2646efe0b725d1246876fc9d85812948cc1d60",
+      "payloads": {
+        ".godot/imported/nor_gl.jpg-7dc0e68e07e1f9fdc43ca48f2fd6c872.s3tc.ctex": "0103e966b2d9fd0ed8f924d1b8132de47d6a3ad552c36b70a4ac852f8aa0ecc7",
+        ".godot/imported/nor_gl.jpg-7dc0e68e07e1f9fdc43ca48f2fd6c872.etc2.ctex": "4e97a3dc05d8a935fdbcd0ee1d5704473c800137399f6038c571f32d16448af8"
+      }
+    },
+    "assets/generated/courtyard-ground/Ground037/rough.jpg": {
+      "raw_sha256": "3786b088e981aae562f06b6477972d379cffd09a5cc542ab42f9ffd94f9bcb0e",
+      "bytes": 694944,
+      "import_sha256": "6c5bebd150dd9a413cd44e7dcbef947ad628e754fd96494d0862a9721f513bf3",
+      "payloads": {
+        ".godot/imported/rough.jpg-b52bff382e694a4161ba83a000c2f173.s3tc.ctex": "fcaee736fc0851c5f0c1ac862e51eacad7838876e86d284d34ca2081936a8e72",
+        ".godot/imported/rough.jpg-b52bff382e694a4161ba83a000c2f173.etc2.ctex": "820682ba164434756bd19e8b99fb484048639d95adf03748cb36d43daae5a10e"
+      }
+    },
+    "assets/generated/pasture-a22/Grass001-displacement.jpg": {
+      "raw_sha256": "1879e4fb292a6c091b73366b4b92b2cccff4dcf150b3f34c8943aea26d52ae53",
+      "bytes": 913308,
+      "import_sha256": "0e611b6b0d622e84d04e1c1068a8ed70165b465b668f6c25072efccb1dda8e0d",
+      "payloads": {
+        ".godot/imported/Grass001-displacement.jpg-78a3681b602fbf9f9feff084d89e0dc5.ctex": "58292ae92153c9a15756b1b0c61d239cfddf6b056c22d857f94a2c2c16439fbb"
+      }
+    },
+    "assets/generated/terrain-scans/mud_forest/displacement.jpg": {
+      "raw_sha256": "ac2c11f92ec85a0206f60816659bcb385f8d7b33d0c032b9679f735f5de536c4",
+      "bytes": 521145,
+      "import_sha256": "128a9188b21c081713ad6b1f4fcb06e5b52051924cb703bb42952162bab6e276",
+      "payloads": {
+        ".godot/imported/displacement.jpg-062291c17866cfbfc06b9686d591b399.ctex": "7bad91b1c9b2028e02cb1199f942a8169c42854ffeaa7272357e56f686eb063c"
+      }
+    },
+    "assets/landscape-a125/lawn_a125_normal_rough_ao.bin": {
+      "raw_sha256": "4617709e1d09f6cb11ca6b33b13d2d1680004a588cd66d2cd4f5d1bf1c6a9f58",
+      "bytes": 3457658
+    },
+    "estate_a125r2_lawn_pbr_candidate.gdshader": {
+      "raw_sha256": "f4e3780f22b81b6ebdc594d93af21d516f31a2150539bb278f26611297ddbcc7",
+      "bytes": 15449
+    },
+    "estate_terrain_a74.gdshader": {
+      "raw_sha256": "a4d8696beba4b76c17a914c663c866e606d0c2b4b7286947022fd499975297d9",
+      "bytes": 11708
+    }
+  },
+  "actual_imported_runtime_parity_required": true
+}

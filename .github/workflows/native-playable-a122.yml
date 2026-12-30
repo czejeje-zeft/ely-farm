@@ -1,4 +1,4 @@
-name: ELY FARM A139R2 isolated terrain visual diagnostics ONLY
+name: ELY FARM A139R2.2 isolated terrain visual diagnostics ONLY
 on:
   workflow_dispatch:
 permissions:
@@ -40,11 +40,19 @@ jobs:
           python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase sync
           timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/source-import2.log" 2>&1
           python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase tune
+          # Force an import scan from tuned sidecars, never stale generated payloads.
+          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase refresh | tee "$out/cache-refresh.log"
+          cp "$stage/cache-refresh-receipt.json" "$out/"
+          grep -Fq 'A138_DISPOSABLE_NATIVE_IMPORT_CACHE_REFRESHED 53' "$out/cache-refresh.log"
           timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/lean-import1.log" 2>&1
           python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase tune
           timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/lean-import2.log" 2>&1
-          python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase verify | tee "$out/staging.log"
+          if ! python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase verify | tee "$out/staging.log"; then
+            test ! -s "$stage/source-stage-receipt.json" || cp "$stage/source-stage-receipt.json" "$out/"
+            exit 1
+          fi
           cp "$stage/source-stage-receipt.json" "$out/"
+          grep -Fq 'A138_R5_EXACT_IMPORTED_PAYLOAD_PARITY_PASS 25' "$out/staging.log"
           grep -Fq 'A138_EXACT_SOURCE_STAGE_25_MAPS_READY' "$out/staging.log"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out"/import1.log "$out"/source-import2.log "$out"/lean-import1.log "$out"/lean-import2.log; then false; fi
       - name: Actual R4 exact scene-based native texture receipt only
