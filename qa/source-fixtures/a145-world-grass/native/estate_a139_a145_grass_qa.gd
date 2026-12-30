@@ -145,6 +145,17 @@ func reject_grass(reason:String)->bool:
  return fail139("A145 "+reason+" restore="+str(restored))
 func stable_grass(ter:Dictionary,state:Dictionary,mesh_state:Array,vehicles:Dictionary,lit:Dictionary,cam:Transform3D,probe_pose:Transform3D,pu:int)->bool:
  return terrain_receipt()==ter and snapshot139()==state and material_receipt()==mesh_state and vehicle_lod_receipt139()==vehicles and light_receipt()==lit and cam139.global_transform==cam and probe139.global_transform==probe_pose and probe139.update_mode==pu and probe139.reflection_mask==original_mask139 and get_viewport().scaling_3d_scale==1. and get_viewport().msaa_3d==Viewport.MSAA_DISABLED and get_tree().paused
+func exact_native_raster_size(shot:Dictionary)->bool:
+ # JSON parser returns numeric dimensions as float; native viewport size
+ # contains integers. Require literal 1280x700 on both with exact integral
+ # values, then compare typed dimensions; do not relax raster parity.
+ var expected:Variant=accept.get("raster_size")
+ var measured:Variant=shot.get("size")
+ if not expected is Array or not measured is Array or expected.size()!=2 or measured.size()!=2:return false
+ for i in range(2):
+  if typeof(expected[i]) not in [TYPE_INT,TYPE_FLOAT] or typeof(measured[i])!=TYPE_INT:return false
+  if float(expected[i])!=float(measured[i]) or float(expected[i])!=floorf(float(expected[i])):return false
+ return Vector2i(measured[0],measured[1])==Vector2i(1280,700) and Vector2i(expected[0],expected[1])==Vector2i(1280,700)
 func shot139(tag:String)->bool:
  # Inherited candidate installation and strict canonical restoration gates remain.
  # Skip redundant old terrain-only raster calls; use only actual A145 viewport shots.
@@ -195,7 +206,7 @@ func shot139(tag:String)->bool:
    if not await super.shot139(label):
     restore_grass();return false
    var shot:Dictionary=shots139.back()
-   if shot.size!=accept.raster_size or shot.frames_observed<4 or shot.msaa_3d!=0 or not stable_grass(terrain,fixed,mats,vehicles,lit,camera_pose,pp,pu) or ga.fixed_receipt()!=location_receipt:return reject_grass("raw shot or post-raster matched-state parity")
+   if not exact_native_raster_size(shot) or shot.frames_observed<4 or shot.msaa_3d!=0 or not stable_grass(terrain,fixed,mats,vehicles,lit,camera_pose,pp,pu) or ga.fixed_receipt()!=location_receipt:return reject_grass("raw shot or post-raster matched-state parity")
    row.captures.append({"shot":shot,"grass":ga.proof(),"root_evidence":evidence})
   if not ga.restore():return reject_grass("per-view source material/mesh restoration")
   views.append(row)
