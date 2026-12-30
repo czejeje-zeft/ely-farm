@@ -1,0 +1,101 @@
+name: GH01 exact A33 small greenhouse source baseline (two native original views)
+on:
+  push:
+    branches: [syn-gh01-exact-a33-source-baseline]
+    paths:
+      - ".github/workflows/native-gh01-greenhouse-source-baseline.yml"
+      - "qa/source-fixtures/gh01-greenhouse/**"
+permissions:
+  contents: read
+jobs:
+  exact_gh01_source_baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/native-gh01-greenhouse-source-baseline.yml
+            /qa/source-fixtures/gh01-greenhouse/
+            /native/greenhouse_a16_builder.gd
+            /native/greenhouse_a33_builder.gd
+            /native/greenhouse_a16_film.gdshader
+            /native/greenhouse_a16_screen.gdshader
+            /native/greenhouse_a16_door.gd
+            /native/greenhouse_a16_valve.gd
+            /native/greenhouse_a16_harvest.gd
+            /native/estate_interactable.gd
+            /assets/source-crop-a16/
+            /assets/source-house-materials/manifest.json
+            /assets/source-house-materials/brown_planks_08/
+            /assets/source-materials/manifest.json
+            /assets/source-materials/mud_forest/
+            /dist/textures/lawn_v5_diff.jpg
+            /dist/textures/lawn_v5_normal.jpg
+      - name: Exact branch scope and source materialization (not entire estate)
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/gh01-proof"; mkdir -p "$out"
+          printf 'SOURCE ONLY: exact one A33 greenhouse bay, no whole world, baseline original captures, neutral source fixture light, not visual acceptance\n' > "$out/SCOPE.txt"
+          test "$(git rev-parse HEAD^)" = 2dec8ab1d2245c1d79e648ec31b449958afd55cb
+          test "$(git diff --name-only HEAD^ HEAD | wc -l)" = 8
+          test "$(git diff --diff-filter=A --name-only HEAD^ HEAD | wc -l)" = 8
+          git diff --name-only HEAD^ HEAD | grep -Ev '^(qa/source-fixtures/gh01-greenhouse/|\.github/workflows/native-gh01-greenhouse-source-baseline\.yml$)' > "$out/unexpected-paths.txt" || true
+          test ! -s "$out/unexpected-paths.txt"
+          python qa/source-fixtures/gh01-greenhouse/stage.py "$GITHUB_WORKSPACE" "$RUNNER_TEMP/gh01-native" "$out"
+      - name: Exact Godot 4.8 and bounded native Compatibility software renderer
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot"
+          cd "$RUNNER_TEMP/godot"
+          release=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
+          curl -fL --retry 2 "$release/Godot_v4.8-stable_linux.x86_64.zip" -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+          command -v xvfb-run || (sudo apt-get update -qq && sudo apt-get install -y -qq xvfb xauth libgl1-mesa-dri)
+          python -m pip install Pillow
+      - name: Import only exact selected source files, native render two views
+        shell: bash
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+          LP_NUM_THREADS: "4"
+          MESA_GL_VERSION_OVERRIDE: "3.3"
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/gh01-native"; out="$RUNNER_TEMP/gh01-proof"; godot=Godot_v4.8-stable_linux.x86_64
+          export XDG_DATA_HOME="$RUNNER_TEMP/gh01-xdg/data" XDG_CONFIG_HOME="$RUNNER_TEMP/gh01-xdg/config" XDG_CACHE_HOME="$RUNNER_TEMP/gh01-xdg/cache"
+          mkdir -p "$XDG_DATA_HOME" "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME"
+          timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$out/import-source.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' "$out/import-source.log"; then exit 1; fi
+          python - "$stage" <<'PY'
+          from pathlib import Path
+          import sys
+          root=Path(sys.argv[1])/'assets/generated'
+          rows=list(root.rglob('*.jpg.import'))
+          assert len(rows)==14,len(rows)
+          for imp in rows:
+              t=imp.read_text().replace('mipmaps/generate=false','mipmaps/generate=true')
+              if 'normal' in imp.name or 'nor_gl' in imp.name:t=t.replace('compress/normal_map=0','compress/normal_map=1')
+              imp.write_text(t)
+          PY
+          timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$out/import-mips.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' "$out/import-mips.log"; then exit 1; fi
+          export ELY_GH01_OUT="$out"
+          timeout 330 xvfb-run -a --server-args="-screen 0 1280x720x24" "$godot" --path "$stage" --rendering-method gl_compatibility --rendering-driver opengl3 --resolution 1280x720 -- --gh01-exact-source-baseline 2>&1 | tee "$out/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|GH01_NATIVE_REJECTED' "$out/native.log"; then exit 1; fi
+          grep -Fx 'GH01_EXACT_A33_SOURCE_NATIVE_BASELINE_TWO_VIEWS_REVIEW_REQUIRED' "$out/native.log"
+          python qa/source-fixtures/gh01-greenhouse/verify.py "$out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ElyFarm-GH01-Exact-A33-Small-Native-Source-Baseline
+          path: ${{ runner.temp }}/gh01-proof/
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,57 @@
+{
+  "native/greenhouse_a16_builder.gd": {
+    "git_blob": "21e24d7ce618d90f29885c55e5364baced700fe2",
+    "sha256": "9791d98ecb34f248f590a9bbad6eb4451f0363e54c0c1202fc108e7d9a4561c2",
+    "bytes": 15868
+  },
+  "native/greenhouse_a33_builder.gd": {
+    "git_blob": "48b3bcd8646071bbd7c1ed24c90436cff9da7fb3",
+    "sha256": "5b214b5847f7e01b32301e4a92a1f1f25870600be3980aaf9b8ea87209b23911",
+    "bytes": 1720
+  },
+  "native/greenhouse_a16_film.gdshader": {
+    "git_blob": "5561bbbdf8d3142e2f07e1b80655d2ff901ddd48",
+    "sha256": "94225398c8d27319ceec64dfb9c0ecbcda93c45e8628b36d3d05d706770c27fe",
+    "bytes": 624
+  },
+  "native/greenhouse_a16_screen.gdshader": {
+    "git_blob": "53b28790e86579109ea14914a7703266dacca403",
+    "sha256": "70b03f057ec3765702fa89327ee2b73246f98761781b71323546bc9923597e84",
+    "bytes": 582
+  },
+  "native/greenhouse_a16_door.gd": {
+    "git_blob": "6b8b78fc1b980ba17481f94cef1ebd4905fd7d83",
+    "sha256": "d6ea8f3d32f5b1505b040b5a11c0d3639f62e605dfd7e0fa9d465e3b80258397",
+    "bytes": 3237
+  },
+  "native/greenhouse_a16_valve.gd": {
+    "git_blob": "6bf6e8b01e44a8224f06e2fb5783287cc4642866",
+    "sha256": "24f0391fff7f4cdfd9371ac4d3b598b2df8631fb7b58e40868410c6a8daf06f6",
+    "bytes": 2521
+  },
+  "native/greenhouse_a16_harvest.gd": {
+    "git_blob": "9c868f5104624eb1f017fe1f3c7e4f3973dc75a6",
+    "sha256": "4a4d905abcdb02dcacb72d86e9d06af23a80ec61a720320a5f5bd2eb72a58dbd",
+    "bytes": 1666
+  },
+  "native/estate_interactable.gd": {
+    "git_blob": "44c4e143a6909d38189a3cac847d9b0204016e43",
+    "sha256": "548b4571171dde2d4b9969ceb5a773a5e3ac1dc677489afdbcfe40ce956dbea9",
+    "bytes": 442
+  },
+  "assets/source-crop-a16/manifest.json": {
+    "git_blob": "6f544ca2b91888b714a317e818aea18f70d0d220",
+    "sha256": "68de2418d651b2c527397636f20480549968e0516d09e4c8681ae6e31cddc408",
+    "bytes": 14745
+  },
+  "assets/source-house-materials/manifest.json": {
+    "git_blob": "1c9d112b44adc00b7e71f6bc28cb98d55deccf48",
+    "sha256": "b817f4540de1faec7642944c74f36243d00713c559f02298d1e9abcf559f5dcd",
+    "bytes": 5314
+  },
+  "assets/source-materials/manifest.json": {
+    "git_blob": "865ff9a50185b4329f0dea5058a751c3202a7834",
+    "sha256": "f76c638cf5b7269ba6529f8aa77740d8d5a427d33cf24e01b72db490d4ccb16e",
+    "bytes": 3635
+  }
+}
