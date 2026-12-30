@@ -1,0 +1,30 @@
+{
+  "a139_r8_owner_controller.gd": {
+    "bytes": 11811,
+    "sha256": "f578bc224ee504fda6f4ff17bd2fe23190c59daeb4b2ee7715051d44e3076c96"
+  },
+  "a139_r8_owner_shader.gd": {
+    "bytes": 7113,
+    "sha256": "0115ff4a827c358e9f788476954a323feb547d86cbae4352b63f63ebc093f119"
+  },
+  "a139_r8_owner_soil_mask.gd": {
+    "bytes": 3979,
+    "sha256": "5d3ebb1ede7e1efc5e7151424e396bfc751e12d9643fe39423b0c280ffc0f7e1"
+  },
+  "estate_a139_r8_owner_qa.gd": {
+    "bytes": 20525,
+    "sha256": "ada107642108e8eca0f03786d69301ae677159a753ab45ddd1d0bf844a15b8b9"
+  },
+  "estate_a139_r8_owner_qa.tscn": {
+    "bytes": 184,
+    "sha256": "d3ef1e41f1fcdc91e6aee5307f9ea5f697d5bdcbd700ff4b95ae8f41355c67f1"
+  },
+  "r8-acceptance.json": {
+    "bytes": 705,
+    "sha256": "4e2dd0affa66f8905eeee5b32b8d545394126c7fa58bdb43d98c12e0ac6e28c5"
+  },
+  "verify-r8-owner.py": {
+    "bytes": 13286,
+    "sha256": "ca56cf2d30aa710546dbd8b803a7f95d8cbdfb940fa011bedbd33d37a6300187"
+  }
+}
