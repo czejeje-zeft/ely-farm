@@ -1,0 +1,42 @@
+{
+  "SOURCES.md": {
+    "sha256": "a8f5e5a67df0785038e5b97b35a0ee0fadaa528edb45e704222a582fd0a3c082",
+    "bytes": 1473
+  },
+  "candidate/A153-Maize-near.glb": {
+    "sha256": "946318fc7c88cb933254cf57a12a803dadc98aa690828c618108db5814e91b8a",
+    "bytes": 2873776
+  },
+  "candidate-receipt.json": {
+    "sha256": "a5bdf5283759d9538184bbb22993e6d95b3ffb20e3471765b9b80743ee42f9d8",
+    "bytes": 712
+  },
+  "native/estate_a139_a153_maize_qa.gd": {
+    "sha256": "d5295cdc566ea5a6981f2c82c106c9ede203462d11c9ff3537387d71ca5ef0ac",
+    "bytes": 23267
+  },
+  "native/estate_a139_a153_maize_qa.tscn": {
+    "sha256": "0897b80b09501e18c1fe322cbf25572e23dbae3b1e219eb622ef89b985d66f06",
+    "bytes": 186
+  },
+  "native/sky_a134_ab_probe.gd": {
+    "sha256": "2a259c30b3920ff73516393ec5dfccbd9a60e42e1176da9c48182019890cc037",
+    "bytes": 1819
+  },
+  "score_native.py": {
+    "sha256": "cc1b5c27662e7f54ba06b834833fb7e46582499bbcbbc9cf6cc26e5ec6a215ec",
+    "bytes": 2434
+  },
+  "stage_a153.py": {
+    "sha256": "360b7e19a63b8af4af488a563f322440b3036f01a8d972c233ca8528ef17be2e",
+    "bytes": 1072
+  },
+  "tune_a153.py": {
+    "sha256": "78795b06de473b90118938b26240d326cd90f282e67950545dc2c6cc60cf559b",
+    "bytes": 1427
+  },
+  "verify_prior_r5.py": {
+    "sha256": "4a57f3a6ed6e1c3619ba5339cc832ec57659fc3b1ec7b5b57e43ffeed3b80237",
+    "bytes": 6259
+  }
+}

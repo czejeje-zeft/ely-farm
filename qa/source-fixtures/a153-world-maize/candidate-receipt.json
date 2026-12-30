@@ -1,0 +1,18 @@
+{
+  "source_sha256": "d31a8f40afe0c338a5b0c8176ce90c96a11a985f96fd5d34ab330183cdd0fc31",
+  "asset_sha256": "946318fc7c88cb933254cf57a12a803dadc98aa690828c618108db5814e91b8a",
+  "triangles": 13936,
+  "near_leaf_components_modified": 220,
+  "attachment_vertices_unchanged": 784,
+  "changed_vertices": 8928,
+  "max_position_displacement_m": 0.02803669683635235,
+  "photo_calibrated_rgb": [
+    0.35294117647058826,
+    0.4745098039215686,
+    0.28627450980392155
+  ],
+  "original_alpha_exact": true,
+  "topology_exact": true,
+  "nonleaf_unchanged": true,
+  "limitations": "photo-derived green leaf albedo visual proxy; no measured spectral response, no whole-crop redesign, tassel/ear geometry and alpha retained"
+}
