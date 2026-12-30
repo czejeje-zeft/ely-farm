@@ -1,0 +1,42 @@
+{
+  "Assets/Avatars/Adults/Male_Adult_01/Export/Male_Adult_01_facial.fbx": {
+    "size": 1962256,
+    "git_blob_sha1": "b2ee0c45c974f49edbfd9c23e8da43a43910b021",
+    "sha256": "55771cbbcffb8204dcfe450784c8439ee27bfa48efffc48d325b55ee4bd04388"
+  },
+  "Assets/Avatars/Adults/Male_Adult_01/Textures/m002_body_color.tga": {
+    "size": 12582956,
+    "git_blob_sha1": "818ec72b6c69655c5853ab0eb1efdd6ab40b2bf0",
+    "sha256": "6a048a6b2140a1f5293798ca286be64fd0de6d79572e1273ff5765bd578f463f"
+  },
+  "Assets/Avatars/Adults/Male_Adult_01/Textures/m002_body_normal.tga": {
+    "size": 12582956,
+    "git_blob_sha1": "31168ae5dca1085bb433988ff18f37fefe7dba0a",
+    "sha256": "c9892e80c56890f6f5365627835286c2d4d2cc34cc473f6788fe3d560a52fb69"
+  },
+  "Assets/Avatars/Adults/Male_Adult_01/Textures/m002_body_specular.tga": {
+    "size": 12582956,
+    "git_blob_sha1": "525c3d89d06bc75b5fd1de4b310f17ee03aff148",
+    "sha256": "c071a46bf86f2cc0062ccddae770a9bc21ebae325634439ac3cc1ed4d92fd684"
+  },
+  "Assets/Avatars/Adults/Male_Adult_01/Textures/m002_head_color.tga": {
+    "size": 12582956,
+    "git_blob_sha1": "0becf592ac705b4a2be8a63aa164266ac2a09d9c",
+    "sha256": "f5b64e4894930d438f7c419c3c9d0bba1f95fa4de9af078b762ea55bfca1ab85"
+  },
+  "Assets/Avatars/Adults/Male_Adult_01/Textures/m002_head_normal.tga": {
+    "size": 12582956,
+    "git_blob_sha1": "9d2385bd43ec4e2bbc1712168d5317d06f9941e7",
+    "sha256": "5ef5ae404c9276f17641e392d0d4bdbe5fb23e94f28238b23a381e6a357c42ea"
+  },
+  "Assets/Avatars/Adults/Male_Adult_01/Textures/m002_head_specular.tga": {
+    "size": 12582956,
+    "git_blob_sha1": "52b700ec4766105fad73bfc8415036d5db26d2a4",
+    "sha256": "c051336b12d443cbd0e04dc3f1ce4109d420f426198aa02a1a1451b87e9a7831"
+  },
+  "Assets/Avatars/Adults/Male_Adult_01/Textures/m002_opacity_color.tga": {
+    "size": 16777260,
+    "git_blob_sha1": "a4088df07a8896761bd209d304b12310f90e5003",
+    "sha256": "53818d3f45519451edd2bc60d6e59cd4057ecd381827463c5503da0439d0a5cf"
+  }
+}

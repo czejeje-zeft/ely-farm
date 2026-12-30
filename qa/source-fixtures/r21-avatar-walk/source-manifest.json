@@ -1,0 +1,74 @@
+{
+  "README.md": {
+    "sha256": "7a53f47cc03726772d27da649349eee7aa79683b854992154961e2f8f88eab6c",
+    "bytes": 2528
+  },
+  "native/assets/avatar-r21/LICENSE.md": {
+    "sha256": "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352",
+    "bytes": 1066
+  },
+  "native/assets/avatar-r21/R21-receipt.json": {
+    "sha256": "4ce9f9c03c44c697c2fea4412f726e6d1afed9fa815c55a1325251f6483b2964",
+    "bytes": 1886
+  },
+  "native/estate_r21_avatar_walk_world_qa.gd": {
+    "sha256": "347cc1768f06330051a4ef16ca23406507729312f2db1767bbe424f46aba75b9",
+    "bytes": 7687
+  },
+  "native/estate_r21_avatar_walk_world_qa.tscn": {
+    "sha256": "66c8cc25632501eef35c8e59d87d8ae19f76eddb344ea807fa1b70101c56b177",
+    "bytes": 198
+  },
+  "native/r21_walk_visual_diagnostic.gd": {
+    "sha256": "2ca9a40455749e3b61ffd7ed6840e6d8127a625918cfb244271e0a1a87939a89",
+    "bytes": 6132
+  },
+  "reproduction/LICENSE.md": {
+    "sha256": "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352",
+    "bytes": 1066
+  },
+  "reproduction/README.md": {
+    "sha256": "0d2e896fd93e6d70e6bd9b0a79b75e6a85b8d9e91be2a8daeb9a8c8ec7a516d5",
+    "bytes": 2769
+  },
+  "reproduction/export_rocketbox.py": {
+    "sha256": "fe98e4fd842bebc89c44f14fd6a6ec619cd796993ba95c1838ca42d3ec1a0f40",
+    "bytes": 779
+  },
+  "reproduction/render_rocketbox.py": {
+    "sha256": "29cc7b322aec654cd2b89381931ed2f3ed91c351e119b0780e5aa57534e78c6d",
+    "bytes": 6045
+  },
+  "reproduction/reproduce_assets.py": {
+    "sha256": "6f2529bf0e8cbf8c5b06978c6485dd59a4432ee7dbeb133f9330d8c921c9a059",
+    "bytes": 4825
+  },
+  "reproduction/source-receipt.json": {
+    "sha256": "7ec59ff8823aff6bccf0ca3fdfeb6dc8acaf58de24fbe6637d78b61437e9af4c",
+    "bytes": 1975
+  },
+  "reproduction/walk.tres.zlib.b64.part00": {
+    "sha256": "637c907cf66375b638403a07d667535d8514d3fc661639a6a3d16cde8eaad3c9",
+    "bytes": 16389
+  },
+  "reproduction/walk.tres.zlib.b64.part01": {
+    "sha256": "2b4a1b09110428d01fd625e1c85c3a7525532eb8c230e0e21fc317ae10c25578",
+    "bytes": 16389
+  },
+  "reproduction/walk.tres.zlib.b64.part02": {
+    "sha256": "cccbcfdf66a46bb7871201024d3510ae3a6b58736dcc58fb1c7f3e61443e72f7",
+    "bytes": 16389
+  },
+  "reproduction/walk.tres.zlib.b64.part03": {
+    "sha256": "9b53f535f1fda2a25f51c1558d60f4d8afefc5202ded519a1959f3cbd446e08b",
+    "bytes": 16389
+  },
+  "stage.py": {
+    "sha256": "53d152d05784c6295e21f13e69e71f88931fdd3040281db7d48f0eb3afe81d65",
+    "bytes": 1747
+  },
+  "verify_actual.py": {
+    "sha256": "88480535ffded9e7942ecc856c44f7a778bb90f73d386d9a1f00c8cac668849c",
+    "bytes": 2472
+  }
+}
