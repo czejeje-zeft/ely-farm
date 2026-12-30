@@ -1,0 +1,35 @@
+{
+  "base": "2dec8ab1d2245c1d79e648ec31b449958afd55cb",
+  "prior_actual_observation": "4e61f6cf9764339becd094a090e522ca186e00ef",
+  "scope": "tiny baseline-gated renderer factorial, no production edits or source material change",
+  "files": {
+    "README.md": {
+      "sha256": "ff760b1c35f83729a87d6ba123af0c10dcc743f5fd1eb61138f92e915f89917b",
+      "bytes": 2416
+    },
+    "native/fixture.gd": {
+      "sha256": "af85e635f8bcb6006f8596a678d5fcf2a72bc41c1e6b22651ccc0c07dcce4d3f",
+      "bytes": 11419
+    },
+    "native/fixture.tscn": {
+      "sha256": "5ffd2f6e3fb7e0f28792b9a7a349acc35c0dba3a55d870509eb0629d49a43feb",
+      "bytes": 171
+    },
+    "native/project.godot": {
+      "sha256": "5cb44ddd863e6e205713f3973eeac08900ae583d7c3e388c87d9745e6ab7caa4",
+      "bytes": 537
+    },
+    "source-receipt.json": {
+      "sha256": "b86f07ea21d85a6d2985d2fb36e1253e408167291e7e61706f92720c721de856",
+      "bytes": 84373
+    },
+    "stage.py": {
+      "sha256": "d5df6d0bb071375935fdbe2e3efcb1a7c19f94ce24b98a268e60d2bb38b1e2ca",
+      "bytes": 2539
+    },
+    "verify.py": {
+      "sha256": "7bacf92e9557b3fa74dda8597cf86f9565777895051a806a839d7a248d54b9e5",
+      "bytes": 5187
+    }
+  }
+}
