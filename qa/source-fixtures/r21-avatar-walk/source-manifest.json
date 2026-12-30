@@ -70,5 +70,29 @@
   "verify_actual.py": {
     "sha256": "88480535ffded9e7942ecc856c44f7a778bb90f73d386d9a1f00c8cac668849c",
     "bytes": 2472
+  },
+  "R22-PLAN.md": {
+    "sha256": "e68a0bf1f236f8cc1993f6312fbcfb6e6e4a81f508c77da9e86775b952a14775",
+    "bytes": 2987
+  },
+  "native/assets/avatar-r21/R22-authored-stance.json": {
+    "sha256": "c954bb5af5ee15093ca5214c10fdb484512f7ddb274f4453643d333da15b7619",
+    "bytes": 19064
+  },
+  "native/estate_r22_terrain_world_qa.gd": {
+    "sha256": "0379132207b89de4370c7d08fcb2772b02e9f1f1b5bccb1169fb99bd17f16809",
+    "bytes": 8485
+  },
+  "native/estate_r22_terrain_world_qa.tscn": {
+    "sha256": "483353006a4193caa7729c0faece5412a0b31abab71bd88472d95bb39c20d066",
+    "bytes": 191
+  },
+  "native/r22_terrain_contact_diagnostic.gd": {
+    "sha256": "e796e12f9c5ea7761c27f360271560322485ae9ba1093c61bd81fca769eddcda",
+    "bytes": 13840
+  },
+  "verify_r22.py": {
+    "sha256": "ef94dda2cefb5655ccb0c256b81411aec243ac65404ec68fdcf750458fb5ffd7",
+    "bytes": 7833
   }
 }
