@@ -1,0 +1,37 @@
+{
+  "source_sha": "81c73ad1c31d6e7919d1f70dcd9dd99504bd9fbf6858e7b375d39d0f8d137c9b",
+  "source_atlas_sha": "45eaee0f3c986da9582b3684a7ee329f8d43cb455bf837bb76560f310f7ecfe8",
+  "source_head_atlas_sha": "281e1739d23919defe6b9bc18b69a320feb6dde3acea20bbf0fa785ad403744b",
+  "near": {
+    "sha256": "2c9636da7c121f7599600605861984230f5017db053fe144f8a556270d268ce2",
+    "bytes": 61400636,
+    "triangles": 10452,
+    "vertices": 12230,
+    "guides": 889,
+    "width_scale": 1.0
+  },
+  "mid": {
+    "sha256": "dbfeb939f2fe0a781015eba1f093d8f778b860790bbcab05e523d6063e1ff6aa",
+    "bytes": 50250440,
+    "triangles": 3516,
+    "vertices": 4112,
+    "guides": 298,
+    "width_scale": 1.5
+  },
+  "roots_sampled": 950,
+  "source_pigment_patches": 400,
+  "root_reject": {
+    "not_scalp": 678,
+    "spacing": 11
+  },
+  "guide_reject": {
+    "lateral_skin_stop": 93,
+    "short": 61
+  },
+  "head_body_rig_material_exact": true,
+  "independent_scalp_groom": true,
+  "source_sheets_not_used_as_new_geometry": true,
+  "visual_acceptance": false,
+  "pinned_numpy": "2.2.4",
+  "pinned_original_walk_sha": "2547da0fcc5cc7191503cc2ebb7c01b248ae8a160768c0ca2d0160dc3cbb3a7d"
+}
