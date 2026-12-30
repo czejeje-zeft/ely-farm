@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://estate_a139_a145_grass_qa.gd" id="1"]
+[node name="EstateA139A145GrassQA" type="Node3D"]
+script = ExtResource("1")
