@@ -1,0 +1,62 @@
+{
+  "native/estate_water_trial.gdshader": {
+    "git_blob": "5758159edf764881fad7d47dc91bf1d67f764fa0",
+    "sha256": "e036c60bbd6f54a85b38decf4ff40f05c61e98f90b403a0a3ad10496920cad86",
+    "bytes": 1622
+  },
+  "native/estate_water_a52.gdshader": {
+    "git_blob": "b00da30cf2f7ba03fdf6aaa397515b3f9fca696c",
+    "sha256": "77afc118c2e40b041cf5963d42894d39dcd879177a37f21d3f106eddd8625ec2",
+    "bytes": 1903
+  },
+  "native/pond_a45.gdshader": {
+    "git_blob": "ebc1714af81f0171bbb75e375ff093ad4efe8413",
+    "sha256": "655466baae4f303080f9ee585f5bbcbc29e6d2d6d3a1affecca3fafe78b5d378",
+    "bytes": 1965
+  },
+  "native/climate_sky_a121r2_photo_candidate.gdshader": {
+    "git_blob": "10662093751643a4bb6aec14e8e0e36f2c674e1c",
+    "sha256": "3e31234660d948271526e01f79a9eec137bf0d7d14b8ec8907728e6f29e99e1f",
+    "bytes": 4560
+  },
+  "native/estate_hydrography.gd": {
+    "git_blob": "4861448595a83d18b6a9dbca793bd3fe11652529",
+    "sha256": "eccedf0bc745b3d99f6e411ac0359e9544ccb898ca04a4a33fa9544d7b53cdfb",
+    "bytes": 6457
+  },
+  "native/estate_geometry_a45.gd": {
+    "git_blob": "bc3f644373f0e1a38716dde1819f68e721e915ff",
+    "sha256": "0bf942b6c42dad1d07c55894cb69904806caf534df6a8dfc882175a59907ce28",
+    "bytes": 5129
+  },
+  "native/estate_geometry_a52.gd": {
+    "git_blob": "49f94ac1a694272b9267812d56d62be774a3444d",
+    "sha256": "7ce63211b3dbf1b24bb78e6205d808781e43dbdf100dad273cf0dd262e6d191c",
+    "bytes": 1765
+  },
+  "native/estate_geometry_a31.gd": {
+    "git_blob": "e67da3569c77f3e77653547f08423262c6556ed1",
+    "sha256": "41148c2997afbd5ea807d72311b1fd2420aa4651c416ede7f5dbe52904eefdfd",
+    "bytes": 4047
+  },
+  "native/estate_a54_visual.gd": {
+    "git_blob": "d0fb57d54701b83c4311bfac0ad78e5027346fc3",
+    "sha256": "b446aa1fc119fed2f400edb460cb200ea3cb8ca8c703c5d663e8b86ea5a04ff3",
+    "bytes": 8313
+  },
+  "native/estate_integrated_a124_farm_life_review.gd": {
+    "git_blob": "d87767fc285e037b02559044f088158445d9d12d",
+    "sha256": "d9403a34a04092e46b20aff4b165724a2bca88c35ad533f643659a9820f93da5",
+    "bytes": 10169
+  },
+  "native/estate_bank_trial.gdshader": {
+    "git_blob": "bf32d3921346a10613ee7bc3a37a986f41e7e064",
+    "sha256": "f2b7d334f4fc9ac0612f844d7d8c2760f9051c70eae82572fefa1939de13c45b",
+    "bytes": 1208
+  },
+  "native/pond_bank_a45.gdshader": {
+    "git_blob": "8c65bc72393b0b9db4debd66d27f88cf19c8f500",
+    "sha256": "8a7a64e05fb9b80accbb5dae4f1d7b64a2c33eeeb2f07f0d8557fa4e40a69525",
+    "bytes": 1226
+  }
+}

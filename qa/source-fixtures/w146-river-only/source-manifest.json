@@ -1,0 +1,18 @@
+{
+  "a145_water_sky_binding.gd": {
+    "bytes": 14710,
+    "sha256": "51ac7aef987de9c37d091de6d138a0e856e2e5a05296e8002e460d001b90b62f"
+  },
+  "a145_water_trial_candidate.gdshader": {
+    "bytes": 5843,
+    "sha256": "47ba7f98a73f1e85bb20c67eacab786880d4c6bc89ac671b8f24697dd92d7ac1"
+  },
+  "estate_a145_water_sky_qa.gd": {
+    "bytes": 10754,
+    "sha256": "4f592f79e1247226205e17b83b8f46ed6f0cda176f5703a2c069634bfe5f1b0f"
+  },
+  "estate_a145_water_sky_qa.tscn": {
+    "bytes": 183,
+    "sha256": "95cdf0bf9efde7b7b55b04be435a366428bfdcd604e028060f7969ed58a20182"
+  }
+}

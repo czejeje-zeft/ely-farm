@@ -1,0 +1,34 @@
+{
+  "assets/generated/sky-a54/kloppenheim_03_puresky.hdr": {
+    "sha256": "f906a7334e5d57007fa5516bd141df2ada8fdc3d2ba0c8bdf445d64f1bbb010a",
+    "rgbf_readback_sha256": "f64714a0f994b6f8bcc24f3ceb469d7e25a3cf6e8f2e3b177f4736ea59c943a0",
+    "expected_import_size": [
+      2048,
+      1024
+    ]
+  },
+  "assets/generated/sky-a54/overcast_soil_puresky.hdr": {
+    "sha256": "5414e1ac0c35e451d28595b2a2cba05e2ca301fdeb755b0a469408443093dafc",
+    "rgbf_readback_sha256": "1aacad4524500558d1f266a12ff0ea798f89d7d6bb3ab7733b09336b3cc1a79f",
+    "expected_import_size": [
+      2048,
+      1024
+    ]
+  },
+  "assets/generated/sky-a121r2/qwantani_noon_diffuse_repaired.hdr": {
+    "sha256": "83823110b04bd1b5c201400bd84a20cd0b77cb9964ffc72c83be40215b3b6009",
+    "rgbf_readback_sha256": "7b4396769d68e3a157c35497a6fcf82720a0a5456964b9ef72f311069719209d",
+    "expected_import_size": [
+      2048,
+      1024
+    ]
+  },
+  "assets/generated/sky-a121r2/kloofendal_48d_partly_cloudy_puresky.hdr": {
+    "sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198",
+    "rgbf_readback_sha256": "942d3dc3bc8adf054bab636294985824d1038cf162a02f6adcd1b0ad1a9f07ce",
+    "expected_import_size": [
+      2048,
+      1024
+    ]
+  }
+}
