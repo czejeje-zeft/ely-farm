@@ -1,0 +1,136 @@
+extends RefCounted
+## Narrow visual-only binding for actual R5 hydrography surfaces. Use only
+## explicit QA/candidate; original materials, geometry, gameplay untouched.
+const SHA={"estate_water_trial.gdshader":"e036c60bbd6f54a85b38decf4ff40f05c61e98f90b403a0a3ad10496920cad86","estate_water_a52.gdshader":"77afc118c2e40b041cf5963d42894d39dcd879177a37f21d3f106eddd8625ec2","pond_a45.gdshader":"655466baae4f303080f9ee585f5bbcbc29e6d2d6d3a1affecca3fafe78b5d378"}
+const CAND={"estate_water_trial.gdshader":"a145_water_trial_candidate.gdshader","estate_water_a52.gdshader":"a145_water_a52_candidate.gdshader","pond_a45.gdshader":"a145_pond_a45_candidate.gdshader"}
+const SKY_SHA="3e31234660d948271526e01f79a9eec137bf0d7d14b8ec8907728e6f29e99e1f"
+const DITCH=[[1.,1.,398.,2.],[1.,247.,398.,2.],[1.,3.,2.,244.],[397.,3.,2.,117.],[397.,126.,2.,121.],[427.,-500.,20.,1250.]]
+const PONDS=[[290.,202.,12.,10.],[330.,203.,10.,8.]]
+const TEX={"photo_clear":"res://assets/generated/sky-a121r2/qwantani_noon_diffuse_repaired.hdr","photo_sparse":"res://assets/generated/sky-a121r2/kloofendal_48d_partly_cloudy_puresky.hdr","clear_panorama":"res://assets/generated/sky-a54/kloppenheim_03_puresky.hdr","cloudy_panorama":"res://assets/generated/sky-a54/overcast_soil_puresky.hdr"}
+const TEX_RAW={"clear_panorama":"f906a7334e5d57007fa5516bd141df2ada8fdc3d2ba0c8bdf445d64f1bbb010a","cloudy_panorama":"5414e1ac0c35e451d28595b2a2cba05e2ca301fdeb755b0a469408443093dafc","photo_clear":"83823110b04bd1b5c201400bd84a20cd0b77cb9964ffc72c83be40215b3b6009","photo_sparse":"5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198"}
+const SKY_MAP={"a145_photo_clear":"photo_clear","a145_photo_sparse":"photo_sparse","a145_cloudy":"cloudy_panorama","a145_cloud":"cloud_mix","a145_daylight":"daylight","a145_twilight":"twilight","a145_rain":"rain_amount","a145_irradiance":"sky_irradiance_ratio","a145_solar_anchor":"solar_anchor_u","a145_drift":"cloud_drift_u","a145_solar_direction":"solar_direction","a145_disk_visibility":"solar_disk_visibility"}
+var geometry:Node
+var sky:ShaderMaterial
+var nodes:Array[MeshInstance3D]=[]
+var source_mats:Array[ShaderMaterial]=[]
+var candidate_mats:Array[ShaderMaterial]=[]
+var rows:Array=[]
+var installed:bool=false
+var active:bool=false
+func tex_receipt(t:Texture2D)->Dictionary:
+ var p:String=t.resource_path
+ var im:Image=t.get_image()
+ if not im or im.is_empty():return {}
+ var bytes:PackedByteArray=im.get_data()
+ var h:=HashingContext.new();h.start(HashingContext.HASH_SHA256);h.update(bytes)
+ return {"path":p,"size":[im.get_width(),im.get_height()],"format":im.get_format(),"mips":im.get_mipmap_count(),"image_data_sha256":h.finish().hex_encode(),"bytes":bytes.size(),"raw_source_sha256":FileAccess.get_sha256(p) if p.begins_with("res://") and FileAccess.file_exists(p) else ""}
+func params(m:ShaderMaterial)->Dictionary:
+ var out:Dictionary={}
+ for item in m.shader.get_shader_uniform_list():out[item.name]=m.get_shader_parameter(item.name)
+ return out
+func rect_ok(n:MeshInstance3D,r:Array,pond:bool,index:int)->bool:
+ if not n.mesh is PlaneMesh or n.layers!=(1<<19) or n.cast_shadow!=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF or not n.is_visible_in_tree():return false
+ var x:float=r[0];var z:float=r[1];var w:float=r[2];var d:float=r[3]
+ var along_z:bool=d>w
+ var lip:float=.315 if pond else ((2.5 if index==5 else .65)*(.46/(1.39 if index==5 else .89)))
+ var size:Vector2=Vector2(w-2.*lip,d-2.*lip) if pond else (Vector2(w-2.*lip,d) if along_z else Vector2(w,d-2.*lip))
+ var center:Vector3=Vector3(x+w*.5-200.,-.18 if pond else -.42,z+d*.5-125.)
+ return (n.mesh as PlaneMesh).size.distance_to(size)<.0001 and n.global_position.distance_to(center)<.0001 and n.global_basis.is_equal_approx(Basis.IDENTITY)
+func bank_rect(n:MeshInstance3D,r:Array,physical:bool)->Dictionary:
+ if not n or not n.mesh or n.layers!=(1<<18):return {}
+ var box:AABB=n.global_transform*n.get_aabb()
+ var planar_pos:=Vector2(box.position.x+200.,box.position.z+125.)
+ var planar_size:=Vector2(box.size.x,box.size.z)
+ if planar_pos.distance_to(Vector2(r[0],r[1]))>.0002 or planar_size.distance_to(Vector2(r[2],r[3]))>.0002:return {}
+ var bodies:int=0
+ for c in n.find_children("*","CollisionShape3D",true,false):
+  if not (c as CollisionShape3D).disabled:bodies+=1
+ if bodies!=(1 if physical else 0):return {}
+ return {"path":str(n.get_path()),"mesh_id":n.mesh.get_instance_id(),"plan_bounds":[planar_pos.x,planar_pos.y,planar_size.x,planar_size.y],"collision_shapes":bodies}
+func bind(g:Node,director:Node)->Dictionary:
+ if installed or not is_instance_valid(g) or not is_instance_valid(director):return {}
+ geometry=g
+ sky=director.get("sky_shader") as ShaderMaterial
+ if not sky or sky.shader.code.sha256_text()!=SKY_SHA:return {}
+ var hydro:Node=g.get("hydrography")
+ if not is_instance_valid(hydro) or hydro.get("reflection_on")!=false or hydro.get("bank_colliders")!=5 or hydro.get("surface_count")!=6:return {}
+ var hm:Variant=hydro.get("water_materials")
+ var ponds:Variant=g.get("pond_meshes")
+ if not hm is Array or hm.size()!=6 or not ponds is Array or ponds.size()!=2:return {}
+ var banks:Array=[]
+ var hydro_banks:Array[MeshInstance3D]=[]
+ for child in hydro.get_children():
+  if child is MeshInstance3D:hydro_banks.append(child)
+ if hydro_banks.size()!=6:return {}
+ for i in range(6):
+  var row:Dictionary=bank_rect(hydro_banks[i],DITCH[i],i<5)
+  if row.is_empty():return {}
+  banks.append(row)
+ var pond_banks:Variant=g.get("pond_banks")
+ if not pond_banks is Array or pond_banks.size()!=2:return {}
+ for i in range(2):
+  var row:Dictionary=bank_rect(pond_banks[i],PONDS[i],true)
+  if row.is_empty():return {}
+  banks.append(row)
+ var skydata:Dictionary={}
+ for key in TEX:
+  var t:Texture2D=sky.get_shader_parameter(key) as Texture2D
+  if not t or t.resource_path!=TEX[key]:return {}
+  var receipt:Dictionary=tex_receipt(t)
+  if receipt.is_empty() or receipt.raw_source_sha256!=TEX_RAW[key] or receipt.size!=[2048,1024]:return {}
+  skydata[key]=receipt
+ var wave:Texture2D=hydro.get("wave_texture") as Texture2D
+ var flow:Texture2D=hydro.get("flow_texture") as Texture2D
+ if not wave or not flow:return {}
+ var wd:Dictionary=tex_receipt(wave);var fd:Dictionary=tex_receipt(flow)
+ if wd.is_empty() or fd.is_empty() or wd.size!=[256,256] or fd.size!=[128,128]:return {}
+ for i in range(8):
+  var pond:bool=i>=6
+  var mat:ShaderMaterial
+  var n:MeshInstance3D
+  if pond:
+   n=ponds[i-6] as MeshInstance3D
+   mat=n.material_override as ShaderMaterial if n else null
+  else:
+   mat=hm[i] as ShaderMaterial
+   for candidate in g.find_children("*","MeshInstance3D",true,false):
+    var mi:MeshInstance3D=candidate as MeshInstance3D
+    if mi.material_override==mat:
+     if n:return {}
+     n=mi
+  if not mat or not n or nodes.has(n):return {}
+  var expected:String="pond_a45.gdshader" if pond else ("estate_water_a52.gdshader" if i in [0,2] else "estate_water_trial.gdshader")
+  if mat.shader.resource_path!="res://"+expected or mat.shader.code.sha256_text()!=SHA[expected] or not rect_ok(n,PONDS[i-6] if pond else DITCH[i],pond,i):return {}
+  var original:Dictionary=params(mat)
+  if original.get("waves")!=wave or original.get("flow_map")!=flow or original.get("panorama")!=sky.get_shader_parameter("clear_panorama") or original.get("has_planar")!=false:return {}
+  var alternate:ShaderMaterial=mat.duplicate() as ShaderMaterial
+  alternate.shader=load("res://"+CAND[expected]) as Shader
+  if not alternate.shader:return {}
+  for key in original:
+   if original[key]!=null:alternate.set_shader_parameter(key,original[key])
+  if alternate.render_priority!=mat.render_priority:return {}
+  var installed_params:Dictionary=params(alternate)
+  var preserved:Dictionary={}
+  for key in original:
+   if not installed_params.has(key) or installed_params[key]!=original[key]:return {}
+   preserved[key]=str(original[key]) if original[key] is Resource else original[key]
+  nodes.append(n);source_mats.append(mat);candidate_mats.append(alternate)
+  rows.append({"id":i,"family":expected,"path":str(n.get_path()),"mesh_id":n.mesh.get_instance_id(),"size":str((n.mesh as PlaneMesh).size),"position":str(n.global_position),"plan_rect":PONDS[i-6] if pond else DITCH[i],"surface_layer":n.layers,"shadow_mode":n.cast_shadow,"source_sha256":SHA[expected],"candidate_sha256":alternate.shader.code.sha256_text(),"all_source_uniforms_preserved":true,"source_uniforms":preserved,"priority":mat.render_priority})
+ installed=true
+ if not sync():installed=false;return {}
+ return {"source_owner_count":8,"source_bank_bounds":banks,"source_sky_shader_sha256":SKY_SHA,"rows":rows,"shared_wave":wd,"shared_flow":fd,"sky_textures":skydata,"physical_dimensions_preserved":true,"no_new_probe":true,"no_new_planar":true,"sky_only_not_scene_reflection":true,"visual_acceptance":false}
+func sync()->bool:
+ if not installed or not is_instance_valid(sky) or sky.shader.code.sha256_text()!=SKY_SHA:return false
+ for key in SKY_MAP:
+  var value:Variant=sky.get_shader_parameter(SKY_MAP[key])
+  if value==null:return false
+  for material in candidate_mats:material.set_shader_parameter(key,value)
+ return true
+func enable(on:bool)->bool:
+ if not installed:return false
+ if on and not sync():return false
+ for i in range(nodes.size()):
+  if not is_instance_valid(nodes[i]) or nodes[i].material_override!=(candidate_mats[i] if active else source_mats[i]):return false
+ for i in range(nodes.size()):nodes[i].material_override=candidate_mats[i] if on else source_mats[i]
+ active=on
+ return true

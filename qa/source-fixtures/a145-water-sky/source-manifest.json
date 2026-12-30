@@ -1,0 +1,26 @@
+{
+  "a145_pond_a45_candidate.gdshader": {
+    "sha256": "72903534b2f7001f53760fbca4e23b9b5c27126ffcf443602d1906e6d48d985f",
+    "bytes": 6179
+  },
+  "a145_water_a52_candidate.gdshader": {
+    "sha256": "e4b87b15d8592c8c2b9c8fa227c01d384c3d5a06340c9d91938832413623aea5",
+    "bytes": 6124
+  },
+  "a145_water_sky_binding.gd": {
+    "sha256": "8890082311d578c61389d784407ca1f47e9328b167ced2016b779ebe07db296a",
+    "bytes": 9467
+  },
+  "a145_water_trial_candidate.gdshader": {
+    "sha256": "47ba7f98a73f1e85bb20c67eacab786880d4c6bc89ac671b8f24697dd92d7ac1",
+    "bytes": 5843
+  },
+  "estate_a145_water_sky_qa.gd": {
+    "sha256": "e24ef67b4fd266aac25ae6c4655a79cc88796df6a00a4b24dd4e691a58b78565",
+    "bytes": 10602
+  },
+  "estate_a145_water_sky_qa.tscn": {
+    "sha256": "95cdf0bf9efde7b7b55b04be435a366428bfdcd604e028060f7969ed58a20182",
+    "bytes": 183
+  }
+}

@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://estate_a145_water_sky_qa.gd" id="1"]
+[node name="A145ActualWaterSkyQA" type="Node3D"]
+script=ExtResource("1")
