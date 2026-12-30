@@ -46,6 +46,8 @@ jobs:
           set -euo pipefail
           out="$RUNNER_TEMP/a151-mobile-proof"
           mkdir -p "$out"
+          test "$(git hash-object tools/stage-native-assets.py)" = 3ca1f3598674615c755f8799e0b12ef638720d68
+          python tools/stage-native-assets.py 2>&1 | tee "$out/authoring-materialization.log"
           python qa/source-fixtures/a151-mobile-terrain/stage.py --repo "$GITHUB_WORKSPACE" --stage "$RUNNER_TEMP/a139-world-native-mobile-tiny" --release "$RUNNER_TEMP/terrain.zip" --out "$out/stage" 2>&1 | tee "$out/stage.log"
           stage="$RUNNER_TEMP/a139-world-native-mobile-tiny"
           godot="$RUNNER_TEMP/Godot_v4.8-stable_linux.x86_64"
