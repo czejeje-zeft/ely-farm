@@ -63,6 +63,19 @@ func a57_visual_floor(world:Node)->Dictionary:
  var ok:bool=a57.is_visible_in_tree() and floor_y-tile.global_position.y>=.0005 and active_count==(2 if clip_enabled else 0)
  return {"ok":ok,"base_shader":m.shader.resource_path,"base_shader_sha256":m.shader.code.sha256_text(),"base_micro_patch":m.get_shader_parameter("micro_patch"),"base_clip_enabled":m.get_shader_parameter("clip_enabled"),"base_mesh_floor_y":bounds.position.y,"visible_micro_patches":patches,"visual_floor_min_y":floor_y,"control_origin":str(origin),"control_corner":str(corner),"control_extent":str(extent),"active_micro_count":active_count,"clip_owner_consistent":active_count==(2 if clip_enabled else 0)}
 
+func source_tile_footprint(source:MeshInstance3D)->Dictionary:
+ # PlaneMesh subdivided world bounds accumulate float32 rounding. Retain
+ # the exact nominal dimensions and basis, plus the original R5 measured
+ # world footprint tolerance (0.1 mm) rather than exact float equality.
+ var box:AABB=source.global_transform*source.get_aabb()
+ var rect:=Rect2(box.position.x,box.position.z,box.size.x,box.size.z)
+ var position_error:float=rect.position.distance_to(TILE.position)
+ var size_error:float=rect.size.distance_to(TILE.size)
+ var height_error:float=absf(source.global_position.y-.04)
+ var basis_ok:bool=source.global_basis.is_equal_approx(Basis.IDENTITY)
+ var mesh_size_ok:bool=source.mesh is PlaneMesh and (source.mesh as PlaneMesh).size==TILE.size
+ return {"ok":mesh_size_ok and basis_ok and position_error<=.0001 and size_error<=.0001 and height_error<=.000001,"expected_world_rect":[TILE.position.x,TILE.position.y,TILE.size.x,TILE.size.y],"actual_world_rect":[rect.position.x,rect.position.y,rect.size.x,rect.size.y],"actual_world_aabb":[box.position.x,box.position.y,box.position.z,box.size.x,box.size.y,box.size.z],"actual_world_transform":str(source.global_transform),"exact_mesh_dimensions":mesh_size_ok,"basis_identity":basis_ok,"position_error_m":position_error,"extent_error_m":size_error,"height_error_m":height_error,"footprint_tolerance_m":.0001,"height_tolerance_m":.000001}
+
 func fail(reason:String,detail:Dictionary={})->Dictionary:
  if is_instance_valid(native):native.show_source();native.queue_free();native=null
  proof={"ok":false,"applied":false,"reason":reason,"detail":detail};return proof
@@ -85,8 +98,9 @@ func install(world:Node)->Dictionary:
  tile=world.geometry.get_node_or_null("Rev07_M1_CourtyardRelief") as MeshInstance3D
  a57=world.ground57.mesh_node as MeshInstance3D
  if not is_instance_valid(tile) or not is_instance_valid(a57) or not tile.is_visible_in_tree() or not a57.is_visible_in_tree() or not tile.mesh is PlaneMesh:return fail("actual source tile/A57 unavailable")
- var box:AABB=tile.global_transform*tile.get_aabb()
- if Rect2(box.position.x,box.position.z,box.size.x,box.size.z)!=TILE or absf(tile.global_position.y-.04)>1e-6 or not tile.global_basis.is_equal_approx(Basis.IDENTITY):return fail("exact source world tile footprint changed")
+ var footprint:=source_tile_footprint(tile)
+ print("A151_EXACT_SOURCE_TILE_FOOTPRINT ",JSON.stringify(footprint))
+ if not footprint.ok:return fail("exact source world tile footprint changed",footprint)
  var pbox:AABB=a57.global_transform*a57.get_aabb()
  if Rect2(pbox.position.x,pbox.position.z,pbox.size.x,pbox.size.z)!=PROTECTED:return fail("exact protected A57 physical footprint changed")
  var m:=tile.get_active_material(0) as ShaderMaterial
@@ -111,7 +125,7 @@ func install(world:Node)->Dictionary:
  if geometry_receipt()!=old_geom or static_collision_receipt(world)!=old_collision:return fail("source visual or physical owners changed before commit")
  if not native.commit_visible():return fail("terrain visibility commit rejected")
  if geometry_receipt()!=old_geom or static_collision_receipt(world)!=old_collision:return fail("source physical/visual owner changed during commit")
- proof={"ok":true,"applied":true,"mode":"grass+r5","exact_r5_dry_binding":BIND_SHA,"native_grid":grid,"actual_source_mips":texture_check,"a57_visual":floor_check,"wet_shader":wet,"raw_candidate_bytes":raw_total,"estimated_six_rgba8_mip_bytes":134217720,"setup_ms":Time.get_ticks_msec()-started,"tracked_static_memory_delta_bytes":OS.get_static_memory_usage()-mem_before,"render_video_mem_delta_bytes":RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_VIDEO_MEM_USED)-render_mem_before,"canonical_collision_count":old_collision.size(),"source_geometry_and_collision_unchanged":true,"platform":OS.get_name(),"physical_android_claim":false}
+ proof={"ok":true,"applied":true,"mode":"grass+r5","exact_r5_dry_binding":BIND_SHA,"native_grid":grid,"actual_source_mips":texture_check,"a57_visual":floor_check,"source_tile_footprint":footprint,"wet_shader":wet,"raw_candidate_bytes":raw_total,"estimated_six_rgba8_mip_bytes":134217720,"setup_ms":Time.get_ticks_msec()-started,"tracked_static_memory_delta_bytes":OS.get_static_memory_usage()-mem_before,"render_video_mem_delta_bytes":RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_VIDEO_MEM_USED)-render_mem_before,"canonical_collision_count":old_collision.size(),"source_geometry_and_collision_unchanged":true,"platform":OS.get_name(),"physical_android_claim":false}
  return proof
 func apply_live_weather()->bool:
  if not is_instance_valid(native) or not native.active:return false
