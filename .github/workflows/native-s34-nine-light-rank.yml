@@ -1,0 +1,134 @@
+name: S34 isolated native nine-light rank calibration
+on:
+  push:
+    branches: [syn-s34-native-nine-light-rank]
+permissions:
+  contents: read
+jobs:
+  exact_light_rank_fixture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Prepare independent proof destination
+        shell: bash
+        run: mkdir -p "$RUNNER_TEMP/s34-proof"/{gl,mobile,setup}
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+          sparse-checkout: |
+            qa/source-fixtures/s34-light-rank-native
+            .github/workflows
+      - name: Verify exact isolated R5 source delta
+        id: exact_source
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/s34-proof/setup"
+          test "$GITHUB_REF" = refs/heads/syn-s34-native-nine-light-rank
+          test "$(git rev-parse HEAD^)" = 2dec8ab1d2245c1d79e648ec31b449958afd55cb
+          fixture=qa/source-fixtures/s34-light-rank-native
+          python - "$fixture" <<'PY2' | tee "$out/exact-delta.log"
+          import json,sys,subprocess,pathlib
+          p=pathlib.Path(sys.argv[1])
+          expected=['.github/workflows/native-s34-nine-light-rank.yml']+[str(p/n) for n in ['README.md','project.godot','rank_fixture.gd','rank_fixture.tscn','rank_signature.gdshader','source-census.json','verify_native_rank.py']]
+          rows=subprocess.check_output(['git','diff-tree','--no-commit-id','-r','--name-status','HEAD^','HEAD'],text=True).splitlines()
+          assert sorted(rows)==sorted(['A\t'+x for x in expected]),rows
+          pre=json.loads((p/'source-census.json').read_text())['source_blobs']
+          pre['native/project.godot']='2e2c97bf6fcf52d08741984131226ab56d7aa0fb'
+          for n,v in pre.items():
+           assert subprocess.check_output(['git','rev-parse','HEAD:'+n],text=True).strip()==v,n
+           assert subprocess.check_output(['git','rev-parse','HEAD^:'+n],text=True).strip()==v,n
+          print('S34_SOURCE_ONLY_DELTA_EXACT',len(expected),'exact preimages',len(pre))
+          PY2
+          git rev-parse HEAD HEAD^{tree} HEAD^ > "$out/git-receipt.txt"
+      - name: Godot 4.8 and software GL/Vulkan prerequisites
+        id: setup
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/s34-proof/setup"
+          sudo apt-get update > "$out/apt-update.log" 2>&1
+          sudo apt-get install -y mesa-vulkan-drivers vulkan-tools mesa-utils xvfb xauth > "$out/apt-install.log" 2>&1
+          python -m pip install Pillow > "$out/pip.log" 2>&1
+          mkdir -p "$RUNNER_TEMP/godot" "$RUNNER_TEMP/rd-runtime"
+          chmod 700 "$RUNNER_TEMP/rd-runtime"
+          cd "$RUNNER_TEMP/godot"
+          base=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
+          curl -fL --retry 2 "$base/Godot_v4.8-stable_linux.x86_64.zip" -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c | tee "$out/godot-sha.log"
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+          icd=$(find /usr/share/vulkan/icd.d -maxdepth 1 \( -name 'lvp_icd*x86_64.json' -o -name 'lvp_icd.json' \) | head -n1)
+          test -n "$icd" && test -f "$icd"
+          printf 'VK_ICD_FILENAMES=%s\nXDG_RUNTIME_DIR=%s\n' "$icd" "$RUNNER_TEMP/rd-runtime" >> "$GITHUB_ENV"
+          VK_ICD_FILENAMES="$icd" XDG_RUNTIME_DIR="$RUNNER_TEMP/rd-runtime" vulkaninfo --summary > "$out/vulkan-summary.log" 2>&1
+          grep -Ei 'deviceName.*llvmpipe|deviceName.*lavapipe' "$out/vulkan-summary.log"
+          LIBGL_ALWAYS_SOFTWARE=1 xvfb-run -a -s '-screen 0 720x540x24' glxinfo -B > "$out/glxinfo.log" 2>&1
+          grep -Ei 'OpenGL renderer string.*llvmpipe' "$out/glxinfo.log"
+      - name: Parse isolated native source and explicit headless refusal
+        id: parse
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/s34-proof/setup"
+          fixture="$GITHUB_WORKSPACE/qa/source-fixtures/s34-light-rank-native"
+          cp -a "$fixture" "$RUNNER_TEMP/s34-fixture"
+          godot=Godot_v4.8-stable_linux.x86_64
+          "$godot" --version | tee "$out/godot-version.log"
+          grep -Fq '4.8.stable.official.6b1d9928d' "$out/godot-version.log"
+          timeout 45 "$godot" --headless --path "$RUNNER_TEMP/s34-fixture" --editor --import --quit > "$out/import.log" 2>&1
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' "$out/import.log"; then false; fi
+          set +e
+          timeout 20 "$godot" --headless --path "$RUNNER_TEMP/s34-fixture" --quit-after 60 > "$out/headless-guard.log" 2>&1
+          rc=$?
+          set -e
+          test "$rc" = 2
+          grep -Fq 'S34_EXPLICIT_NATIVE_ONLY_GUARD' "$out/headless-guard.log"
+      - name: Actual GL Compatibility native rank/dirty/shadow calibration
+        id: gl
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/s34-proof/gl"
+          export ELY_S34_OUT="$out" LIBGL_ALWAYS_SOFTWARE=1 XDG_DATA_HOME="$RUNNER_TEMP/s34-gl-data" XDG_CONFIG_HOME="$RUNNER_TEMP/s34-gl-config"
+          test ! -e "$out/proof.json"
+          timeout --kill-after=10s 150 xvfb-run -a -s '-screen 0 720x540x24' Godot_v4.8-stable_linux.x86_64 --path "$RUNNER_TEMP/s34-fixture" --rendering-method gl_compatibility --rendering-driver opengl3 --audio-driver Dummy --resolution 720x540 --disable-vsync --max-fps 0 res://rank_fixture.tscn -- --s34-native-ranking-only --expect-compatibility 2>&1 | tee "$out/native.log"
+          grep -Fq 'S34_ACTUAL_NATIVE_NINE_LIGHT_RANK_CALIBRATION_COMPLETE' "$out/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|Shader compilation failed|ERROR:|Leaked instance|ObjectDB' "$out/native.log"; then false; fi
+          python "$RUNNER_TEMP/s34-fixture/verify_native_rank.py" "$out" gl_compatibility | tee "$out/verify.log"
+      - name: Actual Mobile Vulkan native rank/dirty/shadow calibration
+        id: mobile
+        if: always() && steps.exact_source.outcome == 'success' && steps.setup.outcome == 'success' && steps.parse.outcome == 'success'
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          out="$RUNNER_TEMP/s34-proof/mobile"
+          export ELY_S34_OUT="$out" XDG_DATA_HOME="$RUNNER_TEMP/s34-mobile-data" XDG_CONFIG_HOME="$RUNNER_TEMP/s34-mobile-config"
+          test -s "$VK_ICD_FILENAMES"
+          test ! -e "$out/proof.json"
+          timeout --kill-after=10s 150 xvfb-run -a -s '-screen 0 720x540x24' Godot_v4.8-stable_linux.x86_64 --path "$RUNNER_TEMP/s34-fixture" --rendering-method mobile --rendering-driver vulkan --audio-driver Dummy --resolution 720x540 --disable-vsync --max-fps 0 res://rank_fixture.tscn -- --s34-native-ranking-only --expect-mobile 2>&1 | tee "$out/native.log"
+          grep -Fq 'S34_ACTUAL_NATIVE_NINE_LIGHT_RANK_CALIBRATION_COMPLETE' "$out/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|Shader compilation failed|ERROR:|Leaked instance|ObjectDB' "$out/native.log"; then false; fi
+          python "$RUNNER_TEMP/s34-fixture/verify_native_rank.py" "$out" mobile | tee "$out/verify.log"
+      - name: Compare two native backend control receipts only
+        if: always() && steps.gl.outcome == 'success' && steps.mobile.outcome == 'success'
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          python - "$RUNNER_TEMP/s34-proof" <<'PY2'
+          import sys,pathlib,json
+          p=pathlib.Path(sys.argv[1]);a=json.loads((p/'gl/independent-pixel-receipt.json').read_text());b=json.loads((p/'mobile/independent-pixel-receipt.json').read_text())
+          assert a['actual_method']=='gl_compatibility' and b['actual_method']=='mobile' and a['captures']==b['captures']==45
+          out={'compatibility':a['results'],'mobile':b['results'],'scope':'actual software native calibration only; no estate, no physical Android or migration acceptance'}
+          (p/'same-fixture-renderer-receipt.json').write_text(json.dumps(out,indent=2)+'\n')
+          print('S34_TWO_SOFTWARE_RENDERERS_CONTROL_WITNESS_NO_ESTATE_CLAIM')
+          PY2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ElyFarm-S34-Native-Nine-Light-Rank-Calibration
+          path: ${{ runner.temp }}/s34-proof/
+          if-no-files-found: error
+          retention-days: 7
