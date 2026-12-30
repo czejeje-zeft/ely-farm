@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://estate_integrated_a130_fish_s18_candidate.gd" id="1"]
+[node name="ElyFarmA130FishS18Review" type="Node3D"]
+script = ExtResource("1")

@@ -1,0 +1,42 @@
+{
+  "native/fish_feed_a52.gd": {
+    "git_blob": "74779c9bba81bf76d8c050fdfc9c1dfa892797dd",
+    "sha256": "a6abebdbfc05da460244d428bed311d824e75e43d2828f823904e9e153404fe4",
+    "bytes": 1020
+  },
+  "native/fish_a52_school.gd": {
+    "git_blob": "ff2bf2b53273014ccaacf4bd9ef1c80038f89365",
+    "sha256": "dc8f38a29b604ef96760b894e6e7df4a7f41a5a64c56c0b9f5f77afafbb8267c",
+    "bytes": 9900
+  },
+  "native/sim_goods_ledger_s4.gd": {
+    "git_blob": "78b6ba758baf551afc9c3716a2f762549d52c9fd",
+    "sha256": "d14f7f77e4ee00170ad53675d13abbff19d11008c97b02853828a7cf2db7e4c2",
+    "bytes": 16113
+  },
+  "native/sim_world_clock_s0.gd": {
+    "git_blob": "77e7e4d31aaefe8cc5284ddf7b66682db18eaeb7",
+    "sha256": "3604625f6716373e27f2ef900be3897c2145bd24010c2fe1838f77e89a349f06",
+    "bytes": 4029
+  },
+  "native/sim_economy_catalog_s4.gd": {
+    "git_blob": "8a7847bf3c7aa5381518294c9f5cac24416977e5",
+    "sha256": "35efbded7bf43a5a179b62d4f0613d4c4855e7daf321f4a7957548e5446a13c4",
+    "bytes": 4299
+  },
+  "native/estate_integrated_a124_farm_life_review.gd": {
+    "git_blob": "d87767fc285e037b02559044f088158445d9d12d",
+    "sha256": "d9403a34a04092e46b20aff4b165724a2bca88c35ad533f643659a9820f93da5",
+    "bytes": 10169
+  },
+  "native/menu_integrated_a124_farm_life_review.gd": {
+    "git_blob": "51301a1781a36a464c48a53c8e514c186b826d73",
+    "sha256": "d1ea5436cdd1fdcb353a018e135969d6e0bc3432d2068926baa25e7df3d84c5d",
+    "bytes": 1207
+  },
+  "native/estate_a52.gd": {
+    "git_blob": "798bd6d662bcc4ce5ecb8562cc97e3557468110e",
+    "sha256": "3636ef8a0c8d484992dc3765733a485a0673a801e4b244ee582b16d4b4b6fc1b",
+    "bytes": 6783
+  }
+}

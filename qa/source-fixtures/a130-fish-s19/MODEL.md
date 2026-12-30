@@ -1,0 +1,26 @@
+# S19 canonical fish growth and water quality — deterministic pilot source proof
+
+**Dependency:** exact verified S18 Fish Canonical Feed source archive (SHA256 7e476053da437f138068e5294e52c806b50da9f786c567ba229039719125b62c). R5 native fish station, school, clock, and ledger source Git blobs were independently checked against preserved S18 source. Apply this delta only after composing S18 on the accepted schema-5 A130 FarmLife stage. Do not copy the fixture stubs into native production. The optional S18 candidate menu/scene remains unchanged; the default entry, A55 materials, buildings, terrain, existing saves, and working tree are untouched. Nothing has been pushed.
+
+## Model semantics
+
+- The five original cells (sepat, lele, gabus, gurame, nila) each represent the original 12 sample fish; 60 source agents are preserved. The S18 ledger stores feed *offered* by calendar-day and species, and atomically consumes the canonical bank amount. It does not prove actual consumption. S19 derives **modeled** intake and retention only at the closure of that calendar day, using the shared 1:10 game clock. The first partial game day also closes at local midnight. No interim within-day intake or real-time inference is made because S18 receipts have day but not feed timestamp.
+- Pilot parameters are uncalibrated invented game balances: initial sample biomass, appetite fraction, retention, and attenuation differ by species (see PROFILE). An appetite floor of 25% is intentional game design. Fixed sample count; no starvation shrink, mortality, reproduction, individual weight variation, calibrated feed conversion, real stocking advice or biological growth prediction.
+- Feed partitions are integer mg accounting/game-proxy units: offered = intake + uneaten; intake = biomass-equivalent retained growth + metabolic; offered = growth + pollution generation + nonpolluting export; pollution generation = reservoir + modeled clearance; biomass-equivalent = initial + growth. Wet fish growth and dry feed are **not** physically equivalent in aquaculture; this is a consciously simplified game balance model only.
+- Per-cell water-quality index 0–1000 is an arbitrary stress proxy, derived from accumulated uneaten feed plus a fraction of metabolic load, then decays each closed day. Stress reduces modeled appetite. No real oxygen/pH/ammonia, weather-dependent water movement, hydraulic exchange, disease or gate mechanics. Cells have independent reservoirs, not inferred shared flows; no cross-species transfer.
+- Model is deterministic projection from immutable validated canonical ledger receipts and elapsed calendar day. No second ledger, timekeeper, storage zone, persistence file or schema. Reconstruction from the exact schema-5 save is guaranteed by the verified ledger/clock provenance. Projection version 1 is frozen for this test; a future model change requires explicit version/migration design before release. Status cache invalidates on day/transaction count and on successful offers; saved-state validation forces fresh canonical receipt validation/projection. Caller snapshots are defensive copies.
+- Original feed ports display modeled average mass and water index, with today's offer labeled pending; no new UI panel or parallel simulated stock. No fish harvest, sale, growth-animation, actual feeding animation or fish mesh scaling; visual agents from A52 remain sample motions and the original private legacy feed counters are untouched.
+
+## Verification (Godot 4.8.stable.official.6b1d9928d, Linux, isolated actual source fixture, not full rendered estate)
+
+Actual prior S18 station ray + real Shop + canonical ledger source regression PASS (six receipts; 916g omnivore, 892g carnivore remaining). New S19 route PASS: 5 actual source stations / 60 sample fish; actual 1:10 time advance of 6 real seconds = one game minute, through midnight; no pre-midnight growth; all five cell conservation equations; independent exact sepat first-closure witness (24,000mg offered, modeled 9,072mg intake, 14,928mg uneaten, 2,993mg retained, 17,359mg pollution load, water index 306); additional sepat receipt grows only sepat; other cells clear load without growing. One-step vs incremental same-calendar-day, seven-day jump vs seven daily steps exact projection parity, nine closed days. Schema5 runtime/climate/ledger/inventory/fish source roundtrip parity; no model state persistence needed. Actual Shop cash/inventory unchanged by growth; legacy private feed stock untouched. Corrupted generic ledger S18 quantity rejected by fresh projection/binding; negative/direct invalid model receipt rejected; caller snapshot mutation cannot alter cache; no harvest. Exact headless import and test logs included, no script errors/warnings in final runs.
+
+Reproduce in extracted isolated fixture directory:
+```sh
+export XDG_DATA_HOME="$(pwd)/new-data" XDG_CONFIG_HOME="$(pwd)/new-config"
+godot --headless --editor --path fixture --import --quit
+godot --headless --path fixture res://qa_fish_s18.tscn
+godot --headless --path fixture res://qa_fish_growth_s19.tscn
+```
+
+Full A130/FarmLife actual native gameplay, mobile, rendering and long-run performance remain unverified. UI layout and water appearance need actual full native review. Do not promote or enable harvest based on this source-only checkpoint.
