@@ -1,0 +1,244 @@
+{
+  "actual_native_arrays": [
+    {
+      "actual_decoded_array_sha": "27ee560aa4ad90546cf0cc0eb61580080e3d084207d775ea66e98569e03cc142",
+      "bounds": "[P: (-0.287144, 0.0, -0.302856), S: (0.608268, 0.062005, 0.605532)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.25, 0.042, -0.25)]",
+      "original_decoded_array_sha": "cc10b27aca8d17fae73500996d7384f5f4606c293333d86225880c104a44550d",
+      "tier": 0,
+      "tiller_stats": {
+        "blades": 770,
+        "blades_per_square_metre": 3080.0,
+        "bounds_m": "[P: (-0.287144, 0.0, -0.302856), S: (0.608268, 0.062005, 0.605532)]",
+        "height_m": [
+          0.0208205439858705,
+          0.0386753261430319,
+          0.063196016748401
+        ],
+        "near_only": true,
+        "original_triangles": 9240,
+        "source_anchor_count": 770,
+        "tillers": 154,
+        "triangles": 9240,
+        "width_m": [
+          0.00450069643557072,
+          0.00619552424177527,
+          0.00779975391924381
+        ]
+      },
+      "triangles": 9240,
+      "variant": 0
+    },
+    {
+      "actual_decoded_array_sha": "24ed087eabd2a319f5166f676999bc31a13a4bcccbc0148fd4fd0bf3d9d853c6",
+      "bounds": "[P: (-0.319229, 0.0, -0.315738), S: (0.624963, 0.060911, 0.605046)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.25, 0.042, -0.25)]",
+      "original_decoded_array_sha": "2fbbfdcbdcd43885a01a352584ec3f918d8ad84dd9f339babaffe8a104cdef2d",
+      "tier": 0,
+      "tiller_stats": {
+        "blades": 770,
+        "blades_per_square_metre": 3080.0,
+        "bounds_m": "[P: (-0.319229, 0.0, -0.315738), S: (0.624963, 0.060911, 0.605046)]",
+        "height_m": [
+          0.0211069094483285,
+          0.0387283462874862,
+          0.0622410967675297
+        ],
+        "near_only": true,
+        "original_triangles": 9240,
+        "source_anchor_count": 770,
+        "tillers": 154,
+        "triangles": 9240,
+        "width_m": [
+          0.00450301077216864,
+          0.0061392211355269,
+          0.00779930083081126
+        ]
+      },
+      "triangles": 9240,
+      "variant": 1
+    },
+    {
+      "actual_decoded_array_sha": "9b47910fcc011820b682e4ec81e2c8a30cfe8e5fba52861a79beebd6a2638da6",
+      "bounds": "[P: (-0.303547, 0.0, -0.293218), S: (0.617148, 0.061349, 0.571478)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.25, 0.042, 0.25)]",
+      "original_decoded_array_sha": "209e0b203cd078aade613a233dd82411057689cb03abbed9411aafe02c5a9cc9",
+      "tier": 0,
+      "tiller_stats": {
+        "blades": 770,
+        "blades_per_square_metre": 3080.0,
+        "bounds_m": "[P: (-0.303547, 0.0, -0.293218), S: (0.617148, 0.061349, 0.571478)]",
+        "height_m": [
+          0.0206738272964463,
+          0.0389661005539708,
+          0.0624797130872115
+        ],
+        "near_only": true,
+        "original_triangles": 9240,
+        "source_anchor_count": 770,
+        "tillers": 154,
+        "triangles": 9240,
+        "width_m": [
+          0.00450131064280868,
+          0.00615879474207759,
+          0.00779461162164807
+        ]
+      },
+      "triangles": 9240,
+      "variant": 2
+    },
+    {
+      "actual_decoded_array_sha": "fa258bd9608cdcf111fe559189e6f0a1d15d60efe3796b6c61d4e79dbb608cd4",
+      "bounds": "[P: (-0.295524, 0.0, -0.290314), S: (0.614939, 0.062746, 0.591946)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.25, 0.042, 0.25)]",
+      "original_decoded_array_sha": "285066133341352d1f68cbec7db582ad3cb98c1623e692ec7b6c0679e2363885",
+      "tier": 0,
+      "tiller_stats": {
+        "blades": 770,
+        "blades_per_square_metre": 3080.0,
+        "bounds_m": "[P: (-0.295524, 0.0, -0.290314), S: (0.614939, 0.062746, 0.591946)]",
+        "height_m": [
+          0.0207948349990388,
+          0.0388340497034513,
+          0.064285072487753
+        ],
+        "near_only": true,
+        "original_triangles": 9240,
+        "source_anchor_count": 770,
+        "tillers": 154,
+        "triangles": 9240,
+        "width_m": [
+          0.00451016426086426,
+          0.00615653721615672,
+          0.00779978465288877
+        ]
+      },
+      "triangles": 9240,
+      "variant": 3
+    },
+    {
+      "actual_decoded_array_sha": "d87cdc515a82e1780c13db74e3f28ccd4d21cebdc831fb3b006fec2de9300e7f",
+      "bounds": "[P: (-0.317057, 0.0, -0.303708), S: (0.620047, 0.090094, 0.577186)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.25, 0.042, -0.25)]",
+      "original_decoded_array_sha": "d87cdc515a82e1780c13db74e3f28ccd4d21cebdc831fb3b006fec2de9300e7f",
+      "tier": 1,
+      "tiller_stats": {},
+      "triangles": 2400,
+      "variant": 0
+    },
+    {
+      "actual_decoded_array_sha": "2ffd58101371e02e85d641f9f16ac6ce8bd5a5fb485791ded5f17e2c0073b391",
+      "bounds": "[P: (-0.312588, 0.0, -0.307319), S: (0.605186, 0.094321, 0.593854)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.25, 0.042, -0.25)]",
+      "original_decoded_array_sha": "2ffd58101371e02e85d641f9f16ac6ce8bd5a5fb485791ded5f17e2c0073b391",
+      "tier": 1,
+      "tiller_stats": {},
+      "triangles": 2400,
+      "variant": 1
+    },
+    {
+      "actual_decoded_array_sha": "13ea5905a8e539317de87329f1443a4d79e3d74eb32af797a4bbfad4cd425f25",
+      "bounds": "[P: (-0.267407, 0.0, -0.27495), S: (0.55932, 0.093951, 0.595103)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.25, 0.042, 0.25)]",
+      "original_decoded_array_sha": "13ea5905a8e539317de87329f1443a4d79e3d74eb32af797a4bbfad4cd425f25",
+      "tier": 1,
+      "tiller_stats": {},
+      "triangles": 2400,
+      "variant": 2
+    },
+    {
+      "actual_decoded_array_sha": "ea19be4ba069519b865c813aa9dc7d711df33fcdeb6296797236d27fb566a95b",
+      "bounds": "[P: (-0.293722, 0.0, -0.283202), S: (0.593153, 0.094238, 0.576824)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.25, 0.042, 0.25)]",
+      "original_decoded_array_sha": "ea19be4ba069519b865c813aa9dc7d711df33fcdeb6296797236d27fb566a95b",
+      "tier": 1,
+      "tiller_stats": {},
+      "triangles": 2400,
+      "variant": 3
+    },
+    {
+      "actual_decoded_array_sha": "63f0784314a7274120978f8ddbe437288a12361645132cd9303bc841cde0d020",
+      "bounds": "[P: (-0.301923, 0.0, -0.290381), S: (0.587207, 0.101159, 0.559456)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.25, 0.042, -0.25)]",
+      "original_decoded_array_sha": "63f0784314a7274120978f8ddbe437288a12361645132cd9303bc841cde0d020",
+      "tier": 2,
+      "tiller_stats": {},
+      "triangles": 290,
+      "variant": 0
+    },
+    {
+      "actual_decoded_array_sha": "fe63b349752017fa0e203448ce194886f56e5e5977381368849cd678893646d5",
+      "bounds": "[P: (-0.303965, 0.0, -0.316767), S: (0.606002, 0.105904, 0.608017)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.25, 0.042, -0.25)]",
+      "original_decoded_array_sha": "fe63b349752017fa0e203448ce194886f56e5e5977381368849cd678893646d5",
+      "tier": 2,
+      "tiller_stats": {},
+      "triangles": 290,
+      "variant": 1
+    },
+    {
+      "actual_decoded_array_sha": "a37be2ead7368e0d2fc3ed94ee47c31e996c2e716d9fa9cb0edfa2ea0a7fff0e",
+      "bounds": "[P: (-0.268968, 0.0, -0.268175), S: (0.551507, 0.10337, 0.569922)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.25, 0.042, 0.25)]",
+      "original_decoded_array_sha": "a37be2ead7368e0d2fc3ed94ee47c31e996c2e716d9fa9cb0edfa2ea0a7fff0e",
+      "tier": 2,
+      "tiller_stats": {},
+      "triangles": 290,
+      "variant": 2
+    },
+    {
+      "actual_decoded_array_sha": "f1e30cbb120f364e19ab861eea63d97428f2de62e30eee81d480c746f2e91655",
+      "bounds": "[P: (-0.290565, 0.0, -0.274482), S: (0.553658, 0.105811, 0.526675)]",
+      "local_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.25, 0.042, 0.25)]",
+      "original_decoded_array_sha": "f1e30cbb120f364e19ab861eea63d97428f2de62e30eee81d480c746f2e91655",
+      "tier": 2,
+      "tiller_stats": {},
+      "triangles": 290,
+      "variant": 3
+    }
+  ],
+  "rendered": false,
+  "source_only": true,
+  "textures": [
+    {
+      "bytes": 11016,
+      "data_sha": "af725775d3dd4da74f6a0ba85c510c6fad0ce0d1194c0daf8a080378d91b5903",
+      "format": 17,
+      "height": 512,
+      "mips": 9,
+      "path": "res://assets/generated/grass-a24/bermuda-leaf-9-color.png",
+      "source_sha": "f4bf4b190c12c36b3937122cff79e65cc2421ed09674314bd14891253476eb53",
+      "width": 32
+    },
+    {
+      "bytes": 22032,
+      "data_sha": "82902ce6a99f9d9baea4f1dc7ee34abc4d37a8fe8a302e1630be95d803a4fc1a",
+      "format": 21,
+      "height": 512,
+      "mips": 9,
+      "path": "res://assets/generated/grass-a24/bermuda-leaf-9-normal.png",
+      "source_sha": "b700bec0df928525a0faac34c434ee57b89e34684598d5a08f4c3beb5992a195",
+      "width": 32
+    },
+    {
+      "bytes": 11016,
+      "data_sha": "2c4a49ca31d4c11e05aa414b737b71ae74a958a58267c950dfb58d2b27c2f799",
+      "format": 17,
+      "height": 512,
+      "mips": 9,
+      "path": "res://assets/generated/grass-a24/bermuda-leaf-10-color.png",
+      "source_sha": "0d927b1b8d8c6accf5d594e43fc2b2bc9c68c7e5f8f97941e140adf6cd1ec13f",
+      "width": 32
+    },
+    {
+      "bytes": 22032,
+      "data_sha": "0b6941d4116fc7f1ed15af7533ef279bc0e448e7a3bd8722040c2d38b853d3ee",
+      "format": 21,
+      "height": 512,
+      "mips": 9,
+      "path": "res://assets/generated/grass-a24/bermuda-leaf-10-normal.png",
+      "source_sha": "1da41d4941dc59896cb6659318d22fd8b8d7a9965c61349909f359795dfaeea3",
+      "width": 32
+    }
+  ]
+}

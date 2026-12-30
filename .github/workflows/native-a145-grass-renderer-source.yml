@@ -1,0 +1,107 @@
+name: A145 locked dry grass renderer transfer source-only diagnostic
+on:
+  push:
+    branches: [syn-a145-grass-renderer-source]
+permissions:
+  contents: read
+jobs:
+  source-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact A145 R4 source-only scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = syn-a145-grass-renderer-source
+          base=5de2ef9e73c3848759e6e237b0fbb41ac55c0f2c
+          git fetch --no-tags --depth=1 origin "$base"
+          test "$(git rev-parse HEAD:.github/workflows/native-playable-a122.yml)" = ded692dcb6fb1545346a02706b7d6476a8ddf9c3
+          test "$(git rev-parse HEAD:.github/workflows/native-playable-a136.yml)" = af8c53dfc95fd336676a1a18d0575977cc9a2447
+          test "$(git rev-parse HEAD:.github/workflows/native-terrain-a139-phase2-diagnostic.yml)" = 384c22757e48a163af1df9cef9cb0803824a8bb4
+          test "$(git rev-parse HEAD:.github/workflows/native-a145-grass-actual.yml)" = 9be111ac8a7f723913f2b3a62c54e5c7eef43271
+          test "$(git rev-parse HEAD:qa/source-fixtures/a145-world-grass/visual-appearance-lock-v1.json)" = cfb5f83540e9041b0aeaa1dee3bdd3a53ac5d6cd
+          python - "$base" <<'PY'
+          import subprocess,sys
+          changed=subprocess.check_output(["git","diff","--name-status",sys.argv[1],"HEAD"],text=True).splitlines()
+          assert "A\t.github/workflows/native-a145-grass-renderer-source.yml" in changed
+          assert all(x=="A\t.github/workflows/native-a145-grass-renderer-source.yml" or x.startswith("A\tqa/source-fixtures/a145-renderer-witness/") for x in changed),changed
+          assert len(changed)==8,changed
+          print("A145_RENDERER_QA_ONLY",len(changed))
+          PY
+          pip install numpy==2.3.5 Pillow==13.0.0
+          sudo apt-get update -qq
+          sudo apt-get install -y xvfb libgl1-mesa-dri mesa-vulkan-drivers vulkan-tools
+          mkdir -p "$RUNNER_TEMP/godot" "$RUNNER_TEMP/a145-renderer-output"
+          cd "$RUNNER_TEMP/godot"
+          curl -fL --retry 2 https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+      - name: Exact native source tile arrays and compressed leaf mip import
+        shell: bash
+        run: |
+          set -euo pipefail
+          q="$GITHUB_WORKSPACE/qa/source-fixtures/a145-renderer-witness"
+          stage="$RUNNER_TEMP/a145-renderer"
+          out="$RUNNER_TEMP/a145-renderer-output"
+          python "$q/stage.py" "$stage" "$GITHUB_WORKSPACE" copy
+          g=Godot_v4.8-stable_linux.x86_64
+          "$g" --headless --path "$stage" --editor --import --quit > "$out/import.log" 2>&1
+          python "$q/stage.py" "$stage" "$GITHUB_WORKSPACE" tune
+          "$g" --headless --path "$stage" --editor --import --quit > "$out/import-policy.log" 2>&1
+          "$g" --headless --path "$stage" --script res://witness.gd --check-only > "$out/parse.log" 2>&1
+          ELY_GRASS_OUT="$out/headless" "$g" --headless --path "$stage" --script res://witness.gd > "$out/headless.log" 2>&1
+          grep -Fq 'A145_HEADLESS_SOURCE_ONLY_PASS' "$out/headless.log"
+          python - "$q" "$out" <<'PY'
+          import json,sys,pathlib
+          p,o=map(pathlib.Path,sys.argv[1:]);a=json.loads((p/'expected-headless-receipt.json').read_text());b=json.loads((o/'headless/headless-receipt.json').read_text());assert a==b
+          print('A145_EXACT_SOURCE_HEADLESS_ARRAY_AND_MIP_RECEIPT_PASS')
+          PY
+      - name: Exact CPU Vulkan ICD
+        shell: bash
+        run: |
+          set -euo pipefail
+          icd=$(find /usr/share/vulkan/icd.d -maxdepth 1 -name 'lvp_icd*x86_64.json' -o -name 'lvp_icd.json' | head -n1)
+          test -n "$icd" && test -f "$icd"
+          export VK_ICD_FILENAMES="$icd"
+          echo "VK_ICD_FILENAMES=$icd" >> "$GITHUB_ENV"
+          export XDG_RUNTIME_DIR="$RUNNER_TEMP/rd-runtime"
+          mkdir -p "$XDG_RUNTIME_DIR"; chmod 700 "$XDG_RUNTIME_DIR"
+          echo "XDG_RUNTIME_DIR=$XDG_RUNTIME_DIR" >> "$GITHUB_ENV"
+          vulkaninfo --summary 2>&1 | tee "$RUNNER_TEMP/a145-renderer-output/vulkaninfo.log"
+          grep -i -E 'deviceName.*(llvmpipe|lavapipe)' "$RUNNER_TEMP/a145-renderer-output/vulkaninfo.log"
+      - name: Actual source native Compatibility control
+        shell: bash
+        run: |
+          set -euo pipefail
+          export LIBGL_ALWAYS_SOFTWARE=1
+          export ELY_EXPECT_RENDERER=gl_compatibility
+          export ELY_GRASS_OUT="$RUNNER_TEMP/a145-renderer-output/compatibility"
+          mkdir -p "$ELY_GRASS_OUT"
+          timeout 260 xvfb-run -a -s '-screen 0 1280x720x24' Godot_v4.8-stable_linux.x86_64 --path "$RUNNER_TEMP/a145-renderer" --rendering-method gl_compatibility --rendering-driver opengl3 --audio-driver Dummy --disable-vsync --max-fps 0 --script res://witness.gd 2>&1 | tee "$ELY_GRASS_OUT/native.log"
+          grep -Fq 'A145_DUAL_RENDERER_WITNESS_COMPLETE gl_compatibility' "$ELY_GRASS_OUT/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|Assertion failed|ERROR:' "$ELY_GRASS_OUT/native.log"; then exit 1; fi
+      - name: Actual source native Mobile Vulkan (no fallback)
+        shell: bash
+        run: |
+          set -euo pipefail
+          export ELY_EXPECT_RENDERER=mobile
+          export ELY_GRASS_OUT="$RUNNER_TEMP/a145-renderer-output/mobile"
+          mkdir -p "$ELY_GRASS_OUT"
+          timeout 300 xvfb-run -a -s '-screen 0 1280x720x24' Godot_v4.8-stable_linux.x86_64 --path "$RUNNER_TEMP/a145-renderer" --rendering-method mobile --rendering-driver vulkan --audio-driver Dummy --disable-vsync --max-fps 0 --script res://witness.gd 2>&1 | tee "$ELY_GRASS_OUT/native.log"
+          grep -Fq 'A145_DUAL_RENDERER_WITNESS_COMPLETE mobile' "$ELY_GRASS_OUT/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|Assertion failed|ERROR:' "$ELY_GRASS_OUT/native.log"; then exit 1; fi
+          python qa/source-fixtures/a145-renderer-witness/verify.py "$RUNNER_TEMP/a145-renderer-output/compatibility" "$ELY_GRASS_OUT"
+          echo 'A145 locked dry grass source-only GPU arithmetic/lighting witness, not actual estate, Android, or appearance acceptance. Native arrays and source textures pinned; no global style change.' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: A145-dry-grass-renderer-transfer-source-witness
+          path: ${{ runner.temp }}/a145-renderer-output/
+          if-no-files-found: warn

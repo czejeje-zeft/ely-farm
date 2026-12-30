@@ -1,0 +1,62 @@
+[
+  {
+    "path": "native/grass_a57_field.gd",
+    "git_blob": "5dd67df789385a0205ff959a1916842ea9ee82a3",
+    "size": 6048,
+    "sha256": "1fda4c047a3cb728162ea996971b705fb512188a950ed35725a2f78bb6d31805"
+  },
+  {
+    "path": "native/grass_a57_leaf.gdshader",
+    "git_blob": "f1b67c29f34d60f073af7a919b27d023535855d2",
+    "size": 1329,
+    "sha256": "ef564bf6d9a0473694a09c70e9c410062a9669f3749734b9e636ed322f2a58be"
+  },
+  {
+    "path": "native/grass_a67_leaf.gdshader",
+    "git_blob": "8f0722a5681bfa82f260f2163728138741214c50",
+    "size": 1312,
+    "sha256": "da787b7aec9d94e38f467f8e91ce1bb57e89fdce2d87d56d46fe618510485ddd"
+  },
+  {
+    "path": "native/grass_a74_leaf.gdshader",
+    "git_blob": "68c7ee9eed07b87dff7ae2f3ad5b9e2df5263195",
+    "size": 1494,
+    "sha256": "5c112d270889bf616cd5a7f1ddd3e5eb94e5c2a8a27b1387dfcff4de6d7a93f4"
+  },
+  {
+    "path": "qa/source-fixtures/a145-world-grass/native/grass_a145_tiller.gd",
+    "git_blob": "792a81207276bdcaf3d8943a210c8ea6475700fa",
+    "size": 5074,
+    "sha256": "1915a7a801e10e0f36ce4f5bc93aa613228eed74e3d3e27b285ec3ea887b9eba"
+  },
+  {
+    "path": "qa/source-fixtures/a145-world-grass/native/grass_a145_a74_contact_control.gdshader",
+    "git_blob": "cc8f19eabadbb688a1398ee1d2513846e7ccd0b0",
+    "size": 3320,
+    "sha256": "5c52da954f0ae31258bf504aa56678d048ea51f204b3d93b567406cc97df5bc9"
+  },
+  {
+    "path": "assets/source-grass-a24/bermuda-leaf-9-color.png",
+    "git_blob": "ec8c9e2e5458fa69fb35d9e24b7877beccba0715",
+    "size": 19622,
+    "sha256": "f4bf4b190c12c36b3937122cff79e65cc2421ed09674314bd14891253476eb53"
+  },
+  {
+    "path": "assets/source-grass-a24/bermuda-leaf-9-normal.png",
+    "git_blob": "acfe044a6dc7d7db3ce3bd2ff178325e87e5f672",
+    "size": 26599,
+    "sha256": "b700bec0df928525a0faac34c434ee57b89e34684598d5a08f4c3beb5992a195"
+  },
+  {
+    "path": "assets/source-grass-a24/bermuda-leaf-10-color.png",
+    "git_blob": "7c6e74fefac90b644fcc99ea0808da6886cfe1f0",
+    "size": 21200,
+    "sha256": "0d927b1b8d8c6accf5d594e43fc2b2bc9c68c7e5f8f97941e140adf6cd1ec13f"
+  },
+  {
+    "path": "assets/source-grass-a24/bermuda-leaf-10-normal.png",
+    "git_blob": "9cc290b175fd441b4fe3d66cdb5dd5e2bc1d7482",
+    "size": 25861,
+    "sha256": "1da41d4941dc59896cb6659318d22fd8b8d7a9965c61349909f359795dfaeea3"
+  }
+]
