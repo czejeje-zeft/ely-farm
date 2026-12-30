@@ -1,0 +1,26 @@
+{
+  "base": "d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79",
+  "scope": "tiny native only; no full-world import/launch, no production integration, no compression",
+  "files": {
+    "README.md": {
+      "sha256": "a252062325bba714ab44f7f9ddb1fda3b81ac37eb46305a094a33ca516d7cf40",
+      "bytes": 1402
+    },
+    "native/a151_exact_r5_wet_fixture.gd": {
+      "sha256": "77723363f1cf385bd7c9cbe60d1b3f8df3f655bc2a2f7f3e24f8264df23518f8",
+      "bytes": 4897
+    },
+    "native/a151_memory_owner_probe.gd": {
+      "sha256": "4079c17fa603cf7393ece46c283fc3f53ff86f762a80f4378384e97f5b6182c6",
+      "bytes": 17638
+    },
+    "stage_tiny_memory.py": {
+      "sha256": "8b53dde698ab4b0a672a643a3cc6343045fd8b05a76921bd1fb0d0b73ae665dd",
+      "bytes": 4939
+    },
+    "verify_tiny_memory.py": {
+      "sha256": "22f8db76082bcb71e364d71ec8a6624b1f9aa3fd94b4e987918a148ac6890029",
+      "bytes": 2586
+    }
+  }
+}
