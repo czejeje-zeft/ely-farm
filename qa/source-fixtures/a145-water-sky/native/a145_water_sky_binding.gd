@@ -27,6 +27,13 @@ func no_planar_default(shader:Shader,values:Dictionary)->bool:
  if shader.code.find("uniform bool has_planar=false;")<0 or not values.has("has_planar") or not values.has("planar"):return false
  var stored:Variant=values["has_planar"]
  return (stored==null or (stored is bool and stored==false)) and values["planar"]==null
+func same_source_uniform(key:String,original:Dictionary,installed:Dictionary,source_shader:Shader,candidate_shader:Shader)->bool:
+ # R2 actual native receipt: null source -> explicit false after shader
+ # duplicate/assignment. Exact absence and both false declarations verified.
+ if not original.has(key) or not installed.has(key):return false
+ if key=="has_planar":
+  return no_planar_default(source_shader,original) and no_planar_default(candidate_shader,installed)
+ return installed[key]==original[key]
 func tex_receipt(t:Texture2D)->Dictionary:
  var p:String=t.resource_path
  var im:Image=t.get_image()
@@ -126,8 +133,9 @@ func bind(g:Node,director:Node)->Dictionary:
   if not no_planar_default(alternate.shader,installed_params):return fail("candidate-water-planar-default",[i,str(installed_params.get("has_planar")),str(installed_params.get("planar"))])
   var preserved:Dictionary={}
   for key in original:
-   if not installed_params.has(key) or installed_params[key]!=original[key]:return fail("candidate-source-uniform-parity",[i,key,str(original[key]),str(installed_params.get(key))])
+   if not same_source_uniform(key,original,installed_params,mat.shader,alternate.shader):return fail("candidate-source-uniform-parity",[i,key,str(original[key]),str(installed_params.get(key))])
    preserved[key]=str(original[key]) if original[key] is Resource else original[key]
+  print("W145_PLANAR_SEMANTIC_PARITY ",i," source=",str(original["has_planar"])," candidate=",str(installed_params["has_planar"])," declared_false_both=true planar_resource_absent_both=true")
   nodes.append(n);source_mats.append(mat);candidate_mats.append(alternate)
   rows.append({"id":i,"family":expected,"path":str(n.get_path()),"mesh_id":n.mesh.get_instance_id(),"size":str((n.mesh as PlaneMesh).size),"position":str(n.global_position),"plan_rect":PONDS[i-6] if pond else DITCH[i],"surface_layer":n.layers,"shadow_mode":n.cast_shadow,"source_sha256":SHA[expected],"candidate_sha256":alternate.shader.code.sha256_text(),"all_source_uniforms_preserved":true,"source_uniforms":preserved,"priority":mat.render_priority})
  installed=true
