@@ -1,15 +1,15 @@
 {
   "README.md": {
-    "bytes": 1860,
-    "sha256": "255dca9d043f5f38e2a1d54d299658b037eabc222f4b837b6c985c9a0b42e703"
+    "bytes": 3078,
+    "sha256": "40ef35b44ed240cbd27bd46e4108800fe1cc3d35094f2e13c9e9468f4f32f8c9"
   },
   "native/assets/avatar-r30/R30-receipt.json": {
     "bytes": 27192,
     "sha256": "4115b3b894a327acc47e4a164cf3f30b148d8ac88398eca5dc6106624be01cfd"
   },
   "native/estate_r30_turn_world_qa.gd": {
-    "bytes": 14943,
-    "sha256": "aeff018694e49f6199057a38dfd7a71fdf541d9b9d5664562fdb6a7243deff58"
+    "bytes": 19958,
+    "sha256": "e1427ee0ddf3f8ec194044563de8fa04f11d1884521745d950b98323c88f93ce"
   },
   "native/estate_r30_turn_world_qa.tscn": {
     "bytes": 183,
@@ -32,7 +32,11 @@
     "sha256": "f61fdfd5c9babc345c1711676fc048c2a34e21d58eb1ea5589581ba9aa42d337"
   },
   "verify_actual.py": {
-    "bytes": 6120,
-    "sha256": "59bd52d558e7ad1ebccfc07a08cef2caa555b2dda8d46a099c1d02724fa0381f"
+    "bytes": 7840,
+    "sha256": "c3c959f3a8d567df438abeb181911117d5d55afc5a014a87c338541ed992bdac"
+  },
+  "native/r30_camera_visibility.gd": {
+    "bytes": 3004,
+    "sha256": "fa783744a40e94b7e8df082219c52d1843ce3144872167fb91f07f04125bbfbb"
   }
 }
