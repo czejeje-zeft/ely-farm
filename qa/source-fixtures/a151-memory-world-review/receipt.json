@@ -1,0 +1,24 @@
+{
+  "base": "d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79",
+  "scope": "actual full-world QA only, no native/production/default changes, no compression or expansion",
+  "tiny_verified_commit": "c8030c66f33de048cac90d5770de6e5ede5db818",
+  "tiny_verified_artifact_sha256": "3b503068c4941ab50f37735deec8450b3d56c8010a12ba3b6df9f2c3bf679246",
+  "files": {
+    "README.md": {
+      "sha256": "e3c72920a0bcb2d2f28059df8196efdfaf44d59fb4bb13abf60371bc7fbc8078",
+      "bytes": 1893
+    },
+    "native/a151_memory_owner_probe.gd": {
+      "sha256": "f172f3e976e4e9dfbe37fc9c3095938ed3941b61792fdb987fe605748f6a9b30",
+      "bytes": 17652
+    },
+    "native/a151_world_memory_qa.gd": {
+      "sha256": "7710f6dda541d53c889ed667b3dae66d6aa05cc47c43fcd3d12f75fe2bb2d452",
+      "bytes": 11662
+    },
+    "verify_world_memory.py": {
+      "sha256": "080c3b9a4ba8913c6d2101f994e243707ce483762f53d0ecc50a17f5bf4c7b97",
+      "bytes": 8135
+    }
+  }
+}
