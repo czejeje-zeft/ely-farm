@@ -29,6 +29,8 @@ var cam_original_parent:int
 var cam_saved:=false
 var hidden:Dictionary={}
 var canonical:Dictionary={}
+const ACTIVE_A54_SHA="6f599d580d624678d50b30b614570af8040bf393c8cce53cf100e6b8f81c6b55"
+var owner_preflight:Dictionary={}
 func a33_path()->String:return "user://ely-a153-on-accepted-terrain-save.json"
 func settings_path()->String:return "user://ely-a153-on-accepted-terrain-settings.json"
 func control_path()->String:return "user://ely-a153-on-accepted-terrain-controls.json"
@@ -120,19 +122,47 @@ func restore_batches(d:Dictionary)->bool:
  return batch_digest(batch_state())==batch_digest(d)
 func canonical_crop()->Dictionary:
  return {"sites_count":geometry.crop_sites.size(),"sites_sha":digest139(geometry.crop_sites),"rows_count":field.rows.size(),"rows_sha":digest139(field.rows),"source_count":field.source_count,"crop_state_sha":digest139(shared_runtime.director.crops.state()),"rice_receipt_sha":digest139(rice_field_s12.receipt),"goods_sha":digest139(shared_runtime.director.goods.state()),"inventory_sha":digest139(shared_runtime.call("tool_inventory_state"))}
+func owner_fail(reason:String)->bool:
+ owner_preflight["ok"]=false;owner_preflight["failed_check"]=reason
+ write139("a153-owner-preflight.json",owner_preflight);return false
 func exact_focus()->bool:
  field=(geometry as EstateGeometryA47).source_crops
- if not is_instance_valid(field) or not field.rendered or field.name!="ActualMaizeForageAndYoungPumpkinFields" or not field.batches.has("corn-row-0"):return false
+ owner_preflight={"actual_world":true,"stage":"exact active mature source row before render","expected_shader":"res://crop_a54_leaf.gdshader","expected_shader_sha256":ACTIVE_A54_SHA,"expected_original_triangles":13936,"expected_plan_sites":[[46.093,9.812],[48.105,10.062]],"expected_row_world":str(Vector3(-152.901,.05,-115.063))}
+ if not is_instance_valid(field):return owner_fail("missing actual crop field")
+ owner_preflight["field_name"]=str(field.name);owner_preflight["field_rendered"]=field.rendered;owner_preflight["source_count"]=field.source_count;owner_preflight["row_count"]=field.rows.size();owner_preflight["effective_triangle_overrides"]=field.candidate_triangle_counts.duplicate(true);owner_preflight["batch_keys"]=field.batches.keys()
+ if not field.rendered or field.name!="ActualMaizeForageAndYoungPumpkinFields" or not field.batches.has("corn-row-0"):return owner_fail("actual crop field/rendered/near key")
+ if field.candidate_triangle_counts.has("corn-row"):return owner_fail("unexpected active maize geometry replacement")
  near_mm=field.batches["corn-row-0"][0]
- if not near_mm.mesh is ArrayMesh or near_mm.mesh.get_surface_count()!=1 or near_mm.mesh.surface_get_array_index_len(0)/3!=13936:return false
+ if not is_instance_valid(near_mm) or not near_mm.mesh is ArrayMesh:return owner_fail("actual near ArrayMesh identity")
+ owner_preflight["near_mesh_id"]=near_mm.mesh.get_instance_id();owner_preflight["near_multimesh_id"]=near_mm.get_instance_id();owner_preflight["surface_count"]=near_mm.mesh.get_surface_count();owner_preflight["mesh_bounds"]=str(near_mm.mesh.get_aabb());owner_preflight["near_local_transform"]=str(field.batches["corn-row-0"][1]);owner_preflight["batch_instance_count"]=near_mm.instance_count
+ if near_mm.mesh.get_surface_count()!=1:return owner_fail("actual maize surface count")
+ owner_preflight["actual_triangles"]=near_mm.mesh.surface_get_array_index_len(0)/3
+ if owner_preflight.actual_triangles!=13936:return owner_fail("actual maize triangle count")
  source_mat=near_mm.mesh.surface_get_material(0) as ShaderMaterial
- if not source_mat or source_mat.shader.resource_path!="res://crop_a44_leaf.gdshader":return false
- var best:float=1e20
+ if not source_mat or not source_mat.shader:return owner_fail("actual maize ShaderMaterial")
+ owner_preflight["shader_path"]=source_mat.shader.resource_path;owner_preflight["shader_code_sha256"]=source_mat.shader.code.sha256_text();owner_preflight["shader_file_sha256"]=FileAccess.get_sha256("res://crop_a54_leaf.gdshader")
+ var params:Dictionary={}
+ for u in source_mat.shader.get_shader_uniform_list():
+  var val:Variant=source_mat.get_shader_parameter(u.name)
+  if val is Texture2D:params[u.name]={"path":val.resource_path,"id":val.get_instance_id(),"size":str(val.get_size())}
+  else:params[u.name]=str(val)
+ owner_preflight["actual_shader_params"]=params
+ if source_mat.shader.resource_path!="res://crop_a54_leaf.gdshader" or source_mat.shader.code.sha256_text()!=ACTIVE_A54_SHA or owner_preflight.shader_file_sha256!=ACTIVE_A54_SHA:return owner_fail("exact active inherited A54 shader source")
+ var target:=Vector3(-152.901,.05,-115.063);var matches:int=0
  for row:Dictionary in field.rows:
-  if row.model!="corn-row" or row.points!=2 or row.scale!=Vector3.ONE:continue
-  var p:Vector3=row.point;var distance:float=Vector2(p.x,p.z).distance_to(Vector2(-154.,-115.))
-  if distance<best:best=distance;selected=row
- return not selected.is_empty() and best<12.
+  if row.model=="corn-row" and row.points==2 and row.scale==Vector3.ONE and row.point.distance_to(target)<.002:
+   selected=row;matches+=1
+ owner_preflight["canonical_row_matches"]=matches
+ if matches!=1:return owner_fail("exact selected paired mature row")
+ var site_matches:Array=[]
+ for p in geometry.crop_sites:
+  if p[2]!="feedcrop":continue
+  for xz in [Vector2(46.093,9.812),Vector2(48.105,10.062)]:
+   if Vector2(p[0],p[1]).distance_to(xz)<.001:site_matches.append(p)
+ owner_preflight["canonical_sites"]=site_matches
+ if site_matches.size()!=2:return owner_fail("exact two original plan sites")
+ owner_preflight["selected_row"]=selected;owner_preflight["canonical_row_transform"]=str(source_root());owner_preflight["ok"]=true
+ return write139("a153-owner-preflight.json",owner_preflight)
 func source_root()->Transform3D:
  return Transform3D(Basis(Vector3.UP,float(selected.yaw)).scaled_local(selected.scale),selected.point)
 func source_transform(key:String)->Transform3D:
@@ -152,9 +182,9 @@ func prepare_meshes()->bool:
  var source_shader:=source_mat.shader
  var code:=source_shader.code
  var normal_line:="NORMAL=normalize(mix(FRONT_FACING?NORMAL:-NORMAL,up,.52));"
- var emission_line:="BACKLIGHT=ALBEDO*.40;EMISSION=base*.16;AO=.96;"
+ var emission_line:="BACKLIGHT=ALBEDO*.23;EMISSION=base*.025;AO=.92;"
  if not code.contains(normal_line) or not code.contains(emission_line):obj.free();return false
- control_shader=Shader.new();control_shader.code=code.replace(normal_line,"NORMAL=normalize(FRONT_FACING?NORMAL:-NORMAL);").replace(emission_line,"BACKLIGHT=ALBEDO*.18;EMISSION=vec3(0.);AO=.96;")
+ control_shader=Shader.new();control_shader.code=code.replace(normal_line,"NORMAL=normalize(FRONT_FACING?NORMAL:-NORMAL);").replace(emission_line,"BACKLIGHT=ALBEDO*.23;EMISSION=vec3(0.);AO=.92;")
  var source_test:=source_mat.duplicate() as ShaderMaterial
  # Freeze ONLY isolated test row wind; actual surrounding crop owners remain live originals.
  source_test.set_shader_parameter("wind_strength",0.)
@@ -162,7 +192,7 @@ func prepare_meshes()->bool:
  for u in source_shader.get_shader_uniform_list():
   var key:String=u.name;var v:Variant=source_test.get_shader_parameter(key)
   if v!=null:control_mat.set_shader_parameter(key,v)
- candidate_mat=control_mat.duplicate() as ShaderMaterial
+ candidate_mat=source_test.duplicate() as ShaderMaterial
  candidate_mat.set_shader_parameter("albedo_map",sm.albedo_texture)
  source_mesh=near_mm.mesh.duplicate() as ArrayMesh;source_mesh.surface_set_material(0,source_test)
  control_mesh=near_mm.mesh.duplicate() as ArrayMesh;control_mesh.surface_set_material(0,control_mat)
@@ -251,7 +281,7 @@ func shot139(tag:String)->bool:
  if lit.is_empty() or sky.is_empty() or physical.fixtures!=45 or not physical.facade.all_wall_surfaces_exact_material:return reject("A55/sky scope mismatch")
  if not prepare_meshes():return reject("exact original/candidate material gate")
  var src:=texture_receipt(source_mesh);var ctrl:=texture_receipt(control_mesh);var cand:=texture_receipt(candidate_mesh)
- if src.is_empty() or ctrl.is_empty() or cand.is_empty() or cand.textures.albedo_map.mips<1 or not cand.textures.albedo_map.compressed or src.triangles!=13936 or ctrl.triangles!=13936 or cand.triangles!=13936 or src.textures!=ctrl.textures or src.textures.normal_map!=cand.textures.normal_map or src.wind!=0. or ctrl.wind!=0. or cand.wind!=0. or src.alpha_cutoff!=cand.alpha_cutoff or src.field_value!=cand.field_value or src.field_saturation!=cand.field_saturation or ctrl.shader_sha!=cand.shader_sha:return reject("near owner shader/texture parity")
+ if src.is_empty() or ctrl.is_empty() or cand.is_empty() or cand.textures.albedo_map.mips<1 or not cand.textures.albedo_map.compressed or src.triangles!=13936 or ctrl.triangles!=13936 or cand.triangles!=13936 or src.textures!=ctrl.textures or src.textures.normal_map!=cand.textures.normal_map or src.wind!=0. or ctrl.wind!=0. or cand.wind!=0. or src.alpha_cutoff!=cand.alpha_cutoff or src.field_value!=cand.field_value or src.field_saturation!=cand.field_saturation or src.shader_sha!=cand.shader_sha or src.shader_sha==ctrl.shader_sha:return reject("near owner shader/texture parity")
  var views:Array=[]
  for dist in [2.,6.]:
   var pick:=camera_for(dist)
@@ -280,6 +310,6 @@ func shot139(tag:String)->bool:
  write139("a153-restoration.json",{"flags":flags})
  if flags.values().has(false):return reject("exact source restore "+str(flags))
  pair_done=true
- var ok:=write139("a153-maize-proof.json",{"actual_world":true,"qa_only":true,"accepted_stage_ref":accept.source_ref,"accepted_terrain_receipt_sha256":acceptance_sha,"candidate_scope":"one canonical mature crop row 2m/6m forced near, no other LOD changes; crop terrain outside accepted courtyard patch","source_restored":true,"canonical":canonical,"source":src,"control":ctrl,"candidate":cand,"views":views,"exact_near_triangles":13936,"physical_control":"near-only emission zero, no upward normal forcing, reduced backlight; source wind frozen for isolated row, surrounding original crop shader runs; same cast shadow OFF for all","grass_sky":"R5 grass/sky unchanged, A145 runtime appearance not integrated in this branch","visual_acceptance_pending":true})
+ var ok:=write139("a153-maize-proof.json",{"actual_world":true,"qa_only":true,"accepted_stage_ref":accept.source_ref,"accepted_terrain_receipt_sha256":acceptance_sha,"candidate_scope":"one canonical mature crop row 2m/6m forced near, no other LOD changes; crop terrain outside accepted courtyard patch","source_restored":true,"canonical":canonical,"source":src,"control":ctrl,"candidate":cand,"views":views,"exact_near_triangles":13936,"physical_control":"original A54 geometry, near-only emission zero and no upward normal forcing, original A54 backlight and all other parameters retained; photo candidate uses unchanged A54 original shader plus photo and leaf geometry; source wind frozen for isolated row; same cast shadow OFF for all","owner_preflight":owner_preflight,"grass_sky":"R5 grass/sky unchanged, A145 runtime appearance not integrated in this branch","visual_acceptance_pending":true})
  if ok:print("A153_ACTUAL_MAIZE_PAIR_CAPTURED_REVIEW_REQUIRED")
  return ok
