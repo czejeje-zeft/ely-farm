@@ -192,21 +192,26 @@ func settle_exact_source_owners(world:Node)->Dictionary:
  if not initial.ok:return initial
  if initial.paused:return {"ok":false,"reason":"source world paused before live settlement"}
  var previous:Dictionary=initial
- var consecutive:int=1 if initial.all_grounded else 0
+ # At physics_frame, the previous tick's source transforms are already
+ # applied. Sample successive real physics boundaries, not costly render
+ # process frames; never count the unsampled initial state as a stable tick.
+ var consecutive:int=0
  var observations:Array=[]
  var started:int=Time.get_ticks_msec()
  for i in range(12):
-  await get_tree().process_frame
+  await get_tree().physics_frame
   var current:=parked_source_snapshot(world,roots)
   var gate:=movement_guard(initial,previous,current)
   if not gate.ok:return gate
   # Require the entire original collision receipt plus all registered vehicle
   # transforms and controls to have stopped changing, not merely ignored.
   var same:bool=current.full==previous.full and current.actor_motion==previous.actor_motion and current.dynamic_motion==previous.dynamic_motion
+  var tick_delta:int=int(current.physics_frame)-int(previous.physics_frame)
+  if tick_delta<=0:return {"ok":false,"reason":"duplicate/nonmonotonic completed physics tick in settlement","observations":observations}
   if not current.all_grounded:consecutive=0
-  elif not same:consecutive=1
-  elif current.physics_frame>previous.physics_frame:consecutive+=1
-  observations.append({"frame":current.frame,"physics_frame":current.physics_frame,"clock_ms":current.clock.elapsed_game_ms,"all_grounded":current.all_grounded,"exact_consecutive":consecutive,"vertical_motion_m":gate.vertical_motion_m,"full_collision_sha256":JSON.stringify(current.full).sha256_text()})
+  elif not same or tick_delta!=1:consecutive=1
+  else:consecutive+=1
+  observations.append({"frame":current.frame,"physics_frame":current.physics_frame,"physics_tick_delta":tick_delta,"sample":"completed previous physics tick","clock_ms":current.clock.elapsed_game_ms,"all_grounded":current.all_grounded,"exact_consecutive":consecutive,"vertical_motion_m":gate.vertical_motion_m,"full_collision_sha256":JSON.stringify(current.full).sha256_text()})
   if Time.get_ticks_msec()-started>60000:return {"ok":false,"reason":"bounded live source settlement time exhausted","observations":observations}
   if consecutive>=3:
    return {"ok":true,"roots":roots,"settled_snapshot":current,"proof":{"registered_vehicle_count":roots.size(),"registered_dynamic_collider_count":current.dynamic_fixed.size(),"immutable_static_collider_count":current.static.size(),"full_collision_count":current.full.size(),"initial_clock_ms":initial.clock.elapsed_game_ms,"settled_clock_ms":current.clock.elapsed_game_ms,"three_exact_grounded_consecutive_snapshots":true,"distinct_physics_ticks_required":true,"all_source_geometry_and_registered_local_geometry_exact":true,"actual_player_transform_and_control_exact":true,"initial_sha256":parked_snapshot_hash(initial),"settled_sha256":parked_snapshot_hash(current),"observations":observations,"duration_ms":Time.get_ticks_msec()-started}}
