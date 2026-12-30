@@ -40,9 +40,9 @@
     "native/terrain_a151_r5_runtime.gd": {
       "status": "A",
       "pre_git_blob": null,
-      "post_git_blob": "47f9a86ba2b67e9bd8ca677ab6bf146fa772164a",
-      "post_sha256": "02a19511629f74213fe7a115d1667c35a31e5237c9e9e839e292ef5d2c1869c8",
-      "bytes": 12780
+      "post_git_blob": "b3d935c34729f7cdab9807093009cec1b8e4bcbc",
+      "post_sha256": "d72c373342a66c6aa2600c0fe0a3e85b783fff27c871955adeb646b44ac89c8a",
+      "bytes": 27757
     },
     "qa/source-fixtures/a151-terrain-runtime/README.md": {
       "status": "A",
