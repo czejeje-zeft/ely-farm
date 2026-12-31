@@ -16,7 +16,11 @@ var previous_authoritative:RefCounted
 var world_pose_digests:Dictionary={}
 var full_inventory_ms:float=-1.
 func capture(w:Node,out:String,tag:String)->Dictionary:
+ assert(w.climate_director.world_light_qa_enabled() and w.climate_director.world_light_qa_source_valid() and w.climate_director.world_light_arm_count_qa==1 and w.climate_director.world_light_failures_qa==0)
+ var active:RefCounted=w.climate_director.current_snapshot_qa
+ assert(active and active.verify_authoritative(w),"No actual raw capture before valid armed authority")
  var row:Dictionary=await super.capture(w,out,tag)
+ assert(active==w.climate_director.current_snapshot_qa and active.verify_authoritative(w),"Authority changed across actual raw capture")
  # Software native runtime cost only: no physical Android or GPU perf claim.
  row["actual_native_cost"]={"fps":Performance.get_monitor(Performance.TIME_FPS),"process_s":Performance.get_monitor(Performance.TIME_PROCESS),"physics_s":Performance.get_monitor(Performance.TIME_PHYSICS_PROCESS),"static_memory_bytes":Performance.get_monitor(Performance.MEMORY_STATIC),"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"video_bytes":Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED),"texture_bytes":Performance.get_monitor(Performance.RENDER_TEXTURE_MEM_USED),"buffer_bytes":Performance.get_monitor(Performance.RENDER_BUFFER_MEM_USED),"actual_native_adapter":RenderingServer.get_video_adapter_name(),"hardware_android_not_measured":true}
  report["last_actual_capture"]=row
@@ -172,6 +176,15 @@ func run()->void:
  var menu:=await wait_scene(MENU);assert(menu and menu.continue_game.disabled)
  await click(menu.new_game);var w:=await wait_scene(WORLD);assert(w)
  await frames(4);grass_gate(w,true);var first:Dictionary=w.simulation_climate.clock.state();await frames(4);assert(w.simulation_climate.clock.state().elapsed_game_ms>first.elapsed_game_ms)
+ # All normal New ready handlers have completed and gameplay clock is advancing.
+ # Make one fresh real post-ready commit before any diagnostic capture.
+ assert(w.climate_director.world_light_qa_requested() and w.climate_director.world_light_qa_enabled() and w.climate_director.world_light_qa_source_valid() and w.climate_director.world_light_arm_count_qa==1 and w.climate_director.world_light_failures_qa==0)
+ w.climate_director.apply_sample()
+ var boot_authority:RefCounted=w.climate_director.current_snapshot_qa
+ assert(boot_authority and boot_authority.verify_authoritative(w) and w.climate_director.world_light_failures_qa==0)
+ var boot_local:Dictionary=w.get_meta("world_light_local_receipt_qa")
+ assert(int(boot_local.sample_id)==int(boot_authority.receipt().sample_id) and int(boot_local.fixture_applied_id)==int(boot_authority.receipt().sample_id))
+ report["actual_world_light_boot_authority"]={"armed_once":true,"receipt":boot_authority.receipt(),"local_receipt":boot_local,"failures":w.climate_director.world_light_failures_qa};flush_report()
  original_world_protected=canonical_protected(w);fixed_collision=original_world_protected.collision
  var saved:=live_checkpoint(w)
  report["normal_new"]=true;report["initial_protected"]=original_world_protected;report["previsual_actual_live_clock"]=saved.clock;report["previsual_runtime_sha256"]=JSON.stringify(saved.runtime).sha256_text();flush_report()

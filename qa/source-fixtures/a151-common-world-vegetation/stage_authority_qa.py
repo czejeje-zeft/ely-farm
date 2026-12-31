@@ -1,4 +1,4 @@
-"""Exact ephemeral six-path overlay. Never run in the detached source checkout."""
+"""Exact ephemeral seven-path overlay. Never run in the detached source checkout."""
 import argparse, hashlib, json, pathlib, subprocess, shutil
 P=pathlib.Path
 p=argparse.ArgumentParser()
@@ -12,7 +12,7 @@ assert not (stage/".git").exists() and stage.name=="a136-native"
 assert stage not in backup.parents and backup not in stage.parents and backup!=stage
 pins=json.loads((overlay/"source-patch-receipt-d57.json").read_text())
 assert pins["base"]=="d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79"
-assert len(pins["pins"])==6 and all(P(n).name==n for n in pins["pins"])
+assert len(pins["pins"])==7 and all(P(n).name==n for n in pins["pins"])
 snapshot=stage/"qa/world-light/world_light_snapshot.gd"
 def git_blob(path):
  b=path.read_bytes();return hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()

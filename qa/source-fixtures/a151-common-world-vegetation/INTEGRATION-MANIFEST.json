@@ -94,9 +94,9 @@
       "git_blob": "d1c230ab5a7485d3a72b2b3b1c98453aedc0a414"
     },
     "qa-only-proposal-d57.diff": {
-      "bytes": 9607,
-      "sha256": "fd011f75259b8c97d47062386ec64f46d6e76abc22492b12a37c3c1873e0546a",
-      "git_blob": "5bc943feea503a70be4f1143d2eba4481fe179bc"
+      "bytes": 12819,
+      "sha256": "086ff838f633114480e10d142bd126f06b7218be783317a3933b7f94aac39882",
+      "git_blob": "7d8867840566d67d4c52ba9769c3db952db1363e"
     },
     "rebuild_island02_payload.sh": {
       "bytes": 1246,
@@ -144,19 +144,19 @@
       "git_blob": "94402fadc6ae25360910b7c3a779c70b410cfb8b"
     },
     "shared_vegetation_policy_route.gd": {
-      "bytes": 17860,
-      "sha256": "059ae42dfbbc198cbf7d02e253f6c8551d2f4667e0f247a3bbd745bb2d349fcc",
-      "git_blob": "e797a511760381bd3c9100af9ec7603e65d00f54"
+      "bytes": 19424,
+      "sha256": "6fec35f8313a9566563298a08286089bb96a8cb09b4a71a94773f21747f9bb9c",
+      "git_blob": "4ec62dad8c04407fe4977b94950cccbcad832b4a"
     },
     "source-patch-receipt-d57.json": {
-      "bytes": 1417,
-      "sha256": "2e4865b7852b49557f17d7a5e65b6dc0a273320fa299261de12be4f45f23ae92",
-      "git_blob": "92d54c2d81ae19fb975d33ed7182d0a081f393f0"
+      "bytes": 1705,
+      "sha256": "01b2f6c03ad869bfe0f2eacb661e18b26e744dbf77f40572a6b003af18a6a745",
+      "git_blob": "4695d134b34fe3fd78568234ea30e3a201083583"
     },
     "stage_authority_qa.py": {
-      "bytes": 3394,
-      "sha256": "b66448007c28e67c0af149c92a99b2675b58f01523aa5537a9d86850623cb524",
-      "git_blob": "5df847a2ac92e77a5e0ba89733156b2ad2844d12"
+      "bytes": 3396,
+      "sha256": "d1125f0b7f679063d67471a24b6fb10deb209dbc4261da4131b9a9ada46cb642",
+      "git_blob": "6c6f7fb4b87e3a59a4e8d26500363d3e28dd542e"
     },
     "stage_generated_family.py": {
       "bytes": 4924,
@@ -223,5 +223,11 @@
     "global_acceptance": false,
     "one_dispatch_only": true,
     "hold_any_new_blocker_no_retry": true
+  },
+  "startup_lifecycle_repair": {
+    "status": "HELD_REQUIRES_ROOT_REVIEW",
+    "previous_actual_attempt": "52939485486",
+    "previous_actual_commit": "5fe959dda556d6edeb27e6e0d01104f40c71d205",
+    "scope": "QA lifecycle only; no changes to source policy/asset bytes, no production/visual acceptance"
   }
 }

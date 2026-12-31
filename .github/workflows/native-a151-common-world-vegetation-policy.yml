@@ -1,4 +1,4 @@
-# SEALED: root approved one independently reviewed exact actual-stage alpha-coverage QA identity diagnostic; no production/visual/physical acceptance.
+# SEALED: root approved one independently reviewed actual QA startup authority lifecycle diagnostic; no production/visual/physical acceptance.
 name: A151 actual common world vegetation policy (QA only)
 on:
   push:
@@ -20,7 +20,7 @@ jobs:
           test "$GITHUB_REF_NAME" = syn-a151-common-world-vegetation-policy-review
           mkdir -p "$RUNNER_TEMP/a151-runtime-review" "$RUNNER_TEMP/a151-vegetation-overlay"
           git fetch --no-tags --depth=1 origin "$base"
-          git fetch --no-tags --depth=1 origin 58f0b797a9c064bc1b90e15b9742523b7e77ee8c
+          git fetch --no-tags --depth=1 origin 5fe959dda556d6edeb27e6e0d01104f40c71d205
           python - <<'PY'
           import hashlib,json,pathlib,subprocess,os,shutil
           P=pathlib.Path
@@ -28,16 +28,16 @@ jobs:
           prefix=P("qa/source-fixtures/a151-common-world-vegetation")
           flow=".github/workflows/native-a151-common-world-vegetation-policy.yml"
           manifest=prefix/"INTEGRATION-MANIFEST.json"
-          assert hashlib.sha256(manifest.read_bytes()).hexdigest()=="1c0267c6a8a928f04a51c4cd9bc0902e8e27a6777d46a9c7fd29c61fa102556d"
+          assert hashlib.sha256(manifest.read_bytes()).hexdigest()=="ea1397026e7e9f29919126c332990efd98b97c3cfdaa0de582b28627f414827b"
           expected=json.loads(manifest.read_text())["files"]
           def git(*a):return subprocess.check_output(["git",*a]).decode().strip()
           assert git("rev-parse",base+"^{tree}")=="d1c47d5c4ea54ce5af79ec924ae7aba80aaaaa2e"
-          repair_authorization="ROOT_APPROVED_2026-12-31T09:26:00Z_EXACT_ACTUAL_STAGE_COVERAGE_IDENTITY_REVIEW_6cb30814ff605093d2b6c14fdf6c405e4995ca000232409623b8ac382859e449_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
-          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact actual-stage alpha-coverage QA identity not yet authorized"
-          previous="58f0b797a9c064bc1b90e15b9742523b7e77ee8c"
+          repair_authorization="ROOT_APPROVED_2026-12-31T09:52:00Z_EXACT_STARTUP_AUTHORITY_LIFECYCLE_REVIEW_ed125ab64bdc972c72e07c082b3c8cb873011da097bb54b06e366d5f124ef9cb_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
+          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact actual startup authority lifecycle repair not yet authorized"
+          previous="5fe959dda556d6edeb27e6e0d01104f40c71d205"
           assert [x.split()[1] for x in git("cat-file","-p","HEAD").splitlines() if x.startswith("parent ")]==[previous]
-          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="c7ba6fec8b0a1d18eab93491911d3080b41dff2d773cefeb3cfe2e09cabd3644"
-          assert git("diff","--name-status","--no-renames",previous,"HEAD")=="M\t"+flow
+          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="a2fa456f8c05b1898403a57b51f556ce96a4c01e2611c618f709eaefc99ef96c"
+          assert set(git("diff","--name-status","--no-renames",previous,"HEAD").splitlines())=={"M\t"+flow,*["M\t"+str(prefix/n) for n in ['qa-only-proposal-d57.diff', 'shared_vegetation_policy_route.gd', 'source-patch-receipt-d57.json', 'stage_authority_qa.py', 'INTEGRATION-MANIFEST.json']]}
           delta=dict((x.split("\t",1)[1],x.split("\t",1)[0]) for x in git("diff","--name-status","--no-renames",base,"HEAD").splitlines())
           assert delta=={p:"A" for p in [*[str(prefix/n) for n in expected],str(manifest),flow]},delta
           overlay=P(os.environ["RUNNER_TEMP"])/"a151-vegetation-overlay"
@@ -48,7 +48,7 @@ jobs:
               shutil.copy2(f,overlay/n)
           cfg=json.loads((overlay/"review-config.json").read_text())
           assert cfg["isolated_review_authorized"] and not cfg["production_accepted"]
-          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"actual_stage_alpha_coverage_identity_authorization":repair_authorization}
+          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"actual_startup_authority_lifecycle_authorization":repair_authorization}
           (P(os.environ["RUNNER_TEMP"])/"a151-runtime-review"/"vegetation-overlay-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
           print("A151_COMMON_WORLD_EXACT_QA_OVERLAY_PASS")
           PY

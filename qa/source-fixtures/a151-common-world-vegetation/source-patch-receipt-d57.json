@@ -3,15 +3,15 @@
   "qa_only": true,
   "native_validation": false,
   "modified_production": false,
-  "scope": "five previous diff sections byte-identical; sixth rebased on exact d57 method, retained original A151 callback and all other source",
+  "scope": "Exact seven-path ephemeral QA overlay; four original untouched overlay paths and strict A151 source remain; explicit A109 authority arm at real decorated historical-source readiness, no production changes; post-arm failures fail closed.",
   "pins": {
     "climate_director.gd": {
       "original": "00a26d811a8b63812a2c1c77fc99ee93227d2cc1",
-      "candidate": "753eaf52953674f0ab0c798b44c9ae39d893c34d"
+      "candidate": "4e41c62a7ef80dee4a2ac16e2fb6d202db0866e4"
     },
     "climate_director_a121r2_photo_candidate.gd": {
       "original": "c1c122898f694535d1dfebfa1cae942cf37d30a5",
-      "candidate": "63748e9404e67767992bbd274bbb0c27c7abfd52"
+      "candidate": "acb8cd41673d6f5378d8f17e5f41c3337a15532a"
     },
     "estate_a55_lighting_visual.gd": {
       "original": "acb366332e4d343cb75aa14f33a7921c5abbe3e7",
@@ -28,8 +28,12 @@
     "estate_integrated_a124_farm_life_review.gd": {
       "original": "6c0a40240f091af7476b4600410559d50d9cf652",
       "candidate": "674b47c5f3330973b932dfa079a2e76fa8124a99"
+    },
+    "estate_solar_a109_successor_proposal.gd": {
+      "original": "f75c074289b60d1ee9ef58dfcd4d4f7b6e5fc837",
+      "candidate": "17cc6a5016924bd34662f40b7e12b08613d9bafd"
     }
   },
   "tree": "d1c47d5c4ea54ce5af79ec924ae7aba80aaaaa2e",
-  "all_six_path_pins_independently_fetched": true
+  "all_seven_path_pins_independently_fetched": true
 }

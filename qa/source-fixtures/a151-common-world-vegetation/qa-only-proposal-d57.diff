@@ -1,15 +1,39 @@
 --- a/native/climate_director.gd
 +++ b/native/climate_director.gd
-@@ -67,6 +67,8 @@
+@@ -67,6 +67,32 @@
  	sky_shader.set_shader_parameter("twilight",twilight)
  	sky_shader.set_shader_parameter("rain_amount",rain_amount)
  
-+func world_light_qa_enabled()->bool:
++# QA request is not authority readiness: base WorldClimate and the A98 adapter
++# intentionally run legacy boot samples before A109 installs Solar109.decorate.
++var world_light_arm_count_qa:int=0
++var world_light_source_qa:WorldClimate
++var world_light_transform_qa:Callable
++func world_light_qa_requested()->bool:
 +	return "--world-light-authority-qa" in OS.get_cmdline_user_args() and DisplayServer.get_name()!="headless" and RenderingServer.get_current_rendering_method()=="gl_compatibility"
++func world_light_qa_enabled()->bool:
++	return world_light_arm_count_qa==1
++func world_light_qa_context_valid(w:Object,source:WorldClimate)->bool:
++	if not candidate or not is_instance_valid(w) or not is_instance_valid(source):return false
++	if w!=get_parent() or w.get("climate_director")!=self or w.get("climate")!=source or w.get("simulation_climate")!=source or climate!=source:return false
++	var rig:Object=w.get("lights_a55")
++	if not is_instance_valid(rig) or rig.get("clock")!=source:return false
++	var adapter_script:Script=source.get_script()
++	if not is_instance_valid(adapter_script) or adapter_script.resource_path!="res://sim_world_climate_adapter_s1.gd" or not bool(source.get("source_ready")):return false
++	var transform:Variant=source.get("visual_sample_transform")
++	return typeof(transform)==TYPE_CALLABLE and transform.is_valid()
++func arm_world_light_qa(w:Object,source:WorldClimate)->bool:
++	if not world_light_qa_requested() or world_light_arm_count_qa!=0 or not world_light_qa_context_valid(w,source):return false
++	world_light_source_qa=source
++	world_light_transform_qa=source.get("visual_sample_transform")
++	world_light_arm_count_qa=1
++	return true
++func world_light_qa_source_valid()->bool:
++	return world_light_qa_enabled() and world_light_qa_context_valid(get_parent(),world_light_source_qa) and world_light_source_qa.get("visual_sample_transform")==world_light_transform_qa
  func apply_sample()->void:
  	if not candidate:return
  	last_sample=climate.sample()
-@@ -74,8 +76,12 @@
+@@ -74,8 +100,12 @@
  	var rain_amount:float=last_sample["rain"]
  	apply_solar_sky_sample(last_sample)
  	environment.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
@@ -26,7 +50,7 @@
  	environment.fog_light_color=Color("#24394d").lerp(Color("#c1d0d0"),daylight)
 --- a/native/climate_director_a121r2_photo_candidate.gd
 +++ b/native/climate_director_a121r2_photo_candidate.gd
-@@ -7,3 +7,25 @@
+@@ -7,3 +7,30 @@
   if not celestial_binding110:
    celestial_binding110=Photo121.new();celestial_binding110.setup(sun,sky_shader);celestial_binding110.photo_enabled=true
   celestial_binding110.apply(s,true)
@@ -37,6 +61,11 @@
 +var world_light_sample_id_qa:int=0
 +var world_light_failures_qa:int=0
 +func apply_sample()->void:
++ if world_light_qa_enabled() and not world_light_qa_source_valid():
++  var invalid_world=get_parent()
++  current_snapshot_qa=null
++  if is_instance_valid(invalid_world) and invalid_world.has_meta(WorldLightQA.META):invalid_world.remove_meta(WorldLightQA.META)
++  world_light_failures_qa+=1;push_error("WORLD_LIGHT_QA_SOURCE_CONTEXT_FAILED");return
 + super.apply_sample()
 + if not world_light_qa_enabled() or not candidate:return
 + var w=get_parent()
@@ -159,3 +188,23 @@
 + if snapshot!=null and is_instance_valid(lights_a55):
 +  set_meta("world_light_local_receipt_qa",{"sample_id":snapshot.receipt().sample_id,"fixture_applied_id":lights_a55.world_light_last_id_qa,"camera_refreshes":lights_a55.world_light_camera_refreshes_qa,"metrics":lights_a55.metrics()})
  
+--- a/native/estate_solar_a109_successor_proposal.gd
++++ b/native/estate_solar_a109_successor_proposal.gd
+@@ -13,6 +13,15 @@
+  if not simulation_fault.is_empty():return
+  # Same historical adapter and clock object. Decorates its visual sample only.
+  simulation_climate.visual_sample_transform=func(s:Dictionary)->Dictionary:return Solar109.decorate(s)
+- var s:Dictionary=simulation_climate.sample()
+- climate_director.apply_sample();apply_a55_sample(s)
++ if climate_director.world_light_qa_requested():
++  # Only this actual A109 seam may arm the QA authority: historical source,
++  # clock handoff and decorator are now installed. Never infer readiness
++  # from missing/present sample keys and never fall back after arming.
++  if not climate_director.arm_world_light_qa(self,simulation_climate):
++   push_error("WORLD_LIGHT_QA_ARM_FAILED");return
++  # The director commits the single real sample and applies A55 from it.
++  climate_director.apply_sample()
++ else:
++  var s:Dictionary=simulation_climate.sample()
++  climate_director.apply_sample();apply_a55_sample(s)
+  assert(simulation_climate==climate and lights_a55.clock==climate and climate_director.climate==climate)
