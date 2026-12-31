@@ -1,0 +1,14 @@
+{
+  "qa_hall_s37.gd": {
+    "bytes": 22232,
+    "sha256": "f21b2c3f9adc8b76beb0f0fdb01b59806428e1f803dc7586f12cd93ff9e1fcc9"
+  },
+  "qa_hall_s37.tscn": {
+    "bytes": 167,
+    "sha256": "930ad182a08e5986512fc79fd7b573d8de48dbfa5b70439defed000950af743d"
+  },
+  "qa_parse_guard_s37.gd": {
+    "bytes": 309,
+    "sha256": "2908a253aa061409e08ed4a9788932ed01c8560e35dc355b436ef3f66e005b2e"
+  }
+}
