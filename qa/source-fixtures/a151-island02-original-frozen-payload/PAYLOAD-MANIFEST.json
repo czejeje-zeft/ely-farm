@@ -1,0 +1,213 @@
+{
+  "schema": "ely_island02_original_frozen_payload_delivery_v1",
+  "scope": "Immutable source-only QA data carrier; no game, visual, physical far or production acceptance",
+  "repository": "czejeje-zeft/ely-farm",
+  "base_commit": "12e0a65561329460e7066421162304e411e90c99",
+  "branch": "syn-a151-island02-original-frozen-payload",
+  "repository_path": "qa/source-fixtures/a151-island02-original-frozen-payload",
+  "original_archive": "ELY-Island02-Recovered-Lossless-Source-Candidate-HELD.zip",
+  "original_archive_sha256": "f83f04292b78efa26415b80c633a9119c04bccee1b85cb91dadd075f58e2a760",
+  "frozen_payload_manifest_sha256": "563ecf46d73fad1512ca7c6ff6c21c5e513f3706d7fdce6eb432b0050d30d3dd",
+  "source": "CC0 Poly Haven Island Tree 02 https://polyhaven.com/a/island_tree_02",
+  "files": {
+    "reflectance-0.png": {
+      "bytes": 458082,
+      "sha256": "8e780e5ba7dece5cb8c01048816cbccd2bd33c2e83ff7e8bd63e998ea1e77316",
+      "git_blob": "7f7d9157ba453d5e86d15582b195d0467df7802a"
+    },
+    "explicit-rg-0-lossless.res": {
+      "bytes": 2796572,
+      "sha256": "33a8b148ad6a71c74db4cabb4e782900f4e5261e83b4be2ab5ff58dc6cd7cfc9",
+      "git_blob": "742250d3c08634c97e76af3d7f88638d7d789623"
+    },
+    "explicit-rough-0-lossless.res": {
+      "bytes": 1398468,
+      "sha256": "11b41a7cc4bcb8fe28bfc98cff1d1a9bfedecadc5ff0cff55bf68454c5821f2e",
+      "git_blob": "45fe87f3ac99a04d298b400b62c635053d0715e1"
+    },
+    "explicit-weights-0-lossless.res": {
+      "bytes": 2796572,
+      "sha256": "46efd037873175743dfebdd0c32c60a95633cbb6ccb5b943276270202d789ab8",
+      "git_blob": "8e85530c57b2d778643037d7433f46595c4031fa"
+    },
+    "reflectance-1.png": {
+      "bytes": 465708,
+      "sha256": "7da690dbb788d7891670f427a0cf2455c3f2d805113b410cadbbcd16099d79d7",
+      "git_blob": "9a2b6e31a75f1a9225cf0d924a1deba98b53b39e"
+    },
+    "explicit-rg-1-lossless.res": {
+      "bytes": 2796572,
+      "sha256": "555a0c6c1019b8fb0ca787150bd2636a6d02b8525ffc093910a295db2532b0b2",
+      "git_blob": "88320b3e98e7747f51b989961487e51ab025dc56"
+    },
+    "explicit-rough-1-lossless.res": {
+      "bytes": 1398468,
+      "sha256": "11c8cc53bed12cce5a34734d4e2f06f0cced2cc45df0f1f36d8e1f387fe2a740",
+      "git_blob": "7efb0285ddff23f321b0db77737a45e4f8ebe7c1"
+    },
+    "explicit-weights-1-lossless.res": {
+      "bytes": 2796572,
+      "sha256": "11e6dd0293ac5f4f13e069009f909736804842e3209f108fabc69a5202bc2868",
+      "git_blob": "3f77e0158a1bc7980df465f2840395429019630e"
+    },
+    "reflectance-2.png": {
+      "bytes": 454733,
+      "sha256": "cfe730f90d929623fddbc677f8c953cbdf2f7c2ef43d4905dc32e4076c29e79d",
+      "git_blob": "575dcf72aed5b9b73ed4b73bbf50a480be8dcf61"
+    },
+    "explicit-rg-2-lossless.res": {
+      "bytes": 2796572,
+      "sha256": "2c175c10411be177dd7e265efcacb452e84a732c74771397d1b2189ef5057128",
+      "git_blob": "3e538468ab65971e6cc9686e9fcbba00f5090cb0"
+    },
+    "explicit-rough-2-lossless.res": {
+      "bytes": 1398468,
+      "sha256": "416daefa22bff71d39ef7ffe6ff62903d777ee7d70b23a8e264f13a0954756e6",
+      "git_blob": "ab5b0c6e918be28328e9d79e88dda557be4cf0c6"
+    },
+    "explicit-weights-2-lossless.res": {
+      "bytes": 2796572,
+      "sha256": "4a902e12fcd433f372de81e5cacd2d76652a176a16e602485bf3f6773055d040",
+      "git_blob": "0a7b13183cdf3fafbf10756bdaf3faf4af2fec4a"
+    },
+    "reflectance-3.png": {
+      "bytes": 467470,
+      "sha256": "954adbc5e8744403c9d9a75fee34c036922699482f0056c46b30ab44e0625f5c",
+      "git_blob": "74726b5445ad1108a6c75c2f83482e77e8064a70"
+    },
+    "explicit-rg-3-lossless.res": {
+      "bytes": 2796572,
+      "sha256": "e5e7f98daa2f070476786405ad55864cd426c4f5f6d29fb2343d3ce14ef11fa7",
+      "git_blob": "2b74f0ccb2046078cc4958a47647f152d0b1fa82"
+    },
+    "explicit-rough-3-lossless.res": {
+      "bytes": 1398468,
+      "sha256": "568aee5562976bf4436d9f3889e2130cb6cb29bbf85c537d305883401312df3f",
+      "git_blob": "30d843fa02d983accf94cbc583fdd3672de41c66"
+    },
+    "explicit-weights-3-lossless.res": {
+      "bytes": 2796572,
+      "sha256": "c53c91491d8b2603abfb4f8456c078363e767141efe5e0c47f39db7dd5143da7",
+      "git_blob": "9f5cca6fbeceb139873e2a1f85e12e524d040e3e"
+    }
+  },
+  "native_reconstructed_raw_mips": [
+    {
+      "view": 0,
+      "kind": "rg",
+      "raw_bytes": 2796202,
+      "raw_sha256": "186b7a7ebcaf1eb84d3d008c111c3e48e226566a9adcaf45d48f42a83c3de179",
+      "serialized_sha256": "33a8b148ad6a71c74db4cabb4e782900f4e5261e83b4be2ab5ff58dc6cd7cfc9",
+      "format": 3,
+      "mips": 10
+    },
+    {
+      "view": 0,
+      "kind": "rough",
+      "raw_bytes": 1398101,
+      "raw_sha256": "60fc952419fd10377f51b3b82a619700ba11568671cebb9dece5927a22bd9408",
+      "serialized_sha256": "11b41a7cc4bcb8fe28bfc98cff1d1a9bfedecadc5ff0cff55bf68454c5821f2e",
+      "format": 2,
+      "mips": 10
+    },
+    {
+      "view": 0,
+      "kind": "weights",
+      "raw_bytes": 2796202,
+      "raw_sha256": "e27ce9950b7410a79e8b097768a3043819afb8d5d26227b20f71750f7f2ab76c",
+      "serialized_sha256": "46efd037873175743dfebdd0c32c60a95633cbb6ccb5b943276270202d789ab8",
+      "format": 3,
+      "mips": 10
+    },
+    {
+      "view": 1,
+      "kind": "rg",
+      "raw_bytes": 2796202,
+      "raw_sha256": "c995def55c37fd5ec77e034bba8e978ba5644c4b3008173b439900e8bb259545",
+      "serialized_sha256": "555a0c6c1019b8fb0ca787150bd2636a6d02b8525ffc093910a295db2532b0b2",
+      "format": 3,
+      "mips": 10
+    },
+    {
+      "view": 1,
+      "kind": "rough",
+      "raw_bytes": 1398101,
+      "raw_sha256": "e7b8a00638cbd2c49baf96971d493627370a28e71667562624bcfafdcbc12b87",
+      "serialized_sha256": "11c8cc53bed12cce5a34734d4e2f06f0cced2cc45df0f1f36d8e1f387fe2a740",
+      "format": 2,
+      "mips": 10
+    },
+    {
+      "view": 1,
+      "kind": "weights",
+      "raw_bytes": 2796202,
+      "raw_sha256": "b6feab2d8abf9aed189cdb0abf5c29a36e20d80730b5cba691e92e5538a581cb",
+      "serialized_sha256": "11e6dd0293ac5f4f13e069009f909736804842e3209f108fabc69a5202bc2868",
+      "format": 3,
+      "mips": 10
+    },
+    {
+      "view": 2,
+      "kind": "rg",
+      "raw_bytes": 2796202,
+      "raw_sha256": "ac6239d28ee54b1c338374effa7cf21fe6a5fd2db47c2f9a1c42242d74ead8c8",
+      "serialized_sha256": "2c175c10411be177dd7e265efcacb452e84a732c74771397d1b2189ef5057128",
+      "format": 3,
+      "mips": 10
+    },
+    {
+      "view": 2,
+      "kind": "rough",
+      "raw_bytes": 1398101,
+      "raw_sha256": "8db464c6a6cf7f0e552cb632e5813ba58e3c21cabf7151024737040f623bcda7",
+      "serialized_sha256": "416daefa22bff71d39ef7ffe6ff62903d777ee7d70b23a8e264f13a0954756e6",
+      "format": 2,
+      "mips": 10
+    },
+    {
+      "view": 2,
+      "kind": "weights",
+      "raw_bytes": 2796202,
+      "raw_sha256": "da60572fd400d703cd36de67052e41d652fda7438cf61a314cd05cfd021c2afd",
+      "serialized_sha256": "4a902e12fcd433f372de81e5cacd2d76652a176a16e602485bf3f6773055d040",
+      "format": 3,
+      "mips": 10
+    },
+    {
+      "view": 3,
+      "kind": "rg",
+      "raw_bytes": 2796202,
+      "raw_sha256": "afbef7e03ff6a51cddc7ec8db1ee3549fc639a35e9f965bf6e16ae45658a15b5",
+      "serialized_sha256": "e5e7f98daa2f070476786405ad55864cd426c4f5f6d29fb2343d3ce14ef11fa7",
+      "format": 3,
+      "mips": 10
+    },
+    {
+      "view": 3,
+      "kind": "rough",
+      "raw_bytes": 1398101,
+      "raw_sha256": "9816d63b1dcf5382dd899592bd6d1b0270a7f2d8015c98ebcdf707ec17dc4b66",
+      "serialized_sha256": "568aee5562976bf4436d9f3889e2130cb6cb29bbf85c537d305883401312df3f",
+      "format": 2,
+      "mips": 10
+    },
+    {
+      "view": 3,
+      "kind": "weights",
+      "raw_bytes": 2796202,
+      "raw_sha256": "31e46437f3bc16b1ae22f29fcf864b7deae285803aadc6a2ab3ea07e02efa10e",
+      "serialized_sha256": "c53c91491d8b2603abfb4f8456c078363e767141efe5e0c47f39db7dd5143da7",
+      "format": 3,
+      "mips": 10
+    }
+  ],
+  "native_alpha_receipt_sha256": "f29a0f0306b0be5dd11bb4eb2c5d38d34dba448a433ed716bf20ac35bdb1e510",
+  "native_alpha_views": 4,
+  "native_alpha_formats": [
+    "s3tc",
+    "etc2"
+  ],
+  "native_alpha_mips": 11,
+  "native_physical_normal_oracle_verified": false,
+  "production_accepted": false
+}
