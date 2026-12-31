@@ -1,0 +1,164 @@
+# SEALED one source-only unapproved export authorized by exact root review; no gameplay or production.
+name: Island02 unapproved runner physical source payload export (QA only)
+on:
+  push:
+    branches: [syn-a151-island02-source-payload-export-review]
+permissions:
+  contents: read
+jobs:
+  source_export_only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /.github/workflows/
+            /qa/source-fixtures/a151-common-world-vegetation/
+            /qa/source-fixtures/a151-island02-source-export/
+            /assets/source-tree-a26/
+          sparse-checkout-cone-mode: false
+      - name: Exact source-only scope and immutable generator sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = syn-a151-island02-source-payload-export-review
+          parent=936b76c487cb2ae22919e11ee16c2592c4c3ce3e
+          mkdir -p "$RUNNER_TEMP/island02-source-export"
+          git fetch --no-tags --depth=1 origin "$parent"
+          python - "$RUNNER_TEMP/island02-source-export/export-scope-receipt.json" <<'PY'
+          import hashlib,json,pathlib,subprocess,sys
+          P=pathlib.Path
+          parent="936b76c487cb2ae22919e11ee16c2592c4c3ce3e"
+          approval="ROOT_APPROVED_2026-12-31T07:24:54Z_SOURCE_EXPORT_ONLY_REVIEW_c668f7c5324e2df1144a9a66b672bfc71448529a31577aa1d4e0c06af041c0e6_ONE_NO_GAME_NO_PAYLOAD_ACCEPTANCE"
+          assert approval!="HELD_REQUIRES_ROOT_REVIEW","Explicit source export authorization required"
+          qa=P("qa/source-fixtures/a151-common-world-vegetation");ex=P("qa/source-fixtures/a151-island02-source-export")
+          flow=".github/workflows/native-a151-island02-source-payload-export.yml"
+          manifest=ex/"SOURCE-EXPORT-MANIFEST.json"
+          assert hashlib.sha256(manifest.read_bytes()).hexdigest()=="d65abd5a6bab2da601b076777275f8858c6a05bc016bc4d2e6dba4f46461351e"
+          m=json.loads(manifest.read_text());assert not m["gameplay_authorized"] and not m["source_export_authorized"]
+          def git(*x):return subprocess.check_output(["git",*x]).decode().strip()
+          assert git("rev-parse",parent+"^{tree}")=="1e35ee67da74545e326fe4ac72d3f89f04eb7c7b"
+          assert [x.split()[1] for x in git("cat-file","-p","HEAD").splitlines() if x.startswith("parent ")]==[parent]
+          expected={str(ex/n):"A" for n in m["files"]};expected[str(manifest)]="A";expected[flow]="A"
+          assert dict((x.split("\t",1)[1],x.split("\t",1)[0]) for x in git("diff","--name-status","--no-renames",parent,"HEAD").splitlines())==expected
+          for n,x in m["files"].items():
+              f=ex/n;b=f.read_bytes()
+              assert len(b)==x["bytes"] and hashlib.sha256(b).hexdigest()==x["sha256"] and git("rev-parse","HEAD:"+str(f))==x["git_blob"]
+          old=qa/"INTEGRATION-MANIFEST.json";assert hashlib.sha256(old.read_bytes()).hexdigest()=="1c0267c6a8a928f04a51c4cd9bc0902e8e27a6777d46a9c7fd29c61fa102556d"
+          pins=json.loads(old.read_text())["files"];assert len(pins)==40
+          for n,x in pins.items():
+              f=qa/n;b=f.read_bytes()
+              assert len(b)==x["bytes"] and hashlib.sha256(b).hexdigest()==x["sha256"] and git("rev-parse",parent+":"+str(f))==git("rev-parse","HEAD:"+str(f))==x["git_blob"]
+          proof={"head":git("rev-parse","HEAD"),"parent":parent,"only_additive_source_export_paths":expected,"old_source_40_exact":True,"source_export_approval":approval,"gameplay_authorized":False,"production_accepted":False}
+          P(sys.argv[1]).write_text(json.dumps(proof,indent=2)+"\n")
+          print("EXACT_SOURCE_EXPORT_ONLY_SCOPE_PASS")
+          PY
+      - name: Official exact Godot resource serialization tool only
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot"
+          cd "$RUNNER_TEMP/godot"
+          release=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
+          curl -fL --retry 2 --max-time 180 "$release/Godot_v4.8-stable_linux.x86_64.zip" -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+      - name: Prior observed runner platform and exact tracked source inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          qa="$PWD/qa/source-fixtures/a151-common-world-vegetation"; out="$RUNNER_TEMP/island02-source-export"; gen="$RUNNER_TEMP/island02-generated"; early="$RUNNER_TEMP/island02-early-source"
+          # Exact missing library prerequisite. Signed runner distro packages only.
+          sudo apt-get -q update 2>&1 | tee "$out/egl-apt-update.log"
+          sudo apt-get install -y --no-install-recommends --no-upgrade libegl1=1.7.0-3 libgles2=1.7.0-3 libegl-mesa0=26.2.4-1ubuntu1~26.04.1 libgl1-mesa-dri=26.2.4-1ubuntu1~26.04.1 2>&1 | tee "$out/egl-apt-install.log"
+          dpkg-query -W libegl1 libgles2 libegl-mesa0 libgl1-mesa-dri | tee "$out/egl-package-versions.txt"
+          mkdir -p "$RUNNER_TEMP/family-godot-bin"
+          ln -s "$RUNNER_TEMP/godot/Godot_v4.8-stable_linux.x86_64" "$RUNNER_TEMP/family-godot-bin/godot"
+          # Isolate exact Python package versions to this one generator step;
+          # do not modify the canonical stage's pre-existing Python environment.
+          python -m pip install --target "$RUNNER_TEMP/island02-generator-python" numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+          export PYTHONPATH="$RUNNER_TEMP/island02-generator-python"
+          export PATH="$RUNNER_TEMP/family-godot-bin:$PATH"
+          export PYTHONHASHSEED=0 LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe
+          python - "$out/egl-software-driver.json" <<'PY2'
+          import ctypes as C,json,sys,platform
+          import numpy,scipy,PIL
+          E=C.CDLL("libEGL.so.1");G=C.CDLL("libGLESv2.so.2")
+          P=C.c_void_p;I=C.c_int;U=C.c_uint
+          def fn(lib,n,r,a):
+              f=getattr(lib,n);f.restype=r;f.argtypes=a;return f
+          egl=lambda n,r,a:fn(E,n,r,a)
+          gl=lambda n,r,a:fn(G,n,r,a)
+          display=egl("eglGetPlatformDisplay",P,[U,P,P])(0x31DD,None,None);assert display
+          a,b=I(),I();assert egl("eglInitialize",U,[P,C.POINTER(I),C.POINTER(I)])(display,C.byref(a),C.byref(b))
+          assert egl("eglBindAPI",U,[U])(0x30A0)
+          attrs=(I*15)(0x3033,1,0x3040,0x40,0x3024,8,0x3023,8,0x3022,8,0x3021,8,0x3025,24,0x3038)
+          conf=P();num=I();assert egl("eglChooseConfig",U,[P,P,C.POINTER(P),I,C.POINTER(I)])(display,attrs,C.byref(conf),1,C.byref(num)) and num.value
+          surf=egl("eglCreatePbufferSurface",P,[P,P,P])(display,conf,(I*5)(0x3057,16,0x3056,16,0x3038))
+          ctx=egl("eglCreateContext",P,[P,P,P])(display,conf,None,(I*3)(0x3098,3,0x3038))
+          assert surf and ctx and egl("eglMakeCurrent",U,[P,P,P,P])(display,surf,surf,ctx)
+          gs=gl("glGetString",C.c_char_p,[U]);eq=egl("eglQueryString",C.c_char_p,[P,I])
+          renderer=gs(0x1F01).decode();version=gs(0x1F02).decode()
+          proof={"python":platform.python_version(),"numpy":numpy.__version__,"scipy":scipy.__version__,"pillow":PIL.__version__,"renderer":renderer,"gl_version":version,"egl_vendor":eq(display,0x3053).decode(),"egl_version":eq(display,0x3054).decode(),"original_renderer":"llvmpipe (LLVM 19.1.7, 256 bits)","original_python":"3.12.16","old_frozen_gameplay_gate_unchanged":True,"source_export_unapproved":True}
+          open(sys.argv[1],"w").write(json.dumps(proof,indent=2)+"\n");print(json.dumps(proof))
+          assert renderer=="llvmpipe (LLVM 22.1.2, 256 bits)" and version=="OpenGL ES 3.2 Mesa 26.2.4-1ubuntu1~26.04.1" and platform.python_version()=="3.14.4","Prior observed runner source platform differs; HOLD"
+          assert numpy.__version__=="2.3.5" and scipy.__version__=="1.17.0" and PIL.__version__=="13.0.0"
+          PY2
+          python - "$qa/family-source-manifest.json" "$early/assets/generated/tree-a26" "$out/early-exact-tracked-source.json" <<'PY2'
+          import json,struct,hashlib,pathlib,sys,subprocess,shutil
+          P=pathlib.Path;manifest=json.load(open(sys.argv[1]));dst=P(sys.argv[2]);src=P("assets/source-tree-a26")
+          model="island_tree_02-eco.glb";b=(src/model).read_bytes()
+          assert hashlib.sha256(b).hexdigest()==manifest["source_pins"][model]["sha256"]
+          doc=json.loads(b[20:20+struct.unpack_from("<I",b,12)[0]])
+          names=[model]+[x["uri"] for x in doc["images"]]+[f"island_tree_02-card-{i}.png" for i in range(4)]
+          assert len(names)==len(set(names))==14
+          dst.mkdir(parents=True)
+          proof={}
+          for n in names:
+              assert P(n).name==n
+              pin=manifest["source_pins"][n];f=src/n;raw=f.read_bytes()
+              assert len(raw)==pin["bytes"] and hashlib.sha256(raw).hexdigest()==pin["sha256"] and hashlib.sha1(("blob %d\0"%len(raw)).encode()+raw).hexdigest()==pin["git_blob_sha"]
+              assert subprocess.check_output(["git","rev-parse","HEAD:"+str(f)]).decode().strip()==pin["git_blob_sha"]
+              shutil.copy2(f,dst/n);assert hashlib.sha256((dst/n).read_bytes()).hexdigest()==pin["sha256"]
+              proof[n]=pin
+          P(sys.argv[3]).write_text(json.dumps(proof,indent=2)+"\n")
+          print("EARLY_EXACT_TRACKED_SOURCE_ALL14_PASS")
+          PY2
+      - name: Generate actual source-only runner payload, never stage a game
+        shell: bash
+        run: |
+          set -euo pipefail
+          qa="$PWD/qa/source-fixtures/a151-common-world-vegetation"; ex="$PWD/qa/source-fixtures/a151-island02-source-export"; out="$RUNNER_TEMP/island02-source-export"; gen="$RUNNER_TEMP/island02-generated"; early="$RUNNER_TEMP/island02-early-source"; source="$early/assets/generated/tree-a26"
+          export PYTHONPATH="$RUNNER_TEMP/island02-generator-python"
+          export PATH="$RUNNER_TEMP/family-godot-bin:$PATH"
+          export PYTHONHASHSEED=0 LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe
+          code=0
+          # Same exact source generator and native mip/alpha commands. Deliberately
+          # no old-frozen equality authorization for this unapproved evidence export.
+          timeout 600 bash -euo pipefail -s -- "$qa" "$gen" "$source" <<'GEN' 2>&1 | tee "$out/source-generation.log" || code=$?
+          qa="$1"; gen="$2"; source="$3"
+          test ! -e "$gen"
+          timeout 180 python "$qa/family_card_bake.py" --family island_tree_02 --source-dir "$source" --out "$gen" --mode bake
+          timeout 120 python "$qa/family_make_explicit_mips.py" --family island_tree_02 --source-dir "$source" --out "$gen"
+          cp "$qa/save_lossless_native.gd" "$qa/check-alpha-allmips.gd" "$gen/import-pilot/"
+          cp "$qa/tune-pilot-import.py" "$gen/"
+          cd "$gen/import-pilot"
+          timeout 120 godot --headless --script save_lossless_native.gd
+          timeout 120 godot --headless --editor --import
+          python ../tune-pilot-import.py
+          timeout 120 godot --headless --editor --import
+          timeout 120 godot --headless --script check-alpha-allmips.gd
+          GEN
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/source-generation.log"; then code=1; fi
+          printf 'exit=%s\n' "$code" > "$out/source-generation.EXIT.txt"
+          python "$ex/collect_source_export.py" --generated "$gen" --out "$out" --frozen "$qa/island02-payload-manifest.json" --previous "$ex/prior-runner-observed-28.json" --code "$code"
+          test "$code" = 0
+      - name: Upload unapproved source export and all partial logs (always)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-Island02-Unapproved-Runner-Source-Export
+          path: ${{ runner.temp }}/island02-source-export
+          if-no-files-found: error

@@ -1,0 +1,26 @@
+{
+  "schema": "island02_source_export_qa_manifest_v1",
+  "scope": "HELD isolated source-only unapproved runner data export; no gameplay or production",
+  "parent": "936b76c487cb2ae22919e11ee16c2592c4c3ce3e",
+  "parent_tree": "1e35ee67da74545e326fe4ac72d3f89f04eb7c7b",
+  "original_base": "d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79",
+  "prior_failed_run": 52921515736,
+  "prior_failed_artifact": 18312301100,
+  "prior_failed_artifact_sha256": "c4294777fb5677c2c531ac9c6972b6230e85b29dcc15e88e02837c7cdb5758d2",
+  "sealed_diagnostic_source_manifest_sha256": "1c0267c6a8a928f04a51c4cd9bc0902e8e27a6777d46a9c7fd29c61fa102556d",
+  "frozen_payload_manifest_sha256": "563ecf46d73fad1512ca7c6ff6c21c5e513f3706d7fdce6eb432b0050d30d3dd",
+  "source_export_authorized": false,
+  "gameplay_authorized": false,
+  "files": {
+    "collect_source_export.py": {
+      "sha256": "75c6ddec8bca9d75c469c787f4828e7220b2dfbccb16f4935d11772db26066fa",
+      "bytes": 7938,
+      "git_blob": "32304b3776a4ac419511e2516b72213dca6af10c"
+    },
+    "prior-runner-observed-28.json": {
+      "sha256": "ce843d8f8032c6d1030a2ee8758cf081c9e365a3ca42b530ec6d7e663b620ff6",
+      "bytes": 9841,
+      "git_blob": "5926928107cc62b39fe490a9efd410bb16cd5cfe"
+    }
+  }
+}
