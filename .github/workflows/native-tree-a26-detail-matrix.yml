@@ -1,0 +1,82 @@
+name: Tree A26 original geometry versus alpha-exact edge matrix
+on:
+  push:
+    branches: [syn-tree-a26-detail-matrix]
+permissions:
+  contents: read
+jobs:
+  source-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact R5 scope and dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = syn-tree-a26-detail-matrix
+          base=c8a337723071b8b77489f0a4b2fb73da75fdf7f5
+          git fetch --no-tags --depth=1 origin "$base"
+          test "$(git rev-parse HEAD:.github/workflows/native-playable-a122.yml)" = ded692dcb6fb1545346a02706b7d6476a8ddf9c3
+          test "$(git rev-parse HEAD:.github/workflows/native-playable-a136.yml)" = af8c53dfc95fd336676a1a18d0575977cc9a2447
+          test "$(git rev-parse HEAD:.github/workflows/native-terrain-a139-phase2-diagnostic.yml)" = 384c22757e48a163af1df9cef9cb0803824a8bb4
+          test "$(git rev-parse HEAD:native/tree_a26.gd)" = 5acd65b8ff6da21c4da9643bacfde1e4fe2801ce
+          python - "$base" <<'PY'
+          import subprocess,sys
+          changed=subprocess.check_output(["git","diff","--name-status",sys.argv[1],"HEAD"],text=True).splitlines()
+          assert "A\t.github/workflows/native-tree-a26-detail-matrix.yml" in changed
+          assert all(x=="A\t.github/workflows/native-tree-a26-detail-matrix.yml" or x.startswith("A\tqa/source-fixtures/tree-a26-detail-matrix/") for x in changed),changed
+          assert len(changed)==5,changed
+          print("TREE_EDGE128_QA_ONLY",len(changed))
+          PY
+          pip install numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+          sudo apt-get update -qq
+          sudo apt-get install -y xvfb libgl1-mesa-dri mesa-utils
+          mkdir -p "$RUNNER_TEMP/godot"
+          cd "$RUNNER_TEMP/godot"
+          curl -fL --retry 2 https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+      - name: Source identities and native compressed mip parity
+        shell: bash
+        run: |
+          set -euo pipefail
+          q="$GITHUB_WORKSPACE/qa/source-fixtures/tree-a26-detail-matrix"
+          stage="$RUNNER_TEMP/tree-source"
+          python "$q/prepare.py" "$stage" "$GITHUB_WORKSPACE/assets/source-tree-a26" copy
+          g=Godot_v4.8-stable_linux.x86_64
+          "$g" --headless --path "$stage/fixture" --editor --import --quit > "$stage/import.log" 2>&1
+          python "$q/prepare.py" "$stage" "$GITHUB_WORKSPACE/assets/source-tree-a26" tune
+          "$g" --headless --path "$stage/fixture" --editor --import --quit > "$stage/import-policy.log" 2>&1
+          "$g" --headless --path "$stage/fixture" --script res://coverage.gd --check-only > "$stage/parse.log" 2>&1
+          "$g" --headless --path "$stage/fixture" --script res://coverage.gd > "$stage/headless.log" 2>&1
+          grep -F 'TREE_SOURCE_HEADLESS_RECEIPT_ONLY' "$stage/headless.log"
+          "$g" --headless --path "$stage/fixture" --script res://mips.gd > "$stage/mips.log" 2>&1
+          "$g" --headless --path "$stage/fixture" --script res://mips.gd -- --candidate > "$stage/mips-dilated.log" 2>&1
+          python "$q/../tree-a26-edge128/verify_mips.py" "$stage"
+      - name: Source-only exact original-dilation x Eco-Detail x 9-16m x dry-wet
+        shell: bash
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/tree-source"
+          g=Godot_v4.8-stable_linux.x86_64
+          export LIBGL_ALWAYS_SOFTWARE=1
+          timeout 360 xvfb-run -a -s '-screen 0 1280x720x24' "$g" --path "$stage/fixture" --rendering-method gl_compatibility --audio-driver Dummy --script res://coverage.gd > "$stage/raster.log" 2>&1
+          grep -F 'TREE_DETAIL_SOURCE_COVERAGE_COMPLETE' "$stage/raster.log"
+          cd "$stage"
+          python score.py > fixture/out/score.json
+          echo 'Source-only 16 exact native raster views plus two restoration witnesses. Manual review required. No actual estate, hardware FPS, Android or release acceptance.' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tree-a26-detail-matrix-proof
+          path: |
+            ${{ runner.temp }}/tree-source/fixture/out/
+            ${{ runner.temp }}/tree-source/*receipt.json
+            ${{ runner.temp }}/tree-source/*.log
+          if-no-files-found: warn
