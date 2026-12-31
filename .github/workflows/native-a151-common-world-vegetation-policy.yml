@@ -1,4 +1,4 @@
-# SEALED: one root-approved isolated representative visual diagnostic; no production/visual/physical acceptance.
+# SEALED: root approved one setup-only retry of exact independently reviewed R2; no production/visual/physical acceptance.
 name: A151 actual common world vegetation policy (QA only)
 on:
   push:
@@ -20,6 +20,7 @@ jobs:
           test "$GITHUB_REF_NAME" = syn-a151-common-world-vegetation-policy-review
           mkdir -p "$RUNNER_TEMP/a151-runtime-review" "$RUNNER_TEMP/a151-vegetation-overlay"
           git fetch --no-tags --depth=1 origin "$base"
+          git fetch --no-tags --depth=1 origin 9c3d3340de6de63b548a8dc5f6c8dcfc63028a1c
           python - <<'PY'
           import hashlib,json,pathlib,subprocess,os,shutil
           P=pathlib.Path
@@ -31,7 +32,12 @@ jobs:
           expected=json.loads(manifest.read_text())["files"]
           def git(*a):return subprocess.check_output(["git",*a]).decode().strip()
           assert git("rev-parse",base+"^{tree}")=="d1c47d5c4ea54ce5af79ec924ae7aba80aaaaa2e"
-          assert [x.split()[1] for x in git("cat-file","-p","HEAD").splitlines() if x.startswith("parent ")]==[base]
+          repair_authorization="ROOT_APPROVED_2026-12-31T07:09:43Z_OWNED_SETUP_ONLY_RETRY_REVIEW_9942402e1fd23a907f7d98ed8d9d9b67f6598b6a31e18af58781671854f05b1d_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
+          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact setup-only retry not yet authorized"
+          previous="9c3d3340de6de63b548a8dc5f6c8dcfc63028a1c"
+          assert [x.split()[1] for x in git("cat-file","-p","HEAD").splitlines() if x.startswith("parent ")]==[previous]
+          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="7276364f89b63baeb580985e61f6e6c78272c511723df28d8c74f42cefa10209"
+          assert git("diff","--name-status","--no-renames",previous,"HEAD")=="M\t"+flow
           delta=dict((x.split("\t",1)[1],x.split("\t",1)[0]) for x in git("diff","--name-status","--no-renames",base,"HEAD").splitlines())
           assert delta=={p:"A" for p in [*[str(prefix/n) for n in expected],str(manifest),flow]},delta
           overlay=P(os.environ["RUNNER_TEMP"])/"a151-vegetation-overlay"
@@ -42,7 +48,7 @@ jobs:
               shutil.copy2(f,overlay/n)
           cfg=json.loads((overlay/"review-config.json").read_text())
           assert cfg["isolated_review_authorized"] and not cfg["production_accepted"]
-          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False}
+          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"setup_only_retry_authorization":repair_authorization}
           (P(os.environ["RUNNER_TEMP"])/"a151-runtime-review"/"vegetation-overlay-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
           print("A151_COMMON_WORLD_EXACT_QA_OVERLAY_PASS")
           PY
@@ -73,6 +79,88 @@ jobs:
           echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
           curl -fL --retry 2 --max-time 120 https://github.com/TokisanGames/Terrain3D/releases/download/v1.1.0-stable/Terrain3D_v1.1.0-stable.zip -o "$RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip"
           echo "51b78bc758f5759cbc8eaaab14e5cf4e8661717e265fdd760f5abf945f15b243  $RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip" | sha256sum -c
+      - name: Early signed distro EGL setup and exact frozen Island02 source gate
+        shell: bash
+        working-directory: ${{ runner.temp }}/a151-vegetation-base
+        run: |
+          set -euo pipefail
+          qa="$RUNNER_TEMP/a151-vegetation-overlay"; out="$RUNNER_TEMP/a151-runtime-review"; gen="$RUNNER_TEMP/island02-generated"; early="$RUNNER_TEMP/island02-early-source"
+          # Exact missing library prerequisite. Signed runner distro packages only.
+          sudo apt-get -q update 2>&1 | tee "$out/egl-apt-update.log"
+          sudo apt-get install -y --no-install-recommends --no-upgrade libegl1 libgles2 libegl-mesa0 libgl1-mesa-dri 2>&1 | tee "$out/egl-apt-install.log"
+          dpkg-query -W libegl1 libgles2 libegl-mesa0 libgl1-mesa-dri | tee "$out/egl-package-versions.txt"
+          mkdir -p "$RUNNER_TEMP/family-godot-bin"
+          ln -s "$RUNNER_TEMP/godot/Godot_v4.8-stable_linux.x86_64" "$RUNNER_TEMP/family-godot-bin/godot"
+          # Isolate exact Python package versions to this one generator step;
+          # do not modify the canonical stage's pre-existing Python environment.
+          python -m pip install --target "$RUNNER_TEMP/island02-generator-python" numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+          export PYTHONPATH="$RUNNER_TEMP/island02-generator-python"
+          export PATH="$RUNNER_TEMP/family-godot-bin:$PATH"
+          export PYTHONHASHSEED=0 LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe
+          python - "$out/egl-software-driver.json" <<'PY2'
+          import ctypes as C,json,sys,platform
+          import numpy,scipy,PIL
+          E=C.CDLL("libEGL.so.1");G=C.CDLL("libGLESv2.so.2")
+          P=C.c_void_p;I=C.c_int;U=C.c_uint
+          def fn(lib,n,r,a):
+              f=getattr(lib,n);f.restype=r;f.argtypes=a;return f
+          egl=lambda n,r,a:fn(E,n,r,a)
+          gl=lambda n,r,a:fn(G,n,r,a)
+          display=egl("eglGetPlatformDisplay",P,[U,P,P])(0x31DD,None,None);assert display
+          a,b=I(),I();assert egl("eglInitialize",U,[P,C.POINTER(I),C.POINTER(I)])(display,C.byref(a),C.byref(b))
+          assert egl("eglBindAPI",U,[U])(0x30A0)
+          attrs=(I*15)(0x3033,1,0x3040,0x40,0x3024,8,0x3023,8,0x3022,8,0x3021,8,0x3025,24,0x3038)
+          conf=P();num=I();assert egl("eglChooseConfig",U,[P,P,C.POINTER(P),I,C.POINTER(I)])(display,attrs,C.byref(conf),1,C.byref(num)) and num.value
+          surf=egl("eglCreatePbufferSurface",P,[P,P,P])(display,conf,(I*5)(0x3057,16,0x3056,16,0x3038))
+          ctx=egl("eglCreateContext",P,[P,P,P])(display,conf,None,(I*3)(0x3098,3,0x3038))
+          assert surf and ctx and egl("eglMakeCurrent",U,[P,P,P,P])(display,surf,surf,ctx)
+          gs=gl("glGetString",C.c_char_p,[U]);eq=egl("eglQueryString",C.c_char_p,[P,I])
+          renderer=gs(0x1F01).decode();version=gs(0x1F02).decode()
+          proof={"python":platform.python_version(),"numpy":numpy.__version__,"scipy":scipy.__version__,"pillow":PIL.__version__,"renderer":renderer,"gl_version":version,"egl_vendor":eq(display,0x3053).decode(),"egl_version":eq(display,0x3054).decode(),"original_renderer":"llvmpipe (LLVM 19.1.7, 256 bits)","original_python":"3.12.16","exact_frozen_payload_still_mandatory":True}
+          open(sys.argv[1],"w").write(json.dumps(proof,indent=2)+"\n");print(json.dumps(proof))
+          assert "llvmpipe" in renderer.lower() and "Mesa" in version,"Not software Mesa source generator"
+          PY2
+          python - "$qa/family-source-manifest.json" "$early/assets/generated/tree-a26" "$out/early-exact-tracked-source.json" <<'PY2'
+          import json,struct,hashlib,pathlib,sys,subprocess,shutil
+          P=pathlib.Path;manifest=json.load(open(sys.argv[1]));dst=P(sys.argv[2]);src=P("assets/source-tree-a26")
+          model="island_tree_02-eco.glb";b=(src/model).read_bytes()
+          assert hashlib.sha256(b).hexdigest()==manifest["source_pins"][model]["sha256"]
+          doc=json.loads(b[20:20+struct.unpack_from("<I",b,12)[0]])
+          names=[model]+[x["uri"] for x in doc["images"]]+[f"island_tree_02-card-{i}.png" for i in range(4)]
+          assert len(names)==len(set(names))==14
+          dst.mkdir(parents=True)
+          proof={}
+          for n in names:
+              assert P(n).name==n
+              pin=manifest["source_pins"][n];f=src/n;raw=f.read_bytes()
+              assert len(raw)==pin["bytes"] and hashlib.sha256(raw).hexdigest()==pin["sha256"] and hashlib.sha1(("blob %d\0"%len(raw)).encode()+raw).hexdigest()==pin["git_blob_sha"]
+              assert subprocess.check_output(["git","rev-parse","HEAD:"+str(f)]).decode().strip()==pin["git_blob_sha"]
+              shutil.copy2(f,dst/n);assert hashlib.sha256((dst/n).read_bytes()).hexdigest()==pin["sha256"]
+              proof[n]=pin
+          P(sys.argv[3]).write_text(json.dumps(proof,indent=2)+"\n")
+          print("EARLY_EXACT_TRACKED_SOURCE_ALL14_PASS")
+          PY2
+          code=0
+          timeout 600 bash "$qa/rebuild_island02_payload.sh" "$early" "$gen" 2>&1 | tee "$out/family-generation.log" || code=$?
+          printf 'exit=%s\n' "$code" > "$out/family-generation.EXIT.txt"
+          # Preserve exact expected-vs-actual available source outputs, even on HOLD.
+          python - "$qa/island02-payload-manifest.json" "$gen" "$out/frozen-family-generated-byte-witness.json" <<'PY2'
+          import json,hashlib,pathlib,sys
+          P=pathlib.Path;m=json.load(open(sys.argv[1]));g=P(sys.argv[2]);rows=[]
+          def read(path,expected_sha,expected_size):
+              actual={"sha256":hashlib.sha256(path.read_bytes()).hexdigest(),"bytes":path.stat().st_size} if path.is_file() else None
+              return {"path":str(path.relative_to(g)),"expected_sha256":expected_sha,"expected_bytes":expected_size,"actual":actual,"exact":actual=={"sha256":expected_sha,"bytes":expected_size}}
+          for v in m["views"]:
+              for x in v["raw_linear_mips"]:rows.append(read(g/"import-pilot"/f"explicit-{x['name']}-{x['view']}.bin",x["sha256"],x["size"]))
+              for r,x in v["files"].items():rows.append(read((g if r=="reflectance" else g/"import-pilot")/x["name"],x["sha256"],x["bytes"]))
+          P(sys.argv[3]).write_text(json.dumps({"mandatory_exact_all28":all(x["exact"] for x in rows),"rows":rows},indent=2)+"\n")
+          PY2
+          test "$code" = 0
+          grep -Fq 'ISLAND02_FROZEN_SOURCE_PAYLOAD_PASS 16' "$out/family-generation.log"
+          python - "$out/frozen-family-generated-byte-witness.json" <<'PY2'
+          import json,sys
+          j=json.load(open(sys.argv[1]));assert len(j["rows"])==28 and j["mandatory_exact_all28"]
+          PY2
       - name: Verify committed source and materialize full native source assets
         shell: bash
         working-directory: ${{ runner.temp }}/a151-vegetation-base
@@ -310,18 +398,15 @@ jobs:
           print("VEGETATION_IMMUTABLE_GL_ORIGINAL_BASELINES_PASS")
           PY2
 
-      - name: Reproduce frozen exact Island02 source payload (no binary committed)
+      - name: Stage already verified exact frozen Island02 source payload
         shell: bash
         working-directory: ${{ runner.temp }}/a151-vegetation-base
         run: |
           set -euo pipefail
           stage="$RUNNER_TEMP/a136-native"; qa="$RUNNER_TEMP/a151-vegetation-overlay"; out="$RUNNER_TEMP/a151-runtime-review"; gen="$RUNNER_TEMP/island02-generated"
-          python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
-          mkdir -p "$RUNNER_TEMP/family-godot-bin"
-          ln -s "$RUNNER_TEMP/godot/Godot_v4.8-stable_linux.x86_64" "$RUNNER_TEMP/family-godot-bin/godot"
           export PATH="$RUNNER_TEMP/family-godot-bin:$PATH"
-          timeout 600 bash "$qa/rebuild_island02_payload.sh" "$stage" "$gen" 2>&1 | tee "$out/family-generation.log"
-          grep -Fq 'ISLAND02_FROZEN_SOURCE_PAYLOAD_PASS 16' "$out/family-generation.log"
+          python "$qa/verify_island02_payload.py" --out "$gen" | tee "$out/family-reverify-before-native-stage.log"
+          grep -Fq 'ISLAND02_FROZEN_SOURCE_PAYLOAD_PASS 16' "$out/family-reverify-before-native-stage.log"
           python "$qa/stage_generated_family.py" add --source native --stage "$stage" --generated "$gen" --overlay "$qa" --receipt "$out/family-stage-add.json"
           godot --headless --path "$stage" --editor --import --quit 2>&1 | tee "$out/new-family-import1.log"
           if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/new-family-import1.log"; then false; fi
@@ -370,7 +455,7 @@ jobs:
             printf 'exit=%s\n' "$code" > "$out/$spec.EXIT.txt"; test "$code" = 0
             if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/$spec.log"; then false; fi
           done
-          python "$qa/score_gl_compiler.py" "$out" | tee "$out/compiler-score.log"
+          PYTHONPATH="$RUNNER_TEMP/island02-generator-python" python "$qa/score_gl_compiler.py" "$out" | tee "$out/compiler-score.log"
           grep -Fq 'VEGETATION_GL_ACTUAL_MARKER_COMPILER_PASS' "$out/compiler-score.log"
           grep -Fq 'FAMILY_CARD_SOURCE_ACTUAL_NATIVE_COMPILER_PASS' "$out/family_card_compile_qa.log"
       - name: Exact ephemeral QA authority overlay and remaining stage-only source
@@ -401,8 +486,8 @@ jobs:
           printf 'exit=%s\n' "$code" > "$native_out/EXIT.txt"; test "$code" = 0
           grep -Fq 'A151_SHARED_VEGETATION_POLICY_ACTUAL_REVIEW_COMPLETE' "$native_out/native.log"
           if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$native_out/native.log"; then false; fi
-          python "$qa/score_shared_policy.py" "$native_out"
-          python "$qa/verify_common_pilot.py" "$native_out"
+          PYTHONPATH="$RUNNER_TEMP/island02-generator-python" python "$qa/score_shared_policy.py" "$native_out"
+          PYTHONPATH="$RUNNER_TEMP/island02-generator-python" python "$qa/verify_common_pilot.py" "$native_out"
           printf 'ACTUAL GL ISLAND02 PRIVATE COURTYARD NEAR/MID/FAR + A113 CAL ONLY; no visual or production acceptance, far normal oracle unverified and physical far acceptance HELD; no physical Android, no rain or save/Continue retest.\n' > "$out/STATUS.txt"
       - name: Restore exact stage source and remove named QA paths (always)
         if: always()
