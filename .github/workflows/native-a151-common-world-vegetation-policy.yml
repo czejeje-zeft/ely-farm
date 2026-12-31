@@ -1,4 +1,4 @@
-# SEALED: root approved one setup-only retry of exact independently reviewed R2; no production/visual/physical acceptance.
+# SEALED: root approved one independently reviewed exact original-source recovery gameplay diagnostic; no production/visual/physical acceptance.
 name: A151 actual common world vegetation policy (QA only)
 on:
   push:
@@ -20,7 +20,7 @@ jobs:
           test "$GITHUB_REF_NAME" = syn-a151-common-world-vegetation-policy-review
           mkdir -p "$RUNNER_TEMP/a151-runtime-review" "$RUNNER_TEMP/a151-vegetation-overlay"
           git fetch --no-tags --depth=1 origin "$base"
-          git fetch --no-tags --depth=1 origin 9c3d3340de6de63b548a8dc5f6c8dcfc63028a1c
+          git fetch --no-tags --depth=1 origin 936b76c487cb2ae22919e11ee16c2592c4c3ce3e
           python - <<'PY'
           import hashlib,json,pathlib,subprocess,os,shutil
           P=pathlib.Path
@@ -32,11 +32,11 @@ jobs:
           expected=json.loads(manifest.read_text())["files"]
           def git(*a):return subprocess.check_output(["git",*a]).decode().strip()
           assert git("rev-parse",base+"^{tree}")=="d1c47d5c4ea54ce5af79ec924ae7aba80aaaaa2e"
-          repair_authorization="ROOT_APPROVED_2026-12-31T07:09:43Z_OWNED_SETUP_ONLY_RETRY_REVIEW_9942402e1fd23a907f7d98ed8d9d9b67f6598b6a31e18af58781671854f05b1d_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
-          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact setup-only retry not yet authorized"
-          previous="9c3d3340de6de63b548a8dc5f6c8dcfc63028a1c"
+          repair_authorization="ROOT_APPROVED_2026-12-31T08:57:52Z_EXACT_ORIGINAL_SOURCE_RECOVERY_REVIEW_d8b83f64762800c0b43577f1477a4eb8589cc418ac911cfd31ad3dcd17536b8a_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
+          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact source recovery diagnostic not yet authorized"
+          previous="936b76c487cb2ae22919e11ee16c2592c4c3ce3e"
           assert [x.split()[1] for x in git("cat-file","-p","HEAD").splitlines() if x.startswith("parent ")]==[previous]
-          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="7276364f89b63baeb580985e61f6e6c78272c511723df28d8c74f42cefa10209"
+          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="8b4535371ec18bdde5fd8617c4c387c3bb2c52c78150fdfc6dc74cc7aacfdd7d"
           assert git("diff","--name-status","--no-renames",previous,"HEAD")=="M\t"+flow
           delta=dict((x.split("\t",1)[1],x.split("\t",1)[0]) for x in git("diff","--name-status","--no-renames",base,"HEAD").splitlines())
           assert delta=={p:"A" for p in [*[str(prefix/n) for n in expected],str(manifest),flow]},delta
@@ -48,7 +48,7 @@ jobs:
               shutil.copy2(f,overlay/n)
           cfg=json.loads((overlay/"review-config.json").read_text())
           assert cfg["isolated_review_authorized"] and not cfg["production_accepted"]
-          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"setup_only_retry_authorization":repair_authorization}
+          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"source_recovery_only_authorization":repair_authorization}
           (P(os.environ["RUNNER_TEMP"])/"a151-runtime-review"/"vegetation-overlay-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
           print("A151_COMMON_WORLD_EXACT_QA_OVERLAY_PASS")
           PY
@@ -79,7 +79,7 @@ jobs:
           echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
           curl -fL --retry 2 --max-time 120 https://github.com/TokisanGames/Terrain3D/releases/download/v1.1.0-stable/Terrain3D_v1.1.0-stable.zip -o "$RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip"
           echo "51b78bc758f5759cbc8eaaab14e5cf4e8661717e265fdd760f5abf945f15b243  $RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip" | sha256sum -c
-      - name: Early signed distro EGL setup and exact frozen Island02 source gate
+      - name: Early signed distro EGL setup and exact original Island02 recovery gate
         shell: bash
         working-directory: ${{ runner.temp }}/a151-vegetation-base
         run: |
@@ -91,7 +91,7 @@ jobs:
           dpkg-query -W libegl1 libgles2 libegl-mesa0 libgl1-mesa-dri | tee "$out/egl-package-versions.txt"
           mkdir -p "$RUNNER_TEMP/family-godot-bin"
           ln -s "$RUNNER_TEMP/godot/Godot_v4.8-stable_linux.x86_64" "$RUNNER_TEMP/family-godot-bin/godot"
-          # Isolate exact Python package versions to this one generator step;
+          # Isolate exact Python package versions for sealed source preflight and later scorers;
           # do not modify the canonical stage's pre-existing Python environment.
           python -m pip install --target "$RUNNER_TEMP/island02-generator-python" numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
           export PYTHONPATH="$RUNNER_TEMP/island02-generator-python"
@@ -118,7 +118,7 @@ jobs:
           renderer=gs(0x1F01).decode();version=gs(0x1F02).decode()
           proof={"python":platform.python_version(),"numpy":numpy.__version__,"scipy":scipy.__version__,"pillow":PIL.__version__,"renderer":renderer,"gl_version":version,"egl_vendor":eq(display,0x3053).decode(),"egl_version":eq(display,0x3054).decode(),"original_renderer":"llvmpipe (LLVM 19.1.7, 256 bits)","original_python":"3.12.16","exact_frozen_payload_still_mandatory":True}
           open(sys.argv[1],"w").write(json.dumps(proof,indent=2)+"\n");print(json.dumps(proof))
-          assert "llvmpipe" in renderer.lower() and "Mesa" in version,"Not software Mesa source generator"
+          assert "llvmpipe" in renderer.lower() and "Mesa" in version,"Not software Mesa native diagnostic renderer"
           PY2
           python - "$qa/family-source-manifest.json" "$early/assets/generated/tree-a26" "$out/early-exact-tracked-source.json" <<'PY2'
           import json,struct,hashlib,pathlib,sys,subprocess,shutil
@@ -140,8 +140,119 @@ jobs:
           P(sys.argv[3]).write_text(json.dumps(proof,indent=2)+"\n")
           print("EARLY_EXACT_TRACKED_SOURCE_ALL14_PASS")
           PY2
+          # Sealed source preflight exits before EGL rasterization; no bake, resaving or mip generation.
+          test ! -e "$gen"
+          python "$qa/family_card_bake.py" --family island_tree_02 --source-dir "$early/assets/generated/tree-a26" --out "$gen" --mode preflight 2>&1 | tee "$out/family-source-preflight.log"
+          grep -Fq 'FAMILY_SOURCE_PREFLIGHT_PASS island_tree_02 14' "$out/family-source-preflight.log"
+          python - "$qa" "$early/assets/generated/tree-a26" "$gen" "$out" <<'PY2'
+          import json,hashlib,pathlib,sys,subprocess,shutil
+          from PIL import Image
+          P=pathlib.Path;qa,source,g,out=map(P,sys.argv[1:]);q=g/"import-pilot";q.mkdir()
+          commit="f4ebae8ee11776faf8beca40b6f139cabb7e5933"
+          root=f"https://raw.githubusercontent.com/czejeje-zeft/ely-farm/{commit}/qa/source-fixtures/a151-island02-original-frozen-payload/"
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          def blob(b):return hashlib.sha1(("blob %d\0"%len(b)).encode()+b).hexdigest()
+          def read(path):return json.loads(path.read_bytes())
+          def get(name,dst,size,sha256,git_blob=None):
+              assert P(name).name==name and not dst.exists()
+              subprocess.run(["curl","--fail","--silent","--show-error","--location","--retry","2","--max-time","90","--max-filesize",str(size),root+name,"--output",str(dst)],check=True)
+              raw=dst.read_bytes()
+              assert len(raw)==size and sha(raw)==sha256,name
+              if git_blob is not None:assert blob(raw)==git_blob,name
+              return {"name":name,"sha256":sha(raw),"git_blob":blob(raw),"bytes":len(raw)}
+          m_path=qa/"island02-payload-manifest.json"
+          assert sha(m_path.read_bytes())=="563ecf46d73fad1512ca7c6ff6c21c5e513f3706d7fdce6eb432b0050d30d3dd"
+          frozen=read(m_path)
+          receipt=[get("PAYLOAD-MANIFEST.json",out/"original-source-payload-manifest.json",8115,"4728dd73b95cd6b3e4f4519a2225a4e5f2916e7aacb6e3c89d84ec44982c4b62")]
+          delivered=read(out/"original-source-payload-manifest.json")
+          assert delivered["repository"]=="czejeje-zeft/ely-farm" and delivered["base_commit"]=="12e0a65561329460e7066421162304e411e90c99" and delivered["branch"]=="syn-a151-island02-original-frozen-payload"
+          assert delivered["repository_path"]=="qa/source-fixtures/a151-island02-original-frozen-payload" and delivered["frozen_payload_manifest_sha256"]==sha(m_path.read_bytes()) and delivered["original_archive_sha256"]==frozen["candidate_archive_sha256"]
+          exact={x["name"]:x for v in frozen["views"] for x in v["files"].values()}
+          assert len(exact)==16 and set(exact)==set(delivered["files"])
+          for name,pin in exact.items():
+              d=delivered["files"][name]
+              assert (d["bytes"],d["sha256"])==(pin["bytes"],pin["sha256"])
+              dst=(g if name.endswith(".png") else q)/name
+              receipt.append(get(name,dst,pin["bytes"],pin["sha256"],d["git_blob"]))
+          assert len(receipt)==17
+          (out/"original-source-payload-remote-witness.json").write_text(json.dumps({"commit":commit,"source_only":True,"no_rebake":True,"files":receipt},indent=2)+"\n")
+          # Same project and original/candidate pairs as sealed alpha gate; no texture reconstruction.
+          (q/"project.godot").write_text('config_version=5\n[application]\nconfig/name="A26 Family Relit Card QA"\nconfig/features=PackedStringArray("4.8","GL Compatibility")\n[rendering]\nrenderer/rendering_method="gl_compatibility"\nrenderer/rendering_method.mobile="mobile"\ntextures/vram_compression/import_etc2_astc=true\n')
+          rows=[]
+          for i in range(4):
+              old=source/f"island_tree_02-card-{i}.png";new=g/f"reflectance-{i}.png"
+              with Image.open(old) as a,Image.open(new) as b:
+                  assert a.size==b.size==(1024,1024)
+                  equal=a.convert("RGBA").getchannel("A").tobytes()==b.convert("RGBA").getchannel("A").tobytes()
+              assert equal
+              shutil.copy2(old,q/f"old-{i}.png");shutil.copy2(new,q/f"albedo-{i}.png")
+              rows.append({"view":i,"alpha_bytes_exact":equal})
+          pins=read(g/"family-source-preflight.json")["source_pins"]
+          assert len(pins)==14 and pins==read(out/"early-exact-tracked-source.json")
+          (g/"recovered-source-receipt.json").write_text(json.dumps({"family":"island_tree_02","scope":"exact original frozen retrieval; source checks only, no raster generation, no native game acceptance","payload_commit":commit,"source_sha_pins_exact":True,"rows":rows},indent=2)+"\n")
+          print("ISLAND02_ORIGINAL_FROZEN_RUNTIME16_RETRIEVAL_PASS",len(receipt)-1)
+          PY2
+          cat > "$gen/import-pilot/reconstruct_raw_mips.gd" <<'GDSCRIPT'
+          extends SceneTree
+          func _initialize()->void:
+           var rows:Array=[]
+           for i in range(4):
+            for kind in ["rg","rough","weights"]:
+             var source:String="res://explicit-%s-%d-lossless.res"%[kind,i]
+             var im:=ResourceLoader.load(source,"Image",ResourceLoader.CACHE_MODE_IGNORE) as Image
+             assert(im and im.get_width()==1024 and im.get_height()==1024 and im.get_mipmap_count()==10)
+             assert(im.get_format()==(Image.FORMAT_R8 if kind=="rough" else Image.FORMAT_RG8))
+             var bytes:=im.get_data()
+             var tex:=ImageTexture.create_from_image(im)
+             var witness:=tex.get_image()
+             assert(witness and witness.get_format()==im.get_format() and witness.get_data()==bytes)
+             var out:String="res://explicit-%s-%d.bin"%[kind,i]
+             var f:=FileAccess.open(out,FileAccess.WRITE);assert(f);f.store_buffer(bytes);f.flush();f.close()
+             assert(FileAccess.get_file_as_bytes(out)==bytes)
+             rows.append({"view":i,"kind":kind,"format":im.get_format(),"mips":im.get_mipmap_count(),"serialized_sha256":FileAccess.get_sha256(source),"raw_sha256":FileAccess.get_sha256(out),"raw_bytes":bytes.size(),"native_Image_get_data_exact":true,"texture_roundtrip_exact":true})
+           var r:=FileAccess.open("res://reconstructed-raw-mips-receipt.json",FileAccess.WRITE);assert(r);r.store_string(JSON.stringify(rows,"  "));r.flush();r.close()
+           print("EXACT_FROZEN_NATIVE_GET_DATA_12_PASS ",rows.size());quit()
+          GDSCRIPT
+          echo 'b2ee2f1c1db315d01c612d6a5ce34f7aabcee257a604c4b1fb371f891ccbc289  '"$gen/import-pilot/reconstruct_raw_mips.gd" | sha256sum -c -
+          timeout 120 godot --headless --path "$gen/import-pilot" --script res://reconstruct_raw_mips.gd 2>&1 | tee "$out/original-resource-native-get-data.log"
+          grep -Fq 'EXACT_FROZEN_NATIVE_GET_DATA_12_PASS 12' "$out/original-resource-native-get-data.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/original-resource-native-get-data.log"; then false; fi
+          cp "$gen/import-pilot/reconstructed-raw-mips-receipt.json" "$out/"
+          python - "$qa/island02-payload-manifest.json" "$gen" <<'PY2'
+          import json,pathlib,hashlib,sys
+          P=pathlib.Path;m=json.load(open(sys.argv[1]));g=P(sys.argv[2]);q=g/"import-pilot"
+          rows=json.loads((q/"reconstructed-raw-mips-receipt.json").read_text())
+          seen={};raws=[]
+          for v in m["views"]:
+              for x in v["raw_linear_mips"]:
+                  key=(x["view"],x["name"]);assert key not in seen
+                  nm=f"explicit-{x['name']}-{x['view']}"
+                  z=[r for r in rows if (r["view"],r["kind"])==key];assert len(z)==1;r=z[0]
+                  res=q/(nm+"-lossless.res");raw=q/(nm+".bin")
+                  d=v["files"][{"rg":"normal","rough":"rough","weights":"weights"}[x["name"]]]
+                  assert res.name==d["name"] and res.stat().st_size==d["bytes"]
+                  assert hashlib.sha256(res.read_bytes()).hexdigest()==d["sha256"]==r["serialized_sha256"]
+                  assert r["raw_sha256"]==hashlib.sha256(raw.read_bytes()).hexdigest()==x["sha256"] and r["raw_bytes"]==raw.stat().st_size==x["size"]
+                  assert r["format"]==(2 if x["name"]=="rough" else 3) and r["mips"]==10 and r["native_Image_get_data_exact"] and r["texture_roundtrip_exact"]
+                  seen[key]=(nm+"-lossless",{"format":r["format"],"image_texture_roundtrip_exact_headless":True,"mips":10,"payload_bytes":r["raw_bytes"],"reload_exact":True,"serialized_bytes":d["bytes"]})
+                  raws.append(x)
+          assert len(rows)==len(seen)==len(raws)==12
+          (q/"explicit-lossless-recovery-payload-receipt.json").write_text(json.dumps(dict(seen.values()),indent=2)+"\n")
+          (g/"explicit-source-mip-recovery-receipt.json").write_text(json.dumps(raws,indent=2)+"\n")
+          print("ISLAND02_FROZEN_ORIGINAL_NATIVE_RAW12_PASS")
+          PY2
+          cp "$qa/check-alpha-allmips.gd" "$gen/import-pilot/"
+          cp "$qa/tune-pilot-import.py" "$gen/"
+          timeout 180 godot --headless --path "$gen/import-pilot" --editor --import --quit 2>&1 | tee "$out/original-source-alpha-import1.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/original-source-alpha-import1.log"; then false; fi
+          python "$gen/tune-pilot-import.py"
+          timeout 180 godot --headless --path "$gen/import-pilot" --editor --import --quit 2>&1 | tee "$out/original-source-alpha-import2.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/original-source-alpha-import2.log"; then false; fi
+          timeout 120 godot --headless --path "$gen/import-pilot" --script res://check-alpha-allmips.gd 2>&1 | tee "$out/original-source-native-alpha.log"
+          grep -Fq 'CARD_IMPORTED_ALPHA_EXACT_ALL_MIPS_PASS 8' "$out/original-source-native-alpha.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/original-source-native-alpha.log"; then false; fi
           code=0
-          timeout 600 bash "$qa/rebuild_island02_payload.sh" "$early" "$gen" 2>&1 | tee "$out/family-generation.log" || code=$?
+          python "$qa/verify_island02_payload.py" --out "$gen" 2>&1 | tee "$out/family-generation.log" || code=$?
           printf 'exit=%s\n' "$code" > "$out/family-generation.EXIT.txt"
           # Preserve exact expected-vs-actual available source outputs, even on HOLD.
           python - "$qa/island02-payload-manifest.json" "$gen" "$out/frozen-family-generated-byte-witness.json" <<'PY2'
@@ -436,7 +547,7 @@ jobs:
           for f in family_visible_view_registry.gd island02-payload-manifest.json acquire_fixture.gd; do
             cmp "$qa/$f" "$stage/$f"; rm -- "$stage/$f"; rm -f -- "$stage/$f.uid"
           done
-          cp "$gen/family-source-preflight.json" "$gen/family-bake-receipt.json" "$gen/explicit-source-mip-recovery-receipt.json" "$gen/import-pilot/alpha-allmips-receipt.json" "$gen/import-pilot/explicit-lossless-recovery-payload-receipt.json" "$out/"
+          cp "$gen/family-source-preflight.json" "$gen/recovered-source-receipt.json" "$gen/explicit-source-mip-recovery-receipt.json" "$gen/import-pilot/alpha-allmips-receipt.json" "$gen/import-pilot/explicit-lossless-recovery-payload-receipt.json" "$out/"
       - name: Mandatory actual native marker and source-card compiler
         shell: bash
         working-directory: ${{ runner.temp }}/a151-vegetation-base
