@@ -1,0 +1,62 @@
+{
+  "source_shader_sha256": "3e31234660d948271526e01f79a9eec137bf0d7d14b8ec8907728e6f29e99e1f",
+  "active_shader_sha256": "771c6c27e8ffa1ad23941ab65e3ee38adfe1e62a923925490ae89f6b59561481",
+  "source_texture_receipts": {
+    "clear_panorama": {
+      "decoded_sha256": "e92f4fd0b0549fea5076b65284d0078064993536b9a212e5fe7c6ce9d9c97fad",
+      "encoded_sha256": "e92f4fd0b0549fea5076b65284d0078064993536b9a212e5fe7c6ce9d9c97fad",
+      "format": 16,
+      "height": 1024,
+      "mips": 0,
+      "path": "res://assets/generated/sky-a54/kloppenheim_03_puresky.hdr",
+      "raw_source_sha256": "f906a7334e5d57007fa5516bd141df2ada8fdc3d2ba0c8bdf445d64f1bbb010a",
+      "width": 2048
+    },
+    "cloudy_panorama": {
+      "decoded_sha256": "216aa66846cc63cc149d6509bcc9169f23ec355922d6ade1e4167b335f2d86a9",
+      "encoded_sha256": "216aa66846cc63cc149d6509bcc9169f23ec355922d6ade1e4167b335f2d86a9",
+      "format": 16,
+      "height": 1024,
+      "mips": 0,
+      "path": "res://assets/generated/sky-a54/overcast_soil_puresky.hdr",
+      "raw_source_sha256": "5414e1ac0c35e451d28595b2a2cba05e2ca301fdeb755b0a469408443093dafc",
+      "width": 2048
+    },
+    "photo_clear": {
+      "decoded_sha256": "44f6cfa3b981ba37d2b0f7eed7c574006b1179fb6edc748220afd81376663d18",
+      "encoded_sha256": "44f6cfa3b981ba37d2b0f7eed7c574006b1179fb6edc748220afd81376663d18",
+      "format": 16,
+      "height": 1024,
+      "mips": 0,
+      "path": "res://assets/generated/sky-a121r2/qwantani_noon_diffuse_repaired.hdr",
+      "raw_source_sha256": "83823110b04bd1b5c201400bd84a20cd0b77cb9964ffc72c83be40215b3b6009",
+      "width": 2048
+    },
+    "photo_sparse": {
+      "decoded_sha256": "2505c649b99dd7235a188b49a270f29c8c8eb000fd29572111c30947f9cc129f",
+      "encoded_sha256": "2505c649b99dd7235a188b49a270f29c8c8eb000fd29572111c30947f9cc129f",
+      "format": 16,
+      "height": 1024,
+      "mips": 0,
+      "path": "res://assets/generated/sky-a121r2/kloofendal_48d_partly_cloudy_puresky.hdr",
+      "raw_source_sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198",
+      "width": 2048
+    }
+  },
+  "environment": {
+    "adjustment_brightness": 1.0,
+    "adjustment_contrast": 1.0349999666214,
+    "adjustment_saturation": 0.930000007152557,
+    "background_energy_multiplier": 1.0,
+    "fog_sky_affect": 0.0,
+    "tonemap_exposure": 1.0,
+    "tonemap_mode": 2,
+    "tonemap_white": 1.0
+  },
+  "source_BCS_enabled": true,
+  "source_glow_enabled": false,
+  "viewport_use_hdr_2d": false,
+  "viewport_transparent_bg": false,
+  "actual_artifact_sha256": "2ed852d38f9f759c47f2f35d748a40d86b0e507a031eb22b8277fcf40d9b8b3f",
+  "actual_run": 52727548046
+}

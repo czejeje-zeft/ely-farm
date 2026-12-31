@@ -1,0 +1,52 @@
+{
+  "base": "d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79",
+  "scope": "actual original terrain Mobile whole estate review only; no main or production source changes",
+  "isolated_renderer_pass": {
+    "commit": "87ae5a4b91342a54157655a69eb2d7112210f540",
+    "run": 52892145395,
+    "artifact_sha256": "5c307e73ed5a3d9b1a094d8efb9a8b843554880d56b48e4556e7947212d98f1a"
+  },
+  "sky_actual": {
+    "run": 52727548046,
+    "artifact_sha256": "2ed852d38f9f759c47f2f35d748a40d86b0e507a031eb22b8277fcf40d9b8b3f"
+  },
+  "night_helper": "03be843a614f56598a8aa5fc844fe62b0afaa4e7043d5cfcadf66ae147cc6141",
+  "files": {
+    "native/mobile_estate_route_qa.gd": {
+      "sha256": "bcc97a64e2a23e082991ccb412ff50ef4c61cc0dac7a9bb099c1acb50e0973ed",
+      "bytes": 28129
+    },
+    "native/night_owner_gate.gd": {
+      "sha256": "03be843a614f56598a8aa5fc844fe62b0afaa4e7043d5cfcadf66ae147cc6141",
+      "bytes": 14783
+    },
+    "native/wet_history_replay_a151r4.gd": {
+      "sha256": "8e6ff4958ed6dbb88bc5115cebd15cd9a5f65958d263273d52c9da86f54dd1d1",
+      "bytes": 7038
+    },
+    "native/sky_rd_analytic.gdshaderinc": {
+      "sha256": "e9ea9f3a9297c7a0f606a54b7c58bf0b82c1e0cae0c1062e5c60a9467e63f9f6",
+      "bytes": 2834
+    },
+    "mobile-sky-accepted.json": {
+      "sha256": "619780f553e1eb1b9950276f4bdd863947bfab9e238aa67aa8dbfdacb3262410",
+      "bytes": 2655
+    },
+    "repair_ground_macro_cache.py": {
+      "sha256": "2f2beee0820ceb77ecfdfdf7afe005fa43a5d34b79b17e0ab636ed72321576d2",
+      "bytes": 3075
+    },
+    "stage.py": {
+      "sha256": "96a318a906103d7f171a5ff0c7ac096550527bee908b92e863de80b2fad5766e",
+      "bytes": 4459
+    },
+    "verify.py": {
+      "sha256": "e12e76e1820e14be68dae3d82d826a8c6f6edef316bde1a9979cd5bedf6a75f6",
+      "bytes": 8231
+    },
+    "README.md": {
+      "sha256": "508d21a7e2372c6dc242bf1050d681f84c6e623e3b53bf91df22aa61c288e9aa",
+      "bytes": 3339
+    }
+  }
+}
