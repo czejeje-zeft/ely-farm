@@ -114,11 +114,33 @@ func physical_rays()->Array:
   if h.is_empty() or h.collider!=broad or absf(h.position.y-.04)>.0001:return []
   a.append({"xz":str(xy),"height":h.position.y,"normal":str(h.normal),"owner":broad.get_instance_id()})
  return a
-func capture(tag:String,n:int=6)->bool:
- await wait_draw(n)
- var im:=get_viewport().get_texture().get_image()
- if not im or im.get_size()!=Vector2i(1024,576) or im.save_png(out.path_join(tag+".png"))!=OK:return false
- rows.append({"tag":tag,"size":[im.get_width(),im.get_height()],"camera":str(cam.global_transform),"probe":str(probe.global_transform),"probe_mask":probe.reflection_mask,"wetness":mat.get_shader_parameter("wetness"),"texture_bytes":memory().texture_bytes,"video_bytes":memory().video_bytes})
+# Retain UPDATE_ONCE and original atlas. Every capture explicitly dirties the
+# probe only after material/visibility/wetness/mask assignments. Godot 4.8
+# performs cube capture then mip filtering across frames, not atomically.
+const STABLE_CAPTURE_FRAMES=[14,15,16]
+func capture(tag:String)->bool:
+ var requested_mask:=probe.reflection_mask
+ probe.reflection_mask=requested_mask
+ var stable:Array=[]
+ var first_sha:String=""
+ var all_equal:bool=true
+ for frame_number in STABLE_CAPTURE_FRAMES:
+  await wait_draw(14 if frame_number==14 else 1)
+  var im:=get_viewport().get_texture().get_image()
+  if not im or im.get_size()!=Vector2i(1024,576):return false
+  im.convert(Image.FORMAT_RGB8)
+  var pixel_sha:=digest(im.get_data())
+  var sample_name:="%s-f%d.png"%[tag,frame_number]
+  if im.save_png(out.path_join(sample_name))!=OK:return false
+  stable.append({"frame_post_draw_since_refresh":frame_number,"rgb_sha256":pixel_sha,"png":sample_name,"mask":probe.reflection_mask,"update_mode":probe.update_mode})
+  if frame_number==14:
+   first_sha=pixel_sha
+   if im.save_png(out.path_join(tag+".png"))!=OK:return false
+  else:all_equal=all_equal and pixel_sha==first_sha
+ rows.append({"tag":tag,"size":[1024,576],"camera":str(cam.global_transform),"probe":str(probe.global_transform),"probe_mask":probe.reflection_mask,"wetness":mat.get_shader_parameter("wetness"),"texture_bytes":memory().texture_bytes,"video_bytes":memory().video_bytes,"explicit_same_value_refresh_mask":requested_mask,"stable_frames":stable,"full_rgb_exact":all_equal})
+ report["rows"]=rows
+ write_report()
+ if not all_equal:return false
  print("A151_ORIGINAL_RD_CAPTURE ",tag)
  return true
 func unshaded(c:Color)->StandardMaterial3D:
@@ -186,13 +208,26 @@ func _ready()->void:
  sphere=MeshInstance3D.new();var sm:=SphereMesh.new();sm.radius=.42;sm.height=.84;sm.radial_segments=64;sm.rings=32;sphere.mesh=sm;var chrome:=StandardMaterial3D.new();chrome.albedo_color=Color(.83,.86,.9);chrome.metallic=1.;chrome.roughness=.12;sphere.material_override=chrome;sphere.position=Vector3(-66.3,.7,-65.6);sphere.layers=2;add_child(sphere)
  var card:=MeshInstance3D.new();var panel:=BoxMesh.new();panel.size=Vector3(.12,2.5,3.);card.mesh=panel;card.material_override=unshaded(Color(1.,.08,.03));card.position=Vector3(-70.,1.,-66.8);card.layers=4;card.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF;add_child(card)
  probe=ReflectionProbe.new();probe.size=Vector3(8.2,3.5,4.1);probe.position=Vector3(-68.,1.,-66.8);probe.cull_mask=7;probe.reflection_mask=3;probe.update_mode=ReflectionProbe.UPDATE_ONCE;add_child(probe)
+ var atlas_size:=int(ProjectSettings.get_setting_with_override("rendering/reflections/reflection_atlas/reflection_size"))
+ var roughness_layers:=int(ProjectSettings.get_setting_with_override("rendering/reflections/sky_reflections/roughness_layers"))
+ if atlas_size<=0 or roughness_layers<=0:reject("invalid original reflection settings");return
+ var mip_levels:int=1
+ var level_size:=atlas_size
+ while level_size>1:
+  level_size=level_size>>1
+  mip_levels+=1
+ # Conservative upper bound includes first cube render plus next presented
+ # frame. GL caps roughness mip work at 8; RD uses min(roughness, mips).
+ var filter_steps_bound:int=mini(8,mip_levels) if method=="gl_compatibility" else mini(roughness_layers,mip_levels)
+ report["stable_capture_contract"]={"frames":STABLE_CAPTURE_FRAMES,"atlas_size_effective_setting":atlas_size,"roughness_layers_effective_setting":roughness_layers,"mip_levels_upper_bound":mip_levels,"filter_steps_upper_bound":filter_steps_bound,"first_frame_min":14,"actual_update_mode":probe.update_mode,"same_mask_setter_after_all_assignments":true,"strict_rgb_equality":true}
+ if filter_steps_bound+2>14:reject("original probe needs more than bounded 14-frame pre-roll");return
  await get_tree().physics_frame;await get_tree().physics_frame
  var physical:=physical_rays()
  if physical.size()!=5:reject("canonical source floor ray proof failed");return
  var before:=floor_snapshot();var cam_pose:=cam.global_transform;var probe_pose:=probe.global_transform
  report["physical_before"]=physical;report["source_before"]=before;report["probe_contract"]={"size":str(probe.size),"position":str(probe.global_position),"mask":probe.reflection_mask,"cull_mask":probe.cull_mask,"update_mode":probe.update_mode,"witness_reflection_only_card":true,"camera_mask":cam.cull_mask}
  if not geometry_mask():reject("actual exterior/road geometric mask insufficient");return
- if not await capture("dry-probe-on",14):reject("native dry original probe-on capture unavailable");return
+ if not await capture("dry-probe-on"):reject("native dry original probe-on capture unavailable");return
  report["active_source_memory"]=memory()
  probe.reflection_mask=0
  if not await capture("dry-probe-off"):reject("native dry original probe-off capture unavailable");return
