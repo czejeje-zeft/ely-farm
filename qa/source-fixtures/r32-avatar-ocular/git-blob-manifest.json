@@ -1,0 +1,51 @@
+{
+  "direct_parent": "56b244f1e1b595c797024634b1ff48f5e041d8f6",
+  "parent_tree": "6ac81bd809df93ac68a75a550acaba1f832f662e",
+  "files": {
+    ".github/workflows/native-r32-avatar-ocular-actual.yml": {
+      "bytes": 30178,
+      "sha256": "22e0025319f0a8a2f141ba4b38211aebbf746512e65db215b812821ac36f48e2",
+      "git_blob_sha1": "46f330afa3583e7051cdace35d45621b4536a60c"
+    },
+    "qa/source-fixtures/r32-avatar-ocular/README.md": {
+      "bytes": 2932,
+      "sha256": "9d23aa235c7f3a842ed131da8484915b8e44870ae75f201c91b894dc23f7e487",
+      "git_blob_sha1": "12963fd7dfd9f3d4d8594b0effc3b9f894ccbf53"
+    },
+    "qa/source-fixtures/r32-avatar-ocular/native/estate_r32_ocular_world_qa.gd": {
+      "bytes": 9338,
+      "sha256": "0603f073fce372540b7b929a9ed16a3dc9e9aa5c961a5f2c500404e7d1ddfa14",
+      "git_blob_sha1": "b22c33d7faf2403a6ab694b5e5be658a285b9775"
+    },
+    "qa/source-fixtures/r32-avatar-ocular/native/estate_r32_ocular_world_qa.tscn": {
+      "bytes": 187,
+      "sha256": "5663db47707bd6a809a08a1ce6f6f3257c085f08cdd7f0fcd51035452fe5ed5f",
+      "git_blob_sha1": "b21824b99d80b39273e3cc254ef9a5a32ae3d37e"
+    },
+    "qa/source-fixtures/r32-avatar-ocular/native/r32_ocular_motion.gd": {
+      "bytes": 2895,
+      "sha256": "b4360302273d091c64b7199825636c543085cffef06c0144e6c51027c3f7fef3",
+      "git_blob_sha1": "f5cfdb5b66f4b1784c31aef12994b285a823c4da"
+    },
+    "qa/source-fixtures/r32-avatar-ocular/stage.py": {
+      "bytes": 1265,
+      "sha256": "e9babf248f4121b39c81a524ef47d2b6070033f6b0e88b54720ac9cde0524840",
+      "git_blob_sha1": "63261c14befe5577b91a2622661401f301eb273d"
+    },
+    "qa/source-fixtures/r32-avatar-ocular/verify_blobs.py": {
+      "bytes": 1120,
+      "sha256": "c6e242db71cf69df476c52e889b91d590a11f2c9dd99de35c0272837db9d1cf4",
+      "git_blob_sha1": "1e17d8d8d73f48ce66f6486f4db63ddc273691db"
+    },
+    "qa/source-fixtures/r32-avatar-ocular/verify_native.py": {
+      "bytes": 2716,
+      "sha256": "63e17abdc88ca63652912bb47d12d6e95bbefbc6721ae571928891d0f47ce51b",
+      "git_blob_sha1": "e6f468198254933d43622a92be0b0ef5d3f2d084"
+    },
+    "qa/source-fixtures/r32-avatar-ocular/verify_source_geometry.py": {
+      "bytes": 5370,
+      "sha256": "64ae634487f031e1f6662aa503a1800b90ddff36494ad38f81e1e28ca9244257",
+      "git_blob_sha1": "a456e7c57cc40912c58e861dd80191d9b5be415c"
+    }
+  }
+}
