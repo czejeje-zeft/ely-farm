@@ -1,0 +1,125 @@
+# SEALED: root authorized one read-only targeted original evidence selection. No rebuild or original artifact splitting.
+name: A151 verified original gameplay evidence selection
+on:
+  push:
+    branches: [syn-a151-exact-evidence-selection-review]
+    paths: ['.github/workflows/native-a151-exact-evidence-selection.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  select_original_evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Verify isolated parent and select exact original gameplay evidence
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = czejeje-zeft/ely-farm
+          test "$GITHUB_REF_NAME" = syn-a151-exact-evidence-selection-review
+          test "$(git rev-parse HEAD^)" = 12e0a65561329460e7066421162304e411e90c99
+          test "$(git diff --name-status --no-renames HEAD^ HEAD)" = $'A\t.github/workflows/native-a151-exact-evidence-selection.yml'
+          python - <<'PY'
+          import os,sys,urllib.request,urllib.parse,json,hashlib,zipfile,pathlib,struct,shutil
+          authorization='ROOT_APPROVED_2026-12-31T10:47:13Z_EXACT_EVIDENCE_SELECTION_db751c453d7a6e5253d2cd948de38686a3aaccf81b6444a59c8362ccc825f436_ONE_RUN_NO_REBUILD_OR_VISUAL_ACCEPTANCE'
+          assert authorization!='HELD_REQUIRES_ROOT_REVIEW', 'Evidence extraction not authorized'
+          root='https://api.github.com/repos/czejeje-zeft/ely-farm/actions'
+          aid=18324360082; runid=52947886593; head='e4327b5518299b75fed5a98b1addf211593be827'
+          original_name='ElyFarm-A151-Common-World-Vegetation-Policy-Review'; size=49251199; digest='b6c022de086627d83566398121a1b70ba542a929d25e7869c7271e5b0eb924fb'
+          token=os.environ['GH_TOKEN']; assert token
+          # Token is attached only to verified GitHub API requests, never signed
+          # storage redirects, URL query strings, output, artifacts or logs.
+          class SafeRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  u=urllib.parse.urlsplit(newurl); assert u.scheme=='https' and u.hostname
+                  clean={k:v for k,v in req.headers.items() if k.lower()!='authorization'}
+                  return urllib.request.Request(newurl,headers=clean,method='GET')
+          opener=urllib.request.build_opener(SafeRedirect)
+          def request(path):
+              assert path.startswith(root+'/')
+              req=urllib.request.Request(path,headers={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'ELY-Farm-Isolated-Evidence-Selection'})
+              return opener.open(req,timeout=90)
+          with request(f'{root}/artifacts/{aid}') as resp: meta=json.load(resp)
+          wr=meta['workflow_run']
+          assert (meta['id'],meta['name'],meta['size_in_bytes'],meta['digest'],meta['expired'])==(aid,original_name,size,'sha256:'+digest,False)
+          assert (wr['id'],wr['head_sha'],wr['head_branch'],wr['repository_id'],wr['head_repository_id'])==(runid,head,'syn-a151-common-world-vegetation-policy-review',1513536692,1513536692)
+          assert meta['archive_download_url']==f'{root}/artifacts/{aid}/zip'
+          with request(f'{root}/runs/{runid}') as resp: run=json.load(resp)
+          assert (run['id'],run['head_sha'],run['head_branch'],run['conclusion'],run['status'])==(runid,head,'syn-a151-common-world-vegetation-policy-review','success','completed')
+          tmp=pathlib.Path(os.environ['RUNNER_TEMP']); archive=tmp/'original-exact-review.zip'; h=hashlib.sha256(); total=0
+          with request(meta['archive_download_url']) as resp, archive.open('xb') as f:
+              while True:
+                  b=resp.read(1024*1024)
+                  if not b:break
+                  total+=len(b); assert total<=size;h.update(b); f.write(b)
+          assert total==size and h.hexdigest()==digest
+          out=tmp/'a151-selected-original-evidence';out.mkdir();cap=24*1024*1024
+          prefix='a151-runtime-review/vegetation-gl/'; top='a151-runtime-review/'
+          with zipfile.ZipFile(archive) as z:
+              assert len(z.namelist())==len(set(z.namelist())) and z.testzip() is None
+              def data(path):
+                  info=z.getinfo(path);assert not info.is_dir() and info.file_size<128*1024*1024
+                  b=z.read(info);assert len(b)==info.file_size;return b
+              def obj(path):return json.loads(data(path))
+              def sha(b):return hashlib.sha256(b).hexdigest()
+              world=obj(prefix+'vegetation-gl-world.json');score=obj(prefix+'shared-vegetation-policy-review.json');same=obj(prefix+'clear-same-owner-source-score.json')
+              assert world['normal_new'] and world['actual_backend']=='gl_compatibility' and world['exact_protected_state_restored'] and world['actual_unstaged_live_restore_verified']
+              assert world['far_normal_oracle_unverified'] and world['far_physical_acceptance_held'] and world['initial_protected']==world['final_protected']
+              assert all(score['checks'].values()) and same['restored_exact_owner'] and same['physical_acceptance_held'] and not same['visual_acceptance']
+              assert same['raw_masks']=={'card':19183,'eco':25682,'intersection':14649,'union':30216,'iou':14649/30216}
+              assert same['stable_eroded_intersection']==8194
+              # Exact path names from successful pinned diagnostic source and
+              # raw capture receipts. Do not copy any unselected original file.
+              receipts={}
+              for phase in ['clear','overcast','moon-down']:
+                  d=obj(prefix+phase+'-shared-vegetation-partial.json');assert d['source_resources_and_actual_world_snapshot_restored'] and d['partial_status']=='complete_shared_policy_actual_candidate_only'
+                  for x in d['rows']:receipts[x['id']]=x
+                  if phase=='clear':
+                      p=d['clear_same_owner_source'];assert p['same_world_and_owner_exact_restored'] and p['all_other_tree_owners_exact'] and p['physics_authority_same']
+                      for x in p['rows']:receipts[x['id']]=x
+                      for k in ['card_mask','eco_mask']:receipts[p[k]['row']['id']]=p[k]['row']
+              required=['clear-B-source','clear-same-owner-eco-lit','clear-same-owner-card-unlit','clear-same-owner-eco-unlit','clear-same-owner-card-mask','clear-same-owner-eco-mask','clear-same-owner-card-restored','clear-A','clear-C-calibrated']
+              optional=[['overcast-A','overcast-C-calibrated'],['moon-down-A','moon-down-C-calibrated'],['clear-A2']]
+              selected=[];used=0
+              def copy(path,name,b):
+                  global used
+                  assert pathlib.PurePosixPath(name).name==name and not (out/name).exists(); used+=len(b);assert used<=cap
+                  (out/name).write_bytes(b);selected.append({'original_path':path,'name':name,'bytes':len(b),'sha256':sha(b)})
+              def png(k):
+                  assert k in receipts; path=prefix+k+'.png';b=data(path)
+                  assert b[:8]==b'\x89PNG\r\n\x1a\n' and b[12:16]==b'IHDR' and struct.unpack('>II',b[16:24])==(1280,700)
+                  assert receipts[k]['size']==[1280,700] and receipts[k]['png_sha256']==sha(b)
+                  return path,k+'.png',b
+              for k in required:copy(*png(k))
+              for path in [prefix+'clear-same-owner-source-score.json',prefix+'EXIT.txt',top+'STATUS.txt',top+'authority-stage-restored.json',top+'family-stage-restored.json',top+'actual-stage-native-alpha-allmips.json']:
+                  copy(path,pathlib.PurePosixPath(path).name,data(path))
+              summary={'scope':'Targeted original native gameplay evidence only; no photoreal, global or physical Android acceptance. Summary derived from verified source ZIP, raw PNGs unmodified.','original_run_id':runid,'original_head_sha':head,'original_zip_sha256':digest,'original_review_checks':score['checks'],'same_owner_weather_response':score['same_owner_weather_response'],'phase_owner_metrics':{k:v['owners'] for k,v in score['stages'].items()},'world_receipts':{k:world[k] for k in ['actual_backend','normal_new','exact_protected_state_restored','actual_unstaged_live_restore_verified','far_normal_oracle_unverified','far_physical_acceptance_held','authority_clear','authority_overcast','authority_moon-down']},'normal_oracle_verified':False,'far_physical_acceptance_held':True,'visual_acceptance':False}
+              b=json.dumps(summary,indent=2).encode();assert len(b)<1024*1024 and used+len(b)<cap
+              (out/'technical-summary-derived.json').write_bytes(b);used+=len(b)
+              omitted=[]
+              for group in optional:
+                  candidates=[png(k) for k in group]
+                  if used+sum(len(x[2]) for x in candidates)+131072<=cap:
+                      for x in candidates:copy(*x)
+                  else:omitted.extend(group)
+              manifest={'original_artifact_id':aid,'original_artifact_name':original_name,'source_run_id':runid,'source_head_sha':head,'original_zip_bytes':size,'original_zip_sha256':digest,'original_zip_crc_integrity':True,'source_run_success':True,'scope':'selected original evidence, not archive split or reconstruction','selected_exact_files':selected,'derived_summary':{'name':'technical-summary-derived.json','bytes':len(b),'sha256':sha(b)},'optional_omitted_for_budget':omitted,'visual_accepted':False,'normal_oracle_verified':False,'far_physical_acceptance_held':True,'authorization':authorization}
+              manifest_b=json.dumps(manifest,indent=2).encode();assert used+len(manifest_b)<=cap
+              (out/'selection-manifest.json').write_bytes(manifest_b)
+              assert sum(x.stat().st_size for x in out.iterdir())<=cap
+          archive.unlink()
+          print('EXACT_TARGETED_ORIGINAL_EVIDENCE_SELECTED_NO_VISUAL_ACCEPTANCE',len(selected),'optional omitted',omitted)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-A151-Selected-Original-Gameplay-Evidence
+          path: ${{ runner.temp }}/a151-selected-original-evidence
+          if-no-files-found: error
+          compression-level: 6
+          retention-days: 30
