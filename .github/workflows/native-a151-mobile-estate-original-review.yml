@@ -1,20 +1,20 @@
-name: A151 original terrain Mobile full estate native review (isolated)
+name: A151 original terrain Mobile vegetation-first native baseline (isolated)
 on:
   push:
-    branches: [syn-a151-mobile-estate-original-review]
+    branches: [syn-a151-mobile-vegetation-baseline-review]
 permissions:
   contents: read
 jobs:
-  mobile_full_estate_review:
+  mobile_vegetation_baseline:
     runs-on: ubuntu-latest
     timeout-minutes: 65
     steps:
       - uses: actions/checkout@v4
-      - name: Exact full estate review source scope (no production/default changes)
+      - name: Exact vegetation review source scope (no production/default changes)
         shell: bash
         run: |
           set -euo pipefail
-          test "$GITHUB_REF_NAME" = syn-a151-mobile-estate-original-review
+          test "$GITHUB_REF_NAME" = syn-a151-mobile-vegetation-baseline-review
           git fetch --no-tags --depth=1 origin d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79
           mkdir -p "$RUNNER_TEMP/a151-mobile-estate-review" "$RUNNER_TEMP/a112-failure-diagnostics"
           python - <<'PY'
@@ -182,20 +182,6 @@ jobs:
             if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$log"; then return 1; fi
             checkpoint
           }
-          begin_gate a124_isolated_input_fixture
-          fixture="$RUNNER_TEMP/a124-input-fixture"
-          cp -a qa/source-fixtures/a124-input-back "$fixture"
-          for f in estate_player.gd estate_player_a77.gd estate_shortcuts_a89.gd immersive_hud_a95r2.gd mobile_touch_router_a84.gd mobile_touch_router_a89.gd gameplay_input_gate_s9.gd android_back_router_s10.gd; do cp "native/$f" "$fixture/$f"; done
-          export XDG_DATA_HOME="$RUNNER_TEMP/a124-input-fixture-data"
-          export XDG_CONFIG_HOME="$RUNNER_TEMP/a124-input-fixture-config"
-          "$godot" --headless --path "$fixture" --editor --import --quit 2>&1 | tee "$gate_log"
-          timeout 120 "$godot" --headless --path "$fixture" --resolution 1280x576 --quit-after 600 res://qa_input_fixture_s9.tscn 2>&1 | tee "$RUNNER_TEMP/a124-input-fixture.txt"
-          grep -Fq 'A122_S9_S10_ACTUAL_COMBINED_INPUT_BACK_PASS' "$RUNNER_TEMP/a124-input-fixture.txt"
-          timeout 120 "$godot" --headless --path "$fixture" --resolution 1280x576 --quit-after 600 res://qa_android_back_s10.tscn 2>&1 | tee "$RUNNER_TEMP/a124-back-fixture.txt"
-          grep -Fq 'A122_S9_S10_ACTUAL_OWNER_BACK_PASS' "$RUNNER_TEMP/a124-back-fixture.txt"
-          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a124-input-fixture.txt" "$RUNNER_TEMP/a124-back-fixture.txt"; then false; fi
-          unset XDG_DATA_HOME XDG_CONFIG_HOME
-          checkpoint
           expected="A136_LEAN_RESOURCES_OK $(python -c 'import json,sys;print(len(json.load(open(sys.argv[1]))["assets"]))' "$stage/a136-runtime-manifest.json")"
           strict "$RUNNER_TEMP/a112-assets.txt" "$expected" --script res://lean_check_a136.gd --quit-after 8000
           cp native/test_a125_raw_lawn_bin.gd "$stage/"
@@ -240,22 +226,6 @@ jobs:
           python tools/a133_avatar_texture_dedup/verify_stage.py --stage "$stage" --actual "$actual" --expected tools/a133_avatar_texture_dedup/final-proof.json --output "$RUNNER_TEMP/a133-full-stage-parity.json" 2>&1 | tee -a "$gate_log"
           rm -f "$stage/a133_avatar_stage_qa.gd" "$stage/a133_avatar_stage_qa.gd.uid" "$stage/a133_avatar_stage_qa.tscn" "$stage/a133_avatar_stage_models.json"
           unset XDG_DATA_HOME XDG_CONFIG_HOME
-          begin_gate a135_actual_map_input_fixture
-          fixture="$RUNNER_TEMP/a135-map-input"
-          cp -a qa/source-fixtures/a135-map-input "$fixture"
-          for f in estate_live_aerial_map_a97.gd estate_player.gd estate_player_a77.gd estate_interactable.gd estate_inventory.gd estate_sfx.gd game_state.gd joystick_overlay.gd mobile_hud_a84r2.gd mobile_quality_a76.gd; do cp "native/$f" "$fixture/$f"; done
-          export XDG_DATA_HOME="$RUNNER_TEMP/a135-map-input-data"
-          export XDG_CONFIG_HOME="$RUNNER_TEMP/a135-map-input-config"
-          "$godot" --headless --path "$fixture" --editor --import --quit 2>&1 | tee "$gate_log"
-          timeout 120 "$godot" --headless --path "$fixture" res://qa_map_navigation_s16.tscn 2>&1 | tee "$RUNNER_TEMP/a135-map-desktop.txt"
-          timeout 120 "$godot" --headless --path "$fixture" res://qa_map_navigation_s16.tscn -- --s16-mobile 2>&1 | tee "$RUNNER_TEMP/a135-map-mobile.txt"
-          grep -Fq 'S16_ACTUAL_MAP_NAV_INPUT_STATE_PASS {"assertions":16' "$RUNNER_TEMP/a135-map-desktop.txt"
-          grep -Fq 'S16_ACTUAL_MAP_NAV_INPUT_STATE_PASS {"assertions":36' "$RUNNER_TEMP/a135-map-mobile.txt"
-          timeout 120 "$godot" --headless --path "$fixture" --script res://test_estate_live_aerial_map_a97.gd 2>&1 | tee "$RUNNER_TEMP/a135-map-projection.txt"
-          grep -Fq 'A97_LIVE_MAP_PROJECTION_HEADLESS_PASS' "$RUNNER_TEMP/a135-map-projection.txt"
-          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$RUNNER_TEMP/a135-map-desktop.txt" "$RUNNER_TEMP/a135-map-mobile.txt" "$RUNNER_TEMP/a135-map-projection.txt"; then false; fi
-          unset XDG_DATA_HOME XDG_CONFIG_HOME
-          checkpoint
           # Actual source atlas CPU decode regression against BC3, ETC2 and
           # the imported lean Texture2D, with source GPU bytes unchanged.
           # Exact raw-development source first; never accept modified imported tangents.
@@ -318,20 +288,6 @@ jobs:
           checkpoint
           strict "$RUNNER_TEMP/a112-crop-atlas-cpu.txt" 'CROP_ATLAS_CPU_ACTUAL_COMPRESSED_PASS' --script res://test_crop_atlas_cpu_s2.gd --quit-after 3000 -- --require-imported-compressed
           rm -f "$stage/test_crop_atlas_cpu_s2.gd" "$stage/test_crop_atlas_cpu_s2.gd.uid"
-          # Bare startup verifies actual project.godot menu. New/Continue tests
-          # below use actual world QA wrapper, not a claim about physical Android.
-          begin_gate weather_audio_qa_copy
-          cp native/test_weather_audio_lifecycle.gd "$stage/"
-          checkpoint
-          strict "$RUNNER_TEMP/a112-weather-default.txt" 'WEATHER_AUDIO_LIFECYCLE_PASS explicit=false' --script res://test_weather_audio_lifecycle.gd --quit-after 3000
-          strict "$RUNNER_TEMP/a112-weather-explicit.txt" 'WEATHER_AUDIO_LIFECYCLE_PASS explicit=true' --script res://test_weather_audio_lifecycle.gd --quit-after 3000 -- --headless-weather-audio-qa
-          rm -f "$stage/test_weather_audio_lifecycle.gd" "$stage/test_weather_audio_lifecycle.gd.uid"
-          begin_gate world_sfx_qa_copy
-          cp native/test_world_sfx_lifecycle.gd "$stage/"
-          strict "$RUNNER_TEMP/a113-world-sfx-default.txt" 'WORLD_SFX_LIFECYCLE_PASS active=false' --script res://test_world_sfx_lifecycle.gd --quit-after 3000 -- --ordinary-qa
-          strict "$RUNNER_TEMP/a113-world-sfx-explicit.txt" 'WORLD_SFX_LIFECYCLE_PASS active=true' --script res://test_world_sfx_lifecycle.gd --quit-after 3000 -- --headless-world-sfx-qa
-          strict "$RUNNER_TEMP/a113-world-sfx-borrowed.txt" 'WORLD_SFX_LIFECYCLE_PASS active=true cycles=3 bus_restored=true borrowed=true' --script res://test_world_sfx_lifecycle.gd --quit-after 3000 -- --headless-world-sfx-qa --borrowed-world-sfx-bus
-          rm -f "$stage/test_world_sfx_lifecycle.gd" "$stage/test_world_sfx_lifecycle.gd.uid"
           begin_gate startup
           gate_log="$RUNNER_TEMP/a112-startup.txt"
           timeout 120 "$godot" --headless --path "$stage" --quit-after 120 -- --verify-default-startup 2>&1 | tee "$gate_log"
@@ -351,7 +307,7 @@ jobs:
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out/qa-import.log"; then false; fi
           python "$q/repair_ground_macro_cache.py" --stage "$stage" --phase verify --out "$out/ground-macro-after-qa-import.json"
           python "$q/stage.py" --repo "$PWD" --stage "$stage" --phase verify --out "$out/staged-identity.json"
-      - name: Actual explicit Vulkan Mobile native original-terrain estate (no Terrain3D)
+      - name: Actual explicit Vulkan Mobile vegetation-first native baseline (no Terrain3D)
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -366,19 +322,19 @@ jobs:
           export XDG_DATA_HOME="$RUNNER_TEMP/a151-mobile-world-data" XDG_CONFIG_HOME="$RUNNER_TEMP/a151-mobile-world-config" ELY_A151_MOBILE_ESTATE_OUT="$out"
           xvfb-run -a -s '-screen 0 1280x700x24' vulkaninfo --summary > "$out/vulkaninfo.txt"
           code=0
-          LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 900 --log "$out/native.log" -- xvfb-run -a -s '-screen 0 1280x700x24' "$godot" --path "$stage" --rendering-method mobile --rendering-driver vulkan --audio-driver Dummy --resolution 1280x700 --max-fps 30 -- --a150-grass-only --a150-grass-qa || code=$?
+          LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 600 --log "$out/native.log" -- xvfb-run -a -s '-screen 0 1280x700x24' "$godot" --path "$stage" --rendering-method mobile --rendering-driver vulkan --audio-driver Dummy --resolution 1280x700 --max-fps 30 -- --a150-grass-only --a150-grass-qa || code=$?
           printf 'exit=%s\n' "$code" > "$out/EXIT.txt"
           saved="$(find "$XDG_DATA_HOME" -type f -name elyfarm-a124-farm-life-review-save.json -print -quit || true)"
-          if [ -n "$saved" ]; then cp "$saved" "$out/actual-live-save.json"; fi
+          test -z "$saved" # No Save/Menu/Continue in this native vegetation baseline.
           test "$code" = 0
-          grep -Fq 'A151_MOBILE_ESTATE_ACTUAL_ROUTE_CAPTURED' "$out/native.log"
+          grep -Fq 'A151_VEG_ACTUAL_NATIVE_BASELINE_CAPTURED' "$out/native.log"
           python qa/source-fixtures/a151-mobile-estate-review/verify.py "$out" "$PWD"
           python qa/source-fixtures/a151-mobile-estate-review/stage.py --repo "$PWD" --stage "$stage" --phase verify --out "$out/staged-identity.json"
       - name: Upload all actual native raw evidence (always)
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ElyFarm-A151-Mobile-Original-Terrain-Whole-Estate-Review
+          name: ElyFarm-A151-Mobile-Vegetation-First-Native-Baseline
           path: |
             ${{ runner.temp }}/a151-mobile-estate-review
             ${{ runner.temp }}/a112-failure-diagnostics

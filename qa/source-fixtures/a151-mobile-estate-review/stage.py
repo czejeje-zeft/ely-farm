@@ -29,7 +29,8 @@ def main(repo,stage,out,phase):
   "night_owner_gate.gd":ROOT/"native/night_owner_gate.gd",
   "wet_history_replay_a151r4.gd":ROOT/"native/wet_history_replay_a151r4.gd",
   "sky_rd_analytic.gdshaderinc":ROOT/"native/sky_rd_analytic.gdshaderinc",
-  "mobile-terrain-source.json":ref,"mobile-sky-accepted.json":ROOT/"mobile-sky-accepted.json"}
+  "mobile-terrain-source.json":ref,"mobile-sky-accepted.json":ROOT/"mobile-sky-accepted.json",
+  "vegetation-gl-reference.json":ROOT/"vegetation-gl-reference.json"}
  if phase=="stage":
   assert sha(target)==RAW_SKY
   project_before=sha(project)

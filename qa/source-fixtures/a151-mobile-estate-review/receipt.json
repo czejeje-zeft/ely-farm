@@ -1,6 +1,6 @@
 {
   "base": "d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79",
-  "scope": "actual original terrain Mobile whole estate review only; no main or production source changes",
+  "scope": "Distinct normal-New vegetation-first actual native visual baseline only; no production/default change/Save/Continue",
   "isolated_renderer_pass": {
     "commit": "87ae5a4b91342a54157655a69eb2d7112210f540",
     "run": 52892145395,
@@ -13,8 +13,8 @@
   "night_helper": "03be843a614f56598a8aa5fc844fe62b0afaa4e7043d5cfcadf66ae147cc6141",
   "files": {
     "native/mobile_estate_route_qa.gd": {
-      "sha256": "da1c2b3ea88527debb10c9442274373c150e176a5e4912bc26fe8070b30050e3",
-      "bytes": 29842
+      "sha256": "e44220219d8b8c4ba62bf60c24f8b98d11d0d0261bedd0187cb99f282db146d1",
+      "bytes": 34368
     },
     "native/night_owner_gate.gd": {
       "sha256": "03be843a614f56598a8aa5fc844fe62b0afaa4e7043d5cfcadf66ae147cc6141",
@@ -37,16 +37,23 @@
       "bytes": 2885
     },
     "stage.py": {
-      "sha256": "96a318a906103d7f171a5ff0c7ac096550527bee908b92e863de80b2fad5766e",
-      "bytes": 4459
+      "sha256": "e6db4da8f83c81425df66b01e55e251ebf76f1ea9732c4407573107127605818",
+      "bytes": 4529
     },
     "verify.py": {
-      "sha256": "c4b4c2f95f7bc6d7777cb454ee5df93b2f271f14b03ef00d5e2aef0ead7055dd",
-      "bytes": 9119
+      "sha256": "67472122e7af791504c0ea7670217401c9e80d2e82212832b234801ce4155937",
+      "bytes": 9675
     },
     "README.md": {
-      "sha256": "11422f5498b42e54034e73e5ef0c81304a40a4f118e45f97998f5e0190ec2123",
-      "bytes": 4506
+      "sha256": "6fa2491836859e408c70b6ea7be51f9ced641bf487f339e5b7e48552d4a060e4",
+      "bytes": 3615
+    },
+    "vegetation-gl-reference.json": {
+      "sha256": "9a436e5f8c1b6bde7bd0a148ac2d0319aa74dae77944f3397fe647771168e491",
+      "bytes": 34257
     }
-  }
+  },
+  "review_parent": "d794034af16510fe03af50008a28caf59fc82186",
+  "vegetation_gl_reference_sha256": "9a436e5f8c1b6bde7bd0a148ac2d0319aa74dae77944f3397fe647771168e491",
+  "native_watchdog_seconds": 600
 }

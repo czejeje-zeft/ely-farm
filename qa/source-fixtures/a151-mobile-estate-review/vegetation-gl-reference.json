@@ -1,0 +1,847 @@
+{
+  "scope": "Archived actual GL vegetation camera/time/source-light witness only. R5 Terrain3D active in archived GL; current Mobile uses original terrain, so substrate/IBL spatial differences and dynamic plants prevent pure renderer/full-raster attribution. No claim pixel-perfect/full-scene equality.",
+  "archive_library": "libfile_fde3_f-4d5793d7eaa08191bf2e36d72d3aeb46_8b63caf20ef8819198f754f8ee8ce250",
+  "archive_sha256": "a345c3b0801539433b0e4d27f24160da342b2ec8b6979dfb99ef40927cf57dd2",
+  "proof_path": "a151-runtime-review/grass-r5/a151-proof.json",
+  "proof_sha256": "af9724b0fa7efb55de3f90cf7684d3df99e3a7ed64925a02b8a6dc936b5da4b7",
+  "source_camera_fov_degrees": 72,
+  "source_camera_fov_basis": "Canonical native/estate_player.gd line71 first_camera.fov=72; exact canonical native/a150_grass_runtime_qa.gd lines40-42 same direct camera formula.",
+  "source_pose_target": [
+    -75.25,
+    0.116868,
+    -77.75
+  ],
+  "views": {
+    "clear-grass-6m": {
+      "gl_id": "day-6m-original",
+      "png_path": "a151-runtime-review/grass-r5/day-6m-original.png",
+      "png_sha256": "de72fa5a09deb9467bb2036a017d3184a95c485430a539d620079b5769d5a9cc",
+      "camera": "[X: (0.0, -0.0, -1.0), Y: (-0.25, 0.968246, -0.0), Z: (0.968246, 0.25, 0.0), O: (-69.44052, 1.616868, -77.75)]",
+      "clock": {
+        "elapsed_game_ms": 12483000000,
+        "fractional_game_ms": 0.0,
+        "paused": true,
+        "real_to_game": 10.0,
+        "start_local_unix": 1798761600,
+        "version": 1
+      },
+      "size": [
+        1280,
+        700
+      ],
+      "scale": 1.0,
+      "msaa": 0,
+      "fov": 72,
+      "weather": {
+        "seed": 149217,
+        "source_index": 29771,
+        "source_local_unix": 1685012400,
+        "nominal_local_unix": 1811244600.0,
+        "cloud_cover_pct": 13.5,
+        "rain_mm_per_hr": 0.0,
+        "solar_wm2": 794.0,
+        "time": "11:30",
+        "source_year": 2023
+      },
+      "sun": {
+        "directional_shadow_max_distance": 16.0,
+        "global_transform": "[X: (-0.994147, 0.0, -0.108038), Y: (-0.100738, 0.361333, 0.926979), Z: (0.039038, 0.932437, -0.359218), O: (0.0, 0.0, 0.0)]",
+        "light_angular_distance": 0.0,
+        "light_color": "(0.9412, 0.9647, 0.9412, 1.0)",
+        "light_energy": 0.622542321681976,
+        "light_specular": 1.0,
+        "shadow_enabled": true
+      },
+      "environment": {
+        "adjustment_brightness": 1.0,
+        "adjustment_contrast": 1.0349999666214,
+        "adjustment_enabled": true,
+        "adjustment_saturation": 0.930000007152557,
+        "ambient_light_color": "(0.902, 0.902, 0.898, 1.0)",
+        "ambient_light_energy": 0.370000004768372,
+        "ambient_light_sky_contribution": 1.0,
+        "ambient_light_source": 2,
+        "fog_density": 0.00015999999595806,
+        "fog_enabled": true,
+        "fog_light_color": "(0.7569, 0.8157, 0.8157, 1.0)",
+        "reflected_light_source": 0,
+        "ssao_enabled": false,
+        "ssil_enabled": false,
+        "tonemap_exposure": 1.0,
+        "tonemap_mode": 2,
+        "tonemap_white": 1.0,
+        "volumetric_fog_density": 0.0500000007450581,
+        "volumetric_fog_enabled": false
+      },
+      "source_terrain_active": true,
+      "source_tile_visible": false,
+      "six_frames_ms": 19367.394
+    },
+    "overcast-grass-6m": {
+      "gl_id": "rain-6m-original",
+      "png_path": "a151-runtime-review/grass-r5/rain-6m-original.png",
+      "png_sha256": "4f9fa6a38dfd9671a5f26d1e59be01a7caaebd96005937d7b3b901805a94ef60",
+      "camera": "[X: (0.0, -0.0, -1.0), Y: (-0.25, 0.968246, -0.0), Z: (0.968246, 0.25, 0.0), O: (-69.44052, 1.616868, -77.75)]",
+      "clock": {
+        "elapsed_game_ms": 10422000000,
+        "fractional_game_ms": 0.0,
+        "paused": true,
+        "real_to_game": 10.0,
+        "start_local_unix": 1798761600,
+        "version": 1
+      },
+      "size": [
+        1280,
+        700
+      ],
+      "scale": 1.0,
+      "msaa": 0,
+      "fov": 72,
+      "weather": {
+        "seed": 149217,
+        "source_index": 29199,
+        "source_local_unix": 1682953200,
+        "nominal_local_unix": 1809183600.0,
+        "cloud_cover_pct": 94.0,
+        "rain_mm_per_hr": 1.5,
+        "solar_wm2": 211.0,
+        "time": "15:00",
+        "source_year": 2023
+      },
+      "sun": {
+        "directional_shadow_max_distance": 16.0,
+        "global_transform": "[X: (-0.330497, 0.0, 0.943807), Y: (0.585218, 0.784554, 0.204928), Z: (-0.740467, 0.620061, -0.259293), O: (0.0, 0.0, 0.0)]",
+        "light_angular_distance": 0.0,
+        "light_color": "(0.9412, 0.9647, 0.9412, 1.0)",
+        "light_energy": 0.0165714509785175,
+        "light_specular": 1.0,
+        "shadow_enabled": true
+      },
+      "environment": {
+        "adjustment_brightness": 1.0,
+        "adjustment_contrast": 1.0349999666214,
+        "adjustment_enabled": true,
+        "adjustment_saturation": 0.930000007152557,
+        "ambient_light_color": "(0.902, 0.902, 0.898, 1.0)",
+        "ambient_light_energy": 0.349967241287231,
+        "ambient_light_sky_contribution": 1.0,
+        "ambient_light_source": 2,
+        "fog_density": 0.000877389509696513,
+        "fog_enabled": true,
+        "fog_light_color": "(0.7569, 0.8157, 0.8157, 1.0)",
+        "reflected_light_source": 0,
+        "ssao_enabled": false,
+        "ssil_enabled": false,
+        "tonemap_exposure": 1.0,
+        "tonemap_mode": 2,
+        "tonemap_white": 1.0,
+        "volumetric_fog_density": 0.0500000007450581,
+        "volumetric_fog_enabled": false
+      },
+      "source_terrain_active": true,
+      "source_tile_visible": false,
+      "six_frames_ms": 8762.638
+    },
+    "clear-grass-2m": {
+      "gl_id": "day-2m-original",
+      "png_path": "a151-runtime-review/grass-r5/day-2m-original.png",
+      "png_sha256": "d67328e3fe2310e4b59b8c975bd463a0979dcb53114c6bb0027c493eae0110fd",
+      "camera": "[X: (0.0, -0.0, -1.0), Y: (-0.75, 0.661438, -0.0), Z: (0.661438, 0.75, 0.0), O: (-73.92712, 1.616868, -77.75)]",
+      "clock": {
+        "elapsed_game_ms": 12483000000,
+        "fractional_game_ms": 0.0,
+        "paused": true,
+        "real_to_game": 10.0,
+        "start_local_unix": 1798761600,
+        "version": 1
+      },
+      "size": [
+        1280,
+        700
+      ],
+      "scale": 1.0,
+      "msaa": 0,
+      "fov": 72,
+      "weather": {
+        "seed": 149217,
+        "source_index": 29771,
+        "source_local_unix": 1685012400,
+        "nominal_local_unix": 1811244600.0,
+        "cloud_cover_pct": 13.5,
+        "rain_mm_per_hr": 0.0,
+        "solar_wm2": 794.0,
+        "time": "11:30",
+        "source_year": 2023
+      },
+      "sun": {
+        "directional_shadow_max_distance": 16.0,
+        "global_transform": "[X: (-0.994147, 0.0, -0.108038), Y: (-0.100738, 0.361333, 0.926979), Z: (0.039038, 0.932437, -0.359218), O: (0.0, 0.0, 0.0)]",
+        "light_angular_distance": 0.0,
+        "light_color": "(0.9412, 0.9647, 0.9412, 1.0)",
+        "light_energy": 0.622542321681976,
+        "light_specular": 1.0,
+        "shadow_enabled": true
+      },
+      "environment": {
+        "adjustment_brightness": 1.0,
+        "adjustment_contrast": 1.0349999666214,
+        "adjustment_enabled": true,
+        "adjustment_saturation": 0.930000007152557,
+        "ambient_light_color": "(0.902, 0.902, 0.898, 1.0)",
+        "ambient_light_energy": 0.370000004768372,
+        "ambient_light_sky_contribution": 1.0,
+        "ambient_light_source": 2,
+        "fog_density": 0.00015999999595806,
+        "fog_enabled": true,
+        "fog_light_color": "(0.7569, 0.8157, 0.8157, 1.0)",
+        "reflected_light_source": 0,
+        "ssao_enabled": false,
+        "ssil_enabled": false,
+        "tonemap_exposure": 1.0,
+        "tonemap_mode": 2,
+        "tonemap_white": 1.0,
+        "volumetric_fog_density": 0.0500000007450581,
+        "volumetric_fog_enabled": false
+      },
+      "source_terrain_active": true,
+      "source_tile_visible": false,
+      "six_frames_ms": 7989.516
+    }
+  },
+  "source_camera_blobs": {
+    "native/estate_player.gd": "fc2f5af9211da02c80829b9a886f86f1d5f55b1e",
+    "native/a150_grass_runtime_qa.gd": "169fe219288d3d5fb2804f207940b6e9580a86ce"
+  },
+  "vegetation_identity_reference": {
+    "scope": "Prior actual native owner source receipt in same archived proof; compare static resource/material properties and source texture paths only, not GPU image hashes or per-pixel ownership. Far registry not visibility mask. No direct renderer attribution even on identity match.",
+    "calathea_selection_sha256": "80c577deb39ca48517e6ee19f41807c442780b4824119319134fb5628d552ba6",
+    "calathea_batches": [
+      {
+        "count": 2,
+        "buffer_sha256": "d14efdccd5f450dccd199958f4f33eeb5bfc3af0137b9dc584c31171da5ddeb9",
+        "cast_shadow": 1,
+        "layers": 1,
+        "transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-70.5, 0.04, -90.0)]",
+        "visible": true,
+        "name": "calathea-a-0--1-2",
+        "material": {
+          "albedo_color": "(1.0, 1.0, 1.0, 1.0)",
+          "albedo_texture": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid_calathea_orbifolia_01_diff.png",
+          "alpha_antialiasing_edge": 0.300000011920929,
+          "alpha_antialiasing_mode": 0,
+          "alpha_scissor_threshold": 0.319999992847443,
+          "ao_enabled": false,
+          "ao_texture": "",
+          "backlight": "(0.0, 0.0, 0.0, 1.0)",
+          "backlight_enabled": false,
+          "class": "StandardMaterial3D",
+          "cull_mode": 2,
+          "emission": "(0.0, 0.0, 0.0, 1.0)",
+          "emission_enabled": false,
+          "emission_energy_multiplier": 1.0,
+          "metallic": 0.0,
+          "metallic_specular": 0.5,
+          "metallic_texture": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid_calathea_orbifolia_01_rough.jpg",
+          "normal_enabled": true,
+          "normal_scale": 1.0,
+          "normal_texture": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid_calathea_orbifolia_01_nor_gl.jpg",
+          "resource": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb::StandardMaterial3D_kd5ix",
+          "roughness": 1.0,
+          "roughness_texture": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid_calathea_orbifolia_01_rough.jpg",
+          "shading_mode": 1,
+          "texture_filter": 3,
+          "transparency": 2,
+          "uv1_offset": "(0.0, 0.0, 0.0)",
+          "uv1_scale": "(1.0, 1.0, 1.0)",
+          "uv1_triplanar": false
+        }
+      },
+      {
+        "count": 1,
+        "buffer_sha256": "b4333312db2f3e3536de31971bcb97a7bd7f3772338d926343590090c4e4ff42",
+        "cast_shadow": 1,
+        "layers": 1,
+        "transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-70.5, 0.04, -90.0)]",
+        "visible": true,
+        "name": "calathea-a-0--1-3",
+        "material": {
+          "albedo_color": "(1.0, 1.0, 1.0, 1.0)",
+          "albedo_texture": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid_calathea_orbifolia_01_diff.png",
+          "alpha_antialiasing_edge": 0.300000011920929,
+          "alpha_antialiasing_mode": 0,
+          "alpha_scissor_threshold": 0.319999992847443,
+          "ao_enabled": false,
+          "ao_texture": "",
+          "backlight": "(0.0, 0.0, 0.0, 1.0)",
+          "backlight_enabled": false,
+          "class": "StandardMaterial3D",
+          "cull_mode": 2,
+          "emission": "(0.0, 0.0, 0.0, 1.0)",
+          "emission_enabled": false,
+          "emission_energy_multiplier": 1.0,
+          "metallic": 0.0,
+          "metallic_specular": 0.5,
+          "metallic_texture": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid_calathea_orbifolia_01_rough.jpg",
+          "normal_enabled": true,
+          "normal_scale": 1.0,
+          "normal_texture": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid_calathea_orbifolia_01_nor_gl.jpg",
+          "resource": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid.glb::StandardMaterial3D_kd5ix",
+          "roughness": 1.0,
+          "roughness_texture": "res://assets/generated/plant-a12/calathea_orbifolia_01_a-mid_calathea_orbifolia_01_rough.jpg",
+          "shading_mode": 1,
+          "texture_filter": 3,
+          "transparency": 2,
+          "uv1_offset": "(0.0, 0.0, 0.0)",
+          "uv1_scale": "(1.0, 1.0, 1.0)",
+          "uv1_triplanar": false
+        }
+      }
+    ],
+    "island02_6m_source_scene": "res://assets/generated/tree-a26/island_tree_02-eco.glb",
+    "island02_6m_slots": [
+      {
+        "scene": "res://assets/generated/tree-a26/island_tree_02-eco.glb",
+        "transform": "[X: (0.545568, 0.0, 1.520856), Y: (0.0, 1.615749, 0.0), Z: (-1.520856, 0.0, 0.545568), O: (-78.00194, -0.042513, -74.96168)]",
+        "cast_shadow": 0,
+        "layers": 1,
+        "surface": 0,
+        "visible": true,
+        "material": {
+          "albedo_color": "(1.0, 1.0, 1.0, 1.0)",
+          "albedo_texture": "res://assets/generated/tree-a26/a26-shared-2ca2706adc5bde6bc46f-material.jpg",
+          "alpha_antialiasing_edge": 0.300000011920929,
+          "alpha_antialiasing_mode": 0,
+          "alpha_scissor_threshold": 0.5,
+          "ao_enabled": false,
+          "ao_texture": "",
+          "backlight": "(0.0, 0.0, 0.0, 1.0)",
+          "backlight_enabled": false,
+          "class": "StandardMaterial3D",
+          "cull_mode": 2,
+          "emission": "(0.0, 0.0, 0.0, 1.0)",
+          "emission_enabled": false,
+          "emission_energy_multiplier": 1.0,
+          "metallic": 0.0,
+          "metallic_specular": 0.5,
+          "metallic_texture": "res://assets/generated/tree-a26/a26-shared-89e20810f61423157831-material.jpg",
+          "normal_enabled": true,
+          "normal_scale": 1.0,
+          "normal_texture": "res://assets/generated/tree-a26/a26-shared-3b088058cd9c8759f1ee-normal.jpg",
+          "resource": "res://assets/generated/tree-a26/island_tree_02-eco.glb::StandardMaterial3D_jb8nn",
+          "roughness": 1.0,
+          "roughness_texture": "res://assets/generated/tree-a26/a26-shared-89e20810f61423157831-material.jpg",
+          "shading_mode": 1,
+          "texture_filter": 5,
+          "transparency": 0,
+          "uv1_offset": "(0.0, 0.0, 0.0)",
+          "uv1_scale": "(1.0, 1.0, 1.0)",
+          "uv1_triplanar": false
+        }
+      },
+      {
+        "scene": "res://assets/generated/tree-a26/island_tree_02-eco.glb",
+        "transform": "[X: (0.545568, 0.0, 1.520856), Y: (0.0, 1.615749, 0.0), Z: (-1.520856, 0.0, 0.545568), O: (-78.00194, -0.042513, -74.96168)]",
+        "cast_shadow": 0,
+        "layers": 1,
+        "surface": 1,
+        "visible": true,
+        "material": {
+          "albedo_color": "(1.0, 1.0, 1.0, 1.0)",
+          "albedo_texture": "res://assets/generated/tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+          "alpha_antialiasing_edge": 0.140000000596046,
+          "alpha_antialiasing_mode": 1,
+          "alpha_scissor_threshold": 0.340000003576279,
+          "ao_enabled": false,
+          "ao_texture": "",
+          "backlight": "(0.12, 0.2, 0.09, 1.0)",
+          "backlight_enabled": true,
+          "class": "StandardMaterial3D",
+          "cull_mode": 2,
+          "emission": "(0.0, 0.0, 0.0, 1.0)",
+          "emission_enabled": false,
+          "emission_energy_multiplier": 1.0,
+          "metallic": 0.0,
+          "metallic_specular": 0.5,
+          "metallic_texture": "res://assets/generated/tree-a26/a26-shared-cf4d604711d955d74a13-material.jpg",
+          "normal_enabled": true,
+          "normal_scale": 1.0,
+          "normal_texture": "res://assets/generated/tree-a26/a26-shared-36f926fdd322ef4bdbff-normal.png",
+          "resource": "res://assets/generated/tree-a26/island_tree_02-eco.glb::StandardMaterial3D_t0g06",
+          "roughness": 1.0,
+          "roughness_texture": "res://assets/generated/tree-a26/a26-shared-cf4d604711d955d74a13-material.jpg",
+          "shading_mode": 1,
+          "texture_filter": 5,
+          "transparency": 2,
+          "uv1_offset": "(0.0, 0.0, 0.0)",
+          "uv1_scale": "(1.0, 1.0, 1.0)",
+          "uv1_triplanar": false
+        }
+      },
+      {
+        "scene": "res://assets/generated/tree-a26/island_tree_02-eco.glb",
+        "transform": "[X: (0.545568, 0.0, 1.520856), Y: (0.0, 1.615749, 0.0), Z: (-1.520856, 0.0, 0.545568), O: (-78.00194, -0.042513, -74.96168)]",
+        "cast_shadow": 0,
+        "layers": 1,
+        "surface": 2,
+        "visible": true,
+        "material": {
+          "albedo_color": "(1.0, 1.0, 1.0, 1.0)",
+          "albedo_texture": "res://assets/generated/tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+          "alpha_antialiasing_edge": 0.300000011920929,
+          "alpha_antialiasing_mode": 0,
+          "alpha_scissor_threshold": 0.5,
+          "ao_enabled": false,
+          "ao_texture": "",
+          "backlight": "(0.0, 0.0, 0.0, 1.0)",
+          "backlight_enabled": false,
+          "class": "StandardMaterial3D",
+          "cull_mode": 2,
+          "emission": "(0.0, 0.0, 0.0, 1.0)",
+          "emission_enabled": false,
+          "emission_energy_multiplier": 1.0,
+          "metallic": 0.0,
+          "metallic_specular": 0.5,
+          "metallic_texture": "res://assets/generated/tree-a26/a26-shared-a39d8291ba54adf1ca42-material.jpg",
+          "normal_enabled": true,
+          "normal_scale": 0.5,
+          "normal_texture": "res://assets/generated/tree-a26/a26-shared-e4cac77b4f35ad47ba4f-normal.jpg",
+          "resource": "res://assets/generated/tree-a26/island_tree_02-eco.glb::StandardMaterial3D_htwmf",
+          "roughness": 1.0,
+          "roughness_texture": "res://assets/generated/tree-a26/a26-shared-a39d8291ba54adf1ca42-material.jpg",
+          "shading_mode": 1,
+          "texture_filter": 5,
+          "transparency": 0,
+          "uv1_offset": "(0.0, -2.4, 0.0)",
+          "uv1_scale": "(15.0, 3.4, 1.0)",
+          "uv1_triplanar": false
+        }
+      }
+    ],
+    "far_registry": [
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_card_a31_a122.gdshader",
+        "code_sha256": "e569fd099761ad81b9b6d54091934de1f35cd00496394b74f60a863f226ba1d8",
+        "textures": {
+          "canopy": "res://assets/generated/world/tree-photo.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_card_a31_a122.gdshader",
+        "code_sha256": "e569fd099761ad81b9b6d54091934de1f35cd00496394b74f60a863f226ba1d8",
+        "textures": {
+          "canopy": "res://assets/generated/world/tree-photo2.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_card_a73_a122.gdshader",
+        "code_sha256": "840082c09241691d952b3a4add4744626c6990c856544d6f5f249176f9189f1d",
+        "textures": {
+          "card0": "res://assets/generated/tree-a26/island_tree_01-card-0.png",
+          "card1": "res://assets/generated/tree-a26/island_tree_01-card-1.png",
+          "card2": "res://assets/generated/tree-a26/island_tree_01-card-2.png",
+          "card3": "res://assets/generated/tree-a26/island_tree_01-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_card_a73_a122.gdshader",
+        "code_sha256": "840082c09241691d952b3a4add4744626c6990c856544d6f5f249176f9189f1d",
+        "textures": {
+          "card0": "res://assets/generated/tree-a26/island_tree_02-card-0.png",
+          "card1": "res://assets/generated/tree-a26/island_tree_02-card-1.png",
+          "card2": "res://assets/generated/tree-a26/island_tree_02-card-2.png",
+          "card3": "res://assets/generated/tree-a26/island_tree_02-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-1.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-0.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-0.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-2.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-1.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-2.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-2.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-0.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-1.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-1.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-2.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-0.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-1.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-2.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-2.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-1.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-0.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-0.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-0.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-0.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-1.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-2.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-1.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-2.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-0.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-1.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-0.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_01-card-3.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-a26/island_tree_02-card-2.png"
+        }
+      },
+      {
+        "class": "ShaderMaterial",
+        "resource": "",
+        "shader": "res://forest_standard_card_a122.gdshader",
+        "code_sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+        "textures": {
+          "canopy": "res://assets/generated/tree-candidates/broadleaf-card-3.png"
+        }
+      }
+    ],
+    "island02_6m_child_mesh_origin": [
+      -78.00194,
+      -0.042513,
+      -74.96168
+    ],
+    "island02_6m_child_mesh_origin_string": "(-78.00194, -0.042513, -74.96168)",
+    "island02_6m_logical_owner": {
+      "index": 6,
+      "root": [
+        -78,
+        -0.07,
+        -75
+      ],
+      "height": 5.5,
+      "yaw": 11.34,
+      "species": "island_tree_02",
+      "high": false,
+      "near_scene": "res://assets/generated/tree-a26/island_tree_02-eco.glb",
+      "source_pins_sha256": "ee637274f1119ad363cc140c31cb1941de971e1f14705594cd88ecd37d8ef11a",
+      "prior_exact_owner_gate_sha256": "417aaac6203d141accae9ea7b6d420306764c09bc34feb06ab381286ae874519",
+      "yaw_gate": "previous owner6 gate abs(wrapf(owner.rotation.y-11.34,-PI,PI)) < .0001; position exact native Vector3, no proximity-based owner search"
+    }
+  }
+}
