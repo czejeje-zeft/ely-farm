@@ -1,4 +1,4 @@
-# SEALED: root approved one independently reviewed typed Color + same-owner clear lit/unlit native diagnostic; no production/visual/physical acceptance.
+# SEALED: root approved one exact independently reviewed actual same-owner MID geometry-first native diagnostic; no production/visual/physical acceptance.
 name: A151 actual common world vegetation policy (QA only)
 on:
   push:
@@ -20,7 +20,7 @@ jobs:
           test "$GITHUB_REF_NAME" = syn-a151-common-world-vegetation-policy-review
           mkdir -p "$RUNNER_TEMP/a151-runtime-review" "$RUNNER_TEMP/a151-vegetation-overlay"
           git fetch --no-tags --depth=1 origin "$base"
-          git fetch --no-tags --depth=1 origin bcff7224988444b18301a12b4d0aa4b048914886
+          git fetch --no-tags --depth=1 origin e4327b5518299b75fed5a98b1addf211593be827
           python - <<'PY'
           import hashlib,json,pathlib,subprocess,os,shutil
           P=pathlib.Path
@@ -28,16 +28,16 @@ jobs:
           prefix=P("qa/source-fixtures/a151-common-world-vegetation")
           flow=".github/workflows/native-a151-common-world-vegetation-policy.yml"
           manifest=prefix/"INTEGRATION-MANIFEST.json"
-          assert hashlib.sha256(manifest.read_bytes()).hexdigest()=="a4c0c143d2072b9c7df3645e8c6e5b135c67eac129ab5e7de51707caf4ebfc1c"
+          assert hashlib.sha256(manifest.read_bytes()).hexdigest()=="1b36ad7564ec794675ca2db88d02ebaea1a775e653f263b7b7849ec8c89acf74"
           expected=json.loads(manifest.read_text())["files"]
           def git(*a):return subprocess.check_output(["git",*a]).decode().strip()
           assert git("rev-parse",base+"^{tree}")=="d1c47d5c4ea54ce5af79ec924ae7aba80aaaaa2e"
-          repair_authorization="ROOT_APPROVED_2026-12-31T10:25:09Z_TYPED_COLOR_SAME_OWNER_REVIEW_479f4460a9daa72f2f38df0f3f21c7dad84889b05db5dc2d7307fc08b66d829a_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
-          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact typed-color and same-owner native diagnostic not yet authorized"
-          previous="bcff7224988444b18301a12b4d0aa4b048914886"
+          repair_authorization="ROOT_APPROVED_2026-12-31T10:57:52Z_MID_GEOMETRY_FIRST_REVIEW_37bc504857ea11c3e562aa59b80ee2bf61c8e4eb51f43e7e7aec3ee3241a7bfa_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
+          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact MID geometry-first diagnostic not yet authorized"
+          previous="e4327b5518299b75fed5a98b1addf211593be827"
           assert [x.split()[1] for x in git("cat-file","-p","HEAD").splitlines() if x.startswith("parent ")]==[previous]
-          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="0f04075ee1f23230276ad712d64af56f1a6d0edc1cce49b33c72dc6f6420781b"
-          assert set(git("diff","--name-status","--no-renames",previous,"HEAD").splitlines())=={"M\t"+flow,*["M\t"+str(prefix/n) for n in ['mode-source-review.json', 'mode-appearance-review.json', 'review-config.json', 'shared_vegetation_policy_qa.gd', 'shared_vegetation_policy_route.gd', 'INTEGRATION-MANIFEST.json']],*["A\t"+str(prefix/n) for n in ['vegetation_lighting_policy_runtime_color.gd', 'family_visible_view_registry_runtime_color.gd', 'same_owner_far_probe.gd', 'score_same_owner_far.py']]}
+          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="b1ef8b047005ca9cc2311a484a733343c39c4781494890d43ef22de99e583597"
+          assert set(git("diff","--name-status","--no-renames",previous,"HEAD").splitlines())=={"M\t"+flow,*["M\t"+str(prefix/n) for n in ['same_owner_far_probe.gd', 'score_same_owner_far.py', 'INTEGRATION-MANIFEST.json']],*["A\t"+str(prefix/n) for n in ['family_lod_eligibility.gd']]}
           delta=dict((x.split("\t",1)[1],x.split("\t",1)[0]) for x in git("diff","--name-status","--no-renames",base,"HEAD").splitlines())
           assert delta=={p:"A" for p in [*[str(prefix/n) for n in expected],str(manifest),flow]},delta
           overlay=P(os.environ["RUNNER_TEMP"])/"a151-vegetation-overlay"
@@ -52,7 +52,7 @@ jobs:
           for mode,approval in cfg["approvals"].items():
               review=json.loads((overlay/P(approval["external_review_path"].removeprefix("res://"))).read_text())
               assert approval["runtime_color_review_status"]==review["runtime_color_review_status"]==cfg["runtime_color_review_status"]
-          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"typed_color_same_owner_authorization":repair_authorization}
+          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"geometry_first_mid_authorization":repair_authorization}
           (P(os.environ["RUNNER_TEMP"])/"a151-runtime-review"/"vegetation-overlay-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
           print("A151_COMMON_WORLD_EXACT_QA_OVERLAY_PASS")
           PY
@@ -634,7 +634,7 @@ jobs:
           stage="$RUNNER_TEMP/a136-native"; qa="$RUNNER_TEMP/a151-vegetation-overlay"; out="$RUNNER_TEMP/a151-runtime-review"
           python "$qa/stage_authority_qa.py" apply --stage "$stage" --backup "$RUNNER_TEMP/world-light-authority-backup" --overlay "$qa"
           cp "$RUNNER_TEMP/world-light-authority-backup/receipt.json" "$out/authority-stage-applied.json"
-          for f in shared_vegetation_policy_qa.gd shared_vegetation_policy_route.gd shared_vegetation_policy_boot.gd vegetation_lighting_policy.gd world_material_rule_validator.gd family_visible_view_registry.gd vegetation_lighting_policy_runtime_color.gd family_visible_view_registry_runtime_color.gd same_owner_far_probe.gd family-source-manifest.json island02-payload-manifest.json review-config.json mode-source-review.json mode-appearance-review.json; do
+          for f in shared_vegetation_policy_qa.gd shared_vegetation_policy_route.gd shared_vegetation_policy_boot.gd vegetation_lighting_policy.gd world_material_rule_validator.gd family_visible_view_registry.gd vegetation_lighting_policy_runtime_color.gd family_visible_view_registry_runtime_color.gd same_owner_far_probe.gd family_lod_eligibility.gd family-source-manifest.json island02-payload-manifest.json review-config.json mode-source-review.json mode-appearance-review.json; do
             test ! -e "$stage/$f"; cp "$qa/$f" "$stage/$f"; cmp "$qa/$f" "$stage/$f"
           done
           godot=Godot_v4.8-stable_linux.x86_64
@@ -677,7 +677,7 @@ jobs:
             cp "$stage/acquire-fixture-receipt.json" "$out/actual-stage-family-acquire-partial.json"
             rm -- "$stage/acquire-fixture-receipt.json"
           fi
-          for f in acquire_fixture.gd actual_stage_family_alpha_qa.gd vegetation_light_qa.gd vegetation_gl_route.gd vegetation_gl_compiler.gd family_card_compile_qa.gd family_card_world_light_v1.gdshader shared_vegetation_policy_qa.gd shared_vegetation_policy_route.gd shared_vegetation_policy_boot.gd vegetation_lighting_policy.gd world_material_rule_validator.gd family_visible_view_registry.gd vegetation_lighting_policy_runtime_color.gd family_visible_view_registry_runtime_color.gd same_owner_far_probe.gd family-source-manifest.json island02-payload-manifest.json review-config.json mode-source-review.json mode-appearance-review.json; do
+          for f in acquire_fixture.gd actual_stage_family_alpha_qa.gd vegetation_light_qa.gd vegetation_gl_route.gd vegetation_gl_compiler.gd family_card_compile_qa.gd family_card_world_light_v1.gdshader shared_vegetation_policy_qa.gd shared_vegetation_policy_route.gd shared_vegetation_policy_boot.gd vegetation_lighting_policy.gd world_material_rule_validator.gd family_visible_view_registry.gd vegetation_lighting_policy_runtime_color.gd family_visible_view_registry_runtime_color.gd same_owner_far_probe.gd family_lod_eligibility.gd family-source-manifest.json island02-payload-manifest.json review-config.json mode-source-review.json mode-appearance-review.json; do
             if [ -e "$stage/$f" ]; then cmp "$qa/$f" "$stage/$f"; rm -- "$stage/$f"; fi
             if [ -e "$stage/$f.uid" ]; then rm -- "$stage/$f.uid"; fi
           done

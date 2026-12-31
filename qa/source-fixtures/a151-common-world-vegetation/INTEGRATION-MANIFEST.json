@@ -219,14 +219,19 @@
       "git_blob": "7acfa09419294af56e90c2ef42fe5a72389be482"
     },
     "same_owner_far_probe.gd": {
-      "bytes": 11357,
-      "sha256": "edd179ac7382e84bdbaf63f725abdfb4438ad7665a5d68c4908b8eaf25c60493",
-      "git_blob": "1927b3edb0f47fa6a47cfc8d73c55d1a6fb7d353"
+      "bytes": 16902,
+      "sha256": "37f273eab9d28da89c75a9f94838ba6d0c232a9e00e247995f914d0a8a583827",
+      "git_blob": "b6a8eb42743095f80c9a3d5abbe95370f2d4410d"
     },
     "score_same_owner_far.py": {
-      "bytes": 5411,
-      "sha256": "ceb8ec2aea21710c117e63b233e8ebb1bfc9c36d1aa0a82ea49b2a1c18fe5006",
-      "git_blob": "5bf9626b2c091d6a46150b6eaa8851574c6c51c5"
+      "bytes": 8837,
+      "sha256": "81a5e9b9cef6bd9fce0e87912949990c6dba902cb51497c0359713b2305ebd3d",
+      "git_blob": "12985000a08e4fc7c1b27dc0d081c1e6c74e2854"
+    },
+    "family_lod_eligibility.gd": {
+      "bytes": 5416,
+      "sha256": "7adcce3fd05dc48a4babe8f043255191f38f78c79cc28d03d2244debdf25d005",
+      "git_blob": "bf981ffa3b346b3f5c8313bfc19cf8127c24612d"
     }
   },
   "review_delta": "R3 only same tiny compiler frame adds C-owner marker clone exact shader and alpha path, actual native world pending",
@@ -272,6 +277,27 @@
       "family_visible_view_registry_runtime_color.gd",
       "same_owner_far_probe.gd",
       "score_same_owner_far.py"
+    ]
+  },
+  "geometry_first_mid_review": {
+    "status": "HELD_REQUIRES_ROOT_REVIEW",
+    "scope": "native same-owner MID source geometry candidate vs Eco and failed card at exactly current clear source snapshot and clipped camera; per-rep repeated native cost/draw/primitives, projected/owner masks, lit/unlit, exact restoration. Existing previous full stage gates unchanged. No motion/angle sweep, global/physical/production or normal-oracle acceptance. Reusable sample qualification contract tested only synthetic headless",
+    "previous_ci": 52947886593,
+    "previous_commit": "e4327b5518299b75fed5a98b1addf211593be827",
+    "previous_artifact_id": 18324360082,
+    "previous_artifact_sha256": "b6c022de086627d83566398121a1b70ba542a929d25e7869c7271e5b0eb924fb",
+    "observed_mask_iou": 0.4848093725178713,
+    "observed_exact_source_card_view_error_deg": 48.1061890686,
+    "exact_eco_triangles": 108520,
+    "exact_mid_triangles": 53903,
+    "normal_oracle_verified": false,
+    "production_accepted": false,
+    "visual_accepted": false,
+    "physical_android_measured": false,
+    "current_patch_files": [
+      "same_owner_far_probe.gd",
+      "score_same_owner_far.py",
+      "family_lod_eligibility.gd"
     ]
   }
 }
