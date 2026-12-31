@@ -1,0 +1,173 @@
+{
+  "base_commit": "ca05e0249eabdf3b6bb4862f5770e4bc5f75c1db",
+  "base_tree": "365fab9f18dad3b020a558ae0c387e98b1664015",
+  "source_pins": [
+    {
+      "path": "native/a151_grass_r5_runtime_qa.gd",
+      "git_blob": "0bf1b483408995c61cfdf7e72123ee0e13aa8927",
+      "size": 11439
+    },
+    {
+      "path": "native/assets/climate-s1/era5-rasau-jaya-2020-2024.le18",
+      "git_blob": "1dce992076176bdfe093897476bf8142cc4a5f51",
+      "size": 789264
+    },
+    {
+      "path": "native/assets/climate-s1/era5-weather-schema.json",
+      "git_blob": "32a64ce1d960b32975d45be70f460ed4238d0d2e",
+      "size": 6971
+    },
+    {
+      "path": "native/climate_director.gd",
+      "git_blob": "00a26d811a8b63812a2c1c77fc99ee93227d2cc1",
+      "size": 7470
+    },
+    {
+      "path": "native/climate_director_a30.gd",
+      "git_blob": "43c31282d2dd6976790dc71f0735dd8131ec76b3",
+      "size": 1173
+    },
+    {
+      "path": "native/climate_director_a39.gd",
+      "git_blob": "f780b6ac9a41607c8e966f0c73cddba53001bab5",
+      "size": 1163
+    },
+    {
+      "path": "native/estate_geometry.gd",
+      "git_blob": "13db67bc3e13e33bde7a2ee24a778d3e765a70b3",
+      "size": 29536
+    },
+    {
+      "path": "native/estate_homestead_a30.gd",
+      "git_blob": "142e1eff3980baeec91aa5282979d5b1952ab3f9",
+      "size": 7742
+    },
+    {
+      "path": "native/estate_player.gd",
+      "git_blob": "fc2f5af9211da02c80829b9a886f86f1d5f55b1e",
+      "size": 20753
+    },
+    {
+      "path": "native/house_a15_builder.gd",
+      "git_blob": "479ace6ad2d23ee82b7a468c271929c3e4666cba",
+      "size": 33169
+    },
+    {
+      "path": "native/sim_historical_climate_s1.gd",
+      "git_blob": "d5cda08e455dbb78dc184193c5973233b85ac495",
+      "size": 7159
+    }
+  ],
+  "actual_r3_fixture_run": 52725810272,
+  "historical": {
+    "source_index": 29199,
+    "next_source_index": 29200,
+    "local_label": "2027-05-01 15:00 WIB",
+    "nominal_local_unix": 1809183600,
+    "source_year": 2023,
+    "source_local_unix": 1682953200,
+    "expected_temperature_C": 29.7,
+    "expected_RH": 78,
+    "expected_cloud_pct": 94,
+    "expected_rain_mm_hr": 1.5,
+    "expected_wind_m_s": 2.04,
+    "expected_wind_from_deg": 259,
+    "expected_gust_m_s": 3,
+    "expected_GHI": 211,
+    "expected_pressure_hpa": 1005.8,
+    "expected_rain_visual": 0.451188363905974,
+    "daylight": 1,
+    "expected_wind_to_east_mps": 2.00251936912537,
+    "expected_wind_to_south_mps": -0.389250338077545,
+    "dataset_sha256": "670729451f343a3de9d0e951ddc36d3ae06508ce60818d73650621f36bee6e70",
+    "credit": "ECMWF ERA5 via Open-Meteo historical weather API 2020–2024, CC BY4; regional reanalysis, not local observation"
+  },
+  "scene": {
+    "home_origin": [
+      -70.5,
+      0.04,
+      -90
+    ],
+    "subject_canonical_spawn": [
+      -74.65,
+      0.21,
+      -80.8
+    ],
+    "home_emitter": [
+      -74.65,
+      6.59,
+      -84
+    ],
+    "home_box_extents": [
+      3,
+      0.7,
+      3.15
+    ],
+    "camera": [
+      -69.44052,
+      1.616868,
+      -77.75
+    ],
+    "target": [
+      -75.25,
+      0.116868,
+      -77.75
+    ],
+    "camera_fov": 72,
+    "viewport": [
+      1280,
+      700
+    ],
+    "msaa": 0,
+    "quality": 0,
+    "seed_for_qa_only": 72159
+  },
+  "source_settings": {
+    "eco_initial_amount": 260,
+    "source_wet_eco_amount": 104,
+    "other_initial_amount": 680,
+    "source_wet_other_amount": 272,
+    "particle_lifetime": 0.82,
+    "preprocess": 0.82,
+    "local_coords": false,
+    "source_initial_box_extents": [
+      8,
+      3,
+      8
+    ],
+    "initial_direction": [
+      0.12,
+      -1,
+      0
+    ],
+    "spread_deg": 3,
+    "gravity": [
+      0,
+      -4,
+      0
+    ],
+    "velocity_mps": [
+      9.5,
+      13
+    ],
+    "a30_quad_m": [
+      0.0055,
+      0.22
+    ],
+    "a30_rgba": [
+      0.7,
+      0.82,
+      0.89,
+      0.18
+    ],
+    "source_fog_density": 0.0008773894986104987,
+    "fog_color": "#c1d0d0"
+  },
+  "expected_source_replay_sha256": "8ef2ccbd871290aa2d07c39727414103f3f48fab886e82a171440b1544651ab8",
+  "expected_source_excerpts_sha256": {
+    "build_rain": "1f95f29cd1ab95c27eb421115c8c5cb8ef3458fd06ad54dce78857d6e5ca3108",
+    "base_rain": "0cde7a224d36cb39606301bfe209d558760d90fa439748fe6626272833304365",
+    "home_rain_whitespace_normalized": "5c139e8479f8e8b1f8246055e11309ba1d5af9350c6286f96772590553a0af49",
+    "house_at_indent_normalized": "39244e0956cf2fa0f1313c137907594201de288d1dfd1bf616a016bfa267b4f3"
+  }
+}
