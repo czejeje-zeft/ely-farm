@@ -1,0 +1,388 @@
+name: A151R4 actual GL #6 corrected V2 crown shape (QA only)
+on:
+  push:
+    branches: [syn-a151r4-crown-v2-shape-gl]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  crown_shape_gl_runtime_review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify exact additive crown QA overlay and immutable R2 staging source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = syn-a151r4-crown-v2-shape-gl
+          base=d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79
+          parent=07dad199dbbbef62216cfddfd61a877e0b82f337
+          mkdir -p "$RUNNER_TEMP/a151-runtime-review" "$RUNNER_TEMP/a151-vegetation-overlay" "$RUNNER_TEMP/crown-shape-overlay"
+          git fetch --no-tags --depth=1 origin "$base"
+          git fetch --no-tags --depth=1 origin "$parent"
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess,os,shutil
+          P=pathlib.Path
+          base="d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79"
+          parent="07dad199dbbbef62216cfddfd61a877e0b82f337"
+          flow=".github/workflows/native-a151r4-crown-v2-shape-gl.yml"
+          expected_r2={"qa/source-fixtures/a151-vegetation-gl/README.md":{"sha256":"bf9d8da0434a9779c1ccc42c79c5edc39e3a64daa2f1b1a1e1ee526d281244b2","bytes":848,"git_blob":"de4fe01397977dfea8aee9db11eca70cf7c6fe2a"},"qa/source-fixtures/a151-vegetation-gl/GL-MATCHED-BASELINE-RECEIPT.json":{"sha256":"e3c93eb272ff93385620e4b4b3e783ac022ce313c9edb040d1549130ce3eba3e","bytes":12800,"git_blob":"272d881503f9aeeb23c6d26c017fc44be056ce0a"},"qa/source-fixtures/a151-vegetation-gl/vegetation_light_qa.gd":{"sha256":"1ddbdc574f456d04f3ec615a4333f3349fa65f2d1db4f5c58f75565f5f8674c7","bytes":25303,"git_blob":"4f5c5d5f8e024263a266ad74a78f9b4936aa494e"},"qa/source-fixtures/a151-vegetation-gl/vegetation_gl_boot.gd":{"sha256":"e4cdab1f358202761fb458a59e67fcaa7bda8dbf9bf0aa277c511a7d08f0a3bc","bytes":546,"git_blob":"86f0a733db5ab3d305f8146f154bd95f4a6ada1f"},"qa/source-fixtures/a151-vegetation-gl/vegetation_gl_route.gd":{"sha256":"0aceb68492ff59770e26df4ca711eae3b28f361e688c610a5bdfb7ec41882ec4","bytes":10768,"git_blob":"6c8eced96af03d1f5bbab1906e44e3de74691c5c"},"qa/source-fixtures/a151-vegetation-gl/vegetation_gl_compiler.gd":{"sha256":"1768dab59a12af9d9582e5869ca9807132a238a79490ab7e4eb0166f93b8e3f6","bytes":4930,"git_blob":"a772aafcbae6934734458641e72abca68ce41aa9"},"qa/source-fixtures/a151-vegetation-gl/score_gl_compiler.py":{"sha256":"ab4fd5a4a07cfeb1bb4c193ec3c9c09a199840795a21d574e9726a0963c1d13f","bytes":1065,"git_blob":"19b83f9531f45d613d7fea478adf27d20d46ab0d"},"qa/source-fixtures/a151-vegetation-gl/score_vegetation_gl.py":{"sha256":"4877e73649e2299b14d6b27c11db4410b12ae4f7bf2454776cb6b7272b6d7b73","bytes":4961,"git_blob":"8a6f88a9c0f58ef75d790c9e16082ab47437d1a8"}}
+          expected_crown={"qa/source-fixtures/a151-crown-v2-shape/README.md":{"sha256":"ede5487a39bd6942c32fdfe2c33b6618d0e8127d31ee2aed039a5420e5b2dc5d","bytes":1724,"git_blob":"59bb5b0576a767be6e69912722e465152ed09b8f"},"qa/source-fixtures/a151-crown-v2-shape/author.py":{"sha256":"60df06ae1d56ba3d9fe75230f01cdd326dcfa9782e22a55ac9649e3af5006db7","bytes":10660,"git_blob":"dd9ee0d1ac18a7228927a8f213ec2057894ca6a6"},"qa/source-fixtures/a151-crown-v2-shape/correct.py":{"sha256":"8d3dbc6c1d78767c83894ef0b9828beaead4c50ace509ad87f81211594087c83","bytes":8830,"git_blob":"b4e85f0b34221c7b48e89ba91a8a7b30890054ee"},"qa/source-fixtures/a151-crown-v2-shape/crown_shape_boot.gd":{"sha256":"5b995a50d3aeb72ab72e3e03f67e7bfbfa95009fa821a07a098c0c31d7cbb6b1","bytes":540,"git_blob":"77125b011e44059cfeb226f45f777326d05c66ee"},"qa/source-fixtures/a151-crown-v2-shape/crown_shape_route.gd":{"sha256":"7172da5ba427be4a7224f374d6a1819c49d589e60ed8a0f43ba9960aa22d38a6","bytes":18746,"git_blob":"bf901940b7120e5d01b4153744f1f6b8fe3be41d"},"qa/source-fixtures/a151-crown-v2-shape/generate_shape.py":{"sha256":"6fcad953b8ecb2a85700719a32fd90f1404a409801e8c97e6808ae16a653fdfb","bytes":2720,"git_blob":"dd83296a605a1689e051e54654bf03681d47a1d8"},"qa/source-fixtures/a151-crown-v2-shape/score_shape.py":{"sha256":"1c9252647fc3d3523877f156b68ab8b8f2d09d0ca60d6a8ea80266cfec549969","bytes":7402,"git_blob":"62d5fbb14200e001eef3c4938573036fbb67893a"},"qa/source-fixtures/a151-crown-v2-shape/source-pins.json":{"sha256":"7c3a12037e77292228d7a8854c0ce9661b5de88c56a0af1de6c3a58c36d69d3c","bytes":1732,"git_blob":"7c6ff314a56e197b38ce7d790dad3889cc52e92c"},"qa/source-fixtures/a151-crown-v2-shape/winding-receipt.json":{"sha256":"b84c601d050a00d65fa80fccf0e81e186cd2f9ccff6cc074f6eceb0c33ab2863","bytes":5399,"git_blob":"313bc07847181588177ba6f358eedbfdbdec93ac"}}
+          preimages={".github/workflows/native-a151-grass-r5-runtime-review.yml":"ac2361f621055411a020d836e8de9c4db1d11092","native/a136_default_farmlife_qa.gd":"fdcbdd62744d88c6526705c206e750b8afee3530","native/a151_grass_r5_runtime_qa.gd":"0bf1b483408995c61cfdf7e72123ee0e13aa8927","native/estate_homestead_a30.gd":"142e1eff3980baeec91aa5282979d5b1952ab3f9","native/flagstone_a60.gd":"3db2a946807bffc8f6e066ada2307a59e4fc9d1b","native/forest_standard_card_a122.gdshader":"3c53dd801625b4b1826ec57f61d628b6281d8683","native/garden_batch_a58.gd":"28c83aafc21d508c643d149dcf118330210cf6f8","native/grass_a150_runtime_adapter.gd":"f1fe54c1155537c5ef201aa688fcd8972d8e018d","native/menu_integrated_a124_farm_life_review.gd":"6e36fb3d55cc4ff24251a6440ec0b80d71312cd5","native/project.godot":"2e2c97bf6fcf52d08741984131226ab56d7aa0fb","native/surface_moisture_a29.gd":"91aa343c0cb58a18e84084139f5aa5b16b3813f1","native/terrain_a151_r5_native_adapter.gd":"56b9e07952e7116870950adef6ad9fe35e828e48","native/terrain_a151_r5_runtime.gd":"820bde8a8f334ccd13fc5bc0bec13f6eb9af823b","native/tree_light_a122_candidate.gd":"e7ed7c1816eff1d123563d97c2b7581bc75b605e","qa/source-fixtures/a151-terrain-runtime/verify_mode.py":"04127de04c6c470aa85ffaf7f054aa759e5e02e6","tools/a151-lean-resource-manifest.json":"7ce170e84e3dea4334ab7fd2e23e860256897182","tools/a151-review-source-receipt.json":"8138f1352385416dddfb90305013cbc7db5d5db4","tools/verify-a151-review-source.py":"da2b2c04e4f1a85743f0b4fa7f7982111f068c31","native/micro_surface_a59.gd":"ecfb0930c186d52fdaa985a13b3b05cd0fc10c5e","native/planar_reflection_a29.gd":"14e4b07c7606d57d733de2a17b3d509499530ea2","native/garden_layers_a113_r2_verified_binding.gd":"09e22e2f28e4e0e864bdaf1c4f6b07621b3114e6","native/assets/landscape-a112/accepted-24-native-world-source-selection.json":"40477e827eca0fe58b8de43a97d8845b8a5ea789","native/sim_estate_runtime_s4.gd":"235167b25a95471c4ec9f05888e743bfb7156fec","native/sim_world_clock_s0.gd":"77e7e4d31aaefe8cc5284ddf7b66682db18eaeb7","native/sim_world_climate_adapter_s1.gd":"d1bff816c1064169f2d82da344e0f63a28d6e4e3","native/tree_a26.gd":"5acd65b8ff6da21c4da9643bacfde1e4fe2801ce","native/tree_a25.gd":"4d50f810f528e63479e8efa4185397d37d78734e","native/estate_player.gd":"fc2f5af9211da02c80829b9a886f86f1d5f55b1e","assets/source-tree-a26/island_tree_02-eco.glb":"a1f0e2ba5a4a902631b0154d89721c8d6237a858","assets/source-tree-a26/a26-shared-2ca2706adc5bde6bc46f-material.jpg":"fbdef9a3b302e6837c5525f0743933181e42ce5a","assets/source-tree-a26/a26-shared-36f926fdd322ef4bdbff-normal.png":"ee16def96570cdb717af3621c29de5fc9a595a12","assets/source-tree-a26/a26-shared-3b088058cd9c8759f1ee-normal.jpg":"f46ce9c0df272545390951072deb6444c36efc1d","assets/source-tree-a26/a26-shared-52cb2c660983836249e3-material.jpg":"22f1a05fec2159e9d34ffd33debbdd6a2595ee9a","assets/source-tree-a26/a26-shared-89e20810f61423157831-material.jpg":"e3442594b333ea81d00295d2ca08904c6e0694dc","assets/source-tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png":"8b8ac5983853521d9a17f3a68fe8303de403bda7","assets/source-tree-a26/a26-shared-a39d8291ba54adf1ca42-material.jpg":"aa783a40b5a9a1cf5a067874fe7267b993e9a1ec","assets/source-tree-a26/a26-shared-cf4d604711d955d74a13-material.jpg":"5734802e26b00b7acd1fe37f4dd6fcfa6e10d4f2","assets/source-tree-a26/a26-shared-e4cac77b4f35ad47ba4f-normal.jpg":"823e10eea524c26dc7d2222c0e1ecd5e637bca43"}
+          def git(*a):return subprocess.check_output(["git",*a]).decode().strip()
+          head=git("rev-parse","HEAD")
+          parents=[x.split()[1] for x in git("cat-file","-p","HEAD").splitlines() if x.startswith("parent ")]
+          assert parents==[parent],(parents,parent)
+          assert git("rev-parse",parent+":.github/workflows/native-a151r4-vegetation-gl-native-r2.yml")=="95f84a4d39f64edfaa1b1017fa8d7c5942a902a7" and git("rev-parse","HEAD:.github/workflows/native-a151r4-vegetation-gl-native-r2.yml")=="95f84a4d39f64edfaa1b1017fa8d7c5942a902a7"
+          delta=dict((x.split("\t",1)[1],x.split("\t",1)[0]) for x in git("diff","--name-status","--no-renames",parent,"HEAD").splitlines())
+          assert delta=={p:"A" for p in [*expected_crown,flow]},delta
+          for n,h in preimages.items():
+              assert git("rev-parse",base+":"+n)==h and git("rev-parse",parent+":"+n)==h and git("rev-parse","HEAD:"+n)==h,n
+          for collection,folder,old in [(expected_r2,"a151-vegetation-overlay",True),(expected_crown,"crown-shape-overlay",False)]:
+              overlay=P(os.environ["RUNNER_TEMP"])/folder
+              for n,x in collection.items():
+                  p=P(n);b=p.read_bytes()
+                  assert len(b)==x["bytes"] and hashlib.sha256(b).hexdigest()==x["sha256"] and git("rev-parse","HEAD:"+n)==x["git_blob"],n
+                  if old:assert git("rev-parse",parent+":"+n)==x["git_blob"],n
+                  dst=overlay/P(n).name;assert not dst.exists();shutil.copy2(p,dst)
+          proof={"head":head,"parent_r2":parent,"canonical_base":base,"parent_exact":True,"r2_overlay_exact":expected_r2,"new_crown_overlay_exact":expected_crown,"base_preimages_exact":preimages,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"workflow_sha256":hashlib.sha256(P(flow).read_bytes()).hexdigest(),"production_changes":False}
+          (P(os.environ["RUNNER_TEMP"])/"a151-runtime-review"/"crown-overlay-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
+          print("A151R4_CROWN_EXACT_ADDITIVE_OVERLAY_PASS",head)
+          PY
+          git worktree add --detach "$RUNNER_TEMP/a151-vegetation-base" "$base"
+          test "$(git -C "$RUNNER_TEMP/a151-vegetation-base" rev-parse HEAD)" = "$base"
+      - name: Exact A151 review source scope
+        shell: bash
+        working-directory: ${{ runner.temp }}/a151-vegetation-base
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/a151-runtime-review" "$RUNNER_TEMP/a112-failure-diagnostics"
+          printf 'QA ONLY: exact A151R4 scene, #6 shape-only diagnostic; original source lighting remains uncorrected; no production export or visual acceptance.\n' > "$RUNNER_TEMP/a151-runtime-review/SCOPE.txt"
+          test "$GITHUB_REF_NAME" = syn-a151r4-crown-v2-shape-gl
+          git fetch --no-tags --depth=1 origin 2c6c535dec0a29f013d0c6e8c7c61855032ec57f
+          python tools/verify-a151-review-source.py --phase source --output "$RUNNER_TEMP/a151-runtime-review/source-identity.json"
+      - name: Exact official Godot 4.8 and build-time extension release
+        shell: bash
+        working-directory: ${{ runner.temp }}/a151-vegetation-base
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot"
+          cd "$RUNNER_TEMP/godot"
+          release=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
+          curl -fL --retry 2 --max-time 180 "$release/Godot_v4.8-stable_linux.x86_64.zip" -o godot.zip
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  godot.zip' | sha256sum -c
+          unzip -q godot.zip
+          chmod +x Godot_v4.8-stable_linux.x86_64
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+          curl -fL --retry 2 --max-time 120 https://github.com/TokisanGames/Terrain3D/releases/download/v1.1.0-stable/Terrain3D_v1.1.0-stable.zip -o "$RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip"
+          echo "51b78bc758f5759cbc8eaaab14e5cf4e8661717e265fdd760f5abf945f15b243  $RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip" | sha256sum -c
+      - name: Verify committed source and materialize full native source assets
+        shell: bash
+        working-directory: ${{ runner.temp }}/a151-vegetation-base
+        run: |
+          set -euo pipefail
+          python tools/prepare-playable-a106-lean.py --manifest tools/a151-lean-resource-manifest.json --source native --tracked-preflight
+          python -m pip install Pillow
+          python tools/stage-native-assets.py
+          godot=Godot_v4.8-stable_linux.x86_64
+          "$godot" --headless --path native --editor --import --quit
+          python tools/stage-native-assets.py
+          "$godot" --headless --path native --editor --import --quit
+          python tools/prepare-playable-a106-lean.py --manifest tools/a151-lean-resource-manifest.json --source native --check-only
+      - name: A112 lean source copy and exact imported texture policy
+        shell: bash
+        working-directory: ${{ runner.temp }}/a151-vegetation-base
+        run: |
+          set -Eeuo pipefail
+          diag="$RUNNER_TEMP/a112-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A112 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          stage="$RUNNER_TEMP/a136-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          begin_gate source_copy
+          python tools/test-startup-selection.py | tee "$gate_log"
+          # Prevent an old editor entry from passing a manifest-only export rewrite.
+          python -c 'import json,pathlib,re; m=json.load(open("tools/a151-lean-resource-manifest.json")); p=pathlib.Path("native/project.godot").read_text(); assert re.findall(r"(?m)^run/main_scene=(.*)$",p)==[chr(34)+"res://"+m["startup"]+chr(34)], "Source default main scene regressed"; print("A136_SOURCE_DEFAULT_STARTUP_OK",m["startup"])' | tee "$gate_log"
+          python tools/prepare-playable-a106-lean.py --manifest tools/a151-lean-resource-manifest.json --source native --target "$stage" 2>&1 | tee "$gate_log"
+          python tools/validate-a112-lunar-import.py "$stage" 2>&1 | tee -a "$gate_log"
+          checkpoint
+          begin_gate a127_exact_staged_vehicle_derivative
+          python tools/a127_vehicle_texture_dedup/apply_staged.py --source native --stage "$stage" --expected tools/a127_vehicle_texture_dedup/expected-vehicle-derivative.json --params tools/a127_vehicle_texture_dedup/initial-texture-params.txt --receipt "$RUNNER_TEMP/a127-stage-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate a128_exact_staged_crop_derivative
+          python tools/a128_crop_texture_dedup/apply_staged.py --source native --stage "$stage" --expected tools/a128_crop_texture_dedup/expected-crop-derivative.json --params tools/a128_crop_texture_dedup/initial-texture-params.txt --receipt "$RUNNER_TEMP/a128-stage-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate a133_exact_staged_avatar_derivative
+          python tools/a133_avatar_texture_dedup/apply_staged.py --source native --stage "$stage" --expected tools/a133_avatar_texture_dedup/expected-avatar-derivative.json --params tools/a133_avatar_texture_dedup/initial-texture-params.txt --receipt "$RUNNER_TEMP/a133-stage-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate a136_r4_farm_import_order_reset
+          python tools/a136-farm-import-order-reset.py --source native --stage "$stage" --overlay-manifest qa/source-fixtures/a130-farm-life/overlay-manifest.json --receipt "$RUNNER_TEMP/a136-r4-import-reset-proof.json" 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate lean_import1
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate tune
+          python tools/prepare-playable-a106-lean.py --manifest tools/a151-lean-resource-manifest.json --source native --target "$stage" --tune-imports 2>&1 | tee "$gate_log"
+          python tools/validate-a112-lunar-import.py "$stage" 2>&1 | tee -a "$gate_log"
+          checkpoint
+          begin_gate lean_import2
+          "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate verify_policy
+          python tools/prepare-playable-a106-lean.py --manifest tools/a151-lean-resource-manifest.json --source native --target "$stage" --verify-import-policy 2>&1 | tee "$gate_log"
+          python tools/validate-a112-lunar-import.py "$stage" --verify 2>&1 | tee -a "$gate_log"
+          checkpoint
+      - name: A112 actual mip parity and runtime resources
+        shell: bash
+        working-directory: ${{ runner.temp }}/a151-vegetation-base
+        run: |
+          set -Eeuo pipefail
+          diag="$RUNNER_TEMP/a112-failure-diagnostics"
+          mkdir -p "$diag"
+          gate=setup
+          gate_log="$diag/setup.log"
+          checkpoint() {
+            printf 'PASS %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          failed() {
+            rc=$?
+            trap - ERR
+            echo "::error title=A112 failing gate::$gate exited $rc"
+            printf 'FAILED %s exit=%s\n' "$gate" "$rc" | tee "$diag/failure.txt" >> "$GITHUB_STEP_SUMMARY"
+            if [ -s "$gate_log" ]; then
+              tail -n 80 "$gate_log" | tail -c 12288 | tee -a "$diag/failure.txt"
+              printf '\n<details><summary>Last 80 lines of failing gate</summary>\n\n<pre>\n' >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$gate_log" | tail -c 12288 | sed 's/\&/\&amp;/g;s/</\&lt;/g;s/>/\&gt;/g' >> "$GITHUB_STEP_SUMMARY"
+              printf '</pre>\n</details>\n' >> "$GITHUB_STEP_SUMMARY"
+            fi
+            exit "$rc"
+          }
+          trap failed ERR
+          begin_gate() {
+            gate="$1"
+            gate_log="$diag/$gate.log"
+            printf 'START %s\n' "$gate" | tee -a "$diag/checkpoints.txt" >> "$GITHUB_STEP_SUMMARY"
+          }
+          stage="$RUNNER_TEMP/a136-native"
+          godot=Godot_v4.8-stable_linux.x86_64
+          # QA-only raw JPEG decoding intentionally warns about export; only
+          # the exact known 11 source-path warnings can pass the validator.
+          begin_gate mip_qa_copy
+          cp native/test_house_mip_import_a103.gd "$stage/"
+          checkpoint
+          begin_gate mip_parity
+          gate_log="$RUNNER_TEMP/a112-mip-parity.txt"
+          timeout 180 "$godot" --headless --path "$stage" --script res://test_house_mip_import_a103.gd --quit-after 4000 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate mip_strict
+          gate_log="$RUNNER_TEMP/a112-mip-strict.txt"
+          python tools/validate-a106-mip-parity.py "$RUNNER_TEMP/a112-mip-parity.txt" tools/a151-lean-resource-manifest.json 2>&1 | tee "$gate_log"
+          checkpoint
+          rm -f "$stage/test_house_mip_import_a103.gd" "$stage/test_house_mip_import_a103.gd.uid"
+          strict() {
+            local log="$1" marker="$2"; shift 2
+            begin_gate "$(basename "$log" .txt)"
+            gate_log="$log"
+            timeout 480 "$godot" --headless --verbose --path "$stage" "$@" 2>&1 | tee "$log"
+            grep -Fq "$marker" "$log"
+            if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$log"; then return 1; fi
+            checkpoint
+          }
+          expected="A136_LEAN_RESOURCES_OK $(python -c 'import json,sys;print(len(json.load(open(sys.argv[1]))["assets"]))' "$stage/a136-runtime-manifest.json")"
+          strict "$RUNNER_TEMP/a112-assets.txt" "$expected" --script res://lean_check_a136.gd --quit-after 8000
+          cp native/test_a125_raw_lawn_bin.gd "$stage/"
+          strict "$RUNNER_TEMP/a125-raw-lawn.txt" 'A125_RAW_LAWN_BIN_EXACT_PASS' --script res://test_a125_raw_lawn_bin.gd --quit-after 2000
+          rm -f "$stage/test_a125_raw_lawn_bin.gd" "$stage/test_a125_raw_lawn_bin.gd.uid"
+          cp native/test_a131_exact_arm_height_import.gd "$stage/"
+          strict "$RUNNER_TEMP/a131-arm-height.txt" 'A131_EXACT_ARM_HEIGHT_NATIVE_IMPORT_PASS 2048x2081' --script res://test_a131_exact_arm_height_import.gd --quit-after 2000
+          rm -f "$stage/test_a131_exact_arm_height_import.gd" "$stage/test_a131_exact_arm_height_import.gd.uid"
+          # Exact raw-development source first; never accept modified imported tangents.
+          fixture=qa/source-fixtures/a136r3-combine
+          cp "$fixture"/*.gd "$fixture"/*.tscn "$stage/"
+          cp native/qa_farm_import_attestation_a136.gd "$stage/"
+          begin_gate a136r3_source_five
+          timeout 180 "$godot" --headless --path "$stage" --script res://qa_farm_import_attestation_a136.gd 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_FARM_IMPORT_ATTESTATION_PASS 5' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          checkpoint
+          begin_gate a136r3_exact_combine_bake
+          timeout 180 "$godot" --headless --path "$stage" --script res://bake-combine-a136r3.gd 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_COMBINE_EXACT_RAW_BAKE_RELOAD_PASS' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          checkpoint
+          begin_gate a136r3_platform_textures
+          timeout 180 "$godot" --headless --path "$stage" --script res://platform-combine-textures-a136r3.gd 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_PLATFORM_SOURCE_TEXTURES_PASS 2 5' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          checkpoint
+          begin_gate a136r3_finalize_stage
+          python tools/finalize-a136r3-combine-stage.py --source native --stage "$stage" 2>&1 | tee "$gate_log"
+          grep -Fq 'A136R3_STAGE_CANONICAL_COMBINE_FINALIZED 815 ' "$gate_log"
+          python - "$stage" <<'PY2'
+          import json,pathlib,sys
+          p=pathlib.Path(sys.argv[1])
+          m=json.loads((p/"a136-runtime-manifest.json").read_text())
+          old=json.load(open("tools/a151-lean-resource-manifest.json"))
+          raw="assets/machinery/combine-harvester-lod0.glb"
+          scene="assets/machinery/combine-harvester-exact-a136.scn"
+          receipts={"assets/farm-import-attestation/combine-exact-a136.json","assets/farm-import-attestation/combine-exact-a136-platforms.json"}
+          assert len(m["assets"])==815 and len(m["data"])==len(old["data"])+2
+          assert receipts.issubset(m["data"]) and scene in m["assets"] and raw not in m["assets"]
+          assert not (p/raw).exists() and not (p/(raw+".import")).exists()
+          cfg=(p/"export_presets.cfg").read_text()
+          assert cfg.count('include_filter="*.json,*.bin,*.le18,*.txt"')==2 and cfg.count('export_filter="all_resources"')==2
+          PY2
+          cp "$stage/assets/farm-import-attestation/combine-exact-a136.json" "$diag/"
+          cp "$stage/assets/farm-import-attestation/combine-exact-a136-platforms.json" "$diag/"
+          rm -f "$stage/bake-combine-a136r3.gd" "$stage/bake-combine-a136r3.gd.uid" "$stage/platform-combine-textures-a136r3.gd" "$stage/platform-combine-textures-a136r3.gd.uid" "$stage/qa_farm_import_attestation_a136.gd" "$stage/qa_farm_import_attestation_a136.gd.uid"
+          checkpoint
+          begin_gate a136r3_canonical_reimport
+          timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$gate_log"
+          checkpoint
+          begin_gate a136r3_exact_canonical_reload
+          timeout 180 "$godot" --headless --path "$stage" res://verify-canonical-combine-a136r3.tscn 2>&1 | tee "$gate_log"
+          grep -Fq 'A136_CANONICAL_PCK_EXACT_PASS s3tc' "$gate_log"
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|WARNING:|Leaked instance|ObjectDB' "$gate_log"; then false; fi
+          rm -f "$stage/verify-canonical-combine-a136r3.gd" "$stage/verify-canonical-combine-a136r3.gd.uid" "$stage/verify-canonical-combine-a136r3.tscn" "$stage/verify-canonical-combine-a136r3.tscn.uid"
+          checkpoint
+          strict "$RUNNER_TEMP/a136r3-canonical-assets.txt" "A136_LEAN_RESOURCES_OK 815" --script res://lean_check_a136.gd --quit-after 8000
+      - name: Build exact accepted R5 offline payload, platform receipt and reference R4
+        shell: bash
+        working-directory: ${{ runner.temp }}/a151-vegetation-base
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/a151-runtime-review"; stage="$RUNNER_TEMP/a136-native"; godot=Godot_v4.8-stable_linux.x86_64
+          python -m pip install numpy Pillow
+          python tools/stage-a151-r5-runtime.py --stage "$stage" --release "$RUNNER_TEMP/Terrain3D_v1.1.0-stable.zip" --out "$out/offline-stage" 2>&1 | tee "$out/offline-stage.log"
+          grep -Fq 'A151_EXACT_R5_OFFLINE_PLATFORM_STAGE_PASS 11 14' "$out/offline-stage.log"
+          cp native/a136_default_farmlife_qa.gd native/a150_grass_rejecting_adapter.gd native/a151_grass_r5_runtime_qa.gd "$stage/"
+          python tools/verify-a151-review-source.py --phase staged --stage "$stage" --output "$out/staged-identity.json"
+          timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$out/qa-import.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/qa-import.log"; then false; fi
+          api="https://api.github.com/repos/$GITHUB_REPOSITORY/actions"
+          curl -fsS --max-time 60 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$api/runs/52689185247" -o "$out/accepted-r4-run.json"
+          curl -fsS --max-time 60 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$api/artifacts/18216380729" -o "$out/accepted-r4-artifact.json"
+          curl -fsSL --retry 2 --max-time 180 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$api/artifacts/18216380729/zip" -o "$RUNNER_TEMP/a151-accepted-r4.zip"
+          python qa/source-fixtures/a150-runtime/verify_r4.py --zip "$RUNNER_TEMP/a151-accepted-r4.zip" --run "$out/accepted-r4-run.json" --artifact "$out/accepted-r4-artifact.json" --out "$out/accepted-r4"
+      - name: Verify immutable prior GL original actual matched source frames
+        shell: bash
+        working-directory: ${{ runner.temp }}/a151-vegetation-base
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/a151-runtime-review"; qa="$RUNNER_TEMP/a151-vegetation-overlay"
+          mkdir -p "$RUNNER_TEMP/vegetation-prior"
+          gh api /repos/${GITHUB_REPOSITORY}/actions/artifacts/18301063004/zip > "$RUNNER_TEMP/vegetation-prior/actual-gl-prior.zip"
+          echo 'a345c3b0801539433b0e4d27f24160da342b2ec8b6979dfb99ef40927cf57dd2  '"$RUNNER_TEMP/vegetation-prior/actual-gl-prior.zip" | sha256sum -c -
+          python - "$qa/GL-MATCHED-BASELINE-RECEIPT.json" "$RUNNER_TEMP/vegetation-prior/actual-gl-prior.zip" "$out" <<'PY2'
+          import json,hashlib,zipfile,sys,pathlib
+          j=json.load(open(sys.argv[1]));z=zipfile.ZipFile(sys.argv[2]);p=pathlib.Path(sys.argv[3])
+          raw=z.read(j["proof_file"]);assert hashlib.sha256(raw).hexdigest()==j["proof_sha256"]
+          proof=json.loads(raw)
+          for key,row in j["views"].items():
+              b=z.read(row["png_path"]);assert hashlib.sha256(b).hexdigest()==row["png_sha256"]
+              actual=next(r for r in proof["views"] if r["id"]==row["actual_row"]["id"])
+              assert actual==row["actual_row"]
+              (p/("prior-gl-"+key+".png")).write_bytes(b)
+          print("VEGETATION_IMMUTABLE_GL_ORIGINAL_BASELINES_PASS")
+          PY2
+      - name: Mandatory actual native GL marker alpha-AA neutral compiler
+        shell: bash
+        working-directory: ${{ runner.temp }}/a151-vegetation-base
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/a136-native"; qa="$RUNNER_TEMP/a151-vegetation-overlay"; out="$RUNNER_TEMP/a151-runtime-review/vegetation-compiler"
+          mkdir -p "$out"
+          for f in vegetation_light_qa.gd vegetation_gl_boot.gd vegetation_gl_route.gd vegetation_gl_compiler.gd; do
+            test ! -e "$stage/$f"; cp "$qa/$f" "$stage/$f"; cmp "$qa/$f" "$stage/$f"
+          done
+          export XDG_DATA_HOME="$RUNNER_TEMP/vegetation-compiler-data" XDG_CONFIG_HOME="$RUNNER_TEMP/vegetation-compiler-config" VEG_CAL_OUT="$out"
+          godot=Godot_v4.8-stable_linux.x86_64; code=0
+          LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 120 --log "$out/native.log" -- xvfb-run -a -s '-screen 0 640x480x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 640x480 --script res://vegetation_gl_compiler.gd || code=$?
+          printf 'exit=%s\n' "$code" > "$out/EXIT.txt"; test "$code" = 0
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/native.log"; then false; fi
+          python "$qa/score_gl_compiler.py" "$out" | tee "$out/compiler-score.log"
+          grep -Fq 'VEGETATION_GL_ACTUAL_MARKER_COMPILER_PASS' "$out/compiler-score.log"
+      - name: Generate exact corrected V2 #6 source-only QA mesh and import into detached stage
+        shell: bash
+        working-directory: ${{ runner.temp }}/a151-vegetation-base
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/a136-native"; qa="$RUNNER_TEMP/crown-shape-overlay"; out="$RUNNER_TEMP/a151-runtime-review"; godot=Godot_v4.8-stable_linux.x86_64
+          python -m venv "$RUNNER_TEMP/crown-gen-python"
+          "$RUNNER_TEMP/crown-gen-python/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 "$RUNNER_TEMP/crown-gen-python/bin/python" "$qa/generate_shape.py" "$stage" "$RUNNER_TEMP/crown-gen-work" "$out/crown-generation-receipt.json" 2>&1 | tee "$out/crown-generation.log"
+          grep -Fq 'CROWN_EXACT_V2_GENERATED_STAGED_ONLY_PASS 0a722a8f980dbf4e603b7c52b7de6416ebfbc11e80aa39c8ef1112303e9e038a' "$out/crown-generation.log"
+          for f in crown_shape_boot.gd crown_shape_route.gd; do test ! -e "$stage/$f"; cp "$qa/$f" "$stage/$f"; cmp "$qa/$f" "$stage/$f"; done
+          timeout 180 "$godot" --headless --path "$stage" --editor --import --quit 2>&1 | tee "$out/crown-qa-import.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/crown-qa-import.log"; then false; fi
+      - name: One actual R2 GL normal-New exact #6 shape A/B and live clock restore
+        shell: bash
+        working-directory: ${{ runner.temp }}/a151-vegetation-base
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/a136-native"; out="$RUNNER_TEMP/a151-runtime-review"; native_out="$out/crown-shape-gl"; qa="$RUNNER_TEMP/crown-shape-overlay"
+          mkdir -p "$native_out"; export XDG_DATA_HOME="$RUNNER_TEMP/a151-crown-shape-gl-data" XDG_CONFIG_HOME="$RUNNER_TEMP/a151-crown-shape-gl-config" ELY_A151_OUT="$native_out"
+          godot=Godot_v4.8-stable_linux.x86_64; code=0
+          LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 900 --log "$native_out/native.log" -- xvfb-run -a -s '-screen 0 1280x700x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x700 --max-fps 30 --script res://crown_shape_boot.gd -- --a151-grass-r5 || code=$?
+          printf 'exit=%s\n' "$code" > "$native_out/EXIT.txt"; test "$code" = 0
+          grep -Fq 'A151_CROWN_V2_SHAPE_ACTUAL_DIAGNOSTIC_COMPLETE' "$native_out/native.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$native_out/native.log"; then false; fi
+          python "$qa/score_shape.py" "$native_out" | tee "$native_out/crown-shape-score.log"
+          grep -Fq 'CROWN_SHAPE_DIAGNOSTIC_MEASURED' "$native_out/crown-shape-score.log"
+          for f in crown_shape_boot.gd crown_shape_route.gd; do cmp "$qa/$f" "$stage/$f"; rm -f "$stage/$f" "$stage/$f.uid"; done
+          r2qa="$RUNNER_TEMP/a151-vegetation-overlay"
+          for f in vegetation_light_qa.gd vegetation_gl_boot.gd vegetation_gl_route.gd vegetation_gl_compiler.gd; do cmp "$r2qa/$f" "$stage/$f"; rm -f "$stage/$f" "$stage/$f.uid"; done
+          # Remove only generated QA source/import, not any existing tree/material resource.
+          python - "$stage" <<'PY2'
+          import pathlib,hashlib,sys
+          p=pathlib.Path(sys.argv[1]);q=p/"assets/generated/tree-a26/island_tree_02-crown-v2-qa.glb"
+          assert hashlib.sha256(q.read_bytes()).hexdigest()=="0a722a8f980dbf4e603b7c52b7de6416ebfbc11e80aa39c8ef1112303e9e038a"
+          q.unlink();q.with_name(q.name+".import").unlink(missing_ok=True);q.with_name(q.name+".uid").unlink(missing_ok=True)
+          for f in (p/".godot/imported").glob("island_tree_02-crown-v2-qa.glb-*"):
+              assert f.is_file();f.unlink()
+          PY2
+          python tools/verify-a151-review-source.py --phase staged --stage "$stage" --output "$out/staged-identity-after.json"
+          printf 'ACTUAL GL #6 SHAPE DIAGNOSTIC ONLY: normal New; exact original material/light/old shadow proxy; no Continue/rain replay, no mid/far candidate, measured gate not photoreal/deployment acceptance.\n' > "$out/STATUS.txt"
+      - name: Upload every actual and partial diagnostic (always)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ElyFarm-A151R4-Crown-V2-Shape-GL
+          path: |
+            ${{ runner.temp }}/a151-runtime-review
+            ${{ runner.temp }}/a112-failure-diagnostics
+            ${{ runner.temp }}/a112-mip-parity.txt
+            ${{ runner.temp }}/a112-mip-strict.txt
+            ${{ runner.temp }}/a125-raw-lawn.txt
+            ${{ runner.temp }}/a131-arm-height.txt
+            ${{ runner.temp }}/a136-r4-import-reset-proof.json
+            ${{ runner.temp }}/a136r3-canonical-assets.txt
+          if-no-files-found: error
