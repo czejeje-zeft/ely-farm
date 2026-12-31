@@ -1,0 +1,45 @@
+{
+  "direct_parent": "0c4eac474bd2a2579a3f7e4cce390b3b7346facd",
+  "files": {
+    ".github/workflows/native-r31-avatar-transition-preflight.yml": {
+      "bytes": 30419,
+      "sha256": "74fc893aab827d5a082c32407112cb64aa95ed6ae70d55e26a07a1e71e58dd9e",
+      "git_blob_sha1": "09d371a358fa416052311a44bac4f39db92320bb"
+    },
+    "qa/source-fixtures/r31-avatar-transition/README.md": {
+      "bytes": 3298,
+      "sha256": "fd3cf24ebf76b9fb6c1431d3755b41a85e8f05d1ed3b9b82443590e5599deeb1",
+      "git_blob_sha1": "ad99c56992a164ec26f7c9ed6d4073f14907c80e"
+    },
+    "qa/source-fixtures/r31-avatar-transition/native/estate_r31_transition_world_qa.gd": {
+      "bytes": 12049,
+      "sha256": "93a2064ceef51633f5e41bee596761d2f8ed6d8720ad107d88ac2ed77365a7f8",
+      "git_blob_sha1": "4032a48efe715ed9d72f1aa19729a85ffc5f7c26"
+    },
+    "qa/source-fixtures/r31-avatar-transition/native/estate_r31_transition_world_qa.tscn": {
+      "bytes": 196,
+      "sha256": "a0138b84249b7b583f71a3f628804b1f7908305754da4ff1486f7e36097ed911",
+      "git_blob_sha1": "b096656b6b0b37e21872bb71e52817760c6f62cb"
+    },
+    "qa/source-fixtures/r31-avatar-transition/native/r31_transition_gate.gd": {
+      "bytes": 3428,
+      "sha256": "604f81a234b6c4371516f8a8ffcdd67e6b9f99fc54b649283a0daaf6094a4cc7",
+      "git_blob_sha1": "be0f64adedb1db1cfe76d0270b829de1dea54fd9"
+    },
+    "qa/source-fixtures/r31-avatar-transition/stage.py": {
+      "bytes": 1333,
+      "sha256": "1af2f72a54cd71fcdf5a488af4789775153bec487fcfe7b8392b2f36c0ee25fc",
+      "git_blob_sha1": "285c525de9e272565334a922371902df13bdcb2d"
+    },
+    "qa/source-fixtures/r31-avatar-transition/verify_blobs.py": {
+      "bytes": 1010,
+      "sha256": "84ea70957191128ac79b14c14cbc6f65c8785a0a9c744bc2d9a1ede213a8a512",
+      "git_blob_sha1": "1cb785e4c2d5c43bfff69863c5b2f376b789e3fd"
+    },
+    "qa/source-fixtures/r31-avatar-transition/verify_preflight.py": {
+      "bytes": 2076,
+      "sha256": "6271f96f5fc70740c6e9c6b044524f87183411f7c79e1d9714687e90bb59c925",
+      "git_blob_sha1": "77e0c3d105788aaf70b59868d18812162eb722fa"
+    }
+  }
+}
