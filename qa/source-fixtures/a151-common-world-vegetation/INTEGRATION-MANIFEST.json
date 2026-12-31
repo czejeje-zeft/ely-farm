@@ -139,9 +139,9 @@
       "git_blob": "762d0020a10e7b5c6b3c82cc5500e863384fba46"
     },
     "shared_vegetation_policy_qa.gd": {
-      "bytes": 11461,
-      "sha256": "5354393f884e309fd5d33a6686a3c707aa9168dbe8044110214cbb467c220767",
-      "git_blob": "80347aac8055a3c6e7ce51a8f9eb1f53f27b60e9"
+      "bytes": 11483,
+      "sha256": "0d3c9163bd23c272e058792dd654935fe60f515617b1892f052a0bf215024ee7",
+      "git_blob": "ac900145d8e1befba166dd99075bc4aadd8111d0"
     },
     "shared_vegetation_policy_route.gd": {
       "bytes": 19438,
@@ -219,19 +219,24 @@
       "git_blob": "7acfa09419294af56e90c2ef42fe5a72389be482"
     },
     "same_owner_far_probe.gd": {
-      "bytes": 16902,
-      "sha256": "37f273eab9d28da89c75a9f94838ba6d0c232a9e00e247995f914d0a8a583827",
-      "git_blob": "b6a8eb42743095f80c9a3d5abbe95370f2d4410d"
+      "bytes": 17489,
+      "sha256": "ed970d4c2d44df7646cd44e57b20ea81b347ecd3b1ab941ff630c5dc0d258c4e",
+      "git_blob": "f654f294714b973345586c4cd976452cf0bc16d7"
     },
     "score_same_owner_far.py": {
-      "bytes": 8837,
-      "sha256": "81a5e9b9cef6bd9fce0e87912949990c6dba902cb51497c0359713b2305ebd3d",
-      "git_blob": "12985000a08e4fc7c1b27dc0d081c1e6c74e2854"
+      "bytes": 9136,
+      "sha256": "e34c2b1cb5a8d641f4155d38d5027fc47599a18f8ea07fa492793398d9dfd3bb",
+      "git_blob": "7b453649dc42681b5afe8bb375abb2c5961737f3"
     },
     "family_lod_eligibility.gd": {
       "bytes": 5416,
       "sha256": "7adcce3fd05dc48a4babe8f043255191f38f78c79cc28d03d2244debdf25d005",
       "git_blob": "bf981ffa3b346b3f5c8313bfc19cf8127c24612d"
+    },
+    "verify_alpha_import_complete.py": {
+      "bytes": 4493,
+      "sha256": "da22770524a033944808f1635220eb0d3a7987ce95fd08ec1f57855ef57b6c75",
+      "git_blob": "0cdc6f7e9a568fc4e8e6339b6e390f8f00377d09"
     }
   },
   "review_delta": "R3 only same tiny compiler frame adds C-owner marker clone exact shader and alpha path, actual native world pending",
@@ -298,6 +303,28 @@
       "same_owner_far_probe.gd",
       "score_same_owner_far.py",
       "family_lod_eligibility.gd"
+    ]
+  },
+  "cold_alpha_overcast_priority_review": {
+    "status": "HELD_REQUIRES_ROOT_REVIEW",
+    "failed_ci": 52952292134,
+    "failed_commit": "ed61604e48176cdff54d61de1fea94c3fde06ee6",
+    "failed_artifact_sha256": "4b6b5ecdd65e538ca8f7ab9adc55d380f57039e52ee7e54d5d8af504ad689b03",
+    "scope": "deterministic isolated early cache fix, actual clear and overcast same-owner geometry-first MID/Eco/card B-source; exact historical weather, sky/grass/night rules unchanged, no global tuning, no rain replay; original alpha and complete actual gates unchanged",
+    "cache_cause": "native test reproduced six-only scan with exact eight source PNGs and equal old2/old3 import sidecar second; prior actual failed cache timestamps not saved; isolated fresh cache all8 dual native remaps and exact alpha receipt recovered",
+    "original_native_alpha_sha256": "f29a0f0306b0be5dd11bb4eb2c5d38d34dba448a433ed716bf20ac35bdb1e510",
+    "runner_label_unchanged": "ubuntu-latest",
+    "successful_and_failed_actual_runner_image": "ubuntu-26.04 same Python3.14.4 Mesa26.2.4 LLVM22.1.2; no image-drift cause claim",
+    "night_reference_raw_sha256": "8f5e7c71d170590fadac5b651319dab46d182b0b4be269da3d52578bfab51f7c",
+    "night_reference_selected_artifact_id": 18324456422,
+    "normal_oracle_verified": false,
+    "production_accepted": false,
+    "visual_accepted": false,
+    "current_patch_files": [
+      "same_owner_far_probe.gd",
+      "score_same_owner_far.py",
+      "shared_vegetation_policy_qa.gd",
+      "verify_alpha_import_complete.py"
     ]
   }
 }

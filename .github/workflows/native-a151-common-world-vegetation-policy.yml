@@ -1,4 +1,4 @@
-# SEALED: root approved one exact independently reviewed actual same-owner MID geometry-first native diagnostic; no production/visual/physical acceptance.
+# SEALED: root approved one exact independently reviewed cold-cache and native clear/overcast MID diagnostic; night unchanged; no production or visual acceptance.
 name: A151 actual common world vegetation policy (QA only)
 on:
   push:
@@ -20,7 +20,7 @@ jobs:
           test "$GITHUB_REF_NAME" = syn-a151-common-world-vegetation-policy-review
           mkdir -p "$RUNNER_TEMP/a151-runtime-review" "$RUNNER_TEMP/a151-vegetation-overlay"
           git fetch --no-tags --depth=1 origin "$base"
-          git fetch --no-tags --depth=1 origin e4327b5518299b75fed5a98b1addf211593be827
+          git fetch --no-tags --depth=1 origin ed61604e48176cdff54d61de1fea94c3fde06ee6
           python - <<'PY'
           import hashlib,json,pathlib,subprocess,os,shutil
           P=pathlib.Path
@@ -28,16 +28,16 @@ jobs:
           prefix=P("qa/source-fixtures/a151-common-world-vegetation")
           flow=".github/workflows/native-a151-common-world-vegetation-policy.yml"
           manifest=prefix/"INTEGRATION-MANIFEST.json"
-          assert hashlib.sha256(manifest.read_bytes()).hexdigest()=="1b36ad7564ec794675ca2db88d02ebaea1a775e653f263b7b7849ec8c89acf74"
+          assert hashlib.sha256(manifest.read_bytes()).hexdigest()=="ccb94a18eb9b587baecb79beadce3fdbdf07d9114621192747802e9640e02acb"
           expected=json.loads(manifest.read_text())["files"]
           def git(*a):return subprocess.check_output(["git",*a]).decode().strip()
           assert git("rev-parse",base+"^{tree}")=="d1c47d5c4ea54ce5af79ec924ae7aba80aaaaa2e"
-          repair_authorization="ROOT_APPROVED_2026-12-31T10:57:52Z_MID_GEOMETRY_FIRST_REVIEW_37bc504857ea11c3e562aa59b80ee2bf61c8e4eb51f43e7e7aec3ee3241a7bfa_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
-          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact MID geometry-first diagnostic not yet authorized"
-          previous="e4327b5518299b75fed5a98b1addf211593be827"
+          repair_authorization="ROOT_APPROVED_2026-12-31T11:14:39Z_EXACT_COLD_ALPHA_OVERCAST_MID_REVIEW_d562c13d3c83cceccd079be1885796481f68c77c8fb0dfd8e89680b20dabbfad_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
+          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact cold-cache and overcast diagnostic not yet authorized"
+          previous="ed61604e48176cdff54d61de1fea94c3fde06ee6"
           assert [x.split()[1] for x in git("cat-file","-p","HEAD").splitlines() if x.startswith("parent ")]==[previous]
-          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="b1ef8b047005ca9cc2311a484a733343c39c4781494890d43ef22de99e583597"
-          assert set(git("diff","--name-status","--no-renames",previous,"HEAD").splitlines())=={"M\t"+flow,*["M\t"+str(prefix/n) for n in ['same_owner_far_probe.gd', 'score_same_owner_far.py', 'INTEGRATION-MANIFEST.json']],*["A\t"+str(prefix/n) for n in ['family_lod_eligibility.gd']]}
+          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="06ef78050af15628ddfbcb13235f5f67ebf799a619cd423a1d4e79fadffffd01"
+          assert set(git("diff","--name-status","--no-renames",previous,"HEAD").splitlines())=={"M\t"+flow,*["M\t"+str(prefix/n) for n in ['same_owner_far_probe.gd', 'score_same_owner_far.py', 'shared_vegetation_policy_qa.gd', 'INTEGRATION-MANIFEST.json']],*["A\t"+str(prefix/n) for n in ['verify_alpha_import_complete.py']]}
           delta=dict((x.split("\t",1)[1],x.split("\t",1)[0]) for x in git("diff","--name-status","--no-renames",base,"HEAD").splitlines())
           assert delta=={p:"A" for p in [*[str(prefix/n) for n in expected],str(manifest),flow]},delta
           overlay=P(os.environ["RUNNER_TEMP"])/"a151-vegetation-overlay"
@@ -52,7 +52,7 @@ jobs:
           for mode,approval in cfg["approvals"].items():
               review=json.loads((overlay/P(approval["external_review_path"].removeprefix("res://"))).read_text())
               assert approval["runtime_color_review_status"]==review["runtime_color_review_status"]==cfg["runtime_color_review_status"]
-          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"geometry_first_mid_authorization":repair_authorization}
+          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"cold_alpha_overcast_authorization":repair_authorization}
           (P(os.environ["RUNNER_TEMP"])/"a151-runtime-review"/"vegetation-overlay-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
           print("A151_COMMON_WORLD_EXACT_QA_OVERLAY_PASS")
           PY
@@ -250,8 +250,10 @@ jobs:
           timeout 180 godot --headless --path "$gen/import-pilot" --editor --import --quit 2>&1 | tee "$out/original-source-alpha-import1.log"
           if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/original-source-alpha-import1.log"; then false; fi
           python "$gen/tune-pilot-import.py"
+          python "$qa/verify_alpha_import_complete.py" cold --pilot "$gen/import-pilot" --family "$qa/family-source-manifest.json" --payload "$qa/island02-payload-manifest.json" --receipt "$out/original-source-alpha-cache-receipt.json"
           timeout 180 godot --headless --path "$gen/import-pilot" --editor --import --quit 2>&1 | tee "$out/original-source-alpha-import2.log"
           if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/original-source-alpha-import2.log"; then false; fi
+          python "$qa/verify_alpha_import_complete.py" verify --pilot "$gen/import-pilot" --family "$qa/family-source-manifest.json" --payload "$qa/island02-payload-manifest.json" --receipt "$out/original-source-alpha-cache-receipt.json"
           timeout 120 godot --headless --path "$gen/import-pilot" --script res://check-alpha-allmips.gd 2>&1 | tee "$out/original-source-native-alpha.log"
           grep -Fq 'CARD_IMPORTED_ALPHA_EXACT_ALL_MIPS_PASS 8' "$out/original-source-native-alpha.log"
           if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/original-source-native-alpha.log"; then false; fi
@@ -652,11 +654,23 @@ jobs:
           godot=Godot_v4.8-stable_linux.x86_64; code=0
           LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 900 --log "$native_out/native.log" -- xvfb-run -a -s '-screen 0 1280x700x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x700 --max-fps 30 --script res://shared_vegetation_policy_boot.gd -- --a151-grass-r5 --world-light-authority-qa || code=$?
           printf 'exit=%s\n' "$code" > "$native_out/EXIT.txt"
-          if [ -f "$native_out/clear-shared-vegetation-partial.json" ] && python -c 'import sys,json;sys.exit(0 if json.load(open(sys.argv[1])).get("clear_same_owner_source",{}).get("same_world_and_owner_exact_restored",False) else 1)' "$native_out/clear-shared-vegetation-partial.json"; then
-            PYTHONPATH="$RUNNER_TEMP/island02-generator-python" python "$qa/score_same_owner_far.py" "$native_out"
+          for phase in clear overcast; do
+            if [ -f "$native_out/$phase-shared-vegetation-partial.json" ] && python -c 'import sys,json;sys.exit(0 if json.load(open(sys.argv[1])).get(sys.argv[2]+"_same_owner_source",{}).get("same_world_and_owner_exact_restored",False) else 1)' "$native_out/$phase-shared-vegetation-partial.json" "$phase"; then
+              PYTHONPATH="$RUNNER_TEMP/island02-generator-python" python "$qa/score_same_owner_far.py" "$native_out" --stage "$phase"
+            fi
+          done
+          if [ -f "$native_out/moon-down-C-calibrated.png" ]; then
+            python - "$native_out" <<'PY2'
+          import hashlib,json,pathlib,sys
+          p=pathlib.Path(sys.argv[1]);raw=p/"moon-down-C-calibrated.png";observed=hashlib.sha256(raw.read_bytes()).hexdigest();prior="8f5e7c71d170590fadac5b651319dab46d182b0b4be269da3d52578bfab51f7c"
+          proof={"prior_user_accepted_night_raw_sha256":prior,"prior_ci":52947886593,"prior_raw_source_artifact_id":18324456422,"current_raw_sha256":observed,"raw_byte_identical":observed==prior,"offline_pixel_comparison_required_if_different":observed!=prior,"night_material_world_path_unchanged_by_patch":True,"visual_drift_evaluated":False,"no_automatic_night_acceptance":True,"no_night_retune":True}
+          (p/"night-lock-raw-sha-comparison.json").write_text(json.dumps(proof,indent=2)+"\n")
+          PY2
           fi
           test "$code" = 0
           test -f "$native_out/clear-same-owner-source-score.json"
+          test -f "$native_out/overcast-same-owner-source-score.json"
+          test -f "$native_out/night-lock-raw-sha-comparison.json"
           grep -Fq 'A151_SHARED_VEGETATION_POLICY_ACTUAL_REVIEW_COMPLETE' "$native_out/native.log"
           if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$native_out/native.log"; then false; fi
           PYTHONPATH="$RUNNER_TEMP/island02-generator-python" python "$qa/score_shared_policy.py" "$native_out"

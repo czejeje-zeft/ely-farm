@@ -4,8 +4,9 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 from scipy.ndimage import binary_erosion
-p=argparse.ArgumentParser();p.add_argument('root',type=Path);a=p.parse_args();r=a.root
-j=json.loads((r/'clear-shared-vegetation-partial.json').read_text());d=j['clear_same_owner_source'];assert d['same_world_and_owner_exact_restored'] and d['all_other_tree_owners_exact'] and d['physics_authority_same'];assert d['normal_oracle_verified'] is False
+p=argparse.ArgumentParser();p.add_argument('root',type=Path);p.add_argument('--stage',choices=['clear','overcast'],default='clear');a=p.parse_args();r=a.root;stage=a.stage
+j=json.loads((r/(stage+'-shared-vegetation-partial.json')).read_text());d=j[stage+'_same_owner_source'];assert d['same_world_and_owner_exact_restored'] and d['all_other_tree_owners_exact'] and d['physics_authority_same'];assert d['normal_oracle_verified'] is False and d['phase']==stage
+assert (d['historical_source_index'],d['historical_nominal_local_unix'],d['historical_cloud_pct'])==((29771,1811244600,13.5) if stage=='clear' else (29199,1809183600,94.0))
 rows={x['id']:x for x in d['rows']};rows[d['card_lit_row']['id']]=d['card_lit_row']
 for k in ['card_mask','eco_mask','mid_mask']:rows[d[k]['row']['id']]=d[k]['row'];assert d[k]['before_after_exact']
 for k in ['card_unlit','eco_unlit','mid_unlit']:assert d[k]['row']==rows[d[k]['row']['id']] and d[k]['unlit_exact_diagnostic_restore']
@@ -34,9 +35,9 @@ def metrics(i,m):
  if len(x)<50:return {**ret,'status':'insufficient support'}
  lum=x@[.2126,.7152,.0722];hi=x.max(1);lo=x.min(1)
  return {**ret,'encoded_luma_p10_p50_p90_p99':np.percentile(lum,[10,50,90,99]).tolist(),'rgb_median':np.median(x,axis=0).tolist(),'sat_median':float(np.median((hi-lo)/np.maximum(hi,1))),'bright_neutral_count':int(((lum>=130)&((hi-lo)<=.15*np.maximum(hi,1))).sum())}
-C=img('clear-B-source');E=img('clear-same-owner-eco-lit');R=img('clear-same-owner-card-restored');CU=img('clear-same-owner-card-unlit');EU=img('clear-same-owner-eco-unlit');A=img('clear-A');A2=img('clear-A2');M=img('clear-same-owner-mid-lit');MU=img('clear-same-owner-mid-unlit')
-cm,cpc,x1=owner_mask(img('clear-same-owner-card-mask'),C,d['card_mask'],['island_far_other']);em,epc,x2=owner_mask(img('clear-same-owner-eco-mask'),E,d['eco_mask'],['island_near_leaf','island_near_branch','island_near_trunk'])
-mm,mpc,x5=owner_mask(img('clear-same-owner-mid-mask'),M,d['mid_mask'],['island_mid_leaf','island_mid_branch','island_mid_trunk'])
+C=img(stage+'-B-source');E=img(stage+'-same-owner-eco-lit');R=img(stage+'-same-owner-card-restored');CU=img(stage+'-same-owner-card-unlit');EU=img(stage+'-same-owner-eco-unlit');A=img(stage+'-A');A2=img(stage+'-A2');M=img(stage+'-same-owner-mid-lit');MU=img(stage+'-same-owner-mid-unlit')
+cm,cpc,x1=owner_mask(img(stage+'-same-owner-card-mask'),C,d['card_mask'],['island_far_other']);em,epc,x2=owner_mask(img(stage+'-same-owner-eco-mask'),E,d['eco_mask'],['island_near_leaf','island_near_branch','island_near_trunk'])
+mm,mpc,x5=owner_mask(img(stage+'-same-owner-mid-mask'),M,d['mid_mask'],['island_mid_leaf','island_mid_branch','island_mid_trunk'])
 c=cm['island_far_other'];e=np.logical_or.reduce(list(em.values()));m=np.logical_or.reduce(list(mm.values()));cup,x3=palette(CU,d['card_unlit']['palette_sites']);eup,x4=palette(EU,d['eco_unlit']['palette_sites']);mup,x6=palette(MU,d['mid_unlit']['palette_sites']);assert list(d['card_unlit']['palette_sites'])==list(d['eco_unlit']['palette_sites'])==list(d['mid_unlit']['palette_sites']);exclude=x1|x2|x3|x4|x5|x6
 # Exact captured palette readings only; a mismatch is reported, never hidden.
 cal={'card_marker_color_samples':cpc.tolist(),'eco_marker_color_samples':epc.tolist(),'card_unlit_color_samples':cup.tolist(),'eco_unlit_color_samples':eup.tolist(),'max_marker_vs_unlit_rgb':float(max(abs(cpc-cup).max(),abs(epc-eup).max())),'max_card_vs_eco_unlit_rgb':float(abs(cup-eup).max())}
@@ -58,4 +59,4 @@ report['mid_vs_eco']={'scope':'same actual owner same source class material poli
 for k,mask in mm.items():
  sel=binary_erosion(mask,iterations=1)&stable_a&stable_b&~exclude;report['mid_vs_eco']['mid_roles'][k]={'lit':metrics(M,sel),'unlit':metrics(MU,sel)}
 report['pixel_restore_p95_max_rgb']=float(np.percentile(abs(C-R).max(2)[c&~exclude],95)) if (c&~exclude).any() else None
-(r/'clear-same-owner-source-score.json').write_text(json.dumps(report,indent=2));print('SAME_OWNER_DIAGNOSTIC_RAW_REPORT_ONLY',report['raw_masks'],report['stable_eroded_intersection'])
+(r/(stage+'-same-owner-source-score.json')).write_text(json.dumps(report,indent=2));print('SAME_OWNER_DIAGNOSTIC_RAW_REPORT_ONLY',report['raw_masks'],report['stable_eroded_intersection'])

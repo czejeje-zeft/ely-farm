@@ -130,8 +130,14 @@ func geometry_slots(part:Node3D,role_prefix:String,mr:Dictionary,triangles:int,s
    slots.append({"node":n,"surface":i,"category":role_prefix+("trunk" if name=="bark" else name)})
  assert(slots.size()==3 and tris==triangles,"Exact source triangle contract changed")
  return slots
-func run_probe(w:Node,out:String,owner:Node3D,bound:Dictionary,authority:RefCounted,cap:Callable,physical:Callable,lit_card:Dictionary)->Dictionary:
+func run_probe(w:Node,out:String,stage:String,owner:Node3D,bound:Dictionary,authority:RefCounted,cap:Callable,physical:Callable,lit_card:Dictionary)->Dictionary:
  capture_callback=cap;state_callback=physical
+ assert(stage in ["clear","overcast"],"Night probe unchanged")
+ var sample:Dictionary=w.simulation_climate.sample()
+ var stamp:int=1811244600 if stage=="clear" else 1809183600
+ var source_index:int=29771 if stage=="clear" else 29199
+ var clouds:float=13.5 if stage=="clear" else 94.
+ assert(int(sample.nominal_local_unix)==stamp and int(sample.source_index)==source_index and absf(float(sample.cloud_cover_pct)-clouds)<.001)
  var t:=owner;var card:MeshInstance3D=bound.card;var m:ShaderMaterial=bound.material
  assert(t.species=="island_tree_02" and absf(t.height-5.8)<.0001 and t.global_position.distance_to(Vector3(-83.3,-.07,-93.2))<.0001)
  assert(t.state==2 and not t.high and not t.near_model.visible and not t.mid_model.visible and t.far_model.visible and card.is_visible_in_tree())
@@ -142,7 +148,7 @@ func run_probe(w:Node,out:String,owner:Node3D,bound:Dictionary,authority:RefCoun
  assert(m.get_shader_parameter("leaf_backlight")==Color(.12,.20,.09,1.) and m.get_shader_parameter("leaf_backlight") is Color)
  var mr:Dictionary=m.get_meta("world_light_policy")
  assert(mr.mode=="gl_source_uncompensated" and mr.world_snapshot==authority.receipt() and mr.source==t.near_model.scene_file_path)
- assert(lit_card.id=="clear-B-source" and lit_card.png_sha256==FileAccess.get_sha256(out.path_join(lit_card.id+".png")))
+ assert(lit_card.id==stage+"-B-source" and lit_card.png_sha256==FileAccess.get_sha256(out.path_join(lit_card.id+".png")))
  var cam:=get_viewport().get_camera_3d()
  assert(cam.global_position.distance_to(Vector3(-69.44052,1.616868,-77.75))<.0001 and absf(cam.fov-72.)<.0001)
  var saved:Dictionary={"owner":tree_witness(t),"others":others(w,t),"physical":physical.call(),"authority":authority.receipt(),"colliders":collider_witness(w)}
@@ -157,7 +163,7 @@ func run_probe(w:Node,out:String,owner:Node3D,bound:Dictionary,authority:RefCoun
  var angle_error:=absf(rad_to_deg(wrapf(relative_angle-float(m.get_shader_parameter("source_angle")),-PI,PI)))
  assert(absf(angle_error-48.106189)<.02)
  var policy_sha:=FileAccess.get_sha256("res://vegetation_lighting_policy_runtime_color.gd")
- var context:Dictionary={"family":t.species,"source_sha256":"9ae8a98e4093ba713706951bbb5648cc4631b6c110af5f752ca8e356238cd558","renderer":"gl_compatibility","material_policy_sha256":policy_sha,"world_profile":"clear_historical_1811244600_29771","projected_height_px":eco_bounds.source_projected_height_px,"projected_visible_area_px2":eco_bounds.visible_px[2]*eco_bounds.visible_px[3],"near_plane_intersection":eco_bounds.near_plane_intersection}
+ var context:Dictionary={"family":t.species,"source_sha256":"9ae8a98e4093ba713706951bbb5648cc4631b6c110af5f752ca8e356238cd558","renderer":"gl_compatibility","material_policy_sha256":policy_sha,"world_profile":stage+"_historical_"+str(stamp)+"_"+str(source_index),"projected_height_px":eco_bounds.source_projected_height_px,"projected_visible_area_px2":eco_bounds.visible_px[2]*eco_bounds.visible_px[3],"near_plane_intersection":eco_bounds.near_plane_intersection}
  var contexts:Dictionary={}
  for tier in ["eco","mid","card"]:
   var c:Dictionary=context.duplicate(true);c.representation_sha256=context.source_sha256 if tier=="eco" else ("9070ae75493b40325bb738698259dbb4d702e14b9ee5c03ee0f0bd3098fa7de9" if tier=="mid" else str(bound.key).get_slice(":",2))
@@ -166,28 +172,28 @@ func run_probe(w:Node,out:String,owner:Node3D,bound:Dictionary,authority:RefCoun
  # conspicuous view retain exact source geometry, then test candidate MID.
  # No new screen threshold guessed and no production acceptance inferred.
  var selected:Dictionary=lod_quality.choose(contexts, {}, "card", true);assert(selected.tier=="eco")
- var report_out:Dictionary={"scope":"actual hidden Eco/MID source vs natural view1 card, same root/pose/world; no truth-normal/visual/production acceptance","owner":saved.owner,"snapshot":saved.authority,"card_lit_row":lit_card,"source_angle_rad":m.get_shader_parameter("source_angle"),"actual_camera":str(cam.global_transform),"normal_oracle_verified":false,"lod_eligibility":selected,"lod_contexts":contexts,"actual_source_view_angle_error_deg":angle_error,"source_projected_bounds":eco_bounds,"mid_projected_bounds":mid_bounds,"card_projected_bounds":card_bounds,"exact_source_triangles":{"eco":108520,"mid":53903,"card":2},"mid_candidate_only":true,"world_normal_and_NdotL_deferred_unverified":true,"source_mesh_and_card_cast_shadow_off_unchanged":true,"shadow_proxy_unchanged":true,"cpu_normal_oracle_scope":"separate source decode; native filtered sampled normal unverified"}
+ var report_out:Dictionary={"scope":"actual hidden Eco/MID source vs natural view1 card, same root/pose/world; no truth-normal/visual/production acceptance","owner":saved.owner,"snapshot":saved.authority,"phase":stage,"historical_source_index":source_index,"historical_nominal_local_unix":stamp,"historical_cloud_pct":clouds,"card_lit_row":lit_card,"source_angle_rad":m.get_shader_parameter("source_angle"),"actual_camera":str(cam.global_transform),"normal_oracle_verified":false,"lod_eligibility":selected,"lod_contexts":contexts,"actual_source_view_angle_error_deg":angle_error,"source_projected_bounds":eco_bounds,"mid_projected_bounds":mid_bounds,"card_projected_bounds":card_bounds,"exact_source_triangles":{"eco":108520,"mid":53903,"card":2},"mid_candidate_only":true,"world_normal_and_NdotL_deferred_unverified":true,"source_mesh_and_card_cast_shadow_off_unchanged":true,"shadow_proxy_unchanged":true,"cpu_normal_oracle_scope":"separate source decode; native filtered sampled normal unverified"}
  report_out.card_native_cost=await native_cost(w,t,authority,saved)
  target(card,0,"island_far_other")
- report_out.card_mask=await local_marker(w,out,"clear-same-owner-card-mask")
- proof(w,t,authority,saved);report_out.card_unlit=await unlit(w,out,"clear-same-owner-card-unlit");proof(w,t,authority,saved)
+ report_out.card_mask=await local_marker(w,out,stage+"-same-owner-card-mask")
+ proof(w,t,authority,saved);report_out.card_unlit=await unlit(w,out,stage+"-same-owner-card-unlit");proof(w,t,authority,saved)
  # Visibility only in QA while actual LOD state2 remains unchanged. No call
  # to update_distance, no forcing runtime LOD system, no altered shadow proxy.
  targets.clear();target_keys.clear()
  t.far_model.hide();t.near_model.show();assert(not card.is_visible_in_tree() and t.near_model.is_visible_in_tree() and t.state==2)
  for e in slots:target(e.node,e.surface,e.category)
- proof(w,t,authority,saved);report_out.eco_native_cost=await native_cost(w,t,authority,saved);await render_shot(w,out,"clear-same-owner-eco-lit");proof(w,t,authority,saved)
- report_out.eco_mask=await local_marker(w,out,"clear-same-owner-eco-mask")
- proof(w,t,authority,saved);report_out.eco_unlit=await unlit(w,out,"clear-same-owner-eco-unlit");proof(w,t,authority,saved)
+ proof(w,t,authority,saved);report_out.eco_native_cost=await native_cost(w,t,authority,saved);await render_shot(w,out,stage+"-same-owner-eco-lit");proof(w,t,authority,saved)
+ report_out.eco_mask=await local_marker(w,out,stage+"-same-owner-eco-mask")
+ proof(w,t,authority,saved);report_out.eco_unlit=await unlit(w,out,stage+"-same-owner-eco-unlit");proof(w,t,authority,saved)
  targets.clear();target_keys.clear();t.near_model.hide();t.mid_model.show()
  assert(not t.near_model.is_visible_in_tree() and t.mid_model.is_visible_in_tree() and not card.is_visible_in_tree() and t.state==2)
  for e in mid_slots:target(e.node,e.surface,e.category)
- proof(w,t,authority,saved);report_out.mid_native_cost=await native_cost(w,t,authority,saved);await render_shot(w,out,"clear-same-owner-mid-lit");proof(w,t,authority,saved)
- report_out.mid_mask=await local_marker(w,out,"clear-same-owner-mid-mask")
- proof(w,t,authority,saved);report_out.mid_unlit=await unlit(w,out,"clear-same-owner-mid-unlit");proof(w,t,authority,saved)
+ proof(w,t,authority,saved);report_out.mid_native_cost=await native_cost(w,t,authority,saved);await render_shot(w,out,stage+"-same-owner-mid-lit");proof(w,t,authority,saved)
+ report_out.mid_mask=await local_marker(w,out,stage+"-same-owner-mid-mask")
+ proof(w,t,authority,saved);report_out.mid_unlit=await unlit(w,out,stage+"-same-owner-mid-unlit");proof(w,t,authority,saved)
  targets.clear();target_keys.clear();t.mid_model.hide();t.far_model.show()
  assert(tree_witness(t)==saved.owner,"Same-owner source/card/proxy state not exactly restored")
- proof(w,t,authority,saved);await render_shot(w,out,"clear-same-owner-card-restored");proof(w,t,authority,saved)
+ proof(w,t,authority,saved);await render_shot(w,out,stage+"-same-owner-card-restored");proof(w,t,authority,saved)
  assert(tree_witness(t)==saved.owner and standard_saved.is_empty())
  report_out["rows"]=rows.duplicate(true);report_out["same_world_and_owner_exact_restored"]=true;report_out["all_other_tree_owners_exact"]=true
  report_out["physics_authority_same"]=true;report_out["native_mesh_vs_billboard_masks_may_differ"]=true

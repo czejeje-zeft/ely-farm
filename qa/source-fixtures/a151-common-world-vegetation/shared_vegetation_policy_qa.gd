@@ -146,12 +146,12 @@ func run_shared_policy_stage(w:Node,out:String,stage:String,cap:Callable,physica
   assert(state_callback.call()==physical_before and policy.verify_bound_world()==report.world_snapshot)
   await render_shot(w,out,stage+"-"+label);checkpoint(out,stage,label+"_raw")
   attempts["world_rule_receipt"]=world_validator.call(w,stage+"-"+label,mode)
-  if stage=="clear" and mode==POLICY.SOURCE_MODE:
+  if stage in ["clear","overcast"] and mode==POLICY.SOURCE_MODE:
    assert(pilot_far.size()==1 and registry_active.owners.size()==1,"Exact naturally active single same-source far owner required")
    var t:Node3D=pilot_far[0]
    var bound:Dictionary=registry_active.owners[t.get_instance_id()]
    var native_probe:=SAME_OWNER.new();add_child(native_probe)
-   report["clear_same_owner_source"]=await native_probe.run_probe(w,out,t,bound,authority,capture_callback,state_callback,rows[-1])
+   report[stage+"_same_owner_source"]=await native_probe.run_probe(w,out,stage,t,bound,authority,capture_callback,state_callback,rows[-1])
    native_probe.free()
    checkpoint(out,stage,"B-source_same_owner_exact_restored")
   if mode==POLICY.REVIEW_MODE:
