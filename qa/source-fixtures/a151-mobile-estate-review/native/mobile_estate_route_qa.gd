@@ -96,20 +96,36 @@ func sky_texture(t:Texture2D)->Dictionary:
  var r:Dictionary={"path":t.resource_path,"raw_source_sha256":FileAccess.get_sha256(t.resource_path),"width":im.get_width(),"height":im.get_height(),"format":im.get_format(),"mips":im.get_mipmap_count(),"encoded_sha256":sha(im.get_data())}
  if im.is_compressed():im=im.duplicate() as Image;assert(im.decompress()==OK)
  r["decoded_sha256"]=sha(im.get_data());return r
+## Environment C++ storage is float32 (Godot 4.8 6b1d9928d environment.h
+## 103,117-118,191,220-222), while JSON parses rounded decimal into float64.
+## Require exact binary32 identity, never epsilon or environment mutation.
+func sky_environment_bits(actual:Dictionary,expected:Dictionary)->Dictionary:
+ var fields:=["tonemap_exposure","tonemap_white","adjustment_brightness","adjustment_contrast","adjustment_saturation","background_energy_multiplier","fog_sky_affect"]
+ assert(actual.size()==fields.size()+1 and expected.size()==fields.size()+1)
+ assert(typeof(actual.get("tonemap_mode"))==TYPE_INT and typeof(expected.get("tonemap_mode")) in [TYPE_INT,TYPE_FLOAT] and float(actual.tonemap_mode)==float(expected.tonemap_mode))
+ var bits:Dictionary={"tonemap_mode":actual.tonemap_mode}
+ for k in fields:
+  assert(actual.has(k) and expected.has(k) and typeof(actual[k])==TYPE_FLOAT and typeof(expected[k]) in [TYPE_INT,TYPE_FLOAT])
+  assert(is_finite(float(actual[k])) and is_finite(float(expected[k])))
+  var a:=PackedFloat32Array([float(actual[k])]).to_byte_array().hex_encode()
+  var b:=PackedFloat32Array([float(expected[k])]).to_byte_array().hex_encode()
+  assert(a==b,"actual calibrated sky binary32 mismatch "+k+": "+a+" != "+b)
+  bits[k]=a
+ return bits
 func sky_gate(w:Node,all_textures:bool)->Dictionary:
  var env:Environment=w.geometry.world_environment;var mat:ShaderMaterial=w.climate_director.sky_shader;var cel:Variant=w.climate_director.get("celestial_binding110")
  assert(cel and cel.photo_enabled and env.sky.sky_material==mat and cel.sky_mat==mat)
  assert(mat.shader.resource_path=="res://climate_sky_a121r2_photo_candidate.gdshader" and mat.shader.code.sha256_text()==SKY_SHA)
  assert(FileAccess.get_sha256("res://sky_rd_analytic.gdshaderinc")=="e9ea9f3a9297c7a0f606a54b7c58bf0b82c1e0cae0c1062e5c60a9467e63f9f6")
  var actual:Dictionary={"tonemap_mode":env.tonemap_mode,"tonemap_exposure":env.tonemap_exposure,"tonemap_white":env.tonemap_white,"adjustment_brightness":env.adjustment_brightness,"adjustment_contrast":env.adjustment_contrast,"adjustment_saturation":env.adjustment_saturation,"background_energy_multiplier":env.background_energy_multiplier,"fog_sky_affect":env.fog_sky_affect}
- assert(mismatch(actual,sky_ref.environment,"sky calibrated environment").is_empty(),"actual world environment differs from validated analytic sky calibration: "+str(actual))
+ var env_bits:=sky_environment_bits(actual,sky_ref.environment)
  assert(env.adjustment_enabled==sky_ref.source_BCS_enabled and env.glow_enabled==sky_ref.source_glow_enabled and get_viewport().use_hdr_2d==sky_ref.viewport_use_hdr_2d and get_viewport().transparent_bg==sky_ref.viewport_transparent_bg)
  var textures:Dictionary={}
  if all_textures:
   for k in sky_ref.source_texture_receipts:
    var t:=mat.get_shader_parameter(k) as Texture2D;assert(t)
    textures[k]=sky_texture(t);assert(mismatch(textures[k],sky_ref.source_texture_receipts[k],"sky texture/"+str(k)).is_empty())
- return {"actual_owner":mat.get_instance_id(),"photo_enabled":true,"source_shader":ORIG_SKY_SHA,"actual_shader":SKY_SHA,"environment":actual,"texture_receipts":textures,"display_only_adapter":true,"source_IBL_branch_untouched":true}
+ return {"actual_owner":mat.get_instance_id(),"photo_enabled":true,"source_shader":ORIG_SKY_SHA,"actual_shader":SKY_SHA,"environment":actual,"environment_binary32_le":env_bits,"texture_receipts":textures,"display_only_adapter":true,"source_IBL_branch_untouched":true}
 func grass_lock(w:Node)->Dictionary:
  a125_gate(w)
  assert(w.source_ready8 and w.source_ready12 and w.simulation_fault.is_empty() and not w.use_a56_facade())
@@ -238,6 +254,7 @@ func visuals(w:Node)->void:
  # Same unscaled native visual capture as prior A150 review; no shader/mesh quality downgrade.
  get_viewport().scaling_3d_scale=1.
  var s:=history_sample(w,1811244600,29771,13.5);assert(float(s.rain_mm_per_hr)==0.)
+ report["vegetation_priority"]={"historical_clear_stamp":1811244600,"source_index":29771,"cloud_cover_pct":13.5,"rain_mm_per_hr":0.,"matched_clear_views":["clear-courtyard","clear-grass-2m","clear-grass-6m"],"actual_views_written_before_remaining_route":false,"visual_acceptance_not_claimed":true}
  await camera_at(w,Vector2(125.3,47.4),w.geometry.v(123.3,42.4,1.76));await capture(w,"clear-courtyard")
  # Exact prior A150 actual grass framing (2 m and 6 m), same accepted source.
  var target:=Vector3(-75.25,.116868,-77.75)
@@ -246,6 +263,7 @@ func visuals(w:Node)->void:
   cam.global_position=target+Vector3(sqrt(float(distance*distance)-2.25),1.5,0.)
   cam.look_at(target,Vector3.UP);refresh(w);await get_tree().physics_frame
   await capture(w,"clear-grass-%dm"%distance)
+ report["vegetation_priority"]["actual_views_written_before_remaining_route"]=true;write_proof()
  await terrain_owner_witness(w)
  await camera_at(w,Vector2(343.,88.),w.geometry.v(350.,88.,1.5));await capture(w,"clear-farm-road")
  var sites:Variant=JSON.parse_string(FileAccess.get_file_as_string("res://assets/generated/world/animal-sites.json"));assert(sites is Array)
@@ -279,6 +297,7 @@ func run()->void:
  assert("--a150-grass-only" in OS.get_cmdline_user_args() and not "--a151-grass-r5" in OS.get_cmdline_user_args() and not "--a150-grass-r5" in OS.get_cmdline_user_args())
  assert(FileAccess.get_sha256("res://mobile-terrain-source.json")==REF_SHA)
  src=JSON.parse_string(FileAccess.get_file_as_string("res://mobile-terrain-source.json"))
+ assert(FileAccess.get_sha256("res://mobile-sky-accepted.json")=="619780f553e1eb1b9950276f4bdd863947bfab9e238aa67aa8dbfdacb3262410")
  sky_ref=JSON.parse_string(FileAccess.get_file_as_string("res://mobile-sky-accepted.json"))
  report={"scope":"actual native whole-estate Mobile renderer review, no production/physical Android/photoreal claim","renderer":renderer_gate(),"initial_menu_memory":memory(),"new_continue_before_any_visual_staging":true}
  get_tree().node_added.connect(probe_added)

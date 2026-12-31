@@ -1,5 +1,5 @@
 """Independently score actual native route, not final visual acceptance."""
-import json,hashlib,sys,pathlib
+import json,hashlib,sys,pathlib,struct,math
 from PIL import Image
 import numpy as np
 P=pathlib.Path;out=P(sys.argv[1]);repo=P(sys.argv[2])
@@ -20,11 +20,17 @@ assert s["farm_runtime_s4"]["director"]["goods"]==d["continue_live"]["state"]["d
 assert d["continue_live"]["clock"]["elapsed_game_ms"]==d["continue_live"]["state"]["director"]["last_game_ms"]
 ref=json.loads((repo/"qa/source-fixtures/a151-terrain-runtime/prior-day-source.json").read_text())
 sky=json.loads((repo/"qa/source-fixtures/a151-mobile-estate-review/mobile-sky-accepted.json").read_text())
+def env_bits(env):
+ fields={"tonemap_exposure","tonemap_white","adjustment_brightness","adjustment_contrast","adjustment_saturation","background_energy_multiplier","fog_sky_affect"}
+ assert set(env)==fields|{"tonemap_mode"} and type(env["tonemap_mode"]) is int
+ assert all(type(env[k]) in (int,float) and math.isfinite(env[k]) for k in fields)
+ return {**{k:struct.pack("<f",env[k]).hex() for k in fields},"tonemap_mode":env["tonemap_mode"]}
+expected_env=env_bits(sky["environment"])
 for phase in ("new_source","continue_source","final_visual_source"):
  x=d[phase]
  assert x["original_terrain_no_extension"] and x["terrain"]["rows"]==ref["material_receipt"]["textures"] and x["terrain"]["source_visible"] and x["terrain"]["source_image_bytes_sum_not_GPU_allocation"]==44670680
  assert x["terrain"]["shader"]==ref["source_shader_sha256"]
- assert x["sky"]["actual_shader"]==sky["active_shader_sha256"] and x["sky"]["source_shader"]==sky["source_shader_sha256"] and x["sky"]["texture_receipts"]==sky["source_texture_receipts"] and x["sky"]["environment"]==sky["environment"] and x["sky"]["display_only_adapter"]
+ assert x["sky"]["actual_shader"]==sky["active_shader_sha256"] and x["sky"]["source_shader"]==sky["source_shader_sha256"] and x["sky"]["texture_receipts"]==sky["source_texture_receipts"] and env_bits(x["sky"]["environment"])==x["sky"]["environment_binary32_le"]==expected_env and x["sky"]["display_only_adapter"]
  assert x["grass"]["mode"]==2 and x["grass"]["shader_unchanged"] and x["grass"]["original_A145_locked_appearance"]
  assert x["collisions"]["count"]==1003 and x["fixtures"]==45 and x["light_sources"]==75 and x["facade"]["all_wall_surfaces_exact_material"] and x["facade"]["solid_wall_meshes"]==108 and x["facade"]["white_gable_panels"]==4
  assert x["probes"]["total_world"]>=1 and x["probes"]["atlas_size_effective"]==256 and x["probes"]["roughness_layers_effective"]==8
@@ -40,7 +46,8 @@ assert len(ids)==len(d["views"])
 required={"new-live-gameplay","continue-live-gameplay","clear-courtyard","clear-grass-2m","clear-grass-6m","terrain-exterior-normal-probe","terrain-exterior-source","terrain-exterior-id","terrain-exterior-background","terrain-exterior-restored-source","clear-farm-road","clear-livestock-yard","rain-instantaneous-courtyard","rain-historical-courtyard"}
 required|={n+"-"+view for n in ("moon-down","moon-up") for view in ("porch","living","kitchen-library")}
 assert required<=ids.keys()
-assert [r["id"] for r in d["views"][:2]]==["new-live-gameplay","continue-live-gameplay"]
+assert [r["id"] for r in d["views"][:5]]==["new-live-gameplay","continue-live-gameplay","clear-courtyard","clear-grass-2m","clear-grass-6m"]
+assert d["vegetation_priority"]=={"historical_clear_stamp":1811244600,"source_index":29771,"cloud_cover_pct":13.5,"rain_mm_per_hr":0.,"matched_clear_views":["clear-courtyard","clear-grass-2m","clear-grass-6m"],"actual_views_written_before_remaining_route":True,"visual_acceptance_not_claimed":True}
 for n,r in ids.items():
  assert r["size"]==[1280,700] and sha(out/(n+".png"))==r["png_sha256"] and len(r["wall_frame_samples_ms"])==4 and r["timing_software_capped_not_hardware_fps"]
  assert r["actual_lighting"]["fixture_count"]==45 and r["actual_lighting"]["source_count"]==75
