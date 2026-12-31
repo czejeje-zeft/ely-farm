@@ -73,7 +73,9 @@ jobs:
           python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase tune
           timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/lean-import1.log" 2>&1
           python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase tune
+          python qa/source-fixtures/a151-original-rd-review/repair_ground_macro_cache.py --stage "$stage" --phase repair --out "$out/ground-macro-before-lean2.json"
           timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/lean-import2.log" 2>&1
+          python qa/source-fixtures/a151-original-rd-review/repair_ground_macro_cache.py --stage "$stage" --phase verify --out "$out/ground-macro-after-lean2.json"
           python tools/a138-tiny-source-stage.py --repo "$PWD" --stage "$stage" --phase verify | tee "$out/staging.log"
           cp "$stage/source-stage-receipt.json" "$out/"
           grep -Fq 'A138_EXACT_SOURCE_STAGE_25_MAPS_READY' "$out/staging.log"
@@ -81,6 +83,7 @@ jobs:
           python "$q/stage_actual_owner.py" "$RUNNER_TEMP/a139-actual-owner.zip" "$stage" "$q"
           cp "$stage/actual-world-source.json" "$out/"
           timeout 120 "$godot" --headless --path "$stage" --editor --import --quit > "$out/fixture-import.log" 2>&1
+          python qa/source-fixtures/a151-original-rd-review/repair_ground_macro_cache.py --stage "$stage" --phase verify --out "$out/ground-macro-after-fixture-import.json"
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:|Leaked instance|ObjectDB' "$out"/import1.log "$out"/source-import2.log "$out"/lean-import1.log "$out"/lean-import2.log "$out"/fixture-import.log; then false; fi
       - name: Actual original owner GL and Vulkan Mobile rendered proof
         shell: bash

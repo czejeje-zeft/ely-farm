@@ -24,6 +24,10 @@
     "stage_actual_owner.py": {
       "sha256": "34b2c68b5924d92c80547db089b8601423d30da3d42df391ca4a3ea206a5db8e",
       "bytes": 2348
+    },
+    "repair_ground_macro_cache.py": {
+      "sha256": "39fcfc1c3e3ebf7e05dd6ddde48ef194ff706d41366fbec152510fee15f2198b",
+      "bytes": 3080
     }
   }
 }
