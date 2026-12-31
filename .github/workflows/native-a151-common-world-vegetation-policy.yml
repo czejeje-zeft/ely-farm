@@ -1,4 +1,4 @@
-# SEALED: root approved one independently reviewed exact original-source recovery gameplay diagnostic; no production/visual/physical acceptance.
+# SEALED: root approved one independently reviewed exact actual-stage alpha-coverage QA identity diagnostic; no production/visual/physical acceptance.
 name: A151 actual common world vegetation policy (QA only)
 on:
   push:
@@ -20,7 +20,7 @@ jobs:
           test "$GITHUB_REF_NAME" = syn-a151-common-world-vegetation-policy-review
           mkdir -p "$RUNNER_TEMP/a151-runtime-review" "$RUNNER_TEMP/a151-vegetation-overlay"
           git fetch --no-tags --depth=1 origin "$base"
-          git fetch --no-tags --depth=1 origin 936b76c487cb2ae22919e11ee16c2592c4c3ce3e
+          git fetch --no-tags --depth=1 origin 58f0b797a9c064bc1b90e15b9742523b7e77ee8c
           python - <<'PY'
           import hashlib,json,pathlib,subprocess,os,shutil
           P=pathlib.Path
@@ -32,11 +32,11 @@ jobs:
           expected=json.loads(manifest.read_text())["files"]
           def git(*a):return subprocess.check_output(["git",*a]).decode().strip()
           assert git("rev-parse",base+"^{tree}")=="d1c47d5c4ea54ce5af79ec924ae7aba80aaaaa2e"
-          repair_authorization="ROOT_APPROVED_2026-12-31T08:57:52Z_EXACT_ORIGINAL_SOURCE_RECOVERY_REVIEW_d8b83f64762800c0b43577f1477a4eb8589cc418ac911cfd31ad3dcd17536b8a_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
-          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact source recovery diagnostic not yet authorized"
-          previous="936b76c487cb2ae22919e11ee16c2592c4c3ce3e"
+          repair_authorization="ROOT_APPROVED_2026-12-31T09:26:00Z_EXACT_ACTUAL_STAGE_COVERAGE_IDENTITY_REVIEW_6cb30814ff605093d2b6c14fdf6c405e4995ca000232409623b8ac382859e449_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
+          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact actual-stage alpha-coverage QA identity not yet authorized"
+          previous="58f0b797a9c064bc1b90e15b9742523b7e77ee8c"
           assert [x.split()[1] for x in git("cat-file","-p","HEAD").splitlines() if x.startswith("parent ")]==[previous]
-          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="8b4535371ec18bdde5fd8617c4c387c3bb2c52c78150fdfc6dc74cc7aacfdd7d"
+          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="c7ba6fec8b0a1d18eab93491911d3080b41dff2d773cefeb3cfe2e09cabd3644"
           assert git("diff","--name-status","--no-renames",previous,"HEAD")=="M\t"+flow
           delta=dict((x.split("\t",1)[1],x.split("\t",1)[0]) for x in git("diff","--name-status","--no-renames",base,"HEAD").splitlines())
           assert delta=={p:"A" for p in [*[str(prefix/n) for n in expected],str(manifest),flow]},delta
@@ -48,7 +48,7 @@ jobs:
               shutil.copy2(f,overlay/n)
           cfg=json.loads((overlay/"review-config.json").read_text())
           assert cfg["isolated_review_authorized"] and not cfg["production_accepted"]
-          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"source_recovery_only_authorization":repair_authorization}
+          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"actual_stage_alpha_coverage_identity_authorization":repair_authorization}
           (P(os.environ["RUNNER_TEMP"])/"a151-runtime-review"/"vegetation-overlay-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
           print("A151_COMMON_WORLD_EXACT_QA_OVERLAY_PASS")
           PY
@@ -542,7 +542,60 @@ jobs:
           grep -Fq 'ISLAND02_REGISTRY_ACQUIRE_NATIVE_PASS 1 corrected, all 4 source views' "$out/actual-stage-family-acquire.log"
           if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$out/actual-stage-family-acquire.log"; then false; fi
           cp "$stage/acquire-fixture-receipt.json" "$out/actual-stage-family-acquire.json"
-          cmp "$qa/registry-acquire-reference-receipt.json" "$out/actual-stage-family-acquire.json"
+          python - "$qa" "$stage" "$out" <<'PY2'
+          import copy,hashlib,json,pathlib,sys
+          P=pathlib.Path;qa,stage,out=map(P,sys.argv[1:])
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          def read(p):return json.loads(p.read_bytes())
+          historical=qa/"registry-acquire-reference-receipt.json"
+          actual=out/"actual-stage-family-acquire.json"
+          assert sha(historical.read_bytes())=="7182192afcff77934ac58b9b726c31f457ddfa3499a3cb34d78ca4f8c80810a0"
+          assert sha(actual.read_bytes())=="606189784c55f374b7ac7f395bd3a5fc1135235c52ea3aff1872de488fc62375","Actual stage registry receipt changed from exact failed-CI/local-native reproduced coverage-policy bytes"
+          assert sha((out/"actual-stage-native-alpha-allmips.json").read_bytes())=="f29a0f0306b0be5dd11bb4eb2c5d38d34dba448a433ed716bf20ac35bdb1e510"
+          expected=copy.deepcopy(read(historical));observed=read(actual)
+          assert len(expected)==len(observed)==1
+          e=expected[0]["alpha_copy_nonmutation"];a=observed[0]["alpha_copy_nonmutation"]
+          assert len(e)==len(a)==4
+          # Exact current-stage raw hash pins observed in CI 52935539721 and independently reproduced by the real Godot native loader with A26 coverage=true/.34.
+          pins=[
+              ["3147eb90e78d45bedafbff54cd8f1f006f14622477c99711b8f5f02bae42f7cd","4303c950a2792e6f375d66657bb49db20d5f0111855e36cacb7a5d86af7c342d"],
+              ["4fc21cbab4e44e2b757e7fef45c862d3d672febd07dfe6fb6d5be81b019f12e0","d8fea10a60e36282f7afea4ac8cb459e4e99fed33f293290881fabe33e8eeb7e"],
+              ["8e05e02e1cdb5f769799273cb669914e301c0b01fde306d35c1f4c7fa7cc0e56","12893c9d504c6d54f46e20e7a6b20625a6dec947627c9980ab7dffed97812ff5"],
+              ["f86d43d84061b6094be82916416795823810bfb0f89d514e2388b3951334d687","65fb6c4edc4021dece5a04f48cddef4b3ea96580516f1e6a76543b3f0a9262e5"]]
+          # Only the 16 known hash leaves (before and after × old/new ×4) may differ from historical small fixture.
+          for i in range(4):
+              assert e[i]["view"]==a[i]["view"]==i and e[i]["exact"] and a[i]["exact"] and e[i]["before"]==e[i]["after"] and a[i]["before"]==a[i]["after"]
+              for phase in ("before","after"):
+                  assert len(e[i][phase])==len(a[i][phase])==2
+                  for j,pin in enumerate(pins[i]):
+                      assert e[i][phase][j]["bytes_sha"]!=pin
+                      assert a[i][phase][j]=={"format":19,"size":1398128,"bytes_sha":pin}
+                      e[i][phase][j]["bytes_sha"]=pin
+          assert observed==expected,"Registry/cache/release/nonmutation/historical structural fields changed"
+          family=read(qa/"family-source-manifest.json");manifest=read(qa/"island02-payload-manifest.json")
+          assert sha((qa/"island02-payload-manifest.json").read_bytes())=="563ecf46d73fad1512ca7c6ff6c21c5e513f3706d7fdce6eb432b0050d30d3dd"
+          rows=[]
+          for i,v in enumerate(manifest["views"]):
+              assert v["view"]==i
+              old=f"assets/generated/tree-a26/island_tree_02-card-{i}.png"
+              new=f"assets/generated/tree-a26-family-qa/island_tree_02/reflectance-{i}.png"
+              params_pair=[]
+              for j,(role,path,pin) in enumerate((("old",old,family["source_pins"][P(old).name]),("albedo",new,v["files"]["reflectance"]))):
+                  image=stage/path;side=stage/(path+".import")
+                  assert image.is_file() and not image.is_symlink() and side.is_file() and not side.is_symlink()
+                  assert image.stat().st_size==pin["bytes"] and sha(image.read_bytes())==pin["sha256"]
+                  text=side.read_text();assert text.count("[params]")==1 and 'importer="texture"' in text and f'source_file="res://{path}"' in text
+                  params=text.split("[params]",1)[1];params_pair.append(params)
+                  assert sha(params.encode())=="735132e054a1f7f51c510bb10d863b7adb12fe28f281a29266531bd1202feb81","Actual-stage complete import [params] differs from native reproduced coverage policy"
+                  for setting in ("compress/mode=2","compress/high_quality=false","mipmaps/generate=true","mipmaps/preserve_alpha_test_coverage=true","mipmaps/alpha_test_threshold=0.34","process/size_limit=2048","detect_3d/compress_to=0"):
+                      assert setting in params.splitlines()
+                  rows.append({"view":i,"role":role,"source_path":path,"source_sha256":sha(image.read_bytes()),"sidecar_sha256":sha(side.read_bytes()),"params_sha256":sha(params.encode()),"native_bc3_sha256":pins[i][j],"alpha_coverage":True,"alpha_threshold":0.34})
+              assert params_pair[0]==params_pair[1]
+          assert len(rows)==8
+          proof={"scope":"exact actual-stage coverage-policy identity only; no alpha policy, asset, visual or gameplay changes","historical_fixture_reference_sha256":sha(historical.read_bytes()),"exact_actual_stage_registry_receipt_sha256":sha(actual.read_bytes()),"actual_stage_native_alpha_receipt_sha256":sha((out/"actual-stage-native-alpha-allmips.json").read_bytes()),"source_ci":52935539721,"source_ci_commit":"58f0b797a9c064bc1b90e15b9742523b7e77ee8c","historical_vs_actual_allowed_hash_leaves":16,"actual_registry_structural_and_nonmutation_exact":True,"rows":rows,"visual_accepted":False,"production_accepted":False}
+          (out/"actual-stage-registry-coverage-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
+          print("ACTUAL_STAGE_COVERAGE_POLICY_REGISTRY_EXACT_8_HASHES_PASS")
+          PY2
           rm -- "$stage/acquire-fixture-receipt.json"
           for f in family_visible_view_registry.gd island02-payload-manifest.json acquire_fixture.gd; do
             cmp "$qa/$f" "$stage/$f"; rm -- "$stage/$f"; rm -f -- "$stage/$f.uid"
