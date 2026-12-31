@@ -1,0 +1,516 @@
+{
+  "schema": "ely.vegetation_family.v1.1-proposed",
+  "status": "source-audit-only; no family visually accepted",
+  "world_rule": "world_light_v1",
+  "material_rules": {
+    "leaf": "foliage_v1",
+    "trunk_branch": "bark_v1",
+    "flower": "flora_petals_v1 (unqualified until physical calibration)",
+    "fruit": "produce_skin_v1 (unqualified until physical calibration)"
+  },
+  "family_key": [
+    "source_asset_id",
+    "source_revision_hash",
+    "growth_stage",
+    "variant"
+  ],
+  "owner_key": [
+    "owner_registry",
+    "owner_id",
+    "site_id",
+    "batch_id",
+    "instance_index"
+  ],
+  "required_source": [
+    "license_and_author",
+    "immutable_reference_glb_sha256",
+    "metre_unit",
+    "source_root_xyz_m",
+    "source_reference_bounds_xyz_m",
+    "source_height_m",
+    "lod_geometry_sha256",
+    "material_semantic_slots",
+    "source_albedo_alpha_normal_roughness_ao_content_hashes",
+    "channel_semantics_and_color_space",
+    "uv_provenance",
+    "leaf_dimensions_and_alpha_cutoff",
+    "mip_coverage_receipt"
+  ],
+  "required_owner": [
+    "root_world_xyz_m",
+    "terrain_hit_or_authored_embed_m",
+    "intended_height_m",
+    "intended_canopy_dimensions_m",
+    "owner_yaw_rad",
+    "source_to_owner_scale_xyz",
+    "physics_collider_identity",
+    "shadow_proxy_identity",
+    "render_layers",
+    "source_growth_stage",
+    "visible_ancestor_path",
+    "active_lod",
+    "world_rule_id"
+  ],
+  "required_impostor": [
+    "same_reference_geometry_hash",
+    "same_material_semantic_hash",
+    "projection_kind_orthographic",
+    "source_view_pose_in_root_space",
+    "view_angle_rad",
+    "ortho_width_height_m",
+    "root_pixel_uv",
+    "source_alpha_silhouette_sha256",
+    "unlit_reflectance_rgba_sha256",
+    "linear_object_normal_sha256",
+    "linear_depth_sha256",
+    "material_class_roughness_backlight_mask_sha256",
+    "source_tbn_basis",
+    "physical_size_from_source_transform",
+    "source_yaw_and_inverse_transpose_for_normals",
+    "padded_rgb_no_alpha_change"
+  ],
+  "required_transition": [
+    "matched_exact_owner_camera_pose_exposure",
+    "actual_screen_space_source_height_px",
+    "actual_screen_space_bbox_px",
+    "actual_renderer_and_quality",
+    "active_resource_and_owner_id_per_frame",
+    "same_weather_timestamp_actual_sun_moon_ambient",
+    "actual_shadow/contact_witness",
+    "near_mid_far_and_restore_raw_sha256",
+    "owner_leaf_wood_masks_sha256",
+    "frame_time_and_memory_before_after",
+    "root_clearance_and_other_owner_restore"
+  ],
+  "fail_closed": [
+    "unknown source lineage or missing semantic map means unqualified, not assumed physically lit",
+    "unknown root/yaw means hold physical card transform or relight as appropriate",
+    "no baked daytime emission; no per-tier weather scalars; retain night zero glow",
+    "no arbitrary tint, global leaf enlargement, alpha or crop changes to fake coverage",
+    "no material namespace mutation across owners",
+    "no geometry/physics/layout change hidden in visual LOD switch",
+    "never change user locked grass, sky or A55 facade without separate authorization",
+    "card-only legacy family remains unqualified rather than claiming source-equivalent LOD"
+  ],
+  "screen_space_review": {
+    "status": "proposed gates, not measured passes",
+    "reference_renderer": "actual same runtime, identical camera/exposure/weather, compare source leaf and bark independently",
+    "screen_height_formula_px": "Use actual projected source bounds and owner masks at fixed native projection/exposure; simple z-perspective proxy Hperp*focal_px/z only for planning, not gate.",
+    "transition_selection": "derive tier threshold per family where measured projected source error acceptable; projected size and quality budget, not fixed meters alone; hysteresis and deterministic candidate tie-break; no double-visible or invisible gap",
+    "geometry_gate": "at actual tier switching projected pixel size, full owner silhouette IoU >=0.90 and bbox extent error <=5%, alpha-covered pixels ratio within 0.90..1.10 over at least two cardinal and two intermediate views; hold if source visibly differs despite numeric pass",
+    "color_gate": "same exposure and world light, wood and leaf median relative luminance error <=10% (near-black absolute error separately), median DeltaE00 <=3 and p95 <=8 proposed; inspect chroma and clipping; if physically accurate reference cannot meet, hold",
+    "root_gate": "actual ground ray/terrain mesh contact, root/embed delta <=0.02m at representative sites; exact horizontal root and collider identity; visible projected root must align from source root pixel",
+    "shadow_gate": "same owner and world light, shadow and contact footprint measured at clear/noon/overcast/night; no disappearance on near-mid switch unless actual projected shadow below validated threshold; if old proxy unchanged yet new crown differs, not shadow-qualified",
+    "weather": "clear, historical cloud94% actual overcast, twilight, moon-down; same actual direct/ambient inputs. Wet/leaf transmission separate physical evidence, do not use global scalar",
+    "performance": "native GL + Mobile candidate in full world, peak VRAM and p95 frame time at steady traversal and transitions; physical Android proof distinct; no source-only budget claim"
+  },
+  "families": [
+    {
+      "id": "courtyard.island01",
+      "owner": "A26 private tree",
+      "count": "3 source-coded slots, part of 8 actual courtyard A122 slots",
+      "tiers": [
+        "detail/Eco",
+        "mid",
+        "4 directional A26 native cards",
+        "shadow proxy"
+      ],
+      "asset": "assets/source-tree-a26/island_tree_01-*",
+      "violations": [
+        "near StandardMaterial backlight .12/.20/.09 vs baked RGB far A122 weather emission",
+        "fixed-distance threshold10.5/19m Eco not screen-error-derived",
+        "shadow proxy disappears at18m before far19m; coverage equivalence unverified"
+      ],
+      "status": "same-source tree lineage but not common lighting/shadow/transition qualified"
+    },
+    {
+      "id": "courtyard.island02",
+      "owner": "A26 private tree",
+      "count": "4 source-coded slots incl #6; part of 8 actual A122 slots",
+      "tiers": [
+        "detail/Eco",
+        "mid",
+        "4 directional A26 native cards",
+        "shadow proxy"
+      ],
+      "asset": "assets/source-tree-a26/island_tree_02-*",
+      "violations": [
+        "same as Island01",
+        "actual original near/far color contrast reverses clear vs rain; leaf physical projected coverage vs far baked emission unqualified",
+        "corrected V2 shape held; no replacement"
+      ],
+      "status": "same-source lineage; no final visual acceptance"
+    },
+    {
+      "id": "courtyard.broadleaf",
+      "owner": "A26 generic broadleaf",
+      "count": "1 source-coded slot; native runtime 8 private slots aggregate",
+      "tiers": [
+        "source mid/detail",
+        "A25 mid-distance",
+        "broadleaf 4 cards",
+        "shadow proxy"
+      ],
+      "asset": "assets/source-tree-candidate/broadleaf-* and assets/source-tree-a25/broadleaf-*",
+      "violations": [
+        "A26 uses non-island canopy_offset xz, broadleaf aspect from image width/height; root/padded view not proven equivalent",
+        "baked RGB standard A122 far"
+      ],
+      "status": "held until exact source semantic map and projection metadata"
+    },
+    {
+      "id": "estate.canonical.island01",
+      "owner": "A83/A73 canonical source candidate (A86 inherited)",
+      "count": "22 of 43 by even source candidate index",
+      "tiers": [
+        "A81-baked Eco130846 tri",
+        "A81-baked mid71840 tri",
+        "A26 4 directional card"
+      ],
+      "asset": "assets/source-tree-a81-baked/island_tree_01-* and assets/source-tree-a26/island_tree_01-*",
+      "violations": [
+        "A81 derivative material/geometry vs cards baked Eco; lineage and exact surface correspondence must be verified",
+        "nonuniform source scaling actual near vs constant max-dimension card width",
+        "near override .10/.16/.07 vs A73 baked tint/legacy/A122",
+        "global budget140k/2 slots can promote close owner to card; shadow default disabled"
+      ],
+      "status": "source-qualified count, not photoreal or material/coverage qualified"
+    },
+    {
+      "id": "estate.canonical.island02",
+      "owner": "A83/A73 canonical source candidate",
+      "count": "21 of 43 by odd source candidate index",
+      "tiers": [
+        "Eco108520 tri",
+        "mid53903 tri",
+        "A26 4 directional card"
+      ],
+      "asset": "assets/source-tree-a26/island_tree_02-*",
+      "violations": [
+        "same as canonical Island01 except no A81 derivative"
+      ],
+      "status": "same-source geometry lineage; no qualified transition"
+    },
+    {
+      "id": "estate.legacy.generic_card",
+      "owner": "A31/EstateFoliage retained noncanonical photo cards",
+      "count": 1087,
+      "tiers": [
+        "crossed photo cards only"
+      ],
+      "asset": "dist/models/tree-photo.png and tree-photo2.png; unused historical tree-near.glb cannot establish same-source identity",
+      "violations": [
+        "no linked same-source source-space geometry/root/material semantic maps",
+        "crossed planes; independent A31 climate/tint/emission",
+        "not botanical representation for pepaya/naga/fruit categories"
+      ],
+      "status": "unqualified explicit card-only fallback; don't claim correct near/far equivalence"
+    },
+    {
+      "id": "belt.island01",
+      "owner": "A54 outside estate",
+      "count": 545,
+      "tiers": [
+        "one fixed-card atlas view; no accessible near geometry"
+      ],
+      "asset": "assets/source-tree-a26/island_tree_01-card-*",
+      "violations": [
+        "plane height=h not h*ortho/source_h; visible height .9074*h; nominal floating root",
+        "random x aspect .82..1.20 and tone .76..1.08 unrelated source material",
+        "fixed variant with camera-facing billboard; no true source yaw",
+        "no shadows/collision (distant backdrop role)"
+      ],
+      "status": "source-grounded pilot only; physical normal relight held until yaw"
+    },
+    {
+      "id": "belt.island02",
+      "owner": "A54 outside estate",
+      "count": 305,
+      "tiers": [
+        "one fixed-card atlas view; no accessible near geometry"
+      ],
+      "asset": "assets/source-tree-a26/island_tree_02-card-*",
+      "violations": [
+        "plane height=h not h*ortho/source_h; visible height .5214*h; nominal floating root 2..5m",
+        "same tone/aspect/yaw/shadow issues as Island01"
+      ],
+      "status": "source-grounded pilot only; no mass tree enlargement"
+    },
+    {
+      "id": "garden.A58",
+      "owner": "actual legacy house garden exact clustered batch",
+      "count": "83 eligible source meshes; 14 batches; 31 instanced originals; 5 tuned leaf materials (actual startup), not full garden count",
+      "species_variants": [
+        "fern v0/v1 lod1",
+        "Calathea-a mid",
+        "Anthurium-b mid",
+        "shrub-v0 lod1",
+        "gazania v4-v7 lod1 (not necessarily A58-batched)"
+      ],
+      "tiers": [
+        "single source tier per runtime plant"
+      ],
+      "asset": "assets/source-pasture-a22, assets/source-plant-a12, assets/source-courtyard-a23",
+      "violations": [
+        "A23 global .13/.20/.09 backlight, low plant cast-shadow OFF; A58 mutates albedo*.78/.86/.78, backlight*.32, spec .22, roughness>=.78 by resource ID",
+        "A58 same-family material basis differs A113 isolates; no projected LOD gate"
+      ],
+      "status": "actual source meshes; not approved for common rule"
+    },
+    {
+      "id": "garden.A113R2",
+      "owner": "A112R2PhysicalCourtyardPlants ExactA112R2GardenVisual24",
+      "count": 24,
+      "species_variants": {
+        "fern-1": 9,
+        "fern-0": 2,
+        "calathea-a": 11,
+        "calathea-c": 2
+      },
+      "tiers": [
+        "original-resolved source mid single tier"
+      ],
+      "asset": "assets/source-pasture-a22/fern-a22-v[01]-lod1.glb; assets/source-plant-a12/calathea_orbifolia_01_[ac]-mid.glb",
+      "violations": [
+        "A113 source material unaffected by A58 tuning; actual GL near source highlight neutral issue isolated independently",
+        "no native per-family LOD/shader parity; source F0 and normal map channels separate proof"
+      ],
+      "status": "exact source geometry/root clearance locked; common material calibration pending"
+    },
+    {
+      "id": "estate.hias",
+      "owner": "EstateFoliage procedural source packed MultiMesh of plan categories",
+      "count": "actual source count not separately exposed in held proof",
+      "species_variants": [
+        "fern packed shrub proxy",
+        "flower2 packed Bunga pukul delapan proxy"
+      ],
+      "tiers": [
+        "single source mesh then cull at46/45m"
+      ],
+      "asset": "dist/models/fern.* and flower2.*",
+      "violations": [
+        "packed normals no tangents, normal map disabled, roughness .92; no same source semantic map",
+        "no progressive coverage or transition shadow proof; exact native plant species not established"
+      ],
+      "status": "unqualified; native owner inventory required"
+    },
+    {
+      "id": "estate.special",
+      "owner": "EstateGeometry special-sites batch_model",
+      "count": {
+        "bamboo": 4,
+        "banana": 13,
+        "palm": 9
+      },
+      "species_variants": [
+        "bamboo",
+        "banana",
+        "palm (not verified sago species)"
+      ],
+      "tiers": [
+        "single model batch; no verified same-family LOD"
+      ],
+      "asset": "dist/models/v5 or preview-candidate source route; exact actual selected derivative needs readback",
+      "violations": [
+        "no physical source family/LOD proof; cannot label botanical species from model name"
+      ],
+      "status": "site counts source verified; actual runtime material/visibility unverified"
+    },
+    {
+      "id": "estate.field.A47",
+      "owner": "CropFieldA47 actual grouped source rows",
+      "count": {
+        "logical_groups": 7036,
+        "source_points": 9374
+      },
+      "species_variants": [
+        "corn-row",
+        "young-corn-row",
+        "dry-corn-row",
+        "meadow-grass-patch",
+        "young-pumpkin-vine"
+      ],
+      "tiers": [
+        "mesh lod0/1/2",
+        "front/side card",
+        "culled visual"
+      ],
+      "asset": "crop-a44-native/crop-a47-impostors (stage/source mapping)",
+      "violations": [
+        "field saturation .64/.76 value .90/.84 shader branch; card separate climate scalar not material-derived relight",
+        "distance 3.2/9/22m and cap budget; per-tier AABB recenter may alter root",
+        "different growth stages must stay separate source families, not substitute another stage as far LOD",
+        "all shadow OFF"
+      ],
+      "status": "actual group count, material/screen-gate pending; locked lawn grass not modified"
+    },
+    {
+      "id": "greenhouse.A33",
+      "owner": "GreenhouseA33Builder inherited A16 crop batches",
+      "count": "four bays, historical 972 plants, current exact count verify in actual scene",
+      "species_variants": [
+        "lettuce source variants",
+        "tomato-original"
+      ],
+      "tiers": [
+        "near/mid/far mesh 0..5/5..12/12..36m; no card indicated"
+      ],
+      "asset": "crop-a16 source GLBs",
+      "violations": [
+        "A33 duplicate leaf tint .72/.74/.70, backlight .075/.115/.045, rough .72, spec .18 independent from elsewhere",
+        "fixed range transition; source physical coverage and production growth material equivalence unverified"
+      ],
+      "status": "separate greenhouse operational owner; no layout/harvest effects"
+    }
+  ],
+  "tier_identity": {
+    "identity_scope": "one logical owner shares one source family/revision/growth stage/variant; each representation has a distinct tier identity and its actual runtime node/batch/material/mesh identity; compare IDs only in same native run",
+    "stable_logical_keys": [
+      "source_family_key",
+      "owner_registry",
+      "owner_id",
+      "site_id",
+      "tier_role",
+      "source_representation_sha256",
+      "representation_index_or_view"
+    ],
+    "tier_roles": [
+      "near_mesh",
+      "mid_mesh",
+      "far_card",
+      "far_mesh",
+      "shadow_proxy",
+      "single_tier"
+    ],
+    "per_tier_actual_keys": [
+      "tier_id",
+      "logical_owner_id",
+      "tier_role",
+      "source_representation_sha256",
+      "representation_index_or_view",
+      "node_path",
+      "node_instance_id",
+      "mesh_or_multimesh_resource_id",
+      "surface_material_resource_ids",
+      "batch_id",
+      "instance_index",
+      "root_world_xyz_m",
+      "global_transform_readback",
+      "geometry_arrays_sha256",
+      "material_binding_sha256",
+      "source_albedo_alpha_texture_sha256",
+      "render_layers",
+      "cast_shadow",
+      "visible_ancestor_path",
+      "visibly_active",
+      "collider_identity_sha256",
+      "shadow_proxy_identity_sha256"
+    ],
+    "constraints": [
+      "distinct tier_id across each near/mid/far/shadow representation; single_tier/card-only explicitly partial; no alias same active tier ID to simulate a transition",
+      "actual runtime IDs not comparable across processes; stable logical keys and immutable source hashes provide cross-run lineage",
+      "for MultiMesh include exact batch ID and instance index + instance matrix/buffer identity; a path alone is insufficient",
+      "active tier and exact effective visible owner must be witnessed in readback, not Node3D.visible alone",
+      "matched A/B/restored use same owner/tier ID and actual runtime identity; compare across near/mid/far as different captures of same owner, never simultaneous geometry and material edits"
+    ]
+  },
+  "common_world_snapshot": {
+    "identity": "authoritative WorldLightSnapshot remains owned by A121R2_A55_QA; do not independently recalculate its fingerprint",
+    "world_light_receipt_required": [
+      "schema",
+      "authority",
+      "snapshot_instance_id",
+      "sample_id",
+      "fingerprint_sha256"
+    ],
+    "world_light_exact": {
+      "schema": "world_light_v1",
+      "authority": "A121R2_A55_QA"
+    },
+    "raw_snapshot_required": [
+      "schema",
+      "native_run_id",
+      "native_run_head",
+      "staged_source_manifest_sha256",
+      "world_light_receipt",
+      "authoritative_snapshot_verified_live",
+      "historical_clock_ms",
+      "weather_source_sample_sha256",
+      "camera_pose_projection_exposure_sha256",
+      "renderer_profile_resolution_sha256",
+      "terrain_height_support_owner_sha256",
+      "world_collision_geometry_sha256",
+      "locked_grass_owner_sha256",
+      "locked_sky_owner_sha256",
+      "a55_facade_lights_sha256",
+      "other_world_owner_registry_sha256",
+      "player_state_sha256",
+      "protected_runtime_receipt_sha256"
+    ],
+    "digest": "SHA256 of exact native-emitted raw snapshot JSON bytes, stored beside each A/B/restored shot; deterministic serialization inside same stage. A/B/restored digest identical for invariant payload; if authoritative snapshot/object/sample/clock changed then hold and restage before comparing, no selecting old digest. Actual frame readback mandatory.",
+    "allowed_exclusion": "only one explicitly targeted tier owner\u2019s permitted delta field list may be omitted from other_world_owner_registry_sha256; all target fields remain separately recorded in per-tier A/B/restored receipt. No exclusion of locked terrain/grass/sky/A55, physics, or unrelated owner. Other snapshot values are same within a phase; different historical weather or tier can use another distinct snapshot.",
+    "proof_scope": "a digest binds evidence, not a substitute for actual route/restore and independent native raw inspection. No synthetic/native parser-only digest is acceptance."
+  },
+  "phase_contracts": {
+    "geometry_only_belt": {
+      "allowed_delta_fields": [
+        "global_transform_readback",
+        "projected_owner_bounds_receipt",
+        "target_custom_aabb_receipt_if_required"
+      ],
+      "must_unchanged": [
+        "source_file",
+        "source_view_variant",
+        "source_shader_material_identity",
+        "source_texture_and_alpha_hash",
+        "source_tone_instance_color",
+        "root_world_xz",
+        "intended_physical_height_m",
+        "all_nontarget_instances_and_materials",
+        "collider_shadow_proxy",
+        "terrain_support",
+        "world light"
+      ],
+      "required_readback": [
+        "actual_terrain_support_ray_owner_and_hit",
+        "actual_root_projection",
+        "actual_owner_leaf_trunk_mask",
+        "actual_adjacent_road_river_privacy_clearance",
+        "actual_original_and_corrected_physical_source_dimensions",
+        "source_orientation_status_unknown",
+        "whole_batch_other_instance_buffer_hash",
+        "source_shadow_and_collision_absence_preserved"
+      ],
+      "restrictions": "one Island01 and one Island02 source-replayed owner; existing fixed variant/tone retained. Yaw unknown allowed for geometry only and explicitly unqualified for relighting. No mass expansion, no invented ground datum. If actual terrain/support differs from source nominal anchor, hold, no silent relocation."
+    },
+    "relit_color": {
+      "allowed_delta_fields": [
+        "material_binding_sha256",
+        "surface_material_resource_ids",
+        "relit_semantic_map_binding_receipt"
+      ],
+      "must_unchanged": [
+        "global_transform_readback",
+        "geometry_arrays_sha256",
+        "actual_mesh_or_multimesh_resource_id",
+        "source_root_world_xyz",
+        "source_alpha_silhouette",
+        "source_collider_shadow_proxy",
+        "effective_visibility",
+        "camera_pose_projection_exposure_sha256",
+        "world light"
+      ],
+      "required_readback": [
+        "shared_material_rule_bindings",
+        "true_source_yaw_rad",
+        "inverse_transpose_source_normal_basis",
+        "same_source_semantic_hash",
+        "same_projected_geometry_bounds",
+        "actual_raw_leaf_trunk_color_mask",
+        "actual_night_zero_emission"
+      ],
+      "restrictions": "private/A73 exact source owners; near/mid/far separate tier A/B/restored phases. Preserve old geometry incl prior imperfect card plane aspect to isolate BRDF. No simultaneous A54 ground correction. Reject unknown yaw or missing same-source semantic maps; explicit not accepted for legacy."
+    }
+  }
+}

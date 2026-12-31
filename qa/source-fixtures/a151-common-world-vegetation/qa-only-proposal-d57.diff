@@ -1,0 +1,161 @@
+--- a/native/climate_director.gd
++++ b/native/climate_director.gd
+@@ -67,6 +67,8 @@
+ 	sky_shader.set_shader_parameter("twilight",twilight)
+ 	sky_shader.set_shader_parameter("rain_amount",rain_amount)
+ 
++func world_light_qa_enabled()->bool:
++	return "--world-light-authority-qa" in OS.get_cmdline_user_args() and DisplayServer.get_name()!="headless" and RenderingServer.get_current_rendering_method()=="gl_compatibility"
+ func apply_sample()->void:
+ 	if not candidate:return
+ 	last_sample=climate.sample()
+@@ -74,8 +76,12 @@
+ 	var rain_amount:float=last_sample["rain"]
+ 	apply_solar_sky_sample(last_sample)
+ 	environment.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
+-	environment.ambient_light_energy=lerpf(.11,.56,daylight)*lerpf(1.0,.88,rain_amount)
+-	environment.ambient_light_color=Color("#91a6d1").lerp(Color("#dbe6df"),daylight)
++	if world_light_qa_enabled():
++		environment.ambient_light_energy=lerpf(.105,.37,daylight)*lerpf(1.,.88,rain_amount)
++		environment.ambient_light_color=Color("#8192b7").lerp(Color("#e6e6e5"),daylight)
++	else:
++		environment.ambient_light_energy=lerpf(.11,.56,daylight)*lerpf(1.0,.88,rain_amount)
++		environment.ambient_light_color=Color("#91a6d1").lerp(Color("#dbe6df"),daylight)
+ 	environment.fog_enabled=true
+ 	environment.fog_density=lerpf(.00016,.00175,rain_amount)
+ 	environment.fog_light_color=Color("#24394d").lerp(Color("#c1d0d0"),daylight)
+--- a/native/climate_director_a121r2_photo_candidate.gd
++++ b/native/climate_director_a121r2_photo_candidate.gd
+@@ -7,3 +7,25 @@
+  if not celestial_binding110:
+   celestial_binding110=Photo121.new();celestial_binding110.setup(sun,sky_shader);celestial_binding110.photo_enabled=true
+  celestial_binding110.apply(s,true)
++
++# QA only: one commit after all inherited A121R2/ClimateDirector writes.
++const WorldLightQA=preload("res://qa/world-light/world_light_snapshot.gd")
++var current_snapshot_qa=null
++var world_light_sample_id_qa:int=0
++var world_light_failures_qa:int=0
++func apply_sample()->void:
++ super.apply_sample()
++ if not world_light_qa_enabled() or not candidate:return
++ var w=get_parent()
++ world_light_sample_id_qa+=1
++ var snapshot=WorldLightQA.capture_authoritative(w,self,world_light_sample_id_qa)
++ if snapshot==null:
++  current_snapshot_qa=null
++  if w.has_meta(WorldLightQA.META):w.remove_meta(WorldLightQA.META)
++  world_light_failures_qa+=1;push_error("WORLD_LIGHT_QA_CAPTURE_FAILED");return
++ current_snapshot_qa=snapshot;w.set_meta(WorldLightQA.META,snapshot)
++ if not snapshot.verify_authoritative(w):
++  world_light_failures_qa+=1;push_error("WORLD_LIGHT_QA_POST_COMMIT_FAILED");return
++ # Early boot publishes global state; local rig is not yet installed.
++ if is_instance_valid(w.get("lights_a55")):
++  w.apply_a55_sample(snapshot.sample())
+--- a/native/estate_a55_lighting_visual.gd
++++ b/native/estate_a55_lighting_visual.gd
+@@ -27,7 +27,8 @@
+  for m in lawn_a54.mat_list:m.set_shader_parameter("wetness",s.wetness);m.set_shader_parameter("wind_strength",.6+s.wind)
+  for m in stream_a54.mats:m.set_shader_parameter("wetness",s.wetness);m.set_shader_parameter("wind_strength",.6+s.wind)
+  # Pure sky from the new HDRI, realistic dynamic night not bright day backdrop.
+- geometry.world_environment.ambient_light_energy=lerpf(.105,.37,daylight)*lerpf(1.,.88,float(s.rain));geometry.world_environment.ambient_light_color=Color("#8192b7").lerp(Color("#e6e6e5"),daylight)
++ if not climate_director.world_light_qa_enabled():
++  geometry.world_environment.ambient_light_energy=lerpf(.105,.37,daylight)*lerpf(1.,.88,float(s.rain));geometry.world_environment.ambient_light_color=Color("#8192b7").lerp(Color("#e6e6e5"),daylight)
+ func lighting_capture(site:Dictionary,minute:float,variant:String)->void:
+  set_time_a55(minute);await staged_view(site.at,site.target);lawn_a54.refresh(true);stream_a54.refresh(true);if lights_a55:lights_a55.apply(climate.sample())
+  var row:=await measure(site.id,variant);row["world_time"]=climate.time_label();row["light_rig"]=lights_a55.metrics() if lights_a55 else {};lights_proof.append(row)
+--- a/native/estate_lighting_a55.gd
++++ b/native/estate_lighting_a55.gd
+@@ -15,6 +15,8 @@
+ var metal_trim:StandardMaterial3D
+ var shade:StandardMaterial3D
+ var current_sample:Dictionary={}
++var world_light_last_id_qa:int=0
++var world_light_camera_refreshes_qa:int=0
+ func make_material(c:Color,r:float,m:float=0.)->StandardMaterial3D:
+  var s:=StandardMaterial3D.new();s.albedo_color=c;s.roughness=r;s.metallic=m;return s
+ func setup(h:EstateHomesteadA30,g:EstateGeometry,c:WorldClimate)->void:
+@@ -90,6 +92,17 @@
+ func floodlight(id:String,p:Vector3)->void:
+  var n:=Node3D.new();n.name=id+"-shielded-service-light";add_child(n);n.global_position=p;var col:=Color("#ffe0b5");var m:=fixture_material(col);box_at(n,Vector3(0,.05,-.43),Vector3(.085,.085,.86),dark_trim);box_at(n,Vector3(0,0,0),Vector3(.26,.15,.13),dark_trim);box_at(n,Vector3(0,-.074,0),Vector3(.22,.015,.10),m);fixture_count+=1;spot_at(n,Vector3(0,-.085,0),Vector3(0.,-1.,.15),col,1.3,7.2,"service",m)
+ func apply(s:Dictionary)->void:
++ var parent=get_parent()
++ var director=parent.get("climate_director") if is_instance_valid(parent) else null
++ if is_instance_valid(director) and director.world_light_qa_enabled():
++  if not parent.has_meta("world_light_snapshot_qa"):return
++  var snapshot=parent.get_meta("world_light_snapshot_qa")
++  if not snapshot.verify_authoritative(parent):return
++  var r:Dictionary=snapshot.receipt()
++  if world_light_last_id_qa==int(r.sample_id):return
++  world_light_last_id_qa=int(r.sample_id);s=snapshot.sample()
++ _apply_local_qa_or_legacy(s)
++func _apply_local_qa_or_legacy(s:Dictionary)->void:
+  current_sample=s.duplicate();var sun:float=float(s.daylight);var night:float=1.-smoothstep(.12,.78,sun);var cloud:float=float(s.cloud);var rain:float=float(s.rain);var cam:=get_viewport().get_camera_3d();var rank:Array=[]
+  for e in entries:
+   var l:Light3D=e.light;var factor:float=night
+@@ -116,6 +129,19 @@
+  # Old fixtures remain visible but unlit; avoid competing duplicate lights.
+  for l in legacy:l.hide()
+ func _process(dt:float)->void:
++ var p=get_parent()
++ var d=p.get("climate_director") if is_instance_valid(p) else null
++ if is_instance_valid(d) and d.world_light_qa_enabled():
++  timer+=dt
++  if timer>.23:
++   timer=0.
++   if p.has_meta("world_light_snapshot_qa"):
++    var snapshot=p.get_meta("world_light_snapshot_qa")
++    if snapshot.verify_authoritative(p) and int(snapshot.receipt().sample_id)==world_light_last_id_qa:
++     # Same sample, existing camera-dependent task/fade/rank body. No new clock sample or global write.
++     _apply_local_qa_or_legacy(snapshot.sample())
++     world_light_camera_refreshes_qa+=1
++  return
+  timer+=dt
+  if timer>.23:
+   timer=0.
+--- a/native/estate_a55.gd
++++ b/native/estate_a55.gd
+@@ -8,7 +8,9 @@
+ func _ready()->void:
+  qa_a55="--a55-lighting-qa" in OS.get_cmdline_user_args();resume_a55="--a55-resume-qa" in OS.get_cmdline_user_args()
+  await super._ready();assert(not lookdev_mode and living.process_mode!=Node.PROCESS_MODE_DISABLED and fish_school.process_mode!=Node.PROCESS_MODE_DISABLED)
+- apply_new_candidate();apply_palette_and_lighting();climate_director.process_priority=-5;apply_quality();apply_a55_sample(climate.sample())
++ apply_new_candidate();apply_palette_and_lighting();climate_director.process_priority=-5;apply_quality()
++ if climate_director.world_light_qa_enabled():climate_director.apply_sample()
++ else:apply_a55_sample(climate.sample())
+  out_a30=ProjectSettings.globalize_path("res://../qa/quality/M6/play-a55/"+("headless" if DisplayServer.get_name()=="headless" else "compatibility"));DirAccess.make_dir_recursive_absolute(out_a30)
+  for l in overlay_root.find_children("*","Label",true,false):
+   if l.text.begins_with("ELY FARM"):l.text="ELY FARM | LIVING ESTATE A55"
+@@ -23,6 +25,7 @@
+ func _process(dt:float)->void:
+  super._process(dt)
+  if not lights_a55:return
++ if climate_director.world_light_qa_enabled():return
+  live_tick+=dt
+  if live_tick>=.25:live_tick=0.;apply_a55_sample(climate.sample())
+ func save_and_menu()->void:
+--- a/native/estate_integrated_a124_farm_life_review.gd
++++ b/native/estate_integrated_a124_farm_life_review.gd
+@@ -195,6 +195,15 @@
+   terrain_a151.queue_free();terrain_a151=null
+  player.set_control(prior);android_back_s10.active_runtime=back_active
+ func apply_a55_sample(s:Dictionary)->void:
++ # QA-only common sample; preserve the existing A151 terrain live-weather callback.
++ var snapshot=null
++ if climate_director.world_light_qa_enabled():
++  if not has_meta("world_light_snapshot_qa"):
++   push_error("WORLD_LIGHT_QA_NO_SNAPSHOT");return
++  snapshot=get_meta("world_light_snapshot_qa")
++  if not snapshot.verify_authoritative(self):
++   climate_director.apply_sample();return
++  s=snapshot.sample()
+  super.apply_a55_sample(s)
+  if is_instance_valid(terrain_a151) and terrain_proof_a151.get("applied",false) and is_instance_valid(terrain_a151.native) and terrain_a151.native.active:
+   if not terrain_a151.apply_live_weather():
+@@ -202,4 +211,6 @@
+    grass_proof_a150["applied"]=false;grass_proof_a150["r5_terrain"]=false;grass_proof_a150["mode"]="original"
+    terrain_proof_a151["applied"]=false;terrain_proof_a151["reason"]="live source/quality guard changed; exact original restored"
+    terrain_a151.queue_free();terrain_a151=null
++ if snapshot!=null and is_instance_valid(lights_a55):
++  set_meta("world_light_local_receipt_qa",{"sample_id":snapshot.receipt().sample_id,"fixture_applied_id":lights_a55.world_light_last_id_qa,"camera_refreshes":lights_a55.world_light_camera_refreshes_qa,"metrics":lights_a55.metrics()})
+ 

@@ -1,0 +1,227 @@
+{
+  "scope": "SEALED one isolated representative native visual diagnostic only, no normal oracle/physical far acceptance/global/production/Android",
+  "base": "d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79",
+  "base_tree": "d1c47d5c4ea54ce5af79ec924ae7aba80aaaaa2e",
+  "native_world_proof": false,
+  "production_changes": false,
+  "external_review_sealed": true,
+  "local_native_acquisition_proof_sha256": "7182192afcff77934ac58b9b726c31f457ddfa3499a3cb34d78ca4f8c80810a0",
+  "normal_gate": "not implemented, no physical far acceptance; aggregate pixel masks only with per-instance source metadata",
+  "files": {
+    "GL-MATCHED-BASELINE-RECEIPT.json": {
+      "bytes": 12800,
+      "sha256": "e3c93eb272ff93385620e4b4b3e783ac022ce313c9edb040d1549130ce3eba3e",
+      "git_blob": "272d881503f9aeeb23c6d26c017fc44be056ce0a"
+    },
+    "acquire_fixture.gd": {
+      "bytes": 2728,
+      "sha256": "5cefd6ab0007f8a8040c47cf6ac2174473c24ae824587d0dcd9f3b529de202cb",
+      "git_blob": "a80f40081557a56e402e741291b7370d189ec584"
+    },
+    "actual_stage_family_alpha_qa.gd": {
+      "bytes": 1503,
+      "sha256": "53913bfc580be9362bcb9bec851a70229e26350877f30ce5a2c0bda32cb848d1",
+      "git_blob": "21a68500b637004603808593cb5feff9c94a9b55"
+    },
+    "check-alpha-allmips.gd": {
+      "bytes": 1308,
+      "sha256": "fad4d28491325a30436f0a9bd00c71e79fa27291cefd8586ac9f6ab924420e9f",
+      "git_blob": "ffe2d1ca1e1cba27b0d073812b13d12e837427a6"
+    },
+    "family-contract-source-pins.json": {
+      "bytes": 64363,
+      "sha256": "10fe10cf44fbf2185f8e23d46dffa4437ba7fa8ef722ad6624753bd4b6ce5e27",
+      "git_blob": "96b22ba3e189224eb9c6e122bceff689da160938"
+    },
+    "family-contract-v1.1.json": {
+      "bytes": 22452,
+      "sha256": "20ac772c2f9673c45284446f935909cabeda4044b91ddd6481571285f634be0a",
+      "git_blob": "90138f01e3023e293d531329300a52dde2c620a2"
+    },
+    "family-source-manifest.json": {
+      "bytes": 16243,
+      "sha256": "5a459ed9736bd64c5310d64d217bb62c6b6c040284d47200ca2bf4a64e3450a7",
+      "git_blob": "c33ab41521eda7815a03b2d274dcf93eb3b6e879"
+    },
+    "family_card_bake.py": {
+      "bytes": 18131,
+      "sha256": "14cd62fc180d6323e0ee682567230f54a3c19103c3148daf98894bea3f86ee4f",
+      "git_blob": "de58652ed53ac9a999ef5fe623578ea3e2d23054"
+    },
+    "family_card_compile_qa.gd": {
+      "bytes": 4161,
+      "sha256": "4b1ee91518da024b41375ac322de15cc3383611a1aa094936cadfe7643f31e88",
+      "git_blob": "4a8d992789f48025d64a7b499462cdef5ff603b8"
+    },
+    "family_card_world_light_v1.gdshader": {
+      "bytes": 3133,
+      "sha256": "5d945bacec049e04ce9831ed5881175ef8c0d844ff54f3cc5efba243730442a0",
+      "git_blob": "6cd4928193e74e4eeaa17bc4fecd66fa5748059d"
+    },
+    "family_make_explicit_mips.py": {
+      "bytes": 3638,
+      "sha256": "f785d1ad75c4b05d49ee7e5fb449c74058ff7abbb4750d6e1a97dba19e0d0642",
+      "git_blob": "1c2e86e46e863bcc9cc72299bae0e8d87f91fcab"
+    },
+    "family_visible_view_registry.gd": {
+      "bytes": 17770,
+      "sha256": "322deb277517da591e5bb482195431bf498d302c7dd7e6fe5d7f17a6c18e3506",
+      "git_blob": "fcea39b00f221617a687ad467b3a58257f92df11"
+    },
+    "gl-appearance-reference.json": {
+      "bytes": 5695,
+      "sha256": "241c4620d64f7b9da75fa5d4969058b87da18beaa389a563d1380cce5518d6ce",
+      "git_blob": "510dec6f039e4a92f47b243ad8360d3961fc0bb7"
+    },
+    "island02-payload-manifest.json": {
+      "bytes": 6813,
+      "sha256": "563ecf46d73fad1512ca7c6ff6c21c5e513f3706d7fdce6eb432b0050d30d3dd",
+      "git_blob": "0ee576d7e9d849f429c95ed1957d39c2d87d8421"
+    },
+    "mode-appearance-review.json": {
+      "bytes": 1745,
+      "sha256": "d06a7d3573723facbc38ab2165f7a731b7f5e19ab8699bb497a882545a088c7b",
+      "git_blob": "b9729a4b13ec61e7791bd1f9637a2b6f66f19380"
+    },
+    "mode-source-review.json": {
+      "bytes": 1742,
+      "sha256": "0d10fdd89d1f2b6d37331c6ae2ccb3aa16154be8ea86e8d5096417db74f23c77",
+      "git_blob": "16f6606e7c1e56091ade68da6b6cf5493a497322"
+    },
+    "policy_import_fixture.gd": {
+      "bytes": 2304,
+      "sha256": "21772de0fcdd91b73db968a9a54c41fc801cd9fdbad631fbf517189b1b7a4a3c",
+      "git_blob": "d1c230ab5a7485d3a72b2b3b1c98453aedc0a414"
+    },
+    "qa-only-proposal-d57.diff": {
+      "bytes": 9607,
+      "sha256": "fd011f75259b8c97d47062386ec64f46d6e76abc22492b12a37c3c1873e0546a",
+      "git_blob": "5bc943feea503a70be4f1143d2eba4481fe179bc"
+    },
+    "rebuild_island02_payload.sh": {
+      "bytes": 1246,
+      "sha256": "ed59fa0fe3d93fa452abb99edb04532d03f194065dbbc9481832a5fe1038379c",
+      "git_blob": "03d5ce7ba55668c6bb737247c75f6cc7f1217ddb"
+    },
+    "registry-acquire-reference-receipt.json": {
+      "bytes": 3528,
+      "sha256": "7182192afcff77934ac58b9b726c31f457ddfa3499a3cb34d78ca4f8c80810a0",
+      "git_blob": "d9dd2a568af1290087cc205170307eca7ff38b52"
+    },
+    "registry.json": {
+      "bytes": 2803,
+      "sha256": "7a8a04802cfc8f6c20b81d1174ad4031ff6342866cd8db77cbdae1b827b68f4b",
+      "git_blob": "64869a01452868e7469b1805d43a6e73afb997b6"
+    },
+    "review-config.json": {
+      "bytes": 5907,
+      "sha256": "aa3029ef2c2ec3b27fba76b884994f5622c763a3f786ca7ec10a651dcc9dcaf0",
+      "git_blob": "c0fc50163e2a6375f3d679d71c8808b96c1061e9"
+    },
+    "save_lossless_native.gd": {
+      "bytes": 1703,
+      "sha256": "bff65b67d986465cbe679648bff4597d9925a75cc3c623f445f2566df098724c",
+      "git_blob": "6c792f9b5a0632d48e2fe786b4e53bc55e0f3dcf"
+    },
+    "score_gl_compiler.py": {
+      "bytes": 1065,
+      "sha256": "ab4fd5a4a07cfeb1bb4c193ec3c9c09a199840795a21d574e9726a0963c1d13f",
+      "git_blob": "19b83f9531f45d613d7fea478adf27d20d46ab0d"
+    },
+    "score_shared_policy.py": {
+      "bytes": 6891,
+      "sha256": "bad733201d819234e8d76e83d3e3efa6e9d335d313ae16aa784fb2010920b90d",
+      "git_blob": "05a36cac721f5dae89effcfee9b12947a70c3f03"
+    },
+    "shared_vegetation_policy_boot.gd": {
+      "bytes": 567,
+      "sha256": "bbc1658bde7e935e80843e15c2ef17de80bdb6f662015ef70eb9a6777d269c04",
+      "git_blob": "762d0020a10e7b5c6b3c82cc5500e863384fba46"
+    },
+    "shared_vegetation_policy_qa.gd": {
+      "bytes": 10832,
+      "sha256": "9f0423e2745b9742287a8b7f5790ec243d8f007df96f65f60b7c469c09d0d4cd",
+      "git_blob": "94402fadc6ae25360910b7c3a779c70b410cfb8b"
+    },
+    "shared_vegetation_policy_route.gd": {
+      "bytes": 17860,
+      "sha256": "059ae42dfbbc198cbf7d02e253f6c8551d2f4667e0f247a3bbd745bb2d349fcc",
+      "git_blob": "e797a511760381bd3c9100af9ec7603e65d00f54"
+    },
+    "source-patch-receipt-d57.json": {
+      "bytes": 1417,
+      "sha256": "2e4865b7852b49557f17d7a5e65b6dc0a273320fa299261de12be4f45f23ae92",
+      "git_blob": "92d54c2d81ae19fb975d33ed7182d0a081f393f0"
+    },
+    "stage_authority_qa.py": {
+      "bytes": 3394,
+      "sha256": "b66448007c28e67c0af149c92a99b2675b58f01523aa5537a9d86850623cb524",
+      "git_blob": "5df847a2ac92e77a5e0ba89733156b2ad2844d12"
+    },
+    "stage_generated_family.py": {
+      "bytes": 4924,
+      "sha256": "17be4a259603206d6a6bed76592b8e05cf331ff76c029f0fe3c33cd94dd441d2",
+      "git_blob": "19c2b90be2023deba95c555ce426158c5662f09f"
+    },
+    "tune-pilot-import.py": {
+      "bytes": 418,
+      "sha256": "fa2770f3679bba19a6885c6f96e906fd2969f89ea38cac69a3c6447c75299a2c",
+      "git_blob": "0ffb27f817a1456823df1fe02b1f6395872908dc"
+    },
+    "vegetation_gl_compiler.gd": {
+      "bytes": 4930,
+      "sha256": "1768dab59a12af9d9582e5869ca9807132a238a79490ab7e4eb0166f93b8e3f6",
+      "git_blob": "a772aafcbae6934734458641e72abca68ce41aa9"
+    },
+    "vegetation_gl_route.gd": {
+      "bytes": 10768,
+      "sha256": "0aceb68492ff59770e26df4ca711eae3b28f361e688c610a5bdfb7ec41882ec4",
+      "git_blob": "6c8eced96af03d1f5bbab1906e44e3de74691c5c"
+    },
+    "vegetation_light_qa.gd": {
+      "bytes": 25303,
+      "sha256": "1ddbdc574f456d04f3ec615a4333f3349fa65f2d1db4f5c58f75565f5f8674c7",
+      "git_blob": "4f5c5d5f8e024263a266ad74a78f9b4936aa494e"
+    },
+    "vegetation_lighting_policy.gd": {
+      "bytes": 17804,
+      "sha256": "ce946cf533517087508e862ed0b25d56e8e6b3a553d0a3bea7d7ba378eba4bf1",
+      "git_blob": "9dadd5c9ac756c4dac18fb3adc99be701ad2597b"
+    },
+    "verify_common_pilot.py": {
+      "bytes": 2601,
+      "sha256": "b91bc13a059bd183538edb7eb1257777376fd8ac87cedfe849ea07611655c4de",
+      "git_blob": "01f4d9d59433fbad4f753d5116f66e1739742605"
+    },
+    "verify_island02_payload.py": {
+      "bytes": 2708,
+      "sha256": "fd9c37d1b9139ba794e999d26ebf12f5ccf933ef3327214612a8607f5d769926",
+      "git_blob": "25f9f6f1caced5a97e41414c1c8512f187ff199d"
+    },
+    "world_light_snapshot.gd": {
+      "bytes": 5582,
+      "sha256": "ae6aabdaef3aaf4903e828ea0a035a8b0d09b05cdb1bf849be9183ff929bb302",
+      "git_blob": "1335697dde4141db1315c2e187d3ba545402e0ba"
+    },
+    "world_material_rule_validator.gd": {
+      "bytes": 50715,
+      "sha256": "0851b34750399f4678921e6bd22d52a0e1a2c28c6e66f715c5c7ddd6e30e4c28",
+      "git_blob": "9c01ea263824754bc429ecbf228c4c0239eb28c6"
+    }
+  },
+  "review_delta": "R3 only same tiny compiler frame adds C-owner marker clone exact shader and alpha path, actual native world pending",
+  "review_authorization": {
+    "reviewed_held_source_archive_sha256": "cfb914c36b4309659ba2673a5cf3f88dfe4fb164e8d62c220abc7ea5a3680edd",
+    "reviewed_held_manifest_sha256": "b9c714ec4243e0d8d536703374349a1432312d07e90fda811bc0ee9fdc76de6c",
+    "root_authorized_utc": "2026-12-31T06:50:55Z",
+    "independent_exact_r3_review_pass": true,
+    "scope": "one isolated representative actual GL visual diagnostic, Island02 private courtyard near/mid/far and A113 Cal only; original source B and explicit GL appearance C, historical clear/overcast/moon-down, no rain or save/menu retest",
+    "production_accepted": false,
+    "visual_accepted": false,
+    "far_normal_oracle_verified": false,
+    "far_physical_acceptance_held": true,
+    "global_acceptance": false,
+    "one_dispatch_only": true,
+    "hold_any_new_blocker_no_retry": true
+  }
+}

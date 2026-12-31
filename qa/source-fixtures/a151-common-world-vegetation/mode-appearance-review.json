@@ -1,0 +1,32 @@
+{
+  "schema": "world_light_v1",
+  "renderer": "gl_compatibility",
+  "mode": "gl_vegetation_appearance_v1",
+  "families": [
+    "island_tree_02"
+  ],
+  "policy_source_sha256": "ce946cf533517087508e862ed0b25d56e8e6b3a553d0a3bea7d7ba378eba4bf1",
+  "shader_sha256": "5d945bacec049e04ce9831ed5881175ef8c0d844ff54f3cc5efba243730442a0",
+  "source_manifest_sha256": "5a459ed9736bd64c5310d64d217bb62c6b6c040284d47200ca2bf4a64e3450a7",
+  "payload_manifest_sha256": {
+    "island_tree_02": "563ecf46d73fad1512ca7c6ff6c21c5e513f3706d7fdce6eb432b0050d30d3dd"
+  },
+  "isolated_review_authorized": true,
+  "production_accepted": false,
+  "qa_approximation_explicit": true,
+  "scope": "one isolated representative actual GL visual diagnostic, Island02 private courtyard near/mid/far and A113 Cal only; original source B and explicit GL appearance C, historical clear/overcast/moon-down, no rain or save/menu retest",
+  "review_authorization": {
+    "reviewed_held_source_archive_sha256": "cfb914c36b4309659ba2673a5cf3f88dfe4fb164e8d62c220abc7ea5a3680edd",
+    "reviewed_held_manifest_sha256": "b9c714ec4243e0d8d536703374349a1432312d07e90fda811bc0ee9fdc76de6c",
+    "root_authorized_utc": "2026-12-31T06:50:55Z",
+    "independent_exact_r3_review_pass": true,
+    "scope": "one isolated representative actual GL visual diagnostic, Island02 private courtyard near/mid/far and A113 Cal only; original source B and explicit GL appearance C, historical clear/overcast/moon-down, no rain or save/menu retest",
+    "production_accepted": false,
+    "visual_accepted": false,
+    "far_normal_oracle_verified": false,
+    "far_physical_acceptance_held": true,
+    "global_acceptance": false,
+    "one_dispatch_only": true,
+    "hold_any_new_blocker_no_retry": true
+  }
+}

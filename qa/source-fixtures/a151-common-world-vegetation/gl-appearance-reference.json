@@ -1,0 +1,204 @@
+{
+  "route": "actual GL R2 clear physical source and spec-off negative diagnostic",
+  "warning": "Hypothesis: all display delta is separately encoded additive spec. In actual Godot base direct/IBL share passes; post exposure/adjustment not inverted; ratio is conservative display-reference only, not physical F0. Zero spec is not a candidate. Do not apply this factor to materials without measured response and native visual gate.",
+  "rows": {
+    "cal2": {
+      "class": "foliage",
+      "stable": 25171,
+      "fit": 25036,
+      "conditional_energy_retention_p10_p50_p90": [
+        0.10072566246823232,
+        0.20367500822831075,
+        0.46485264678958493
+      ],
+      "mean_target_display_rgb": [
+        0.30011716058754123,
+        0.3600953053428147,
+        0.2593338895909504
+      ],
+      "mean_endpoint_spec_off": [
+        0.2536612376216749,
+        0.32289675416410657,
+        0.1275191175687119
+      ]
+    },
+    "cal3": {
+      "class": "foliage",
+      "stable": 10655,
+      "fit": 10582,
+      "conditional_energy_retention_p10_p50_p90": [
+        0.07960665257373016,
+        0.16496254489407913,
+        0.3852198551399795
+      ],
+      "mean_target_display_rgb": [
+        0.30614335799806963,
+        0.3769746376129476,
+        0.24234333060412955
+      ],
+      "mean_endpoint_spec_off": [
+        0.286170003817055,
+        0.3602847602847584,
+        0.15733079850726553
+      ]
+    },
+    "island6_leaf": {
+      "class": "foliage",
+      "stable": 4077,
+      "fit": 4075,
+      "conditional_energy_retention_p10_p50_p90": [
+        0.14881873415676822,
+        0.2630070844002183,
+        0.4576798130887038
+      ],
+      "mean_target_display_rgb": [
+        0.21070431430787384,
+        0.25608627263169337,
+        0.14599977105005635
+      ],
+      "mean_endpoint_spec_off": [
+        0.1936379165163015,
+        0.23825911223385138,
+        0.020700108264165264
+      ]
+    },
+    "island_mid_leaf": {
+      "class": "foliage",
+      "stable": 2097,
+      "fit": 2096,
+      "conditional_energy_retention_p10_p50_p90": [
+        0.1912250733789438,
+        0.31557196056247727,
+        0.5102357028233229
+      ],
+      "mean_target_display_rgb": [
+        0.17970842673651413,
+        0.21937369328983933,
+        0.14653652851550344
+      ],
+      "mean_endpoint_spec_off": [
+        0.15720513396198274,
+        0.19487726388265336,
+        0.013104325699745506
+      ]
+    },
+    "island6_trunk": {
+      "class": "bark",
+      "stable": 7433,
+      "fit": 6936,
+      "conditional_energy_retention_p10_p50_p90": [
+        0.1056799653798387,
+        0.21334822320595334,
+        0.34347711960093674
+      ],
+      "mean_target_display_rgb": [
+        0.2759214537317718,
+        0.25964666084587873,
+        0.20502413610492884
+      ],
+      "mean_endpoint_spec_off": [
+        0.27040787479929074,
+        0.2509549494538359,
+        0.18350012438654964
+      ]
+    },
+    "island6_branch": {
+      "class": "bark",
+      "stable": 312,
+      "fit": 86,
+      "conditional_energy_retention_p10_p50_p90": [
+        0.06172108297070609,
+        0.09670054777336169,
+        0.17089843511180153
+      ],
+      "mean_target_display_rgb": [
+        0.48240183797604275,
+        0.4455003167807765,
+        0.38487558964272545
+      ],
+      "mean_endpoint_spec_off": [
+        0.48039215686274517,
+        0.442270861833105,
+        0.3786137710898309
+      ]
+    },
+    "island_mid_trunk": {
+      "class": "bark",
+      "stable": 2881,
+      "fit": 2252,
+      "conditional_energy_retention_p10_p50_p90": [
+        0.11050197796140515,
+        0.20272699650131604,
+        0.3190921601844491
+      ],
+      "mean_target_display_rgb": [
+        0.28116736562570094,
+        0.26418849031153335,
+        0.2122618007473415
+      ],
+      "mean_endpoint_spec_off": [
+        0.2758506599798002,
+        0.25550273395326173,
+        0.19261484345070243
+      ]
+    },
+    "island_mid_branch": {
+      "class": "bark",
+      "stable": 53,
+      "fit": 11,
+      "conditional_energy_retention_p10_p50_p90": [
+        0.06431981113089472,
+        0.07937036769366507,
+        0.1452983841039297
+      ],
+      "mean_target_display_rgb": [
+        0.5272794448502608,
+        0.4878671849866761,
+        0.42438154618076945
+      ],
+      "mean_endpoint_spec_off": [
+        0.5251336898395722,
+        0.48449197860962573,
+        0.41818181818181815
+      ]
+    }
+  },
+  "classes": {
+    "foliage": {
+      "owners_equal_weight": [
+        "cal2",
+        "cal3",
+        "island6_leaf",
+        "island_mid_leaf"
+      ],
+      "median_of_owner_medians": 0.23334104631426453,
+      "owner_medians": [
+        0.20367500822831075,
+        0.16496254489407913,
+        0.2630070844002183,
+        0.31557196056247727
+      ]
+    },
+    "bark": {
+      "owners_equal_weight": [
+        "island6_trunk",
+        "island6_branch",
+        "island_mid_trunk"
+      ],
+      "median_of_owner_medians": 0.20272699650131604,
+      "owner_medians": [
+        0.21334822320595334,
+        0.09670054777336169,
+        0.20272699650131604
+      ]
+    }
+  },
+  "input_sha256": {
+    "clear-original.png": "3bc4e09e28e9c87ebeaebe685e848f57da268572cb27c3fdbe5678e03e534297",
+    "clear-spec-off.png": "978a617db0caa2720d5fef947b371322bac030d3c1f5b99b1778590762408862",
+    "clear-original-a2.png": "b690b8a0f7c87d3228394e0b5b34bbbb1264b543d8528477c9a14d7558171ac3",
+    "clear-restored.png": "1ce34268c348efa3818d35dd89c260be791d20e494aa22fad43300d8290125cf",
+    "clear-owner.png": "049111334d78a2d33fb959bcc96b710ed717e85eb15fe3c7764834280c74353d",
+    "clear-vegetation-gl-partial.json": "c2afb6ea44e44170e4d38691a3031f96509993cd2dd4923da0123561ef46d471"
+  }
+}

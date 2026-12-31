@@ -1,0 +1,202 @@
+{
+  "schema": "world_light_v1",
+  "family": "island_tree_02",
+  "policy_source_sha256": "ce946cf533517087508e862ed0b25d56e8e6b3a553d0a3bea7d7ba378eba4bf1",
+  "source_pin": "9ae8a98e4093ba713706951bbb5648cc4631b6c110af5f752ca8e356238cd558",
+  "source_alpha_native_all_mips": true,
+  "native_alpha_receipt_sha256": "f29a0f0306b0be5dd11bb4eb2c5d38d34dba448a433ed716bf20ac35bdb1e510",
+  "mode": "lossless_source_data",
+  "candidate_archive_sha256": "f83f04292b78efa26415b80c633a9119c04bccee1b85cb91dadd075f58e2a760",
+  "view_payload_bytes": 8388633,
+  "scope": "HELD source-only reference, no runtime visual or production acceptance",
+  "views": [
+    {
+      "view": 0,
+      "payload_bytes": 8388633,
+      "identity_sha256": "c9a3ab638b1d68c107165afd60ff004b9fc17007b379c18f841c01f4f30b0b5c",
+      "files": {
+        "reflectance": {
+          "name": "reflectance-0.png",
+          "bytes": 458082,
+          "sha256": "8e780e5ba7dece5cb8c01048816cbccd2bd33c2e83ff7e8bd63e998ea1e77316"
+        },
+        "normal": {
+          "name": "explicit-rg-0-lossless.res",
+          "bytes": 2796572,
+          "sha256": "33a8b148ad6a71c74db4cabb4e782900f4e5261e83b4be2ab5ff58dc6cd7cfc9"
+        },
+        "rough": {
+          "name": "explicit-rough-0-lossless.res",
+          "bytes": 1398468,
+          "sha256": "11b41a7cc4bcb8fe28bfc98cff1d1a9bfedecadc5ff0cff55bf68454c5821f2e"
+        },
+        "weights": {
+          "name": "explicit-weights-0-lossless.res",
+          "bytes": 2796572,
+          "sha256": "46efd037873175743dfebdd0c32c60a95633cbb6ccb5b943276270202d789ab8"
+        }
+      },
+      "raw_linear_mips": [
+        {
+          "view": 0,
+          "name": "rg",
+          "size": 2796202,
+          "sha256": "186b7a7ebcaf1eb84d3d008c111c3e48e226566a9adcaf45d48f42a83c3de179"
+        },
+        {
+          "view": 0,
+          "name": "rough",
+          "size": 1398101,
+          "sha256": "60fc952419fd10377f51b3b82a619700ba11568671cebb9dece5927a22bd9408"
+        },
+        {
+          "view": 0,
+          "name": "weights",
+          "size": 2796202,
+          "sha256": "e27ce9950b7410a79e8b097768a3043819afb8d5d26227b20f71750f7f2ab76c"
+        }
+      ]
+    },
+    {
+      "view": 1,
+      "payload_bytes": 8388633,
+      "identity_sha256": "95b5977b25afde765c5ba41b5875f430cdbb906313b4c1082506794282a00461",
+      "files": {
+        "reflectance": {
+          "name": "reflectance-1.png",
+          "bytes": 465708,
+          "sha256": "7da690dbb788d7891670f427a0cf2455c3f2d805113b410cadbbcd16099d79d7"
+        },
+        "normal": {
+          "name": "explicit-rg-1-lossless.res",
+          "bytes": 2796572,
+          "sha256": "555a0c6c1019b8fb0ca787150bd2636a6d02b8525ffc093910a295db2532b0b2"
+        },
+        "rough": {
+          "name": "explicit-rough-1-lossless.res",
+          "bytes": 1398468,
+          "sha256": "11c8cc53bed12cce5a34734d4e2f06f0cced2cc45df0f1f36d8e1f387fe2a740"
+        },
+        "weights": {
+          "name": "explicit-weights-1-lossless.res",
+          "bytes": 2796572,
+          "sha256": "11e6dd0293ac5f4f13e069009f909736804842e3209f108fabc69a5202bc2868"
+        }
+      },
+      "raw_linear_mips": [
+        {
+          "view": 1,
+          "name": "rg",
+          "size": 2796202,
+          "sha256": "c995def55c37fd5ec77e034bba8e978ba5644c4b3008173b439900e8bb259545"
+        },
+        {
+          "view": 1,
+          "name": "rough",
+          "size": 1398101,
+          "sha256": "e7b8a00638cbd2c49baf96971d493627370a28e71667562624bcfafdcbc12b87"
+        },
+        {
+          "view": 1,
+          "name": "weights",
+          "size": 2796202,
+          "sha256": "b6feab2d8abf9aed189cdb0abf5c29a36e20d80730b5cba691e92e5538a581cb"
+        }
+      ]
+    },
+    {
+      "view": 2,
+      "payload_bytes": 8388633,
+      "identity_sha256": "726560fc27a8e805c6c86e6dc245b42782864055323ab047bafbce1d8959e1ff",
+      "files": {
+        "reflectance": {
+          "name": "reflectance-2.png",
+          "bytes": 454733,
+          "sha256": "cfe730f90d929623fddbc677f8c953cbdf2f7c2ef43d4905dc32e4076c29e79d"
+        },
+        "normal": {
+          "name": "explicit-rg-2-lossless.res",
+          "bytes": 2796572,
+          "sha256": "2c175c10411be177dd7e265efcacb452e84a732c74771397d1b2189ef5057128"
+        },
+        "rough": {
+          "name": "explicit-rough-2-lossless.res",
+          "bytes": 1398468,
+          "sha256": "416daefa22bff71d39ef7ffe6ff62903d777ee7d70b23a8e264f13a0954756e6"
+        },
+        "weights": {
+          "name": "explicit-weights-2-lossless.res",
+          "bytes": 2796572,
+          "sha256": "4a902e12fcd433f372de81e5cacd2d76652a176a16e602485bf3f6773055d040"
+        }
+      },
+      "raw_linear_mips": [
+        {
+          "view": 2,
+          "name": "rg",
+          "size": 2796202,
+          "sha256": "ac6239d28ee54b1c338374effa7cf21fe6a5fd2db47c2f9a1c42242d74ead8c8"
+        },
+        {
+          "view": 2,
+          "name": "rough",
+          "size": 1398101,
+          "sha256": "8db464c6a6cf7f0e552cb632e5813ba58e3c21cabf7151024737040f623bcda7"
+        },
+        {
+          "view": 2,
+          "name": "weights",
+          "size": 2796202,
+          "sha256": "da60572fd400d703cd36de67052e41d652fda7438cf61a314cd05cfd021c2afd"
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "payload_bytes": 8388633,
+      "identity_sha256": "b51b171c7b71d1c1e9a13aa25c6cce8c263e76e0837a461bd6acf7ab2f7ff3fa",
+      "files": {
+        "reflectance": {
+          "name": "reflectance-3.png",
+          "bytes": 467470,
+          "sha256": "954adbc5e8744403c9d9a75fee34c036922699482f0056c46b30ab44e0625f5c"
+        },
+        "normal": {
+          "name": "explicit-rg-3-lossless.res",
+          "bytes": 2796572,
+          "sha256": "e5e7f98daa2f070476786405ad55864cd426c4f5f6d29fb2343d3ce14ef11fa7"
+        },
+        "rough": {
+          "name": "explicit-rough-3-lossless.res",
+          "bytes": 1398468,
+          "sha256": "568aee5562976bf4436d9f3889e2130cb6cb29bbf85c537d305883401312df3f"
+        },
+        "weights": {
+          "name": "explicit-weights-3-lossless.res",
+          "bytes": 2796572,
+          "sha256": "c53c91491d8b2603abfb4f8456c078363e767141efe5e0c47f39db7dd5143da7"
+        }
+      },
+      "raw_linear_mips": [
+        {
+          "view": 3,
+          "name": "rg",
+          "size": 2796202,
+          "sha256": "afbef7e03ff6a51cddc7ec8db1ee3549fc639a35e9f965bf6e16ae45658a15b5"
+        },
+        {
+          "view": 3,
+          "name": "rough",
+          "size": 1398101,
+          "sha256": "9816d63b1dcf5382dd899592bd6d1b0270a7f2d8015c98ebcdf707ec17dc4b66"
+        },
+        {
+          "view": 3,
+          "name": "weights",
+          "size": 2796202,
+          "sha256": "31e46437f3bc16b1ae22f29fcf864b7deae285803aadc6a2ab3ea07e02efa10e"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+[
+  {
+    "alpha_copy_nonmutation": [
+      {
+        "after": [
+          {
+            "bytes_sha": "3280cddbb865eaf1c328f2cc964bf314364ae9b287434d3472e7c505d63043c5",
+            "format": 19,
+            "size": 1398128
+          },
+          {
+            "bytes_sha": "6cf9e9fc622c2df33bfefbf57e98c0779b8c44598eac5c64f71f1adce72e8d99",
+            "format": 19,
+            "size": 1398128
+          }
+        ],
+        "before": [
+          {
+            "bytes_sha": "3280cddbb865eaf1c328f2cc964bf314364ae9b287434d3472e7c505d63043c5",
+            "format": 19,
+            "size": 1398128
+          },
+          {
+            "bytes_sha": "6cf9e9fc622c2df33bfefbf57e98c0779b8c44598eac5c64f71f1adce72e8d99",
+            "format": 19,
+            "size": 1398128
+          }
+        ],
+        "exact": true,
+        "view": 0
+      },
+      {
+        "after": [
+          {
+            "bytes_sha": "4d727ef843cd6add86760097ffcee2f4824522d35e961694b76e2fd35db8ef11",
+            "format": 19,
+            "size": 1398128
+          },
+          {
+            "bytes_sha": "ae37b016c96146bdffeacb15472d31fafdcce6f5350f7fca0139a4ca32947cf6",
+            "format": 19,
+            "size": 1398128
+          }
+        ],
+        "before": [
+          {
+            "bytes_sha": "4d727ef843cd6add86760097ffcee2f4824522d35e961694b76e2fd35db8ef11",
+            "format": 19,
+            "size": 1398128
+          },
+          {
+            "bytes_sha": "ae37b016c96146bdffeacb15472d31fafdcce6f5350f7fca0139a4ca32947cf6",
+            "format": 19,
+            "size": 1398128
+          }
+        ],
+        "exact": true,
+        "view": 1
+      },
+      {
+        "after": [
+          {
+            "bytes_sha": "987fe512e54fd495a81f3f70ec50a527257b5f837412d374f4ad811b0e068254",
+            "format": 19,
+            "size": 1398128
+          },
+          {
+            "bytes_sha": "9e20b571acafe0b9c196f4cd5c2baca24e985c7a8b34f4c560fe752212877530",
+            "format": 19,
+            "size": 1398128
+          }
+        ],
+        "before": [
+          {
+            "bytes_sha": "987fe512e54fd495a81f3f70ec50a527257b5f837412d374f4ad811b0e068254",
+            "format": 19,
+            "size": 1398128
+          },
+          {
+            "bytes_sha": "9e20b571acafe0b9c196f4cd5c2baca24e985c7a8b34f4c560fe752212877530",
+            "format": 19,
+            "size": 1398128
+          }
+        ],
+        "exact": true,
+        "view": 2
+      },
+      {
+        "after": [
+          {
+            "bytes_sha": "c3a9f644511b7cd81782b24458e1cfd7346c020379d4223977ff42429692726c",
+            "format": 19,
+            "size": 1398128
+          },
+          {
+            "bytes_sha": "bba567d22404a40f282318b968d51e7bc1ca62f07759be9b65f997684d77c2e9",
+            "format": 19,
+            "size": 1398128
+          }
+        ],
+        "before": [
+          {
+            "bytes_sha": "c3a9f644511b7cd81782b24458e1cfd7346c020379d4223977ff42429692726c",
+            "format": 19,
+            "size": 1398128
+          },
+          {
+            "bytes_sha": "bba567d22404a40f282318b968d51e7bc1ca62f07759be9b65f997684d77c2e9",
+            "format": 19,
+            "size": 1398128
+          }
+        ],
+        "exact": true,
+        "view": 3
+      }
+    ],
+    "atomic_two_view_peak_bytes": 16777266,
+    "release_exact": true,
+    "script": "res://family_visible_view_registry.gd",
+    "sha256": "322deb277517da591e5bb482195431bf498d302c7dd7e6fe5d7f17a6c18e3506",
+    "shared_ref_acquisition": true,
+    "views": 4
+  }
+]

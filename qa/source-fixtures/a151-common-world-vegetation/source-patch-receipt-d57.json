@@ -1,0 +1,35 @@
+{
+  "base": "d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79",
+  "qa_only": true,
+  "native_validation": false,
+  "modified_production": false,
+  "scope": "five previous diff sections byte-identical; sixth rebased on exact d57 method, retained original A151 callback and all other source",
+  "pins": {
+    "climate_director.gd": {
+      "original": "00a26d811a8b63812a2c1c77fc99ee93227d2cc1",
+      "candidate": "753eaf52953674f0ab0c798b44c9ae39d893c34d"
+    },
+    "climate_director_a121r2_photo_candidate.gd": {
+      "original": "c1c122898f694535d1dfebfa1cae942cf37d30a5",
+      "candidate": "63748e9404e67767992bbd274bbb0c27c7abfd52"
+    },
+    "estate_a55_lighting_visual.gd": {
+      "original": "acb366332e4d343cb75aa14f33a7921c5abbe3e7",
+      "candidate": "21b8c028f81465685b67ff1eb3bb6d14c6eb72f3"
+    },
+    "estate_lighting_a55.gd": {
+      "original": "15395e2a5c914e87af45d2e93ec2086d841ef561",
+      "candidate": "3512a906bf956948c6ef58aa62bf5d0484476e80"
+    },
+    "estate_a55.gd": {
+      "original": "ff56bc04ead08b439add4a8a5e0df3f61c940a21",
+      "candidate": "2c452e9a4efa68e45d40ef288c823580038f7be2"
+    },
+    "estate_integrated_a124_farm_life_review.gd": {
+      "original": "6c0a40240f091af7476b4600410559d50d9cf652",
+      "candidate": "674b47c5f3330973b932dfa079a2e76fa8124a99"
+    }
+  },
+  "tree": "d1c47d5c4ea54ce5af79ec924ae7aba80aaaaa2e",
+  "all_six_path_pins_independently_fetched": true
+}

@@ -1,0 +1,25 @@
+{
+ "schema":"world_light_v1",
+ "coverage":"representative pilot only; no blanket world application",
+ "rules":{
+  "foliage_v1":{"roles":["leaf"],"source_albedo":"sRGB","normal_rough_ao":"linear","native_lighting":"same scene light, shadow, ambient/IBL, fog","source_f0":"exact glTF KHR dielectric","legacy_transmission":"preserve documented per-source A26 backlight, no new tint"},
+  "bark_v1":{"roles":["bark","branch"],"source_albedo":"sRGB","normal_rough_ao":"linear","native_lighting":"same scene light, shadow, ambient/IBL, fog","source_f0":"exact glTF KHR dielectric","transmission":"none"}
+ },
+ "renderer_modes":{
+  "gl_source_uncompensated":{"default":true,"physical_source":"preserved","gl_transfer_exact":false},
+  "gl_vegetation_appearance_v1":{"default":false,"qa_only":true,"source_f0_preserved_as_data":true,"effective_f0_retention":{"foliage_v1":0.23334104631426453,"bark_v1":0.20272699650131604},"evidence":"actual R2 matched original/spec-off stable native owner pixels, hypothetical separately encoded highlight energy reference; not exact BRDF or engine transfer compensation","requires_actual_review":true}
+ },
+ "routes":[
+  {"family":"Island02","near_mid":"native/tree_a26.gd scanned ECO/MID material role exact source pin","far":"physical card adapter candidate pending residence integration","status":"pilot_only"},
+  {"family":"Island01","near_mid":"same source policy, exact GLB pins; not yet runtime sampled","far":"physical card candidate pending","status":"pilot_pending"},
+  {"family":"Calathea A113 exact foreground","near_mid":"genuine scan, exact source path and role","far":"not present in pilot","status":"pilot_only"},
+  {"family":"A83 world tree leaf profile","near_mid":"legacy backlight (.10,.16,.07), distinct from private A26 (.12,.20,.09); source profile is not migrated or overwritten","far":"hold pending source/lighting audit","status":"unmigrated_legacy_profile"},
+  {"family":"A26 remaining tree species","near_mid":"source role mapping and asset pins not yet collected","far":"old day-baked unshaded/staged climate gain card bypass","status":"unmigrated"},
+  {"family":"A47 crops","near_mid":"crop_a54_leaf physical shader has emissive .025*base","far":"crop_a47_impostor unshaded climate desaturation/scalar; nonzero night","status":"unmigrated_violation"},
+  {"family":"A71 forage","near_mid":"physical leaf shader","far":"forage_a70_card unshaded climate scalar","status":"unmigrated_violation"},
+  {"family":"A58/A113 garden remaining species","near_mid":"source-specific scan maps, role/alpha/AO not yet verified","far":"not yet audited","status":"unmigrated"},
+  {"family":"A145 approved grass","status":"locked_do_not_modify"},
+  {"family":"sky","status":"locked_do_not_modify"},
+  {"family":"water/glass","status":"outside_vegetation_policy"}
+ ]
+}

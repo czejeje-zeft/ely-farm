@@ -1,0 +1,449 @@
+{
+  "schema": "world_light_v1",
+  "contract_version": 1,
+  "base": "d57fd9e58dd77b5d502a79bb0fd5d5e581d05c79",
+  "source_manifest_git_blob": "114908b1d22ddfd9829856fb8804b64461367b2f",
+  "card_metrics_git_blob": "719270ee431c635c700baf896c6ac11bd410d5ef",
+  "source_pins": {
+    "island_tree_01-detail.glb": {
+      "file": "island_tree_01-detail.glb",
+      "sha256": "ecd11da8fbf1581fb5d6465183e12b1c7d98863ae3df2081634abaec08b9b2cf",
+      "git_blob_sha": "70aaaf064f107fa5268bb376b961c93c69259eb4",
+      "bytes": 9816012,
+      "triangles": 184579,
+      "license": "CC0"
+    },
+    "island_tree_01-eco.glb": {
+      "file": "island_tree_01-eco.glb",
+      "sha256": "19c69eda094d95479f1f3d33a17da9638aa675810a93831a05bad264a5bc77cd",
+      "git_blob_sha": "c0471400e1154701acfdc0922dee5835c9042b3f",
+      "bytes": 7468548,
+      "triangles": 130846,
+      "license": "CC0"
+    },
+    "island_tree_01-mid.glb": {
+      "file": "island_tree_01-mid.glb",
+      "sha256": "2c49eb852a1ceeaf78df283e3b430f6f9f0a48f47763088e6a8649020d0fb837",
+      "git_blob_sha": "7e1b84dffc073b0bf573204f50dccb4dc72dcafb",
+      "bytes": 4834028,
+      "triangles": 71840,
+      "license": "CC0"
+    },
+    "island_tree_01-shadow.glb": {
+      "file": "island_tree_01-shadow.glb",
+      "sha256": "dca766fda86b84c383697f1c44769bd647c6173339272d8c0bf1c147fb9cdb89",
+      "git_blob_sha": "abf2ca821fcef75aaf1ee38a3ea6080cee53ca21",
+      "bytes": 2814168,
+      "triangles": 41461,
+      "license": "CC0"
+    },
+    "island_tree_02-detail.glb": {
+      "file": "island_tree_02-detail.glb",
+      "sha256": "99679fdbabf20885c918060fca97f251a0d1e78f0d702c5fb811897422926b4d",
+      "git_blob_sha": "925956c1a03e2de4e03a4529f4fdfd6fbbdbeb3c",
+      "bytes": 7453460,
+      "triangles": 150095,
+      "license": "CC0"
+    },
+    "island_tree_02-eco.glb": {
+      "file": "island_tree_02-eco.glb",
+      "sha256": "9ae8a98e4093ba713706951bbb5648cc4631b6c110af5f752ca8e356238cd558",
+      "git_blob_sha": "a1f0e2ba5a4a902631b0154d89721c8d6237a858",
+      "bytes": 5609596,
+      "triangles": 108520,
+      "license": "CC0"
+    },
+    "island_tree_02-mid.glb": {
+      "file": "island_tree_02-mid.glb",
+      "sha256": "9070ae75493b40325bb738698259dbb4d702e14b9ee5c03ee0f0bd3098fa7de9",
+      "git_blob_sha": "bc6be5d44927457617030bf8bd869081e2cb2c83",
+      "bytes": 3464552,
+      "triangles": 53903,
+      "license": "CC0"
+    },
+    "island_tree_02-shadow.glb": {
+      "file": "island_tree_02-shadow.glb",
+      "sha256": "b7504fc6826238c45c0996ea4ed7fd7958f40f577bdc891ab0b1c69b9604b877",
+      "git_blob_sha": "459ada52a18c866ed3999b474c2c5e0cefb33b87",
+      "bytes": 1835616,
+      "triangles": 30165,
+      "license": "CC0"
+    },
+    "a26-shared-d93014f038fc2dfab942-normal.jpg": {
+      "file": "a26-shared-d93014f038fc2dfab942-normal.jpg",
+      "sha256": "d93014f038fc2dfab942ec89cfc1679345bad2a279a0be63fbe58ef0817900b5",
+      "git_blob_sha": "2c78d1d676e4231ceb5b0548990ab5687a46f251",
+      "bytes": 4527774,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "a26-shared-08df798e0cadae17359d-material.jpg": {
+      "file": "a26-shared-08df798e0cadae17359d-material.jpg",
+      "sha256": "08df798e0cadae17359d480bfda1dba59f757a7b1d03e288d3360c289dd28f78",
+      "git_blob_sha": "c8002c46168249d8a2df20d04608600cccd8707b",
+      "bytes": 2954942,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "a26-shared-c9754d0a62cb6d97eb9b-material.jpg": {
+      "file": "a26-shared-c9754d0a62cb6d97eb9b-material.jpg",
+      "sha256": "c9754d0a62cb6d97eb9bf0f82effbdd81cfba613ba451a27054438e2eba8188f",
+      "git_blob_sha": "a3ab7958ef3ce7feabfc08486fef0a4e5c16bc9a",
+      "bytes": 2460274,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "a26-shared-36f926fdd322ef4bdbff-normal.png": {
+      "file": "a26-shared-36f926fdd322ef4bdbff-normal.png",
+      "sha256": "36f926fdd322ef4bdbff73b1fd169c461840fb89891058abad50144451c03f3d",
+      "git_blob_sha": "ee16def96570cdb717af3621c29de5fc9a595a12",
+      "bytes": 2103407,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "a26-shared-9b80d530ea9c61a6c946-alpha.png": {
+      "file": "a26-shared-9b80d530ea9c61a6c946-alpha.png",
+      "sha256": "9b80d530ea9c61a6c946ed14161f1a021ac11bf6065d079f610b9d4aac93be1b",
+      "git_blob_sha": "8b8ac5983853521d9a17f3a68fe8303de403bda7",
+      "bytes": 1847790,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "a26-shared-cf4d604711d955d74a13-material.jpg": {
+      "file": "a26-shared-cf4d604711d955d74a13-material.jpg",
+      "sha256": "cf4d604711d955d74a13b656bdbf840015ac38a71e24821849efade730634cc6",
+      "git_blob_sha": "5734802e26b00b7acd1fe37f4dd6fcfa6e10d4f2",
+      "bytes": 1645169,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "a26-shared-e4cac77b4f35ad47ba4f-normal.jpg": {
+      "file": "a26-shared-e4cac77b4f35ad47ba4f-normal.jpg",
+      "sha256": "e4cac77b4f35ad47ba4fcdb9061f91acf3318d9889dd259cb5e6e132b0ab60c7",
+      "git_blob_sha": "823e10eea524c26dc7d2222c0e1ecd5e637bca43",
+      "bytes": 2437750,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "a26-shared-52cb2c660983836249e3-material.jpg": {
+      "file": "a26-shared-52cb2c660983836249e3-material.jpg",
+      "sha256": "52cb2c660983836249e3f31ad286ca1bab8033e93070569b23e1867e3ae70b4d",
+      "git_blob_sha": "22f1a05fec2159e9d34ffd33debbdd6a2595ee9a",
+      "bytes": 1476655,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "a26-shared-a39d8291ba54adf1ca42-material.jpg": {
+      "file": "a26-shared-a39d8291ba54adf1ca42-material.jpg",
+      "sha256": "a39d8291ba54adf1ca42f15abe2f622d0ac59fb13c87087a0fabc755b91dfee8",
+      "git_blob_sha": "aa783a40b5a9a1cf5a067874fe7267b993e9a1ec",
+      "bytes": 1523257,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "a26-shared-3b088058cd9c8759f1ee-normal.jpg": {
+      "file": "a26-shared-3b088058cd9c8759f1ee-normal.jpg",
+      "sha256": "3b088058cd9c8759f1ee223fad90f860257f574ae2ba7401cd4982c687b853cf",
+      "git_blob_sha": "f46ce9c0df272545390951072deb6444c36efc1d",
+      "bytes": 4339456,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "a26-shared-2ca2706adc5bde6bc46f-material.jpg": {
+      "file": "a26-shared-2ca2706adc5bde6bc46f-material.jpg",
+      "sha256": "2ca2706adc5bde6bc46fa4a4680041a1797cf6684a31629259559935a97e0057",
+      "git_blob_sha": "fbdef9a3b302e6837c5525f0743933181e42ce5a",
+      "bytes": 2684467,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "a26-shared-89e20810f61423157831-material.jpg": {
+      "file": "a26-shared-89e20810f61423157831-material.jpg",
+      "sha256": "89e20810f614231578314846acff92821249f4124f4aa6e2f630df45d7acb6b2",
+      "git_blob_sha": "e3442594b333ea81d00295d2ca08904c6e0694dc",
+      "bytes": 2347246,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "island_tree_01-card-0.png": {
+      "file": "island_tree_01-card-0.png",
+      "sha256": "11da80c4402e93e9d057d00d8fa885bd9db70074830106e12d500182625dbef6",
+      "git_blob_sha": "1b2da9af45b7504f8cdf98176cbaf6af7ce74c75",
+      "bytes": 924949,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "island_tree_01-card-1.png": {
+      "file": "island_tree_01-card-1.png",
+      "sha256": "354cca300093f24453098a98294fb58f77739b0db73ee1e48759a2cc202bf04a",
+      "git_blob_sha": "274d04beba67e7b90f41485fa768dbd1afbb1b75",
+      "bytes": 918778,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "island_tree_01-card-2.png": {
+      "file": "island_tree_01-card-2.png",
+      "sha256": "6e1e3c048a8d02ac03b9a052d352baa9028bedc6461670afd37b6c587ae5efcd",
+      "git_blob_sha": "07956ab9342505ae71e88baf817a65d98dea8b63",
+      "bytes": 911974,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "island_tree_01-card-3.png": {
+      "file": "island_tree_01-card-3.png",
+      "sha256": "0a7c6e439856e019a65841cca6c3cb7f9e8259b113ce48bf0958c7834c19049c",
+      "git_blob_sha": "6f6fceb9a17932d6a125c88c34dbd207d99033c9",
+      "bytes": 917504,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "island_tree_02-card-0.png": {
+      "file": "island_tree_02-card-0.png",
+      "sha256": "b07c5e5b1d6388f81196dcc0ff4079718d7a869d344861959bbe08efcad3c14b",
+      "git_blob_sha": "6627bd2caf3f0addf5b1962e58fdacbffebc997c",
+      "bytes": 414788,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "island_tree_02-card-1.png": {
+      "file": "island_tree_02-card-1.png",
+      "sha256": "f8d2bf0300fce8f891498a265a606fd10826959e96bf14917cc196473342e7c2",
+      "git_blob_sha": "2b3c4ece9ceaac41963148ff5cd8fc7b4382c0f4",
+      "bytes": 417739,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "island_tree_02-card-2.png": {
+      "file": "island_tree_02-card-2.png",
+      "sha256": "edcbfe4d9999ac8696c894bd3dca13fcd71e44e9fd58f49be4e2ebd3ce535caa",
+      "git_blob_sha": "2b04423114029d0e17a928320ca2558a73aaf4bc",
+      "bytes": 410659,
+      "triangles": null,
+      "license": "CC0"
+    },
+    "island_tree_02-card-3.png": {
+      "file": "island_tree_02-card-3.png",
+      "sha256": "2720df16e8aec7d8eefeba2f980792fc6c9e6dbc682131b5b2fc0e9ab1b33ef9",
+      "git_blob_sha": "d010f1d3432375aa7c60552c1e8dfe9e0ab85932",
+      "bytes": 422890,
+      "triangles": null,
+      "license": "CC0"
+    }
+  },
+  "families": {
+    "island_tree_01": {
+      "source_id": "island_tree_01",
+      "source_model": "island_tree_01-eco.glb",
+      "source_triangles": 130846,
+      "source_page": "https://polyhaven.com/a/island_tree_01",
+      "license": "CC0",
+      "card_metrics": {
+        "island_tree_01-card-0.png": {
+          "actual_native_render": true,
+          "coverage": 0.248046875,
+          "ortho_size_m": 5.53986279964447,
+          "source_height_m": 5.02703619003296,
+          "source_model": "island_tree_01-eco.glb",
+          "source_root_anchor": [
+            -0.00167679786682129,
+            -0.0203278996050358,
+            -0.0648599863052368
+          ]
+        },
+        "island_tree_01-card-1.png": {
+          "actual_native_render": true,
+          "coverage": 0.25274658203125,
+          "ortho_size_m": 5.53986279964447,
+          "source_height_m": 5.02703619003296,
+          "source_model": "island_tree_01-eco.glb",
+          "source_root_anchor": [
+            -0.00167679786682129,
+            -0.0203278996050358,
+            -0.0648599863052368
+          ]
+        },
+        "island_tree_01-card-2.png": {
+          "actual_native_render": true,
+          "coverage": 0.24853515625,
+          "ortho_size_m": 5.53986279964447,
+          "source_height_m": 5.02703619003296,
+          "source_model": "island_tree_01-eco.glb",
+          "source_root_anchor": [
+            -0.00167679786682129,
+            -0.0203278996050358,
+            -0.0648599863052368
+          ]
+        },
+        "island_tree_01-card-3.png": {
+          "actual_native_render": true,
+          "coverage": 0.253173828125,
+          "ortho_size_m": 5.53986279964447,
+          "source_height_m": 5.02703619003296,
+          "source_model": "island_tree_01-eco.glb",
+          "source_root_anchor": [
+            -0.00167679786682129,
+            -0.0203278996050358,
+            -0.0648599863052368
+          ]
+        }
+      },
+      "source_anchor": [
+        -0.00167679786682129,
+        -0.0203278996050358,
+        -0.0648599863052368
+      ],
+      "source_height": 5.02703619003296,
+      "ortho_size": 5.53986279964447,
+      "expected_material_names": [
+        "island_tree_01",
+        "island_tree_01_leaves",
+        "island_tree_01_branches"
+      ],
+      "semantic_roles": [
+        "bark",
+        "leaf",
+        "branch"
+      ],
+      "rule_ids": [
+        "bark_v1",
+        "foliage_v1",
+        "bark_v1"
+      ],
+      "approved_near_policy": null,
+      "production_qualified": false
+    },
+    "island_tree_02": {
+      "source_id": "island_tree_02",
+      "source_model": "island_tree_02-eco.glb",
+      "source_triangles": 108520,
+      "source_page": "https://polyhaven.com/a/island_tree_02",
+      "license": "CC0",
+      "card_metrics": {
+        "island_tree_02-card-0.png": {
+          "actual_native_render": true,
+          "coverage": 0.10870361328125,
+          "ortho_size_m": 6.52795187830925,
+          "source_height_m": 3.4039933681488,
+          "source_model": "island_tree_02-eco.glb",
+          "source_root_anchor": [
+            -0.0219199657440186,
+            -0.0170117188245058,
+            -0.00913861393928528
+          ]
+        },
+        "island_tree_02-card-1.png": {
+          "actual_native_render": true,
+          "coverage": 0.1077880859375,
+          "ortho_size_m": 6.52795187830925,
+          "source_height_m": 3.4039933681488,
+          "source_model": "island_tree_02-eco.glb",
+          "source_root_anchor": [
+            -0.0219199657440186,
+            -0.0170117188245058,
+            -0.00913861393928528
+          ]
+        },
+        "island_tree_02-card-2.png": {
+          "actual_native_render": true,
+          "coverage": 0.10772705078125,
+          "ortho_size_m": 6.52795187830925,
+          "source_height_m": 3.4039933681488,
+          "source_model": "island_tree_02-eco.glb",
+          "source_root_anchor": [
+            -0.0219199657440186,
+            -0.0170117188245058,
+            -0.00913861393928528
+          ]
+        },
+        "island_tree_02-card-3.png": {
+          "actual_native_render": true,
+          "coverage": 0.1090087890625,
+          "ortho_size_m": 6.52795187830925,
+          "source_height_m": 3.4039933681488,
+          "source_model": "island_tree_02-eco.glb",
+          "source_root_anchor": [
+            -0.0219199657440186,
+            -0.0170117188245058,
+            -0.00913861393928528
+          ]
+        }
+      },
+      "source_anchor": [
+        -0.0219199657440186,
+        -0.0170117188245058,
+        -0.00913861393928528
+      ],
+      "source_height": 3.4039933681488,
+      "ortho_size": 6.52795187830925,
+      "expected_material_names": [
+        "island_tree_02",
+        "island_tree_02_leaves",
+        "island_tree_02_branches"
+      ],
+      "semantic_roles": [
+        "bark",
+        "leaf",
+        "branch"
+      ],
+      "rule_ids": [
+        "bark_v1",
+        "foliage_v1",
+        "bark_v1"
+      ],
+      "approved_near_policy": null,
+      "production_qualified": false
+    }
+  },
+  "owner_routes": {
+    "courtyard": {
+      "state": "pilot_held",
+      "source_families": [
+        "island_tree_01",
+        "island_tree_02"
+      ],
+      "scale": "uniform actual source root",
+      "orientation": "TreeFarA26 actual selected cardinal source_angle, prebillboard true owner yaw"
+    },
+    "a73_directional": {
+      "state": "unqualified_until_directional_array_and_inverse_transpose_proof",
+      "source_families": [
+        "island_tree_01",
+        "island_tree_02"
+      ],
+      "orientation": "per-instance exact source record.rot vs original matrix yaw, source relative view",
+      "source_scale": "crown2/bounds.x, height/bounds.y, crown2/bounds.z; never card matrix z=1"
+    },
+    "belt": {
+      "state": "unqualified_fixed_baked_variant_no_true_world_orientation",
+      "source_families": [
+        "island_tree_01",
+        "island_tree_02"
+      ],
+      "orientation": "fixed view + camera billboard + random instance tone; no truthful same-source world normal"
+    },
+    "a31_legacy": {
+      "state": "unqualified_missing_same_source_semantic_maps"
+    },
+    "a73_legacy": {
+      "state": "unqualified_missing_same_source_semantic_maps"
+    },
+    "courtyard_legacy": {
+      "state": "unqualified_missing_same_source_semantic_maps",
+      "source_families": [
+        "broadleaf",
+        "jacaranda"
+      ]
+    }
+  },
+  "budget": {
+    "policy": "active visible view shared cache; no all-family preload",
+    "per_view_payload_bytes": 8388633,
+    "per_view_calculation": "normal RG8 2796202, rough R8 1398101, weights RG8 2796202, albedo actual BC3/ETC2 1398128",
+    "per_view_data_bytes": 6990505,
+    "per_view_with_albedo_bytes": 8388633,
+    "full_family_data_bytes": 27962020,
+    "full_family_with_albedo_bytes": 33554532,
+    "mandatory_actual_gpu_memory_proof": true
+  },
+  "status": "source-only generator/adapter held; no native acceptance/CI"
+}

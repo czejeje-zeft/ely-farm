@@ -1,0 +1,1883 @@
+{
+  "commit": "07dad199dbbbef62216cfddfd61a877e0b82f337",
+  "tree": "408607a16a0847250a5b723c39c62be20a16d23a",
+  "sources": {
+    "assets/source-tree-a25/manifest.json": {
+      "blob": "5baf4a3940154636dfa73ff14e7f3909305cbcac",
+      "sha256": "f046e23fefac3aa7e131829d9974c0714ccfa1a87d9dc56d893f2c75bdfa708c",
+      "bytes": 11101
+    },
+    "assets/source-tree-candidate/impostor-manifest.json": {
+      "blob": "9824b640def97e7419499209ecd097eb0376ff62",
+      "sha256": "1b169842332431a892cdea05a9faea10808fa83f2d098df0d8f7bb3fbdee1776",
+      "bytes": 1569
+    },
+    "special-sites.json": {
+      "blob": "e4164e3c50ef80c8ad8f8bbb2908584efb5df62f",
+      "sha256": "7842f170c46f8c6cc25e2da64b266725c09cb74d3f724184d36673fe68298f15",
+      "bytes": 1469
+    },
+    "native/greenhouse_a33_builder.gd": {
+      "blob": "48b3bcd8646071bbd7c1ed24c90436cff9da7fb3",
+      "sha256": "5b214b5847f7e01b32301e4a92a1f1f25870600be3980aaf9b8ea87209b23911",
+      "bytes": 1720
+    },
+    "native/greenhouse_a16_builder.gd": {
+      "blob": "21e24d7ce618d90f29885c55e5364baced700fe2",
+      "sha256": "9791d98ecb34f248f590a9bbad6eb4451f0363e54c0c1202fc108e7d9a4561c2",
+      "bytes": 15868
+    },
+    "native/crop_a47_impostor.gdshader": {
+      "blob": "0cd685fb1ce742507cde8e8de345e11b1d50a53e",
+      "sha256": "d70167d3417997fa49b3d662a39cb8c5199687eb014d2ada82a4ec5ab36e9508",
+      "bytes": 535
+    },
+    "native/tree_a26_card_lab.gd": {
+      "blob": "e440256982670b724302283e5aa6f9bb23233dbd",
+      "sha256": "10205ca756d0f5040bee920d824fb5ebf6524c4ab519af3072aca4bb1e4f3424",
+      "bytes": 3143
+    },
+    "native/crop_field_a47.gd": {
+      "blob": "358f28c515209e90af9d2a122de78d60f2dc1b30",
+      "sha256": "62dd600cc8da15a61138f63cde57a65545a6f5364f161ca3a6a68b9ba0b1bd4e",
+      "bytes": 8219
+    },
+    "native/crop_a44_material.gd": {
+      "blob": "7f96e15eafe88d7d5fff6830987daf4ceecacb4a",
+      "sha256": "ce213d4ca8bb9514081d26688909a47f1b0535faa963a0080954870ff2bc49e3",
+      "bytes": 1111
+    },
+    "native/forest_card_a31_a122.gdshader": {
+      "blob": "084e6dfe5ff0d448b71ece39125e025e4ee342c2",
+      "sha256": "e569fd099761ad81b9b6d54091934de1f35cd00496394b74f60a863f226ba1d8",
+      "bytes": 1237
+    },
+    "native/forest_card_a73_a122.gdshader": {
+      "blob": "8b678f6832ad31b3226ae4f29649ddc35614be04",
+      "sha256": "840082c09241691d952b3a4add4744626c6990c856544d6f5f249176f9189f1d",
+      "bytes": 2591
+    },
+    "native/forest_standard_card_a122.gdshader": {
+      "blob": "3c53dd801625b4b1826ec57f61d628b6281d8683",
+      "sha256": "bd172280befce1a7a2e8c290ac57b0e7d931a4c3b49cb05d0d899eacd7492d41",
+      "bytes": 1680
+    },
+    "native/grass_a24_courtyard_lab.gd": {
+      "blob": "b5b7b24b7330505c0f8ce70c371bdb8ba9bdbecb",
+      "sha256": "2abd534c3503623b8f21a72c58596efc11449062713831808335fb680eb3badf",
+      "bytes": 2291
+    },
+    "native/tree_a26.gd": {
+      "blob": "5acd65b8ff6da21c4da9643bacfde1e4fe2801ce",
+      "sha256": "1259ee80f1ef7a51c30ee5adea0ad1f7caa94b56df639decf322b7057581b782",
+      "bytes": 3440
+    },
+    "native/tree_a25.gd": {
+      "blob": "4d50f810f528e63479e8efa4185397d37d78734e",
+      "sha256": "4fa7def2687cfc08389e14f54076e965e078462f039c990b0656859dc36c1785",
+      "bytes": 5201
+    },
+    "native/tree_a26_far.gd": {
+      "blob": "8cd09292256a70dbbc10b94efbb6eee616c7e8ed",
+      "sha256": "8a460f2a3c151ec5141f6a64a6d2a943e8f6c40583a9902828781415ef10a59b",
+      "bytes": 2858
+    },
+    "native/tree_a26_root.gd": {
+      "blob": "c843c1c4cd88005f9694834b3ec6c0befac308db",
+      "sha256": "80a3951e3863db39592bbdcfda860965c352bbdc9d7451de8a05cff8ef290ffe",
+      "bytes": 2411
+    },
+    "native/estate_vegetation_a73.gd": {
+      "blob": "2693451caf3b57783b6671e6631c109481408ab8",
+      "sha256": "5bc199f2e09360cf7ebb40d4e6acb549676ac8eb1289c32dec2f1a733d4578d5",
+      "bytes": 12157
+    },
+    "native/estate_vegetation_a83_baked.gd": {
+      "blob": "ae45d850c8bd9b36b78de21f5de2fb6dad143581",
+      "sha256": "00eae20546f5dcb391573dfe03d46c5cbefd382c83c310b7b63571d43a8ea2da",
+      "bytes": 3669
+    },
+    "native/estate_a83_baked_vegetation_visual.gd": {
+      "blob": "9a37bc23bfb2ab548d755da68f1ae231c068c2e2",
+      "sha256": "7837e345d99164630422ee5eb59d245bb30c293bc05ae3a05297097919cbd07f",
+      "bytes": 4832
+    },
+    "native/forest_belt_a54.gd": {
+      "blob": "3ee205c8e297b57d8fbd26da9f7c84706bbecff7",
+      "sha256": "74be587f0bb128a84699a5fb2c30c2edbf79b826b2fb13d1ed82963e24b0ae29",
+      "bytes": 2498
+    },
+    "native/garden_batch_a58.gd": {
+      "blob": "28c83aafc21d508c643d149dcf118330210cf6f8",
+      "sha256": "6f2169c6714229f9956d135375905fae494c23ba5dbafec5c51bb1c1ef3f3d5d",
+      "bytes": 3424
+    },
+    "native/garden_layers_a112_r2_world_binding.gd": {
+      "blob": "85b56568ce32fb0e5fe3ca2052b79272a97594a1",
+      "sha256": "2a34271b52a477ee03ee3decd139c7d1c910ed9f4dfb2d1c8696c8a2cacc564d",
+      "bytes": 7392
+    },
+    "native/estate_foliage.gd": {
+      "blob": "23eb4f1aa665d5fd4b509b10b477d8ea26265349",
+      "sha256": "7b14022171a6bdda0006c14159f1460bdb270ac895ce9ce39a106e5279190f23",
+      "bytes": 11009
+    },
+    "native/tree_a26_courtyard_lab.gd": {
+      "blob": "b093dfdc5fd71fc8493e63340fad0d9f92378a2a",
+      "sha256": "baabe717d303b52d53e1a6c6eb8185e6376393a202e87d5c521ee9059f42e388",
+      "bytes": 5927
+    },
+    "native/tree_a25_courtyard_lab.gd": {
+      "blob": "c11ffef31711f7af64c7463d1e48b6ace09f96ca",
+      "sha256": "725bf71e70731a2a7023f271d24fa24abae2d90144bb1d6bedc83783e46a32ed",
+      "bytes": 5011
+    },
+    "native/garden_layers_a112_candidate.gd": {
+      "blob": "14c9f04480fad4d6958443e699ba1b09fcbe5473",
+      "sha256": "f30de801a37dcc5ddaa4f71314dccadff176317cc3b1fade1cbce98c50ff3dfc",
+      "bytes": 8207
+    },
+    "native/estate_a86.gd": {
+      "blob": "752dd5f3c07a72e18cfacf0d28ff78548423283d",
+      "sha256": "c2c33e84556576bf89f2d785b68fcc059b348546fd28f625aa8535c57c860d6e",
+      "bytes": 4599
+    },
+    "native/garden_layers_a113_r2_verified_binding.gd": {
+      "blob": "09e22e2f28e4e0e864bdaf1c4f6b07621b3114e6",
+      "sha256": "5e37cb3b9d3f2ec31a81a1e32adae04c0cd1d31f5b790c33339c2526af05452c",
+      "bytes": 6904
+    },
+    "native/estate_homestead_a30.gd": {
+      "blob": "142e1eff3980baeec91aa5282979d5b1952ab3f9",
+      "sha256": "ea9f7c1b60aebd3377e3ed522566603b379f1bdcf351adca2168bee067cb926f",
+      "bytes": 7742
+    },
+    "native/tree_light_a122_candidate.gd": {
+      "blob": "e7ed7c1816eff1d123563d97c2b7581bc75b605e",
+      "sha256": "54afdf51006e848fec60a0f05850213cbe3a1ed1164aada1d27d1e0a9f437cb9",
+      "bytes": 5940
+    },
+    "native/assets/landscape-a112/accepted-24-native-world-source-selection.json": {
+      "blob": "40477e827eca0fe58b8de43a97d8845b8a5ea789",
+      "sha256": "80c577deb39ca48517e6ee19f41807c442780b4824119319134fb5628d552ba6",
+      "bytes": 20484
+    },
+    "assets/source-tree-a26/manifest.json": {
+      "blob": "114908b1d22ddfd9829856fb8804b64461367b2f",
+      "sha256": "a00ca95ebda7925882804c0a383bf505cefdef0b0a3f89d45c60c98aecb5611a",
+      "bytes": 32681
+    },
+    "assets/source-tree-a26/source-manifest.json": {
+      "blob": "bad68073a823b3c68c87608b1312013aef4fbd9a",
+      "sha256": "a879c138a79b42b65c2cb4f0f9883fc7a89d5f0fa23c50beabf055c8deb828c0",
+      "bytes": 8915
+    },
+    "native/courtyard_a23_lab.gd": {
+      "blob": "d5bc8b888801847343fec10e0134ad1a404c87f9",
+      "sha256": "83e39aef54f3544a622e93363b10dc3c594ecb51c5f62fe4720da640fa071e5b",
+      "bytes": 17004
+    },
+    "assets/source-tree-a26/card-metrics.json": {
+      "blob": "719270ee431c635c700baf896c6ac11bd410d5ef",
+      "sha256": "dd1854c4dcfaa232cb36cc5647653749f7297de0c9f1ce806dcf277ccae7d63a",
+      "bytes": 2554
+    },
+    "assets/source-tree-a26/root-metrics-native.json": {
+      "blob": "af582535a9ced72ecc8c49777d1d2cd194f7f58d",
+      "sha256": "1e2e73584f995f60a2c2ecd2d47718f1656adce5f518a81f5d36e03e38c6d3ff",
+      "bytes": 1540
+    },
+    "native/estate_geometry.gd": {
+      "blob": "13db67bc3e13e33bde7a2ee24a778d3e765a70b3",
+      "sha256": "bdf4a74e97a5131f6eeea768c616075e9362c79894466bd9adce31cbb218859b",
+      "bytes": 29536
+    },
+    "native/estate_geometry_a31.gd": {
+      "blob": "e67da3569c77f3e77653547f08423262c6556ed1",
+      "sha256": "41148c2997afbd5ea807d72311b1fd2420aa4651c416ede7f5dbe52904eefdfd",
+      "bytes": 4047
+    },
+    "native/estate_geometry_a46.gd": {
+      "blob": "b242967c1ae9a37b232d1783d5562b42dd4268c9",
+      "sha256": "bd5110f52a5a1e55cd6eceafabe896ae920eb9d7d197aa3409802cb8387137a2",
+      "bytes": 2125
+    },
+    "native/estate_geometry_a47.gd": {
+      "blob": "c903b2d538136a352b866b0ad0608fabce014420",
+      "sha256": "bd36c9aabecb1b5790166b86ebd27237c21f8e5a099f5806b066bb2897cc21ee",
+      "bytes": 1728
+    },
+    "native/estate_geometry_a115_combined_candidate.gd": {
+      "blob": "e11ec0242d1aa4b77949c5910ec68b5bf2f12ad8",
+      "sha256": "b64ede33c86ac9752b8cf39f72cbb690359738f7ebe0faac793bf3ae9313c087",
+      "bytes": 383
+    }
+  },
+  "asset_blob_index_no_binary_retrieval": [
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-0810cf6e89d89bb6eb06-normal.jpg",
+      "git_blob": "18f12d5e43fed3d48882eca22181ba9476e818b3",
+      "bytes": 1183552
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-1cb342823b2883e9885b-material.jpg",
+      "git_blob": "4b56e84359d3fd2a69ddcddc8c4689dc68515643",
+      "bytes": 846334
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-1ed76e9a8542c76bdc6b-material.jpg",
+      "git_blob": "9634ad907ea2a545550460e1464f32b29708df8d",
+      "bytes": 309735
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-2195b5c7da3a23af2a5f-normal.jpg",
+      "git_blob": "cb40ca9957bfb8d4ae474bc0047e1af19f345709",
+      "bytes": 757031
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-344c7d5bdf75eb38a20d-alpha.png",
+      "git_blob": "9b9bcd97e479f2e2a06a8d4a7d978bb58d3bbf01",
+      "bytes": 1040463
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-40cea65d8aa4ee73a93b-material.jpg",
+      "git_blob": "fecf95591a80b9e6233cc1861170d461e2c62766",
+      "bytes": 168099
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-4d08a934f846913e9615-normal.jpg",
+      "git_blob": "a889fd28b7e9316efa4a0fe7f65a96b489e0c1fb",
+      "bytes": 1012665
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-4d6ec46623abd8e2cdb8-material.jpg",
+      "git_blob": "90b0b17821b62ff246ba8656fae79e181ef668f3",
+      "bytes": 82624
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-57cb2210951aeb376164-normal.jpg",
+      "git_blob": "d266006ebef53bbad2c742f3c02516343cfcdd1d",
+      "bytes": 766986
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-594e2cec49e6bb40bd9b-material.jpg",
+      "git_blob": "e9c05c4f0c7486938d217f07e53b6f4abde94129",
+      "bytes": 322950
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-802d0f9234ccd778c537-normal.jpg",
+      "git_blob": "6e78747eb530fb422dbebc8dfc2d455706a99c39",
+      "bytes": 874324
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-80800dca73ad66b8c51b-material.jpg",
+      "git_blob": "e6f9ecd9f16902adf3aa3530448e5dadece402a3",
+      "bytes": 670914
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-8ff1965aa1664cc4abcc-material.jpg",
+      "git_blob": "d358646bcbc52ed362485488c37695d1ebbe177e",
+      "bytes": 635452
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-afb7ae5ae82238d304ab-material.jpg",
+      "git_blob": "794f06ff23b191853fff05f6c29a7da0eadb90e6",
+      "bytes": 595103
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-c3171a6108bf1b3656b4-material.jpg",
+      "git_blob": "903189c5aa8a9256e538cde965a1435737ba05b2",
+      "bytes": 649135
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-c38f0e918f6dc16b8d38-material.jpg",
+      "git_blob": "1a55b27906174331617289b6db54d9e852640e75",
+      "bytes": 987467
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-c57187c5746b6be913fa-material.jpg",
+      "git_blob": "0e00a7870e4823215516750616a7f17850e711a6",
+      "bytes": 659386
+    },
+    {
+      "path": "assets/source-courtyard-a23/a23-shared-eb4aad3f207f1dc5b624-normal.jpg",
+      "git_blob": "fff84a61054fcbedb49634752adfaa134536caf8",
+      "bytes": 209975
+    },
+    {
+      "path": "assets/source-courtyard-a23/boulder_01-v0-lod0.glb",
+      "git_blob": "22f5780dcab95a9ca3a0e83daa77476cea80664e",
+      "bytes": 2940500
+    },
+    {
+      "path": "assets/source-courtyard-a23/boulder_01-v0-lod1.glb",
+      "git_blob": "86deb316eb143cb1276a5322ac183a536d9989c3",
+      "bytes": 2180152
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v0-lod0.glb",
+      "git_blob": "1026471069f5aafe4b3fdbda47d1c00168074d4f",
+      "bytes": 16416
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v0-lod1.glb",
+      "git_blob": "9b9d920778b6e143c49fddead5c4af697e1be451",
+      "bytes": 9448
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v1-lod0.glb",
+      "git_blob": "5b93b224d9caaf07267c1c69280f8a5e28c4ee2c",
+      "bytes": 18620
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v1-lod1.glb",
+      "git_blob": "27500536e3029d5a4ee2d9aba5baf07186209080",
+      "bytes": 10464
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v2-lod0.glb",
+      "git_blob": "dce946c62b4966688ee49b144688b94d49ab6eed",
+      "bytes": 28800
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v2-lod1.glb",
+      "git_blob": "f298a6a848c54393e772d09b3ff028765f0ff917",
+      "bytes": 15404
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v3-lod0.glb",
+      "git_blob": "d61fc66d9a8a261609edbce7971ca3b17b15bbfe",
+      "bytes": 64096
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v3-lod1.glb",
+      "git_blob": "ca43d41f66e4c84ffa54d19ec63ca207f45b6e74",
+      "bytes": 34088
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v4-lod0.glb",
+      "git_blob": "1fe83248d21c9f302ff83f97ddcfa5bb17db3f96",
+      "bytes": 164152
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v4-lod1.glb",
+      "git_blob": "0f9d9f19796f756870c32093c474644a334a869b",
+      "bytes": 84584
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v5-lod0.glb",
+      "git_blob": "0b74bbc26b5a3ad1dc749e07922201efea7a8d45",
+      "bytes": 145416
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v5-lod1.glb",
+      "git_blob": "cc7113f8ac0693cc60e304952e54286491f06133",
+      "bytes": 75560
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v6-lod0.glb",
+      "git_blob": "08645dc7bef03551d8189b8769ec419b12beb935",
+      "bytes": 131452
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v6-lod1.glb",
+      "git_blob": "5d8dda7c7d1190238343f2ceb8fe5f166cad426e",
+      "bytes": 66500
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v7-lod0.glb",
+      "git_blob": "3e95312f2d4d55e57e5206208ce9c7ef53e6225d",
+      "bytes": 104704
+    },
+    {
+      "path": "assets/source-courtyard-a23/flower_gazania-v7-lod1.glb",
+      "git_blob": "ef55dc3dd91cf164e5e9f3ff208294013f251940",
+      "bytes": 55548
+    },
+    {
+      "path": "assets/source-courtyard-a23/manifest.json",
+      "git_blob": "fd9337513fa4fc72fe89677d41c4d2bef49dc54a",
+      "bytes": 48963
+    },
+    {
+      "path": "assets/source-courtyard-a23/masonry-ao.jpg",
+      "git_blob": "25d409e0cc72889168afb49222c60d25993fcb8d",
+      "bytes": 2185746
+    },
+    {
+      "path": "assets/source-courtyard-a23/masonry-diff.jpg",
+      "git_blob": "a785427812b4ebc751926407c5ab276f45dbed3b",
+      "bytes": 4623186
+    },
+    {
+      "path": "assets/source-courtyard-a23/masonry-disp.jpg",
+      "git_blob": "f003c5884307067352fb0f768a64d8e467ff9c0d",
+      "bytes": 859281
+    },
+    {
+      "path": "assets/source-courtyard-a23/masonry-nor_gl.jpg",
+      "git_blob": "f85469fcdc6b874fd97b37d19c292a02ed6d4766",
+      "bytes": 4093483
+    },
+    {
+      "path": "assets/source-courtyard-a23/masonry-rough.jpg",
+      "git_blob": "51b5cd282485f75a2900de2be71f726ab2848258",
+      "bytes": 2607278
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_07-v0-lod0.glb",
+      "git_blob": "92b2faeee1159d438c2db10ded19b83b7ff40c08",
+      "bytes": 470700
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_07-v0-lod1.glb",
+      "git_blob": "29f9e28ad12d951b5783984733bb9d2a06712a1c",
+      "bytes": 79424
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_09-v0-lod0.glb",
+      "git_blob": "30cbd7567416613d3348e7a8a2831c0acfff102f",
+      "bytes": 288272
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_09-v0-lod1.glb",
+      "git_blob": "5b1bcbe627e8e7ef19d83d57b8ac0053cbdb58b2",
+      "bytes": 56892
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v0-lod0.glb",
+      "git_blob": "1f52b83f348de9ebaa04b603db959d20ba67b50b",
+      "bytes": 262212
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v0-lod1.glb",
+      "git_blob": "6e36e5318c4f44df3641062266736d193b8e745a",
+      "bytes": 60640
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v1-lod0.glb",
+      "git_blob": "6a12dea86d74a03b95da0a80ab140a83ecf70121",
+      "bytes": 265836
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v1-lod1.glb",
+      "git_blob": "0c8c40b722c6af8137d6f5855d1d8686d8066b63",
+      "bytes": 62952
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v2-lod0.glb",
+      "git_blob": "4507a062d7cd7d1aff7b97c1acbdda2927ef088f",
+      "bytes": 119424
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v2-lod1.glb",
+      "git_blob": "29f00f024bff0a8d2e9d3e45f7b68ed4c72d9b90",
+      "bytes": 57084
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v3-lod0.glb",
+      "git_blob": "04458203a1f41587dda24d2755817ca941f40f84",
+      "bytes": 247360
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v3-lod1.glb",
+      "git_blob": "3db31434a3debfdd40d20a5edfc38f79b97b8cf4",
+      "bytes": 57916
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v4-lod0.glb",
+      "git_blob": "abd11439d694c9127e1f799f24877d5b5b42b35d",
+      "bytes": 374220
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v4-lod1.glb",
+      "git_blob": "c6344c152075ab2d91e7480344fd45692b883db4",
+      "bytes": 54720
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v5-lod0.glb",
+      "git_blob": "f2117ad70f4072eb3051e90f3a47863db90474d5",
+      "bytes": 207620
+    },
+    {
+      "path": "assets/source-courtyard-a23/rock_moss_set_01-v5-lod1.glb",
+      "git_blob": "990eee55637fb72fee7fa08cf21a7b7e71f26459",
+      "bytes": 56072
+    },
+    {
+      "path": "assets/source-courtyard-a23/source-manifest.json",
+      "git_blob": "c1be3b425307ab79240438c8116b0708c6cb2a3c",
+      "bytes": 10955
+    },
+    {
+      "path": "assets/source-courtyard-a23/stone_01-v0-lod0.glb",
+      "git_blob": "c012fae433bee84a73db9b16b628ae0aa50ace94",
+      "bytes": 1215212
+    },
+    {
+      "path": "assets/source-courtyard-a23/stone_01-v0-lod1.glb",
+      "git_blob": "45accb6c68162c1c81ab6381202814a4e7b626f2",
+      "bytes": 57620
+    },
+    {
+      "path": "assets/source-crop-a16/concrete-neutral.jpg",
+      "git_blob": "60eaa7d01b5094aefbbea13188632acfe299e0fd",
+      "bytes": 490440
+    },
+    {
+      "path": "assets/source-crop-a16/concrete_floor-ao.jpg",
+      "git_blob": "118e2e1e27f1e3272937e2751547c7f9003a1278",
+      "bytes": 600799
+    },
+    {
+      "path": "assets/source-crop-a16/concrete_floor-diffuse.jpg",
+      "git_blob": "a1292824f530575dd3af56f1638fbee2737e0e3c",
+      "bytes": 927975
+    },
+    {
+      "path": "assets/source-crop-a16/concrete_floor-nor_gl.jpg",
+      "git_blob": "fb3b725004258a25fb28e25666d5e0b00914933e",
+      "bytes": 883889
+    },
+    {
+      "path": "assets/source-crop-a16/concrete_floor-rough.jpg",
+      "git_blob": "3ca897534bb7c5ebf31ef114e88726436914b295",
+      "bytes": 503981
+    },
+    {
+      "path": "assets/source-crop-a16/gravel_ground_01-ao.jpg",
+      "git_blob": "02907a3a9a29855af2faa8d8e69c711c3bf67346",
+      "bytes": 451341
+    },
+    {
+      "path": "assets/source-crop-a16/gravel_ground_01-diffuse.jpg",
+      "git_blob": "d3acb1f9d697bca4b07b8f15c7d45884bac6f7e3",
+      "bytes": 954257
+    },
+    {
+      "path": "assets/source-crop-a16/gravel_ground_01-nor_gl.jpg",
+      "git_blob": "c6334b8332b348cce79f7667db170fb864477cb2",
+      "bytes": 1314248
+    },
+    {
+      "path": "assets/source-crop-a16/gravel_ground_01-rough.jpg",
+      "git_blob": "086015ed976d0a53b0d7ccefed3e553b7ddeb0aa",
+      "bytes": 379669
+    },
+    {
+      "path": "assets/source-crop-a16/leaf-live-base.jpg",
+      "git_blob": "79e3ae8449b2ed551a48d7feec2d1182b7f2dede",
+      "bytes": 71390
+    },
+    {
+      "path": "assets/source-crop-a16/leaf-live-normal.jpg",
+      "git_blob": "0e8a73186d2a8ca261988c721cb58df84ad18325",
+      "bytes": 130288
+    },
+    {
+      "path": "assets/source-crop-a16/leaf-plate-base.jpg",
+      "git_blob": "dfbd9175aa3981204be3fb495639520a445eb36a",
+      "bytes": 79732
+    },
+    {
+      "path": "assets/source-crop-a16/leaf-plate-normal.jpg",
+      "git_blob": "f67a6c0096aadc8540f252027ce9c20e1da82145",
+      "bytes": 140282
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-0-far.glb",
+      "git_blob": "8b8b89787ec24bad19310c5999d577841421ffec",
+      "bytes": 244456
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-0-mid.glb",
+      "git_blob": "e27eee6a7f358c17673efab9a843e2ccd9420c61",
+      "bytes": 368624
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-0-near.glb",
+      "git_blob": "f1e2522f135fdfe80bb84a6674122367faadd59d",
+      "bytes": 819256
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-1-far.glb",
+      "git_blob": "c7ad3b458b290f0265ef2e320f828c0d0b5b867e",
+      "bytes": 262796
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-1-mid.glb",
+      "git_blob": "a1a664b221cb87bb1634ff903b6a5a571a3e790d",
+      "bytes": 386960
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-1-near.glb",
+      "git_blob": "8e52f2469a8fd890833caf5a09a718a490014f0c",
+      "bytes": 837592
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-0-far.glb",
+      "git_blob": "ffe81b365d5cc2980c4a01c252c61750adbabe2f",
+      "bytes": 301012
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-0-mid.glb",
+      "git_blob": "7ef2ef73b2901006a6978e26a68f92b8a1aeb976",
+      "bytes": 381424
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-0-near.glb",
+      "git_blob": "22a108b3a4a58486922f502c13ea0ae778b6f465",
+      "bytes": 707788
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-0.png",
+      "git_blob": "36050d86ac4cad339b0efcf04b178764aacb406f",
+      "bytes": 139483
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-1-far.glb",
+      "git_blob": "1bd13410d9966dbc4fd4e97e6d7c94bfe86b24e4",
+      "bytes": 391408
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-1-mid.glb",
+      "git_blob": "c1c2a43b4c3abc4d60626eb2e8484c1d3962aeba",
+      "bytes": 471816
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-1-near.glb",
+      "git_blob": "5e62db9bd699091227d65da6c2848eb8a321d198",
+      "bytes": 798180
+    },
+    {
+      "path": "assets/source-crop-a16/lettuce-alpha-1.png",
+      "git_blob": "e75487adbf362fd8d676685b38f06802a078e50c",
+      "bytes": 229874
+    },
+    {
+      "path": "assets/source-crop-a16/manifest.json",
+      "git_blob": "6f544ca2b91888b714a317e818aea18f70d0d220",
+      "bytes": 14745
+    },
+    {
+      "path": "assets/source-crop-a16/tomato-caged-lod0.glb",
+      "git_blob": "10f200e69a20eb50644ea89cbf9da55dd6930604",
+      "bytes": 1480612
+    },
+    {
+      "path": "assets/source-crop-a16/tomato-caged-lod1.glb",
+      "git_blob": "07fe77eaa44c71e1e3e367a9576eebe39aeca45a",
+      "bytes": 695724
+    },
+    {
+      "path": "assets/source-crop-a16/tomato-caged-lod2.glb",
+      "git_blob": "e5871c970ee50332cef2463dd6f4304e6c9544f2",
+      "bytes": 275772
+    },
+    {
+      "path": "assets/source-crop-a16/tomato-leaf-normal.jpg",
+      "git_blob": "d62b68cd2b40bcd630222a64f5fda20a8cb870a9",
+      "bytes": 28019
+    },
+    {
+      "path": "assets/source-crop-a16/tomato-leaf-photo.png",
+      "git_blob": "3434ffe1c0cc1e2652c25634d51b7c0f341c4ffb",
+      "bytes": 146667
+    },
+    {
+      "path": "assets/source-crop-a16/tomato-original-lod0.glb",
+      "git_blob": "1fcc1b2117e55dae3d8003fef0fdea23be3dd4f6",
+      "bytes": 2157144
+    },
+    {
+      "path": "assets/source-crop-a16/tomato-original-lod1.glb",
+      "git_blob": "4ff9713f56100022b62f79c7e1adc780f58130d8",
+      "bytes": 1015552
+    },
+    {
+      "path": "assets/source-crop-a16/tomato-original-lod2.glb",
+      "git_blob": "29f5d4a031f4dd11879f25e791d71999a720a124",
+      "bytes": 556084
+    },
+    {
+      "path": "assets/source-crop-a44/common-reed-lod0.glb",
+      "git_blob": "e10077eef46afdfe5f47f02c29f3c8e8e7e6c7f6",
+      "bytes": 1210800
+    },
+    {
+      "path": "assets/source-crop-a44/common-reed-lod1.glb",
+      "git_blob": "b4ec97254730ef94c41113bf3dd8cbed5de808c8",
+      "bytes": 355124
+    },
+    {
+      "path": "assets/source-crop-a44/common-reed-lod2.glb",
+      "git_blob": "bf76f02a7e6e82ae419b5c392d9118646db2fec5",
+      "bytes": 183936
+    },
+    {
+      "path": "assets/source-crop-a44/corn-row-lod0.glb",
+      "git_blob": "d02b249ec75ec96a210948148d5a6eab235c6754",
+      "bytes": 796688
+    },
+    {
+      "path": "assets/source-crop-a44/corn-row-lod1.glb",
+      "git_blob": "5e3a43e04cbeeaec69b802c0d5963a3542654c14",
+      "bytes": 261172
+    },
+    {
+      "path": "assets/source-crop-a44/corn-row-lod2.glb",
+      "git_blob": "bbd2ce308c5fe80edc042f107ab5256163ddbfcc",
+      "bytes": 117120
+    },
+    {
+      "path": "assets/source-crop-a44/dry-corn-row-lod0.glb",
+      "git_blob": "7c2a8883f3664336d94f1319fc89d36f8cb6d5d4",
+      "bytes": 655104
+    },
+    {
+      "path": "assets/source-crop-a44/dry-corn-row-lod1.glb",
+      "git_blob": "9b6d3832c98d6a32cb494b6152cfdadc338c7a0d",
+      "bytes": 216712
+    },
+    {
+      "path": "assets/source-crop-a44/dry-corn-row-lod2.glb",
+      "git_blob": "a21cd73457efe67987e5f11f2f5b975f70e051ff",
+      "bytes": 110608
+    },
+    {
+      "path": "assets/source-crop-a44/grass-clump-lod0.glb",
+      "git_blob": "0155d40a24d9f82e2ecc708fb5800ec9d1a7c3cd",
+      "bytes": 882196
+    },
+    {
+      "path": "assets/source-crop-a44/grass-clump-lod1.glb",
+      "git_blob": "971906db9f8d02b78752ac90a55fac3fe44223b5",
+      "bytes": 264404
+    },
+    {
+      "path": "assets/source-crop-a44/grass-clump-lod2.glb",
+      "git_blob": "7c04a1d0931572100d29e21daf033ee61ca70d5d",
+      "bytes": 505872
+    },
+    {
+      "path": "assets/source-crop-a44/manifest.json",
+      "git_blob": "749336a7be0da70a0e1b611ae49fc6857e317217",
+      "bytes": 10003
+    },
+    {
+      "path": "assets/source-crop-a44/meadow-grass-patch-lod0.glb",
+      "git_blob": "96595636d6c37a982dd11cec48f61b88316f4439",
+      "bytes": 928372
+    },
+    {
+      "path": "assets/source-crop-a44/meadow-grass-patch-lod1.glb",
+      "git_blob": "11641d0d89e8ba2dd6305d81c08a782e459d02f0",
+      "bytes": 309904
+    },
+    {
+      "path": "assets/source-crop-a44/meadow-grass-patch-lod2.glb",
+      "git_blob": "074addc03f900a0c7a43944e996ee280f0cb8c53",
+      "bytes": 86080
+    },
+    {
+      "path": "assets/source-crop-a44/young-corn-row-lod0.glb",
+      "git_blob": "a2a930c52f4f443eb56cc31b1bde2fd4d9b9b684",
+      "bytes": 490912
+    },
+    {
+      "path": "assets/source-crop-a44/young-corn-row-lod1.glb",
+      "git_blob": "e839be1c3958483dba394e78ce156a31da41d055",
+      "bytes": 161352
+    },
+    {
+      "path": "assets/source-crop-a44/young-corn-row-lod2.glb",
+      "git_blob": "adf379fb6f3a32d5d150354b2bd02b9d63b01ccf",
+      "bytes": 73780
+    },
+    {
+      "path": "assets/source-crop-a44/young-pumpkin-vine-lod0.glb",
+      "git_blob": "a1b7a7f004d8c87c030efab447c80f2004b13817",
+      "bytes": 79036
+    },
+    {
+      "path": "assets/source-crop-a44/young-pumpkin-vine-lod1.glb",
+      "git_blob": "a4625dcbf38f94ac8763c3db686160b2f0d4c2ab",
+      "bytes": 34788
+    },
+    {
+      "path": "assets/source-crop-a44/young-pumpkin-vine-lod2.glb",
+      "git_blob": "ea500e48f2567ef81e5f816447d76322316515d6",
+      "bytes": 19500
+    },
+    {
+      "path": "assets/source-foliage/grass-far.png",
+      "git_blob": "efe7ea6506adc0360eec4b825b028b82a12a179f",
+      "bytes": 71645
+    },
+    {
+      "path": "assets/source-foliage/grass-mid.glb",
+      "git_blob": "09393ffb1156b3955473d151a3024cdfde4af94f",
+      "bytes": 2510212
+    },
+    {
+      "path": "assets/source-foliage/grass-near.glb",
+      "git_blob": "b3f1dbf08f81edd140dcc55061f7569032667e59",
+      "bytes": 2519232
+    },
+    {
+      "path": "assets/source-foliage/lod-report.json",
+      "git_blob": "912acc704c7349bb5cb1d7c46693e016053d8819",
+      "bytes": 753
+    },
+    {
+      "path": "assets/source-foliage/sources.json",
+      "git_blob": "5d253c4f494312d9bcfa7eaf1e6c95273394e94a",
+      "bytes": 1749
+    },
+    {
+      "path": "assets/source-foliage/tree-near.glb",
+      "git_blob": "3dfc44d10b5a5591633b2a19502c92c9db47f95e",
+      "bytes": 12940488
+    },
+    {
+      "path": "assets/source-pasture-a22/Grass001-ambientocclusion.jpg",
+      "git_blob": "9426ebad749e4ac23c436e67bc22032cac7e81f3",
+      "bytes": 902486
+    },
+    {
+      "path": "assets/source-pasture-a22/Grass001-color.jpg",
+      "git_blob": "bcf62fb9984391be18968aabd63e2c755cab8e8e",
+      "bytes": 1764300
+    },
+    {
+      "path": "assets/source-pasture-a22/Grass001-displacement.jpg",
+      "git_blob": "a57d0777377640bcf3bed51a0ed2ffa3b90eb532",
+      "bytes": 913308
+    },
+    {
+      "path": "assets/source-pasture-a22/Grass001-normalgl.jpg",
+      "git_blob": "fc06369a459d617856e7aed7088b232690bac3e5",
+      "bytes": 2338245
+    },
+    {
+      "path": "assets/source-pasture-a22/Grass001-roughness.jpg",
+      "git_blob": "122c7ed7d532d627c27a2c257cc056d84c1258a1",
+      "bytes": 823623
+    },
+    {
+      "path": "assets/source-pasture-a22/Grass004-ambientocclusion.jpg",
+      "git_blob": "d5478f19003a2b270360ba147dab76f2ffa98313",
+      "bytes": 904824
+    },
+    {
+      "path": "assets/source-pasture-a22/Grass004-color.jpg",
+      "git_blob": "5c67d6e5193c2596a3cd70c633e86ccfe072eb5e",
+      "bytes": 1985561
+    },
+    {
+      "path": "assets/source-pasture-a22/Grass004-displacement.jpg",
+      "git_blob": "e32208f81e10cfdef8486909ebb667907f3f84ff",
+      "bytes": 918011
+    },
+    {
+      "path": "assets/source-pasture-a22/Grass004-normalgl.jpg",
+      "git_blob": "ba329e472a4f7defbfde9be33768466a9e3f42f5",
+      "bytes": 2339612
+    },
+    {
+      "path": "assets/source-pasture-a22/Grass004-roughness.jpg",
+      "git_blob": "2eeb2dcefd2dbd57f64bed2e5bc01f02a9eb07ec",
+      "bytes": 851664
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-0b464550366ed72a6cad-normal.jpg",
+      "git_blob": "c177e1cb9ad042947076aeffc9ed2a8173e2ea37",
+      "bytes": 118146
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-1cb57ce46fe67c3a1880-alpha.png",
+      "git_blob": "425e8c1a1b963ff2523c023bde1cf689f9903a7c",
+      "bytes": 599687
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-200d791e0474495bfc87-normal.jpg",
+      "git_blob": "86c850619cbaaf8fecdb29e09532cb3a25739ff2",
+      "bytes": 449241
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-2d67393ba76a0f49cf96-normal.jpg",
+      "git_blob": "f98879094f6971b3a551123bcd93934ef1ecc57f",
+      "bytes": 819101
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-45bce132c6e96a0864bc-normal.jpg",
+      "git_blob": "a1dcaeb21a65624912e95fbd102a09a5ed2c89f4",
+      "bytes": 367222
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-4a12e238cf3b8ba86062-material.jpg",
+      "git_blob": "d98d0a6cd6be72c1b2f0747a50fc7bc21dd670e4",
+      "bytes": 895975
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-577eab0a07279fb4afd2-material.jpg",
+      "git_blob": "54559fd143dc060516aaabee454190558d27e61e",
+      "bytes": 332762
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-5a4fe735f0c346cec83b-material.jpg",
+      "git_blob": "6790a3e26dcbab8c234cbf247c2b12682521316e",
+      "bytes": 531544
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-5e05deb2bdd627af22ce-alpha.png",
+      "git_blob": "3b11abf5f3c67faa03ffcf5f10e6adac12bda034",
+      "bytes": 1020881
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-61520be2529ffe8e3d93-normal.jpg",
+      "git_blob": "1122bbc2574631130819bfb7bbc6e305c37fe437",
+      "bytes": 700843
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-91ae99005b449011aceb-material.jpg",
+      "git_blob": "a070badc51759020d720330869eb18777d3a6ea4",
+      "bytes": 161235
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-922e50557a07331a3d73-alpha.png",
+      "git_blob": "66ec5e9cef3eb57eb1bd16a5584d8481b95603bd",
+      "bytes": 859846
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-9a3a30f72bc02f439896-material.jpg",
+      "git_blob": "6af0c4c8c257ae51a5a97acd6e3bb003f72b3f71",
+      "bytes": 679518
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-9e3f82263247ce4f6196-material.jpg",
+      "git_blob": "5074f8e3ff2cecfd2929068fe7a50825ddc26786",
+      "bytes": 484806
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-a418456be7818e0dfad0-alpha.png",
+      "git_blob": "4968825ae979c4a1be3a9054d6ac025c5af28890",
+      "bytes": 452725
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-b2ad4e5daf8ec3fb87ba-normal.jpg",
+      "git_blob": "c0b848c552c27eb2f891d4d0a6c814cf9a5aaa99",
+      "bytes": 1096100
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-cae298d3d1d7ff7c7e21-normal.jpg",
+      "git_blob": "e1511f22472c05c54ddfc5afd62d488f2fe3320a",
+      "bytes": 956166
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-d1085df021928b29b0f3-material.jpg",
+      "git_blob": "b7860896b6b55fdb6b7d8b27eb571ca26d821775",
+      "bytes": 332957
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-e5582fba664a9255252d-material.jpg",
+      "git_blob": "a9b0f8abd27b2fa9991918434d97435a58297dcb",
+      "bytes": 896938
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-ebfb5d76ce9cbdaec20b-material.jpg",
+      "git_blob": "37ed142c42ef6752152fd063163faec109cd1af7",
+      "bytes": 280359
+    },
+    {
+      "path": "assets/source-pasture-a22/a22-shared-f0d57bfd95bff7710526-material.jpg",
+      "git_blob": "82a10d70ebe1b356e3b87fad0eb79765a939ff56",
+      "bytes": 241181
+    },
+    {
+      "path": "assets/source-pasture-a22/bermuda-dilated-alpha.png",
+      "git_blob": "17675a939bb18873a2434deb10512d994ba3ab4b",
+      "bytes": 386447
+    },
+    {
+      "path": "assets/source-pasture-a22/bermuda-dilated-normal.jpg",
+      "git_blob": "89514ea6df326aa49ea21240afcc7141c2466260",
+      "bytes": 476308
+    },
+    {
+      "path": "assets/source-pasture-a22/card-metrics.json",
+      "git_blob": "67d3fe1be21f3e7efba33f097f35fab21edb189a",
+      "bytes": 2293
+    },
+    {
+      "path": "assets/source-pasture-a22/fern-a22-v0-lod0.glb",
+      "git_blob": "7f6263d5f3e33fa2b176238fa2a75a88a1cbe85d",
+      "bytes": 23816
+    },
+    {
+      "path": "assets/source-pasture-a22/fern-a22-v0-lod1.glb",
+      "git_blob": "9031a51094712de2b1f6de475d87f15ed3acab37",
+      "bytes": 12740
+    },
+    {
+      "path": "assets/source-pasture-a22/fern-a22-v1-lod0.glb",
+      "git_blob": "6acdefdcc128401487eaffc78616ea4674afeef2",
+      "bytes": 69132
+    },
+    {
+      "path": "assets/source-pasture-a22/fern-a22-v1-lod1.glb",
+      "git_blob": "a82a2c7d9e260cb478f698bdf4ec2bc5552e279b",
+      "bytes": 32924
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-dilated-alpha.png",
+      "git_blob": "0b3ad10687bba57e29bf332ab6121639071dc336",
+      "bytes": 910723
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-dilated-normal.jpg",
+      "git_blob": "7b3533f3bb599d894035a2995538563dda591ee0",
+      "bytes": 671754
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v0-lod0.glb",
+      "git_blob": "36c6e4b2c34f31f69b2b8b80622d1e43f574f523",
+      "bytes": 35184
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v0-lod1.glb",
+      "git_blob": "9cf70886cc0040e301e06a5148232e5b898ac460",
+      "bytes": 17084
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v0-lod2.glb",
+      "git_blob": "b093db6f701d8c4b56eabd7a83089f8205ad1854",
+      "bytes": 6036
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v1-lod0.glb",
+      "git_blob": "a6eec08136e14e77bf8e849a25582a06c12473af",
+      "bytes": 28088
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v1-lod1.glb",
+      "git_blob": "580ab2a16b52a5b3389134161756ab2879576f3f",
+      "bytes": 12728
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v1-lod2.glb",
+      "git_blob": "8608757ac06bf2d8c58f6bdf0d1b7391262b3d5f",
+      "bytes": 4716
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v2-lod0.glb",
+      "git_blob": "d8844ef865e2f1ec0ac9c41ff86fcd10d7185519",
+      "bytes": 53660
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v2-lod1.glb",
+      "git_blob": "bfff92963c1964167c6b8e25669bd81db1e6e562",
+      "bytes": 24984
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v2-lod2.glb",
+      "git_blob": "0d1c6d93f20bfbe9404894de1e4e94ccd0d6c2a7",
+      "bytes": 9736
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v3-lod0.glb",
+      "git_blob": "7ec6d385038ea91f7d2e7afa1e62ec2bc9cd679e",
+      "bytes": 61124
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v3-lod1.glb",
+      "git_blob": "b57a2e9fcf4e471311ff07f6c54bb2285fb167e8",
+      "bytes": 26800
+    },
+    {
+      "path": "assets/source-pasture-a22/grass01-v3-lod2.glb",
+      "git_blob": "e29733b690f4da0189d72383e0f3d699ea1da02e",
+      "bytes": 10956
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v0-card0.png",
+      "git_blob": "f92d6c148e577d66d40044c4cc73e08fe583aebe",
+      "bytes": 54661
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v0-card1.png",
+      "git_blob": "e2ad75bc36604b67517b4fdb44c4c9ed52e189d6",
+      "bytes": 51895
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v0-lod0.glb",
+      "git_blob": "6ce3c7af2ddece74191887e55a0df24ecf68e9e6",
+      "bytes": 26668
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v0-lod1.glb",
+      "git_blob": "1bb487abd78e241436c6fe8a489d2dfe61f6b045",
+      "bytes": 12740
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v0-lod2.glb",
+      "git_blob": "7f8daa58d4f821bdbfaccabf6863f91dbc1513ce",
+      "bytes": 5188
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v1-card0.png",
+      "git_blob": "157c3419d27fd339c0f1b9ecdebc085cd9183dd9",
+      "bytes": 74782
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v1-card1.png",
+      "git_blob": "aab169ccf5b76f00301b5971511d6d4fc3d6f4c6",
+      "bytes": 62359
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v1-lod0.glb",
+      "git_blob": "e356368634cc43b5e883e92e759ed57a8ae0c602",
+      "bytes": 62708
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v1-lod1.glb",
+      "git_blob": "78d6b36a33cdb282bb981c7474a67f69ca2dd09a",
+      "bytes": 30492
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v1-lod2.glb",
+      "git_blob": "4417925e0071284d31fe853dab234c6edeaadc8f",
+      "bytes": 10356
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v2-card0.png",
+      "git_blob": "0563399b69e20d1a25194eda1639f74f6288c624",
+      "bytes": 62199
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v2-card1.png",
+      "git_blob": "c067544d0d273fb349bc99e4099917f4f3bb93e0",
+      "bytes": 55164
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v2-lod0.glb",
+      "git_blob": "dcda9a1645bef7b751d9520e50de6d72948cbe11",
+      "bytes": 43340
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v2-lod1.glb",
+      "git_blob": "37c66e06a3490d5c4a7d863bb2b646e81435e290",
+      "bytes": 20516
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v2-lod2.glb",
+      "git_blob": "5ab34daa79d9f5c3f4275b571e034ba8b4a1981a",
+      "bytes": 8792
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v3-card0.png",
+      "git_blob": "0065ea54181b167b90cbe9fff3db647823aa9c06",
+      "bytes": 61656
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v3-card1.png",
+      "git_blob": "e01a41a5a2679de97bb10131332df5c9a559d054",
+      "bytes": 65867
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v3-lod0.glb",
+      "git_blob": "03f2b0efc975962372b3a689c28857733af26e24",
+      "bytes": 86984
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v3-lod1.glb",
+      "git_blob": "d3d67f8d46c75cd8c96e6807d9e589245e9c129c",
+      "bytes": 40584
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v3-lod2.glb",
+      "git_blob": "751edaffaaf4653e20d28088c201c9c2ba13c830",
+      "bytes": 15224
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v4-card0.png",
+      "git_blob": "5fde03f6f3887b38e3a8274abf1f8a873c6c281e",
+      "bytes": 73109
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v4-card1.png",
+      "git_blob": "65c1bdb056923d2f6476d0d8e4a6546b7447a095",
+      "bytes": 72367
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v4-lod0.glb",
+      "git_blob": "ca510be92e60b8525295b85683f91f7a2bab57e1",
+      "bytes": 61072
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v4-lod1.glb",
+      "git_blob": "e4da5445c3b02afbb7f46edcd7d0874b2e4c485d",
+      "bytes": 29720
+    },
+    {
+      "path": "assets/source-pasture-a22/grass02-v4-lod2.glb",
+      "git_blob": "21ac9a0a9495a947bb809828bbb58d8bb2576b9c",
+      "bytes": 11348
+    },
+    {
+      "path": "assets/source-pasture-a22/grass_ground-ao.jpg",
+      "git_blob": "034be6fa2c59ae2e26161aac548112a2876956b0",
+      "bytes": 968681
+    },
+    {
+      "path": "assets/source-pasture-a22/grass_ground-diffuse.jpg",
+      "git_blob": "70446a286dcf98a219bd734b0c41f3b0002de3ad",
+      "bytes": 876584
+    },
+    {
+      "path": "assets/source-pasture-a22/grass_ground-displacement.jpg",
+      "git_blob": "a27209d1df9d80035ebe292a1f6c634f6c1078fb",
+      "bytes": 732755
+    },
+    {
+      "path": "assets/source-pasture-a22/grass_ground-nor_gl.jpg",
+      "git_blob": "d6952e9dc1e05c5eb57aaacafac43749d36eda3b",
+      "bytes": 1310516
+    },
+    {
+      "path": "assets/source-pasture-a22/grass_ground-rough.jpg",
+      "git_blob": "12036a9d080b00fe55bd3c0f13272ae5bf79cf8d",
+      "bytes": 328190
+    },
+    {
+      "path": "assets/source-pasture-a22/grass_path_2-ao.jpg",
+      "git_blob": "8735cfb81f3ca4e601d0fb76f5d8fc33771f6a7a",
+      "bytes": 386167
+    },
+    {
+      "path": "assets/source-pasture-a22/grass_path_2-diffuse.jpg",
+      "git_blob": "d28e53493f955bfc1ef6c270aa76a176339c2080",
+      "bytes": 716010
+    },
+    {
+      "path": "assets/source-pasture-a22/grass_path_2-displacement.jpg",
+      "git_blob": "9408b862f91a264366612a2bfb5435b342fece72",
+      "bytes": 186594
+    },
+    {
+      "path": "assets/source-pasture-a22/grass_path_2-nor_gl.jpg",
+      "git_blob": "c1f49fca53622c5a98b1d01b20f90cdefef7545e",
+      "bytes": 831959
+    },
+    {
+      "path": "assets/source-pasture-a22/grass_path_2-rough.jpg",
+      "git_blob": "8f7053d612179a61ad47798e29a386f4ddd3cdbf",
+      "bytes": 335245
+    },
+    {
+      "path": "assets/source-pasture-a22/jacaranda-a22-lod0.glb",
+      "git_blob": "77fb4a4d257de74b4e126854180f90b1ea58aa9f",
+      "bytes": 21905096
+    },
+    {
+      "path": "assets/source-pasture-a22/jacaranda-a22-lod1.glb",
+      "git_blob": "2004d100977d7f4110018da3dfc209eebfb20416",
+      "bytes": 12938704
+    },
+    {
+      "path": "assets/source-pasture-a22/jacaranda-card-0.png",
+      "git_blob": "a639a1b6d488faa1f433cce7c77169f8e6730639",
+      "bytes": 706635
+    },
+    {
+      "path": "assets/source-pasture-a22/jacaranda-card-1.png",
+      "git_blob": "7c55275539915700662d4f3142206c18de717606",
+      "bytes": 619230
+    },
+    {
+      "path": "assets/source-pasture-a22/jacaranda-card-2.png",
+      "git_blob": "61a07da51956a88a8f60a74be6023bb88d657125",
+      "bytes": 715387
+    },
+    {
+      "path": "assets/source-pasture-a22/jacaranda-card-3.png",
+      "git_blob": "87253b9726d4b4057311975bc25d868afaeccb31",
+      "bytes": 617847
+    },
+    {
+      "path": "assets/source-pasture-a22/jacaranda-card-metrics.json",
+      "git_blob": "7ae34701d3bfad8646285f824e3c541983895220",
+      "bytes": 881
+    },
+    {
+      "path": "assets/source-pasture-a22/manifest.json",
+      "git_blob": "051840efc1cb5f63fe3a4a374f727bcaa8fcf441",
+      "bytes": 60630
+    },
+    {
+      "path": "assets/source-pasture-a22/shrub-a22-v0-lod0.glb",
+      "git_blob": "dc1c1f96779aac58b836cf70ca378c32b57b117c",
+      "bytes": 750792
+    },
+    {
+      "path": "assets/source-pasture-a22/shrub-a22-v0-lod1.glb",
+      "git_blob": "ba8dbd07969c6e7dfea2d9b1134ca4164f00a084",
+      "bytes": 371272
+    },
+    {
+      "path": "assets/source-plant-a12/anthurium_botany_01_a-mid.glb",
+      "git_blob": "c57681bd2539d335ca0433add3bb3dd495eb738e",
+      "bytes": 2343316
+    },
+    {
+      "path": "assets/source-plant-a12/anthurium_botany_01_a-original.glb",
+      "git_blob": "846b0ab4a263f59d3be7ee0cda0286bb3b47aa89",
+      "bytes": 2580684
+    },
+    {
+      "path": "assets/source-plant-a12/anthurium_botany_01_b-mid.glb",
+      "git_blob": "621c7c6d17588eefa6c8dfc3ea1cb4617d0e88d0",
+      "bytes": 2341016
+    },
+    {
+      "path": "assets/source-plant-a12/anthurium_botany_01_b-original.glb",
+      "git_blob": "9253e4cb27a49b902d2a6545dd75b32fb5ef85b1",
+      "bytes": 2574776
+    },
+    {
+      "path": "assets/source-plant-a12/bermuda-sward-0-low.glb",
+      "git_blob": "534612b50fddc0a68ea756ebc4f7b7f58239cd24",
+      "bytes": 1521100
+    },
+    {
+      "path": "assets/source-plant-a12/bermuda-sward-0-mid.glb",
+      "git_blob": "6805c0d272595dbcb3e4e1a3b8073afcb8de48ab",
+      "bytes": 1564012
+    },
+    {
+      "path": "assets/source-plant-a12/bermuda-sward-0-near.glb",
+      "git_blob": "e26ac2225751af299c6fd7b88791d71d1d4cb04f",
+      "bytes": 1689928
+    },
+    {
+      "path": "assets/source-plant-a12/bermuda-sward-1-low.glb",
+      "git_blob": "d83ba7d715c7908a482c05c6bb218ea351a4922f",
+      "bytes": 1521700
+    },
+    {
+      "path": "assets/source-plant-a12/bermuda-sward-1-mid.glb",
+      "git_blob": "4387cd6fda4298e57c349888d5ed0d720b45cd57",
+      "bytes": 1543096
+    },
+    {
+      "path": "assets/source-plant-a12/bermuda-sward-1-near.glb",
+      "git_blob": "b3e19f5847a7fe5cf43e164debc432582f3a7ef1",
+      "bytes": 1638360
+    },
+    {
+      "path": "assets/source-plant-a12/calathea_orbifolia_01_a-mid.glb",
+      "git_blob": "a909f8cb8322bbb8d3ceec01003ca50eb92a83b7",
+      "bytes": 2214372
+    },
+    {
+      "path": "assets/source-plant-a12/calathea_orbifolia_01_a-original.glb",
+      "git_blob": "bc2026dd193ea2c02b05c579eb770b3bfea42435",
+      "bytes": 2295896
+    },
+    {
+      "path": "assets/source-plant-a12/calathea_orbifolia_01_c-mid.glb",
+      "git_blob": "0fbaa40d7ff75632dc6d9e2d36be90e66f2603c9",
+      "bytes": 2189092
+    },
+    {
+      "path": "assets/source-plant-a12/calathea_orbifolia_01_c-original.glb",
+      "git_blob": "592ea7d7e0c1a1826a89ccb35e762b836511e710",
+      "bytes": 2238656
+    },
+    {
+      "path": "assets/source-plant-a12/grass_bermuda_01_medium_a-original.glb",
+      "git_blob": "d001cea565dfa9f767e0c1120bca3646b6c67496",
+      "bytes": 1512876
+    },
+    {
+      "path": "assets/source-plant-a12/grass_bermuda_01_medium_c-original.glb",
+      "git_blob": "7bf1d53a2e74b78ed0d45193e825832efd932e70",
+      "bytes": 1513052
+    },
+    {
+      "path": "assets/source-plant-a12/grass_bermuda_01_medium_f-original.glb",
+      "git_blob": "279d2be48156178eaa96f500756270302de2d366",
+      "bytes": 1513344
+    },
+    {
+      "path": "assets/source-plant-a12/grass_bermuda_01_seedling_a-original.glb",
+      "git_blob": "a965b708651ab6cd864d697087b6350f444e7fc6",
+      "bytes": 1517160
+    },
+    {
+      "path": "assets/source-plant-a12/grass_bermuda_01_seedling_d-original.glb",
+      "git_blob": "c2390d3d72413e585b60affe7f89c1d9565b59b5",
+      "bytes": 1521108
+    },
+    {
+      "path": "assets/source-plant-a12/grass_bermuda_01_small_c-original.glb",
+      "git_blob": "9c0703163db2714e30c9492ef82fc16f1818cc8d",
+      "bytes": 1513012
+    },
+    {
+      "path": "assets/source-plant-a12/grass_medium_02_b-mid.glb",
+      "git_blob": "cf060547469b05e4bb9d7279b6bac70993c8542e",
+      "bytes": 702056
+    },
+    {
+      "path": "assets/source-plant-a12/grass_medium_02_b-original.glb",
+      "git_blob": "2f2c9db938c1dea9c8a18ff834a49455e7476065",
+      "bytes": 733836
+    },
+    {
+      "path": "assets/source-plant-a12/grass_medium_02_d-mid.glb",
+      "git_blob": "010e132eb9d9f131ac6ccea53b22c7510ab56c80",
+      "bytes": 713432
+    },
+    {
+      "path": "assets/source-plant-a12/grass_medium_02_d-original.glb",
+      "git_blob": "05067e94996d8043700c5cb4bebfba9be18fd353",
+      "bytes": 758112
+    },
+    {
+      "path": "assets/source-plant-a12/grass_medium_02_e-mid.glb",
+      "git_blob": "358fc4c33ffe60134e7632c0a5766f84472f9aeb",
+      "bytes": 700764
+    },
+    {
+      "path": "assets/source-plant-a12/grass_medium_02_e-original.glb",
+      "git_blob": "b8512fc4d8c092ffe547945bc8fb01497496717b",
+      "bytes": 732200
+    },
+    {
+      "path": "assets/source-plant-a12/manifest.json",
+      "git_blob": "826fb1b4ca3982f699f4fe02e3bf7571811fab14",
+      "bytes": 12860
+    },
+    {
+      "path": "assets/source-plant-a12/shrub_04-mid.glb",
+      "git_blob": "20e938cce1c764bedeb1caa0a52985249a39ccd9",
+      "bytes": 2070572
+    },
+    {
+      "path": "assets/source-plant-a12/shrub_04-original.glb",
+      "git_blob": "0bca9fa97fca061924cb7398112199d9e0dbdae4",
+      "bytes": 2464392
+    },
+    {
+      "path": "assets/source-plant-a12/source-manifest.json",
+      "git_blob": "03fd5f05aea151a389f4a133e77f6cb271a1b4d4",
+      "bytes": 11700
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-2d67393ba76a0f49cf96-normal.jpg",
+      "git_blob": "f98879094f6971b3a551123bcd93934ef1ecc57f",
+      "bytes": 819101
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-387812c1e7f5f017180d-alpha.png",
+      "git_blob": "66737a1180e881c6031a5785077322c2412d5a38",
+      "bytes": 795311
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-4a12e238cf3b8ba86062-material.jpg",
+      "git_blob": "d98d0a6cd6be72c1b2f0747a50fc7bc21dd670e4",
+      "bytes": 895975
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-4e0093f407b3a1120a36-material.jpg",
+      "git_blob": "2106e7d3ca5a70a35974bc024aedda6bdd2c3aea",
+      "bytes": 863246
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-577eab0a07279fb4afd2-material.jpg",
+      "git_blob": "54559fd143dc060516aaabee454190558d27e61e",
+      "bytes": 332762
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-5a4fe735f0c346cec83b-material.jpg",
+      "git_blob": "6790a3e26dcbab8c234cbf247c2b12682521316e",
+      "bytes": 531544
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-5e05deb2bdd627af22ce-alpha.png",
+      "git_blob": "3b11abf5f3c67faa03ffcf5f10e6adac12bda034",
+      "bytes": 1020881
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-61520be2529ffe8e3d93-normal.jpg",
+      "git_blob": "1122bbc2574631130819bfb7bbc6e305c37fe437",
+      "bytes": 700843
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-71f81374daf5a8f3e6eb-material.jpg",
+      "git_blob": "51ba2e3ad22ae1b62d3ed0cc1377cccb46f6b1c0",
+      "bytes": 633698
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-891c5a1bb124292984b0-material.jpg",
+      "git_blob": "876af4f2f2c38eb78ac025cc274db1e6ea03cee3",
+      "bytes": 708242
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-8968b46d76c67da09ebb-material.jpg",
+      "git_blob": "0c30ef00993af8ef769f8bc510e25764af7fc852",
+      "bytes": 375732
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-8c72e04fb23e16ae1df7-normal.jpg",
+      "git_blob": "5e2f52169e4dcc40dfac8f10b9c637f3ee9d1a9b",
+      "bytes": 681604
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-9c83be074c950ea1b94c-normal.jpg",
+      "git_blob": "54df545556d2beb868f5a4705135129b702da3bb",
+      "bytes": 1228646
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-9e3f82263247ce4f6196-material.jpg",
+      "git_blob": "5074f8e3ff2cecfd2929068fe7a50825ddc26786",
+      "bytes": 484806
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-a2efae9e7fede2596011-normal.jpg",
+      "git_blob": "3d093683e93e7d8ac94529873b3ba915b1311b05",
+      "bytes": 581596
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-a71b768e330c0c6cca09-material.jpg",
+      "git_blob": "4dc491981e4b0c8077d70db5948b8d670b5fd49f",
+      "bytes": 449977
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-b2ad4e5daf8ec3fb87ba-normal.jpg",
+      "git_blob": "c0b848c552c27eb2f891d4d0a6c814cf9a5aaa99",
+      "bytes": 1096100
+    },
+    {
+      "path": "assets/source-tree-a25/a25-shared-e5582fba664a9255252d-material.jpg",
+      "git_blob": "a9b0f8abd27b2fa9991918434d97435a58297dcb",
+      "bytes": 896938
+    },
+    {
+      "path": "assets/source-tree-a25/broadleaf-mid-distance.glb",
+      "git_blob": "2ed3e0eaeb0bf31bd4e2ffa50c6e93bc45cbe5a2",
+      "bytes": 4420252
+    },
+    {
+      "path": "assets/source-tree-a25/broadleaf-shadow.glb",
+      "git_blob": "ec20653672518334c7cd2ffb2a88c0b78be3e7d2",
+      "bytes": 2318720
+    },
+    {
+      "path": "assets/source-tree-a25/jacaranda-mid-distance.glb",
+      "git_blob": "895c8ccbc789c025d1b5c7785b501f101c299a08",
+      "bytes": 7926044
+    },
+    {
+      "path": "assets/source-tree-a25/jacaranda-shadow.glb",
+      "git_blob": "6b645c244df6b4643d4561c24c2748030192b830",
+      "bytes": 4604416
+    },
+    {
+      "path": "assets/source-tree-a25/manifest.json",
+      "git_blob": "5baf4a3940154636dfa73ff14e7f3909305cbcac",
+      "bytes": 11101
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-08df798e0cadae17359d-material.jpg",
+      "git_blob": "c8002c46168249d8a2df20d04608600cccd8707b",
+      "bytes": 2954942
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-2ca2706adc5bde6bc46f-material.jpg",
+      "git_blob": "fbdef9a3b302e6837c5525f0743933181e42ce5a",
+      "bytes": 2684467
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-36f926fdd322ef4bdbff-normal.png",
+      "git_blob": "ee16def96570cdb717af3621c29de5fc9a595a12",
+      "bytes": 2103407
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-3b088058cd9c8759f1ee-normal.jpg",
+      "git_blob": "f46ce9c0df272545390951072deb6444c36efc1d",
+      "bytes": 4339456
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-52cb2c660983836249e3-material.jpg",
+      "git_blob": "22f1a05fec2159e9d34ffd33debbdd6a2595ee9a",
+      "bytes": 1476655
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-89e20810f61423157831-material.jpg",
+      "git_blob": "e3442594b333ea81d00295d2ca08904c6e0694dc",
+      "bytes": 2347246
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-9b80d530ea9c61a6c946-alpha.png",
+      "git_blob": "8b8ac5983853521d9a17f3a68fe8303de403bda7",
+      "bytes": 1847790
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-a39d8291ba54adf1ca42-material.jpg",
+      "git_blob": "aa783a40b5a9a1cf5a067874fe7267b993e9a1ec",
+      "bytes": 1523257
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-c9754d0a62cb6d97eb9b-material.jpg",
+      "git_blob": "a3ab7958ef3ce7feabfc08486fef0a4e5c16bc9a",
+      "bytes": 2460274
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-cf4d604711d955d74a13-material.jpg",
+      "git_blob": "5734802e26b00b7acd1fe37f4dd6fcfa6e10d4f2",
+      "bytes": 1645169
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-d93014f038fc2dfab942-normal.jpg",
+      "git_blob": "2c78d1d676e4231ceb5b0548990ab5687a46f251",
+      "bytes": 4527774
+    },
+    {
+      "path": "assets/source-tree-a26/a26-shared-e4cac77b4f35ad47ba4f-normal.jpg",
+      "git_blob": "823e10eea524c26dc7d2222c0e1ecd5e637bca43",
+      "bytes": 2437750
+    },
+    {
+      "path": "assets/source-tree-a26/card-metrics.json",
+      "git_blob": "719270ee431c635c700baf896c6ac11bd410d5ef",
+      "bytes": 2554
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_01-card-0.png",
+      "git_blob": "1b2da9af45b7504f8cdf98176cbaf6af7ce74c75",
+      "bytes": 924949
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_01-card-1.png",
+      "git_blob": "274d04beba67e7b90f41485fa768dbd1afbb1b75",
+      "bytes": 918778
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_01-card-2.png",
+      "git_blob": "07956ab9342505ae71e88baf817a65d98dea8b63",
+      "bytes": 911974
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_01-card-3.png",
+      "git_blob": "6f6fceb9a17932d6a125c88c34dbd207d99033c9",
+      "bytes": 917504
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_01-detail.glb",
+      "git_blob": "70aaaf064f107fa5268bb376b961c93c69259eb4",
+      "bytes": 9816012
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_01-eco.glb",
+      "git_blob": "c0471400e1154701acfdc0922dee5835c9042b3f",
+      "bytes": 7468548
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_01-mid.glb",
+      "git_blob": "7e1b84dffc073b0bf573204f50dccb4dc72dcafb",
+      "bytes": 4834028
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_01-shadow.glb",
+      "git_blob": "abf2ca821fcef75aaf1ee38a3ea6080cee53ca21",
+      "bytes": 2814168
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_02-card-0.png",
+      "git_blob": "6627bd2caf3f0addf5b1962e58fdacbffebc997c",
+      "bytes": 414788
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_02-card-1.png",
+      "git_blob": "2b3c4ece9ceaac41963148ff5cd8fc7b4382c0f4",
+      "bytes": 417739
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_02-card-2.png",
+      "git_blob": "2b04423114029d0e17a928320ca2558a73aaf4bc",
+      "bytes": 410659
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_02-card-3.png",
+      "git_blob": "d010f1d3432375aa7c60552c1e8dfe9e0ab85932",
+      "bytes": 422890
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_02-detail.glb",
+      "git_blob": "925956c1a03e2de4e03a4529f4fdfd6fbbdbeb3c",
+      "bytes": 7453460
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_02-eco.glb",
+      "git_blob": "a1f0e2ba5a4a902631b0154d89721c8d6237a858",
+      "bytes": 5609596
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_02-mid.glb",
+      "git_blob": "bc6be5d44927457617030bf8bd869081e2cb2c83",
+      "bytes": 3464552
+    },
+    {
+      "path": "assets/source-tree-a26/island_tree_02-shadow.glb",
+      "git_blob": "459ada52a18c866ed3999b474c2c5e0cefb33b87",
+      "bytes": 1835616
+    },
+    {
+      "path": "assets/source-tree-a26/manifest.json",
+      "git_blob": "114908b1d22ddfd9829856fb8804b64461367b2f",
+      "bytes": 32681
+    },
+    {
+      "path": "assets/source-tree-a26/root-metrics-native.json",
+      "git_blob": "af582535a9ced72ecc8c49777d1d2cd194f7f58d",
+      "bytes": 1540
+    },
+    {
+      "path": "assets/source-tree-a26/source-manifest.json",
+      "git_blob": "bad68073a823b3c68c87608b1312013aef4fbd9a",
+      "bytes": 8915
+    },
+    {
+      "path": "assets/source-tree-a81-baked/island_tree_01-eco-a81-baked.glb",
+      "git_blob": "dcc577aed5045d7086e4a15fccb589ba07e4b5f9",
+      "bytes": 7468548
+    },
+    {
+      "path": "assets/source-tree-a81-baked/island_tree_01-mid-a81-baked.glb",
+      "git_blob": "c0d6ba1524faf17ffdda8a54171d1f0903923e16",
+      "bytes": 4834028
+    },
+    {
+      "path": "assets/source-tree-a81-baked/provenance.json",
+      "git_blob": "b6c8a596d1c2dc089407fba1833cb4356cc77fb4",
+      "bytes": 5730
+    },
+    {
+      "path": "assets/source-tree-candidate/broadleaf-card-0.png",
+      "git_blob": "cc5ac3b05f3386a345821a6bf1b376a9fd57c2aa",
+      "bytes": 273876
+    },
+    {
+      "path": "assets/source-tree-candidate/broadleaf-card-1.png",
+      "git_blob": "aa8e3d9b442bcf470390c9907be9f3b0f550caa5",
+      "bytes": 368364
+    },
+    {
+      "path": "assets/source-tree-candidate/broadleaf-card-2.png",
+      "git_blob": "4ac967be80d99ec49292f7b00c943a90df0a0d51",
+      "bytes": 268068
+    },
+    {
+      "path": "assets/source-tree-candidate/broadleaf-card-3.png",
+      "git_blob": "1af5f49e314b3a8156c95f4db47306955934f7e2",
+      "bytes": 371866
+    },
+    {
+      "path": "assets/source-tree-candidate/broadleaf-detail.glb",
+      "git_blob": "01d25aa2ee2904e87564e53b63669b6c9f737811",
+      "bytes": 24685236
+    },
+    {
+      "path": "assets/source-tree-candidate/broadleaf-mid.glb",
+      "git_blob": "a49a92e81aa6be2a2d91fcf8c9bdf28bfbef89aa",
+      "bytes": 13120524
+    },
+    {
+      "path": "assets/source-tree-candidate/impostor-manifest.json",
+      "git_blob": "9824b640def97e7419499209ecd097eb0376ff62",
+      "bytes": 1569
+    },
+    {
+      "path": "assets/source-tree-candidate/manifest.json",
+      "git_blob": "b199cacd1d548ae706d1272996dae4509488af0a",
+      "bytes": 4365
+    },
+    {
+      "path": "dist/models/fern.bin",
+      "git_blob": "b71710d5b8a9b4794904f9c91d16004c04852748",
+      "bytes": 81728
+    },
+    {
+      "path": "dist/models/fern.json",
+      "git_blob": "0638e11f086b6ffc957cf0e62f0c67cd45c03491",
+      "bytes": 152
+    },
+    {
+      "path": "dist/models/fern_02_diff_1k.jpg",
+      "git_blob": "b6bb3a1fa746917ce5e9face0cebb874db0c33fb",
+      "bytes": 82881
+    },
+    {
+      "path": "dist/models/fern_02_diff_1k.png",
+      "git_blob": "1d78ff0f8bdd93dec09a542126676059f7ff6b1a",
+      "bytes": 797145
+    },
+    {
+      "path": "dist/models/fern_02_nor_gl_1k.jpg",
+      "git_blob": "b9b4e4965b16edebb96955649595cc04feea6d53",
+      "bytes": 96806
+    },
+    {
+      "path": "dist/models/flower2.bin",
+      "git_blob": "857747f996de928f2dec4d44c5be0375401a383d",
+      "bytes": 15584
+    },
+    {
+      "path": "dist/models/flower2.json",
+      "git_blob": "5705bce8385625badcdb9a57bfc1cacb1bfa7119",
+      "bytes": 149
+    },
+    {
+      "path": "dist/models/preview-candidate/bamboo.glb",
+      "git_blob": "d1bd1054486adbf8eb748ff8793a461a3e49a844",
+      "bytes": 651636
+    },
+    {
+      "path": "dist/models/preview-candidate/banana.glb",
+      "git_blob": "f37c6811e0491483fe8e1df802536401f8f13d82",
+      "bytes": 443592
+    },
+    {
+      "path": "dist/models/preview-candidate/palm.glb",
+      "git_blob": "b71f9d249231d22a06354f1b7be801e2709f24e3",
+      "bytes": 386460
+    },
+    {
+      "path": "dist/models/tree-photo.png",
+      "git_blob": "de03063d6ce935513d921797157af21baf2094d1",
+      "bytes": 776652
+    },
+    {
+      "path": "dist/models/tree-photo2.png",
+      "git_blob": "8f76c4373ce3f38fc52a77f0170dfda07486888d",
+      "bytes": 680019
+    },
+    {
+      "path": "dist/models/v5/bamboo.glb",
+      "git_blob": "f4b37df029b4d2f8e236058af23543037f6e2f3f",
+      "bytes": 1391552
+    },
+    {
+      "path": "dist/models/v5/banana.glb",
+      "git_blob": "009fb4da5e5a0ea2279a9461517429ffa5d591fe",
+      "bytes": 700476
+    },
+    {
+      "path": "dist/models/v5/palm.glb",
+      "git_blob": "cb15194eeee9baabe6373cc875ca25b50cccc568",
+      "bytes": 726968
+    }
+  ]
+}
