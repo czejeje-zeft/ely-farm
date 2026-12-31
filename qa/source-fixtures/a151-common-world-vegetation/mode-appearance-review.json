@@ -5,7 +5,7 @@
   "families": [
     "island_tree_02"
   ],
-  "policy_source_sha256": "ce946cf533517087508e862ed0b25d56e8e6b3a553d0a3bea7d7ba378eba4bf1",
+  "policy_source_sha256": "4abef0699ae7e73b9b1338de654399db7a50a852f5863051d960d7ac1dd0cb5c",
   "shader_sha256": "5d945bacec049e04ce9831ed5881175ef8c0d844ff54f3cc5efba243730442a0",
   "source_manifest_sha256": "5a459ed9736bd64c5310d64d217bb62c6b6c040284d47200ca2bf4a64e3450a7",
   "payload_manifest_sha256": {
@@ -28,5 +28,7 @@
     "global_acceptance": false,
     "one_dispatch_only": true,
     "hold_any_new_blocker_no_retry": true
-  }
+  },
+  "payload_generation_policy_sha256": "ce946cf533517087508e862ed0b25d56e8e6b3a553d0a3bea7d7ba378eba4bf1",
+  "runtime_color_review_status": "AUTHORIZED_ISOLATED_COLOR_DIAGNOSTIC"
 }

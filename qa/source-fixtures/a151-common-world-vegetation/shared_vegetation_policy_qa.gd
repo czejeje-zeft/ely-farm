@@ -3,8 +3,9 @@ extends "res://vegetation_light_qa.gd"
 # ordinary R2 runner captures New and approved historical environment/pose.
 # External authoritative WorldLightSnapshot and reviewed physical card
 # registry are mandatory, no hidden fallback or global env writes.
-const POLICY=preload("res://vegetation_lighting_policy.gd")
+const POLICY=preload("res://vegetation_lighting_policy_runtime_color.gd")
 const MARKER=preload("res://vegetation_light_qa.gd")
+const SAME_OWNER=preload("res://same_owner_far_probe.gd")
 var policy:RefCounted=POLICY.new()
 var exact_slots:Array[Dictionary]=[]
 var pilot_far:Array[Node3D]=[]
@@ -145,6 +146,14 @@ func run_shared_policy_stage(w:Node,out:String,stage:String,cap:Callable,physica
   assert(state_callback.call()==physical_before and policy.verify_bound_world()==report.world_snapshot)
   await render_shot(w,out,stage+"-"+label);checkpoint(out,stage,label+"_raw")
   attempts["world_rule_receipt"]=world_validator.call(w,stage+"-"+label,mode)
+  if stage=="clear" and mode==POLICY.SOURCE_MODE:
+   assert(pilot_far.size()==1 and registry_active.owners.size()==1,"Exact naturally active single same-source far owner required")
+   var t:Node3D=pilot_far[0]
+   var bound:Dictionary=registry_active.owners[t.get_instance_id()]
+   var native_probe:=SAME_OWNER.new();add_child(native_probe)
+   report["clear_same_owner_source"]=await native_probe.run_probe(w,out,t,bound,authority,capture_callback,state_callback,rows[-1])
+   native_probe.free()
+   checkpoint(out,stage,"B-source_same_owner_exact_restored")
   if mode==POLICY.REVIEW_MODE:
    await marker_capture(w,out,stage+"-"+label+"-owner","C_owner");checkpoint(out,stage,label+"_owner")
   policy_restore(before);checkpoint(out,stage,label+"_exact_restored")

@@ -79,14 +79,14 @@
       "git_blob": "0ee576d7e9d849f429c95ed1957d39c2d87d8421"
     },
     "mode-appearance-review.json": {
-      "bytes": 1745,
-      "sha256": "d06a7d3573723facbc38ab2165f7a731b7f5e19ab8699bb497a882545a088c7b",
-      "git_blob": "b9729a4b13ec61e7791bd1f9637a2b6f66f19380"
+      "bytes": 1924,
+      "sha256": "ffa25f58a08650661b52dfaff1c01674fe568f32041ee69c66a0fa04f21e68bb",
+      "git_blob": "07be4709b8f788e54a90c34ee9c6f77bc4d31748"
     },
     "mode-source-review.json": {
-      "bytes": 1742,
-      "sha256": "0d10fdd89d1f2b6d37331c6ae2ccb3aa16154be8ea86e8d5096417db74f23c77",
-      "git_blob": "16f6606e7c1e56091ade68da6b6cf5493a497322"
+      "bytes": 1921,
+      "sha256": "91f3db29bebeeea86559e6ba976dacb44ebda431c0cfeb836436c48623706547",
+      "git_blob": "dc889914a35051f26da1ccd8784ddd3c8ac91b88"
     },
     "policy_import_fixture.gd": {
       "bytes": 2304,
@@ -114,9 +114,9 @@
       "git_blob": "64869a01452868e7469b1805d43a6e73afb997b6"
     },
     "review-config.json": {
-      "bytes": 5907,
-      "sha256": "aa3029ef2c2ec3b27fba76b884994f5622c763a3f786ca7ec10a651dcc9dcaf0",
-      "git_blob": "c0fc50163e2a6375f3d679d71c8808b96c1061e9"
+      "bytes": 6354,
+      "sha256": "0a650552fbdb2439dcf4334e3f7e5adbb1db0f321ac383f781c44a5dbd3166bc",
+      "git_blob": "8ef3dbf764c9805d030520b49811ab41ba6221fe"
     },
     "save_lossless_native.gd": {
       "bytes": 1703,
@@ -139,14 +139,14 @@
       "git_blob": "762d0020a10e7b5c6b3c82cc5500e863384fba46"
     },
     "shared_vegetation_policy_qa.gd": {
-      "bytes": 10832,
-      "sha256": "9f0423e2745b9742287a8b7f5790ec243d8f007df96f65f60b7c469c09d0d4cd",
-      "git_blob": "94402fadc6ae25360910b7c3a779c70b410cfb8b"
+      "bytes": 11461,
+      "sha256": "5354393f884e309fd5d33a6686a3c707aa9168dbe8044110214cbb467c220767",
+      "git_blob": "80347aac8055a3c6e7ce51a8f9eb1f53f27b60e9"
     },
     "shared_vegetation_policy_route.gd": {
-      "bytes": 19424,
-      "sha256": "6fec35f8313a9566563298a08286089bb96a8cb09b4a71a94773f21747f9bb9c",
-      "git_blob": "4ec62dad8c04407fe4977b94950cccbcad832b4a"
+      "bytes": 19438,
+      "sha256": "02ee668b580624980f5e1eb25f8399f9229b75e4754df011e269a910b1394155",
+      "git_blob": "2d40920a8ad2b9e65f191caa5fe9012bb671801e"
     },
     "source-patch-receipt-d57.json": {
       "bytes": 1705,
@@ -207,6 +207,26 @@
       "bytes": 50715,
       "sha256": "0851b34750399f4678921e6bd22d52a0e1a2c28c6e66f715c5c7ddd6e30e4c28",
       "git_blob": "9c01ea263824754bc429ecbf228c4c0239eb28c6"
+    },
+    "vegetation_lighting_policy_runtime_color.gd": {
+      "bytes": 18388,
+      "sha256": "4abef0699ae7e73b9b1338de654399db7a50a852f5863051d960d7ac1dd0cb5c",
+      "git_blob": "32b1538c9936bc84947d05d26194880103dc3a37"
+    },
+    "family_visible_view_registry_runtime_color.gd": {
+      "bytes": 18642,
+      "sha256": "7887b7dc496bff1457977b148df5a7b2f91bf33b51023765e50e9bcc78ad246b",
+      "git_blob": "7acfa09419294af56e90c2ef42fe5a72389be482"
+    },
+    "same_owner_far_probe.gd": {
+      "bytes": 11357,
+      "sha256": "edd179ac7382e84bdbaf63f725abdfb4438ad7665a5d68c4908b8eaf25c60493",
+      "git_blob": "1927b3edb0f47fa6a47cfc8d73c55d1a6fb7d353"
+    },
+    "score_same_owner_far.py": {
+      "bytes": 5411,
+      "sha256": "ceb8ec2aea21710c117e63b233e8ebb1bfc9c36d1aa0a82ea49b2a1c18fe5006",
+      "git_blob": "5bf9626b2c091d6a46150b6eaa8851574c6c51c5"
     }
   },
   "review_delta": "R3 only same tiny compiler frame adds C-owner marker clone exact shader and alpha path, actual native world pending",
@@ -229,5 +249,29 @@
     "previous_actual_attempt": "52939485486",
     "previous_actual_commit": "5fe959dda556d6edeb27e6e0d01104f40c71d205",
     "scope": "QA lifecycle only; no changes to source policy/asset bytes, no production/visual acceptance"
+  },
+  "typed_color_same_owner_review": {
+    "status": "AUTHORIZED_ISOLATED_COLOR_DIAGNOSTIC",
+    "actual_previous_ci": 52943187511,
+    "actual_previous_commit": "bcff7224988444b18301a12b4d0aa4b048914886",
+    "source_change": "typed source_color leaf_backlight same sRGB values, original frozen policy and acquisition registry kept exact",
+    "scope": "one clear actual same-owner lit and native unlit+mask comparison; original source/alpha/compiler/authority and existing downstream acceptance gates retained; no visual/physical acceptance",
+    "normal_oracle_verified": false,
+    "physical_far_acceptance_held": true,
+    "production_accepted": false,
+    "visual_accepted": false,
+    "old_generation_policy_sha256": "ce946cf533517087508e862ed0b25d56e8e6b3a553d0a3bea7d7ba378eba4bf1",
+    "exact_original_payload_manifest_sha256": "563ecf46d73fad1512ca7c6ff6c21c5e513f3706d7fdce6eb432b0050d30d3dd",
+    "current_patch_files": [
+      "mode-source-review.json",
+      "mode-appearance-review.json",
+      "review-config.json",
+      "shared_vegetation_policy_qa.gd",
+      "shared_vegetation_policy_route.gd",
+      "vegetation_lighting_policy_runtime_color.gd",
+      "family_visible_view_registry_runtime_color.gd",
+      "same_owner_far_probe.gd",
+      "score_same_owner_far.py"
+    ]
   }
 }

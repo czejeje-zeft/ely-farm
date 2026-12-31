@@ -1,4 +1,4 @@
-# SEALED: root approved one independently reviewed actual QA startup authority lifecycle diagnostic; no production/visual/physical acceptance.
+# SEALED: root approved one independently reviewed typed Color + same-owner clear lit/unlit native diagnostic; no production/visual/physical acceptance.
 name: A151 actual common world vegetation policy (QA only)
 on:
   push:
@@ -20,7 +20,7 @@ jobs:
           test "$GITHUB_REF_NAME" = syn-a151-common-world-vegetation-policy-review
           mkdir -p "$RUNNER_TEMP/a151-runtime-review" "$RUNNER_TEMP/a151-vegetation-overlay"
           git fetch --no-tags --depth=1 origin "$base"
-          git fetch --no-tags --depth=1 origin 5fe959dda556d6edeb27e6e0d01104f40c71d205
+          git fetch --no-tags --depth=1 origin bcff7224988444b18301a12b4d0aa4b048914886
           python - <<'PY'
           import hashlib,json,pathlib,subprocess,os,shutil
           P=pathlib.Path
@@ -28,16 +28,16 @@ jobs:
           prefix=P("qa/source-fixtures/a151-common-world-vegetation")
           flow=".github/workflows/native-a151-common-world-vegetation-policy.yml"
           manifest=prefix/"INTEGRATION-MANIFEST.json"
-          assert hashlib.sha256(manifest.read_bytes()).hexdigest()=="ea1397026e7e9f29919126c332990efd98b97c3cfdaa0de582b28627f414827b"
+          assert hashlib.sha256(manifest.read_bytes()).hexdigest()=="a4c0c143d2072b9c7df3645e8c6e5b135c67eac129ab5e7de51707caf4ebfc1c"
           expected=json.loads(manifest.read_text())["files"]
           def git(*a):return subprocess.check_output(["git",*a]).decode().strip()
           assert git("rev-parse",base+"^{tree}")=="d1c47d5c4ea54ce5af79ec924ae7aba80aaaaa2e"
-          repair_authorization="ROOT_APPROVED_2026-12-31T09:52:00Z_EXACT_STARTUP_AUTHORITY_LIFECYCLE_REVIEW_ed125ab64bdc972c72e07c082b3c8cb873011da097bb54b06e366d5f124ef9cb_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
-          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact actual startup authority lifecycle repair not yet authorized"
-          previous="5fe959dda556d6edeb27e6e0d01104f40c71d205"
+          repair_authorization="ROOT_APPROVED_2026-12-31T10:25:09Z_TYPED_COLOR_SAME_OWNER_REVIEW_479f4460a9daa72f2f38df0f3f21c7dad84889b05db5dc2d7307fc08b66d829a_ONE_ATTEMPT_NO_PRODUCTION_OR_PHYSICAL_ACCEPTANCE"
+          assert repair_authorization!="HELD_REQUIRES_ROOT_REVIEW","Exact typed-color and same-owner native diagnostic not yet authorized"
+          previous="bcff7224988444b18301a12b4d0aa4b048914886"
           assert [x.split()[1] for x in git("cat-file","-p","HEAD").splitlines() if x.startswith("parent ")]==[previous]
-          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="a2fa456f8c05b1898403a57b51f556ce96a4c01e2611c618f709eaefc99ef96c"
-          assert set(git("diff","--name-status","--no-renames",previous,"HEAD").splitlines())=={"M\t"+flow,*["M\t"+str(prefix/n) for n in ['qa-only-proposal-d57.diff', 'shared_vegetation_policy_route.gd', 'source-patch-receipt-d57.json', 'stage_authority_qa.py', 'INTEGRATION-MANIFEST.json']]}
+          assert hashlib.sha256(subprocess.check_output(["git","show",previous+":"+flow])).hexdigest()=="0f04075ee1f23230276ad712d64af56f1a6d0edc1cce49b33c72dc6f6420781b"
+          assert set(git("diff","--name-status","--no-renames",previous,"HEAD").splitlines())=={"M\t"+flow,*["M\t"+str(prefix/n) for n in ['mode-source-review.json', 'mode-appearance-review.json', 'review-config.json', 'shared_vegetation_policy_qa.gd', 'shared_vegetation_policy_route.gd', 'INTEGRATION-MANIFEST.json']],*["A\t"+str(prefix/n) for n in ['vegetation_lighting_policy_runtime_color.gd', 'family_visible_view_registry_runtime_color.gd', 'same_owner_far_probe.gd', 'score_same_owner_far.py']]}
           delta=dict((x.split("\t",1)[1],x.split("\t",1)[0]) for x in git("diff","--name-status","--no-renames",base,"HEAD").splitlines())
           assert delta=={p:"A" for p in [*[str(prefix/n) for n in expected],str(manifest),flow]},delta
           overlay=P(os.environ["RUNNER_TEMP"])/"a151-vegetation-overlay"
@@ -48,7 +48,11 @@ jobs:
               shutil.copy2(f,overlay/n)
           cfg=json.loads((overlay/"review-config.json").read_text())
           assert cfg["isolated_review_authorized"] and not cfg["production_accepted"]
-          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"actual_startup_authority_lifecycle_authorization":repair_authorization}
+          assert cfg["runtime_color_review_status"]=="AUTHORIZED_ISOLATED_COLOR_DIAGNOSTIC"
+          for mode,approval in cfg["approvals"].items():
+              review=json.loads((overlay/P(approval["external_review_path"].removeprefix("res://"))).read_text())
+              assert approval["runtime_color_review_status"]==review["runtime_color_review_status"]==cfg["runtime_color_review_status"]
+          proof={"head":git("rev-parse","HEAD"),"base":base,"parent_exact":True,"overlay_exact":expected,"exact_paths":delta,"workflow_blob":git("rev-parse","HEAD:"+flow),"production_changes":False,"typed_color_same_owner_authorization":repair_authorization}
           (P(os.environ["RUNNER_TEMP"])/"a151-runtime-review"/"vegetation-overlay-identity.json").write_text(json.dumps(proof,indent=2)+"\n")
           print("A151_COMMON_WORLD_EXACT_QA_OVERLAY_PASS")
           PY
@@ -630,7 +634,7 @@ jobs:
           stage="$RUNNER_TEMP/a136-native"; qa="$RUNNER_TEMP/a151-vegetation-overlay"; out="$RUNNER_TEMP/a151-runtime-review"
           python "$qa/stage_authority_qa.py" apply --stage "$stage" --backup "$RUNNER_TEMP/world-light-authority-backup" --overlay "$qa"
           cp "$RUNNER_TEMP/world-light-authority-backup/receipt.json" "$out/authority-stage-applied.json"
-          for f in shared_vegetation_policy_qa.gd shared_vegetation_policy_route.gd shared_vegetation_policy_boot.gd vegetation_lighting_policy.gd world_material_rule_validator.gd family_visible_view_registry.gd family-source-manifest.json island02-payload-manifest.json review-config.json mode-source-review.json mode-appearance-review.json; do
+          for f in shared_vegetation_policy_qa.gd shared_vegetation_policy_route.gd shared_vegetation_policy_boot.gd vegetation_lighting_policy.gd world_material_rule_validator.gd family_visible_view_registry.gd vegetation_lighting_policy_runtime_color.gd family_visible_view_registry_runtime_color.gd same_owner_far_probe.gd family-source-manifest.json island02-payload-manifest.json review-config.json mode-source-review.json mode-appearance-review.json; do
             test ! -e "$stage/$f"; cp "$qa/$f" "$stage/$f"; cmp "$qa/$f" "$stage/$f"
           done
           godot=Godot_v4.8-stable_linux.x86_64
@@ -647,7 +651,12 @@ jobs:
           export ELY_SHARED_VEGETATION_REVIEW_CONFIG_SHA256="$(sha256sum "$qa/review-config.json"|cut -d' ' -f1)"
           godot=Godot_v4.8-stable_linux.x86_64; code=0
           LIBGL_ALWAYS_SOFTWARE=1 python tools/run-native-diagnostic.py --timeout 900 --log "$native_out/native.log" -- xvfb-run -a -s '-screen 0 1280x700x24' "$godot" --path "$stage" --rendering-method gl_compatibility --audio-driver Dummy --resolution 1280x700 --max-fps 30 --script res://shared_vegetation_policy_boot.gd -- --a151-grass-r5 --world-light-authority-qa || code=$?
-          printf 'exit=%s\n' "$code" > "$native_out/EXIT.txt"; test "$code" = 0
+          printf 'exit=%s\n' "$code" > "$native_out/EXIT.txt"
+          if [ -f "$native_out/clear-shared-vegetation-partial.json" ] && python -c 'import sys,json;sys.exit(0 if json.load(open(sys.argv[1])).get("clear_same_owner_source",{}).get("same_world_and_owner_exact_restored",False) else 1)' "$native_out/clear-shared-vegetation-partial.json"; then
+            PYTHONPATH="$RUNNER_TEMP/island02-generator-python" python "$qa/score_same_owner_far.py" "$native_out"
+          fi
+          test "$code" = 0
+          test -f "$native_out/clear-same-owner-source-score.json"
           grep -Fq 'A151_SHARED_VEGETATION_POLICY_ACTUAL_REVIEW_COMPLETE' "$native_out/native.log"
           if grep -E 'SCRIPT ERROR|Parse Error|SHADER ERROR|ERROR:|Leaked instance|ObjectDB' "$native_out/native.log"; then false; fi
           PYTHONPATH="$RUNNER_TEMP/island02-generator-python" python "$qa/score_shared_policy.py" "$native_out"
@@ -668,7 +677,7 @@ jobs:
             cp "$stage/acquire-fixture-receipt.json" "$out/actual-stage-family-acquire-partial.json"
             rm -- "$stage/acquire-fixture-receipt.json"
           fi
-          for f in acquire_fixture.gd actual_stage_family_alpha_qa.gd vegetation_light_qa.gd vegetation_gl_route.gd vegetation_gl_compiler.gd family_card_compile_qa.gd family_card_world_light_v1.gdshader shared_vegetation_policy_qa.gd shared_vegetation_policy_route.gd shared_vegetation_policy_boot.gd vegetation_lighting_policy.gd world_material_rule_validator.gd family_visible_view_registry.gd family-source-manifest.json island02-payload-manifest.json review-config.json mode-source-review.json mode-appearance-review.json; do
+          for f in acquire_fixture.gd actual_stage_family_alpha_qa.gd vegetation_light_qa.gd vegetation_gl_route.gd vegetation_gl_compiler.gd family_card_compile_qa.gd family_card_world_light_v1.gdshader shared_vegetation_policy_qa.gd shared_vegetation_policy_route.gd shared_vegetation_policy_boot.gd vegetation_lighting_policy.gd world_material_rule_validator.gd family_visible_view_registry.gd vegetation_lighting_policy_runtime_color.gd family_visible_view_registry_runtime_color.gd same_owner_far_probe.gd family-source-manifest.json island02-payload-manifest.json review-config.json mode-source-review.json mode-appearance-review.json; do
             if [ -e "$stage/$f" ]; then cmp "$qa/$f" "$stage/$f"; rm -- "$stage/$f"; fi
             if [ -e "$stage/$f.uid" ]; then rm -- "$stage/$f.uid"; fi
           done

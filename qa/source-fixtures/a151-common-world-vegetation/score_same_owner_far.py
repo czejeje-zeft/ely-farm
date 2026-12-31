@@ -1,0 +1,47 @@
+"""Single actual clear same-owner source Eco vs far view1. Not acceptance."""
+import argparse,hashlib,json
+from pathlib import Path
+import numpy as np
+from PIL import Image
+from scipy.ndimage import binary_erosion
+p=argparse.ArgumentParser();p.add_argument('root',type=Path);a=p.parse_args();r=a.root
+j=json.loads((r/'clear-shared-vegetation-partial.json').read_text());d=j['clear_same_owner_source'];assert d['same_world_and_owner_exact_restored'] and d['all_other_tree_owners_exact'] and d['physics_authority_same'];assert d['normal_oracle_verified'] is False
+rows={x['id']:x for x in d['rows']};rows[d['card_lit_row']['id']]=d['card_lit_row']
+for k in ['card_mask','eco_mask']:rows[d[k]['row']['id']]=d[k]['row'];assert d[k]['before_after_exact']
+for k in ['card_unlit','eco_unlit']:assert d[k]['row']==rows[d[k]['row']['id']] and d[k]['unlit_exact_diagnostic_restore']
+for k,x in rows.items():assert hashlib.sha256((r/(k+'.png')).read_bytes()).hexdigest()==x['png_sha256'] and x['physical']==d['card_lit_row']['physical'];assert x['size']==[1280,700]
+def img(k):
+ a=np.array(Image.open(r/(k+'.png')).convert('RGB'),dtype=np.int16);assert a.shape==(700,1280,3);return a
+def palette(i,sites):
+ centers=[];exclude=np.zeros(i.shape[:2],bool)
+ for s in sites:
+  x,y=s['pixel'];cal=i[y-2:y+3,x-2:x+3];med=np.median(cal.reshape(-1,3),axis=0);assert np.max(np.linalg.norm(cal-med,axis=2))<=5
+  centers.append(med);exclude[max(0,y-24):y+25,max(0,x-24):x+25]=1
+ c=np.asarray(centers);assert np.min(np.linalg.norm(c[:,None,:]-c[None,:,:]+np.eye(len(c))[:,:,None]*1000,axis=2))>15
+ return c,exclude
+def owner_mask(mask_i,ref,meta,roles):
+ sites=meta['palette_sites'];center,exclude=palette(mask_i,sites);dist=np.linalg.norm(mask_i[:,:,None,:]-center,axis=3);srt=np.sort(dist,axis=2);ci=np.argmin(dist,axis=2);m={}
+ for n,e in enumerate(sites):
+  key=e['category'];
+  if key not in roles:continue
+  bound=np.zeros(mask_i.shape[:2],bool)
+  for x1,y1,x2,y2 in meta['owner_projection_guard'].get(key,[]):bound[y1:y2,x1:x2]=1
+  coinc=np.linalg.norm(ref-center[n],axis=2)<=5
+  m[key]=(ci==n)&(dist[:,:,n]<=5)&((srt[:,:,1]-srt[:,:,0])>9)&bound&~exclude&~coinc
+ return m,center,exclude
+def metrics(i,m):
+ x=i[m];ret={'count':int(len(x))}
+ if len(x)<50:return {**ret,'status':'insufficient support'}
+ lum=x@[.2126,.7152,.0722];hi=x.max(1);lo=x.min(1)
+ return {**ret,'encoded_luma_p10_p50_p90_p99':np.percentile(lum,[10,50,90,99]).tolist(),'rgb_median':np.median(x,axis=0).tolist(),'sat_median':float(np.median((hi-lo)/np.maximum(hi,1))),'bright_neutral_count':int(((lum>=130)&((hi-lo)<=.15*np.maximum(hi,1))).sum())}
+C=img('clear-B-source');E=img('clear-same-owner-eco-lit');R=img('clear-same-owner-card-restored');CU=img('clear-same-owner-card-unlit');EU=img('clear-same-owner-eco-unlit');A=img('clear-A');A2=img('clear-A2')
+cm,cpc,x1=owner_mask(img('clear-same-owner-card-mask'),C,d['card_mask'],['island_far_other']);em,epc,x2=owner_mask(img('clear-same-owner-eco-mask'),E,d['eco_mask'],['island_near_leaf','island_near_branch','island_near_trunk'])
+c=cm['island_far_other'];e=np.logical_or.reduce(list(em.values()));cup,x3=palette(CU,d['card_unlit']['palette_sites']);eup,x4=palette(EU,d['eco_unlit']['palette_sites']);assert list(d['card_unlit']['palette_sites'])==list(d['eco_unlit']['palette_sites']);exclude=x1|x2|x3|x4
+# Exact captured palette readings only; a mismatch is reported, never hidden.
+cal={'card_marker_color_samples':cpc.tolist(),'eco_marker_color_samples':epc.tolist(),'card_unlit_color_samples':cup.tolist(),'eco_unlit_color_samples':eup.tolist(),'max_marker_vs_unlit_rgb':float(max(abs(cpc-cup).max(),abs(epc-eup).max())),'max_card_vs_eco_unlit_rgb':float(abs(cup-eup).max())}
+stable_a=(abs(A-A2).max(2)<=3);stable_b=(abs(C-R).max(2)<=3);cs=binary_erosion(c,iterations=1)&stable_a&stable_b&~exclude;es=binary_erosion(e,iterations=1)&stable_a&stable_b&~exclude;inter=cs&es
+report={'scope':'Actual single same-source owner same-world view1 card vs Eco projection. Encoded native unlit output, not calibrated physical reflectance/radiance. Different projections are not same surface correspondence. Native normals and NdotL unverified, no visual or physical acceptance.','same_owner':d['owner']['root'],'same_snapshot':d['snapshot'],'raw_masks':{'card':int(c.sum()),'eco':int(e.sum()),'intersection':int((c&e).sum()),'union':int((c|e).sum()),'iou':float((c&e).sum()/max((c|e).sum(),1))},'palette':cal,'stable_eroded_card':int(cs.sum()),'stable_eroded_eco':int(es.sum()),'stable_eroded_intersection':int(inter.sum()),'card_lit_own':metrics(C,cs),'card_unlit_own':metrics(CU,cs),'eco_lit_own':metrics(E,es),'eco_unlit_own':metrics(EU,es),'card_lit_overlap':metrics(C,inter),'card_unlit_overlap':metrics(CU,inter),'eco_lit_overlap':metrics(E,inter),'eco_unlit_overlap':metrics(EU,inter),'eco_roles':{},'source_mesh_shadow_proxy_colliders_unchanged':True,'restored_exact_owner':True,'physical_acceptance_held':True,'visual_acceptance':False}
+for k,mask in em.items():
+ sel=binary_erosion(mask,iterations=1)&stable_a&stable_b&~exclude;report['eco_roles'][k]={'lit':metrics(E,sel),'unlit':metrics(EU,sel)}
+report['pixel_restore_p95_max_rgb']=float(np.percentile(abs(C-R).max(2)[c&~exclude],95)) if (c&~exclude).any() else None
+(r/'clear-same-owner-source-score.json').write_text(json.dumps(report,indent=2));print('SAME_OWNER_DIAGNOSTIC_RAW_REPORT_ONLY',report['raw_masks'],report['stable_eroded_intersection'])

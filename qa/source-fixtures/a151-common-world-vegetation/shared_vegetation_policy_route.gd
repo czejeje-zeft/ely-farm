@@ -4,7 +4,7 @@ extends "res://vegetation_gl_route.gd"
 # reviewed first. This route does not forge or synthesize authority.
 const STAGE=preload("res://shared_vegetation_policy_qa.gd")
 const AUTHORITY=preload("res://qa/world-light/world_light_snapshot.gd")
-const REGISTRY=preload("res://family_visible_view_registry.gd")
+const REGISTRY=preload("res://family_visible_view_registry_runtime_color.gd")
 const VALIDATOR=preload("res://world_material_rule_validator.gd")
 var review_config:Dictionary={}
 var source_manifest:Dictionary={}

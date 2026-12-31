@@ -22,7 +22,7 @@
       "families": [
         "island_tree_02"
       ],
-      "policy_source_sha256": "ce946cf533517087508e862ed0b25d56e8e6b3a553d0a3bea7d7ba378eba4bf1",
+      "policy_source_sha256": "4abef0699ae7e73b9b1338de654399db7a50a852f5863051d960d7ac1dd0cb5c",
       "shader_sha256": "5d945bacec049e04ce9831ed5881175ef8c0d844ff54f3cc5efba243730442a0",
       "source_manifest_sha256": "5a459ed9736bd64c5310d64d217bb62c6b6c040284d47200ca2bf4a64e3450a7",
       "payload_manifest_sha256": {
@@ -47,11 +47,13 @@
         "hold_any_new_blocker_no_retry": true
       },
       "external_review_path": "res://mode-source-review.json",
-      "external_review_sha256": "0d10fdd89d1f2b6d37331c6ae2ccb3aa16154be8ea86e8d5096417db74f23c77",
+      "external_review_sha256": "91f3db29bebeeea86559e6ba976dacb44ebda431c0cfeb836436c48623706547",
       "source_manifest_path": "res://family-source-manifest.json",
       "payload_manifest_paths": {
         "island_tree_02": "res://island02-payload-manifest.json"
-      }
+      },
+      "payload_generation_policy_sha256": "ce946cf533517087508e862ed0b25d56e8e6b3a553d0a3bea7d7ba378eba4bf1",
+      "runtime_color_review_status": "AUTHORIZED_ISOLATED_COLOR_DIAGNOSTIC"
     },
     "gl_vegetation_appearance_v1": {
       "schema": "world_light_v1",
@@ -60,7 +62,7 @@
       "families": [
         "island_tree_02"
       ],
-      "policy_source_sha256": "ce946cf533517087508e862ed0b25d56e8e6b3a553d0a3bea7d7ba378eba4bf1",
+      "policy_source_sha256": "4abef0699ae7e73b9b1338de654399db7a50a852f5863051d960d7ac1dd0cb5c",
       "shader_sha256": "5d945bacec049e04ce9831ed5881175ef8c0d844ff54f3cc5efba243730442a0",
       "source_manifest_sha256": "5a459ed9736bd64c5310d64d217bb62c6b6c040284d47200ca2bf4a64e3450a7",
       "payload_manifest_sha256": {
@@ -85,11 +87,13 @@
         "hold_any_new_blocker_no_retry": true
       },
       "external_review_path": "res://mode-appearance-review.json",
-      "external_review_sha256": "d06a7d3573723facbc38ab2165f7a731b7f5e19ab8699bb497a882545a088c7b",
+      "external_review_sha256": "ffa25f58a08650661b52dfaff1c01674fe568f32041ee69c66a0fa04f21e68bb",
       "source_manifest_path": "res://family-source-manifest.json",
       "payload_manifest_paths": {
         "island_tree_02": "res://island02-payload-manifest.json"
-      }
+      },
+      "payload_generation_policy_sha256": "ce946cf533517087508e862ed0b25d56e8e6b3a553d0a3bea7d7ba378eba4bf1",
+      "runtime_color_review_status": "AUTHORIZED_ISOLATED_COLOR_DIAGNOSTIC"
     }
   },
   "review_authorization": {
@@ -105,5 +109,6 @@
     "global_acceptance": false,
     "one_dispatch_only": true,
     "hold_any_new_blocker_no_retry": true
-  }
+  },
+  "runtime_color_review_status": "AUTHORIZED_ISOLATED_COLOR_DIAGNOSTIC"
 }
