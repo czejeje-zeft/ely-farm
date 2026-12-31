@@ -89,7 +89,7 @@ else:
     south=math.cos(math.radians(a[5]))*(a[4]/100)
     assert a[0]/10==weather['expected_temperature_C'] and a[1]==weather['expected_RH'] and a[3]==weather['expected_cloud_pct']
     assert rate==weather['expected_rain_mm_hr'] and a[4]/100==weather['expected_wind_m_s'] and a[5]==weather['expected_wind_from_deg']
-    assert a[6]/100==weather['expected_gust_m_s'] and a[7]==weather['expected_GHI'] and a[8]/10==weather['expected_pressure_hpa']
+    assert bnext[6]/100==weather['expected_gust_m_s'] and bnext[7]==weather['expected_GHI'] and a[8]/10==weather['expected_pressure_hpa']
     rain=1-math.exp(-rate/2.5)
     assert abs(rain-weather['expected_rain_visual'])<1e-12 and abs(east-weather['expected_wind_to_east_mps'])<1e-6 and abs(south-weather['expected_wind_to_south_mps'])<1e-6
     weather.update(source_data_verified=True,current_row=list(a),ending_row=list(bnext),rain_mm_per_hr=rate,rain_amount=rain,wind_to_east_mps=east,wind_to_south_mps=south)
